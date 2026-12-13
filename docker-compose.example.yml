@@ -8,6 +8,6 @@ services:
     container_name: dutch-a1a2
     restart: unless-stopped
     ports:
-      - "8080:80"          # open http://<server-ip>:8080
+      - "3112:80"          # open http://<server-ip>:3112  (31 = NL, 12 = A1–A2)
     environment:
       - TZ=Europe/Amsterdam

@@ -24,7 +24,7 @@ build to finish (~2–3 min, see the **Actions** tab), then pull on the server.
        container_name: dutch-a1a2
        restart: unless-stopped
        ports:
-         - "8080:80"          # open http://<server-ip>:8080
+         - "3112:80"          # open http://<server-ip>:3112  (31 = NL, 12 = A1–A2)
        environment:
          - TZ=Europe/Amsterdam
    ```
@@ -76,7 +76,7 @@ No secrets need to be configured; the workflow uses the built-in `GITHUB_TOKEN`.
 docker compose -f compose.dev.yml up --build
 ```
 
-Open <http://localhost:8080>. `./public` is mounted into the container, so edits to HTML/CSS/JS/PHP/audio show up on refresh.
+Open <http://localhost:3112>. `./public` is mounted into the container, so edits to HTML/CSS/JS/PHP/audio show up on refresh.
 
 ---
 

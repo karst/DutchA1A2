@@ -6,6 +6,6 @@ services:
     build: .
     container_name: dutch-a1a2-dev
     ports:
-      - "8080:80"
+      - "3112:80"
     volumes:
       - ./public:/var/www/html
