@@ -1,0 +1,4 @@
+git remote add origin https://github.com/karst/DutchA1A2.git
+git add -A
+git commit -m "Docker setup, landing page, first audio"
+git push -u origin main
