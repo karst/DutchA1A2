@@ -1,0 +1,147 @@
+{
+  "id": "t1-02",
+  "number": "1.2",
+  "nl": "Hoi, hallo, doei, tot ziens",
+  "en": "Saying hello and goodbye",
+  "goals": [
+    "Greet people informally and formally",
+    "Say goodbye",
+    "Use goedemorgen, goedemiddag and goedenavond at the right time"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        { "nl": "hoi", "en": "hi (informal)", "say": "HOY" },
+        { "nl": "hallo", "en": "hello", "say": "HAH-loh" },
+        { "nl": "dag", "en": "hello · bye", "say": "DAHKH" },
+        { "nl": "doei", "en": "bye (informal)", "say": "DOO-ee" },
+        { "nl": "tot ziens", "en": "goodbye (formal)", "say": "tot ZEENS" },
+        { "nl": "goedemorgen", "en": "good morning", "say": "KHOO-duh-MOR-khuh" },
+        { "nl": "goedemiddag", "en": "good afternoon", "say": "KHOO-duh-MID-dahkh" },
+        { "nl": "goedenavond", "en": "good evening", "say": "KHOO-duh-NAAH-vont" },
+        { "nl": "de meneer", "en": "the gentleman · sir · Mr", "say": "duh muh-NAYR" },
+        { "nl": "de mevrouw", "en": "the lady · madam · Mrs / Ms", "say": "duh muh-VROW" },
+        { "nl": "groeten", "en": "to greet", "say": "KHROO-tuh" },
+        { "nl": "het Nederlands", "en": "Dutch (the language)", "say": "ut NAY-dur-lahnts" }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Groeten in het Nederlands",
+      "en": "Greeting in Dutch",
+      "lines": [
+        { "heading": "Vrienden · Friends" },
+        { "who": "Emma", "nl": "Hoi Daan!", "en": "Hi Daan!" },
+        { "who": "Daan", "nl": "Hoi Emma!", "en": "Hi Emma!" },
+        { "who": "Emma", "nl": "Doei!", "en": "Bye!" },
+        { "who": "Daan", "nl": "Doei!", "en": "Bye!" },
+        { "heading": "Op het werk · At work" },
+        { "who": "Mevrouw Bakker", "nl": "Goedemorgen, meneer Visser.", "en": "Good morning, Mr Visser." },
+        { "who": "Meneer Visser", "nl": "Goedemorgen, mevrouw Bakker.", "en": "Good morning, Mrs Bakker." },
+        { "who": "Mevrouw Bakker", "nl": "Tot ziens, meneer.", "en": "Goodbye, sir." },
+        { "who": "Meneer Visser", "nl": "Dag, mevrouw.", "en": "Bye, madam." },
+        { "heading": "'s Avonds · In the evening" },
+        { "who": "Sara", "nl": "Goedenavond, meneer.", "en": "Good evening, sir." },
+        { "who": "Meneer De Wit", "nl": "Goedenavond, Sara.", "en": "Good evening, Sara." }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Informeel of formeel?",
+      "en": "Informal or formal?",
+      "table": [
+        ["", "Informeel — friends, family, children", "Formeel — people you don't know, at work"],
+        ["Hello", "Hoi! · Hallo!", "Goedemorgen · Goedemiddag · Goedenavond"],
+        ["Goodbye", "Doei! · Dag!", "Tot ziens! · Dag!"]
+      ],
+      "paragraphs": [
+        "Goedemorgen until 12:00, goedemiddag from 12:00 to 18:00, goedenavond after 18:00.",
+        "'Dag' works for both hello and goodbye, and fits almost every situation.",
+        "Use meneer (Mr) and mevrouw (Mrs / Ms) with a surname: 'Goedemorgen, meneer Visser.'"
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose the word you hear.",
+      "items": [
+        { "audio": "goedemorgen", "options": ["goedemorgen", "goedemiddag", "goedenavond"], "a": 0 },
+        { "audio": "tot ziens", "options": ["doei", "tot ziens", "dag"], "a": 1 },
+        { "audio": "goedenavond", "options": ["goedemorgen", "goedemiddag", "goedenavond"], "a": 2 },
+        { "audio": "doei", "options": ["hoi", "doei", "dag"], "a": 1 },
+        { "audio": "de mevrouw", "options": ["de meneer", "de mevrouw"], "a": 1 },
+        { "audio": "goedemiddag", "options": ["goedemorgen", "goedemiddag", "goedenavond"], "a": 1 }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        { "q": "A: Hoi Lisa!\nB: ___ Tom!", "options": ["Tot ziens", "Hoi", "Nederlands"], "a": 1, "en": "A: Hi Lisa! B: Hi Tom!" },
+        { "q": "A: Goedemorgen, meneer Smit.\nB: Goedemorgen, ___ Jansen.", "options": ["mevrouw", "doei", "groeten"], "a": 0, "en": "A: Good morning, Mr Smit. B: Good morning, Mrs Jansen." },
+        { "q": "A: Doei Sam!\nB: ___ Lotte!", "options": ["Meneer", "Doei", "Goedemorgen"], "a": 1, "en": "A: Bye Sam! B: Bye Lotte!" },
+        { "q": "A: Dag, mevrouw.\nB: Dag, ___ .", "options": ["meneer", "Nederland", "tot ziens"], "a": 0, "en": "A: Bye, madam. B: Bye, sir." },
+        { "q": "A: Tot ziens, meneer.\nB: ___ , mevrouw.", "options": ["Hoi", "Tot ziens", "Goedemorgen"], "a": 1, "en": "A: Goodbye, sir. B: Goodbye, madam." }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe laat is het?",
+      "en": "What time is it?",
+      "instruction": "Choose the right greeting.",
+      "items": [
+        { "q": "Het is 09:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedenavond", "Goedemiddag"], "a": 0, "en": "It's 9:00. You say: Good morning!" },
+        { "q": "Het is 15:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedemiddag", "Goedenavond"], "a": 1, "en": "It's 15:00. You say: Good afternoon!" },
+        { "q": "Het is 20:00. Je zegt: ___ !", "options": ["Goedemiddag", "Goedemorgen", "Goedenavond"], "a": 2, "en": "It's 20:00. You say: Good evening!" },
+        { "q": "Je gaat weg bij een vriend. Je zegt: ___ !", "options": ["Hoi", "Doei", "Goedemorgen"], "a": 1, "en": "You're leaving a friend. You say: Bye!" }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past niet?",
+      "en": "Which word doesn't belong?",
+      "items": [
+        { "options": ["de man", "de vrouw", "de naam"], "a": 2, "en": "'de naam' is not a person." },
+        { "options": ["goedemorgen", "goedemiddag", "de meneer"], "a": 2, "en": "'de meneer' is not a greeting." },
+        { "options": ["de meneer", "hallo", "hoi"], "a": 0, "en": "'hallo' and 'hoi' are greetings." },
+        { "options": ["goedenavond", "goedemiddag", "Nederlands"], "a": 2, "en": "'Nederlands' is a language." },
+        { "options": ["groeten", "de meneer", "de mevrouw"], "a": 0, "en": "'groeten' is not a person." }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "items": [
+        { "a": "meneer", "hint": "Mr · sir" },
+        { "a": "mevrouw", "hint": "Mrs · madam" },
+        { "a": "Nederlands", "hint": "Dutch (language)" },
+        { "a": "goedemorgen", "hint": "good morning" },
+        { "a": "goedemiddag", "hint": "good afternoon" },
+        { "a": "goedenavond", "hint": "good evening" }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        { "prompt": "Greet your friend Daan.", "nl": "Hoi Daan!" },
+        { "prompt": "Greet Mr Visser in the morning.", "nl": "Goedemorgen, meneer Visser." },
+        { "prompt": "Say bye to a friend.", "nl": "Doei!" },
+        { "prompt": "Say goodbye to a man you don't know.", "nl": "Tot ziens, meneer." }
+      ]
+    }
+  ]
+}

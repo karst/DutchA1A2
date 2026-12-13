@@ -53,6 +53,12 @@
   --md-sys-color-inverse-primary: #ffb691;
   --md-sys-color-shadow: #000000;
 
+  /* App extension: success (M3 has no success role; tuned to the same tonal system) */
+  --app-color-success: #2e6b30;
+  --app-color-on-success: #ffffff;
+  --app-color-success-container: #b1f2aa;
+  --app-color-on-success-container: #002204;
+
   /* ---------- Shape (M3 Expressive corner scale) ---------- */
   --md-sys-shape-corner-none: 0;
   --md-sys-shape-corner-extra-small: 4px;
@@ -126,6 +132,10 @@
     --md-sys-color-inverse-surface: #f0dfd7;
     --md-sys-color-inverse-on-surface: #392e29;
     --md-sys-color-inverse-primary: #a04100;
+    --app-color-success: #96d68f;
+    --app-color-on-success: #00390a;
+    --app-color-success-container: #145219;
+    --app-color-on-success-container: #b1f2aa;
   }
 }
 
@@ -163,5 +173,9 @@
   --md-sys-color-inverse-surface: #f0dfd7;
   --md-sys-color-inverse-on-surface: #392e29;
   --md-sys-color-inverse-primary: #a04100;
+  --app-color-success: #96d68f;
+  --app-color-on-success: #00390a;
+  --app-color-success-container: #145219;
+  --app-color-on-success-container: #b1f2aa;
 }
 :root[data-theme="light"] { color-scheme: light; }

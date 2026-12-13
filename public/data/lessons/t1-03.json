@@ -1,0 +1,119 @@
+{
+  "id": "t1-03",
+  "number": "1.3",
+  "nl": "Maan – man",
+  "en": "Long and short vowels",
+  "goals": [
+    "Hear the difference between long and short vowels",
+    "Know the spelling: aa, ee, oo, uu are long — a, e, o, u, i are short",
+    "Say the sounds yourself"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Lange en korte klanken",
+      "en": "Long and short sounds",
+      "paragraphs": [
+        "Dutch has long and short vowels. The difference changes the meaning: maan (moon) is not man (man)!",
+        "Spelling rule for now: a double letter is long (aa, ee, oo, uu). A single letter before a consonant is short (a, e, o, u, i)."
+      ],
+      "table": [
+        ["Klank · Sound", "Woord · Word", "Sounds a bit like …"],
+        ["/aa/ — lang", "maan", "'a' in 'father', but longer"],
+        ["/a/ — kort", "man", "short and dark, like 'a' in 'father' cut short"],
+        ["/ee/ — lang", "been", "'ay' in 'day', without sliding to 'ee'"],
+        ["/e/ — kort", "pen", "'e' in 'bed'"],
+        ["/oo/ — lang", "boom", "'o' in 'go', without sliding to 'oo'"],
+        ["/o/ — kort", "sok", "'o' in British 'hot'"],
+        ["/uu/ — lang", "muur", "no English sound: say 'ee' and round your lips"],
+        ["/u/ — kort", "bus", "'u' in 'hurt', but short"],
+        ["/i/ — kort", "ik", "'i' in 'bit'"]
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words — long (lang) and short (kort)",
+      "items": [
+        { "nl": "de maan", "en": "the moon", "say": "duh MAAHN", "note": "long /aa/" },
+        { "nl": "de man", "en": "the man", "say": "duh MAHN", "note": "short /a/" },
+        { "nl": "het been", "en": "the leg", "say": "ut BAYN", "note": "long /ee/" },
+        { "nl": "de pen", "en": "the pen", "say": "duh PEN", "note": "short /e/" },
+        { "nl": "de boom", "en": "the tree", "say": "duh BOHM", "note": "long /oo/" },
+        { "nl": "de sok", "en": "the sock", "say": "duh SOK", "note": "short /o/" },
+        { "nl": "de muur", "en": "the wall", "say": "duh MEWR", "note": "long /uu/" },
+        { "nl": "de bus", "en": "the bus", "say": "duh BUHS", "note": "short /u/" },
+        { "nl": "ik", "en": "I", "say": "IK", "note": "short /i/" }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je? /aa/ of /a/",
+      "en": "What do you hear? Long or short a",
+      "instruction": "Listen and choose the word you hear.",
+      "items": [
+        { "audio": "man", "options": ["maan", "man"], "a": 1 },
+        { "audio": "zaak", "options": ["zaak", "zak"], "a": 0 },
+        { "audio": "bal", "options": ["baal", "bal"], "a": 1 },
+        { "audio": "kaas", "options": ["kaas", "kas"], "a": 0 },
+        { "audio": "ram", "options": ["raam", "ram"], "a": 1 },
+        { "audio": "laat", "options": ["laat", "lat"], "a": 0 }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je? /ee/ of /e/",
+      "en": "What do you hear? Long or short e",
+      "items": [
+        { "audio": "ben", "options": ["been", "ben"], "a": 1 },
+        { "audio": "peen", "options": ["peen", "pen"], "a": 0 },
+        { "audio": "leg", "options": ["leeg", "leg"], "a": 1 },
+        { "audio": "heet", "options": ["heet", "het"], "a": 0 },
+        { "audio": "mes", "options": ["mees", "mes"], "a": 1 },
+        { "audio": "beek", "options": ["beek", "bek"], "a": 0 }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je? /oo/ of /o/",
+      "en": "What do you hear? Long or short o",
+      "items": [
+        { "audio": "boom", "options": ["boom", "bom"], "a": 0 },
+        { "audio": "rok", "options": ["rook", "rok"], "a": 1 },
+        { "audio": "pot", "options": ["poot", "pot"], "a": 1 },
+        { "audio": "zoon", "options": ["zoon", "zon"], "a": 0 },
+        { "audio": "kop", "options": ["koop", "kop"], "a": 1 },
+        { "audio": "groot", "options": ["groot", "grot"], "a": 0 }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je? /uu/ of /u/",
+      "en": "What do you hear? Long uu or short u",
+      "items": [
+        { "audio": "uur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
+        { "audio": "zus", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 },
+        { "audio": "zuur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
+        { "audio": "dun", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 },
+        { "audio": "duur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
+        { "audio": "bus", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        { "nl": "maak" }, { "nl": "map" }, { "nl": "pan" }, { "nl": "staan" },
+        { "nl": "geen" }, { "nl": "pet" }, { "nl": "reep" }, { "nl": "dek" },
+        { "nl": "rook" }, { "nl": "zon" }, { "nl": "grot" }, { "nl": "poot" },
+        { "nl": "muur" }, { "nl": "buur" }, { "nl": "dun" }, { "nl": "zus" }
+      ]
+    }
+  ]
+}
