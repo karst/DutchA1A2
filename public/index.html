@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leer Nederlands · Dutch A1–A2 for English speakers</title>
+  <meta name="description" content="Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons. No account, nothing saved.">
+  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a120e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <script src="/assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Top app bar ===== -->
+  <header class="top-app-bar" id="topbar">
+    <a class="brand" href="/" aria-label="Leer Nederlands — home">
+      <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><path data-shape="cookie9"/></svg>
+      <span class="brand__text">Leer <span>NL</span></span>
+    </a>
+    <div class="top-app-bar__spacer"></div>
+    <nav class="top-nav" aria-label="Sections">
+      <a class="btn btn--text btn--sm state-layer" href="#try">Probeer</a>
+      <a class="btn btn--text btn--sm state-layer" href="#levels">Niveaus</a>
+      <a class="btn btn--text btn--sm state-layer" href="#how">Hoe werkt het?</a>
+    </nav>
+    <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
+      <svg class="icon icon--dark" aria-hidden="true"><use href="/assets/icons/icons.svg#dark_mode"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="chip label-large">
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#school"/></svg>
+            A1 · A2 — for English speakers
+          </span>
+          <h1 class="display-large hero__title">Leer <span class="accent">Nederlands.</span></h1>
+          <p class="body-large hero__lead">
+            Learn the Dutch basics step by step. Every word comes with a recording you can listen to,
+            repeat out loud and practise — made by an English speaker, so the sounds are easy to copy.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--filled btn--lg state-layer" href="#levels">
+              Begin met A1
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg>
+            </a>
+            <a class="btn btn--tonal btn--lg state-layer" href="#how">How it works</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Say hello in Dutch">
+          <div class="shape shape--a spin-rev" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg></div>
+          <div class="shape shape--b spin-slow" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg></div>
+          <div class="shape shape--c" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="flower"/></svg></div>
+          <div class="shape shape--main" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><path id="hero-shape" data-shape="cookie9"/></svg>
+          </div>
+          <div class="hero-art__content">
+            <p class="hero-art__word" lang="nl">Hallo!</p>
+            <p class="hero-art__gloss">Hello!</p>
+            <button class="icon-btn icon-btn--filled icon-btn--xl audio-btn state-layer" type="button"
+                    data-audio="/audio/landing/hallo.mp3" data-morph="#hero-shape" aria-label="Listen: Hallo">
+              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
+              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+            </button>
+          </div>
+          <span class="hero-art__word-a label-large" lang="nl" aria-hidden="true">hoi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Try it ===== -->
+    <section id="try">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label-large eyebrow">Probeer het · Try it</p>
+          <h2 class="headline-large">Your first three words</h2>
+          <p class="body-large en">Tap the speaker, listen, then say it out loud. That's the whole method.</p>
+        </div>
+        <div class="word-grid">
+          <article class="card card--interactive word-card reveal">
+            <div>
+              <p class="nl" lang="nl">Hallo</p>
+              <p class="en">Hello</p>
+            </div>
+            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
+                    data-audio="/audio/landing/hallo.mp3" aria-label="Listen: Hallo">
+              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
+              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+            </button>
+            <p class="word-card__say">Say: <b>HAH-loh</b></p>
+          </article>
+          <article class="card card--interactive word-card reveal">
+            <div>
+              <p class="nl" lang="nl">Dank je wel</p>
+              <p class="en">Thank you</p>
+            </div>
+            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
+                    data-audio="/audio/landing/dank-je-wel.mp3" aria-label="Listen: Dank je wel">
+              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
+              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+            </button>
+            <p class="word-card__say">Say: <b>DAHNK yuh vel</b></p>
+          </article>
+          <article class="card card--interactive word-card reveal">
+            <div>
+              <p class="nl" lang="nl">Tot ziens</p>
+              <p class="en">Goodbye</p>
+            </div>
+            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
+                    data-audio="/audio/landing/tot-ziens.mp3" aria-label="Listen: Tot ziens">
+              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
+              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+            </button>
+            <p class="word-card__say">Say: <b>tot ZEENS</b></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Levels ===== -->
+    <section id="levels">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label-large eyebrow">Kies je niveau · Choose your level</p>
+          <h2 class="headline-large">Two levels, one path</h2>
+          <p class="body-large en">Start at A1 if you're new to Dutch. A2 builds on it once the basics feel easy.</p>
+        </div>
+        <div class="level-grid">
+          <article class="card card--interactive level-card level-card--a1 reveal">
+            <div class="level-badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><path data-shape="cookie9"/></svg>
+              <span class="level-badge__text">A1</span>
+            </div>
+            <h3 class="headline-medium"><span class="nl" lang="nl">Beginner</span> <span class="en title-medium">· Starter</span></h3>
+            <ul class="body-large">
+              <li>Greet people and introduce yourself</li>
+              <li>Numbers, days and telling the time</li>
+              <li>Shopping, food and asking for things</li>
+              <li>Simple present-tense sentences</li>
+            </ul>
+            <div class="level-card__foot">
+              <span class="status label-large">
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#lock"/></svg>
+                Lessen komen binnenkort · Lessons coming soon
+              </span>
+            </div>
+          </article>
+          <article class="card card--interactive level-card level-card--a2 reveal">
+            <div class="level-badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg>
+              <span class="level-badge__text">A2</span>
+            </div>
+            <h3 class="headline-medium"><span class="nl" lang="nl">Basis</span> <span class="en title-medium">· Elementary</span></h3>
+            <ul class="body-large">
+              <li>Everyday situations: work, home, health</li>
+              <li>Making appointments and plans</li>
+              <li>Talking about the past</li>
+              <li>Short conversations and messages</li>
+            </ul>
+            <div class="level-card__foot">
+              <span class="status label-large">
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#lock"/></svg>
+                Lessen komen binnenkort · Lessons coming soon
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label-large eyebrow">Hoe werkt het? · How does it work?</p>
+          <h2 class="headline-large">Listen. Repeat. Practise.</h2>
+        </div>
+        <ol class="steps" role="list">
+          <li class="card step reveal">
+            <div class="step__icon" aria-hidden="true">
+              <svg class="shape-svg" viewBox="0 0 100 100"><path data-shape="cookie9"/></svg>
+              <svg class="icon"><use href="/assets/icons/icons.svg#hearing"/></svg>
+            </div>
+            <h3 class="step__title"><span class="nl" lang="nl">Luister</span><span class="en title-medium">Listen</span></h3>
+            <p class="body-medium">Hear every word and sentence, recorded with a clear English-speaker accent so you know exactly which sounds to make.</p>
+          </li>
+          <li class="card step reveal">
+            <div class="step__icon" aria-hidden="true">
+              <svg class="shape-svg" viewBox="0 0 100 100"><path data-shape="clover4"/></svg>
+              <svg class="icon"><use href="/assets/icons/icons.svg#record_voice_over"/></svg>
+            </div>
+            <h3 class="step__title"><span class="nl" lang="nl">Herhaal</span><span class="en title-medium">Repeat</span></h3>
+            <p class="body-medium">Say it out loud. Simple phonetic hints help you with the tricky Dutch sounds like <i lang="nl">g</i>, <i lang="nl">ui</i> and <i lang="nl">ij</i>.</p>
+          </li>
+          <li class="card step reveal">
+            <div class="step__icon" aria-hidden="true">
+              <svg class="shape-svg" viewBox="0 0 100 100"><path data-shape="flower"/></svg>
+              <svg class="icon"><use href="/assets/icons/icons.svg#quiz"/></svg>
+            </div>
+            <h3 class="step__title"><span class="nl" lang="nl">Oefen</span><span class="en title-medium">Practise</span></h3>
+            <p class="body-medium">Short exercises at the end of each lesson check what stuck — no scores kept, just try again whenever you like.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Promise ===== -->
+    <section class="promise-section">
+      <div class="container">
+        <div class="promise reveal">
+          <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#no_accounts"/></svg>
+          <div>
+            <h2 class="headline-small"><span lang="nl">Geen account. Niets opgeslagen.</span></h2>
+            <p class="body-large en">No account, no tracking, nothing saved. Open the page and start learning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p class="body-medium">
+        Lesson content follows the A1–A2 learning path of
+        <i>TaalCompleet A1 — Nederlands voor anderstaligen</i> and
+        <a href="https://nt2taalmenu.nl/" rel="noopener">nt2taalmenu.nl</a>.
+        Audio recorded for this site.
+      </p>
+      <p class="body-medium">
+        Fonts: Roboto Flex (OFL) · Icons: Material Symbols (Apache 2.0)
+      </p>
+    </div>
+  </footer>
+
+  <div class="snackbar body-medium" id="snackbar" role="status" aria-live="polite"></div>
+</body>
+</html>

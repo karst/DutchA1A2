@@ -1,0 +1,11 @@
+# Local development: builds from source and live-mounts ./public,
+# so edits to HTML/CSS/JS/PHP/audio show up on refresh without rebuilding.
+#   docker compose -f compose.dev.yml up --build
+services:
+  dutch-dev:
+    build: .
+    container_name: dutch-a1a2-dev
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/var/www/html

@@ -1,0 +1,14 @@
+.git
+.github
+.gitignore
+.gitattributes
+.dockerignore
+*.md
+!public/**/*.md
+compose*.yml
+docker-compose*.yml
+audio-src/
+.vscode
+.idea
+Thumbs.db
+.DS_Store

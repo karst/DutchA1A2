@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+
+# Binary assets
+*.mp3   binary
+*.m4a   binary
+*.ogg   binary
+*.wav   binary
+*.woff2 binary
+*.png   binary
+*.jpg   binary
+*.webp  binary

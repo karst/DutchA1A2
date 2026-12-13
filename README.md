@@ -1,2 +1,121 @@
-# DutchA1A2
-A webapp in the Material Expressive 3.0 design language that helps with learning Dutch basics for people that already know English.
+# DutchA1A2 — Leer Nederlands
+
+A webapp in the **Material 3 Expressive** design language that helps people who already know English learn the Dutch basics (CEFR **A1–A2**).
+
+- Listen → repeat → practise, with self-recorded audio (Dutch spoken with an English accent, so the sounds are easy to copy)
+- No log-in, no tracking, nothing saved
+- PHP + HTML + CSS + JS, no build step, no external CDNs (fonts and icons are bundled)
+- Content follows *TaalCompleet A1 — Nederlands voor anderstaligen* and [nt2taalmenu.nl](https://nt2taalmenu.nl/)
+
+---
+
+## Run it on your server (Docker Compose)
+
+Every push to `main` builds a new image and publishes it to GitHub Container Registry as
+`ghcr.io/<your-github-username>/dutcha1a2:latest` (amd64 + arm64).
+
+1. Create a folder on your server and add this as `docker-compose.yml`
+   (replace `<your-github-username>` — **lowercase**):
+
+   ```yaml
+   services:
+     dutch:
+       image: ghcr.io/<your-github-username>/dutcha1a2:latest
+       container_name: dutch-a1a2
+       restart: unless-stopped
+       ports:
+         - "8080:80"          # open http://<server-ip>:8080
+       environment:
+         - TZ=Europe/Amsterdam
+   ```
+
+2. Start it:
+
+   ```bash
+   docker compose up -d
+   ```
+
+3. **Update** to the latest version at any time:
+
+   ```bash
+   docker compose up -d --pull always
+   ```
+
+   Optionally clean up old images afterwards: `docker image prune -f`.
+
+The same file is in the repo as [`docker-compose.example.yml`](docker-compose.example.yml).
+
+### Pinning a version
+
+Tag a release (`git tag v1.0.0 && git push --tags`) and the image also gets `:1.0.0`, `:1.0` and `:1`.
+Use e.g. `image: ghcr.io/<your-github-username>/dutcha1a2:1` to only follow v1.x.
+
+### Health check
+
+The container reports healthy via `GET /healthz.php` → `ok`. Check with `docker ps`.
+
+---
+
+## First-time GitHub setup
+
+1. Push this repo to GitHub (e.g. `github.com/<you>/DutchA1A2`).
+2. The workflow in `.github/workflows/docker-publish.yml` runs automatically — check the **Actions** tab.
+3. New GHCR packages are **private** by default. Either:
+   - make it public: GitHub → your profile → **Packages** → `dutcha1a2` → **Package settings** → *Change visibility* → Public, **or**
+   - keep it private and log in once on the server:
+     `echo <PAT with read:packages> | docker login ghcr.io -u <your-github-username> --password-stdin`
+
+No secrets need to be configured; the workflow uses the built-in `GITHUB_TOKEN`.
+
+---
+
+## Local development
+
+```bash
+docker compose -f compose.dev.yml up --build
+```
+
+Open <http://localhost:8080>. `./public` is mounted into the container, so edits to HTML/CSS/JS/PHP/audio show up on refresh.
+
+---
+
+## Project structure
+
+```
+.
+├── .github/workflows/docker-publish.yml  # build + push image to ghcr.io
+├── docker/
+│   ├── apache.conf                       # headers, caching, MIME types, CSP
+│   └── php.ini                           # production PHP overrides
+├── public/                               # web root (/var/www/html)
+│   ├── index.html                        # landing page
+│   ├── healthz.php                       # health endpoint
+│   ├── assets/
+│   │   ├── css/tokens.css                # M3 Expressive tokens (color, shape, motion, type)
+│   │   ├── css/app.css                   # components + layout
+│   │   ├── js/app.js                     # shapes/morphing, audio, theme toggle
+│   │   ├── fonts/                        # Roboto Flex (variable)
+│   │   └── icons/                        # Material Symbols Rounded sprite + favicon
+│   └── audio/                            # self-recorded MP3s (see public/audio/README.md)
+├── Dockerfile
+├── compose.dev.yml
+└── docker-compose.example.yml
+```
+
+## Design
+
+Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*`):
+
+- **Colour:** Dutch-orange primary with a Delft-blue tertiary; light & dark schemes follow the OS (the toggle in the top bar only lasts for the current visit).
+- **Shape:** the expressive corner scale (up to 48 px) plus generated shapes (cookie, clover, sunny, flower) that morph on interaction.
+- **Motion:** spring-style easing; buttons morph from round to squarer when pressed. Respects `prefers-reduced-motion`.
+- **Type:** Roboto Flex with emphasised weights/widths for headlines.
+
+## Audio
+
+See [`public/audio/README.md`](public/audio/README.md) for format, naming and the list of recordings currently needed.
+
+## Credits
+
+- Fonts: [Roboto Flex](https://github.com/googlefonts/roboto-flex) — SIL Open Font License
+- Icons: [Material Symbols](https://github.com/google/material-design-icons) — Apache 2.0

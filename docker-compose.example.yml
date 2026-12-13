@@ -1,0 +1,13 @@
+# Example docker-compose.yml for your home server.
+# Copy this file to an empty folder as docker-compose.yml, replace
+# <your-github-username> (lowercase!), then run:
+#   docker compose up -d --pull always
+services:
+  dutch:
+    image: ghcr.io/<your-github-username>/dutcha1a2:latest
+    container_name: dutch-a1a2
+    restart: unless-stopped
+    ports:
+      - "8080:80"          # open http://<server-ip>:8080
+    environment:
+      - TZ=Europe/Amsterdam

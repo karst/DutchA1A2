@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Raw, unedited recordings (keep only the exported .mp3 files in public/audio)
+audio-src/
+
+# Local overrides
+docker-compose.yml
+docker-compose.override.yml
+.env
