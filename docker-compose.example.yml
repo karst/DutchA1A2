@@ -1,10 +1,10 @@
 # Example docker-compose.yml for your home server.
-# Copy this file to an empty folder as docker-compose.yml, replace
-# <your-github-username> (lowercase!), then run:
+# Copy this file to an empty folder as docker-compose.yml, then run:
 #   docker compose up -d --pull always
+# Run the same command again after every push to main to update.
 services:
   dutch:
-    image: ghcr.io/<your-github-username>/dutcha1a2:latest
+    image: ghcr.io/karst/dutcha1a2:latest
     container_name: dutch-a1a2
     restart: unless-stopped
     ports:

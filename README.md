@@ -11,16 +11,16 @@ A webapp in the **Material 3 Expressive** design language that helps people who 
 
 ## Run it on your server (Docker Compose)
 
-Every push to `main` builds a new image and publishes it to GitHub Container Registry as
-`ghcr.io/<your-github-username>/dutcha1a2:latest` (amd64 + arm64).
+Every push to `main` automatically builds a new image and publishes it to GitHub Container Registry as
+`ghcr.io/karst/dutcha1a2:latest` (amd64 + arm64). **No releases or tags needed** — push, wait for the
+build to finish (~2–3 min, see the **Actions** tab), then pull on the server.
 
-1. Create a folder on your server and add this as `docker-compose.yml`
-   (replace `<your-github-username>` — **lowercase**):
+1. Create a folder on your server and add this as `docker-compose.yml`:
 
    ```yaml
    services:
      dutch:
-       image: ghcr.io/<your-github-username>/dutcha1a2:latest
+       image: ghcr.io/karst/dutcha1a2:latest
        container_name: dutch-a1a2
        restart: unless-stopped
        ports:
@@ -35,7 +35,7 @@ Every push to `main` builds a new image and publishes it to GitHub Container Reg
    docker compose up -d
    ```
 
-3. **Update** to the latest version at any time:
+3. **Update** after every push to `main`:
 
    ```bash
    docker compose up -d --pull always
@@ -45,10 +45,11 @@ Every push to `main` builds a new image and publishes it to GitHub Container Reg
 
 The same file is in the repo as [`docker-compose.example.yml`](docker-compose.example.yml).
 
-### Pinning a version
+### Optional: rolling back
 
-Tag a release (`git tag v1.0.0 && git push --tags`) and the image also gets `:1.0.0`, `:1.0` and `:1`.
-Use e.g. `image: ghcr.io/<your-github-username>/dutcha1a2:1` to only follow v1.x.
+Each push also gets its own tag, `:sha-<short commit hash>` (visible under **Packages** on GitHub).
+To go back to an earlier build, temporarily set `image: ghcr.io/karst/dutcha1a2:sha-abc1234`.
+Tagging a release (`git tag v1.0.0 && git push --tags`) is possible too, but never required.
 
 ### Health check
 
@@ -58,12 +59,12 @@ The container reports healthy via `GET /healthz.php` → `ok`. Check with `docke
 
 ## First-time GitHub setup
 
-1. Push this repo to GitHub (e.g. `github.com/<you>/DutchA1A2`).
+1. Push this repo to <https://github.com/karst/DutchA1A2>.
 2. The workflow in `.github/workflows/docker-publish.yml` runs automatically — check the **Actions** tab.
 3. New GHCR packages are **private** by default. Either:
    - make it public: GitHub → your profile → **Packages** → `dutcha1a2` → **Package settings** → *Change visibility* → Public, **or**
    - keep it private and log in once on the server:
-     `echo <PAT with read:packages> | docker login ghcr.io -u <your-github-username> --password-stdin`
+     `echo <PAT with read:packages> | docker login ghcr.io -u karst --password-stdin`
 
 No secrets need to be configured; the workflow uses the built-in `GITHUB_TOKEN`.
 
