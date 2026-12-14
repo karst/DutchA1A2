@@ -5,7 +5,7 @@ A webapp in the **Material 3 Expressive** design language that helps people who 
 - Listen → repeat → practise, with self-recorded audio (Dutch spoken with an English accent, so the sounds are easy to copy)
 - No log-in, no tracking, nothing saved
 - PHP + HTML + CSS + JS, no build step, no external CDNs (fonts and icons are bundled)
-- Content follows *TaalCompleet A1 — Nederlands voor anderstaligen* and [nt2taalmenu.nl](https://nt2taalmenu.nl/)
+- The order of topics is inspired by the approach of *TaalCompleet A1*, nt2taalmenu.nl and the Can't Dutch This A1 course — all texts, exercises and audio are our own (see [Credits](#credits))
 
 ---
 
@@ -96,7 +96,13 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── apache.conf                       # headers, caching, MIME types, CSP
 │   └── php.ini                           # production PHP overrides
 ├── public/                               # web root (/var/www/html)
-│   ├── index.html                        # landing page
+│   ├── index.php / index.html            # landing page
+│   ├── thema.php, les.php                # theme overview + lessons (data/lessons/*.json)
+│   ├── uitspraak.php, spel.php           # pronunciation, Zinnenmixer game
+│   ├── station.php                       # "Op tijd!" station game
+│   ├── theorie.php                       # car theory exam practice (concept)
+│   ├── bronnen.php                       # sources / credits page
+│   ├── opnames.php                       # recording checklist + scripts
 │   ├── healthz.php                       # health endpoint
 │   ├── assets/
 │   │   ├── css/tokens.css                # M3 Expressive tokens (color, shape, motion, type)
@@ -125,5 +131,29 @@ See [`public/audio/README.md`](public/audio/README.md) for format, naming and th
 
 ## Credits
 
-- Fonts: [Roboto Flex](https://github.com/googlefonts/roboto-flex) — SIL Open Font License
+All texts, exercises, drawings and recordings in this project are made for it. From the teaching methods
+below we follow the approach (order of topics, way of practising) — not their texts or images. This project
+is not affiliated with or endorsed by any of them. The same list is on the site at `/bronnen.php`.
+
+**Rule for contributors:** whenever a new source is used (for content, rules, design or code), add it here
+*and* to `public/bronnen.php` in the same commit.
+
+### Learning Dutch
+- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1 and the general approach (level 0 → A1).
+- [nt2taalmenu.nl](https://nt2taalmenu.nl/) — Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2).
+- Can't Dutch This — in-person A1 course (2025). The review track *Herhaling* (H1–H5) covers the same grammar topics as classes 1–5, with our own sentences and exercises. Course material is not published here.
+
+### Car theory exam (`theorie.php`, concept)
+- Reglement verkeersregels en verkeerstekens 1990 (RVV 1990) — [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0004825/)
+- CBR — exam format (50 questions, 30 minutes, 44 to pass) — [cbr.nl](https://www.cbr.nl/). No CBR questions or pictures are used.
+- Rijksoverheid / Openbaar Ministerie — alcohol limits and novice drivers.
+- Tennessee Code Annotated, title 55 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160; § 55-10-401) — [law.justia.com](https://law.justia.com/codes/tennessee/title-55/chapter-8/), [tn.gov](https://www.tn.gov/) — optional comparison.
+
+### Station game "Op tijd!"
+- Utrecht Centraal — the map is a simplified drawing inspired by the real platform layout. Announcements are our own recordings; the chime is an original synthesized sound. Not affiliated with NS or ProRail.
+
+### Design and code
+- [Material 3 Expressive](https://m3.material.io/) — design language, rebuilt in plain CSS
+- Fonts: [Roboto Flex](https://github.com/googlefonts/roboto-flex) — SIL Open Font License 1.1
 - Icons: [Material Symbols](https://github.com/google/material-design-icons) — Apache 2.0
+- Tools (not shipped): Pillow, fontTools, pyloudnorm, FFmpeg, Playwright

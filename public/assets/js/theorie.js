@@ -639,7 +639,9 @@
       box.append(d);
     });
     const src = make("p", "th-sources body-medium en");
-    src.textContent = (lang === "nl" ? "Bronnen: " : "Sources: ") + DATA.sources.join(" · ");
+    src.textContent = (lang === "nl" ? "Bronnen: " : "Sources: ") + DATA.sources.join(" · ") + " — ";
+    const more = make("a", null, lang === "nl" ? "alle bronnen" : "all sources"); more.href = "/bronnen.php";
+    src.append(more);
     box.append(src);
   }
 

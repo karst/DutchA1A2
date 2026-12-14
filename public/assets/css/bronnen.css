@@ -1,0 +1,9 @@
+/* Bronnen · Sources */
+.bronnen { display: grid; gap: 28px; padding-top: 8px; padding-bottom: 32px; }
+.bronnen__intro { display: grid; gap: 8px; padding: clamp(16px, 3vw, 24px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.bronnen__intro p { margin: 0; }
+.bronnen__group { display: grid; gap: 12px; padding-block: 0; }
+.bronnen__group h2 { margin: 0; }
+.bronnen__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.bronnen__list li { display: grid; gap: 4px; padding: 14px 18px; border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container-low); }
+.bronnen__list .en { color: var(--md-sys-color-on-surface-variant); }

@@ -303,10 +303,10 @@ function page_end(): void
   <footer class="footer">
     <div class="container footer__grid">
       <p class="body-medium">
-        Lesson topics follow <i>TaalCompleet A1 — Nederlands voor anderstaligen</i> and
-        <a href="https://nt2taalmenu.nl/" rel="noopener">nt2taalmenu.nl</a>. Texts and audio made for this site.
+        The order of topics is inspired by the approach of <i>TaalCompleet A1</i>, nt2taalmenu.nl and the
+        Can't Dutch This A1 course. All texts, exercises and audio are made for this site.
       </p>
-      <p class="body-medium"><a href="/opnames.php">Opnames · Recordings</a></p>
+      <p class="body-medium footer__links"><a href="/bronnen.php">Bronnen · Sources</a> · <a href="/opnames.php">Opnames · Recordings</a></p>
     </div>
   </footer>
   <div class="snackbar body-medium" id="snackbar" role="status" aria-live="polite"></div>
