@@ -58,6 +58,9 @@
   --app-color-on-success: #ffffff;
   --app-color-success-container: #b1f2aa;
   --app-color-on-success-container: #002204;
+  /* App extension: typo (yellow) — accepted answer with a small spelling slip */
+  --app-color-typo-container: #ffe08a;
+  --app-color-on-typo-container: #3a2d00;
 
   /* ---------- Shape (M3 Expressive corner scale) ---------- */
   --md-sys-shape-corner-none: 0;
@@ -136,6 +139,8 @@
     --app-color-on-success: #00390a;
     --app-color-success-container: #145219;
     --app-color-on-success-container: #b1f2aa;
+    --app-color-typo-container: #574500;
+    --app-color-on-typo-container: #ffe08a;
   }
 }
 
@@ -177,5 +182,7 @@
   --app-color-on-success: #00390a;
   --app-color-success-container: #145219;
   --app-color-on-success-container: #b1f2aa;
+  --app-color-typo-container: #574500;
+  --app-color-on-typo-container: #ffe08a;
 }
 :root[data-theme="light"] { color-scheme: light; }

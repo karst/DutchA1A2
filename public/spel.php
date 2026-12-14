@@ -121,7 +121,8 @@ page_start('Zinnenmixer · Sentence mixer', [
         <header class="section-head lesson-section__head">
           <p class="label-large eyebrow">Stap 2 · Step 2</p>
           <h2 class="headline-medium" lang="nl">Wat zeg je?</h2>
-          <p class="body-large en">Listen to the sentence in your own voice, then build the English translation with word tiles — or type it.</p>
+          <p class="body-large en">Listen to the sentence in your own voice. Build the English translation with word tiles, type it in English —
+            or type what you hear in Dutch (dictee).</p>
         </header>
         <p class="spel-personal-hint body-medium" hidden></p>
         <div class="card spel-game">
@@ -137,15 +138,16 @@ page_start('Zinnenmixer · Sentence mixer', [
             </div>
             <p class="spel-nl headline-small" lang="nl" hidden></p>
             <div class="spel-mode" role="group" aria-label="Antwoorden met · Answer with">
-              <button type="button" class="spel-mode__btn state-layer" data-mode="tiles" aria-pressed="true"><?= icon('view_module') ?> Tegels · Tiles</button>
-              <button type="button" class="spel-mode__btn state-layer" data-mode="type" aria-pressed="false"><?= icon('keyboard') ?> Typen · Type</button>
+              <button type="button" class="spel-mode__btn state-layer" data-mode="tiles" aria-pressed="true"><?= icon('view_module') ?> <span class="spel-mode__txt"><span lang="nl">Tegels</span> <span class="spel-mode__en">Tiles</span></span></button>
+              <button type="button" class="spel-mode__btn state-layer" data-mode="type" aria-pressed="false"><?= icon('keyboard') ?> <span class="spel-mode__txt"><span lang="nl">Engels typen</span> <span class="spel-mode__en">Type English</span></span></button>
+              <button type="button" class="spel-mode__btn state-layer" data-mode="dictee" aria-pressed="false"><?= icon('hearing') ?> <span class="spel-mode__txt"><span lang="nl">Dictee</span> <span class="spel-mode__en">Type Dutch</span></span></button>
             </div>
             <div class="spel-tilebox">
               <div class="spel-answer" aria-label="Jouw vertaling · Your translation" aria-live="polite"></div>
               <div class="spel-tiles" role="group" aria-label="Woorden · Words"></div>
             </div>
             <label class="spel-typebox" hidden>
-              <span class="label-large">Typ de Engelse vertaling · Type the English translation <span class="body-medium en">(small typos are fine)</span></span>
+              <span class="label-large"><span class="spel-typebox__label">Typ de Engelse vertaling · Type the English translation </span><span class="body-medium en spel-typebox__small">(small typos are fine)</span></span>
               <input class="text-field spel-input" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done">
             </label>
             <div class="spel-feedback"></div>

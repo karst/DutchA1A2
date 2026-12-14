@@ -428,18 +428,33 @@
     return d[a.length][b.length];
   }
   const typoOk = (given, want) => lev(given, want) <= (want.length <= 3 ? 0 : want.length <= 6 ? 1 : 2);
-  // Word-level alignment: a word with a small typo counts as right; a missing/extra/wrong word doesn't.
-  function compare(givenText, wantText) {
-    const g = words_(givenText), w = words_(wantText);
+  // Dutch (dictation) is stricter: at most one letter off, short words (de/het/en …) must be exact;
+  // a missing accent (tweeentwintig) counts as a typo. Digits may be typed as numbers.
+  const stripAccents = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function wordsNl(text) {
+    return text.toLowerCase().replace(/[’‘`´]/g, "'").replace(/\d+/g, (d) => " " + dutchNumber(parseInt(d, 10)) + " ")
+      .replace(/[.,!?;:"“”()]+/g, " ").trim().split(/\s+/).filter(Boolean);
+  }
+  const typoOkNl = (g, w) => stripAccents(g) === stripAccents(w) || (w.length > 3 && lev(g, w) <= 1);
+  // Word-level alignment. Returns the cost (missing / extra / wrong words) and, per word, what happened:
+  // ok · typo (accepted, shown in yellow) · wrong · extra · missing.
+  function compare(givenText, wantText, lang = "en") {
+    const g = lang === "nl" ? wordsNl(givenText) : words_(givenText);
+    const w = lang === "nl" ? wordsNl(wantText) : words_(wantText);
+    const near = lang === "nl" ? typoOkNl : typoOk;
     const D = Array.from({ length: g.length + 1 }, (_, i) => Array.from({ length: w.length + 1 }, (_, j) => (i ? (j ? 0 : i) : j)));
     for (let i = 1; i <= g.length; i++) for (let j = 1; j <= w.length; j++)
-      D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (typoOk(g[i - 1], w[j - 1]) ? 0 : 1));
-    const typos = [];
-    for (let i = g.length, j = w.length; i > 0 && j > 0;) {
-      if (D[i][j] === D[i - 1][j - 1] + (typoOk(g[i - 1], w[j - 1]) ? 0 : 1)) { if (g[i - 1] !== w[j - 1] && typoOk(g[i - 1], w[j - 1])) typos.unshift([g[i - 1], w[j - 1]]); i--; j--; }
-      else if (D[i][j] === D[i - 1][j] + 1) i--; else j--;
+      D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (near(g[i - 1], w[j - 1]) ? 0 : 1));
+    const ops = [];
+    let i = g.length, j = w.length;
+    while (i > 0 || j > 0) {
+      if (i > 0 && j > 0 && D[i][j] === D[i - 1][j - 1] + (near(g[i - 1], w[j - 1]) ? 0 : 1)) {
+        const kind = g[i - 1] === w[j - 1] ? "ok" : near(g[i - 1], w[j - 1]) ? "typo" : "wrong";
+        ops.unshift({ kind, given: g[i - 1], want: w[j - 1] }); i--; j--;
+      } else if (i > 0 && (j === 0 || D[i][j] === D[i - 1][j] + 1)) { ops.unshift({ kind: "extra", given: g[i - 1] }); i--; }
+      else { ops.unshift({ kind: "missing", want: w[j - 1] }); j--; }
     }
-    return { cost: D[g.length][w.length], typos };
+    return { cost: D[g.length][w.length], typos: ops.filter((o) => o.kind === "typo"), ops, words: w.length };
   }
 
   /* ---------------- game ---------------- */
@@ -453,14 +468,28 @@
     next: game.querySelector(".spel-next"), badge: game.querySelector(".spel-personal"),
     tilebox: game.querySelector(".spel-tilebox"), typebox: game.querySelector(".spel-typebox"),
     input: game.querySelector(".spel-input"), hint: root.querySelector(".spel-personal-hint"),
+    typeLabel: game.querySelector(".spel-typebox__label"), typeSmall: game.querySelector(".spel-typebox__small"),
   };
   let mode = "tiles";
-  game.querySelectorAll(".spel-mode__btn").forEach((b) => b.addEventListener("click", () => {
-    mode = b.dataset.mode;
-    game.querySelectorAll(".spel-mode__btn").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    els.tilebox.hidden = mode !== "tiles"; els.typebox.hidden = mode !== "type";
-    if (mode === "type" && round && !round.done) els.input.focus();
-  }));
+  const typing = () => mode !== "tiles";
+  const LABELS = {
+    type: ["Typ de Engelse vertaling · Type the English translation", "(small typos are fine)", "en"],
+    dictee: ["Typ wat je hoort, in het Nederlands · Type what you hear, in Dutch", "(one or two small typos are fine)", "nl"],
+  };
+  function setMode(m) {
+    mode = m;
+    game.querySelectorAll(".spel-mode__btn").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.mode === m)));
+    els.tilebox.hidden = m !== "tiles"; els.typebox.hidden = !typing();
+    if (typing()) {
+      const [label, small, lang] = LABELS[m];
+      els.typeLabel.textContent = label + " "; els.typeSmall.textContent = small; els.input.lang = lang;
+    }
+    // dictation: don't show the Dutch before you've answered
+    els.showNl.hidden = m === "dictee";
+    if (m === "dictee" && round && !round.done) els.nl.hidden = true;
+    if (typing() && round && !round.done) els.input.focus();
+  }
+  game.querySelectorAll(".spel-mode__btn").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
   let round = null, right = 0, total = 0, lastNl = "";
   const templates = () => [...BASE_TEMPLATES, ...PROFILE_TEMPLATES.map((t) => ({ ...t, personal: true }))];
 
@@ -509,7 +538,7 @@
     els.feedback.replaceChildren(); els.answer.replaceChildren();
     els.check.hidden = false;
     els.input.value = ""; els.input.disabled = false;
-    if (mode === "type" && autoplay) els.input.focus();
+    if (typing() && autoplay) els.input.focus();
     const lower = new Set(r.answer.map((w) => w.toLowerCase()));
     const pool = [...new Set(BASE_WORDS.flatMap((w) => w.en.split(/\s+/)).filter((w) => !lower.has(w.toLowerCase())))];
     const extra = shuffle(pool).slice(0, Math.min(3, Math.max(2, Math.round(r.answer.length / 2))));
@@ -534,12 +563,19 @@
   });
   els.check.addEventListener("click", () => {
     if (!round || round.done) return;
-    let ok, typos = [], typed = "";
-    if (mode === "type") {
+    let ok, typed = "", result = null, tooMany = false;
+    if (typing()) {
       typed = els.input.value.trim();
-      if (!typed) { api.toast("Typ eerst je vertaling · Type your translation first."); els.input.focus(); return; }
-      const best = [round.en, ...round.alts].map((a) => compare(typed, a)).sort((a, b) => a.cost - b.cost)[0];
-      ok = best.cost === 0; typos = best.typos;
+      if (!typed) { api.toast(mode === "dictee" ? "Typ eerst wat je hoort · Type what you hear first." : "Typ eerst je vertaling · Type your translation first."); els.input.focus(); return; }
+      if (mode === "dictee") {
+        result = compare(typed, round.nl, "nl");
+        const allowed = result.words >= 5 ? 2 : 1;
+        tooMany = result.cost === 0 && result.typos.length > allowed;
+        ok = result.cost === 0 && !tooMany;
+      } else {
+        result = [round.en, ...round.alts].map((a) => compare(typed, a)).sort((a, b) => a.cost - b.cost || a.typos.length - b.typos.length)[0];
+        ok = result.cost === 0;
+      }
       els.input.disabled = true;
     } else {
       const given = [...els.answer.children].map((b) => b.textContent.toLowerCase());
@@ -564,10 +600,33 @@
       p.append(Object.assign(document.createElement("b"), { textContent: label }), document.createTextNode(text));
       body.append(p);
     };
-    if (ok && typos.length) line("feedback__typo", "Kleine typfout · Small typo: ", typos.map(([g, w]) => `${g} → ${w}`).join(", "));
-    if (!ok && typed) line("feedback__typed", "Jij typte · You typed: ", typed);
+    if (result) body.append(yourAnswer(result, tooMany, ok));
     els.feedback.append(breakdown(round));
   });
+
+  // Your typed answer, word by word: typos in yellow with the right word, wrong/missing words marked.
+  function yourAnswer(res, tooMany, ok) {
+    const p = make("span", "feedback__typed body-medium");
+    p.append(make("b", "", "Jij typte · You typed: "));
+    res.ops.forEach((o) => {
+      if (o.kind === "ok") p.append(make("span", "ans ans--ok", o.given));
+      else if (o.kind === "typo") {
+        const m = make("mark", "ans ans--typo", o.given);
+        m.title = `typfout · typo → ${o.want}`;
+        p.append(m, make("span", "ans__fix", `→ ${o.want}`));
+      } else if (o.kind === "wrong") p.append(make("span", "ans ans--wrong", o.given), make("span", "ans__fix", `→ ${o.want}`));
+      else if (o.kind === "extra") p.append(make("s", "ans ans--extra", o.given));
+      else p.append(make("span", "ans ans--missing", o.want));
+      p.append(" ");
+    });
+    if (res.typos.length && (ok || tooMany)) {
+      const n = res.typos.length;
+      p.append(make("span", "feedback__typonote", tooMany
+        ? `Te veel typfouten (${n}) · Too many typos — check the yellow words.`
+        : n === 1 ? "Kleine typfout · Small typo — still right!" : `${n} kleine typfouten · ${n} small typos — still right!`));
+    }
+    return p;
+  }
 
   /* ---------------- zinsontleding: word for word ---------------- */
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
