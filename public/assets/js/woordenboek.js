@@ -27,9 +27,10 @@
   let dict = null, dictLoading = null;
   function loadDict() {
     if (dict || dictLoading) return dictLoading;
-    dictLoading = fetch("/data/freedict-nl-en.json").then((r) => r.json())
-      .then((d) => { dict = d.entries.map(([nl, en]) => entry(nl, en, { kind: "dict" })); })
-      .catch(() => { dict = []; });
+    // our own extra list (data/woorden-extra.json) first, then FreeDict; forms show their base: "wist (weten)"
+    const get = (u) => fetch(u).then((r) => r.json()).then((d) => d.entries).catch(() => []);
+    dictLoading = Promise.all([get("/data/woorden-extra.json"), get("/data/freedict-nl-en.json")])
+      .then(([x, f]) => { dict = [...x.map(([nl, en, base]) => entry(base ? `${nl} (${base})` : nl, en, { kind: "dict" })), ...f.map(([nl, en]) => entry(nl, en, { kind: "dict" }))]; });
     return dictLoading;
   }
 

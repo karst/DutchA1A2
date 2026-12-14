@@ -251,7 +251,9 @@
     addIdx(o.nl, e);
     o.nl.split(" · ").forEach((part) => { addIdx(part, e); addIdx(part.replace(/^(de|het)\s+/i, ""), e); addIdx(part.replace(PRON, ""), e); });
   });
-  let dict = null;
+  let dict = null, extra = null;
+  // our own extra word list (data/woorden-extra.json): words FreeDict lacks or guesses wrong; checked before FreeDict
+  const loadExtra = () => extra || (extra = fetch("/data/woorden-extra.json").then((r) => r.json()).then((d) => new Map(d.entries.map(([nl, en, base]) => [norm(nl), { nl, en, base }]))).catch(() => new Map()));
   const loadDict = () => dict || (dict = fetch("/data/freedict-nl-en.json").then((r) => r.json()).then((d) => new Map(d.entries.map(([nl, en]) => [norm(nl), en]))).catch(() => new Map()));
   function guesses(w) {
     const out = [w];
@@ -288,7 +290,8 @@
     return { list: out, notes };
   }
   async function lookup(raw) {
-    const w0 = norm(raw);
+    let w0 = norm(raw);
+    if (!CONTRACT[w0] && CONTRACT[w0.replace(/^'/, "")]) w0 = w0.replace(/^'/, "");   // 'ie → ie → hij
     if (CONTRACT[w0]) {                                    // 'k → ik, m'n → mijn …
       const full = CONTRACT[w0];
       const r = await lookup(full.split(" ")[0]);
@@ -296,11 +299,12 @@
     }
     const w = w0.replace(/^['’]+|['’]+$/g, "");
     const mine = W ? new Map(W.imported().map((x) => [norm(x.nl), x])) : new Map();
-    const d = await loadDict();
+    const [d, x] = await Promise.all([loadDict(), loadExtra()]);
     const { list, notes } = guesses(w);
     const how = (g) => (g === w ? "" : notes[g]);
     // our own lesson words first (most reliable), then the learner's words, then FreeDict
     for (const g of list) { const o = index.get(g); if (o) return { nl: o.nl, en: o.en, src: o.src, how: how(g) }; }
+    for (const g of list) { const e = x.get(g); if (e) return { nl: e.base || e.nl, en: e.en, src: "Woordenlijst · Word list", how: e.base ? (g === w ? "vorm van · form of" : notes[g]) : how(g) }; }
     for (const g of list) { const m = mine.get(g); if (m && m.en) return { nl: m.nl, en: W.cleanEn(m.en), src: "Jouw woorden · Your words", how: how(g) }; }
     for (const g of list) { const f = d.get(g); if (f) return { nl: g, en: f.split("; ").slice(0, 3).join("; "), src: "FreeDict", how: how(g) }; }
     return { nl: w, en: null };

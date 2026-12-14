@@ -148,6 +148,8 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
   as learned. Fallbacks: paste a word list, or pick a saved duome page. Words stay on the device (and in the
   `.leernl` file). If duome.eu changes its pages, fix `parseWords` in `woorden.js` (the test uses
   `tests/fixtures/duome-sample.html`).
+- **Extra words** — `public/data/woorden-extra.json` is our own short list (`[word, English, base form]`), checked before
+  FreeDict by the song word sheet and the Woordenboek: add words FreeDict lacks (leugenaar) or translates wrongly (hele ≠ hel).
 - **Dictionary data** — `public/data/freedict-nl-en.json` is built from FreeDict by
   `python3 tools/build_dictionary.py nld-eng.tei` (needs `pip install wordfreq`); our own words come from the
   lesson word lists at request time (`own_dictionary()` in `layout.php`).
