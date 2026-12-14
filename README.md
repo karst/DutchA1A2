@@ -107,6 +107,8 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── woordenboek.php                   # dictionary: lesson words, your words, FreeDict (data/freedict-nl-en.json)
 │   ├── kruiswoord.php                    # crossword from unlocked words (clues: data/kruiswoord.json)
 │   ├── duome.php                         # fetches a learner's public word list from duome.eu (nothing stored)
+│   ├── liedjes.php                       # songs: YouTube + lyrics from LRCLIB (data/liedjes.json = handpicked list)
+│   ├── yt.php                            # YouTube search for liedjes.php (needs YOUTUBE_API_KEY, optional)
 │   ├── debug/index.php                   # /debug (not linked): force points/milestones/lessons + recording checklist
 │   ├── opnames.php                       # old address → redirects to /debug
 │   ├── healthz.php                       # health endpoint
@@ -149,6 +151,24 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 - **Dictionary data** — `public/data/freedict-nl-en.json` is built from FreeDict by
   `python3 tools/build_dictionary.py nld-eng.tei` (needs `pip install wordfreq`); our own words come from the
   lesson word lists at request time (`own_dictionary()` in `layout.php`).
+
+## Songs (Liedjes)
+
+`/liedjes.php` plays a YouTube video with the lyrics running along. Lyrics come live from LRCLIB in the
+browser — the site stores none. `public/data/liedjes.json` is the handpicked list: per song the LRCLIB id,
+the YouTube id (`youtubeAlt` is tried when the first can't be embedded), an `offset` in seconds and
+optional `lines` (own start times per lyric line). The sync tool on the page ("Synchroniseren") produces a
+small code like `{"song":"zachtjes-zingen","lrclib":3600522,"lines":[12.3,15.8,…]}` — paste its `offset`/`lines`
+into the song's entry. Any other song: search LRCLIB on the page and pick a video; the URL
+(`?lrc=<id>&v=<youtube id>`) can be shared. Only this page may load YouTube/LRCLIB (own CSP in `docker/apache.conf`).
+
+**YouTube search (optional).** Without a key, the learner pastes a YouTube link. With a key the page searches
+YouTube itself (each search uses 100 of the free 10,000 daily units):
+1. Go to [console.cloud.google.com](https://console.cloud.google.com/) → create a project.
+2. *APIs & Services → Library* → **YouTube Data API v3** → *Enable*.
+3. *APIs & Services → Credentials → Create credentials → API key*. Edit the key: under *API restrictions*
+   pick *Restrict key* → YouTube Data API v3.
+4. Add it to `docker-compose.yml` under `environment:` as `- YOUTUBE_API_KEY=…` and run `docker compose up -d`.
 
 ## Points and milestones
 
@@ -220,6 +240,11 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 - [FreeDict](https://freedict.org/) Dutch–English dictionary (nld-eng 0.2, from [github.com/freedict/fd-dictionaries](https://github.com/freedict/fd-dictionaries)) — GNU General Public License 2.0 or later. Converted to `public/data/freedict-nl-en.json` by `tools/build_dictionary.py`; that file stays under the GPL. Used as the fallback part of the dictionary after our own lesson words.
 - [duome.eu](https://duome.eu/) — unofficial Duolingo statistics site. The progress page asks it for a learner's own public word list (`public/duome.php`); only words marked as learned are kept, on the device. Not affiliated with duome.eu or Duolingo. Duolingo's audio is never used.
 - Crossword clues (`data/kruiswoord.json`) are written for this site.
+
+### Songs (`liedjes.php`)
+- [LRCLIB](https://lrclib.net/) — free, open lyrics library (synced + plain). Lyrics are loaded live in the visitor's browser and never stored on this site; LRCLIB's lyrics are crowd-sourced. Not affiliated.
+- YouTube — videos play in YouTube's own privacy-enhanced player (youtube-nocookie.com); optional search through the YouTube Data API v3. Not affiliated with YouTube or the artists/labels.
+- Song background notes and language tips (`data/liedjes.json`) are written for this site; no lyrics are stored there.
 
 ### Station game "Op tijd!"
 - Utrecht Centraal — the map is a simplified drawing inspired by the real platform layout. Announcements are our own recordings; the chime is an original synthesized sound. Not affiliated with NS or ProRail.

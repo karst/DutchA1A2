@@ -324,7 +324,7 @@ function nav_current(): string
     $page = basename($script, '.php');
     return match ($page) {
         'thema', 'les' => 'lessen',
-        'spellen', 'spel', 'station', 'kruiswoord' => 'spel',
+        'spellen', 'spel', 'station', 'kruiswoord', 'liedjes' => 'spel',
         'uitspraak' => 'uitspraak',
         'woordenboek' => 'woorden',
         'voortgang' => 'voortgang',

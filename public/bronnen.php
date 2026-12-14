@@ -95,6 +95,21 @@ page_start('Bronnen · Sources', [
       </section>
 
       <section class="bronnen__group">
+        <h2 class="headline-small"><span lang="nl">Liedjes</span> <span class="en title-medium">· Songs</span></h2>
+        <ul class="bronnen__list">
+          <li class="card">
+            <b class="title-medium">LRCLIB</b>
+            <span class="body-medium"><a href="https://lrclib.net/" rel="noopener">lrclib.net</a> · free, open lyrics library</span>
+            <span class="body-medium en">The <a href="/liedjes.php">song lyrics</a> load live from LRCLIB in your browser; this site doesn't store them. LRCLIB's lyrics are added by its users. Not affiliated.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">YouTube</b>
+            <span class="body-medium en">The videos play in YouTube's own privacy-enhanced player, so plays count for the artists. The song notes and language tips are written for this site. Not affiliated with YouTube or the artists and labels.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="bronnen__group">
         <h2 class="headline-small"><span lang="nl">Spel "Op tijd!"</span> <span class="en title-medium">· Station game</span></h2>
         <ul class="bronnen__list">
           <li class="card">

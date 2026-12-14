@@ -52,6 +52,15 @@ page_start('Spellen · Games', [
           <p class="body-large">A new crossword every time, made from the words you know: read the English clue, type the Dutch word.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Puzzelen · Solve <?= icon('arrow_forward') ?></span>
         </a>
+        <a class="card card--interactive level-card practice-card practice-card--songs" href="/liedjes.php">
+          <div class="level-badge" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg>
+            <?= icon('volume_up', 'icon icon--xl practice-card__icon') ?>
+          </div>
+          <h2 class="headline-medium"><span class="nl" lang="nl">Liedjes</span> <span class="en title-medium">· Songs</span></h2>
+          <p class="body-large">Dutch songs with the words running along with the video. Tap any word to see what it means.</p>
+          <span class="btn btn--filled state-layer practice-card__cta">Luisteren · Listen <?= icon('arrow_forward') ?></span>
+        </a>
         <a class="card card--interactive level-card practice-card practice-card--dict" href="/woordenboek.php">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="flower"/></svg>

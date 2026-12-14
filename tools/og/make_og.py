@@ -106,6 +106,8 @@ def main():
          "Practise the Dutch car theory exam: random priority junctions, rules and a mock exam.", "B", "clover4", ("tc", "ontc"))
     card("spellen", "Spel · Game · Spelling", "Spellen",
          "Play with the Dutch you know: a sentence mixer, a station game and a crossword.", "spel", "softBurst", ("tc", "ontc"))
+    card("liedjes", "Spel · Luisteren · Listening", "Liedjes",
+         "Dutch songs with the words running along with the video. Tap any word for its meaning.", "la la", "sunny", ("tc", "ontc"))
     card("woordenboek", "Woordenboek · Dictionary", "Woordenboek",
          "Look up Dutch and English words — lesson words with pronunciation and audio, plus your Duolingo words.", "a-z", "flower", ("tc", "ontc"))
     card("kruiswoord", "Spel · Game", "Kruiswoordpuzzel",

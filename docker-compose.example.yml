@@ -11,3 +11,5 @@ services:
       - "3112:80"          # open http://<server-ip>:3112  (31 = NL, 12 = A1–A2)
     environment:
       - TZ=Europe/Amsterdam
+      # Optional: YouTube search on the Liedjes page (YouTube Data API v3 key, see README › Songs)
+      # - YOUTUBE_API_KEY=your-key-here

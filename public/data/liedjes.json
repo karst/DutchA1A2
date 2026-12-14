@@ -1,0 +1,228 @@
+{
+  "_readme": "Liedjes · Songs. Handpicked Dutch songs. We store NO lyrics: the browser loads them live from LRCLIB (lrclib.net) by `lrclib` id. `youtube` = the video the timings fit best (album audio where possible), `youtubeAlt` = a second video if the first one can't be embedded. `offset` (seconds) shifts all lyric times; `lines` (optional) = our own start time per lyric line (numbers only) when LRCLIB has no or bad timings — made with the sync tool on the page. `about` and `notes` are written for this site (background + language tips, no lyrics).",
+  "songs": [
+    {
+      "id": "de-leugenaar",
+      "artist": "Klein Orkest",
+      "title": "De Leugenaar",
+      "year": 1985,
+      "youtube": "K80v5IX8WQQ",
+      "youtubeAlt": "L75Efpke7Uo",
+      "lrclib": 9041178,
+      "offset": 0,
+      "level": "A1–A2",
+      "about": {
+        "nl": "Een vrolijk liedje van het album Roltrap naar de maan (1985), met liedjes voor kinderen. Iemand vertelt de gekste dingen over zijn familie.",
+        "en": "A cheerful song from Roltrap naar de maan (1985), Klein Orkest's album of songs for children. Someone tells the wildest stories about his family — can you tell what's a lie?"
+      },
+      "notes": [
+        {
+          "nl": "de leugenaar",
+          "en": "the liar — from liegen (to lie) and de leugen (the lie)."
+        },
+        {
+          "nl": "ie",
+          "en": "Spoken short form of hij (he), often after the verb: \"zegt ie\" = \"says he\"."
+        },
+        {
+          "nl": "echt waar",
+          "en": "\"Really, honestly\" — what you say when you want to be believed."
+        },
+        {
+          "nl": "niet goed bij je hoofd",
+          "en": "Literally \"not right in your head\" = crazy, nuts (informal)."
+        }
+      ]
+    },
+    {
+      "id": "de-bom",
+      "artist": "Doe Maar",
+      "title": "De Bom",
+      "year": 1982,
+      "youtube": "B4HVTeIbhXY",
+      "youtubeAlt": "60mLzHnMtLQ",
+      "lrclib": 1507017,
+      "offset": 0,
+      "level": "A2",
+      "about": {
+        "nl": "Doe Maar was de populairste Nederlandse band van de jaren 80. Ernst Jansz schreef De Bom in 1982, in de tijd van de Koude Oorlog en de angst voor kernwapens. Het werd hun eerste nummer 1.",
+        "en": "Doe Maar was the biggest Dutch band of the early 1980s. Keyboard player Ernst Jansz wrote De Bom in 1982, during the Cold War and the protests against nuclear missiles in the Netherlands. It became their first number 1: why build a career when the bomb can fall any moment?"
+      },
+      "notes": [
+        {
+          "nl": "de bom valt",
+          "en": "\"the bomb falls\" — vallen = to fall. Voordat = before (it sends the verb to the end: voordat de bom valt)."
+        },
+        {
+          "nl": "carrière maken",
+          "en": "\"to make a career\" = to build a career."
+        },
+        {
+          "nl": "het ziekenfonds",
+          "en": "The old Dutch public health insurance fund (replaced in 2006)."
+        },
+        {
+          "nl": "m'n · mijn",
+          "en": "In songs and speech mijn often becomes m'n (\"mun\")."
+        }
+      ]
+    },
+    {
+      "id": "zou-zo-graag",
+      "artist": "JURK!",
+      "title": "Zou Zo Graag",
+      "year": 2010,
+      "youtube": "o264T4QlxSo",
+      "youtubeAlt": "Oy816Xkp9vU",
+      "lrclib": 1801360,
+      "offset": 0,
+      "level": "A2",
+      "about": {
+        "nl": "JURK! is het muziekduo van Jeroen van Koningsbrugge en Dennis van de Ven, bekend van het tv-programma Draadstaal. Dit liedje werd in 2010 nummer 1.",
+        "en": "JURK! is the music duo of Jeroen van Koningsbrugge and Dennis van de Ven, known from the comedy show Draadstaal. This tender love song went to number 1 in 2010 after a call on Twitter."
+      },
+      "notes": [
+        {
+          "nl": "zou zo graag",
+          "en": "\"would so much like to\" — ik zou graag … = I would like to … (polite wish). Zo = so."
+        },
+        {
+          "nl": "meervoud met -en",
+          "en": "Plurals with -en: de arm → armen, de lip → lippen (double the consonant after a short vowel)."
+        },
+        {
+          "nl": "omhelzen",
+          "en": "to hug, to embrace."
+        },
+        {
+          "nl": "'n",
+          "en": "Short for een (a) — pronounced like \"un\"."
+        }
+      ]
+    },
+    {
+      "id": "het-regent-zonnestralen",
+      "artist": "Acda en de Munnik",
+      "title": "Het Regent Zonnestralen",
+      "year": 1998,
+      "youtube": "lDIM1lW_yto",
+      "youtubeAlt": "dZkbhA1NcTM",
+      "lrclib": 21243842,
+      "offset": 0,
+      "level": "A2",
+      "about": {
+        "nl": "Een vervolg op het liedje Als het vuur gedoofd is: Herman wordt dood verklaard, maar hij leeft nog — en is opeens helemaal vrij. Een van de bekendste Nederlandse meezingers.",
+        "en": "A sequel to the duo's song Als het vuur gedoofd is: Herman has been declared dead, but he's alive — and suddenly completely free to start again. One of the best-known Dutch sing-along songs."
+      },
+      "notes": [
+        {
+          "nl": "het regent zonnestralen",
+          "en": "\"It's raining sunbeams\": zon (sun) + stralen (rays). A happy paradox — great luck when you expect rain."
+        },
+        {
+          "nl": "'t lijkt of …",
+          "en": "\"It seems as if …\" — 't = het."
+        },
+        {
+          "nl": "even + werkwoord",
+          "en": "even softens a request: even wachten (just wait a moment), even rustig (calm down for a sec)."
+        },
+        {
+          "nl": "ertussenuit knijpen",
+          "en": "Informal: to slip away, to sneak off (a separable verb: ik knijp er tussenuit)."
+        }
+      ]
+    },
+    {
+      "id": "ik-kan-het-niet-alleen",
+      "artist": "De Dijk",
+      "title": "Ik Kan Het Niet Alleen",
+      "year": 1989,
+      "youtube": "tYbygOZRBDE",
+      "youtubeAlt": "H9PuUUMnCrU",
+      "lrclib": 1693728,
+      "offset": 0,
+      "level": "A1–A2",
+      "about": {
+        "nl": "De Dijk is een Amsterdamse band met zanger Huub van der Lubbe. Dit nummer komt van hun doorbraak-album Niemand in de stad (1989).",
+        "en": "De Dijk is an Amsterdam soul-rock band with singer Huub van der Lubbe. This song is from their breakthrough album Niemand in de stad (1989) — lots of repetition, so it's a great one to sing along with."
+      },
+      "notes": [
+        {
+          "nl": "ik kan het niet alleen",
+          "en": "\"I can't do it alone\" — kunnen + niet. Niet comes after het."
+        },
+        {
+          "nl": "elke morgen · 's avonds · 's nachts",
+          "en": "Times of day: every morning; 's avonds = in the evening, 's nachts = at night ('s = des, an old form)."
+        },
+        {
+          "nl": "stel dat …",
+          "en": "\"Suppose that …\" — from stellen. The verb goes to the end after dat."
+        },
+        {
+          "nl": "ook maar",
+          "en": "\"just, only\" — makes something sound modest: het is ook maar een idee (it's just an idea)."
+        }
+      ]
+    },
+    {
+      "id": "zwart-wit",
+      "artist": "Frank Boeijen Groep",
+      "title": "Zwart Wit",
+      "year": 1984,
+      "youtube": "BEmYWq_P4ks",
+      "youtubeAlt": "d8-mZ3lLQSw",
+      "lrclib": 15461063,
+      "offset": 0,
+      "level": "A2",
+      "about": {
+        "nl": "Frank Boeijen schreef Zwart Wit na de racistische moord op de jonge Kerwin Duinmeijer in Amsterdam (1983). Het werd een nummer 1 en een bekend lied tegen racisme.",
+        "en": "Frank Boeijen wrote Zwart Wit after the racist murder of teenager Kerwin Duinmeijer in Amsterdam in 1983. It became a number 1 and a well-known Dutch song against racism."
+      },
+      "notes": [
+        {
+          "nl": "zwart · wit",
+          "en": "black · white. Zwart-wit denken = to think in black and white."
+        },
+        {
+          "nl": "denk niet …",
+          "en": "An instruction (imperative) uses the stem: denken → denk! (think!)."
+        },
+        {
+          "nl": "de kleur · het hart",
+          "en": "de kleur = the colour, het hart = the heart. Van je … = of your …"
+        },
+        {
+          "nl": "aan welke kant sta je?",
+          "en": "\"Which side are you on?\" — de kant = the side; welke with a de-word."
+        }
+      ]
+    },
+    {
+      "id": "zachtjes-zingen",
+      "artist": "BLØF",
+      "title": "Zachtjes Zingen (Giraff Remix)",
+      "year": 2018,
+      "youtube": "c3S29LTglXE",
+      "youtubeAlt": "ohv1HGkluFw",
+      "lrclib": 3600522,
+      "offset": 0,
+      "level": "A2",
+      "about": {
+        "nl": "BLØF is een band uit Zeeland. Na hun grote hit Zoutelande kwam Zachtjes Zingen; deze dance-versie is van Giraff (2018).",
+        "en": "BLØF is a band from Zeeland. Zachtjes Zingen followed their huge hit Zoutelande; this dance version is a remix by Giraff (2018). LRCLIB has the words but no timings yet — help sync it with the sync tool!"
+      },
+      "notes": [
+        {
+          "nl": "zachtjes zingen",
+          "en": "\"singing softly\" — zacht = soft; -jes makes an adverb sound smaller and gentler (zachtjes, stilletjes)."
+        },
+        {
+          "nl": "BLØF",
+          "en": "Pronounced like \"bluff\" — the Ø is a joke, not a Dutch letter."
+        }
+      ]
+    }
+  ]
+}
