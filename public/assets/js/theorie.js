@@ -295,7 +295,7 @@
     }[sc.layout];
     const who = sc.users.filter((u) => u.kind !== "ped").map((u) => {
       const t = TYPES[u.type];
-      return lang === "nl" ? `${u.type === "jij" ? "Jij gaat" : cap(t.the.nl) + " gaat"} ${DIRS[u.dir].nl}` : `${u.type === "jij" ? "You go" : cap(t.the.en)} ${u.type === "jij" ? DIRS[u.dir].en.replace("turns", "turn").replace("goes", "go") : DIRS[u.dir].en}`;
+      return lang === "nl" ? `${u.type === "jij" ? "Jij gaat" : cap(t.the.nl) + " gaat"} ${DIRS[u.dir].nl}` : `${u.type === "jij" ? "You" : cap(t.the.en)} ${u.type === "jij" ? DIRS[u.dir].en.replace("turns", "turn").replace("goes", "go") : DIRS[u.dir].en}`;
     });
     const extra = [];
     if (sc.users.some((u) => u.kind === "ped")) extra.push(lang === "nl" ? "Een voetganger wil oversteken op het zebrapad." : "A pedestrian wants to cross at the zebra.");
