@@ -299,3 +299,12 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 .top-link .icon { width: 20px; height: 20px; }
 @media (max-width: 480px) { .top-link span { display: none; } }
 .slow-toggle[aria-pressed="true"] { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); border-radius: var(--md-sys-shape-corner-medium); }
+
+/* landing: practice cards (game + pronunciation) */
+.practice-card { text-decoration: none; min-height: 0; }
+.practice-card--game { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.practice-card--pron { background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface); }
+.practice-card--game .level-badge path { fill: var(--md-sys-color-secondary); }
+.practice-card--pron .level-badge path { fill: var(--md-sys-color-tertiary); }
+.level-badge .practice-card__icon { position: relative; inset: auto; width: 44px; height: 44px; fill: var(--md-sys-color-surface); }
+.practice-card__cta { justify-self: start; margin-top: auto; }

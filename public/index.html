@@ -27,10 +27,11 @@
     <nav class="top-nav" aria-label="Sections">
       <a class="btn btn--text btn--sm state-layer" href="#try">Probeer</a>
       <a class="btn btn--text btn--sm state-layer" href="#levels">Niveaus</a>
+      <a class="btn btn--text btn--sm state-layer" href="#oefen">Oefen</a>
       <a class="btn btn--text btn--sm state-layer" href="#how">Hoe werkt het?</a>
-      <a class="btn btn--text btn--sm state-layer" href="/uitspraak.php">Uitspraak</a>
-      <a class="btn btn--text btn--sm state-layer" href="/spel.php">Spel</a>
     </nav>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#casino"/></svg><span>Spel</span></a>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#record_voice_over"/></svg><span>Uitspraak</span></a>
     <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)">
       <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#slow_motion_video"/></svg>
     </button>
@@ -200,6 +201,39 @@
               </span>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Practise: game + pronunciation ===== -->
+    <section id="oefen">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label-large eyebrow">Oefen · Practise</p>
+          <h2 class="headline-large">Play and practise</h2>
+          <p class="body-large en">Extra practice next to the lessons.</p>
+        </div>
+        <div class="level-grid">
+          <a class="card card--interactive level-card practice-card practice-card--game reveal" href="/spel.php">
+            <div class="level-badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg>
+              <svg class="icon icon--xl practice-card__icon"><use href="/assets/icons/icons.svg#casino"/></svg>
+            </div>
+            <h3 class="headline-medium"><span class="nl" lang="nl">Zinnenmixer</span> <span class="en title-medium">· Sentence mixer</span></h3>
+            <p class="body-large">Record words in your own voice. The game mixes them into random sentences — can you translate them?</p>
+            <span class="btn btn--filled state-layer practice-card__cta">Speel · Play
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg></span>
+          </a>
+          <a class="card card--interactive level-card practice-card practice-card--pron reveal" href="/uitspraak.php">
+            <div class="level-badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><path data-shape="flower"/></svg>
+              <svg class="icon icon--xl practice-card__icon"><use href="/assets/icons/icons.svg#record_voice_over"/></svg>
+            </div>
+            <h3 class="headline-medium"><span class="nl" lang="nl">Uitspraak</span> <span class="en title-medium">· Pronunciation</span></h3>
+            <p class="body-large">Every letter and sound of Dutch. Spell your name, train your ears and record yourself.</p>
+            <span class="btn btn--filled state-layer practice-card__cta">Luister · Listen
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg></span>
+          </a>
         </div>
       </div>
     </section>
