@@ -340,7 +340,7 @@
       li.querySelector(".spel-play").disabled = !has;
       if (has && li.dataset.lesson !== "profiel") { n++; perLesson[li.dataset.lesson] = (perLesson[li.dataset.lesson] || 0) + 1; }
     });
-    root.querySelector(".spel-count").textContent = n;
+    root.querySelectorAll(".spel-count").forEach((el) => (el.textContent = n));
     root.querySelectorAll(".spel-group-count").forEach((el) => (el.textContent = perLesson[el.dataset.lesson] || 0));
     updateGame();
   }
@@ -514,8 +514,10 @@
     if (!ME_WORDS.length || !opts.length || opts.some((m) => !m.length)) { els.hint.hidden = true; return; }
     const best = opts.sort((a, b) => a.length - b.length)[0];
     els.hint.hidden = false;
-    els.hint.innerHTML = `${ICON("face")} <span><b>Over jou:</b> record <b class="spel-personal-hint__words" lang="nl"></b> to get sentences about you.</span>`;
+    els.hint.innerHTML = `${ICON("face")} <span><b>Over jou:</b> record <b class="spel-personal-hint__words" lang="nl"></b> to get sentences about you.</span>
+      <button type="button" class="btn btn--text btn--sm state-layer spel-hint-go">${ICON("mic")} Opnemen · Record</button>`;
     els.hint.querySelector(".spel-personal-hint__words").textContent = best.join(", ");
+    els.hint.querySelector(".spel-hint-go").addEventListener("click", () => goToWord(best[0]));
   }
   function updateGame() {
     const words = allWords();
@@ -687,8 +689,61 @@
   let resizeT = 0;
   window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => root.querySelectorAll(".ontleding__wrap").forEach(drawLinks), 120); });
 
+  /* ---------------- tabs: Spelen · Woorden · Over jou ---------------- */
+  const TABS = ["spelen", "opnemen", "profiel"];
+  const tabBtns = [...root.querySelectorAll(".spel-tab")];
+  function showTab(name, { focus = false, scroll = true, remember = true } = {}) {
+    if (!TABS.includes(name)) return;
+    tabBtns.forEach((b) => {
+      const on = b.dataset.tab === name;
+      b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1;
+      if (on && focus) b.focus();
+    });
+    TABS.forEach((t) => (root.querySelector(`#panel-${t}`).hidden = t !== name));
+    if (remember) { try { history.replaceState(null, "", `#${name}`); } catch {} }
+    const bar = root.querySelector(".spel-tabs");
+    if (scroll && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: "start" });
+  }
+  tabBtns.forEach((b, i) => {
+    b.addEventListener("click", () => showTab(b.dataset.tab));
+    b.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (step) { e.preventDefault(); showTab(tabBtns[(i + step + tabBtns.length) % tabBtns.length].dataset.tab, { focus: true }); }
+    });
+  });
+  root.addEventListener("click", (e) => {
+    const go = e.target.closest("[data-goto-tab]");
+    if (go) showTab(go.dataset.gotoTab);
+  });
+  // Jump to a word that still has to be recorded (from the "Over jou" hint).
+  function goToWord(word) {
+    const id = slug(word);
+    const li = root.querySelector(`.spel-word[data-id="${id}"], .spel-word[data-id="me-${id}"]`);
+    if (!li) { showTab("opnemen"); return; }
+    showTab(li.closest("#panel-profiel") ? "profiel" : "opnemen", { scroll: false });
+    const group = li.closest("details"); if (group) group.open = true;
+    li.scrollIntoView({ block: "center", behavior: "smooth" });
+    li.classList.remove("is-flash"); void li.offsetWidth; li.classList.add("is-flash");
+  }
+  // Word groups: finished ones folded shut, the first unfinished one open.
+  function foldGroups() {
+    let opened = false;
+    root.querySelectorAll(".spel-group").forEach((g) => {
+      const all = g.querySelectorAll(".spel-word").length, done = g.querySelectorAll(".spel-word.is-recorded").length;
+      g.open = !opened && done < all;
+      if (g.open) opened = true;
+    });
+  }
+  function initTabs() {
+    foldGroups();
+    const fromHash = location.hash.slice(1);
+    if (TABS.includes(fromHash)) showTab(fromHash, { scroll: false });
+    else showTab(els.play.hidden ? "opnemen" : "spelen", { scroll: false, remember: false });
+  }
+  window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h)) showTab(h, { scroll: false }); });
+
   /* ---------------- boot ---------------- */
-  const boot = () => renderProfile();
+  const boot = () => { renderProfile(); initTabs(); };
   if (window.indexedDB) store.all().then((all) => { recs = all; boot(); }).catch(boot);
   else boot();
 })();
