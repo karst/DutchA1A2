@@ -2,7 +2,7 @@
 
 Standing rules for every recording on the site:
 
-- **Same level across sessions:** one gain per recording (WAV), so words from one session keep their natural differences. The gain puts the room noise at -54 dBFS in every session (the reference point), while the session's speech stays within -18 ± 2.5 LUFS. Soft single-word redo's are lifted to at least -20.5 LUFS. `--drop-db N` (default 12) sets how far below the median a piece may be before it counts as breath; use 20 when soft words (h-, k-) get dropped.
+- **Same level across sessions:** one gain per recording (WAV), so words from one session keep their natural differences. The gain puts the room noise at -54 dBFS in every session (the reference point), while the session's speech stays between -20.5 and -18 LUFS (a clean, e.g. noise-reduced, recording is not pushed above -18 just because its noise is low). Soft single-word redo's are lifted to at least -20.5 LUFS. `--drop-db N` (default 12) sets how far below the median a piece may be before it counts as breath; use 20 when soft words (h-, k-) get dropped.
 - **Hum removal:** high-pass 60 Hz (4th order) + narrow double notches at 41/81/122/204/231 Hz (the fan in the recording room). No broadband noise reduction — it dulls s/f/ch.
 - Mono, 44.1 kHz, 112 kbps MP3, 0.1 s lead-in / 0.12 s tail with soft fades.
 
@@ -14,3 +14,4 @@ python3 process.py <recording.wav> <lines.txt> <public/audio/folder> <native|acc
 `lines.txt` = the lines in script order (from `/opnames.php?script=all`). `--ideal 2` for lines spoken in two parts ("oe — boek").
 Pieces are grouped into lines by `align.py` (cuts at the longest pauses; spoken titles at the start are skipped automatically).
 - **Spelled words** (B-A-K-K-E-R): every letter is its own piece. `--merge 0.6` joins pieces less than 0.6 s apart (after dropping breaths), so a spelled word stays one clip. Pauses between lines should be longer than that.
+- **Manual grouping:** `--groups 13x1,3,4x1,2` = pieces per line in order, for dialogues with long pauses inside a line. List the pieces first (see process.py) and check the durations.

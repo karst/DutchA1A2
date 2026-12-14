@@ -135,7 +135,8 @@ def main():
     noise = np.concatenate([x[int(a * SR): int(b * SR)] for a, b in gaps])
     noise_db = 20 * np.log10(np.sqrt(np.mean(noise ** 2)) + 1e-12)
     sp = lufs(speech)
-    gain_db = float(np.clip(NOISE_TARGET - noise_db, TARGET - SPEECH_WINDOW - sp, TARGET + SPEECH_WINDOW - sp))
+    # A clean recording (e.g. noise-reduced in Audacity) is not pushed above TARGET just because its noise is low.
+    gain_db = float(np.clip(NOISE_TARGET - noise_db, TARGET - SPEECH_WINDOW - sp, TARGET - sp))
     print(f"  session gain {gain_db:+.1f} dB: noise {noise_db:.1f} -> {noise_db + gain_db:.1f} dBFS, speech {sp:.1f} -> {sp + gain_db:.1f} LUFS")
     if not dry:
         os.makedirs(outdir, exist_ok=True)
