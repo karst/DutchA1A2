@@ -55,6 +55,7 @@ page_start('Zinnenmixer · Sentence mixer', [
       <div class="spel-tabs" role="tablist" aria-label="Zinnenmixer">
         <button type="button" class="spel-tab state-layer" role="tab" id="tab-spelen" data-tab="spelen" aria-controls="panel-spelen" aria-selected="true"><?= icon('casino') ?><span><span lang="nl">Spelen</span> <span class="spel-tab__en">Play</span></span></button>
         <button type="button" class="spel-tab state-layer" role="tab" id="tab-opnemen" data-tab="opnemen" aria-controls="panel-opnemen" aria-selected="false" tabindex="-1"><?= icon('mic') ?><span><span lang="nl">Woorden</span> <span class="spel-tab__en">Words</span></span><span class="spel-tab__badge label-small"><span class="spel-count">0</span>/<span class="spel-total"><?= count($words) ?></span></span></button>
+        <button type="button" class="spel-tab state-layer" role="tab" id="tab-overig" data-tab="overig" aria-controls="panel-overig" aria-selected="false" tabindex="-1"><?= icon('translate') ?><span><span lang="nl">Overig</span> <span class="spel-tab__en">Other</span></span><span class="spel-tab__badge label-small" hidden><span class="spel-ocount">0</span>/<span class="spel-ototal">0</span></span></button>
         <button type="button" class="spel-tab state-layer" role="tab" id="tab-profiel" data-tab="profiel" aria-controls="panel-profiel" aria-selected="false" tabindex="-1"><?= icon('face') ?><span><span lang="nl">Over jou</span> <span class="spel-tab__en">About you</span></span></button>
       </div>
 
@@ -129,6 +130,23 @@ page_start('Zinnenmixer · Sentence mixer', [
   <?php endforeach; ?>
         </section>
 
+      </div>
+
+      <div class="spel-panel" id="panel-overig" role="tabpanel" aria-labelledby="tab-overig" hidden>
+        <!-- Other words: imported (Duolingo / own list) words the game doesn't have yet -->
+        <section class="lesson-section" id="overig">
+          <header class="section-head lesson-section__head">
+            <h2 class="headline-medium" lang="nl">Overige woorden</h2>
+            <p class="body-large en">Words you imported from Duolingo (or your own list) that aren't in the game yet.
+              They don't fit into sentences, so once recorded they come up as <b>single words</b> to translate.</p>
+            <p class="spel-progress spel-oprogress score label-large" hidden><span><span class="spel-ocount">0</span> / <span class="spel-ototal">0</span> opgenomen · recorded</span></p>
+          </header>
+          <div class="card spel-overig-empty body-large" hidden>
+            <p>No imported words yet — or all of them are already in the game. Import your Duolingo words on the progress page.</p>
+            <a class="btn btn--tonal state-layer" href="/voortgang.php#woorden"><?= icon('save') ?> Importeren · Import</a>
+          </div>
+          <div class="spel-overig"></div>
+        </section>
       </div>
 
       <div class="spel-panel" id="panel-profiel" role="tabpanel" aria-labelledby="tab-profiel">

@@ -143,6 +143,8 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 
 - **Unlocked words** — a word counts as known once its lesson is finished, or when it was imported. The
   Zinnenmixer and the crossword only use unlocked words; the dictionary shows everything.
+  Imported words the Zinnenmixer doesn't have show up in its **Overig · Other** tab (grouped per Duolingo part);
+  once recorded (ids `x-…`, saved with the other recordings) they come up as single words to translate, about 1 round in 4.
 - **Duolingo import** (`/voortgang.php#woorden`) — the learner types their Duolingo username; `duome.php` fetches
   the public duome.eu profile + word list, the browser (`assets/js/woorden.js`) keeps only the words duome marks
   as learned. Fallbacks: paste a word list, or pick a saved duome page. Words stay on the device (and in the

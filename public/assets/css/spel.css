@@ -114,10 +114,10 @@ select.text-field { appearance: none; padding-right: 36px; }
   .spel-mode__en::before { content: none; }
 }
 
-/* ---------------- tabs: Spelen · Woorden · Over jou ---------------- */
+/* ---------------- tabs: Spelen · Woorden · Overig · Over jou ---------------- */
 .spel-tabs {
   position: sticky; top: 72px; z-index: 10;
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(4, 1fr);
   margin-bottom: 8px;
   background: color-mix(in srgb, var(--md-sys-color-surface) 92%, transparent);
   backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
@@ -156,3 +156,10 @@ select.text-field { appearance: none; padding-right: 36px; }
 @media (prefers-reduced-motion: reduce) { .spel-tab::after { transition: none; } .spel-word.is-flash { animation: none; } }
 .spel-tab__en::before { content: "· "; }
 @media (max-width: 600px) { .spel-tab__en::before { content: none; } }
+
+/* Overig · Other: imported words, grouped per Duolingo skill */
+.spel-overig-empty { display: grid; gap: 12px; justify-items: start; padding: 20px; }
+.spel-overig-empty p { margin: 0; }
+.spel-overig-empty[hidden], .spel-oprogress[hidden] { display: none; }
+.spel-badge-single { display: inline-flex; align-items: center; gap: 4px; }
+@media (max-width: 600px) { .spel-tab { padding: 6px 2px; } }

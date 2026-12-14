@@ -345,6 +345,61 @@
       note.textContent = `${HIDDEN.size} more word${HIDDEN.size === 1 ? "" : "s"} appear here when you finish the lessons they're in (or import them from Duolingo on the progress page).`;
     }
   }
+  /* ---------------- Overig · Other: imported words the game doesn't have ----------------
+     Duolingo / own-list words that aren't game words. Recorded ones come up as single words to
+     translate (they can't go into the sentence templates). Ids start with "x-" (own recordings). */
+  let OTHER = [];
+  function buildOther() {
+    const WL = window.LeerNLWords;
+    const box = root.querySelector(".spel-overig");
+    if (!WL || !box) return;
+    const have = new Set();
+    [...BASE_WORDS, ...HELPERS].forEach((w) => { have.add(slug(w.nl)); have.add(slug(WL.headword(w.nl))); });
+    const seen = new Set();
+    OTHER = WL.imported().map((w) => {
+      const en = WL.cleanEn(w.en || "");
+      const id = "x-" + slug(w.nl);
+      return { id, nl: w.nl.trim(), en, meanings: en.split(/,\s*/).filter(Boolean), skill: w.skill || "", source: w.source };
+    }).filter((w) => {
+      if (!w.meanings.length || w.id === "x-" || seen.has(w.id)) return false;
+      seen.add(w.id);
+      return !have.has(slug(w.nl)) && !have.has(slug(WL.headword(w.nl)));
+    });
+    // group per Duolingo skill (duome only keeps the skill's number = its place in the course); own-list words last
+    const groups = new Map();
+    const key = (w) => (w.source !== "duolingo" ? 1e9 : w.skill || 1e8);
+    [...OTHER].sort((a, b) => key(a) - key(b)).forEach((w) => {
+      const g = w.source !== "duolingo" ? "Jouw lijst · Your list" : w.skill ? `Duolingo · deel ${w.skill} · part ${w.skill}` : "Duolingo";
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(w);
+    });
+    box.replaceChildren(...[...groups].map(([name, list]) => {
+      const d = document.createElement("details");
+      d.className = "card spel-group spel-group--other";
+      d.innerHTML = `<summary class="title-medium"><span></span> <span class="en body-medium">— <span class="spel-group-count"></span> / ${list.length}</span></summary><ul class="spel-words"></ul>`;
+      d.querySelector("summary > span").textContent = name;
+      d.querySelector(".spel-group-count").dataset.lesson = "overig:" + name;
+      d.querySelector("ul").append(...list.map((w) => {
+        const li = document.createElement("li");
+        li.className = "spel-word"; li.dataset.id = w.id; li.dataset.lesson = "overig:" + name;
+        li.innerHTML = `<span class="spel-word__text"><b lang="nl"></b> <span class="en"></span></span>
+          <button type="button" class="icon-btn icon-btn--sm audio-btn--record state-layer spel-rec">${ICON("mic")}${ICON("stop", "icon icon--stop")}</button>
+          <button type="button" class="icon-btn icon-btn--sm icon-btn--tonal state-layer spel-play" disabled>${ICON("face")}</button>`;
+        li.querySelector("b").textContent = w.nl;
+        li.querySelector(".en").textContent = w.en;
+        li.querySelector(".spel-rec").setAttribute("aria-label", `Neem op · Record: ${w.nl}`);
+        li.querySelector(".spel-play").setAttribute("aria-label", `Luister naar jezelf · Play your recording: ${w.nl}`);
+        wireWord(li);
+        return li;
+      }));
+      return d;
+    }));
+    root.querySelector(".spel-overig-empty").hidden = OTHER.length > 0;
+    root.querySelector(".spel-oprogress").hidden = !OTHER.length;
+    root.querySelector("#tab-overig .spel-tab__badge").hidden = !OTHER.length;
+    root.querySelectorAll(".spel-ototal").forEach((el) => (el.textContent = OTHER.length));
+  }
+  const otherRecorded = () => OTHER.filter((w) => recs[w.id]);
   function allWords() {
     const words = BASE_WORDS.filter((w) => !HIDDEN.has(w.id)).map((w) => ({ ...w, cats: [...(w.cats || [])] }));
     // the gender word the learner picked also counts as "their" word
@@ -355,13 +410,17 @@
     return [...words, ...ME_WORDS];
   }
   function refresh() {
-    let n = 0; const perLesson = {};
+    let n = 0, nOther = 0; const perLesson = {};
     items.forEach((li) => {
       const has = !!recs[li.dataset.id];
       li.classList.toggle("is-recorded", has);
       li.querySelector(".spel-play").disabled = !has;
-      if (has && li.dataset.lesson !== "profiel") { n++; perLesson[li.dataset.lesson] = (perLesson[li.dataset.lesson] || 0) + 1; }
+      if (has && li.dataset.lesson !== "profiel") {
+        perLesson[li.dataset.lesson] = (perLesson[li.dataset.lesson] || 0) + 1;
+        if (li.dataset.lesson.startsWith("overig:")) nOther++; else n++;
+      }
     });
+    root.querySelectorAll(".spel-ocount").forEach((el) => (el.textContent = nOther));
     root.querySelectorAll(".spel-count").forEach((el) => (el.textContent = n));
     root.querySelectorAll(".spel-group-count").forEach((el) => (el.textContent = perLesson[el.dataset.lesson] || 0));
     updateGame();
@@ -417,6 +476,17 @@
     const answer = en.split(/\s+/).map((w) => w.replace(/[.,!?]/g, "")).filter(Boolean);
     return { nl: cap(nlTokens.join(" ")), en, answer, ids, parts, personal: !!t.personal,
       alts: [...new Set([t.en, ...(t.alt || [])].flatMap(variants))].filter((x) => x !== en), sep: t.sep || [], note: t.note || "" };
+  }
+
+  // One "Overig" word: answer = its first meaning; typing also accepts the other meanings,
+  // with or without to/the/a ("to walk" = "walk").
+  function buildSingle(w) {
+    const primary = w.meanings[0];
+    const bare = (m) => m.replace(/^(to|the|a|an)\s+/i, "");
+    const alts = [...new Set(w.meanings.flatMap((m) => [m, bare(m)]))].filter((x) => x !== primary);
+    return { nl: w.nl.charAt(0).toUpperCase() + w.nl.slice(1), en: primary, answer: primary.split(/\s+/).filter(Boolean), ids: [w.id],
+      parts: [{ nl: w.nl, gloss: primary }], personal: false, single: true, alts, sep: [],
+      note: w.meanings.length > 1 ? `Ook goed · Also right: ${w.meanings.slice(1).join(", ")}` : "" };
   }
 
   /* ---------------- typing: forgiving comparison (we're not testing English spelling) ---------------- */
@@ -545,27 +615,33 @@
   function updateGame() {
     const words = allWords();
     personalHint(words);
-    const any = templates().some((t) => playable(t, words));
+    const any = templates().some((t) => playable(t, words)) || otherRecorded().length > 0;
     els.empty.hidden = any; els.play.hidden = !any;
     if (any && !round) newRound(false);
   }
   function newRound(autoplay = true) {
     const words = allWords();
     const ok = templates().filter((t) => playable(t, words));
-    if (!ok.length) { round = null; updateGame(); return; }
+    const others = otherRecorded();
+    if (!ok.length && !others.length) { round = null; updateGame(); return; }
+    // recorded "Overig" words: about 1 in 4 rounds (all rounds while no sentence can be made yet)
+    const single = others.length && (!ok.length || Math.random() < 0.25);
     const mine = ok.filter((t) => t.personal);
     const poolT = mine.length && Math.random() < 0.4 ? mine : ok;   // ~40% personal sentences when possible
     let r, tries = 0;
-    do { r = build(pick(poolT), words); } while (r.nl === lastNl && ++tries < 8);
+    do { r = single ? buildSingle(pick(others)) : build(pick(poolT), words); } while (r.nl === lastNl && ++tries < 8);
     lastNl = r.nl; round = r;
     els.badge.hidden = !r.personal;
+    els.next.lastChild.textContent = r.single ? " Volgende · Next" : " Nieuwe zin · New sentence";
     els.nl.hidden = true; els.nl.textContent = r.nl;
     els.feedback.replaceChildren(); els.answer.replaceChildren();
     els.check.hidden = false;
     els.input.value = ""; els.input.disabled = false;
     if (typing() && autoplay) els.input.focus();
     const lower = new Set(r.answer.map((w) => w.toLowerCase()));
-    const pool = [...new Set(BASE_WORDS.flatMap((w) => w.en.split(/\s+/)).filter((w) => !lower.has(w.toLowerCase())))];
+    const pool = r.single
+      ? [...new Set(OTHER.filter((w) => w.id !== r.ids[0]).map((w) => w.meanings[0]).filter((m) => !/\s/.test(m) && !lower.has(m.toLowerCase())))]
+      : [...new Set(BASE_WORDS.flatMap((w) => w.en.split(/\s+/)).filter((w) => !lower.has(w.toLowerCase())))];
     const extra = shuffle(pool).slice(0, Math.min(3, Math.max(2, Math.round(r.answer.length / 2))));
     els.tiles.replaceChildren(...shuffle([...r.answer, ...extra]).map(tile));
     if (autoplay) say();
@@ -626,7 +702,8 @@
       body.append(p);
     };
     if (result) body.append(yourAnswer(result, tooMany, ok));
-    els.feedback.append(breakdown(round));
+    if (round.single) { if (round.note) body.append(make("span", "body-medium", round.note)); }
+    else els.feedback.append(breakdown(round));
   });
 
   // Your typed answer, word by word: typos in yellow with the right word, wrong/missing words marked.
@@ -713,7 +790,7 @@
   window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => root.querySelectorAll(".ontleding__wrap").forEach(drawLinks), 120); });
 
   /* ---------------- tabs: Spelen · Woorden · Over jou ---------------- */
-  const TABS = ["spelen", "opnemen", "profiel"];
+  const TABS = ["spelen", "opnemen", "overig", "profiel"];
   const tabBtns = [...root.querySelectorAll(".spel-tab")];
   function showTab(name, { focus = false, scroll = true, remember = true } = {}) {
     if (!TABS.includes(name)) return;
@@ -766,7 +843,7 @@
   window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h)) showTab(h, { scroll: false }); });
 
   /* ---------------- boot ---------------- */
-  const boot = () => { applyUnlocks(); renderProfile(); initTabs(); };
+  const boot = () => { applyUnlocks(); buildOther(); renderProfile(); initTabs(); };
   if (window.indexedDB) Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {}).then(() => store.all()).then((all) => { recs = all; boot(); }).catch(boot);
   else boot();
 })();
