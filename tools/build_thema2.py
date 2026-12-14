@@ -576,7 +576,7 @@ lessons["t2-13"] = dict(number="2.13", nl="Ik drink, hij drinkt, wij drinken", e
           ("Jij ___ vandaag.", "werken", "werkt", "You work today.", "jij = ik-vorm + t: werkt.", "jij = stem + t."),
           ("Jullie ___ op maandag.", "werken", "werken", "You work on Mondays.", "jullie = hele werkwoord.", "jullie = whole verb."),
           ("Ik ___ naar de docent.", "luisteren", "luister", "I listen to the teacher.", "ik = ik-vorm: luister.", "ik = stem: luister."),
-          ("Zij ___ naar de docent.", "luisteren", ["luistert", "luisteren"], "She listens / they listen to the teacher.", "Eén vrouw: luistert. Meer mensen: luisteren.", "She: luistert. They: luisteren."),
+          ("Mira ___ naar de docent.", "luisteren", "luistert", "Mira listens to the teacher.", "Mira = zij (één persoon) → ik-vorm + t: luistert.", "Mira = she (one person) → stem + t: luistert."),
           ("U ___ de zin.", "typen", "typt", "You type the sentence.", "u = ik-vorm + t: typt.", "u = stem + t: typt."),
           ("Ik ___ het niet.", "begrijpen", "begrijp", "I don't understand it.", "ik = ik-vorm: begrijp.", "ik = stem: begrijp."),
           ("Hij ___ naar het bord.", "kijken", "kijkt", "He looks at the board.", "hij = ik-vorm + t: kijkt.", "hij = stem + t: kijkt.")]),

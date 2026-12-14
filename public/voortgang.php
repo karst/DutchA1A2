@@ -78,7 +78,7 @@ page_start('Voortgang opslaan · Save progress', [
             <label class="ws-field">
               <span class="label-large">Duolingo-gebruikersnaam · Duolingo username</span>
               <span class="ws-row">
-                <input class="text-field ws-user" name="user" type="text" inputmode="text" autocapitalize="off" spellcheck="false" placeholder="bijv. · e.g. Hibiki_Specs" maxlength="40" pattern="[A-Za-z0-9_.\-]{1,40}" required>
+                <input class="text-field ws-user" name="user" type="text" inputmode="text" autocapitalize="off" spellcheck="false" placeholder="bijv. · e.g. Duo_Fan123" maxlength="40" pattern="[A-Za-z0-9_.\-]{1,40}" required>
                 <button type="submit" class="btn btn--filled state-layer ws-fetch"><?= icon('download') ?> Ophalen · Fetch</button>
               </span>
             </label>

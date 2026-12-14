@@ -221,16 +221,15 @@
           }
         },
         {
-          "q": "Zij ___ naar de docent.",
+          "q": "Mira ___ naar de docent.",
           "verb": "luisteren",
           "a": [
-            "luistert",
-            "luisteren"
+            "luistert"
           ],
-          "en": "She listens / they listen to the teacher.",
+          "en": "Mira listens to the teacher.",
           "why": {
-            "nl": "Eén vrouw: luistert. Meer mensen: luisteren.",
-            "en": "She: luistert. They: luisteren."
+            "nl": "Mira = zij (één persoon) → ik-vorm + t: luistert.",
+            "en": "Mira = she (one person) → stem + t: luistert."
           }
         },
         {

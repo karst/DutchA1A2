@@ -385,3 +385,12 @@ button.is-locked:disabled { opacity: .6; }
 .ms-item__pts small { display: block; font-size: .72rem; font-weight: 500; text-align: right; opacity: .8; }
 .ms-swatch__dot--heide { background: #7b4f9e; }
 .ms-swatch__dot--zee { background: #00696d; }
+
+/* Phones: keep the whole points total visible in the top bar */
+@media (max-width: 480px) {
+  .top-app-bar { gap: 4px; }
+  .brand { gap: 8px; }
+  .points-chip { padding: 0 10px 0 6px; gap: 4px; }
+}
+@media (max-width: 400px) { .brand__text { display: none; } }
+.points-chip { flex: none; }

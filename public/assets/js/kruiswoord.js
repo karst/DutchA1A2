@@ -143,8 +143,15 @@
       inp.dataset.k = k;
       div.append(inp); gridEl.append(div);
       cells.set(k, { inp, div, ch: letters.get(k) });
+      // tap a square that's already selected → switch between across and down
+      let wasActive = false;
+      inp.addEventListener("pointerdown", () => { wasActive = active === k && document.activeElement === inp; });
       inp.addEventListener("focus", () => select(k, null));
-      inp.addEventListener("click", () => { if (active === k && wordAt(k, dir === "across" ? "down" : "across")) select(k, dir === "across" ? "down" : "across"); });
+      inp.addEventListener("click", () => {
+        const other = dir === "across" ? "down" : "across";
+        if (wasActive && wordAt(k, other)) select(k, other);
+        wasActive = false;
+      });
       inp.addEventListener("input", () => onType(k));
       inp.addEventListener("keydown", (e) => onKey(e, k));
     }

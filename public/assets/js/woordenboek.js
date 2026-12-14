@@ -69,12 +69,10 @@
     }
     return s;
   }
-  function find(list, q, limit) {
-    const run = (fuzzy) => list.map((e) => [score(e, q, fuzzy), e]).filter(([s]) => s !== null)
+  // fuzzy = also try near-misses (only used when no list has a real match)
+  function find(list, q, limit, fuzzy = false) {
+    const hits = list.map((e) => [score(e, q, fuzzy), e]).filter(([s]) => s !== null)
       .sort((a, b) => a[0] - b[0] || a[1].hw.length - b[1].hw.length || a[1].hw.localeCompare(b[1].hw));
-    let hits = run(false);
-    let fuzzy = false;
-    if (!hits.length) { hits = run(true); fuzzy = hits.length > 0; }
     return { hits: hits.slice(0, limit).map((h) => h[1]), total: hits.length, fuzzy };
   }
 
@@ -127,11 +125,13 @@
     const q = fold(input.value.trim());
     out.replaceChildren();
     if (!q) { status.textContent = ""; return; }
-    const o = find(own, q, 50), m = find(mine(), q, 30);
+    if (!dict) { status.textContent = "Woordenboek laden… · Loading the dictionary…"; await loadDict(); if (fold(input.value.trim()) !== q) return; }
+    const mineList = mine();
+    let o = find(own, q, 50), m = find(mineList, q, 30), d = find(dict, q, limitDict);
+    if (!o.total && !m.total && !d.total) { o = find(own, q, 50, true); m = find(mineList, q, 30, true); d = find(dict, q, limitDict, true); }
+    out.replaceChildren();
     if (o.total) out.append(group('<span lang="nl">Uit de lessen</span> · From the lessons', "school", o, q));
     if (m.total) out.append(group('<span lang="nl">Jouw woorden</span> · Your words', "star", m, q));
-    if (!dict) { status.textContent = "Woordenboek laden… · Loading the dictionary…"; await loadDict(); if (fold(input.value.trim()) !== q) return; }
-    const d = find(dict, q, limitDict);
     // don't repeat words the lessons already show
     const ownNl = new Set(o.hits.map((e) => e.full));
     d.hits = d.hits.filter((e) => !ownNl.has(e.full));

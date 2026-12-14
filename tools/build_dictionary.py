@@ -32,7 +32,7 @@ def main(src: str) -> None:
         orth = re.search(r"<orth>(.*?)</orth>", e, re.S)
         if not orth:
             continue
-        nl = html.unescape(orth.group(1)).strip()
+        nl = html.unescape(orth.group(1)).strip().replace("\u0133", "ij").replace("\u0132", "IJ")   # ĳ ligature → ij
         senses = []
         for sense in re.findall(r"<sense\b.*?</sense>", e, re.S) or [e]:
             qs = [c for c in (clean(q) for q in re.findall(r"<quote>(.*?)</quote>", sense, re.S)) if c]
