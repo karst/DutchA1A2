@@ -102,6 +102,9 @@ def main():
         segs = [sg for sg, m in zip(segs, means) if m >= med - drop]
         if dropped:
             print(f"  ignored {len(dropped)} quiet piece(s) (breath/noise), durations {dropped}")
+        if "--merge" in sys.argv:              # --merge 0.6 keeps spelled words (B-A-K-K-E-R) together
+            from seg import merge
+            segs = merge(segs, float(sys.argv[sys.argv.index("--merge") + 1]))
         header, groups = align(segs, len(texts), ideal=ideal)
     sizes = [c for *_, c in groups]
     print(f"{os.path.basename(src)}: {len(segs)} pieces -> {len(groups)} lines (header pieces skipped: {header}; "

@@ -13,3 +13,4 @@ python3 process.py <recording.wav> <lines.txt> <public/audio/folder> <native|acc
 
 `lines.txt` = the lines in script order (from `/opnames.php?script=all`). `--ideal 2` for lines spoken in two parts ("oe — boek").
 Pieces are grouped into lines by `align.py` (cuts at the longest pauses; spoken titles at the start are skipped automatically).
+- **Spelled words** (B-A-K-K-E-R): every letter is its own piece. `--merge 0.6` joins pieces less than 0.6 s apart (after dropping breaths), so a spelled word stays one clip. Pauses between lines should be longer than that.
