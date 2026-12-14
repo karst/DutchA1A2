@@ -306,7 +306,7 @@ function page_end(): void
         The order of topics is inspired by the approach of <i>TaalCompleet A1</i>, nt2taalmenu.nl and the
         Can't Dutch This A1 course. All texts, exercises and audio are made for this site.
       </p>
-      <p class="body-medium footer__links"><a href="/bronnen.php">Bronnen · Sources</a> · <a href="/opnames.php">Opnames · Recordings</a></p>
+      <p class="body-medium footer__links"><a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a> · <a href="/opnames.php">Opnames · Recordings</a></p>
     </div>
   </footer>
   <div class="snackbar body-medium" id="snackbar" role="status" aria-live="polite"></div>

@@ -71,7 +71,8 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
         <p class="lesson-list__foot body-medium"><?= $review
             ? 'Review lessons are always open — do them in any order, as often as you like. Your progress stays only in this browser.'
             : 'Lessons open one by one: finish the exercises of a lesson to open the next one. Your progress stays only in this browser.' ?>
-          <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button></p>
+          <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button>
+          <a class="btn btn--text btn--sm state-layer" href="/voortgang.php"><?= icon('devices') ?> Naar een ander apparaat · To another device</a></p>
       </div>
     </section>
   </main>

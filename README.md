@@ -3,7 +3,7 @@
 A webapp in the **Material 3 Expressive** design language that helps people who already know English learn the Dutch basics (CEFR **A1–A2**).
 
 - Listen → repeat → practise, with self-recorded audio (Dutch spoken with an English accent, so the sounds are easy to copy)
-- No log-in, no tracking, nothing saved
+- No log-in, no tracking, nothing saved on the server — progress stays in the browser and can be moved between devices as a `.leernl` file (see below)
 - PHP + HTML + CSS + JS, no build step, no external CDNs (fonts and icons are bundled)
 - The order of topics is inspired by the approach of *TaalCompleet A1*, nt2taalmenu.nl and the Can't Dutch This A1 course — all texts, exercises and audio are our own (see [Credits](#credits))
 
@@ -102,6 +102,7 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── station.php                       # "Op tijd!" station game
 │   ├── theorie.php                       # car theory exam practice (concept)
 │   ├── bronnen.php                       # sources / credits page
+│   ├── voortgang.php                     # export / import progress as a .leernl file
 │   ├── opnames.php                       # recording checklist + scripts
 │   ├── healthz.php                       # health endpoint
 │   ├── assets/
@@ -124,6 +125,23 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 - **Shape:** the expressive corner scale (up to 48 px) plus generated shapes (cookie, clover, sunny, flower) that morph on interaction.
 - **Motion:** spring-style easing; buttons morph from round to squarer when pressed. Respects `prefers-reduced-motion`.
 - **Type:** Roboto Flex with emphasised weights/widths for headlines.
+
+## Progress file (`.leernl`)
+
+`/voortgang.php` saves everything the site keeps in the browser to one file and loads it on another device.
+A `.leernl` file is an ordinary ZIP:
+
+```
+manifest.json          {"format": "leernl-voortgang", "version": 1, "created": …, "contents": {…}}
+voortgang.json         finished lessons  { "t1-01": <timestamp>, … }   (localStorage "leernl-voortgang")
+profiel.json           Zinnenmixer profile, if filled in                (localStorage "leernl-profiel")
+opnames/index.json     [{ "id": "<word id>", "file": "opnames/001-<id>.wav", "sampleRate": 48000 }]
+opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (IndexedDB "leernl-zinnenmixer")
+```
+
+Everything happens in the browser (own ZIP writer/reader, deflated entries are read via `DecompressionStream`);
+nothing is uploaded. Import shows a summary first and lets you merge or replace lessons, profile and recordings.
+Bump `version` and keep reading older versions when the format changes.
 
 ## Audio
 
