@@ -34,7 +34,9 @@ page_start('Zinnenmixer · Sentence mixer', [
 ?>
   <main id="main" class="spel"
         data-words="<?= h(json_encode($words, JSON_UNESCAPED_UNICODE)) ?>"
-        data-templates="<?= h(json_encode($game['templates'], JSON_UNESCAPED_UNICODE)) ?>">
+        data-templates="<?= h(json_encode($game['templates'], JSON_UNESCAPED_UNICODE)) ?>"
+        data-profile-templates="<?= h(json_encode($game['profile']['templates'] ?? [], JSON_UNESCAPED_UNICODE)) ?>"
+        data-profile-words="<?= h(json_encode($game['profile']['helpers'] ?? [], JSON_UNESCAPED_UNICODE)) ?>">
     <section class="lesson-hero">
       <div class="container">
         <p class="label-large eyebrow">Spel · Game</p>
@@ -48,11 +50,45 @@ page_start('Zinnenmixer · Sentence mixer', [
       <aside class="card legend spel-privacy">
         <div class="legend__item">
           <span class="icon-btn icon-btn--sm legend__btn legend__btn--plain" aria-hidden="true"><?= icon('lock') ?></span>
-          <p class="body-large">Your recordings stay <b>only in this browser on this device</b>. They are never uploaded.
-            <button type="button" class="btn btn--text btn--sm state-layer spel-clear"><?= icon('delete') ?> Wis mijn opnames · Delete my recordings</button></p>
+          <p class="body-large">Your recordings and profile stay <b>only in this browser on this device</b>. They are never uploaded.
+            <button type="button" class="btn btn--text btn--sm state-layer spel-clear"><?= icon('delete') ?> Wis alles · Delete recordings &amp; profile</button></p>
         </div>
       </aside>
       <p class="spel-unsupported card body-large" hidden>Recording needs a secure (https) connection and a browser with microphone support.</p>
+
+      <!-- Profile -->
+      <section class="lesson-section" id="profiel">
+        <header class="section-head lesson-section__head">
+          <p class="label-large eyebrow">Jouw profiel · Your profile (optional)</p>
+          <h2 class="headline-medium" lang="nl">Over jou</h2>
+          <p class="body-large en">Fill in what you like — the game then also mixes sentences about <b>you</b>: "Ik woon in …", "Ik ben … jaar".
+            Leave anything empty that you'd rather not use.</p>
+        </header>
+        <form class="card profiel-form" autocomplete="off">
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Naam</span> · Name</span>
+            <input class="text-field" name="naam" maxlength="30" placeholder="Karst"></label>
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Ik ben …</span> · I am …</span>
+            <select class="text-field" name="ik">
+              <option value="">— <?= h('liever niet · rather not say') ?></option>
+              <option value="man">een man · a man</option>
+              <option value="vrouw">een vrouw · a woman</option>
+              <option value="non-binair">non-binair · non-binary</option>
+            </select></label>
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Ik kom uit …</span> · I'm from …</span>
+            <input class="text-field" name="herkomst" maxlength="30" placeholder="Groningen"></label>
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Ik ben geboren in …</span> · I was born in …</span>
+            <input class="text-field" name="geboren" maxlength="30" placeholder="Groningen"></label>
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Ik woon in …</span> · I live in …</span>
+            <input class="text-field" name="woonplaats" maxlength="30" placeholder="Thesinge"></label>
+          <label class="profiel-field"><span class="label-large"><span lang="nl">Leeftijd</span> · Age</span>
+            <input class="text-field" name="leeftijd" type="number" min="1" max="129" inputmode="numeric" placeholder="29"></label>
+          <button type="submit" class="btn btn--filled state-layer profiel-save"><?= icon('check') ?> Bewaar · Save</button>
+        </form>
+        <div class="profiel-words-wrap" hidden>
+          <p class="body-large en">Now record your own words — say them in Dutch, as written:</p>
+          <ul class="spel-words profiel-words"></ul>
+        </div>
+      </section>
 
       <!-- Step 1: record words -->
       <section class="lesson-section" id="opnemen">
@@ -94,6 +130,7 @@ page_start('Zinnenmixer · Sentence mixer', [
               <button type="button" class="icon-btn icon-btn--filled icon-btn--xl state-layer spel-listen" aria-label="Luister · Listen"><?= icon('volume_up') ?></button>
               <div class="drill__meta">
                 <span class="score label-large spel-score">0 / 0 goed</span>
+                <span class="spel-personal label-large" hidden><?= icon('face') ?> Over jou · About you</span>
                 <button type="button" class="btn btn--text btn--sm state-layer spel-show-nl"><?= icon('visibility') ?> Toon Nederlands · Show Dutch</button>
               </div>
             </div>

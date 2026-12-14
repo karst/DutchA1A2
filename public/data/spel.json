@@ -92,6 +92,11 @@
       "lesson": "t1-01"
     },
     {
+      "nl": "jaar",
+      "en": "year",
+      "lesson": "t1-01"
+    },
+    {
       "nl": "hallo",
       "en": "Hello",
       "lesson": "t1-01",
@@ -662,5 +667,68 @@
       "nl": "Mijn {person} heeft een {thing}.",
       "en": "My {person} has a {thing}."
     }
-  ]
+  ],
+  "profile": {
+    "helpers": [
+      {
+        "nl": "geboren",
+        "en": "born",
+        "note": "geboren · born"
+      }
+    ],
+    "templates": [
+      {
+        "nl": "Ik ben {me_name}.",
+        "en": "I am {me_name}."
+      },
+      {
+        "nl": "Ik heet {me_name}.",
+        "en": "My name is {me_name}."
+      },
+      {
+        "nl": "Hallo, ik ben {me_name}!",
+        "en": "Hello, I am {me_name}!"
+      },
+      {
+        "nl": "Ik ben een {me_gender}.",
+        "en": "I am a {me_gender}."
+      },
+      {
+        "nl": "Ik ben {me_nb}.",
+        "en": "I am {me_nb}."
+      },
+      {
+        "nl": "Ik kom uit {me_from}.",
+        "en": "I come from {me_from}."
+      },
+      {
+        "nl": "Ik ben geboren in {me_born}.",
+        "en": "I was born in {me_born}."
+      },
+      {
+        "nl": "Ik woon in {me_home}.",
+        "en": "I live in {me_home}."
+      },
+      {
+        "nl": "Ik ben {me_age} jaar.",
+        "en": "I am {me_age} years old."
+      },
+      {
+        "nl": "{me_name} woont in {me_home}.",
+        "en": "{me_name} lives in {me_home}."
+      },
+      {
+        "nl": "{me_name} komt uit {me_from}.",
+        "en": "{me_name} comes from {me_from}."
+      },
+      {
+        "nl": "{me_name} is {me_age} jaar.",
+        "en": "{me_name} is {me_age} years old."
+      },
+      {
+        "nl": "Mijn {person} woont in {me_home}.",
+        "en": "My {person} lives in {me_home}."
+      }
+    ]
+  }
 }
