@@ -21,6 +21,8 @@
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
   let lang = "nl";
+  let tn = false;                       // compare with Tennessee (USA), off by default
+  const TN = DATA.compare && DATA.compare.tn;
   const T = (o) => (o == null ? "" : typeof o === "string" ? o : o[lang]);
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const nlNum = (x) => String(x).replace(".", ",");
@@ -179,10 +181,10 @@
     const txt = {
       nood: { nl: `${cap(b.nl)} gaat voor iedereen: een voorrangsvoertuig met blauw zwaailicht en sirene laat je altijd voorgaan.`, en: `${cap(b.en)} goes before everyone: always let a priority vehicle with blue light and siren go first.` },
       ped: { nl: `${An} laat ${b.nl} op het zebrapad voorgaan.`, en: `${Ae} ${isJ ? "let" : "lets"} ${b.en} on the zebra crossing go first.` },
-      haai: { nl: `${An} staat voor haaientanden en een voorrangsbord: ${isJ ? "jij verleent" : "die verleent"} voorrang aan het verkeer op de voorrangsweg, dus ook aan ${b.nl}.`, en: `${Ae} ${isJ ? "have" : "has"} shark's teeth and a give-way sign: give way to traffic on the priority road, including ${b.en}.` },
-      stop: { nl: `${An} staat bij een stopbord: stoppen en voorrang verlenen aan het verkeer op de kruisende weg, dus ook aan ${b.nl}.`, en: `${Ae} ${isJ ? "are" : "is"} at a stop sign: stop and give way to traffic on the crossing road, including ${b.en}.` },
-      unpaved: { nl: `${An} komt van een onverharde weg en verleent voorrang aan ${b.nl} op de verharde weg.`, en: `${Ae} ${isJ ? "come" : "comes"} from an unpaved road and ${isJ ? "give" : "gives"} way to ${b.en} on the paved road.` },
-      exit: { nl: `${An} komt uit een uitrit — dat is een bijzondere manoeuvre — en laat al het andere verkeer voorgaan, ook ${b.nl}.`, en: `${Ae} ${isJ ? "are" : "is"} coming out of an exit (a special manoeuvre) and ${isJ ? "let" : "lets"} all other traffic go first, including ${b.en}.` },
+      haai: { nl: `${An} staat voor haaientanden en een voorrangsbord: ${isJ ? "jij verleent" : "die verleent"} voorrang aan het verkeer op de voorrangsweg, dus ook aan ${bObj.nl}.`, en: `${Ae} ${isJ ? "have" : "has"} shark's teeth and a give-way sign: give way to traffic on the priority road, including ${b.en}.` },
+      stop: { nl: `${An} staat bij een stopbord: stoppen en voorrang verlenen aan het verkeer op de kruisende weg, dus ook aan ${bObj.nl}.`, en: `${Ae} ${isJ ? "are" : "is"} at a stop sign: stop and give way to traffic on the crossing road, including ${b.en}.` },
+      unpaved: { nl: `${An} komt van een onverharde weg en verleent voorrang aan ${bObj.nl} op de verharde weg.`, en: `${Ae} ${isJ ? "come" : "comes"} from an unpaved road and ${isJ ? "give" : "gives"} way to ${b.en} on the paved road.` },
+      exit: { nl: `${An} komt uit een uitrit — dat is een bijzondere manoeuvre — en laat al het andere verkeer voorgaan, ook ${bObj.nl}.`, en: `${Ae} ${isJ ? "are" : "is"} coming out of an exit (a special manoeuvre) and ${isJ ? "let" : "lets"} all other traffic go first, including ${b.en}.` },
       tram: { nl: `Iedereen verleent voorrang aan de tram, dus ook ${a.nl}.`, en: `Everyone gives way to the tram, ${isJ ? "you" : a.en} included.` },
       left: { nl: `${An} slaat linksaf en laat tegemoetkomend verkeer — ${bObj.nl} — voorgaan.`, en: `${Ae} ${isJ ? "are turning" : "is turning"} left and ${isJ ? "let" : "lets"} oncoming traffic — ${b.en} — go first.` },
       right: { nl: `${cap(b.nl)} komt van rechts voor ${aObj.nl} en de wegen zijn gelijkwaardig: rechts gaat voor.`, en: `${cap(b.en)} ${b.en === "you" ? "come" : "comes"} from ${isJ ? "your right" : "the right of " + aObj.en} and the roads are equal: right goes first.` },
@@ -191,8 +193,9 @@
   }
 
   /* ---------- drawing a junction ---------- */
+  const ROUTE_COL = { jij: "var(--md-sys-color-primary)", fiets: "#2e7d32", brom: "#7b1fa2", vracht: "#6d4c41", bestel: "#37637a", auto: "#c62828", tram: "#a37b00", nood: "#1e63ff" };
   function vehicleSvg(u) {
-    const col = { jij: "var(--md-sys-color-primary)", fiets: "#2e7d32", brom: "#6a1b9a", vracht: "#5d4037", bestel: "#546e7a", auto: "#c62828", tram: "#f2c200", nood: "#fff" }[u.type];
+    const col = { jij: "var(--md-sys-color-primary)", fiets: "#2e7d32", brom: "#7b1fa2", vracht: "#6d4c41", bestel: "#37637a", auto: "#c62828", tram: "#f2c200", nood: "#fff" }[u.type];
     if (u.type === "fiets" || u.type === "brom") return `<rect x="-5" y="-15" width="10" height="30" rx="5" fill="${col}"/><circle cx="0" cy="-2" r="6" fill="${col}" stroke="#fff" stroke-width="2"/>`;
     if (u.type === "tram") return `<rect x="-11" y="-40" width="22" height="80" rx="8" fill="${col}" stroke="#333" stroke-width="2"/><rect x="-8" y="-36" width="16" height="10" rx="3" fill="#333" opacity=".5"/>`;
     if (u.type === "vracht") return `<rect x="-11" y="-26" width="22" height="52" rx="4" fill="${col}"/><rect x="-10" y="-26" width="20" height="12" rx="3" fill="#8d6e63"/>`;
@@ -257,14 +260,23 @@
         g.push(`<g transform="translate(${sp[0] - 13} ${sp[1] - 13}) scale(.26)">${SIGN.voorrangskruispunt}</g>`);
       }
     }
-    // routes (arrows) + road users
+    // routes: one colour per road user (same as the vehicle), white casing, smooth curve, own arrowhead
+    const OUTDIR = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+    const routes = [];
     for (const u of sc.users) {
       if (u.kind === "ped") continue;
-      const pts = route(u.arm, u.dir);
-      const ext = OUT[exitArm(u.arm, u.dir)], far = [ext[0] * 2.2 + (ext[0] === 0 ? 0 : 0), ext[1] * 2.2];
-      const d = `M${pts.map((p) => p.map((v) => v.toFixed(1)).join(" ")).join(" L")} L${far[0].toFixed(1)} ${far[1].toFixed(1)}`;
-      g.push(`<path d="${d}" class="th-route" marker-end="url(#th-arrow)"/>`);
+      const ea = exitArm(u.arm, u.dir), p0 = IN[u.arm], p2 = OUT[ea], o = OUTDIR[ea];
+      const end = [p2[0] + o[0] * 34, p2[1] + o[1] * 34];
+      const tip = [end[0] + o[0] * 12, end[1] + o[1] * 12];
+      const ctrl = u.arm % 2 === 0 ? [p0[0], p2[1]] : [p2[0], p0[1]];
+      const f = (p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
+      const d = u.dir === "straight" ? `M${f(p0)} L${f(end)}` : `M${f(p0)} Q${f(ctrl)} ${f(p2)} L${f(end)}`;
+      const n = [-o[1], o[0]];
+      const head = `M${f(tip)} L${f([end[0] + n[0] * 7, end[1] + n[1] * 7])} L${f([end[0] - n[0] * 7, end[1] - n[1] * 7])} Z`;
+      routes.push({ d, head, col: ROUTE_COL[u.type] });
     }
+    routes.forEach((r) => g.push(`<path d="${r.d}" class="th-route-casing"/><path d="${r.head}" class="th-head-casing"/>`));
+    routes.forEach((r) => g.push(`<path d="${r.d}" class="th-route" stroke="${r.col}"/><path d="${r.head}" fill="${r.col}" class="th-route-head"/>`));
     for (const u of sc.users) {
       if (u.kind === "ped") {
         const z = u.arm, p = z === 0 ? [-R - 8, -R - 19] : z === 2 ? [R + 8, R + 19] : z === 1 ? [R + 19, -R - 8] : [-R - 19, R + 8];
@@ -281,8 +293,7 @@
         g.push(`<text x="${lx}" y="${ly}" text-anchor="middle" class="th-label${u.type === "jij" ? " is-you" : ""}">${u.type === "jij" ? (lang === "nl" ? "JIJ" : "YOU") : TYPES[u.type][lang]}</text>`);
       }
     }
-    const defs = `<defs><marker id="th-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--th-route)"/></marker></defs>`;
-    return `<svg class="th-junction" viewBox="-150 -150 300 300" role="img" aria-label="${lang === "nl" ? "Kruispunt" : "Junction"}">${defs}${g.join("")}</svg>`;
+    return `<svg class="th-junction" viewBox="-150 -150 300 300" role="img" aria-label="${lang === "nl" ? "Kruispunt" : "Junction"}">${g.join("")}</svg>`;
   }
   function describe(sc) {
     const layoutTxt = {
@@ -373,10 +384,20 @@
         answer: ok, explain: () => [lang === "nl" ? "Parkeren binnen 5 meter van een kruispunt is verboden." : "Parking within 5 metres of a junction is forbidden."] };
     },
     function stopCrossing() {
-      const d = pick([2, 3, 4, 7, 9]), ok = d > 5;
-      return { topic: "bijzonder", kind: "yesno",
-        q: () => (lang === "nl" ? `Je wilt even stilstaan om iemand te laten uitstappen, ${d} meter voor een zebrapad. Mag dat?` : `You want to stop briefly to let someone out, ${d} metres before a zebra crossing. Is that allowed?`),
-        answer: ok, explain: () => [lang === "nl" ? "Stilstaan op een oversteekplaats en binnen 5 meter ervoor is verboden." : "Stopping on a crossing and within 5 metres of it is forbidden."] };
+      const d = pick([2, 3, 4, 7, 9]);
+      const why = pick(["uitstappen", "uitstappen", "voetganger", "file"]);
+      const ok = why === "uitstappen" ? d > 5 : true;
+      const Q = {
+        uitstappen: { nl: `Je stopt ${d} meter vóór een zebrapad om iemand te laten uitstappen. Er steekt niemand over. Mag dat?`, en: `You stop ${d} metres before a zebra crossing to let someone out. Nobody is crossing. Is that allowed?` },
+        voetganger: { nl: `Er steekt een voetganger over op het zebrapad. Je stopt ${d} meter ervóór en wacht. Mag dat?`, en: `A pedestrian is crossing at the zebra crossing. You stop ${d} metres before it and wait. Is that allowed?` },
+        file: { nl: `Je staat in een file en moet stoppen, ${d} meter vóór een zebrapad. Mag dat?`, en: `You're in a traffic jam and have to stop, ${d} metres before a zebra crossing. Is that allowed?` },
+      }[why];
+      const W = {
+        uitstappen: { nl: `Iemand laten uitstappen is stilstaan, en stilstaan is verboden op een oversteekplaats en binnen 5 meter ervóór. ${d} meter is ${ok ? "verder dan" : "binnen"} die 5 meter.`, en: `Letting someone out counts as 'stilstaan' (stopping), which is forbidden on a crossing and within 5 metres before it. ${d} metres is ${ok ? "beyond" : "within"} those 5 metres.` },
+        voetganger: { nl: "Stoppen omdat het verkeer dat vraagt is geen 'stilstaan'. Een overstekende voetganger op het zebrapad moet je zelfs voor laten gaan.", en: "Stopping because traffic requires it is not 'stilstaan'. You even have to let a pedestrian on the zebra crossing go first." },
+        file: { nl: "Stoppen omdat het verkeer dat vraagt (file, rood licht) is geen 'stilstaan' en mag dus. Blokkeer het zebrapad zelf niet: stop ervóór.", en: "Stopping because traffic requires it (a jam, a red light) is not 'stilstaan', so it's allowed. Don't block the zebra crossing itself: stop before it." },
+      }[why];
+      return { topic: "bijzonder", kind: "yesno", q: () => T(Q), answer: ok, explain: () => [T(W)] };
     },
     function busStop() {
       const d = pick([6, 8, 10, 15, 20]), ok = d > 12;
@@ -413,7 +434,7 @@
       const ok = askPark ? S.park : S.stop;
       return { topic: "tekens", kind: "yesno",
         q: () => (lang === "nl" ? `Langs de stoeprand staat ${S.nl}. Mag je hier ${askPark ? "parkeren" : "even stilstaan om iemand te laten uitstappen"}?` : `There's ${S.en} along the kerb. May you ${askPark ? "park" : "stop briefly to let someone out"} here?`),
-        answer: ok, explain: () => [lang === "nl" ? "Gele onderbroken streep: parkeren verboden (stilstaan mag). Gele doorgetrokken streep: stilstaan verboden (en dus ook parkeren)." : "Broken yellow line: no parking (stopping is allowed). Solid yellow line: no stopping (so no parking either)."] };
+        answer: ok, explain: () => [lang === "nl" ? "Gele onderbroken streep: parkeren verboden (stilstaan mag). Gele doorgetrokken streep: stilstaan verboden (en dus ook parkeren). Stoppen voor het verkeer, zoals in een file, telt niet als stilstaan." : "Broken yellow line: no parking (stopping is allowed). Solid yellow line: no stopping (so no parking either). Stopping for traffic, as in a jam, doesn't count as 'stilstaan'."] };
     },
     function authority() {
       const L = [
@@ -450,6 +471,7 @@
       return { topic: "wet", kind: "fill", unit: F.unit, q: () => T(F), answer: F.a, explain: () => [T(F.why)] };
     },
   ];
+  RULES.forEach((f, i) => { RULES[i] = () => Object.assign(f(), { rule: f.name }); });
   const ruleQuestion = () => pick(RULES)();
 
   /* ======================= question UI ======================= */
@@ -528,6 +550,20 @@
     if (Q.kind === "order") return Q.answer.map((id) => (Q._items || Q.items()).find((x) => x.id === id).label).join(" → ");
     return (Q._opts || Q.options()).find((o) => o.id === Q.answer).label;
   }
+  function tnNotes(Q) {
+    if (!tn || !TN) return [];
+    if (Q.sc) return [...new Set(Q.sc.edges.map((e) => e.why))].map((w) => TN.why[w]).filter(Boolean).map(T);
+    const r = Q.rule && TN.rules[Q.rule];
+    return r ? [T(r)] : [];
+  }
+  function tnBox(Q) {
+    const notes = tnNotes(Q);
+    if (!notes.length) return null;
+    const box = make("div", "th-tn");
+    box.append(make("b", "label-large", T(TN.title)));
+    notes.forEach((n) => box.append(make("span", "body-medium", n)));
+    return box;
+  }
   function showFeedback(body, Q, ok) {
     const fb = make("div", `feedback ${ok ? "feedback--right" : "feedback--wrong"}`);
     fb.innerHTML = ICON(ok ? "check_circle" : "cancel", "icon feedback__icon");
@@ -536,6 +572,7 @@
     if (!ok) b.append(make("span", "body-large", `${lang === "nl" ? "Goed is" : "Correct"}: ${answerText(Q)}`));
     Q.explain().forEach((line) => b.append(make("span", "body-medium th-why", line)));
     fb.append(b); body.append(fb);
+    const t = tnBox(Q); if (t) body.append(t);
   }
 
   /* ======================= tabs + modes ======================= */
@@ -558,8 +595,17 @@
     renderTheory(); rerenderPractice(); renderExam();
   }));
 
+  const tnBtn = $(".th-tn-toggle");
+  if (tnBtn && TN) tnBtn.addEventListener("click", () => {
+    tn = !tn; tnBtn.setAttribute("aria-pressed", String(tn));
+    tnBtn.querySelector(".th-tn-toggle__txt").textContent = T(TN.label);
+    renderTheory(); rerenderPractice(); if (exam && exam.done) renderExam();
+  });
+  const setTnLabel = () => { if (tnBtn && TN) tnBtn.querySelector(".th-tn-toggle__txt").textContent = T(TN.label); };
+
   // Theory
   function renderTheory() {
+    setTnLabel();
     const box = $(".th-theory"); box.replaceChildren();
     const ex = make("aside", "card info-card");
     ex.innerHTML = `<div class="info-card__icon" aria-hidden="true">${ICON("lightbulb")}</div>`;
@@ -577,6 +623,14 @@
         ul.append(li);
       });
       d.append(ul);
+      if (tn && c.tn) {
+        const box = make("div", "th-tn th-tn--chapter");
+        box.append(make("b", "label-large", T(TN.title)));
+        const ul2 = make("ul", "th-points");
+        c.tn.forEach((p) => ul2.append(make("li", "body-medium", T(p))));
+        box.append(ul2, make("span", "body-small th-tn__note", T(TN.note)));
+        d.append(box);
+      }
       if (c.signs) {
         const g = make("div", "th-signs");
         c.signs.forEach((id) => { const f = make("figure", "th-signs__item"); f.innerHTML = signSvg(id, 64); f.append(make("figcaption", "body-medium", T(DATA.signs[id]))); g.append(f); });
@@ -679,6 +733,7 @@
       const yours = q.given == null ? "—" : q.kind === "yesno" ? (q.given ? (lang === "nl" ? "Ja" : "Yes") : (lang === "nl" ? "Nee" : "No")) : q.kind === "order" ? q.given.map((id) => (q._items || q.items()).find((x) => x.id === id).label).join(" → ") : q.kind === "choice" ? ((q._opts || q.options()).find((o) => o.id === q.given) || {}).label : q.given;
       d.append(make("p", "body-medium", `${lang === "nl" ? "Jouw antwoord" : "Your answer"}: ${yours}`), make("p", "body-large", `${lang === "nl" ? "Goed is" : "Correct"}: ${answerText(q)}`));
       q.explain().forEach((l) => d.append(make("p", "body-medium th-why", l)));
+      const t = tnBox(q); if (t) d.append(t);
       box.append(d);
     });
   }

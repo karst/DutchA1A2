@@ -32,7 +32,10 @@
 .th-options { display: flex; flex-wrap: wrap; gap: 8px; }
 .th-unit { color: var(--md-sys-color-on-surface-variant); }
 .th-why { display: block; margin-top: 4px; }
-.th-route { fill: none; stroke: var(--th-route); stroke-width: 3; stroke-dasharray: 6 5; opacity: .9; }
+.th-route { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.th-route-casing { fill: none; stroke: #fff; stroke-width: 7.5; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.th-head-casing { fill: #fff; stroke: #fff; stroke-width: 4; stroke-linejoin: round; opacity: .85; }
+.th-route-head { stroke: none; }
 .th-label { font-size: 12px; font-weight: 800; fill: #fff; paint-order: stroke; stroke: rgba(0,0,0,.65); stroke-width: 3px; }
 .th-label.is-you { fill: #ffe08a; }
 .th-sign-big { display: grid; place-items: center; padding: 12px; }
@@ -60,3 +63,15 @@
 }
 .th-lang .spel-mode__btn { min-height: 40px; padding-block: 8px; }
 @media (max-width: 560px) { .th-lang { width: auto; } }
+
+/* Tennessee comparison (optional) */
+.th-tn-toggle { display: inline-flex; align-items: center; gap: 8px; justify-self: start; min-height: 40px; padding: 6px 16px 6px 10px; border-radius: var(--md-sys-shape-corner-small);
+  border: 1px solid var(--md-sys-color-outline); background: transparent; color: var(--md-sys-color-on-surface-variant); font: inherit; cursor: pointer; }
+.th-tn-toggle .icon { width: 18px; height: 18px; fill: currentColor; opacity: 0; }
+.th-tn-toggle[aria-pressed="true"] { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); border-color: transparent; }
+.th-tn-toggle[aria-pressed="true"] .icon { opacity: 1; }
+.th-tn { display: grid; gap: 4px; padding: 10px 14px; border-radius: var(--md-sys-shape-corner-large); border-left: 4px solid var(--md-sys-color-tertiary);
+  background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.th-tn--chapter { margin: 0 20px 16px; }
+.th-tn--chapter .th-points { padding: 4px 4px 4px 22px; gap: 6px; }
+.th-tn__note { opacity: .8; }
