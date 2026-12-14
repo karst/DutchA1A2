@@ -245,3 +245,33 @@
 .rec-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .rec-variant summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 0; cursor: pointer; }
 .rec-variant summary .icon { width: 20px; height: 20px; fill: var(--md-sys-color-primary); }
+
+/* ---------- Answer feedback: right / wrong ---------- */
+.ex-item { transition: background-color 250ms var(--md-sys-motion-spring-default-effects); }
+.ex-item.is-right { background: color-mix(in srgb, var(--app-color-success-container) 45%, var(--md-sys-color-surface-container-low)); }
+.ex-item.is-wrong-answer { background: color-mix(in srgb, var(--md-sys-color-error-container) 40%, var(--md-sys-color-surface-container-low)); }
+
+/* the button you picked: solid colour + mark */
+.option.is-picked.is-correct { background: var(--app-color-success); color: var(--app-color-on-success); animation: pop 380ms var(--md-sys-motion-spring-fast-spatial); }
+.option.is-picked.is-wrong { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); }
+.option.is-picked { display: inline-flex; align-items: center; gap: 6px; }
+.option__mark { width: 20px; height: 20px; flex: none; }
+/* the right answer you didn't pick stays light green */
+.option.is-correct:not(.is-picked) { background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
+@keyframes pop { 0% { transform: scale(.92); } 60% { transform: scale(1.06); } 100% { transform: none; } }
+
+.feedback {
+  display: flex; gap: 12px; align-items: flex-start; padding: 12px 16px;
+  border-radius: var(--md-sys-shape-corner-large);
+  animation: feedback-in 320ms var(--md-sys-motion-spring-default-spatial);
+}
+.feedback--right { background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
+.feedback--wrong { background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); }
+.feedback__icon { width: 26px; height: 26px; flex: none; margin-top: 1px; }
+.feedback--right .feedback__icon { fill: var(--app-color-success); }
+.feedback--wrong .feedback__icon { fill: var(--md-sys-color-error); }
+.feedback__body { display: grid; gap: 2px; }
+.feedback__verdict { font-weight: 800; }
+.feedback__en { opacity: .85; }
+@keyframes feedback-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } to { opacity: 1; transform: none; } }
+.ex-item--listen .feedback, .ex-item--spell .feedback { text-align: left; justify-self: stretch; }

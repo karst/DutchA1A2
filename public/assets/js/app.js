@@ -166,10 +166,43 @@
       toast(on ? "Langzaam aan · Slow playback on (75%)" : "Normale snelheid · Normal speed");
     });
   });
-  // Small API for page scripts (pronunciation tools) so all audio follows the same rules.
+  /* ---------------- Feedback sounds (synthesised, no files) ----------------
+     correct: soft rising two-note chime · wrong: low, gentle descending tone */
+  let actx = null;
+  function tone(ctx, { freq, to, start, dur, type = "sine", vol = 0.05 }) {
+    const o = ctx.createOscillator();
+    const g = ctx.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(freq, start);
+    if (to) o.frequency.exponentialRampToValueAtTime(to, start + dur);
+    g.gain.setValueAtTime(0.0001, start);
+    g.gain.exponentialRampToValueAtTime(vol, start + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+    o.connect(g).connect(ctx.destination);
+    o.start(start);
+    o.stop(start + dur + 0.02);
+  }
+  function sfx(kind) {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === "suspended") actx.resume();
+      const t = actx.currentTime + 0.01;
+      if (kind === "correct") {
+        tone(actx, { freq: 659.25, start: t, dur: 0.16, vol: 0.045 });          // E5
+        tone(actx, { freq: 987.77, start: t + 0.09, dur: 0.28, vol: 0.04 });    // B5
+        tone(actx, { freq: 1975.5, start: t + 0.09, dur: 0.18, vol: 0.008 });   // soft shimmer
+      } else {
+        tone(actx, { freq: 196, to: 155, start: t, dur: 0.32, type: "triangle", vol: 0.06 }); // G3 → ~D#3
+        tone(actx, { freq: 98, to: 78, start: t, dur: 0.3, vol: 0.03 });                     // soft body
+      }
+    } catch { /* no audio available: silently skip */ }
+  }
+
+  // Small API for page scripts (lessons, pronunciation tools) so all audio follows the same rules.
   window.LeerNL = {
     rate,
     toast,
+    sfx,
     stop() { player.pause(); stopActive(); },
   };
 

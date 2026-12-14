@@ -14,18 +14,66 @@
       "title": "Woorden",
       "en": "Words",
       "items": [
-        { "nl": "de familie", "en": "the family", "say": "duh fah-MEE-lee" },
-        { "nl": "de ouders", "en": "the parents", "say": "duh OW-durs" },
-        { "nl": "de vader", "en": "the father", "say": "duh VAAH-dur" },
-        { "nl": "de moeder", "en": "the mother", "say": "duh MOO-dur" },
-        { "nl": "de zoon", "en": "the son", "say": "duh ZOHN" },
-        { "nl": "de dochter", "en": "the daughter", "say": "duh DOKH-tur" },
-        { "nl": "de broer", "en": "the brother", "say": "duh BROOR" },
-        { "nl": "de zus", "en": "the sister", "say": "duh ZUHS" },
-        { "nl": "de opa", "en": "the grandfather", "say": "duh OH-pah" },
-        { "nl": "de oma", "en": "the grandmother", "say": "duh OH-mah" },
-        { "nl": "en", "en": "and", "say": "EN" },
-        { "nl": "heet", "en": "is called (heten = to be called)", "say": "HAYT" }
+        {
+          "nl": "de familie",
+          "en": "the family",
+          "say": "duh fah-MEE-lee"
+        },
+        {
+          "nl": "de ouders",
+          "en": "the parents",
+          "say": "duh OW-durs"
+        },
+        {
+          "nl": "de vader",
+          "en": "the father",
+          "say": "duh VAAH-dur"
+        },
+        {
+          "nl": "de moeder",
+          "en": "the mother",
+          "say": "duh MOO-dur"
+        },
+        {
+          "nl": "de zoon",
+          "en": "the son",
+          "say": "duh ZOHN"
+        },
+        {
+          "nl": "de dochter",
+          "en": "the daughter",
+          "say": "duh DOKH-tur"
+        },
+        {
+          "nl": "de broer",
+          "en": "the brother",
+          "say": "duh BROOR"
+        },
+        {
+          "nl": "de zus",
+          "en": "the sister",
+          "say": "duh ZUHS"
+        },
+        {
+          "nl": "de opa",
+          "en": "the grandfather",
+          "say": "duh OH-pah"
+        },
+        {
+          "nl": "de oma",
+          "en": "the grandmother",
+          "say": "duh OH-mah"
+        },
+        {
+          "nl": "en",
+          "en": "and",
+          "say": "EN"
+        },
+        {
+          "nl": "heet",
+          "en": "is called (heten = to be called)",
+          "say": "HAYT"
+        }
       ]
     },
     {
@@ -33,18 +81,54 @@
       "title": "De familie Jansen",
       "en": "The Jansen family",
       "lines": [
-        { "nl": "Dit is de familie Jansen.", "en": "This is the Jansen family." },
-        { "nl": "Peter en Anna hebben twee kinderen.", "en": "Peter and Anna have two children." },
-        { "nl": "Ze hebben een zoon en een dochter.", "en": "They have a son and a daughter." },
-        { "nl": "De zoon heet Lucas.", "en": "The son is called Lucas." },
-        { "nl": "De dochter heet Eva.", "en": "The daughter is called Eva." },
-        { "nl": "Lucas is de broer van Eva.", "en": "Lucas is Eva's brother." },
-        { "nl": "Eva is de zus van Lucas.", "en": "Eva is Lucas's sister." },
-        { "nl": "Peter en Anna zijn de ouders van Lucas en Eva.", "en": "Peter and Anna are Lucas and Eva's parents." },
-        { "nl": "Anna is de moeder.", "en": "Anna is the mother." },
-        { "nl": "Peter is de vader.", "en": "Peter is the father." },
-        { "nl": "Mia is de oma van Lucas en Eva.", "en": "Mia is Lucas and Eva's grandmother." },
-        { "nl": "Henk is de opa van Lucas en Eva.", "en": "Henk is Lucas and Eva's grandfather." }
+        {
+          "nl": "Dit is de familie Jansen.",
+          "en": "This is the Jansen family."
+        },
+        {
+          "nl": "Peter en Anna hebben twee kinderen.",
+          "en": "Peter and Anna have two children."
+        },
+        {
+          "nl": "Ze hebben een zoon en een dochter.",
+          "en": "They have a son and a daughter."
+        },
+        {
+          "nl": "De zoon heet Lucas.",
+          "en": "The son is called Lucas."
+        },
+        {
+          "nl": "De dochter heet Eva.",
+          "en": "The daughter is called Eva."
+        },
+        {
+          "nl": "Lucas is de broer van Eva.",
+          "en": "Lucas is Eva's brother."
+        },
+        {
+          "nl": "Eva is de zus van Lucas.",
+          "en": "Eva is Lucas's sister."
+        },
+        {
+          "nl": "Peter en Anna zijn de ouders van Lucas en Eva.",
+          "en": "Peter and Anna are Lucas and Eva's parents."
+        },
+        {
+          "nl": "Anna is de moeder.",
+          "en": "Anna is the mother."
+        },
+        {
+          "nl": "Peter is de vader.",
+          "en": "Peter is the father."
+        },
+        {
+          "nl": "Mia is de oma van Lucas en Eva.",
+          "en": "Mia is Lucas and Eva's grandmother."
+        },
+        {
+          "nl": "Henk is de opa van Lucas en Eva.",
+          "en": "Henk is Lucas and Eva's grandfather."
+        }
       ]
     },
     {
@@ -56,9 +140,18 @@
         "'Heet' means 'is called'. Dutch uses it a lot to say someone's name."
       ],
       "examples": [
-        { "nl": "Hoe heet jij?", "en": "What's your name? (lit. How are you called?)" },
-        { "nl": "Ik heet Anna.", "en": "My name is Anna." },
-        { "nl": "Mijn broer heet Tom.", "en": "My brother is called Tom." }
+        {
+          "nl": "Hoe heet jij?",
+          "en": "What's your name? (lit. How are you called?)"
+        },
+        {
+          "nl": "Ik heet Anna.",
+          "en": "My name is Anna."
+        },
+        {
+          "nl": "Mijn broer heet Tom.",
+          "en": "My brother is called Tom."
+        }
       ]
     },
     {
@@ -67,12 +160,60 @@
       "title": "Waar of niet waar?",
       "en": "True or false?",
       "items": [
-        { "q": "Peter en Anna hebben een zoon.", "a": true, "en": "Peter and Anna have a son." },
-        { "q": "De dochter heet Mia.", "a": false, "en": "The daughter is called Mia." },
-        { "q": "Lucas en Eva zijn broer en zus.", "a": true, "en": "Lucas and Eva are brother and sister." },
-        { "q": "Peter is de moeder.", "a": false, "en": "Peter is the mother." },
-        { "q": "De oma heet Mia.", "a": true, "en": "The grandmother is called Mia." },
-        { "q": "Henk is de vader van Lucas.", "a": false, "en": "Henk is Lucas's father." }
+        {
+          "q": "Peter en Anna hebben een zoon.",
+          "a": true,
+          "en": "Peter and Anna have a son.",
+          "why": {
+            "nl": "Ja, hun zoon heet Lucas.",
+            "en": "Yes, their son is called Lucas."
+          }
+        },
+        {
+          "q": "De dochter heet Mia.",
+          "a": false,
+          "en": "The daughter is called Mia.",
+          "why": {
+            "nl": "Nee, de dochter heet Eva. Mia is de oma.",
+            "en": "No, the daughter is called Eva. Mia is the grandma."
+          }
+        },
+        {
+          "q": "Lucas en Eva zijn broer en zus.",
+          "a": true,
+          "en": "Lucas and Eva are brother and sister.",
+          "why": {
+            "nl": "Ja, Lucas is de broer van Eva.",
+            "en": "Yes, Lucas is Eva's brother."
+          }
+        },
+        {
+          "q": "Peter is de moeder.",
+          "a": false,
+          "en": "Peter is the mother.",
+          "why": {
+            "nl": "Nee, Peter is de vader. Anna is de moeder.",
+            "en": "No, Peter is the father. Anna is the mother."
+          }
+        },
+        {
+          "q": "De oma heet Mia.",
+          "a": true,
+          "en": "The grandmother is called Mia.",
+          "why": {
+            "nl": "Ja, Mia is de oma van Lucas en Eva.",
+            "en": "Yes, Mia is Lucas and Eva's grandma."
+          }
+        },
+        {
+          "q": "Henk is de vader van Lucas.",
+          "a": false,
+          "en": "Henk is Lucas's father.",
+          "why": {
+            "nl": "Nee, Henk is de opa van Lucas. Peter is de vader.",
+            "en": "No, Henk is Lucas's grandpa. Peter is the father."
+          }
+        }
       ]
     },
     {
@@ -81,14 +222,102 @@
       "title": "Man of vrouw?",
       "en": "Man or woman?",
       "items": [
-        { "q": "de vader", "options": ["man", "vrouw"], "a": 0 },
-        { "q": "de zus", "options": ["man", "vrouw"], "a": 1 },
-        { "q": "de opa", "options": ["man", "vrouw"], "a": 0 },
-        { "q": "de dochter", "options": ["man", "vrouw"], "a": 1 },
-        { "q": "de broer", "options": ["man", "vrouw"], "a": 0 },
-        { "q": "de oma", "options": ["man", "vrouw"], "a": 1 },
-        { "q": "de zoon", "options": ["man", "vrouw"], "a": 0 },
-        { "q": "de moeder", "options": ["man", "vrouw"], "a": 1 }
+        {
+          "q": "de vader",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een vader is een man.",
+            "en": "A father is a man."
+          }
+        },
+        {
+          "q": "de zus",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een zus is een vrouw.",
+            "en": "A sister is a woman."
+          }
+        },
+        {
+          "q": "de opa",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een opa is een man.",
+            "en": "A grandfather is a man."
+          }
+        },
+        {
+          "q": "de dochter",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een dochter is een vrouw.",
+            "en": "A daughter is a woman."
+          }
+        },
+        {
+          "q": "de broer",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een broer is een man.",
+            "en": "A brother is a man."
+          }
+        },
+        {
+          "q": "de oma",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een oma is een vrouw.",
+            "en": "A grandmother is a woman."
+          }
+        },
+        {
+          "q": "de zoon",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een zoon is een man.",
+            "en": "A son is a man."
+          }
+        },
+        {
+          "q": "de moeder",
+          "options": [
+            "man",
+            "vrouw"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een moeder is een vrouw.",
+            "en": "A mother is a woman."
+          }
+        }
       ]
     },
     {
@@ -97,11 +326,56 @@
       "title": "Welk woord is weg?",
       "en": "Which word is missing?",
       "items": [
-        { "q": "Ik heb een broer ___ een zus.", "options": ["heet", "en", "zus"], "a": 1, "en": "I have a brother and a sister." },
-        { "q": "Mijn dochter ___ Sara.", "options": ["de moeder", "de broer", "heet"], "a": 2, "en": "My daughter is called Sara." },
-        { "q": "Wij hebben een zoon ___ een dochter.", "options": ["en", "familie", "ouders"], "a": 0, "en": "We have a son and a daughter." },
-        { "q": "Ik ben 8 jaar. Mijn ___ is 70 jaar.", "options": ["opa", "zus", "zoon"], "a": 0, "en": "I am 8. My grandfather is 70." },
-        { "q": "Mijn vader en mijn moeder zijn mijn ___ .", "options": ["ouders", "kinderen", "opa"], "a": 0, "en": "My father and my mother are my parents." }
+        {
+          "q": "Ik heb een broer ___ een zus.",
+          "options": [
+            "heet",
+            "en",
+            "zus"
+          ],
+          "a": 1,
+          "en": "I have a brother and a sister."
+        },
+        {
+          "q": "Mijn dochter ___ Sara.",
+          "options": [
+            "de moeder",
+            "de broer",
+            "heet"
+          ],
+          "a": 2,
+          "en": "My daughter is called Sara."
+        },
+        {
+          "q": "Wij hebben een zoon ___ een dochter.",
+          "options": [
+            "en",
+            "familie",
+            "ouders"
+          ],
+          "a": 0,
+          "en": "We have a son and a daughter."
+        },
+        {
+          "q": "Ik ben 8 jaar. Mijn ___ is 70 jaar.",
+          "options": [
+            "opa",
+            "zus",
+            "zoon"
+          ],
+          "a": 0,
+          "en": "I am 8. My grandfather is 70."
+        },
+        {
+          "q": "Mijn vader en mijn moeder zijn mijn ___ .",
+          "options": [
+            "ouders",
+            "kinderen",
+            "opa"
+          ],
+          "a": 0,
+          "en": "My father and my mother are my parents."
+        }
       ]
     },
     {
@@ -110,14 +384,38 @@
       "title": "Zoek bij elkaar",
       "en": "Find the pairs",
       "pairs": [
-        ["de vader", "the father"],
-        ["de moeder", "the mother"],
-        ["de zoon", "the son"],
-        ["de dochter", "the daughter"],
-        ["de broer", "the brother"],
-        ["de zus", "the sister"],
-        ["de opa", "the grandfather"],
-        ["de oma", "the grandmother"]
+        [
+          "de vader",
+          "the father"
+        ],
+        [
+          "de moeder",
+          "the mother"
+        ],
+        [
+          "de zoon",
+          "the son"
+        ],
+        [
+          "de dochter",
+          "the daughter"
+        ],
+        [
+          "de broer",
+          "the brother"
+        ],
+        [
+          "de zus",
+          "the sister"
+        ],
+        [
+          "de opa",
+          "the grandfather"
+        ],
+        [
+          "de oma",
+          "the grandmother"
+        ]
       ]
     },
     {
@@ -126,12 +424,30 @@
       "title": "Maak goede woorden",
       "en": "Make the right words",
       "items": [
-        { "a": "moeder", "hint": "mother" },
-        { "a": "vader", "hint": "father" },
-        { "a": "broer", "hint": "brother" },
-        { "a": "dochter", "hint": "daughter" },
-        { "a": "familie", "hint": "family" },
-        { "a": "ouders", "hint": "parents" }
+        {
+          "a": "moeder",
+          "hint": "mother"
+        },
+        {
+          "a": "vader",
+          "hint": "father"
+        },
+        {
+          "a": "broer",
+          "hint": "brother"
+        },
+        {
+          "a": "dochter",
+          "hint": "daughter"
+        },
+        {
+          "a": "familie",
+          "hint": "family"
+        },
+        {
+          "a": "ouders",
+          "hint": "parents"
+        }
       ]
     },
     {
@@ -140,10 +456,22 @@
       "title": "Jouw familie",
       "en": "Your family — say it out loud",
       "items": [
-        { "prompt": "Say: I have a brother and a sister.", "nl": "Ik heb een broer en een zus." },
-        { "prompt": "Say: My mother is called Anna.", "nl": "Mijn moeder heet Anna." },
-        { "prompt": "Say: We have two children.", "nl": "Wij hebben twee kinderen." },
-        { "prompt": "Ask someone their name.", "nl": "Hoe heet jij?" }
+        {
+          "prompt": "Say: I have a brother and a sister.",
+          "nl": "Ik heb een broer en een zus."
+        },
+        {
+          "prompt": "Say: My mother is called Anna.",
+          "nl": "Mijn moeder heet Anna."
+        },
+        {
+          "prompt": "Say: We have two children.",
+          "nl": "Wij hebben twee kinderen."
+        },
+        {
+          "prompt": "Ask someone their name.",
+          "nl": "Hoe heet jij?"
+        }
       ]
     }
   ]

@@ -223,6 +223,22 @@
   };
 
   /* ---------------- exercise kinds ---------------- */
+  const sfx = (ok) => window.LeerNL && window.LeerNL.sfx(ok ? "correct" : "wrong");
+
+  // Verdict + optional explanation (Dutch, with English underneath).
+  function feedback(ok, nlText, enText) {
+    return el("div", { class: `feedback ${ok ? "feedback--right" : "feedback--wrong"}`, role: "status" },
+      icon(ok ? "check_circle" : "cancel", "icon feedback__icon"),
+      el("div", { class: "feedback__body" },
+        el("b", { class: "feedback__verdict", text: ok ? "Goed! · Right!" : "Helaas · Not quite" }),
+        nlText ? el("span", { class: "feedback__nl body-large", lang: "nl", text: nlText }) : null,
+        enText ? el("span", { class: "feedback__en body-medium", text: enText }) : null));
+  }
+  function mark(li, ok) {
+    li.classList.add("is-answered", ok ? "is-right" : "is-wrong-answer");
+    sfx(ok);
+  }
+
   // Shared: render a list of option buttons for one item.
   function optionRow(options, correct, onPick, cls = "") {
     const btns = options.map((o, i) => el("button", {
@@ -234,6 +250,8 @@
           if (j === correct) b.classList.add("is-correct");
           else if (j === i) b.classList.add("is-wrong");
         });
+        btns[i].classList.add("is-picked");
+        btns[i].prepend(icon(ok ? "check" : "close", "icon option__mark"));
         onPick(ok, i);
       },
     }));
@@ -250,7 +268,13 @@
           const li = el("li", { class: `ex-item${clocks ? " has-clock" : ""}` });
           li.append(el("div", { class: "ex-item__body" },
             el("p", { class: "ex-item__q body-large", lang: "nl", text: it.q }),
-            optionRow(["waar", "niet waar"], it.a ? 0 : 1, (ok) => { li.classList.add("is-answered"); t.answer(ok); }, "option--seg"),
+            optionRow(["waar", "niet waar"], it.a ? 0 : 1, (ok) => {
+              mark(li, ok);
+              li.querySelector(".ex-item__body").append(feedback(ok,
+                it.why ? it.why.nl : (ok ? null : `Het is ${it.a ? "waar" : "niet waar"}.`),
+                it.why ? it.why.en : (ok ? null : `It's ${it.a ? "true" : "not true"}.`)));
+              t.answer(ok);
+            }, "option--seg"),
             trans), ...(clocks ? [clocks] : []));
           return li;
         })), t.foot);
@@ -265,12 +289,15 @@
           const li = el("li", { class: `ex-item${clocks ? " has-clock" : ""}` });
           li.append(el("div", { class: "ex-item__body" },
             q ? el("p", { class: "ex-item__q body-large", lang: "nl" }, q.nodes) : null,
-            optionRow(it.options, it.a, (ok) => {
-              li.classList.add("is-answered");
+            optionRow(it.options, it.a, (ok, i) => {
+              mark(li, ok);
               if (q) { q.blank.textContent = it.options[it.a]; q.blank.classList.add(ok ? "is-correct" : "is-wrong"); }
+              const filled = it.q ? it.q.replace("___", it.options[it.a]).replace(/\s*\n\s*/g, " ").replace(/\s+([.!?,])/g, "$1") : null;
+              const nlText = it.why ? it.why.nl
+                : (!ok ? (filled ? `Goed is: ${filled}` : `Goed is: ${it.options[it.a]}`) : null);
+              li.querySelector(".ex-item__body").append(feedback(ok, nlText, it.why ? it.why.en : it.en));
               t.answer(ok);
-            }),
-            it.en ? el("span", { class: "ex-item__en en body-medium", text: it.en }) : null), ...(clocks ? [clocks] : []));
+            })), ...(clocks ? [clocks] : []));
           return li;
         })), t.foot);
     },
@@ -281,7 +308,11 @@
         el("ol", { class: "ex-list ex-list--grid" }, s.items.map((it) => {
           const li = el("li", { class: "ex-item ex-item--listen card" },
             audioBtn(it.audio, "icon-btn--lg", "audio clip", "listen"),
-            optionRow(it.options, it.a, (ok) => { li.classList.add("is-answered"); t.answer(ok); }));
+            optionRow(it.options, it.a, (ok) => {
+              mark(li, ok);
+              li.append(feedback(ok, ok ? null : `Je hoorde: ${it.options[it.a]}`, ok ? null : `You heard: ${it.options[it.a]}`));
+              t.answer(ok);
+            }));
           return li;
         })), t.foot);
     },
@@ -301,10 +332,12 @@
         }
         const id = btn.dataset.id;
         if (id === picked.dataset.id) {
-          [btn, picked].forEach((b) => { b.classList.remove("is-selected"); b.classList.add("is-correct"); b.disabled = true; });
+          [btn, picked].forEach((b) => { b.classList.remove("is-selected"); b.classList.add("is-correct", "is-picked"); b.disabled = true; });
+          sfx(true);
           t.answer(firstTry.has(Number(id)));
         } else {
           firstTry.delete(Number(id)); firstTry.delete(Number(picked.dataset.id));
+          sfx(false);
           [btn, picked].forEach((b) => { b.classList.remove("is-selected"); b.classList.add("is-wrong"); setTimeout(() => b.classList.remove("is-wrong"), 600); });
         }
         picked = null;
@@ -335,8 +368,10 @@
           const finish = () => {
             const ok = typed.map((b) => b.textContent).join("") === target;
             li.classList.add("is-answered", ok ? "is-correct" : "is-wrong");
+            sfx(ok);
+            li.append(feedback(ok, null, null));
             tiles.forEach((b) => (b.disabled = true)); back.disabled = true;
-            if (!ok) li.append(el("p", { class: "body-medium" }, "Goed is · Correct: ", el("b", { lang: "nl", text: target })));
+            if (!ok) li.querySelector(".feedback__body").append(el("span", { class: "feedback__nl body-large", lang: "nl" }, "Goed is: ", el("b", { text: target })));
             t.answer(ok);
           };
           tiles.forEach((b) => b.addEventListener("click", () => {

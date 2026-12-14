@@ -184,6 +184,9 @@
         b.addEventListener("click", () => {
           const ok = j === current.index;
           total++; if (ok) right++;
+          api.sfx && api.sfx(ok ? "correct" : "wrong");
+          b.classList.add("is-picked");
+          b.insertAdjacentHTML("afterbegin", `<svg class="icon option__mark" aria-hidden="true"><use href="/assets/icons/icons.svg#${ok ? "check" : "close"}"/></svg>`);
           [...opts.children].forEach((x, k) => {
             x.disabled = true;
             if (k === current.index) x.classList.add("is-correct");
