@@ -1,0 +1,68 @@
+{
+  "station": "Utrecht Centraal",
+  "note": "Simplified layout. Announcements are built from separately recorded pieces (audio/station/<slug>.nl.mp3), like real station announcements.",
+  "islands": [
+    { "tracks": ["5", "7"] },
+    { "tracks": ["8", "11"] },
+    { "tracks": ["12", "14"] },
+    { "tracks": ["15", "18"] },
+    { "tracks": ["19", "20"] },
+    { "tracks": ["21"] }
+  ],
+  "types": {
+    "intercity": { "nl": "intercity", "en": "intercity", "piece": "deIntercity", "piece2": "nemenIntercity", "piece3": "metDeIntercity" },
+    "sprinter": { "nl": "sprinter", "en": "local train (sprinter)", "piece": "deSprinter", "piece2": "nemenSprinter", "piece3": "metDeSprinter" }
+  },
+  "destinations": [
+    { "nl": "Amersfoort Centraal", "en": "Amersfoort Central", "types": ["intercity", "sprinter"], "via": ["Zwolle", "Deventer"] },
+    { "nl": "Zwolle", "en": "Zwolle", "types": ["intercity"] },
+    { "nl": "Deventer", "en": "Deventer", "types": ["intercity"] },
+    { "nl": "Amsterdam Centraal", "en": "Amsterdam Central", "types": ["intercity", "sprinter"] },
+    { "nl": "Schiphol Airport", "en": "Schiphol Airport", "types": ["intercity"] },
+    { "nl": "Rotterdam Centraal", "en": "Rotterdam Central", "types": ["intercity"] },
+    { "nl": "Den Haag Centraal", "en": "The Hague Central", "types": ["intercity"] },
+    { "nl": "Gouda", "en": "Gouda", "types": ["sprinter"], "via": ["Leiden Centraal"] },
+    { "nl": "Leiden Centraal", "en": "Leiden Central", "types": ["intercity"] },
+    { "nl": "Arnhem Centraal", "en": "Arnhem Central", "types": ["intercity"], "via": ["Nijmegen"] },
+    { "nl": "Nijmegen", "en": "Nijmegen", "types": ["intercity"] },
+    { "nl": "Eindhoven Centraal", "en": "Eindhoven Central", "types": ["intercity"] },
+    { "nl": "Den Bosch", "en": "Den Bosch ('s-Hertogenbosch)", "types": ["intercity", "sprinter"], "via": ["Eindhoven Centraal"] }
+  ],
+  "pieces": {
+    "letOp": { "nl": "Let op!", "en": "Attention!" },
+    "deIntercity": { "nl": "De intercity naar", "en": "The intercity to" },
+    "deSprinter": { "nl": "De sprinter naar", "en": "The local train to" },
+    "van": { "nl": "van", "en": "of (the train at)" },
+    "vertrektVanSpoor": { "nl": "vertrekt van spoor", "en": "departs from platform" },
+    "inPlaatsVanSpoor": { "nl": "in plaats van spoor", "en": "instead of platform" },
+    "heeftOngeveer": { "nl": "heeft ongeveer", "en": "has about" },
+    "minutenVertraging": { "nl": "minuten vertraging", "en": "minutes delay" },
+    "rijdtVandaagNiet": { "nl": "rijdt vandaag niet.", "en": "is not running today." },
+    "reizigersNaar": { "nl": "Reizigers naar", "en": "Passengers for" },
+    "nemenIntercity": { "nl": "nemen de intercity van", "en": "take the intercity of" },
+    "nemenSprinter": { "nl": "nemen de sprinter van", "en": "take the local train of" },
+    "vanafSpoor": { "nl": "vanaf spoor", "en": "from platform" },
+    "reizenVia": { "nl": "reizen via", "en": "travel via" },
+    "enStappenOver": { "nl": "en stappen daar over.", "en": "and change trains there." },
+    "metDeIntercity": { "nl": "met de intercity van", "en": "with the intercity of" },
+    "metDeSprinter": { "nl": "met de sprinter van", "en": "with the local train of" },
+    "staatKlaarOpSpoor": { "nl": "staat klaar op spoor", "en": "is ready at platform" },
+    "vertrektOverTweeMinuten": { "nl": "vertrekt over twee minuten.", "en": "leaves in two minutes." },
+    "a": { "nl": "a", "en": "a (front part)", "say": "aa" },
+    "b": { "nl": "b", "en": "b (back part)", "say": "bee" }
+  },
+  "levels": [
+    { "id": 1, "nl": "Instappen", "en": "Getting started", "board": "live", "subtitles": true, "speed": 8,
+      "events": ["change"], "distractors": 0, "rounds": 3,
+      "info": "The board shows every change. Listen along and walk to the right platform." },
+    { "id": 2, "nl": "Goed luisteren", "en": "Listen carefully", "board": "planned", "subtitles": false, "speed": 9,
+      "events": ["change", "delay", "change+delay"], "distractors": 1, "rounds": 3,
+      "info": "The board only shows the original plan. Changes are only in the announcements." },
+    { "id": 3, "nl": "Alleen je oren", "en": "Only your ears", "board": "blank", "subtitles": false, "speed": 10,
+      "events": ["ready", "ready+change", "ready+delay"], "distractors": 2, "rounds": 3,
+      "info": "No platforms on the board. You'll hear where your train goes." },
+    { "id": 4, "nl": "Spitsuur", "en": "Rush hour", "board": "blank", "subtitles": false, "speed": 11,
+      "events": ["cancel", "transfer", "ready+change+delay"], "distractors": 3, "rounds": 3,
+      "info": "Busy! Trains get cancelled and you may have to change trains." }
+  ]
+}

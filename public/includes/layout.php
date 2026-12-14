@@ -140,6 +140,29 @@ function landing_audio_needs(): array
     return $need;
 }
 
+/** Dutch number words (tweeëntwintig). Keep in sync with dutchNumber() in spel.js / station.js. */
+function dutch_number(int $n): string
+{
+    $units = ['', 'een', 'twee', 'drie', 'vier', 'vijf', 'zes', 'zeven', 'acht', 'negen'];
+    $teens = ['tien', 'elf', 'twaalf', 'dertien', 'veertien', 'vijftien', 'zestien', 'zeventien', 'achttien', 'negentien'];
+    $tens  = ['', '', 'twintig', 'dertig', 'veertig', 'vijftig', 'zestig', 'zeventig', 'tachtig', 'negentig'];
+    if ($n < 10) { return $units[$n] ?: 'nul'; }
+    if ($n < 20) { return $teens[$n - 10]; }
+    $u = $n % 10; $t = intdiv($n, 10);
+    if (!$u) { return $tens[$t]; }
+    return $units[$u] . (str_ends_with($units[$u], 'e') ? 'ën' : 'en') . $tens[$t];
+}
+
+/** Station game: every announcement piece, destination and number 5–59 (Dutch voice only). */
+function station_audio_needs(array $station): array
+{
+    $need = ['native' => [], 'accent' => []];
+    foreach ($station['pieces'] as $p) { $need['native'][audio_slug($p['nl'])] = $p['nl']; }
+    foreach ($station['destinations'] as $d) { $need['native'][audio_slug($d['nl'])] = $d['nl']; }
+    for ($n = 5; $n <= 59; $n++) { $w = dutch_number($n); $need['native'][audio_slug($w)] = $w; }
+    return $need;
+}
+
 function audio_file(string $folder, string $slug, string $variant): string
 {
     return $folder . '/' . $slug . ($variant === 'native' ? '.nl.mp3' : '.mp3');

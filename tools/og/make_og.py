@@ -98,6 +98,8 @@ def main():
          "Every Dutch letter and sound — listen, then say it yourself.", "ui", "sunny", ("tc", "ontc"))
     card("spel", "Spel · Game", "Zinnenmixer",
          "Record words in your own voice — the game mixes them into new sentences.", "mix", "softBurst", ("tc", "ontc"))
+    card("station", "Spel · Game", "Op tijd!",
+         "Utrecht Centraal: listen to Dutch train announcements and get to the right platform in time.", "7b", "softBurst", ("tc", "ontc"))
     for theme in themes["themes"]:
         review = theme.get("kind") == "review"
         label = "Herhaling" if review else f"Thema {theme['id']}"

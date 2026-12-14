@@ -23,6 +23,10 @@ if ($uitspraak) {
     $groups[] = ['id' => 'letters', 'title' => 'Letters · Letter names for "Spel je naam"', 'needs' => letters_audio_needs($uitspraak)];
     $groups[] = ['id' => 'klanken', 'title' => 'Klanken · Words for the sound drill "Wat hoor je?"', 'needs' => drill_audio_needs($uitspraak)];
 }
+$station = load_json('station.json');
+if ($station) {
+    $groups[] = ['id' => 'station', 'title' => 'Station · Announcement pieces for "Op tijd!" (announcer voice; say a = "aa", b = "bee")', 'needs' => station_audio_needs($station)];
+}
 foreach ($themes['themes'] as $theme) {
     foreach ($theme['lessons'] as $meta) {
         $lesson = load_json('lessons/' . $meta['id'] . '.json');
