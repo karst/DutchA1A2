@@ -91,6 +91,14 @@ def main():
         groups, header = [(segs[0][0], segs[-1][1], len(segs))], 0
     else:
         segs = clean(tmp, gap=0.25)
+        # drop breaths / clicks: pieces far quieter than the speech in this recording
+        from seg import vol
+        means = [vol(tmp, a, b)[0] for a, b in segs]
+        med = float(np.median(means))
+        dropped = [round(b - a, 2) for (a, b), m in zip(segs, means) if m < med - 12]
+        segs = [sg for sg, m in zip(segs, means) if m >= med - 12]
+        if dropped:
+            print(f"  ignored {len(dropped)} quiet piece(s) (breath/noise), durations {dropped}")
         header, groups = align(segs, len(texts), ideal=ideal)
     sizes = [c for *_, c in groups]
     print(f"{os.path.basename(src)}: {len(segs)} pieces -> {len(groups)} lines (header pieces skipped: {header}; "
