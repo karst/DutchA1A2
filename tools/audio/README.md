@@ -2,7 +2,7 @@
 
 Standing rules for every recording on the site:
 
-- **Same loudness everywhere:** every clip is -18 LUFS (EBU R128), verified on the finished MP3 (±0.3 LU, fallback gentle peak compression for hard consonants). All files together stay within ~0.6 LU.
+- **Same level across sessions:** one gain per recording (WAV), so words from one session keep their natural differences. The gain puts the room noise at -54 dBFS in every session (the reference point), while the session's speech stays within -18 ± 2.5 LUFS. Soft single-word redo's are lifted to at least -20.5 LUFS. `--drop-db N` (default 12) sets how far below the median a piece may be before it counts as breath; use 20 when soft words (h-, k-) get dropped.
 - **Hum removal:** high-pass 60 Hz (4th order) + narrow double notches at 41/81/122/204/231 Hz (the fan in the recording room). No broadband noise reduction — it dulls s/f/ch.
 - Mono, 44.1 kHz, 112 kbps MP3, 0.1 s lead-in / 0.12 s tail with soft fades.
 

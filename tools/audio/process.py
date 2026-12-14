@@ -1,6 +1,6 @@
 """
 Recording pipeline (standing rule): de-hum/denoise -> split on pauses -> take last N clips
--> per clip: pad + fades -> loudness to TARGET LUFS (EBU R128) with true-peak-safe limiting
+-> ONE gain per recording session (all speech together to TARGET LUFS) -> per clip: pad + fades + peak limiter
 -> MP3 -> re-measure the MP3 and report.
 
 usage: python3 process.py <src.wav> <lines.txt> <outdir> <native|accent> [--only N] [--dry]
@@ -14,7 +14,9 @@ from align import align, check
 
 SR = 44100
 TARGET = -18.0          # LUFS, same for every clip on the site (±0.3 verified on the MP3)
-CEILING_DB = -1.5       # dBFS limiter ceiling
+NOISE_TARGET = -54.0    # dBFS room noise after gain: the reference point, same in every session
+SPEECH_WINDOW = 2.5     # a session's speech may sit at most this far from TARGET
+CEILING_DB = -1.5      # dBFS limiter ceiling
 def _notch(f, w):  # applied twice for depth; fan tones drift a little, so a few Hz wide
     return f"bandreject=f={f}:width_type=h:w={w},bandreject=f={f}:width_type=h:w={w}"
 FILTER = ",".join([
@@ -95,8 +97,9 @@ def main():
         from seg import vol
         means = [vol(tmp, a, b)[0] for a, b in segs]
         med = float(np.median(means))
-        dropped = [round(b - a, 2) for (a, b), m in zip(segs, means) if m < med - 12]
-        segs = [sg for sg, m in zip(segs, means) if m >= med - 12]
+        drop = float(sys.argv[sys.argv.index("--drop-db") + 1]) if "--drop-db" in sys.argv else 12
+        dropped = [round(b - a, 2) for (a, b), m in zip(segs, means) if m < med - drop]
+        segs = [sg for sg, m in zip(segs, means) if m >= med - drop]
         if dropped:
             print(f"  ignored {len(dropped)} quiet piece(s) (breath/noise), durations {dropped}")
         header, groups = align(segs, len(texts), ideal=ideal)
@@ -104,34 +107,33 @@ def main():
     print(f"{os.path.basename(src)}: {len(segs)} pieces -> {len(groups)} lines (header pieces skipped: {header}; "
           f"parts per line: " + ", ".join(f"{k}x{sizes.count(k)}" for k in (1, 2, 3) if sizes.count(k)) + ")")
     x = read_f32(tmp)
-    report = []
+    clips, report = [], []
     for (a, b, _), t in zip(groups, texts):
-        clip = fade(x[max(0, int((a - 0.1) * SR)): int((b + 0.12) * SR)])
-        name = f"{slug(t)}{'.nl' if variant == 'native' else ''}.mp3"
-        report.append((t, round(b - a, 2), name))
-        if dry:
-            continue
+        clips.append(fade(x[max(0, int((a - 0.1) * SR)): int((b + 0.12) * SR)]))
+        report.append((t, round(b - a, 2), f"{slug(t)}{'.nl' if variant == 'native' else ''}.mp3"))
+    # ONE gain for the whole recording session: the speech of all lines together goes to TARGET.
+    # Every word gets the same boost, so soft words (and the room noise) aren't pushed up on their own.
+    # The gain is chosen so the room noise lands on NOISE_TARGET (same hiss level in every session),
+    # but the session's speech must stay within TARGET ± SPEECH_WINDOW.
+    speech = np.concatenate([x[int(a * SR): int(b * SR)] for a, b, _ in groups])
+    edges = [0.0] + [t for a, b in segs for t in (a, b)] + [len(x) / SR]
+    gaps = [(edges[i] + 0.15, edges[i + 1] - 0.15) for i in range(0, len(edges), 2) if edges[i + 1] - edges[i] > 0.5]
+    noise = np.concatenate([x[int(a * SR): int(b * SR)] for a, b in gaps])
+    noise_db = 20 * np.log10(np.sqrt(np.mean(noise ** 2)) + 1e-12)
+    sp = lufs(speech)
+    gain_db = float(np.clip(NOISE_TARGET - noise_db, TARGET - SPEECH_WINDOW - sp, TARGET + SPEECH_WINDOW - sp))
+    print(f"  session gain {gain_db:+.1f} dB: noise {noise_db:.1f} -> {noise_db + gain_db:.1f} dBFS, speech {sp:.1f} -> {sp + gain_db:.1f} LUFS")
+    if not dry:
         os.makedirs(outdir, exist_ok=True)
-        out = os.path.join(outdir, name)
-        src_clip = clip
-        for attempt in range(2):                 # 2nd attempt: tame sharp peaks (hard k/t/p) first
-            gain_db = TARGET - lufs(src_clip)
-            for _ in range(6):                   # correct until the finished MP3 is on target
-                encode(limit(src_clip * 10 ** (gain_db / 20)), out)
-                diff = TARGET - lufs(read_f32(out))
-                if abs(diff) <= 0.3:
-                    break
-                gain_db += diff
-            if abs(diff) <= 0.3:
-                break
-            src_clip = compress(clip)
+        for c, (t, d, n) in zip(clips, report):
+            encode(limit(c * 10 ** (gain_db / 20)), os.path.join(outdir, n))
     louds = []
     for t, d, n in report:
         L = lufs(read_f32(os.path.join(outdir, n))) if not dry else float("nan")
         louds.append(L)
         print(f"  {d:5.2f}s  {t:<28} -> {n:<34} {L:6.1f} LUFS")
     if not dry:
-        print(f"  loudness range: {min(louds):.1f} .. {max(louds):.1f} LUFS (target {TARGET})")
+        print(f"  per-word loudness: {min(louds):.1f} .. {max(louds):.1f} LUFS (one gain per session, so words keep their natural differences)")
 
 if __name__ == "__main__":
     main()
