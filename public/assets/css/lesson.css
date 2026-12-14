@@ -275,3 +275,8 @@
 .feedback__en { opacity: .85; }
 @keyframes feedback-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } to { opacity: 1; transform: none; } }
 .ex-item--listen .feedback, .ex-item--spell .feedback { text-align: left; justify-self: stretch; }
+
+/* In exercises the part of the day ('s middags…) would give the answer away:
+   hide it until the question is answered, then show it as confirmation. */
+.ex-item:not(.is-answered) .clock__part { visibility: hidden; }
+.ex-item.is-answered .clock__part { animation: feedback-in 320ms var(--md-sys-motion-spring-default-spatial); }
