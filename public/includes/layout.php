@@ -383,7 +383,7 @@ function page_start(string $title, array $opts = []): void
     </a>
     <div class="top-app-bar__spacer"></div>
     <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)"><?= icon('slow_motion_video') ?></button>
-    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php" data-unlock="zinnenmixer"><?= icon('casino') ?><span>Spel</span></a>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/spellen.php"><?= icon('casino') ?><span>Spel</span></a>
     <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
     <a class="btn btn--text btn--sm state-layer top-link top-link--dict" href="/woordenboek.php"><?= icon('menu_book') ?><span>Woorden</span></a>
     <?= points_chip() ?>

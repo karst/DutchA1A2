@@ -99,6 +99,7 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── index.php / index.html            # landing page
 │   ├── thema.php, les.php                # theme overview + lessons (data/lessons/*.json)
 │   ├── uitspraak.php, spel.php           # pronunciation, Zinnenmixer game
+│   ├── spellen.php                       # games landing page (top-bar "Spel"): Zinnenmixer, Op tijd!, Kruiswoordpuzzel
 │   ├── station.php                       # "Op tijd!" station game
 │   ├── theorie.php                       # car theory exam practice (concept)
 │   ├── bronnen.php                       # sources / credits page

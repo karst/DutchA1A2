@@ -104,6 +104,8 @@ def main():
          "Move your lessons, profile and recordings between phone and computer with one small file.", "1:1", "sunny", ("pc", "onpc"))
     card("theorie", "Theorie · CBR · Licence B", "Theorie-examen",
          "Practise the Dutch car theory exam: random priority junctions, rules and a mock exam.", "B", "clover4", ("tc", "ontc"))
+    card("spellen", "Spel · Game · Spelling", "Spellen",
+         "Play with the Dutch you know: a sentence mixer, a station game and a crossword.", "spel", "softBurst", ("tc", "ontc"))
     card("woordenboek", "Woordenboek · Dictionary", "Woordenboek",
          "Look up Dutch and English words — lesson words with pronunciation and audio, plus your Duolingo words.", "a-z", "flower", ("tc", "ontc"))
     card("kruiswoord", "Spel · Game", "Kruiswoordpuzzel",

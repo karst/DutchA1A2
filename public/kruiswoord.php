@@ -33,7 +33,7 @@ page_start('Kruiswoordpuzzel · Crossword', [
     'og_title'    => 'Kruiswoordpuzzel · Dutch crossword',
     'description' => 'A new Dutch crossword every time, made from the words you know. Read the English clue, type the Dutch word.',
     'og_image'    => 'kruiswoord',
-    'back'    => '/',
+    'back'    => '/spellen.php',
     'styles'  => ['/assets/css/kruiswoord.css'],
     'scripts' => ['/assets/js/woorden.js', '/assets/js/kruiswoord.js'],
     'unlock'  => 'kruiswoord',
