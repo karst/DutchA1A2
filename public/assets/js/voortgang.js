@@ -6,8 +6,8 @@
      profiel.json             Zinnenmixer profile (localStorage "leernl-profiel"), only if filled in
      opnames/index.json       [{ id, file, sampleRate }]
      opnames/<n>-<id>.wav     Zinnenmixer recordings (IndexedDB "leernl-zinnenmixer", 16-bit mono WAV)
-   Import reads stored and deflated entries (deflate via DecompressionStream), so a file that was
-   unzipped and zipped again still works. Nothing leaves the device unless the user shares the file.
+   The format itself (writing, reading, upgrades, renamed ids) lives in voortgang-format.js and is
+   tested by tools/test/progress-file.mjs. Nothing leaves the device unless the user shares the file.
    ========================================================================== */
 (() => {
   "use strict";
@@ -16,7 +16,6 @@
   const api = window.LeerNL || { toast: () => {}, sfx: () => {} };
   const $ = (s) => root.querySelector(s);
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-  const FORMAT = "leernl-voortgang", VERSION = 1, EXT = ".leernl";
   const PROGRESS_KEY = "leernl-voortgang", PROFILE_KEY = "leernl-profiel", DB_NAME = "leernl-zinnenmixer";
 
   /* ---------------- device storage ---------------- */
@@ -50,94 +49,8 @@
     });
   }
 
-  /* ---------------- WAV ---------------- */
-  function toWav(clip) {
-    const data = clip.data, n = data.length, buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
-    const str = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
-    str(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); str(8, "WAVE"); str(12, "fmt ");
-    v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
-    v.setUint32(24, clip.sampleRate, true); v.setUint32(28, clip.sampleRate * 2, true);
-    v.setUint16(32, 2, true); v.setUint16(34, 16, true); str(36, "data"); v.setUint32(40, n * 2, true);
-    for (let i = 0; i < n; i++) { const x = Math.max(-1, Math.min(1, data[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true); }
-    return new Uint8Array(buf);
-  }
-  function fromWav(bytes) {
-    const v = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
-    const tag = (o) => String.fromCharCode(...bytes.subarray(o, o + 4));
-    if (tag(0) !== "RIFF" || tag(8) !== "WAVE") throw new Error("not a wav");
-    let o = 12, sr = 0, bits = 16, ch = 1;
-    while (o + 8 <= bytes.length) {
-      const id = tag(o), size = v.getUint32(o + 4, true);
-      if (id === "fmt ") { ch = v.getUint16(o + 10, true); sr = v.getUint32(o + 12, true); bits = v.getUint16(o + 22, true); }
-      if (id === "data") {
-        if (bits !== 16) throw new Error("16-bit only");
-        const frames = Math.floor(size / 2 / ch), out = new Float32Array(frames);
-        for (let i = 0; i < frames; i++) out[i] = v.getInt16(o + 8 + i * 2 * ch, true) / 0x8000;
-        return { sampleRate: sr, data: out };
-      }
-      o += 8 + size + (size & 1);
-    }
-    throw new Error("no data chunk");
-  }
-
-  /* ---------------- ZIP (store) writer + reader ---------------- */
-  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
-  const crc32 = (b) => { let c = 0xffffffff; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
-  const enc = new TextEncoder(), dec = new TextDecoder();
-  function zip(files) {                       // files: [{ name, data: Uint8Array }]
-    const parts = [], central = [];
-    let offset = 0;
-    const now = new Date();
-    const dosTime = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
-    const dosDate = ((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
-    for (const f of files) {
-      const name = enc.encode(f.name), crc = crc32(f.data), size = f.data.length;
-      const lh = new DataView(new ArrayBuffer(30));
-      lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
-      lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true); lh.setUint32(14, crc, true);
-      lh.setUint32(18, size, true); lh.setUint32(22, size, true); lh.setUint16(26, name.length, true); lh.setUint16(28, 0, true);
-      parts.push(new Uint8Array(lh.buffer), name, f.data);
-      const ch = new DataView(new ArrayBuffer(46));
-      ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true);
-      ch.setUint16(12, dosTime, true); ch.setUint16(14, dosDate, true); ch.setUint32(16, crc, true);
-      ch.setUint32(20, size, true); ch.setUint32(24, size, true); ch.setUint16(28, name.length, true);
-      ch.setUint32(42, offset, true);
-      central.push(new Uint8Array(ch.buffer), name);
-      offset += 30 + name.length + size;
-    }
-    const cdSize = central.reduce((a, b) => a + b.length, 0);
-    const end = new DataView(new ArrayBuffer(22));
-    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
-    end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
-    return new Blob([...parts, ...central, new Uint8Array(end.buffer)], { type: "application/zip" });
-  }
-  async function unzip(bytes) {               // → Map(name → Uint8Array)
-    const v = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
-    let e = -1;
-    for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--) if (v.getUint32(i, true) === 0x06054b50) { e = i; break; }
-    if (e < 0) throw new Error("zip");
-    const count = v.getUint16(e + 10, true);
-    let p = v.getUint32(e + 16, true);
-    const out = new Map();
-    for (let k = 0; k < count; k++) {
-      if (v.getUint32(p, true) !== 0x02014b50) throw new Error("zip");
-      const method = v.getUint16(p + 10, true), csize = v.getUint32(p + 20, true);
-      const nlen = v.getUint16(p + 28, true), xlen = v.getUint16(p + 30, true), clen = v.getUint16(p + 32, true);
-      const lho = v.getUint32(p + 42, true);
-      const name = dec.decode(bytes.subarray(p + 46, p + 46 + nlen));
-      const start = lho + 30 + v.getUint16(lho + 26, true) + v.getUint16(lho + 28, true);
-      const raw = bytes.subarray(start, start + csize);
-      if (!name.endsWith("/")) {
-        if (method === 0) out.set(name, raw);
-        else if (method === 8 && window.DecompressionStream) {
-          const ds = new Blob([raw]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
-          out.set(name, new Uint8Array(await new Response(ds).arrayBuffer()));
-        } else throw new Error("compression");
-      }
-      p += 46 + nlen + xlen + clen;
-    }
-    return out;
-  }
+  const F = window.LeerNLFormat;
+  const ALIASES = (() => { try { return JSON.parse(document.querySelector('meta[name="leernl-aliases"]').content); } catch { return null; } })();
 
   /* ---------------- summary of what's on this device ---------------- */
   const progressCount = (p) => Object.keys(p || {}).length;
@@ -165,22 +78,10 @@
   async function refreshHere() { describe($(".vg-here"), await deviceState()); }
 
   /* ---------------- export ---------------- */
-  const stamp = () => { const d = new Date(), z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
   async function buildFile() {
     const s = await deviceState();
-    const files = [];
-    const ids = Object.keys(s.recs);
-    const index = ids.map((id, i) => ({ id, file: `opnames/${String(i + 1).padStart(3, "0")}-${id.replace(/[^a-z0-9-]+/gi, "_").slice(0, 40)}.wav`, sampleRate: s.recs[id].sampleRate }));
-    const manifest = { format: FORMAT, version: VERSION, app: "Leer NL", site: location.origin, created: new Date().toISOString(),
-      contents: { lessons: progressCount(s.progress), profile: !!s.profile, recordings: ids.length } };
-    files.push({ name: "manifest.json", data: enc.encode(JSON.stringify(manifest, null, 2)) });
-    files.push({ name: "voortgang.json", data: enc.encode(JSON.stringify(s.progress, null, 2)) });
-    if (s.profile) files.push({ name: "profiel.json", data: enc.encode(JSON.stringify(s.profile, null, 2)) });
-    if (ids.length) {
-      files.push({ name: "opnames/index.json", data: enc.encode(JSON.stringify(index, null, 2)) });
-      index.forEach((it) => files.push({ name: it.file, data: toWav(s.recs[it.id]) }));
-    }
-    return { blob: zip(files), name: `leernl-voortgang-${stamp()}${EXT}`, manifest };
+    const f = F.write(s, { site: location.origin });
+    return { blob: new Blob([f.bytes], { type: "application/zip" }), name: f.name, manifest: f.manifest };
   }
   function download(blob, name) {
     const a = document.createElement("a");
@@ -194,7 +95,7 @@
     api.toast(`Opgeslagen als ${f.name} · Saved`);
   });
   const shareBtn = $(".vg-share");
-  const canShareFiles = (() => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File(["x"], "t" + EXT, { type: "application/octet-stream" })] })); } catch { return false; } })();
+  const canShareFiles = (() => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File(["x"], "t" + F.EXT, { type: "application/octet-stream" })] })); } catch { return false; } })();
   if (canShareFiles) shareBtn.hidden = false;
   shareBtn.addEventListener("click", async () => {
     const f = await buildFile();
@@ -223,25 +124,17 @@
     box.append(fb); pending = null;
   }
   async function readFile(file) {
-    let entries;
-    try { entries = await unzip(new Uint8Array(await file.arrayBuffer())); }
-    catch { return fail("Dit is geen voortgangsbestand.", `"${file.name}" is not a Leer NL progress file (${EXT}).`); }
-    let manifest;
-    try { manifest = JSON.parse(dec.decode(entries.get("manifest.json"))); } catch { manifest = null; }
-    if (!manifest || manifest.format !== FORMAT) return fail("Dit is geen voortgangsbestand.", `"${file.name}" has no Leer NL manifest.`);
-    if (manifest.version > VERSION) return fail("Dit bestand is van een nieuwere versie.", "This file was made by a newer version of the site. Reload the page and try again.");
-    const parse = (n) => { try { return entries.has(n) ? JSON.parse(dec.decode(entries.get(n))) : null; } catch { return null; } };
-    const progress = parse("voortgang.json") || {};
-    const profile = parse("profiel.json");
-    const recs = {};
-    let bad = 0;
-    (parse("opnames/index.json") || []).forEach((it) => {
-      try { if (entries.has(it.file) && typeof it.id === "string") recs[it.id] = fromWav(entries.get(it.file)); else bad++; } catch { bad++; }
-    });
-    pending = { progress, profile, recs };
-    showPreview(file.name, manifest, bad);
+    let r;
+    try { r = await F.read(new Uint8Array(await file.arrayBuffer()), { aliases: ALIASES }); }
+    catch (err) {
+      const code = err && err.message;
+      if (code === "toonew") return fail("Dit bestand is van een nieuwere versie.", "This file was made by a newer version of the site. Reload this page (or clear the cache) and try again.");
+      return fail("Dit is geen voortgangsbestand.", `"${file.name}" is not a Leer NL progress file (${F.EXT}).`);
+    }
+    pending = { progress: r.progress, profile: r.profile, recs: r.recs };
+    showPreview(file.name, r.manifest, r.bad, r.newer, r.renamed);
   }
-  function showPreview(name, manifest, bad) {
+  function showPreview(name, manifest, bad, newer, renamed) {
     const box = $(".vg-preview"); box.hidden = false; box.replaceChildren();
     const card = make("div", "card vg-card");
     const when = new Date(manifest.created);
@@ -249,6 +142,8 @@
       make("p", "body-medium en", `Gemaakt op · Made on ${isNaN(when) ? "?" : when.toLocaleString()}`));
     const ul = make("ul", "vg-list"); describe(ul, pending); card.append(ul);
     if (bad) card.append(make("p", "body-medium vg-warn", `${bad} opname(s) konden niet gelezen worden · ${bad} recording(s) could not be read.`));
+    if (newer) card.append(make("p", "body-medium vg-warn", "Dit bestand komt van een nieuwere versie van de site. We nemen over wat deze pagina kent — herlaad de pagina om alles mee te nemen. · This file comes from a newer version of the site. We'll import what this page knows — reload the page to get everything."));
+    if (renamed) card.append(make("p", "body-medium en", "Some lessons or words have a new name since this file was made; they're moved to the new name automatically."));
 
     const opts = make("fieldset", "vg-opts");
     opts.append(make("legend", "label-large", "Wat wil je overnemen? · What do you want to import?"));
@@ -307,6 +202,6 @@
     }
   }
 
-  window.LeerNLVoortgang = { buildFile, unzip, fromWav, toWav };   // test hook
-  refreshHere();
+  window.LeerNLVoortgang = { buildFile, readFile };   // test hook
+  Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {}).then(refreshHere);
 })();

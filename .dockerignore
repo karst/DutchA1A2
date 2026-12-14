@@ -13,3 +13,4 @@ audio-src/
 Thumbs.db
 .DS_Store
 tools/
+tests/

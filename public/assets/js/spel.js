@@ -744,6 +744,6 @@
 
   /* ---------------- boot ---------------- */
   const boot = () => { renderProfile(); initTabs(); };
-  if (window.indexedDB) store.all().then((all) => { recs = all; boot(); }).catch(boot);
+  if (window.indexedDB) Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {}).then(() => store.all()).then((all) => { recs = all; boot(); }).catch(boot);
   else boot();
 })();

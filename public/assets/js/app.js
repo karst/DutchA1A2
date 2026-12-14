@@ -213,7 +213,46 @@
     open(requires) { return !requires || this.done(requires); },
   };
 
+  /* ---------------- Renamed ids (data/aliases.json via <meta name="leernl-aliases">) ----------------
+     Moves data stored under an old lesson/word/profile name to the new name, once, on every device.
+     Idempotent: only touches keys that still use an old name. spel.js waits for `migrated`. */
+  const migrated = (async () => {
+    let A = null;
+    try { A = JSON.parse(document.querySelector('meta[name="leernl-aliases"]').content); } catch { return; }
+    if (!A) return;
+    const resolve = (map, id) => { const seen = new Set(); while (map && Object.prototype.hasOwnProperty.call(map, id) && !seen.has(id)) { seen.add(id); id = map[id]; } return id; };
+    const moveLocal = (key, map, merge) => {
+      if (!map || !Object.keys(map).length) return;
+      try {
+        const o = JSON.parse(localStorage.getItem(key)); if (!o) return;
+        let changed = false; const out = {};
+        Object.entries(o).forEach(([k, v]) => { const nk = resolve(map, k); if (nk !== k) changed = true; out[nk] = nk in out ? merge(out[nk], v) : v; });
+        if (changed) localStorage.setItem(key, JSON.stringify(out));
+      } catch {}
+    };
+    moveLocal(PROGRESS_KEY, A.lessons, (a, b) => Math.min(a, b));
+    moveLocal("leernl-profiel", A.profile, (a, b) => a || b);
+    if (!A.words || !Object.keys(A.words).length || !window.indexedDB) return;
+    await new Promise((res) => {
+      const r = indexedDB.open("leernl-zinnenmixer", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("words");
+      r.onerror = () => res();
+      r.onsuccess = () => {
+        const d = r.result, t = d.transaction("words", "readwrite"), s = t.objectStore("words");
+        const c = s.openCursor();
+        const moves = [];
+        c.onsuccess = () => {
+          const cur = c.result;
+          if (cur) { const nk = resolve(A.words, cur.key); if (nk !== cur.key) moves.push([cur.key, nk, cur.value]); cur.continue(); return; }
+          moves.forEach(([ok, nk, v]) => { const g = s.get(nk); g.onsuccess = () => { if (!g.result) s.put(v, nk); s.delete(ok); }; });
+        };
+        t.oncomplete = () => { d.close(); res(); }; t.onerror = () => { d.close(); res(); };
+      };
+    });
+  })();
+
   window.LeerNL = {
+    migrated,
     rate,
     toast,
     sfx,

@@ -12,6 +12,6 @@ $tags = og_tags(
     'home'
 );
 // replace the plain description with the full set of tags
-$html = preg_replace('~^\s*<meta name="description"[^>]*>\n~m', $tags, $html, 1);
+$html = preg_replace('~^\s*<meta name="description"[^>]*>\n~m', alias_meta() . $tags, $html, 1);
 header('Content-Type: text/html; charset=utf-8');
 echo $html;

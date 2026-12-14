@@ -224,6 +224,17 @@ function site_url(): string
  * Open Graph / Twitter tags, so a pasted link shows a preview card (Discord, Telegram, WhatsApp, Signal, Slack …).
  * $image is a file name in /assets/og/ without .png.
  */
+/**
+ * Renamed lesson/word/profile ids (data/aliases.json) as a meta tag, only when there are any.
+ * app.js renames data already on the device; voortgang.js renames imported files.
+ */
+function alias_meta(): string
+{
+    $a = load_json('aliases.json') ?? [];
+    $map = array_filter(['lessons' => $a['lessons'] ?? [], 'words' => $a['words'] ?? [], 'profile' => $a['profile'] ?? []]);
+    return $map ? '  <meta name="leernl-aliases" content="' . h(json_encode($map, JSON_UNESCAPED_UNICODE)) . "\">\n" : '';
+}
+
 function og_tags(string $title, string $description, string $image = 'home'): string
 {
     $base = site_url();
@@ -262,7 +273,7 @@ function page_start(string $title, array $opts = []): void
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= h($title) ?> · Leer Nederlands</title>
-<?= og_tags($opts['og_title'] ?? $title, $opts['description'] ?? 'Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons.', $opts['og_image'] ?? 'home') ?>  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
+<?= alias_meta() ?><?= og_tags($opts['og_title'] ?? $title, $opts['description'] ?? 'Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons.', $opts['og_image'] ?? 'home') ?>  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a120e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>

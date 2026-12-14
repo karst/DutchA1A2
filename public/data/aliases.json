@@ -1,0 +1,6 @@
+{
+  "_readme": "Renamed ids: old id → new id. NEVER remove an entry. Lesson ids (t1-01 …) key the lesson progress, word ids (slug of the Dutch word) key the Zinnenmixer recordings, profile keys the profile fields. Applied when importing a .leernl file and once on every device that still has the old name. tools/test/progress-file.mjs fails when an id that was ever shipped disappears without an entry here.",
+  "lessons": {},
+  "words": {},
+  "profile": {}
+}

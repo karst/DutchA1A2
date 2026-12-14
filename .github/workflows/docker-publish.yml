@@ -27,6 +27,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Saved progress files (.leernl) must keep working: fails the build when an update
+      # would break them (lost lesson/word ids, missing upgrade step, unreadable old files).
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test progress file format
+        run: node tools/test/progress-file.mjs
+
       - name: Image name (ghcr requires lowercase)
         id: img
         run: echo "name=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"

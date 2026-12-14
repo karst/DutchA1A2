@@ -112,6 +112,8 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   │   ├── fonts/                        # Roboto Flex (variable)
 │   │   └── icons/                        # Material Symbols Rounded sprite + favicon
 │   └── audio/                            # self-recorded MP3s (see public/audio/README.md)
+├── tests/                                # known-ids.json + fixtures/ (frozen .leernl files)
+├── tools/test/progress-file.mjs          # progress file guard (runs in CI)
 ├── Dockerfile
 ├── compose.dev.yml
 └── docker-compose.example.yml
@@ -141,7 +143,14 @@ opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (Indexed
 
 Everything happens in the browser (own ZIP writer/reader, deflated entries are read via `DecompressionStream`);
 nothing is uploaded. Import shows a summary first and lets you merge or replace lessons, profile and recordings.
-Bump `version` and keep reading older versions when the format changes.
+**Keeping old files working** — `node tools/test/progress-file.mjs` runs in CI before every image build:
+- `tests/fixtures/` holds frozen files from every format version; they must keep importing.
+- The format lives in `public/assets/js/voortgang-format.js` (`VERSION`, `READERS`, `UPGRADES`). To change it:
+  bump `VERSION`, add `UPGRADES[old]`, add a `tests/fixtures/v<new>-sample.leernl`. Raise `minReader` only if
+  older pages would misread the file — otherwise they import what they know and ask to reload.
+- Renamed a lesson or Zinnenmixer word? Add `old → new` to `public/data/aliases.json` (never remove entries).
+  Imports and data already on devices are renamed automatically. The test fails when an id listed in
+  `tests/known-ids.json` disappears without an alias; after adding lessons/words run it once with `--update`.
 
 ## Audio
 

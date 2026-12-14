@@ -12,7 +12,7 @@ page_start('Voortgang opslaan · Save progress', [
     'description' => 'Move your lessons, profile and recordings between your phone and computer with one small file.',
     'og_image'    => 'voortgang',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/voortgang.css'],
-    'scripts'     => ['/assets/js/voortgang.js'],
+    'scripts'     => ['/assets/js/voortgang-format.js', '/assets/js/voortgang.js'],
 ]);
 ?>
   <main id="main" class="voortgang">
