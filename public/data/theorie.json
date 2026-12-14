@@ -1,0 +1,119 @@
+{
+  "status": "concept",
+  "exam": { "questions": 50, "minutes": 30, "pass": 44,
+    "nl": "Het CBR-theorie-examen auto (B) heeft sinds 7 april 2025 50 vragen in één geheel. Je hebt 30 minuten en je moet er minstens 44 goed hebben. Er zitten ook 2 testvragen in die niet meetellen. Je kunt het examen in het Nederlands of (tegen meerprijs) in het Engels doen.",
+    "en": "Since 7 April 2025 the CBR car theory exam (B) has 50 questions in one go. You get 30 minutes and need at least 44 right. There are also 2 test questions that don't count. You can take it in Dutch or (for a surcharge) in English." },
+  "chapters": [
+    { "id": "wet", "nl": "Wetgeving", "en": "Law and your licence", "points": [
+      { "nl": "Met rijbewijs B mag je een auto besturen met een toegestane maximummassa van ten hoogste 3500 kg en met hoogstens 8 zitplaatsen naast de bestuurder.",
+        "en": "Licence B lets you drive a car with a maximum authorised mass of up to 3,500 kg and at most 8 passenger seats besides the driver." },
+      { "nl": "Haal je je eerste rijbewijs op je 18e of later, dan ben je 5 jaar 'beginnend bestuurder'. Was je eerste rijbewijs van vóór je 18e (bijvoorbeeld AM), dan is dat 7 jaar.",
+        "en": "If you get your first licence at 18 or older, you are a 'novice driver' for 5 years. If your first licence was from before 18 (e.g. moped AM), it's 7 years." },
+      { "nl": "Alcohol: als beginnend bestuurder mag je niet rijden met meer dan 0,2 promille (88 µg/l adem). Daarna is de grens 0,5 promille (220 µg/l). Drugs in het verkeer zijn verboden; samen met alcohol is de grens voor iedereen 0,2 promille.",
+        "en": "Alcohol: as a novice driver you may not drive with more than 0.2 per mille (88 µg/l breath). After that the limit is 0.5 per mille (220 µg/l). Drugs in traffic are forbidden; combined with alcohol the limit is 0.2 per mille for everyone." },
+      { "nl": "Een motorvoertuig moet WA-verzekerd zijn (Wet aansprakelijkheidsverzekering motorrijtuigen).",
+        "en": "A motor vehicle must have third-party liability insurance (WAM)." },
+      { "nl": "De gordel is verplicht, voor jou en je passagiers. Een mobiel apparaat (telefoon) vasthouden tijdens het rijden is verboden.",
+        "en": "Seat belts are compulsory, for you and your passengers. Holding a mobile device (phone) while driving is forbidden." }
+    ]},
+    { "id": "voertuig", "nl": "Voertuigkennis", "en": "Your vehicle", "points": [
+      { "nl": "Banden: de profieldiepte moet minstens 1,6 mm zijn. Te lage bandenspanning geeft een langere remweg en meer verbruik.",
+        "en": "Tyres: tread depth must be at least 1.6 mm. Low tyre pressure means a longer braking distance and more fuel use." },
+      { "nl": "Het mistachterlicht gebruik je alleen als je minder dan 50 meter ver kunt zien door mist of sneeuwval.",
+        "en": "Use the rear fog light only when you can see less than 50 metres because of fog or snowfall." },
+      { "nl": "Rijhulpsystemen (ADAS) zoals adaptieve cruise control, rijstrookhulp en noodremassistent helpen je, maar jij blijft altijd verantwoordelijk. Ze werken niet in elke situatie (bijvoorbeeld bij slecht weer of vage strepen).",
+        "en": "Driver assistance systems (ADAS) such as adaptive cruise control, lane assist and emergency braking help you, but you always stay responsible. They don't work in every situation (e.g. bad weather or faded lines)." },
+      { "nl": "Een auto moet periodiek gekeurd worden (APK). Controleer zelf regelmatig verlichting, banden, ruitensproeiervloeistof en olie.",
+        "en": "A car needs periodic inspection (APK). Check lights, tyres, washer fluid and oil yourself regularly." }
+    ]},
+    { "id": "weg", "nl": "Gebruik van de weg", "en": "Using the road", "points": [
+      { "nl": "Houd zoveel mogelijk rechts.", "en": "Keep to the right as much as possible." },
+      { "nl": "Inhalen doe je links. Rechts inhalen mag alleen bij: een bestuurder die links is voorgesorteerd om links af te slaan, een tram, en in een file. Fietsers mogen andere bestuurders (geen fietsers) wel rechts inhalen.",
+        "en": "Overtake on the left. Passing on the right is only allowed: a driver who has moved left to turn left, a tram, and in a traffic jam. Cyclists may pass other drivers (not cyclists) on the right." },
+      { "nl": "Vlak voor of op een voetgangersoversteekplaats (zebrapad) mag je niet inhalen.",
+        "en": "Don't overtake just before or on a pedestrian crossing (zebra)." },
+      { "nl": "Maximumsnelheden voor een auto (als er geen borden staan): binnen de bebouwde kom 50 km/u, buiten de bebouwde kom 80 km/u, op een autoweg 100 km/u, op een autosnelweg 130 km/u, op een erf 15 km/u. Let op: op veel autosnelwegen geldt overdag (6–19 uur) 100 km/u via borden.",
+        "en": "Speed limits for a car (without signs): built-up area 50 km/h, outside built-up areas 80 km/h, 'autoweg' 100 km/h, motorway 130 km/h, residential zone (erf) 15 km/h. Note: on many motorways signs set 100 km/h during the day (6:00–19:00)." },
+      { "nl": "Met een aanhangwagen (tot 3500 kg) mag een personenauto maximaal 90 km/u. Vrachtauto's en bussen: 80 km/u (een T100-bus 100).",
+        "en": "With a trailer (up to 3,500 kg) a car may go at most 90 km/h. Lorries and buses: 80 km/h (a 'T100' bus 100)." },
+      { "nl": "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is.",
+        "en": "You must always be able to stop within the distance you can see to be clear." }
+    ]},
+    { "id": "voorrang", "nl": "Voorrang en voor laten gaan", "en": "Priority and giving way", "points": [
+      { "nl": "Op een kruispunt van gelijkwaardige wegen geef je voorrang aan bestuurders die van rechts komen. Ook fietsers en bromfietsers zijn bestuurders!",
+        "en": "At a junction of equal roads you give way to drivers coming from the right. Cyclists and moped riders are drivers too!" },
+      { "nl": "Uitzonderingen: wie op een onverharde weg rijdt, geeft voorrang aan wie op een verharde weg rijdt. En iedereen geeft voorrang aan de tram.",
+        "en": "Exceptions: someone on an unpaved road gives way to someone on a paved road. And everyone gives way to the tram." },
+      { "nl": "Verkeerstekens gaan boven die regels: haaientanden of het bord 'voorrang verlenen' (driehoek op de punt) of 'stop' betekenen dat jij voorrang geeft aan het verkeer op de kruisende weg.",
+        "en": "Traffic signs come before those rules: shark's teeth or the 'give way' sign (triangle on its point) or 'stop' mean you give way to traffic on the crossing road." },
+      { "nl": "Afslaan: wie afslaat, laat tegemoetkomend verkeer en verkeer op dezelfde weg naast of vlak achter zich (bijvoorbeeld een fietser rechts van je) voorgaan. Linksaf laat tegemoetkomend rechtsaf voorgaan. Dit geldt niet voor de tram.",
+        "en": "Turning: if you turn, let oncoming traffic and traffic on the same road beside or just behind you (e.g. a cyclist to your right) go first. Left-turners let oncoming right-turners go first. This doesn't apply to trams." },
+      { "nl": "Bijzondere manoeuvres — zoals wegrijden, achteruitrijden, keren of een uitrit verlaten — geven voorrang aan al het andere verkeer.",
+        "en": "Special manoeuvres — such as pulling away, reversing, turning round or leaving an exit/driveway — give way to all other traffic." },
+      { "nl": "Voetgangers op een zebrapad laat je voorgaan. Een voorrangsvoertuig (blauw zwaailicht én sirene) laat iedereen voorgaan.",
+        "en": "Let pedestrians on a zebra crossing go first. Everyone lets a priority vehicle (blue flashing light AND siren) go first." },
+      { "nl": "Binnen de bebouwde kom laat je een lijnbus wegrijden van een bushalte als de buschauffeur richting aangeeft.",
+        "en": "In a built-up area, let a bus pull away from a bus stop when the driver signals." },
+      { "nl": "Volgorde van gezag: aanwijzingen van een verkeersregelaar > verkeerslichten > verkeerstekens (borden, haaientanden) > verkeersregels (zoals 'rechts gaat voor').",
+        "en": "Order of authority: instructions from a traffic controller > traffic lights > traffic signs (signs, shark's teeth) > traffic rules (like 'right goes first')." }
+    ]},
+    { "id": "bijzonder", "nl": "Bijzondere wegen, weggedeelten, weggebruikers en manoeuvres", "en": "Special roads, road users and manoeuvres", "points": [
+      { "nl": "Erf (woonerf): maximaal 15 km/u, voetgangers mogen de hele breedte van de weg gebruiken en je parkeert alleen in de aangegeven vakken.",
+        "en": "Residential zone (erf): max 15 km/h, pedestrians may use the whole width of the road and you only park in marked bays." },
+      { "nl": "Op een autosnelweg en autoweg mogen alleen motorvoertuigen komen die harder dan 60 km/u kunnen en mogen.",
+        "en": "Only motor vehicles that can and may go faster than 60 km/h are allowed on motorways and 'autowegen'." },
+      { "nl": "Stilstaan is verboden op een kruispunt of overweg, op een oversteekplaats en binnen 5 m ervan, in een tunnel, op of langs een fietsstrook, bij een bushalte (binnen 12 m van het bord als er geen markering is) en langs een gele doorgetrokken streep. Kort in- en uitstappen bij de bushalte mag wel.",
+        "en": "Stopping is forbidden on a junction or level crossing, on a crossing and within 5 m of it, in a tunnel, on or beside a cycle lane, at a bus stop (within 12 m of the sign if there's no marking) and along a solid yellow line. Briefly letting passengers in or out at the bus stop is allowed." },
+      { "nl": "Parkeren is verboden binnen 5 m van een kruispunt, voor een in- of uitrit, buiten de bebouwde kom op de rijbaan van een voorrangsweg, langs een gele onderbroken streep, op een laad-en-losplek en op een vergunningplek zonder vergunning. Dubbel parkeren is verboden.",
+        "en": "Parking is forbidden within 5 m of a junction, in front of an entrance or exit, outside built-up areas on the carriageway of a priority road, along a broken yellow line, in a loading bay and in a permit space without a permit. Double parking is forbidden." },
+      { "nl": "Slepen: de afstand tussen de voertuigen mag niet meer dan 5 meter zijn.", "en": "Towing: the gap between the vehicles may not be more than 5 metres." }
+    ]},
+    { "id": "tekens", "nl": "Verkeerstekens en aanwijzingen", "en": "Signs and instructions",
+      "signs": ["voorrangsweg", "eindeVoorrangsweg", "voorrangskruispunt", "voorrangVerlenen", "stop", "gesloten", "eenrichting", "parkeerverbod", "stilstaanverbod", "snelheid30", "fietspad", "oversteekplaats"],
+      "points": [
+      { "nl": "Vormen helpen: een rode driehoek waarschuwt, een rode cirkel verbiedt, een blauwe cirkel gebiedt (moet), een blauw rechthoekig bord geeft informatie.",
+        "en": "Shapes help: a red triangle warns, a red circle forbids, a blue circle commands (must), a blue rectangle informs." },
+      { "nl": "Haaientanden op de weg: jij verleent voorrang. Een doorgetrokken streep mag je niet overschrijden.",
+        "en": "Shark's teeth on the road: you give way. Don't cross a solid line." },
+      { "nl": "Gele onderbroken streep langs de stoeprand: parkeren verboden. Gele doorgetrokken streep: stilstaan verboden.",
+        "en": "Broken yellow line along the kerb: no parking. Solid yellow line: no stopping." }
+    ]},
+    { "id": "veilig", "nl": "Veilig rijden en noodsituaties", "en": "Safe driving and emergencies", "points": [
+      { "nl": "Stopafstand = reactieafstand + remafstand. Bij twee keer zo hard wordt de remafstand ongeveer vier keer zo lang.",
+        "en": "Stopping distance = reaction distance + braking distance. At twice the speed the braking distance becomes about four times as long." },
+      { "nl": "Houd voldoende afstand: een vuistregel is minstens 2 seconden achter je voorganger (bij regen of gladheid meer).",
+        "en": "Keep enough distance: a rule of thumb is at least 2 seconds behind the vehicle ahead (more in rain or ice)." },
+      { "nl": "Pech op de snelweg: zet de auto zo ver mogelijk rechts (vluchtstrook), zet de alarmlichten aan, stap aan de veilige kant uit en ga achter de vangrail staan. Bel 112 bij gevaar of een ongeval met gewonden.",
+        "en": "Breakdown on the motorway: pull over as far right as possible (hard shoulder), switch on the hazard lights, get out on the safe side and stand behind the crash barrier. Call 112 if there's danger or an accident with injuries." },
+      { "nl": "Kijk vooruit en verwacht fouten van anderen, vooral van kwetsbare verkeersdeelnemers zoals kinderen, fietsers en ouderen.",
+        "en": "Look ahead and expect mistakes from others, especially vulnerable road users like children, cyclists and older people." }
+    ]},
+    { "id": "milieu", "nl": "Verantwoorde verkeersdeelname en milieubewust rijden", "en": "Responsible and eco-friendly driving", "points": [
+      { "nl": "Rijd vooruitziend: rustig optrekken, vroeg opschakelen, uitrollen in je versnelling en niet onnodig remmen.",
+        "en": "Drive with anticipation: pull away calmly, shift up early, coast in gear and don't brake unnecessarily." },
+      { "nl": "Een goede bandenspanning, geen onnodige bagage of dakkoffer en niet stationair laten draaien besparen brandstof.",
+        "en": "Correct tyre pressure, no unnecessary luggage or roof box and not idling save fuel." },
+      { "nl": "Rijd niet als je moe bent, en neem elke 2 uur pauze op lange ritten.",
+        "en": "Don't drive when you're tired, and take a break every 2 hours on long trips." }
+    ]}
+  ],
+  "signs": {
+    "voorrangsweg": { "nl": "Voorrangsweg", "en": "Priority road" },
+    "eindeVoorrangsweg": { "nl": "Einde voorrangsweg", "en": "End of priority road" },
+    "voorrangskruispunt": { "nl": "Voorrangskruispunt: je hebt voorrang op het volgende kruispunt", "en": "Priority junction: you have priority at the next junction" },
+    "voorrangVerlenen": { "nl": "Voorrang verlenen aan bestuurders op de kruisende weg", "en": "Give way to drivers on the crossing road" },
+    "stop": { "nl": "Stoppen en voorrang verlenen", "en": "Stop and give way" },
+    "gesloten": { "nl": "Gesloten voor alle voertuigen (in beide richtingen)", "en": "Closed to all vehicles (both directions)" },
+    "eenrichting": { "nl": "Gesloten in deze rijrichting (niet inrijden)", "en": "No entry in this direction" },
+    "parkeerverbod": { "nl": "Parkeerverbod", "en": "No parking" },
+    "stilstaanverbod": { "nl": "Verbod stil te staan", "en": "No stopping" },
+    "snelheid30": { "nl": "Maximumsnelheid 30 km/u", "en": "Speed limit 30 km/h" },
+    "fietspad": { "nl": "Verplicht fietspad", "en": "Compulsory cycle path" },
+    "oversteekplaats": { "nl": "Voetgangersoversteekplaats", "en": "Pedestrian crossing" }
+  },
+  "sources": [
+    "Reglement verkeersregels en verkeerstekens 1990 (RVV 1990), geldend vanaf 01-07-2026 — wetten.overheid.nl",
+    "Rijksoverheid / Openbaar Ministerie — alcohol en beginnende bestuurders",
+    "CBR — theorie-examen auto: 50 vragen, 30 minuten, 44 goed"
+  ]
+}

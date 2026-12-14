@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Theorie · CBR car theory practice
+   ========================================================================== */
+.theorie { --th-road: #6f7378; --th-gravel: #c9b58b; --th-grass: #a9cf8e; --th-pavement: #d9d4cc; --th-route: var(--md-sys-color-primary); }
+:root[data-theme="dark"] .theorie, .theorie { color-scheme: light dark; }
+.th-tabs { grid-template-columns: repeat(4, 1fr); }
+.th-lang { margin-top: 8px; grid-template-columns: repeat(2, auto) !important; }
+.th-concept { display: flex; gap: 8px; align-items: center; justify-self: start; padding: 8px 14px; border-radius: var(--md-sys-shape-corner-large);
+  background: var(--app-color-typo-container); color: var(--app-color-on-typo-container); margin: 4px 0; }
+.th-concept .icon { width: 20px; height: 20px; fill: currentColor; flex: none; }
+
+/* theory */
+.th-theory { display: grid; gap: 10px; padding-top: 16px; }
+.th-chapter { padding: 0; border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container-low); }
+.th-chapter summary { padding: 16px 20px; cursor: pointer; }
+.th-points { margin: 0; padding: 0 24px 16px 44px; display: grid; gap: 10px; }
+.th-points li { line-height: 1.5; }
+.th-tr { display: block; color: var(--md-sys-color-on-surface-variant); margin-top: 2px; }
+.th-signs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; padding: 0 20px 20px; }
+.th-signs__item { margin: 0; display: grid; justify-items: center; gap: 6px; text-align: center; padding: 10px; border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container); }
+.th-sources { color: var(--md-sys-color-on-surface-variant); margin: 8px 0 0; }
+
+/* questions */
+.th-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 16px 0 10px; }
+.th-q { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 20px; align-items: start; padding: clamp(14px, 3vw, 24px);
+  border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container); }
+.th-q:not(:has(.th-q__visual)) { grid-template-columns: 1fr; }
+.th-q__visual .th-junction { display: block; width: 100%; height: auto; border-radius: var(--md-sys-shape-corner-large); }
+.th-q__body { display: grid; gap: 12px; align-content: start; }
+.th-q__context { margin: 0; color: var(--md-sys-color-on-surface-variant); }
+.th-q__text { margin: 0; }
+.th-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.th-unit { color: var(--md-sys-color-on-surface-variant); }
+.th-why { display: block; margin-top: 4px; }
+.th-route { fill: none; stroke: var(--th-route); stroke-width: 3; stroke-dasharray: 6 5; opacity: .9; }
+.th-label { font-size: 12px; font-weight: 800; fill: #fff; paint-order: stroke; stroke: rgba(0,0,0,.65); stroke-width: 3px; }
+.th-label.is-you { fill: #ffe08a; }
+.th-sign-big { display: grid; place-items: center; padding: 12px; }
+.order-answer .tile-word[data-n]::before { content: attr(data-n) ". "; opacity: .7; }
+
+/* exam */
+.th-exam { display: grid; gap: 12px; padding-top: 16px; }
+.th-exam__intro, .th-exam__result { display: grid; gap: 10px; justify-items: start; padding: clamp(16px, 3vw, 28px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container); }
+.th-exam__intro > *, .th-exam__result > * { margin: 0; }
+.th-exam__result.is-ok { background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
+.th-exam__result.is-miss { background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); }
+.th-exam__bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; }
+.th-exam__time { font-variant-numeric: tabular-nums; }
+.th-exam__nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.th-exam__nav .btn[hidden] { display: none; }
+.th-exam__nav .is-armed { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); }
+.th-review { padding: 0; border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container-low); }
+.th-review summary { padding: 12px 16px; cursor: pointer; }
+.th-review > :not(summary) { margin: 0 16px 10px; }
+.th-review .th-q__visual { max-width: 320px; }
+
+@media (max-width: 760px) {
+  .th-q { grid-template-columns: 1fr; }
+  .th-tabs .spel-tab { font-size: .8125rem; }
+}
+.th-lang .spel-mode__btn { min-height: 40px; padding-block: 8px; }
+@media (max-width: 560px) { .th-lang { width: auto; } }
