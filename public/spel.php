@@ -1,0 +1,114 @@
+<?php
+/**
+ * Zinnenmixer · Sentence mixer game.
+ * The learner records single words in their own voice; the game splices those
+ * recordings into random (but grammatical) sentences to translate with word tiles.
+ * Recordings are stored only in this browser (IndexedDB), never on the server.
+ */
+declare(strict_types=1);
+require __DIR__ . '/includes/layout.php';
+
+$game   = load_json('spel.json') ?? not_found();
+$themes = load_json('themes.json') ?? ['themes' => []];
+
+// Only words from lessons that are finished ("ready").
+$ready = [];
+$lessonMeta = [];
+foreach ($themes['themes'] as $theme) {
+    foreach ($theme['lessons'] as $l) {
+        $lessonMeta[$l['id']] = $l;
+        if (!empty($l['ready'])) { $ready[$l['id']] = true; }
+    }
+}
+$words = array_values(array_filter($game['words'], fn($w) => isset($ready[$w['lesson']])));
+foreach ($words as &$w) { $w['id'] = audio_slug($w['nl']); }
+unset($w);
+$byLesson = [];
+foreach ($words as $w) { $byLesson[$w['lesson']][] = $w; }
+
+page_start('Zinnenmixer · Sentence mixer', [
+    'back'    => '/',
+    'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
+    'scripts' => ['/assets/js/spel.js'],
+]);
+?>
+  <main id="main" class="spel"
+        data-words="<?= h(json_encode($words, JSON_UNESCAPED_UNICODE)) ?>"
+        data-templates="<?= h(json_encode($game['templates'], JSON_UNESCAPED_UNICODE)) ?>">
+    <section class="lesson-hero">
+      <div class="container">
+        <p class="label-large eyebrow">Spel · Game</p>
+        <h1 class="display-small"><span lang="nl">Zinnenmixer</span></h1>
+        <p class="body-large en">Record words in your own voice. The game mixes them into new sentences — completely random.
+          Listen to yourself, then build the English translation.</p>
+      </div>
+    </section>
+
+    <div class="container lesson-body">
+      <aside class="card legend spel-privacy">
+        <div class="legend__item">
+          <span class="icon-btn icon-btn--sm legend__btn legend__btn--plain" aria-hidden="true"><?= icon('lock') ?></span>
+          <p class="body-large">Your recordings stay <b>only in this browser on this device</b>. They are never uploaded.
+            <button type="button" class="btn btn--text btn--sm state-layer spel-clear"><?= icon('delete') ?> Wis mijn opnames · Delete my recordings</button></p>
+        </div>
+      </aside>
+      <p class="spel-unsupported card body-large" hidden>Recording needs a secure (https) connection and a browser with microphone support.</p>
+
+      <!-- Step 1: record words -->
+      <section class="lesson-section" id="opnemen">
+        <header class="section-head lesson-section__head">
+          <p class="label-large eyebrow">Stap 1 · Step 1</p>
+          <h2 class="headline-medium" lang="nl">Neem je woorden op</h2>
+          <p class="body-large en">Tap <?= icon('mic') ?> and say the word (it stops by itself after 3 seconds, or tap again).
+            You don't need all of them: the game uses whatever you've recorded.</p>
+          <p class="spel-progress score label-large"><span class="spel-count">0</span> / <?= count($words) ?> opgenomen · recorded</p>
+        </header>
+<?php foreach ($byLesson as $lessonId => $list): $meta = $lessonMeta[$lessonId]; ?>
+        <details class="card spel-group" open>
+          <summary class="title-medium"><?= h($meta['number']) ?> <span lang="nl"><?= h($meta['nl']) ?></span>
+            <span class="en body-medium">— <span class="spel-group-count" data-lesson="<?= h($lessonId) ?>">0</span> / <?= count($list) ?></span></summary>
+          <ul class="spel-words">
+<?php foreach ($list as $w): ?>
+            <li class="spel-word" data-id="<?= h($w['id']) ?>" data-lesson="<?= h($lessonId) ?>">
+              <span class="spel-word__text"><b lang="nl"><?= h($w['nl']) ?></b> <span class="en"><?= h($w['en']) ?></span></span>
+              <button type="button" class="icon-btn icon-btn--sm audio-btn--record state-layer spel-rec" aria-label="Neem op · Record: <?= h($w['nl']) ?>"><?= icon('mic') ?><?= icon('stop', 'icon icon--stop') ?></button>
+              <button type="button" class="icon-btn icon-btn--sm icon-btn--tonal state-layer spel-play" aria-label="Luister naar jezelf · Play your recording: <?= h($w['nl']) ?>" disabled><?= icon('face') ?></button>
+            </li>
+<?php endforeach; ?>
+          </ul>
+        </details>
+<?php endforeach; ?>
+      </section>
+
+      <!-- Step 2: play -->
+      <section class="lesson-section" id="spelen">
+        <header class="section-head lesson-section__head">
+          <p class="label-large eyebrow">Stap 2 · Step 2</p>
+          <h2 class="headline-medium" lang="nl">Wat zeg je?</h2>
+          <p class="body-large en">Listen to the sentence in your own voice and tap the English words in the right order.</p>
+        </header>
+        <div class="card spel-game">
+          <p class="spel-game__empty body-large">Record a few words first — for example <b lang="nl">ik, ben, een, vrouw, man</b> — and the first sentences appear.</p>
+          <div class="spel-game__play" hidden>
+            <div class="drill__top">
+              <button type="button" class="icon-btn icon-btn--filled icon-btn--xl state-layer spel-listen" aria-label="Luister · Listen"><?= icon('volume_up') ?></button>
+              <div class="drill__meta">
+                <span class="score label-large spel-score">0 / 0 goed</span>
+                <button type="button" class="btn btn--text btn--sm state-layer spel-show-nl"><?= icon('visibility') ?> Toon Nederlands · Show Dutch</button>
+              </div>
+            </div>
+            <p class="spel-nl headline-small" lang="nl" hidden></p>
+            <div class="spel-answer" aria-label="Jouw vertaling · Your translation" aria-live="polite"></div>
+            <div class="spel-tiles" role="group" aria-label="Woorden · Words"></div>
+            <div class="spel-feedback"></div>
+            <div class="spel-actions">
+              <button type="button" class="btn btn--filled state-layer spel-check"><?= icon('check') ?> Controleer · Check</button>
+              <button type="button" class="btn btn--tonal state-layer spel-next"><?= icon('casino') ?> Nieuwe zin · New sentence</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+<?php
+page_end();

@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Zinnenmixer · Sentence mixer game
+   ========================================================================== */
+.spel-privacy { grid-template-columns: 1fr; }
+.spel-privacy p { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.spel-clear.is-armed { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); border-radius: var(--md-sys-shape-corner-medium); }
+.spel-unsupported { padding: 16px 20px; background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); }
+.spel-unsupported[hidden] { display: none; }
+.section-head .icon { width: 18px; height: 18px; vertical-align: -3px; display: inline-block; }
+.spel-progress { justify-self: start; }
+
+.spel-group { margin-bottom: 10px; padding: 0; background: var(--md-sys-color-surface-container-low); border-radius: var(--md-sys-shape-corner-extra-large); }
+.spel-group summary { padding: 16px 20px; cursor: pointer; display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.spel-words { list-style: none; margin: 0; padding: 0 12px 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
+.spel-word {
+  display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px;
+  padding: 6px 6px 6px 14px; border-radius: var(--md-sys-shape-corner-large);
+  background: var(--md-sys-color-surface-container);
+  transition: background-color 200ms var(--md-sys-motion-spring-default-effects);
+}
+.spel-word__text { display: grid; }
+.spel-word__text b { font-size: 1.125rem; }
+.spel-word__text .en { font-size: .875rem; }
+.spel-word.is-recorded { background: color-mix(in srgb, var(--app-color-success-container) 55%, var(--md-sys-color-surface-container)); }
+.spel-play:disabled { opacity: .35; cursor: default; }
+.spel-rec .icon--stop { display: none; }
+.spel-rec.is-recording { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); border-radius: var(--md-sys-shape-corner-medium); animation: rec-pulse 1s ease-in-out infinite; }
+.spel-rec.is-recording .icon:not(.icon--stop) { display: none; }
+.spel-rec.is-recording .icon--stop { display: block; }
+
+.spel-game { gap: 16px; padding: clamp(20px, 3vw, 28px); background: var(--md-sys-color-surface-container); border-radius: var(--md-sys-shape-corner-extra-large); }
+.spel-game__play { display: grid; gap: 16px; }
+.spel-game__play[hidden], .spel-game__empty[hidden], .spel-nl[hidden] { display: none; }
+.spel-game.is-right { animation: pop 380ms var(--md-sys-motion-spring-fast-spatial); }
+.spel-game.is-wrong { animation: shake 400ms var(--md-sys-motion-spring-fast-spatial); }
+.spel-answer {
+  display: flex; flex-wrap: wrap; gap: 8px; min-height: 64px; padding: 10px;
+  border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container-lowest);
+  box-shadow: inset 0 -2px 0 var(--md-sys-color-outline-variant);
+}
+.spel-tiles { display: flex; flex-wrap: wrap; gap: 8px; }
+.tile-word {
+  min-height: 44px; padding: 8px 16px; border: 0; cursor: pointer; font: inherit; font-size: 1.0625rem; font-weight: 600;
+  border-radius: var(--md-sys-shape-corner-medium);
+  background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container);
+  transition: transform var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial), border-radius var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial);
+}
+.tile-word:active { transform: scale(.94); border-radius: var(--md-sys-shape-corner-large); }
+.spel-answer .tile-word { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
+.spel-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.spel-actions .btn[hidden] { display: none; }
