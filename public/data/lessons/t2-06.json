@@ -1,0 +1,447 @@
+{
+  "id": "t2-06",
+  "number": "2.6",
+  "nl": "Twintig, dertig, veertig",
+  "en": "Numbers 20 to 100",
+  "goals": [
+    "Count in tens: twintig, dertig … honderd",
+    "Say numbers like 24 the Dutch way: vier-en-twintig",
+    "Hear the difference between 34 and 43"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "De getallen 20 t/m 100",
+      "en": "Numbers 20 to 100",
+      "paragraphs": [
+        "From 21 Dutch says the ones first, then the tens — like the old English 'four-and-twenty': 24 = vierentwintig (vier + en + twintig).",
+        "It's written as one word. When two vowels meet you write ë: tweeëntwintig (22), drieëndertig (33).",
+        "Careful: dertien = 13, dertig = 30. -tien is 'teen', -tig is 'ty'.",
+        "Tip for English speakers: say the last digit first. 86 → zes-en-tachtig."
+      ],
+      "table": [
+        [
+          "Woord · Word",
+          "Getal · Number"
+        ],
+        [
+          "twintig",
+          "20"
+        ],
+        [
+          "dertig",
+          "30"
+        ],
+        [
+          "veertig",
+          "40"
+        ],
+        [
+          "vijftig",
+          "50"
+        ],
+        [
+          "zestig",
+          "60"
+        ],
+        [
+          "zeventig",
+          "70"
+        ],
+        [
+          "tachtig",
+          "80"
+        ],
+        [
+          "negentig",
+          "90"
+        ],
+        [
+          "honderd",
+          "100"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "eenentwintig",
+          "en": "21"
+        },
+        {
+          "nl": "vijfendertig",
+          "en": "35"
+        },
+        {
+          "nl": "achtenveertig",
+          "en": "48"
+        },
+        {
+          "nl": "negenennegentig",
+          "en": "99"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Tientallen",
+      "en": "Tens",
+      "items": [
+        {
+          "nl": "twintig",
+          "en": "20",
+          "say": "TVIN-tukh"
+        },
+        {
+          "nl": "dertig",
+          "en": "30",
+          "say": "DER-tukh"
+        },
+        {
+          "nl": "veertig",
+          "en": "40",
+          "say": "VAYR-tukh"
+        },
+        {
+          "nl": "vijftig",
+          "en": "50",
+          "say": "VEYF-tukh"
+        },
+        {
+          "nl": "zestig",
+          "en": "60",
+          "say": "ZES-tukh"
+        },
+        {
+          "nl": "zeventig",
+          "en": "70",
+          "say": "ZAY-vun-tukh"
+        },
+        {
+          "nl": "tachtig",
+          "en": "80",
+          "say": "TAHKH-tukh"
+        },
+        {
+          "nl": "negentig",
+          "en": "90",
+          "say": "NAY-khun-tukh"
+        },
+        {
+          "nl": "honderd",
+          "en": "100",
+          "say": "HON-durt"
+        },
+        {
+          "nl": "vierentwintig",
+          "en": "24",
+          "say": "VEER-un-tvin-tukh"
+        },
+        {
+          "nl": "tweeëntwintig",
+          "en": "22",
+          "say": "TVAY-un-tvin-tukh"
+        },
+        {
+          "nl": "vijfendertig",
+          "en": "35",
+          "say": "VEYF-un-der-tukh"
+        },
+        {
+          "nl": "zesentachtig",
+          "en": "86",
+          "say": "ZES-un-tahkh-tukh"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk getal hoor je?",
+      "en": "Which number do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "vierentwintig",
+          "options": [
+            "24",
+            "42",
+            "44"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "vijfendertig",
+          "options": [
+            "35",
+            "53",
+            "55"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zesentachtig",
+          "options": [
+            "68",
+            "86",
+            "66"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "drieënveertig",
+          "options": [
+            "34",
+            "43",
+            "33"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zeventig",
+          "options": [
+            "17",
+            "70",
+            "77"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "tachtig",
+          "options": [
+            "18",
+            "80",
+            "88"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "negenenvijftig",
+          "options": [
+            "59",
+            "95",
+            "99"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "honderd",
+          "options": [
+            "10",
+            "100",
+            "1000"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoeveel is het?",
+      "en": "How much is it?",
+      "items": [
+        {
+          "q": "Hoeveel is 20 + 30?",
+          "options": [
+            "veertig",
+            "vijftig",
+            "zestig"
+          ],
+          "a": 1,
+          "en": "How much is 20 + 30?",
+          "why": {
+            "nl": "20 + 30 = 50 = vijftig.",
+            "en": "20 + 30 = 50 = vijftig."
+          }
+        },
+        {
+          "q": "Hoeveel is 40 + 40?",
+          "options": [
+            "tachtig",
+            "achttien",
+            "zeventig"
+          ],
+          "a": 0,
+          "en": "How much is 40 + 40?",
+          "why": {
+            "nl": "80 = tachtig (niet achttien!).",
+            "en": "80 = tachtig (not achttien = 18!)."
+          }
+        },
+        {
+          "q": "Hoeveel is 15 + 15?",
+          "options": [
+            "dertien",
+            "dertig",
+            "twintig"
+          ],
+          "a": 1,
+          "en": "How much is 15 + 15?",
+          "why": {
+            "nl": "30 = dertig. Dertien is 13.",
+            "en": "30 = dertig. dertien is 13."
+          }
+        },
+        {
+          "q": "Hoeveel is 50 + 50?",
+          "options": [
+            "honderd",
+            "negentig",
+            "vijftig"
+          ],
+          "a": 0,
+          "en": "How much is 50 + 50?",
+          "why": {
+            "nl": "100 = honderd.",
+            "en": "100 = honderd."
+          }
+        },
+        {
+          "q": "Hoeveel is 20 + 5?",
+          "options": [
+            "vijfentwintig",
+            "twintigvijf",
+            "vijftwintig"
+          ],
+          "a": 0,
+          "en": "How much is 20 + 5?",
+          "why": {
+            "nl": "Eerst vijf, dan en, dan twintig: vijfentwintig.",
+            "en": "First five, then 'en', then twenty."
+          }
+        },
+        {
+          "q": "Hoeveel is 60 + 7?",
+          "options": [
+            "zestigzeven",
+            "zevenenzestig",
+            "zesenzeventig"
+          ],
+          "a": 1,
+          "en": "How much is 60 + 7?",
+          "why": {
+            "nl": "67 = zeven-en-zestig.",
+            "en": "67 = seven-and-sixty."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Goed of fout?",
+      "en": "Right or wrong?",
+      "items": [
+        {
+          "q": "45 = vijfenveertig",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja: vijf-en-veertig.",
+            "en": "Yes: five-and-forty."
+          }
+        },
+        {
+          "q": "67 = zesenzeventig",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. 67 = zevenenzestig. Zesenzeventig is 76.",
+            "en": "Wrong. 67 = zevenenzestig; zesenzeventig is 76."
+          }
+        },
+        {
+          "q": "22 = tweeëntwintig",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, met ë: tweeëntwintig.",
+            "en": "Yes, with ë: tweeëntwintig."
+          }
+        },
+        {
+          "q": "90 = negentien",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. 90 = negentig. Negentien is 19.",
+            "en": "Wrong. 90 = negentig; negentien is 19."
+          }
+        },
+        {
+          "q": "31 = eenendertig",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja: een-en-dertig.",
+            "en": "Yes: one-and-thirty."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "dertig",
+          "hint": "30"
+        },
+        {
+          "a": "veertig",
+          "hint": "40"
+        },
+        {
+          "a": "tachtig",
+          "hint": "80"
+        },
+        {
+          "a": "zeventig",
+          "hint": "70"
+        },
+        {
+          "a": "honderd",
+          "hint": "100"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say the number 25.",
+          "nl": "vijfentwintig"
+        },
+        {
+          "prompt": "Say the number 99.",
+          "nl": "negenennegentig"
+        },
+        {
+          "prompt": "Say the number 42.",
+          "nl": "tweeënveertig"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "id": "t2-01",
+  "number": "2.1",
+  "nl": "Naar school",
+  "en": "Going to school",
+  "goals": [
+    "Name the people and places at school: de docent, de cursist, de klas",
+    "Say where you go: naar binnen, naar buiten, naar school",
+    "Use gaan and zeggen: hij gaat, zij zegt"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de school",
+          "en": "the school",
+          "say": "duh SKHOHL",
+          "note": "sch = s + the throaty g"
+        },
+        {
+          "nl": "de docent",
+          "en": "the teacher",
+          "say": "duh doh-SENT"
+        },
+        {
+          "nl": "de cursist",
+          "en": "the learner (in a course)",
+          "say": "duh kur-SIST"
+        },
+        {
+          "nl": "de cursisten",
+          "en": "the learners",
+          "say": "duh kur-SIS-tuh"
+        },
+        {
+          "nl": "naar",
+          "en": "to (a place)",
+          "say": "NAAHR"
+        },
+        {
+          "nl": "binnen",
+          "en": "inside",
+          "say": "BIN-nuh"
+        },
+        {
+          "nl": "buiten",
+          "en": "outside",
+          "say": "BOW-tuh"
+        },
+        {
+          "nl": "gaan · hij gaat",
+          "en": "to go · he goes",
+          "say": "KHAAHN · hey KHAAHT"
+        },
+        {
+          "nl": "lopen",
+          "en": "to walk",
+          "say": "LOH-puh"
+        },
+        {
+          "nl": "zeggen · zij zegt",
+          "en": "to say · she says",
+          "say": "ZEKH-khuh · zey ZEKHT"
+        },
+        {
+          "nl": "praten",
+          "en": "to talk",
+          "say": "PRAAH-tuh"
+        },
+        {
+          "nl": "samen",
+          "en": "together",
+          "say": "SAAH-muh"
+        },
+        {
+          "nl": "de pauze",
+          "en": "the break",
+          "say": "duh POW-zuh"
+        },
+        {
+          "nl": "welkom",
+          "en": "welcome",
+          "say": "VEL-kom"
+        },
+        {
+          "nl": "groot",
+          "en": "big",
+          "say": "KHROHT"
+        },
+        {
+          "nl": "klein",
+          "en": "small",
+          "say": "KLEYN"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De eerste dag",
+      "en": "The first day",
+      "lines": [
+        {
+          "nl": "Noor gaat naar school.",
+          "en": "Noor goes to school."
+        },
+        {
+          "nl": "De school is klein.",
+          "en": "The school is small."
+        },
+        {
+          "nl": "Noor gaat naar binnen.",
+          "en": "Noor goes inside."
+        },
+        {
+          "nl": "De docent zegt: 'Goedemorgen! Welkom! Ik ben Daan.'",
+          "en": "The teacher says: 'Good morning! Welcome! I am Daan.'"
+        },
+        {
+          "nl": "'Hallo, ik heet Noor,' zegt Noor.",
+          "en": "'Hello, my name is Noor,' says Noor."
+        },
+        {
+          "nl": "'Hallo Noor!' zeggen de cursisten.",
+          "en": "'Hello Noor!' say the learners."
+        },
+        {
+          "nl": "Dan is het pauze.",
+          "en": "Then it is break time."
+        },
+        {
+          "nl": "De cursisten lopen naar buiten.",
+          "en": "The learners walk outside."
+        },
+        {
+          "nl": "Ze praten samen.",
+          "en": "They talk together."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "instruction": "About Noor's first day.",
+      "items": [
+        {
+          "q": "De school is groot.",
+          "a": false,
+          "en": "The school is big.",
+          "why": {
+            "nl": "Nee, de school is klein.",
+            "en": "No, the school is small."
+          }
+        },
+        {
+          "q": "De docent heet Daan.",
+          "a": true,
+          "en": "The teacher is called Daan.",
+          "why": {
+            "nl": "Ja, hij zegt: 'Ik ben Daan.'",
+            "en": "Yes, he says: 'I am Daan.'"
+          }
+        },
+        {
+          "q": "Noor zegt: 'Welkom!'",
+          "a": false,
+          "en": "Noor says: 'Welcome!'",
+          "why": {
+            "nl": "Nee, de docent zegt 'Welkom!'",
+            "en": "No, the teacher says 'Welcome!'"
+          }
+        },
+        {
+          "q": "De cursisten zeggen: 'Hallo Noor!'",
+          "a": true,
+          "en": "The learners say: 'Hello Noor!'",
+          "why": {
+            "nl": "Ja, dat zeggen de cursisten.",
+            "en": "Yes, that's what the learners say."
+          }
+        },
+        {
+          "q": "In de pauze lopen de cursisten naar binnen.",
+          "a": false,
+          "en": "In the break the learners walk inside.",
+          "why": {
+            "nl": "Nee, ze lopen naar buiten.",
+            "en": "No, they walk outside."
+          }
+        },
+        {
+          "q": "De cursisten praten samen.",
+          "a": true,
+          "en": "The learners talk together.",
+          "why": {
+            "nl": "Ja, ze praten samen.",
+            "en": "Yes, they talk together."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de school",
+          "the school"
+        ],
+        [
+          "de docent",
+          "the teacher"
+        ],
+        [
+          "de cursist",
+          "the learner"
+        ],
+        [
+          "binnen",
+          "inside"
+        ],
+        [
+          "buiten",
+          "outside"
+        ],
+        [
+          "de pauze",
+          "the break"
+        ],
+        [
+          "samen",
+          "together"
+        ],
+        [
+          "lopen",
+          "to walk"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Sem ___ naar school.",
+          "options": [
+            "gaat",
+            "groot",
+            "buiten"
+          ],
+          "a": 0,
+          "en": "Sem goes to school.",
+          "why": {
+            "nl": "Sem gaat: hij gaat.",
+            "en": "Sem goes: hij gaat."
+          }
+        },
+        {
+          "q": "De docent ___: 'Goedemiddag!'",
+          "options": [
+            "naar",
+            "zegt",
+            "samen"
+          ],
+          "a": 1,
+          "en": "The teacher says: 'Good afternoon!'",
+          "why": {
+            "nl": "De docent zegt iets.",
+            "en": "The teacher says something: zegt."
+          }
+        },
+        {
+          "q": "Het is pauze. We gaan naar ___.",
+          "options": [
+            "buiten",
+            "welkom",
+            "docent"
+          ],
+          "a": 0,
+          "en": "It's break time. We go outside.",
+          "why": {
+            "nl": "In de pauze gaan we naar buiten.",
+            "en": "In the break we go outside: naar buiten."
+          }
+        },
+        {
+          "q": "De cursisten praten ___.",
+          "options": [
+            "samen",
+            "gaat",
+            "klein"
+          ],
+          "a": 0,
+          "en": "The learners talk together.",
+          "why": {
+            "nl": "Ze praten samen: together.",
+            "en": "They talk together: samen."
+          }
+        },
+        {
+          "q": "De school is niet klein. De school is ___.",
+          "options": [
+            "groot",
+            "binnen",
+            "pauze"
+          ],
+          "a": 0,
+          "en": "The school is not small. The school is big.",
+          "why": {
+            "nl": "Niet klein = groot.",
+            "en": "Not small = big: groot."
+          }
+        },
+        {
+          "q": "'___!' zegt de docent. 'Kom binnen.'",
+          "options": [
+            "Welkom",
+            "Samen",
+            "Buiten"
+          ],
+          "a": 0,
+          "en": "'Welcome!' says the teacher. 'Come in.'",
+          "why": {
+            "nl": "Je zegt 'Welkom!' tegen nieuwe mensen.",
+            "en": "You say 'Welkom!' to new people."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de goede vorm van zijn?",
+      "en": "Which form of zijn?",
+      "items": [
+        {
+          "q": "Ik ___ cursist.",
+          "options": [
+            "ben",
+            "bent",
+            "is"
+          ],
+          "a": 0,
+          "en": "I am a learner.",
+          "why": {
+            "nl": "ik → ben",
+            "en": "ik → ben"
+          }
+        },
+        {
+          "q": "Jij ___ de docent.",
+          "options": [
+            "ben",
+            "bent",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "You are the teacher.",
+          "why": {
+            "nl": "jij → bent",
+            "en": "jij → bent"
+          }
+        },
+        {
+          "q": "Het ___ pauze.",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "It is break time.",
+          "why": {
+            "nl": "het → is",
+            "en": "het → is"
+          }
+        },
+        {
+          "q": "Wij ___ cursisten.",
+          "options": [
+            "is",
+            "bent",
+            "zijn"
+          ],
+          "a": 2,
+          "en": "We are learners.",
+          "why": {
+            "nl": "wij → zijn",
+            "en": "wij → zijn"
+          }
+        },
+        {
+          "q": "De school ___ groot.",
+          "options": [
+            "is",
+            "zijn",
+            "ben"
+          ],
+          "a": 0,
+          "en": "The school is big.",
+          "why": {
+            "nl": "De school = het (één ding) → is",
+            "en": "The school = one thing → is"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "school",
+          "hint": "school"
+        },
+        {
+          "a": "binnen",
+          "hint": "inside"
+        },
+        {
+          "a": "buiten",
+          "hint": "outside"
+        },
+        {
+          "a": "pauze",
+          "hint": "break"
+        },
+        {
+          "a": "samen",
+          "hint": "together"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I am going to school.",
+          "nl": "Ik ga naar school."
+        },
+        {
+          "prompt": "Welcome a new learner.",
+          "nl": "Welkom!"
+        },
+        {
+          "prompt": "Say: We are talking together.",
+          "nl": "Wij praten samen."
+        }
+      ]
+    }
+  ]
+}

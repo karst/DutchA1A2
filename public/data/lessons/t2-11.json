@@ -1,0 +1,398 @@
+{
+  "id": "t2-11",
+  "number": "2.11",
+  "nl": "In de pauze",
+  "en": "In the break: something to drink",
+  "goals": [
+    "Offer and ask for a drink: Wil je koffie?",
+    "Say yes or no politely: Ja, graag. · Nee, dank je.",
+    "Use alsjeblieft and dank je wel"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de koffie",
+          "en": "the coffee",
+          "say": "duh KOF-fee"
+        },
+        {
+          "nl": "de thee",
+          "en": "the tea",
+          "say": "duh TAY"
+        },
+        {
+          "nl": "de melk",
+          "en": "the milk",
+          "say": "duh MELK"
+        },
+        {
+          "nl": "de suiker",
+          "en": "the sugar",
+          "say": "duh SOW-kur"
+        },
+        {
+          "nl": "het water",
+          "en": "the water",
+          "say": "ut VAAH-tur"
+        },
+        {
+          "nl": "drinken",
+          "en": "to drink",
+          "say": "DRINK-uh"
+        },
+        {
+          "nl": "willen · ik wil",
+          "en": "to want · I want",
+          "say": "VIL-luh · ik VIL"
+        },
+        {
+          "nl": "Wil je wat drinken?",
+          "en": "Would you like something to drink?",
+          "say": "VIL yuh vat DRINK-uh"
+        },
+        {
+          "nl": "Ja, graag.",
+          "en": "Yes, please.",
+          "say": "YAA KHRAAHKH"
+        },
+        {
+          "nl": "Nee, dank je.",
+          "en": "No, thank you.",
+          "say": "NAY DAHNK yuh"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please · here you are",
+          "say": "AHL-shuh-bleeft"
+        },
+        {
+          "nl": "dank je wel",
+          "en": "thank you",
+          "say": "DAHNK yuh vel"
+        },
+        {
+          "nl": "op school",
+          "en": "at school",
+          "say": "op SKHOHL"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Koffie of thee?",
+      "en": "Coffee or tea?",
+      "lines": [
+        {
+          "who": "Lotte",
+          "nl": "Hoi Tariq! Het is pauze. Wil je wat drinken?",
+          "en": "Hi Tariq! It's break time. Would you like something to drink?"
+        },
+        {
+          "who": "Tariq",
+          "nl": "Ja, graag.",
+          "en": "Yes, please."
+        },
+        {
+          "who": "Lotte",
+          "nl": "Koffie of thee?",
+          "en": "Coffee or tea?"
+        },
+        {
+          "who": "Tariq",
+          "nl": "Thee, graag.",
+          "en": "Tea, please."
+        },
+        {
+          "who": "Lotte",
+          "nl": "Met suiker?",
+          "en": "With sugar?"
+        },
+        {
+          "who": "Tariq",
+          "nl": "Nee, dank je. Wel met melk.",
+          "en": "No, thanks. With milk, though."
+        },
+        {
+          "who": "Lotte",
+          "nl": "Alsjeblieft, thee met melk.",
+          "en": "Here you are, tea with milk."
+        },
+        {
+          "who": "Tariq",
+          "nl": "Dank je wel!",
+          "en": "Thank you!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ja, graag · Nee, dank je",
+      "en": "Yes please · No thanks",
+      "paragraphs": [
+        "Ja, graag = yes, please. Nee, dank je = no, thanks. Formal (u): Nee, dank u.",
+        "Alsjeblieft has two jobs: 'please' when you ask (Koffie, alsjeblieft) and 'here you are' when you give something (Alsjeblieft, je koffie). English speakers often forget the second one!",
+        "With u it's alstublieft: Alstublieft, meneer."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het is pauze.",
+          "a": true,
+          "en": "It's break time.",
+          "why": {
+            "nl": "Ja, Lotte zegt: 'Het is pauze.'",
+            "en": "Yes, Lotte says so."
+          }
+        },
+        {
+          "q": "Tariq wil koffie.",
+          "a": false,
+          "en": "Tariq wants coffee.",
+          "why": {
+            "nl": "Nee, Tariq wil thee.",
+            "en": "No, Tariq wants tea."
+          }
+        },
+        {
+          "q": "Tariq wil suiker.",
+          "a": false,
+          "en": "Tariq wants sugar.",
+          "why": {
+            "nl": "Nee, dank je: geen suiker.",
+            "en": "No thanks: no sugar."
+          }
+        },
+        {
+          "q": "Tariq wil melk.",
+          "a": true,
+          "en": "Tariq wants milk.",
+          "why": {
+            "nl": "Ja: wel met melk.",
+            "en": "Yes: with milk."
+          }
+        },
+        {
+          "q": "Tariq zegt: 'Dank je wel!'",
+          "a": true,
+          "en": "Tariq says: 'Thank you!'",
+          "why": {
+            "nl": "Ja, hij krijgt thee en zegt dank je wel.",
+            "en": "Yes, he gets tea and says thank you."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Wil je koffie? (yes)",
+          "options": [
+            "Ja, graag.",
+            "Nee, dank je.",
+            "Alsjeblieft."
+          ],
+          "a": 0,
+          "en": "Would you like coffee?",
+          "why": {
+            "nl": "Ja = ja, graag.",
+            "en": "Yes → Ja, graag."
+          }
+        },
+        {
+          "q": "Wil je suiker? (no)",
+          "options": [
+            "Ja, graag.",
+            "Nee, dank je.",
+            "Dank je wel."
+          ],
+          "a": 1,
+          "en": "Would you like sugar?",
+          "why": {
+            "nl": "Nee → nee, dank je.",
+            "en": "No → Nee, dank je."
+          }
+        },
+        {
+          "q": "You give your friend a cup of tea.",
+          "options": [
+            "Alsjeblieft.",
+            "Dank je wel.",
+            "Nee, dank je."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Iets geven: alsjeblieft.",
+            "en": "Giving something: alsjeblieft."
+          }
+        },
+        {
+          "q": "You get a cup of coffee.",
+          "options": [
+            "Alsjeblieft.",
+            "Dank je wel.",
+            "Graag."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Iets krijgen: dank je wel.",
+            "en": "Getting something: dank je wel."
+          }
+        },
+        {
+          "q": "Waar ben je in de pauze?",
+          "options": [
+            "Op school.",
+            "In school.",
+            "Met school."
+          ],
+          "a": 0,
+          "en": "Where are you in the break?",
+          "why": {
+            "nl": "Op school = at school.",
+            "en": "at school = op school."
+          }
+        },
+        {
+          "q": "Koffie of thee?",
+          "options": [
+            "Thee, graag.",
+            "Ja, dank je.",
+            "Alsjeblieft, koffie?"
+          ],
+          "a": 0,
+          "en": "Coffee or tea?",
+          "why": {
+            "nl": "Je kiest: thee, graag.",
+            "en": "You choose: Thee, graag."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "de koffie",
+          "options": [
+            "de koffie",
+            "de thee",
+            "de melk"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de suiker",
+          "options": [
+            "de suiker",
+            "de school",
+            "de melk"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de melk",
+          "options": [
+            "de thee",
+            "de melk",
+            "het water"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "het water",
+          "options": [
+            "de koffie",
+            "het water",
+            "de suiker"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "wil",
+            "je",
+            "wat",
+            "drinken"
+          ],
+          "a": [
+            "Wil je wat drinken?"
+          ],
+          "en": "Would you like something to drink?"
+        },
+        {
+          "words": [
+            "koffie",
+            "met",
+            "melk",
+            "graag"
+          ],
+          "a": [
+            "Koffie met melk, graag."
+          ],
+          "en": "Coffee with milk, please."
+        },
+        {
+          "words": [
+            "nee",
+            "dank",
+            "je"
+          ],
+          "a": [
+            "Nee, dank je."
+          ],
+          "en": "No, thank you."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Offer someone a drink.",
+          "nl": "Wil je wat drinken?"
+        },
+        {
+          "prompt": "Answer: Wil je thee? (yes)",
+          "nl": "Ja, graag."
+        },
+        {
+          "prompt": "Give someone their coffee.",
+          "nl": "Alsjeblieft."
+        },
+        {
+          "prompt": "Say thank you.",
+          "nl": "Dank je wel!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "id": "t2-10",
+  "number": "2.10",
+  "nl": "De maanden van het jaar",
+  "en": "The months of the year",
+  "goals": [
+    "Know the twelve months",
+    "Say and read a date: 3 maart, 12-05",
+    "Know that the Dutch write the day before the month"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "januari",
+          "en": "January",
+          "say": "yah-new-AAH-ree"
+        },
+        {
+          "nl": "februari",
+          "en": "February",
+          "say": "fay-brew-AAH-ree"
+        },
+        {
+          "nl": "maart",
+          "en": "March",
+          "say": "MAAHRT"
+        },
+        {
+          "nl": "april",
+          "en": "April",
+          "say": "ah-PRIL"
+        },
+        {
+          "nl": "mei",
+          "en": "May",
+          "say": "MEY"
+        },
+        {
+          "nl": "juni",
+          "en": "June",
+          "say": "YEW-nee"
+        },
+        {
+          "nl": "juli",
+          "en": "July",
+          "say": "YEW-lee"
+        },
+        {
+          "nl": "augustus",
+          "en": "August",
+          "say": "ow-KHUS-tus"
+        },
+        {
+          "nl": "september",
+          "en": "September",
+          "say": "sep-TEM-bur"
+        },
+        {
+          "nl": "oktober",
+          "en": "October",
+          "say": "ok-TOH-bur"
+        },
+        {
+          "nl": "november",
+          "en": "November",
+          "say": "noh-VEM-bur"
+        },
+        {
+          "nl": "december",
+          "en": "December",
+          "say": "day-SEM-bur"
+        },
+        {
+          "nl": "het jaar",
+          "en": "the year",
+          "say": "ut YAAHR"
+        },
+        {
+          "nl": "de maand · de maanden",
+          "en": "the month · the months",
+          "say": "duh MAAHNT · duh MAAHN-duh"
+        },
+        {
+          "nl": "de datum",
+          "en": "the date",
+          "say": "duh DAAH-tum"
+        },
+        {
+          "nl": "eerste",
+          "en": "first",
+          "say": "AYR-stuh"
+        },
+        {
+          "nl": "laatste",
+          "en": "last",
+          "say": "LAAHT-stuh"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "the birthday",
+          "say": "duh vur-YAAHR-dahkh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Datums",
+      "en": "Dates",
+      "paragraphs": [
+        "Een jaar heeft twaalf maanden. Months have no capital letter: maart, not Maart.",
+        "Dutch dates go day – month – year: 4-7-2026 is 4 July 2026, not April 7! (In the US you'd write 7/4/2026.)",
+        "Say a date as a normal number + month: 1 mei = één mei, 25 december = vijfentwintig december.",
+        "Wat is de datum? — Het is vandaag 3 maart. (What's the date? — Today is 3 March.)"
+      ],
+      "examples": [
+        {
+          "nl": "Januari is de eerste maand.",
+          "en": "January is the first month."
+        },
+        {
+          "nl": "December is de laatste maand.",
+          "en": "December is the last month."
+        },
+        {
+          "nl": "Mijn verjaardag is in juli.",
+          "en": "My birthday is in July."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "januari",
+          "January"
+        ],
+        [
+          "februari",
+          "February"
+        ],
+        [
+          "maart",
+          "March"
+        ],
+        [
+          "april",
+          "April"
+        ],
+        [
+          "mei",
+          "May"
+        ],
+        [
+          "juni",
+          "June"
+        ],
+        [
+          "juli",
+          "July"
+        ],
+        [
+          "augustus",
+          "August"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke maand komt erna?",
+      "en": "Which month comes next?",
+      "items": [
+        {
+          "q": "januari, februari, ___",
+          "options": [
+            "maart",
+            "mei",
+            "april"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na februari komt maart.",
+            "en": "After February comes March."
+          }
+        },
+        {
+          "q": "april, mei, ___",
+          "options": [
+            "juli",
+            "juni",
+            "maart"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Na mei komt juni.",
+            "en": "After May comes June."
+          }
+        },
+        {
+          "q": "juni, juli, ___",
+          "options": [
+            "augustus",
+            "september",
+            "april"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na juli komt augustus.",
+            "en": "After July comes August."
+          }
+        },
+        {
+          "q": "september, oktober, ___",
+          "options": [
+            "december",
+            "november",
+            "januari"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Na oktober komt november.",
+            "en": "After October comes November."
+          }
+        },
+        {
+          "q": "november, december, ___",
+          "options": [
+            "januari",
+            "februari",
+            "oktober"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na december begint het jaar weer: januari.",
+            "en": "After December the year starts again: January."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de datum?",
+      "en": "What is the date?",
+      "instruction": "Dutch dates: day – month.",
+      "items": [
+        {
+          "q": "12-05",
+          "options": [
+            "twaalf mei",
+            "vijf december"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst de dag, dan de maand: 12 mei.",
+            "en": "Day first, then month: 12 May."
+          }
+        },
+        {
+          "q": "04-07",
+          "options": [
+            "vier juli",
+            "zeven april"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag 4, maand 7 (juli).",
+            "en": "Day 4, month 7 (July)."
+          }
+        },
+        {
+          "q": "31-12",
+          "options": [
+            "eenendertig december",
+            "twaalf maart"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag 31, maand 12: de laatste dag van het jaar.",
+            "en": "Day 31, month 12: the last day of the year."
+          }
+        },
+        {
+          "q": "01-03",
+          "options": [
+            "één maart",
+            "drie januari"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag 1, maand 3 (maart).",
+            "en": "Day 1, month 3 (March)."
+          }
+        },
+        {
+          "q": "10-11",
+          "options": [
+            "tien november",
+            "elf oktober"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag 10, maand 11 (november).",
+            "en": "Day 10, month 11 (November)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Een jaar heeft twaalf maanden.",
+          "a": true,
+          "en": "A year has twelve months.",
+          "why": {
+            "nl": "Ja, twaalf.",
+            "en": "Yes, twelve."
+          }
+        },
+        {
+          "q": "Januari is de laatste maand.",
+          "a": false,
+          "en": "January is the last month.",
+          "why": {
+            "nl": "Nee, januari is de eerste maand.",
+            "en": "No, January is the first month."
+          }
+        },
+        {
+          "q": "December is de laatste maand.",
+          "a": true,
+          "en": "December is the last month.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Februari heeft dertig dagen.",
+          "a": false,
+          "en": "February has thirty days.",
+          "why": {
+            "nl": "Nee, 28 (of 29) dagen.",
+            "en": "No, 28 (or 29) days."
+          }
+        },
+        {
+          "q": "Maandag is een maand.",
+          "a": false,
+          "en": "Monday is a month.",
+          "why": {
+            "nl": "Nee, maandag is een dag.",
+            "en": "No, Monday is a day."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke maand hoor je?",
+      "en": "Which month do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "juni",
+          "options": [
+            "juni",
+            "juli"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "juli",
+          "options": [
+            "juni",
+            "juli"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "maart",
+          "options": [
+            "maart",
+            "mei"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "augustus",
+          "options": [
+            "april",
+            "augustus"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "maart",
+          "hint": "March"
+        },
+        {
+          "a": "juni",
+          "hint": "June"
+        },
+        {
+          "a": "augustus",
+          "hint": "August"
+        },
+        {
+          "a": "datum",
+          "hint": "date"
+        },
+        {
+          "a": "laatste",
+          "hint": "last"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: Today is the first of May.",
+          "nl": "Het is vandaag één mei."
+        },
+        {
+          "prompt": "Say: My birthday is in July.",
+          "nl": "Mijn verjaardag is in juli."
+        },
+        {
+          "prompt": "Ask: What is the date?",
+          "nl": "Wat is de datum?"
+        }
+      ]
+    }
+  ]
+}

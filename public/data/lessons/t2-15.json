@@ -1,0 +1,453 @@
+{
+  "id": "t2-15",
+  "number": "2.15",
+  "nl": "Alsjeblieft, dank je wel",
+  "en": "Please, thank you, you're welcome",
+  "goals": [
+    "Say the right thing when you ask, give, get or help",
+    "Use the polite forms: alstublieft, dank u wel",
+    "Ask for help: Wil je mij helpen?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "vragen · hij vraagt",
+          "en": "to ask · he asks",
+          "say": "VRAAH-khuh · hey VRAAHKHT"
+        },
+        {
+          "nl": "geven · hij geeft",
+          "en": "to give · he gives",
+          "say": "KHAY-vuh · hey KHAYFT"
+        },
+        {
+          "nl": "krijgen · hij krijgt",
+          "en": "to get · he gets",
+          "say": "KREY-khuh · hey KREYKHT"
+        },
+        {
+          "nl": "helpen",
+          "en": "to help",
+          "say": "HEL-puh"
+        },
+        {
+          "nl": "iemand",
+          "en": "someone",
+          "say": "EE-mahnt"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks",
+          "say": "buh-DAHNKT"
+        },
+        {
+          "nl": "Graag gedaan.",
+          "en": "You're welcome.",
+          "say": "KHRAAHKH khuh-DAAHN"
+        },
+        {
+          "nl": "alstublieft",
+          "en": "please · here you are (formal)",
+          "say": "AHL-stew-bleeft"
+        },
+        {
+          "nl": "dank u wel",
+          "en": "thank you (formal)",
+          "say": "DAHNK ew vel"
+        },
+        {
+          "nl": "Mag ik …?",
+          "en": "May I have …? · Can I …?",
+          "say": "MAHKH ik"
+        },
+        {
+          "nl": "Wil je mij helpen?",
+          "en": "Will you help me?",
+          "say": "VIL yuh mey HEL-puh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "table": [
+        [
+          "Je … · You …",
+          "jij (informal)",
+          "u (formal)"
+        ],
+        [
+          "vraagt iets · ask for something",
+          "…, alsjeblieft. · Ja, graag.",
+          "…, alstublieft."
+        ],
+        [
+          "geeft iets · give something",
+          "Alsjeblieft.",
+          "Alstublieft."
+        ],
+        [
+          "krijgt iets · get something",
+          "Dank je wel. · Bedankt.",
+          "Dank u wel."
+        ],
+        [
+          "helpt iemand · help someone, they thank you",
+          "Graag gedaan.",
+          "Graag gedaan."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "In de kantine",
+      "en": "In the canteen",
+      "lines": [
+        {
+          "who": "Eva",
+          "nl": "Mag ik een koffie, alstublieft?",
+          "en": "May I have a coffee, please?"
+        },
+        {
+          "who": "Medewerker",
+          "nl": "Alstublieft, een koffie.",
+          "en": "Here you are, a coffee."
+        },
+        {
+          "who": "Eva",
+          "nl": "Dank u wel.",
+          "en": "Thank you."
+        },
+        {
+          "who": "Medewerker",
+          "nl": "Graag gedaan.",
+          "en": "You're welcome."
+        },
+        {
+          "who": "Ruben",
+          "nl": "Eva, wil je mij helpen? Ik begrijp de opdracht niet.",
+          "en": "Eva, will you help me? I don't understand the exercise."
+        },
+        {
+          "who": "Eva",
+          "nl": "Ja hoor. Kijk, je moet een rondje zetten.",
+          "en": "Sure. Look, you have to draw a circle."
+        },
+        {
+          "who": "Ruben",
+          "nl": "O ja! Bedankt, Eva.",
+          "en": "Oh yes! Thanks, Eva."
+        },
+        {
+          "who": "Eva",
+          "nl": "Graag gedaan!",
+          "en": "You're welcome!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Eva vraagt een thee.",
+          "a": false,
+          "en": "Eva asks for a tea.",
+          "why": {
+            "nl": "Nee, ze vraagt een koffie.",
+            "en": "No, she asks for a coffee."
+          }
+        },
+        {
+          "q": "Eva zegt 'u' tegen de medewerker.",
+          "a": true,
+          "en": "Eva says 'u' to the staff member.",
+          "why": {
+            "nl": "Ja: alstublieft, dank u wel.",
+            "en": "Yes: alstublieft, dank u wel."
+          }
+        },
+        {
+          "q": "Ruben begrijpt de opdracht.",
+          "a": false,
+          "en": "Ruben understands the exercise.",
+          "why": {
+            "nl": "Nee, hij begrijpt de opdracht niet.",
+            "en": "No, he doesn't understand it."
+          }
+        },
+        {
+          "q": "Eva helpt Ruben.",
+          "a": true,
+          "en": "Eva helps Ruben.",
+          "why": {
+            "nl": "Ja: 'Kijk, je moet een rondje zetten.'",
+            "en": "Yes, she explains it."
+          }
+        },
+        {
+          "q": "Ruben zegt: 'Graag gedaan.'",
+          "a": false,
+          "en": "Ruben says: 'You're welcome.'",
+          "why": {
+            "nl": "Nee, Ruben zegt 'Bedankt'. Eva zegt 'Graag gedaan'.",
+            "en": "No, Ruben says thanks; Eva says you're welcome."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "You give your friend a book.",
+          "options": [
+            "Alsjeblieft.",
+            "Dank je wel.",
+            "Graag gedaan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Iets geven: alsjeblieft.",
+            "en": "Giving: alsjeblieft."
+          }
+        },
+        {
+          "q": "A friend gives you a pen.",
+          "options": [
+            "Alsjeblieft.",
+            "Bedankt!",
+            "Graag gedaan."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Iets krijgen: bedankt / dank je wel.",
+            "en": "Getting: bedankt."
+          }
+        },
+        {
+          "q": "You helped someone. They say 'Dank je wel!'",
+          "options": [
+            "Alsjeblieft.",
+            "Graag gedaan.",
+            "Ja, graag."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Na 'dank je wel': graag gedaan.",
+            "en": "After a thank-you: graag gedaan."
+          }
+        },
+        {
+          "q": "You hand the doctor a form.",
+          "options": [
+            "Alstublieft.",
+            "Alsjeblieft.",
+            "Bedankt."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tegen de dokter: u → alstublieft.",
+            "en": "To the doctor (u): alstublieft."
+          }
+        },
+        {
+          "q": "A shop assistant gives you your change.",
+          "options": [
+            "Graag gedaan.",
+            "Dank u wel.",
+            "Alstublieft."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Iets krijgen, formeel: dank u wel.",
+            "en": "Getting something, formal: dank u wel."
+          }
+        },
+        {
+          "q": "You need help with an exercise.",
+          "options": [
+            "Wil je mij helpen?",
+            "Graag gedaan.",
+            "Mag ik?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Hulp vragen: Wil je mij helpen?",
+            "en": "Asking for help: Wil je mij helpen?"
+          }
+        },
+        {
+          "q": "You'd like a glass of water in a café.",
+          "options": [
+            "Mag ik een water, alstublieft?",
+            "Alsjeblieft, water.",
+            "Graag gedaan, water."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vragen: Mag ik …, alstublieft?",
+            "en": "Asking: Mag ik …, alstublieft?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Hij ___ zijn zus een boek.",
+          "options": [
+            "geeft",
+            "krijgt",
+            "vraagt"
+          ],
+          "a": 0,
+          "en": "He gives his sister a book.",
+          "why": {
+            "nl": "Iets aan iemand geven: geeft.",
+            "en": "Giving something to someone: geeft."
+          }
+        },
+        {
+          "q": "Zij ___ een cadeau van haar moeder.",
+          "options": [
+            "geeft",
+            "krijgt",
+            "helpt"
+          ],
+          "a": 1,
+          "en": "She gets a present from her mother.",
+          "why": {
+            "nl": "Van iemand krijgen: krijgt.",
+            "en": "Getting from someone: krijgt."
+          }
+        },
+        {
+          "q": "Wil je mij ___?",
+          "options": [
+            "helpen",
+            "geeft",
+            "bedankt"
+          ],
+          "a": 0,
+          "en": "Will you help me?",
+          "why": {
+            "nl": "Wil je mij helpen?",
+            "en": "Will you help me?"
+          }
+        },
+        {
+          "q": "Ik zie ___ in de klas.",
+          "options": [
+            "iemand",
+            "graag",
+            "bedankt"
+          ],
+          "a": 0,
+          "en": "I see someone in the classroom.",
+          "why": {
+            "nl": "Iemand = someone.",
+            "en": "iemand = someone."
+          }
+        },
+        {
+          "q": "'Dank je wel!' — '___ gedaan!'",
+          "options": [
+            "Graag",
+            "Bedankt",
+            "Alsjeblieft"
+          ],
+          "a": 0,
+          "en": "'Thank you!' — 'You're welcome!'",
+          "why": {
+            "nl": "Graag gedaan = you're welcome.",
+            "en": "Graag gedaan = you're welcome."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "wil",
+            "je",
+            "mij",
+            "helpen"
+          ],
+          "a": [
+            "Wil je mij helpen?"
+          ],
+          "en": "Will you help me?"
+        },
+        {
+          "words": [
+            "mag",
+            "ik",
+            "een",
+            "koffie",
+            "alstublieft"
+          ],
+          "a": [
+            "Mag ik een koffie, alstublieft?"
+          ],
+          "en": "May I have a coffee, please?"
+        },
+        {
+          "words": [
+            "graag",
+            "gedaan"
+          ],
+          "a": [
+            "Graag gedaan."
+          ],
+          "en": "You're welcome."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask for a tea, politely.",
+          "nl": "Mag ik een thee, alstublieft?"
+        },
+        {
+          "prompt": "Say thank you to a stranger.",
+          "nl": "Dank u wel."
+        },
+        {
+          "prompt": "Someone thanks you. Answer.",
+          "nl": "Graag gedaan."
+        },
+        {
+          "prompt": "Ask a classmate for help.",
+          "nl": "Wil je mij helpen?"
+        }
+      ]
+    }
+  ]
+}

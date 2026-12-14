@@ -1,0 +1,361 @@
+{
+  "id": "t2-03",
+  "number": "2.3",
+  "nl": "De cursisten leren Nederlands",
+  "en": "Learning Dutch in class",
+  "goals": [
+    "Name what you do in class: lezen, schrijven, luisteren, spreken",
+    "Name the things you use: het boek, de pen, het bord",
+    "Understand what the teacher asks you to do"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "leren",
+          "en": "to learn",
+          "say": "LAY-ruh"
+        },
+        {
+          "nl": "luisteren (naar)",
+          "en": "to listen (to)",
+          "say": "LOWS-tuh-ruh"
+        },
+        {
+          "nl": "lezen",
+          "en": "to read",
+          "say": "LAY-zuh"
+        },
+        {
+          "nl": "schrijven · hij schrijft",
+          "en": "to write · he writes",
+          "say": "SKHREY-vuh · hey SKHREYFT"
+        },
+        {
+          "nl": "spreken",
+          "en": "to speak",
+          "say": "SPRAY-kuh"
+        },
+        {
+          "nl": "maken",
+          "en": "to make · to do (an exercise)",
+          "say": "MAAH-kuh"
+        },
+        {
+          "nl": "het woord",
+          "en": "the word",
+          "say": "ut VOHRT"
+        },
+        {
+          "nl": "de tekst",
+          "en": "the text",
+          "say": "duh TEKST"
+        },
+        {
+          "nl": "het boek",
+          "en": "the book",
+          "say": "ut BOOK"
+        },
+        {
+          "nl": "de pen",
+          "en": "the pen",
+          "say": "duh PEN"
+        },
+        {
+          "nl": "het bord",
+          "en": "the board",
+          "say": "ut BORT"
+        },
+        {
+          "nl": "de opdracht",
+          "en": "the exercise · the task",
+          "say": "duh OP-drahkht"
+        },
+        {
+          "nl": "de computer",
+          "en": "the computer",
+          "say": "duh kom-PYOO-tur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de les",
+      "en": "In the lesson",
+      "lines": [
+        {
+          "nl": "Wij leren Nederlands.",
+          "en": "We are learning Dutch."
+        },
+        {
+          "nl": "We luisteren naar de docent.",
+          "en": "We listen to the teacher."
+        },
+        {
+          "nl": "De docent schrijft een woord op het bord.",
+          "en": "The teacher writes a word on the board."
+        },
+        {
+          "nl": "Wij schrijven het woord met een pen.",
+          "en": "We write the word with a pen."
+        },
+        {
+          "nl": "We lezen een tekst in het boek.",
+          "en": "We read a text in the book."
+        },
+        {
+          "nl": "Dan maken we een opdracht op de computer.",
+          "en": "Then we do an exercise on the computer."
+        },
+        {
+          "nl": "We spreken samen Nederlands.",
+          "en": "We speak Dutch together."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De cursisten leren Engels.",
+          "a": false,
+          "en": "The learners are learning English.",
+          "why": {
+            "nl": "Nee, ze leren Nederlands.",
+            "en": "No, they are learning Dutch."
+          }
+        },
+        {
+          "q": "De docent schrijft op het bord.",
+          "a": true,
+          "en": "The teacher writes on the board.",
+          "why": {
+            "nl": "Ja, een woord op het bord.",
+            "en": "Yes, a word on the board."
+          }
+        },
+        {
+          "q": "De cursisten schrijven met een pen.",
+          "a": true,
+          "en": "The learners write with a pen.",
+          "why": {
+            "nl": "Ja, met een pen.",
+            "en": "Yes, with a pen."
+          }
+        },
+        {
+          "q": "Ze lezen de tekst op de computer.",
+          "a": false,
+          "en": "They read the text on the computer.",
+          "why": {
+            "nl": "Nee, ze lezen de tekst in het boek.",
+            "en": "No, they read the text in the book."
+          }
+        },
+        {
+          "q": "Ze maken een opdracht op de computer.",
+          "a": true,
+          "en": "They do an exercise on the computer.",
+          "why": {
+            "nl": "Ja, op de computer.",
+            "en": "Yes, on the computer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat doe je?",
+      "en": "What do you do?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "leren",
+          "to learn"
+        ],
+        [
+          "luisteren",
+          "to listen"
+        ],
+        [
+          "lezen",
+          "to read"
+        ],
+        [
+          "schrijven",
+          "to write"
+        ],
+        [
+          "spreken",
+          "to speak"
+        ],
+        [
+          "maken",
+          "to make · to do"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wij ___ een boek.",
+          "options": [
+            "lezen",
+            "luisteren",
+            "spreken"
+          ],
+          "a": 0,
+          "en": "We read a book.",
+          "why": {
+            "nl": "Een boek lees je: lezen.",
+            "en": "You read a book: lezen."
+          }
+        },
+        {
+          "q": "Jullie schrijven met een ___.",
+          "options": [
+            "bord",
+            "pen",
+            "tekst"
+          ],
+          "a": 1,
+          "en": "You write with a pen.",
+          "why": {
+            "nl": "Je schrijft met een pen.",
+            "en": "You write with a pen."
+          }
+        },
+        {
+          "q": "De docent schrijft op het ___.",
+          "options": [
+            "bord",
+            "boek",
+            "woord"
+          ],
+          "a": 0,
+          "en": "The teacher writes on the board.",
+          "why": {
+            "nl": "Voor de klas: het bord.",
+            "en": "At the front of the class: the board."
+          }
+        },
+        {
+          "q": "De cursisten ___ naar de docent.",
+          "options": [
+            "maken",
+            "luisteren",
+            "lezen"
+          ],
+          "a": 1,
+          "en": "The learners listen to the teacher.",
+          "why": {
+            "nl": "Luisteren naar iemand: listen to someone.",
+            "en": "luisteren naar = to listen to."
+          }
+        },
+        {
+          "q": "Ik maak de ___ op de computer.",
+          "options": [
+            "pen",
+            "opdracht",
+            "bord"
+          ],
+          "a": 1,
+          "en": "I do the exercise on the computer.",
+          "why": {
+            "nl": "Een opdracht maak je.",
+            "en": "You do (maken) an exercise."
+          }
+        },
+        {
+          "q": "Mijn zus en ik ___ samen Nederlands.",
+          "options": [
+            "spreken",
+            "schrijft",
+            "luistert"
+          ],
+          "a": 0,
+          "en": "My sister and I speak Dutch together.",
+          "why": {
+            "nl": "Twee mensen (wij): spreken.",
+            "en": "Two people (we): spreken."
+          }
+        },
+        {
+          "q": "Het ___ 'docent' heeft zes letters.",
+          "options": [
+            "woord",
+            "boek",
+            "bord"
+          ],
+          "a": 0,
+          "en": "The word 'docent' has six letters.",
+          "why": {
+            "nl": "'docent' is een woord.",
+            "en": "'docent' is a word."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "tekst",
+          "hint": "text"
+        },
+        {
+          "a": "bord",
+          "hint": "board"
+        },
+        {
+          "a": "boek",
+          "hint": "book"
+        },
+        {
+          "a": "opdracht",
+          "hint": "exercise"
+        },
+        {
+          "a": "schrijven",
+          "hint": "to write"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: We are learning Dutch.",
+          "nl": "Wij leren Nederlands."
+        },
+        {
+          "prompt": "Say: I am reading a text.",
+          "nl": "Ik lees een tekst."
+        },
+        {
+          "prompt": "Say: I write with a pen.",
+          "nl": "Ik schrijf met een pen."
+        }
+      ]
+    }
+  ]
+}

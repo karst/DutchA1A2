@@ -1,0 +1,655 @@
+{
+  "id": "t2-02",
+  "number": "2.2",
+  "nl": "Eén, twee, drie",
+  "en": "Numbers 0 to 20",
+  "goals": [
+    "Count from 0 to 20",
+    "Hear the difference between dertien (13) and dertig (30)",
+    "Ask and answer: Hoeveel …?"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "De getallen 0 t/m 20",
+      "en": "Numbers 0 to 20",
+      "paragraphs": [
+        "een = a (een boek, a book) · één = one. The accents only show that you mean the number.",
+        "13 to 19 work like English: dertien (thirteen), veertien (fourteen) … Watch out: 14 is veertien, with ee — not viertien.",
+        "t/m = tot en met = up to and including."
+      ],
+      "table": [
+        [
+          "",
+          "0–10",
+          "",
+          "11–20"
+        ],
+        [
+          "0",
+          "nul",
+          "11",
+          "elf"
+        ],
+        [
+          "1",
+          "één",
+          "12",
+          "twaalf"
+        ],
+        [
+          "2",
+          "twee",
+          "13",
+          "dertien"
+        ],
+        [
+          "3",
+          "drie",
+          "14",
+          "veertien"
+        ],
+        [
+          "4",
+          "vier",
+          "15",
+          "vijftien"
+        ],
+        [
+          "5",
+          "vijf",
+          "16",
+          "zestien"
+        ],
+        [
+          "6",
+          "zes",
+          "17",
+          "zeventien"
+        ],
+        [
+          "7",
+          "zeven",
+          "18",
+          "achttien"
+        ],
+        [
+          "8",
+          "acht",
+          "19",
+          "negentien"
+        ],
+        [
+          "9",
+          "negen",
+          "20",
+          "twintig"
+        ],
+        [
+          "10",
+          "tien",
+          "",
+          ""
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Wij hebben drie kinderen.",
+          "en": "We have three children."
+        },
+        {
+          "nl": "Hij heeft twee broers.",
+          "en": "He has two brothers."
+        },
+        {
+          "nl": "In de klas zijn twaalf cursisten.",
+          "en": "There are twelve learners in the class."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Tellen",
+      "en": "Counting",
+      "items": [
+        {
+          "nl": "nul",
+          "en": "0",
+          "say": "NUL"
+        },
+        {
+          "nl": "één",
+          "en": "1",
+          "say": "AYN"
+        },
+        {
+          "nl": "twee",
+          "en": "2",
+          "say": "TVAY"
+        },
+        {
+          "nl": "drie",
+          "en": "3",
+          "say": "DREE"
+        },
+        {
+          "nl": "vier",
+          "en": "4",
+          "say": "VEER"
+        },
+        {
+          "nl": "vijf",
+          "en": "5",
+          "say": "VEYF"
+        },
+        {
+          "nl": "zes",
+          "en": "6",
+          "say": "ZES"
+        },
+        {
+          "nl": "zeven",
+          "en": "7",
+          "say": "ZAY-vuh"
+        },
+        {
+          "nl": "acht",
+          "en": "8",
+          "say": "AHKHT"
+        },
+        {
+          "nl": "negen",
+          "en": "9",
+          "say": "NAY-khuh"
+        },
+        {
+          "nl": "tien",
+          "en": "10",
+          "say": "TEEN"
+        },
+        {
+          "nl": "elf",
+          "en": "11",
+          "say": "ELF"
+        },
+        {
+          "nl": "twaalf",
+          "en": "12",
+          "say": "TVAAHLF"
+        },
+        {
+          "nl": "dertien",
+          "en": "13",
+          "say": "DER-teen"
+        },
+        {
+          "nl": "veertien",
+          "en": "14",
+          "say": "VAYR-teen"
+        },
+        {
+          "nl": "vijftien",
+          "en": "15",
+          "say": "VEYF-teen"
+        },
+        {
+          "nl": "zestien",
+          "en": "16",
+          "say": "ZES-teen"
+        },
+        {
+          "nl": "zeventien",
+          "en": "17",
+          "say": "ZAY-vuh-teen"
+        },
+        {
+          "nl": "achttien",
+          "en": "18",
+          "say": "AHKH-teen"
+        },
+        {
+          "nl": "negentien",
+          "en": "19",
+          "say": "NAY-khuh-teen"
+        },
+        {
+          "nl": "twintig",
+          "en": "20",
+          "say": "TVIN-tukh"
+        },
+        {
+          "nl": "het getal",
+          "en": "the number",
+          "say": "ut khuh-TAHL"
+        },
+        {
+          "nl": "hoeveel",
+          "en": "how many · how much",
+          "say": "hoo-VAYL"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk getal hoor je?",
+      "en": "Which number do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "dertien",
+          "options": [
+            "3",
+            "13",
+            "30"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "twaalf",
+          "options": [
+            "2",
+            "12",
+            "20"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "negentien",
+          "options": [
+            "9",
+            "19",
+            "90"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "acht",
+          "options": [
+            "8",
+            "18",
+            "80"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "veertien",
+          "options": [
+            "4",
+            "14",
+            "40"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "elf",
+          "options": [
+            "11",
+            "12",
+            "1"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zes",
+          "options": [
+            "6",
+            "7",
+            "16"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "twintig",
+          "options": [
+            "2",
+            "12",
+            "20"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede getal",
+      "en": "Choose the right number",
+      "items": [
+        {
+          "q": "zeventien",
+          "options": [
+            "7",
+            "17",
+            "70"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "zeventien = 17",
+            "en": "zeventien = 17"
+          }
+        },
+        {
+          "q": "vijf",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "vijf = 5",
+            "en": "vijf = 5"
+          }
+        },
+        {
+          "q": "vijftien",
+          "options": [
+            "15",
+            "16",
+            "50"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vijftien = 15",
+            "en": "vijftien = 15"
+          }
+        },
+        {
+          "q": "nul",
+          "options": [
+            "0",
+            "1",
+            "10"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nul = 0",
+            "en": "nul = 0"
+          }
+        },
+        {
+          "q": "achttien",
+          "options": [
+            "8",
+            "18",
+            "80"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "achttien = 18",
+            "en": "achttien = 18"
+          }
+        },
+        {
+          "q": "drie",
+          "options": [
+            "3",
+            "13",
+            "30"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "drie = 3",
+            "en": "drie = 3"
+          }
+        },
+        {
+          "q": "tien",
+          "options": [
+            "1",
+            "10",
+            "11"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "tien = 10",
+            "en": "tien = 10"
+          }
+        },
+        {
+          "q": "negen",
+          "options": [
+            "6",
+            "9",
+            "19"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "negen = 9",
+            "en": "negen = 9"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat komt erna?",
+      "en": "What comes next?",
+      "items": [
+        {
+          "q": "één, twee, drie, ___",
+          "options": [
+            "vier",
+            "vijf",
+            "zes"
+          ],
+          "a": 0,
+          "en": "one, two, three, …",
+          "why": {
+            "nl": "Na drie komt vier.",
+            "en": "After three comes four."
+          }
+        },
+        {
+          "q": "zes, zeven, acht, ___",
+          "options": [
+            "tien",
+            "negen",
+            "elf"
+          ],
+          "a": 1,
+          "en": "six, seven, eight, …",
+          "why": {
+            "nl": "Na acht komt negen.",
+            "en": "After eight comes nine."
+          }
+        },
+        {
+          "q": "tien, elf, ___",
+          "options": [
+            "twaalf",
+            "twintig",
+            "dertien"
+          ],
+          "a": 0,
+          "en": "ten, eleven, …",
+          "why": {
+            "nl": "Na elf komt twaalf.",
+            "en": "After eleven comes twelve."
+          }
+        },
+        {
+          "q": "twaalf, dertien, ___",
+          "options": [
+            "vierteen",
+            "veertien",
+            "viertien"
+          ],
+          "a": 1,
+          "en": "twelve, thirteen, …",
+          "why": {
+            "nl": "14 = veertien (met ee).",
+            "en": "14 = veertien — spelled with ee."
+          }
+        },
+        {
+          "q": "zeventien, achttien, ___",
+          "options": [
+            "negentien",
+            "negen",
+            "twintig"
+          ],
+          "a": 0,
+          "en": "seventeen, eighteen, …",
+          "why": {
+            "nl": "Na achttien komt negentien.",
+            "en": "After eighteen comes nineteen."
+          }
+        },
+        {
+          "q": "twee, vier, zes, ___",
+          "options": [
+            "zeven",
+            "acht",
+            "tien"
+          ],
+          "a": 1,
+          "en": "two, four, six, …",
+          "why": {
+            "nl": "Steeds twee erbij: acht.",
+            "en": "Always add two: eight."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hoeveel?",
+      "en": "How many?",
+      "lines": [
+        {
+          "nl": "Amira heeft vier kinderen.",
+          "en": "Amira has four children."
+        },
+        {
+          "nl": "Lucas heeft één zus en twee broers.",
+          "en": "Lucas has one sister and two brothers."
+        },
+        {
+          "nl": "In de klas zijn vijftien cursisten.",
+          "en": "There are fifteen learners in the class."
+        },
+        {
+          "nl": "Het woord 'school' heeft zes letters.",
+          "en": "The word 'school' has six letters."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoeveel?",
+      "en": "How many?",
+      "items": [
+        {
+          "q": "Hoeveel kinderen heeft Amira?",
+          "options": [
+            "twee",
+            "vier",
+            "zes"
+          ],
+          "a": 1,
+          "en": "How many children does Amira have?",
+          "why": {
+            "nl": "Amira heeft vier kinderen.",
+            "en": "Amira has four children."
+          }
+        },
+        {
+          "q": "Hoeveel broers heeft Lucas?",
+          "options": [
+            "één",
+            "twee",
+            "drie"
+          ],
+          "a": 1,
+          "en": "How many brothers does Lucas have?",
+          "why": {
+            "nl": "Lucas heeft twee broers.",
+            "en": "Lucas has two brothers."
+          }
+        },
+        {
+          "q": "Hoeveel letters heeft het woord 'pauze'?",
+          "options": [
+            "vier",
+            "vijf",
+            "zes"
+          ],
+          "a": 1,
+          "en": "How many letters does 'pauze' have?",
+          "why": {
+            "nl": "p-a-u-z-e: vijf letters.",
+            "en": "p-a-u-z-e: five letters."
+          }
+        },
+        {
+          "q": "Hoeveel letters heeft het woord 'docent'?",
+          "options": [
+            "vijf",
+            "zes",
+            "zeven"
+          ],
+          "a": 1,
+          "en": "How many letters does 'docent' have?",
+          "why": {
+            "nl": "d-o-c-e-n-t: zes letters.",
+            "en": "d-o-c-e-n-t: six letters."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "twaalf",
+          "hint": "12"
+        },
+        {
+          "a": "veertien",
+          "hint": "14"
+        },
+        {
+          "a": "zeven",
+          "hint": "7"
+        },
+        {
+          "a": "negen",
+          "hint": "9"
+        },
+        {
+          "a": "twintig",
+          "hint": "20"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Count from one to five.",
+          "nl": "Eén, twee, drie, vier, vijf."
+        },
+        {
+          "prompt": "Say: I have two brothers.",
+          "nl": "Ik heb twee broers."
+        },
+        {
+          "prompt": "Ask: How many children do you have?",
+          "nl": "Hoeveel kinderen heb je?"
+        }
+      ]
+    }
+  ]
+}

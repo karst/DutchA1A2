@@ -1,0 +1,396 @@
+{
+  "id": "t2-07",
+  "number": "2.7",
+  "nl": "Wat zegt u?",
+  "en": "When you don't understand",
+  "goals": [
+    "Say that you don't understand: Sorry, ik begrijp het niet",
+    "Ask: Wat zegt u? Wat betekent dat? Hoe schrijf je dat?",
+    "Ask someone to speak slowly"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden en zinnen",
+      "en": "Words and phrases",
+      "items": [
+        {
+          "nl": "moeilijk",
+          "en": "difficult",
+          "say": "MOOY-luk"
+        },
+        {
+          "nl": "veel",
+          "en": "a lot · many",
+          "say": "VAYL"
+        },
+        {
+          "nl": "de mensen",
+          "en": "the people",
+          "say": "duh MEN-suh"
+        },
+        {
+          "nl": "snel",
+          "en": "fast",
+          "say": "SNEL"
+        },
+        {
+          "nl": "langzaam",
+          "en": "slow · slowly",
+          "say": "LAHNG-zaahm"
+        },
+        {
+          "nl": "sorry",
+          "en": "sorry",
+          "say": "SOR-ree"
+        },
+        {
+          "nl": "begrijpen · ik begrijp",
+          "en": "to understand · I understand",
+          "say": "buh-KHREY-puh · ik buh-KHREYP"
+        },
+        {
+          "nl": "betekenen · het betekent",
+          "en": "to mean · it means",
+          "say": "buh-TAY-kuh-nuh · ut buh-TAY-kunt"
+        },
+        {
+          "nl": "Wat zeg je?",
+          "en": "What did you say? (informal)",
+          "say": "vat ZEKH yuh"
+        },
+        {
+          "nl": "Wat zegt u?",
+          "en": "Pardon? (formal)",
+          "say": "vat ZEKHT ew"
+        },
+        {
+          "nl": "Wat is dat?",
+          "en": "What is that?",
+          "say": "vat IS daht"
+        },
+        {
+          "nl": "Wat betekent dat?",
+          "en": "What does that mean?",
+          "say": "vat buh-TAY-kunt daht"
+        },
+        {
+          "nl": "Hoe schrijf je dat?",
+          "en": "How do you write that?",
+          "say": "hoo SKHREYF yuh daht"
+        },
+        {
+          "nl": "Kunt u langzaam praten?",
+          "en": "Can you speak slowly, please?",
+          "say": "KUNT ew LAHNG-zaahm PRAAH-tuh"
+        },
+        {
+          "nl": "Sorry, ik begrijp het niet.",
+          "en": "Sorry, I don't understand.",
+          "say": "SOR-ree ik buh-KHREYP ut NEET"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Nederlands is moeilijk!",
+      "en": "Dutch is difficult!",
+      "paragraphs": [
+        "You have to learn a lot of words, and many people talk fast. That's normal — use these phrases.",
+        "Wat zeg je? / Wat zegt u? = 'Pardon?'. Use u with people you don't know.",
+        "ik begrijp het niet = I don't understand (literally: I understand it not). Niet goes after het."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de les",
+      "en": "In class",
+      "lines": [
+        {
+          "who": "Docent",
+          "nl": "Maak opdracht tien in het boek.",
+          "en": "Do exercise ten in the book."
+        },
+        {
+          "who": "Iris",
+          "nl": "Sorry, wat zegt u?",
+          "en": "Sorry, pardon?"
+        },
+        {
+          "who": "Docent",
+          "nl": "Maak opdracht tien in het boek.",
+          "en": "Do exercise ten in the book."
+        },
+        {
+          "who": "Iris",
+          "nl": "Wat betekent 'opdracht'?",
+          "en": "What does 'opdracht' mean?"
+        },
+        {
+          "who": "Docent",
+          "nl": "Opdracht betekent 'exercise'.",
+          "en": "Opdracht means 'exercise'."
+        },
+        {
+          "who": "Iris",
+          "nl": "O, ik begrijp het. Dank u wel!",
+          "en": "Oh, I understand. Thank you!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "You didn't hear what your friend said.",
+          "options": [
+            "Wat zeg je?",
+            "Hoe schrijf je dat?",
+            "Wat is dat?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je hoort het niet: Wat zeg je?",
+            "en": "You didn't hear it: Wat zeg je?"
+          }
+        },
+        {
+          "q": "You don't know what a word means.",
+          "options": [
+            "Wat zegt u?",
+            "Wat betekent dat?",
+            "Sorry!"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een woord niet kennen: Wat betekent dat?",
+            "en": "Unknown word: Wat betekent dat?"
+          }
+        },
+        {
+          "q": "You want to know the spelling.",
+          "options": [
+            "Hoe schrijf je dat?",
+            "Wat is dat?",
+            "Wat zeg je?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Spelling: Hoe schrijf je dat?",
+            "en": "Spelling: Hoe schrijf je dat?"
+          }
+        },
+        {
+          "q": "The doctor talks too fast.",
+          "options": [
+            "Wat betekent dat?",
+            "Kunt u langzaam praten?",
+            "Hoe schrijf je dat?"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Te snel: Kunt u langzaam praten?",
+            "en": "Too fast: Kunt u langzaam praten?"
+          }
+        },
+        {
+          "q": "You see a thing and don't know the word.",
+          "options": [
+            "Wat is dat?",
+            "Wat zegt u?",
+            "Wie is dat?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een ding: Wat is dat?",
+            "en": "A thing: Wat is dat?"
+          }
+        },
+        {
+          "q": "You don't understand the question.",
+          "options": [
+            "Ik begrijp het niet.",
+            "Ik schrijf het niet.",
+            "Ik spreek het."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Niet begrijpen: Ik begrijp het niet.",
+            "en": "Not understanding: Ik begrijp het niet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Nederlands leren is ___.",
+          "options": [
+            "moeilijk",
+            "mensen",
+            "sorry"
+          ],
+          "a": 0,
+          "en": "Learning Dutch is difficult.",
+          "why": {
+            "nl": "Moeilijk = difficult.",
+            "en": "moeilijk = difficult."
+          }
+        },
+        {
+          "q": "___, ik begrijp het niet.",
+          "options": [
+            "Sorry",
+            "Snel",
+            "Veel"
+          ],
+          "a": 0,
+          "en": "Sorry, I don't understand.",
+          "why": {
+            "nl": "Sorry, ik begrijp het niet.",
+            "en": "Sorry, I don't understand."
+          }
+        },
+        {
+          "q": "Veel ___ praten snel.",
+          "options": [
+            "mensen",
+            "moeilijk",
+            "betekent"
+          ],
+          "a": 0,
+          "en": "Many people talk fast.",
+          "why": {
+            "nl": "Mensen = people.",
+            "en": "mensen = people."
+          }
+        },
+        {
+          "q": "Wat ___ 'samen'?",
+          "options": [
+            "betekent",
+            "begrijp",
+            "snel"
+          ],
+          "a": 0,
+          "en": "What does 'samen' mean?",
+          "why": {
+            "nl": "Wat betekent …?",
+            "en": "Wat betekent …? = What does … mean?"
+          }
+        },
+        {
+          "q": "Je moet ___ woorden leren.",
+          "options": [
+            "veel",
+            "snel",
+            "sorry"
+          ],
+          "a": 0,
+          "en": "You have to learn a lot of words.",
+          "why": {
+            "nl": "Veel woorden = a lot of words.",
+            "en": "veel = a lot of."
+          }
+        },
+        {
+          "q": "Hij praat te ___. Ik begrijp het niet.",
+          "options": [
+            "snel",
+            "veel",
+            "moeilijk"
+          ],
+          "a": 0,
+          "en": "He talks too fast. I don't understand.",
+          "why": {
+            "nl": "Te snel praten.",
+            "en": "Talking too fast: te snel."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "begrijp",
+            "het",
+            "niet"
+          ],
+          "a": [
+            "Ik begrijp het niet."
+          ],
+          "en": "I don't understand."
+        },
+        {
+          "words": [
+            "wat",
+            "betekent",
+            "dat"
+          ],
+          "a": [
+            "Wat betekent dat?"
+          ],
+          "en": "What does that mean?"
+        },
+        {
+          "words": [
+            "hoe",
+            "schrijf",
+            "je",
+            "dat"
+          ],
+          "a": [
+            "Hoe schrijf je dat?"
+          ],
+          "en": "How do you write that?"
+        },
+        {
+          "words": [
+            "kunt",
+            "u",
+            "langzaam",
+            "praten"
+          ],
+          "a": [
+            "Kunt u langzaam praten?"
+          ],
+          "en": "Can you speak slowly?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't understand.",
+          "nl": "Sorry, ik begrijp het niet."
+        },
+        {
+          "prompt": "Ask what a word means.",
+          "nl": "Wat betekent dat?"
+        },
+        {
+          "prompt": "Ask someone to speak slowly (formal).",
+          "nl": "Kunt u langzaam praten?"
+        }
+      ]
+    }
+  ]
+}

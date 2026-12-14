@@ -696,6 +696,245 @@
       "nl": "thuis",
       "en": "at home",
       "lesson": "h1-05"
+    },
+    {
+      "nl": "school",
+      "en": "school",
+      "lesson": "t2-01"
+    },
+    {
+      "nl": "docent",
+      "en": "teacher",
+      "lesson": "t2-01",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "cursist",
+      "en": "learner",
+      "lesson": "t2-01",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "binnen",
+      "en": "inside",
+      "lesson": "t2-01"
+    },
+    {
+      "nl": "buiten",
+      "en": "outside",
+      "lesson": "t2-01"
+    },
+    {
+      "nl": "pauze",
+      "en": "break",
+      "lesson": "t2-01"
+    },
+    {
+      "nl": "leren",
+      "en": "learn",
+      "lesson": "t2-03"
+    },
+    {
+      "nl": "schrijft",
+      "en": "writes",
+      "lesson": "t2-03"
+    },
+    {
+      "nl": "op",
+      "en": "on",
+      "lesson": "t2-03"
+    },
+    {
+      "nl": "bord",
+      "en": "board",
+      "lesson": "t2-03"
+    },
+    {
+      "nl": "pen",
+      "en": "pen",
+      "lesson": "t2-03",
+      "cats": [
+        "thing"
+      ]
+    },
+    {
+      "nl": "lees",
+      "en": "read",
+      "lesson": "t2-03"
+    },
+    {
+      "nl": "maandag",
+      "en": "Monday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "woensdag",
+      "en": "Wednesday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "donderdag",
+      "en": "Thursday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "vrijdag",
+      "en": "Friday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday",
+      "lesson": "t2-04",
+      "cats": [
+        "day"
+      ]
+    },
+    {
+      "nl": "wat",
+      "en": "what",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "betekent",
+      "en": "means",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "dat",
+      "en": "that",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "begrijp",
+      "en": "understand",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "niet",
+      "en": "not",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "schrijf",
+      "en": "write",
+      "lesson": "t2-07"
+    },
+    {
+      "nl": "les",
+      "en": "lesson",
+      "lesson": "t2-08"
+    },
+    {
+      "nl": "begint",
+      "en": "begins",
+      "lesson": "t2-08"
+    },
+    {
+      "nl": "koffie",
+      "en": "coffee",
+      "lesson": "t2-11",
+      "cats": [
+        "drink"
+      ]
+    },
+    {
+      "nl": "thee",
+      "en": "tea",
+      "lesson": "t2-11",
+      "cats": [
+        "drink"
+      ]
+    },
+    {
+      "nl": "melk",
+      "en": "milk",
+      "lesson": "t2-11",
+      "cats": [
+        "drink"
+      ]
+    },
+    {
+      "nl": "water",
+      "en": "water",
+      "lesson": "t2-11",
+      "cats": [
+        "drink"
+      ]
+    },
+    {
+      "nl": "wil",
+      "en": "want",
+      "lesson": "t2-11"
+    },
+    {
+      "nl": "je",
+      "en": "you",
+      "lesson": "t2-11",
+      "gloss": "you"
+    },
+    {
+      "nl": "graag",
+      "en": "please",
+      "lesson": "t2-11",
+      "gloss": "gladly · please"
+    },
+    {
+      "nl": "ja",
+      "en": "yes",
+      "lesson": "t2-11"
+    },
+    {
+      "nl": "nee",
+      "en": "no",
+      "lesson": "t2-11"
+    },
+    {
+      "nl": "dank",
+      "en": "thank",
+      "lesson": "t2-11"
+    },
+    {
+      "nl": "drink",
+      "en": "drink",
+      "lesson": "t2-13"
+    },
+    {
+      "nl": "drinkt",
+      "en": "drinks",
+      "lesson": "t2-13"
     }
   ],
   "templates": [
@@ -1065,6 +1304,135 @@
       "en": "Have you eaten?",
       "alt": [
         "Did you eat?"
+      ]
+    },
+    {
+      "nl": "Ik ga naar school.",
+      "en": "I go to school.",
+      "alt": [
+        "I am going to school.",
+        "I'm going to school."
+      ]
+    },
+    {
+      "nl": "Ik ga {day} naar school.",
+      "en": "I go to school on {day}.",
+      "alt": [
+        "On {day} I go to school.",
+        "I'm going to school on {day}.",
+        "I am going to school on {day}."
+      ],
+      "note": "Dutch puts the day before the place: dag, dan naar school."
+    },
+    {
+      "nl": "Het is vandaag {day}.",
+      "en": "Today is {day}.",
+      "alt": [
+        "It is {day} today.",
+        "It's {day} today."
+      ],
+      "note": "Literally: it is today {day}."
+    },
+    {
+      "nl": "Ik drink {drink}.",
+      "en": "I drink {drink}.",
+      "alt": [
+        "I am drinking {drink}.",
+        "I'm drinking {drink}."
+      ]
+    },
+    {
+      "nl": "{name} drinkt {drink}.",
+      "en": "{name} drinks {drink}.",
+      "alt": [
+        "{name} is drinking {drink}."
+      ]
+    },
+    {
+      "nl": "Wil je {drink}?",
+      "en": "Do you want {drink}?",
+      "alt": [
+        "Would you like {drink}?",
+        "Do you want some {drink}?"
+      ],
+      "note": "Literally: want you {drink}?"
+    },
+    {
+      "nl": "Ja, graag.",
+      "en": "Yes, please.",
+      "gloss": {
+        "1": "please"
+      }
+    },
+    {
+      "nl": "Nee, dank je.",
+      "en": "No, thank you.",
+      "alt": [
+        "No, thanks.",
+        "No thank you."
+      ],
+      "note": "Literally: no, thank you."
+    },
+    {
+      "nl": "Wij leren Nederlands.",
+      "en": "We learn Dutch.",
+      "alt": [
+        "We are learning Dutch.",
+        "We're learning Dutch."
+      ]
+    },
+    {
+      "nl": "De docent schrijft op het bord.",
+      "en": "The teacher writes on the board.",
+      "alt": [
+        "The teacher is writing on the board."
+      ]
+    },
+    {
+      "nl": "Ik begrijp het niet.",
+      "en": "I don't understand it.",
+      "alt": [
+        "I do not understand it.",
+        "I don't understand."
+      ],
+      "note": "Literally: I understand it not — niet comes after het."
+    },
+    {
+      "nl": "Wat betekent dat?",
+      "en": "What does that mean?",
+      "alt": [
+        "What means that?"
+      ],
+      "note": "Literally: what means that?"
+    },
+    {
+      "nl": "Hoe schrijf je dat?",
+      "en": "How do you write that?",
+      "alt": [
+        "How do you spell that?"
+      ]
+    },
+    {
+      "nl": "De les begint.",
+      "en": "The lesson begins.",
+      "alt": [
+        "The lesson starts.",
+        "The lesson is starting."
+      ]
+    },
+    {
+      "nl": "Ik lees een boek.",
+      "en": "I read a book.",
+      "alt": [
+        "I am reading a book.",
+        "I'm reading a book."
+      ]
+    },
+    {
+      "nl": "Mijn {person} gaat naar school.",
+      "en": "My {person} goes to school.",
+      "alt": [
+        "My {person} is going to school."
       ]
     }
   ],

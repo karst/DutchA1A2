@@ -1,0 +1,367 @@
+{
+  "id": "t2-12",
+  "number": "2.12",
+  "nl": "Woorden met -ch of -sch",
+  "en": "The sounds ch and sch",
+  "uitspraak": "medeklinkers",
+  "goals": [
+    "Say ch like the Dutch g (in the throat)",
+    "Say sch as s + ch — not 'sh' and not 'sk'",
+    "Hear ch and sch in words"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "ch en sch",
+      "en": "ch and sch",
+      "paragraphs": [
+        "ch never sounds like English 'ch' (church) in Dutch words: acht sounds like 'ahkht'.",
+        "school is not 'skool' and not 'shool': say s, then the throaty ch: s-khool.",
+        "At the very end of a word, -isch sounds like 'ies': praktisch = prak-ties. You'll see that later."
+      ],
+      "table": [
+        [
+          "Je ziet · You see",
+          "Je zegt · You say",
+          "Woorden · Words"
+        ],
+        [
+          "ch",
+          "the throaty g sound (like Scottish 'loch')",
+          "acht · lachen · licht · nacht · dochter · opdracht"
+        ],
+        [
+          "sch",
+          "s + ch: s-ch",
+          "school · schrijven · schoen · schip · schaap"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "acht",
+          "en": "eight",
+          "say": "AHKHT"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh",
+          "say": "LAH-khuh"
+        },
+        {
+          "nl": "het licht",
+          "en": "the light",
+          "say": "ut LIKHT"
+        },
+        {
+          "nl": "de nacht",
+          "en": "the night",
+          "say": "duh NAHKHT"
+        },
+        {
+          "nl": "de opdracht",
+          "en": "the exercise",
+          "say": "duh OP-drahkht"
+        },
+        {
+          "nl": "de school",
+          "en": "the school",
+          "say": "duh SKHOHL"
+        },
+        {
+          "nl": "schrijven",
+          "en": "to write",
+          "say": "SKHREY-vuh"
+        },
+        {
+          "nl": "de schoen",
+          "en": "the shoe",
+          "say": "duh SKHOON"
+        },
+        {
+          "nl": "het schip",
+          "en": "the ship",
+          "say": "ut SKHIP"
+        },
+        {
+          "nl": "het schaap",
+          "en": "the sheep",
+          "say": "ut SKHAAHP"
+        },
+        {
+          "nl": "schoon",
+          "en": "clean",
+          "say": "SKHOHN"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "acht",
+          "en": "eight"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh"
+        },
+        {
+          "nl": "de nacht",
+          "en": "the night"
+        },
+        {
+          "nl": "de school",
+          "en": "the school"
+        },
+        {
+          "nl": "schrijven",
+          "en": "to write"
+        },
+        {
+          "nl": "de schoen",
+          "en": "the shoe"
+        },
+        {
+          "nl": "het schaap",
+          "en": "the sheep"
+        },
+        {
+          "nl": "schoon",
+          "en": "clean"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Listen: do you hear ch or sch?",
+      "items": [
+        {
+          "audio": "schoen",
+          "options": [
+            "schoen",
+            "zoen"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "schaap",
+          "options": [
+            "schaap",
+            "slaap"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "lachen",
+          "options": [
+            "lachen",
+            "laken"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "nacht",
+          "options": [
+            "nacht",
+            "nat"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "In 'school' hoor je s en ch.",
+          "a": true,
+          "en": "In 'school' you hear s and ch.",
+          "why": {
+            "nl": "Ja: s-ch-ool.",
+            "en": "Yes: s-ch-ool."
+          }
+        },
+        {
+          "q": "Je zegt 'school' als het Engelse 'shoe'.",
+          "a": false,
+          "en": "You say 'school' like English 'shoe'.",
+          "why": {
+            "nl": "Nee, geen sh: s + ch.",
+            "en": "No, no 'sh': s + ch."
+          }
+        },
+        {
+          "q": "ch klinkt als de Nederlandse g.",
+          "a": true,
+          "en": "ch sounds like the Dutch g.",
+          "why": {
+            "nl": "Ja, achter in je keel.",
+            "en": "Yes, at the back of your throat."
+          }
+        },
+        {
+          "q": "In 'acht' hoor je een k.",
+          "a": false,
+          "en": "In 'acht' you hear a k.",
+          "why": {
+            "nl": "Nee, je hoort ch: ahkht.",
+            "en": "No, you hear ch: ahkht."
+          }
+        },
+        {
+          "q": "In 'schrijven' zeg je 'sk'.",
+          "a": false,
+          "en": "In 'schrijven' you say 'sk'.",
+          "why": {
+            "nl": "Nee: s + ch, s-chrijven.",
+            "en": "No: s + ch."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "ch of sch?",
+      "en": "ch or sch?",
+      "items": [
+        {
+          "q": "de ___oen (shoe)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "schoen",
+            "en": "schoen"
+          }
+        },
+        {
+          "q": "a___t (8)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "acht",
+            "en": "acht"
+          }
+        },
+        {
+          "q": "___ool (school)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "school",
+            "en": "school"
+          }
+        },
+        {
+          "q": "do___ter (daughter)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dochter",
+            "en": "dochter"
+          }
+        },
+        {
+          "q": "___rijven (to write)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "schrijven",
+            "en": "schrijven"
+          }
+        },
+        {
+          "q": "li___t (light)",
+          "options": [
+            "ch",
+            "sch"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "licht",
+            "en": "licht"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "acht",
+          "hint": "eight"
+        },
+        {
+          "a": "school",
+          "hint": "school"
+        },
+        {
+          "a": "nacht",
+          "hint": "night"
+        },
+        {
+          "a": "schoen",
+          "hint": "shoe"
+        },
+        {
+          "a": "schrijven",
+          "hint": "to write"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: eight",
+          "nl": "acht"
+        },
+        {
+          "prompt": "Say: I'm going to school.",
+          "nl": "Ik ga naar school."
+        },
+        {
+          "prompt": "Try: Eight sheep go to school.",
+          "nl": "Acht schapen gaan naar school."
+        }
+      ]
+    }
+  ]
+}

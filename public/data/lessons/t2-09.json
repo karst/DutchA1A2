@@ -1,0 +1,451 @@
+{
+  "id": "t2-09",
+  "number": "2.9",
+  "nl": "Een opdracht maken",
+  "en": "Doing an exercise",
+  "goals": [
+    "Understand Dutch instructions in a course book",
+    "Know rondje, kruisje, streep and lijn",
+    "Use moeten: je moet …"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "moeten · je moet",
+          "en": "must · you have to",
+          "say": "MOO-tuh · yuh MOOT"
+        },
+        {
+          "nl": "kiezen · kies",
+          "en": "to choose · choose!",
+          "say": "KEE-zuh · KEES"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "the answer",
+          "say": "ut AHNT-vohrt"
+        },
+        {
+          "nl": "goed",
+          "en": "right · good",
+          "say": "KHOOT"
+        },
+        {
+          "nl": "fout",
+          "en": "wrong",
+          "say": "FOWT"
+        },
+        {
+          "nl": "het rondje",
+          "en": "the circle",
+          "say": "ut RON-tyuh"
+        },
+        {
+          "nl": "het kruisje",
+          "en": "the cross · the tick",
+          "say": "ut KROWS-yuh"
+        },
+        {
+          "nl": "de streep",
+          "en": "the line (under a word)",
+          "say": "duh STRAYP"
+        },
+        {
+          "nl": "de lijn",
+          "en": "the line (between things)",
+          "say": "duh LEYN"
+        },
+        {
+          "nl": "zetten",
+          "en": "to put · to place",
+          "say": "ZET-tuh"
+        },
+        {
+          "nl": "trekken",
+          "en": "to draw (a line) · to pull",
+          "say": "TREK-kuh"
+        },
+        {
+          "nl": "typen",
+          "en": "to type",
+          "say": "TEE-puh"
+        },
+        {
+          "nl": "het plaatje",
+          "en": "the picture",
+          "say": "ut PLAAHT-yuh"
+        },
+        {
+          "nl": "invullen · vul in",
+          "en": "to fill in · fill in!",
+          "say": "IN-vul-luh · vul IN"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Opdrachten in het Nederlands",
+      "en": "Instructions in Dutch",
+      "paragraphs": [
+        "Course books and tests (also the inburgering exam) use these instructions — worth knowing by heart.",
+        "moeten = must / have to: Je moet een rondje zetten = You have to draw a circle."
+      ],
+      "table": [
+        [
+          "Je leest · You read",
+          "Je doet · You do"
+        ],
+        [
+          "Kies het goede antwoord.",
+          "Choose the right answer."
+        ],
+        [
+          "Zet een rondje om het goede antwoord.",
+          "Circle the right answer."
+        ],
+        [
+          "Zet een kruisje.",
+          "Put a cross / tick in the box."
+        ],
+        [
+          "Zet een streep onder het woord.",
+          "Underline the word."
+        ],
+        [
+          "Trek een lijn. · Zoek bij elkaar.",
+          "Draw a line. · Match the pairs."
+        ],
+        [
+          "Vul in.",
+          "Fill in (the gaps)."
+        ],
+        [
+          "Typ het woord.",
+          "Type the word."
+        ],
+        [
+          "Lees · Luister · Schrijf op.",
+          "Read · Listen · Write down."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat moet je doen?",
+      "en": "What do you have to do?",
+      "items": [
+        {
+          "q": "Zet een kruisje.",
+          "options": [
+            "Put a cross in the box.",
+            "Draw a circle.",
+            "Type a word."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een kruisje = ×.",
+            "en": "kruisje = a small cross ×."
+          }
+        },
+        {
+          "q": "Zet een rondje om het antwoord.",
+          "options": [
+            "Underline the answer.",
+            "Circle the answer.",
+            "Cross out the answer."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een rondje = ○.",
+            "en": "rondje = a circle ○."
+          }
+        },
+        {
+          "q": "Zet een streep onder het woord.",
+          "options": [
+            "Underline the word.",
+            "Write the word.",
+            "Read the word."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een streep onder = underline.",
+            "en": "streep onder = underline."
+          }
+        },
+        {
+          "q": "Trek een lijn.",
+          "options": [
+            "Draw a line.",
+            "Pull the door.",
+            "Draw a picture."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een lijn trekken = draw a line.",
+            "en": "lijn trekken = draw a line."
+          }
+        },
+        {
+          "q": "Vul in.",
+          "options": [
+            "Fill in.",
+            "Look up.",
+            "Listen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Invullen = fill in.",
+            "en": "invullen = fill in."
+          }
+        },
+        {
+          "q": "Kies het goede antwoord.",
+          "options": [
+            "Write the answer.",
+            "Choose the right answer.",
+            "Say the answer."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Kiezen = choose.",
+            "en": "kiezen = to choose."
+          }
+        },
+        {
+          "q": "Typ het woord.",
+          "options": [
+            "Spell the word.",
+            "Type the word.",
+            "Say the word."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Typen = type.",
+            "en": "typen = to type."
+          }
+        },
+        {
+          "q": "Kijk naar het plaatje.",
+          "options": [
+            "Look at the picture.",
+            "Draw a picture.",
+            "Find the picture."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een plaatje = a picture.",
+            "en": "plaatje = picture."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het rondje",
+          "the circle ○"
+        ],
+        [
+          "het kruisje",
+          "the cross ×"
+        ],
+        [
+          "de streep",
+          "the underline"
+        ],
+        [
+          "de lijn",
+          "the line"
+        ],
+        [
+          "kiezen",
+          "to choose"
+        ],
+        [
+          "typen",
+          "to type"
+        ],
+        [
+          "het plaatje",
+          "the picture"
+        ],
+        [
+          "fout",
+          "wrong"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Je ___ het goede antwoord kiezen.",
+          "options": [
+            "moet",
+            "moeten",
+            "kies"
+          ],
+          "a": 0,
+          "en": "You have to choose the right answer.",
+          "why": {
+            "nl": "Je moet: jij → moet.",
+            "en": "jij/je → moet."
+          }
+        },
+        {
+          "q": "Wij ___ veel opdrachten maken.",
+          "options": [
+            "moet",
+            "moeten",
+            "maakt"
+          ],
+          "a": 1,
+          "en": "We have to do a lot of exercises.",
+          "why": {
+            "nl": "Wij moeten.",
+            "en": "wij → moeten."
+          }
+        },
+        {
+          "q": "Zet een ___ om het goede antwoord.",
+          "options": [
+            "rondje",
+            "lijn",
+            "plaatje"
+          ],
+          "a": 0,
+          "en": "Put a circle around the right answer.",
+          "why": {
+            "nl": "Een rondje om iets heen.",
+            "en": "A circle goes around something."
+          }
+        },
+        {
+          "q": "Het antwoord is niet goed. Het is ___.",
+          "options": [
+            "fout",
+            "makkelijk",
+            "klein"
+          ],
+          "a": 0,
+          "en": "The answer is not right. It's wrong.",
+          "why": {
+            "nl": "Niet goed = fout.",
+            "en": "Not right = fout."
+          }
+        },
+        {
+          "q": "Ik ___ de zin op de computer.",
+          "options": [
+            "typ",
+            "trek",
+            "kies"
+          ],
+          "a": 0,
+          "en": "I type the sentence on the computer.",
+          "why": {
+            "nl": "Op de computer typ je.",
+            "en": "On a computer you type."
+          }
+        },
+        {
+          "q": "Trek een ___ van het woord naar het plaatje.",
+          "options": [
+            "lijn",
+            "rondje",
+            "kruisje"
+          ],
+          "a": 0,
+          "en": "Draw a line from the word to the picture.",
+          "why": {
+            "nl": "Van A naar B: een lijn.",
+            "en": "From A to B: a line."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "je",
+            "moet",
+            "een",
+            "rondje",
+            "zetten"
+          ],
+          "a": [
+            "Je moet een rondje zetten."
+          ],
+          "en": "You have to draw a circle."
+        },
+        {
+          "words": [
+            "kies",
+            "het",
+            "goede",
+            "antwoord"
+          ],
+          "a": [
+            "Kies het goede antwoord."
+          ],
+          "en": "Choose the right answer."
+        },
+        {
+          "words": [
+            "zet",
+            "een",
+            "streep",
+            "onder",
+            "het",
+            "woord"
+          ],
+          "a": [
+            "Zet een streep onder het woord."
+          ],
+          "en": "Underline the word."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I have to do an exercise.",
+          "nl": "Ik moet een opdracht maken."
+        },
+        {
+          "prompt": "Say: The answer is wrong.",
+          "nl": "Het antwoord is fout."
+        },
+        {
+          "prompt": "Say: Choose the right answer.",
+          "nl": "Kies het goede antwoord."
+        }
+      ]
+    }
+  ]
+}

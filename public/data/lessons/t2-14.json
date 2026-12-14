@@ -1,0 +1,429 @@
+{
+  "id": "t2-14",
+  "number": "2.14",
+  "nl": "Begrijp je het?",
+  "en": "Do you get it? Working in class",
+  "goals": [
+    "Use weten (to know): ik weet het niet",
+    "Talk about a text: de titel, de bladzijde",
+    "Say goed or fout, and ask: Welke bladzijde?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de les",
+          "en": "the lesson",
+          "say": "duh LES"
+        },
+        {
+          "nl": "kijken (naar)",
+          "en": "to look (at)",
+          "say": "KEY-kuh"
+        },
+        {
+          "nl": "goed · fout",
+          "en": "right · wrong",
+          "say": "KHOOT · FOWT"
+        },
+        {
+          "nl": "weg",
+          "en": "gone · missing",
+          "say": "VEKH"
+        },
+        {
+          "nl": "de titel",
+          "en": "the title",
+          "say": "duh TEE-tul"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "the page",
+          "say": "duh BLAHT-zey-duh"
+        },
+        {
+          "nl": "de puzzel",
+          "en": "the puzzle",
+          "say": "duh PUZ-zul"
+        },
+        {
+          "nl": "weten · ik weet",
+          "en": "to know · I know",
+          "say": "VAY-tuh · ik VAYT"
+        },
+        {
+          "nl": "Ik weet het niet.",
+          "en": "I don't know.",
+          "say": "ik VAYT ut NEET"
+        },
+        {
+          "nl": "welk · welke",
+          "en": "which",
+          "say": "VELK · VEL-kuh"
+        },
+        {
+          "nl": "Klopt!",
+          "en": "That's right!",
+          "say": "KLOPT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Weten of begrijpen?",
+      "en": "To know or to understand?",
+      "paragraphs": [
+        "weten = to know (a fact): Ik weet het antwoord. — begrijpen = to understand: Ik begrijp de tekst.",
+        "weten is a bit irregular: ik weet, jij weet, hij weet (no extra t!), wij weten.",
+        "welke with de-words, welk with het-words: Welke bladzijde? Welk boek? (You'll learn de and het later.)"
+      ],
+      "examples": [
+        {
+          "nl": "Ik weet het niet.",
+          "en": "I don't know."
+        },
+        {
+          "nl": "Begrijp je het?",
+          "en": "Do you understand?"
+        },
+        {
+          "nl": "Welke bladzijde is het?",
+          "en": "Which page is it?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "We lezen een tekst",
+      "en": "We read a text",
+      "lines": [
+        {
+          "who": "Docent",
+          "nl": "We lezen vandaag een tekst. Welke bladzijde is het, Sofie?",
+          "en": "Today we're reading a text. Which page is it, Sofie?"
+        },
+        {
+          "who": "Sofie",
+          "nl": "Ik weet het niet.",
+          "en": "I don't know."
+        },
+        {
+          "who": "Milan",
+          "nl": "Bladzijde vijfentwintig.",
+          "en": "Page twenty-five."
+        },
+        {
+          "who": "Docent",
+          "nl": "Goed, Milan. Wat is de titel van de tekst?",
+          "en": "Right, Milan. What is the title of the text?"
+        },
+        {
+          "who": "Sofie",
+          "nl": "De titel is 'Een dag op school'.",
+          "en": "The title is 'A day at school'."
+        },
+        {
+          "who": "Docent",
+          "nl": "Klopt! Begrijp je de tekst, Sofie?",
+          "en": "That's right! Do you understand the text, Sofie?"
+        },
+        {
+          "who": "Sofie",
+          "nl": "Ja, ik begrijp het.",
+          "en": "Yes, I understand it."
+        },
+        {
+          "who": "Docent",
+          "nl": "Mooi. Nu maken we de puzzel.",
+          "en": "Good. Now we'll do the puzzle."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Sofie weet de bladzijde.",
+          "a": false,
+          "en": "Sofie knows the page.",
+          "why": {
+            "nl": "Nee, ze zegt: 'Ik weet het niet.'",
+            "en": "No, she says: 'I don't know.'"
+          }
+        },
+        {
+          "q": "De tekst staat op bladzijde vijfentwintig.",
+          "a": true,
+          "en": "The text is on page 25.",
+          "why": {
+            "nl": "Ja, Milan zegt het.",
+            "en": "Yes, Milan says so."
+          }
+        },
+        {
+          "q": "De titel is 'Een dag op school'.",
+          "a": true,
+          "en": "The title is 'A day at school'.",
+          "why": {
+            "nl": "Klopt!",
+            "en": "That's right!"
+          }
+        },
+        {
+          "q": "Sofie begrijpt de tekst niet.",
+          "a": false,
+          "en": "Sofie doesn't understand the text.",
+          "why": {
+            "nl": "Nee, ze zegt: 'Ja, ik begrijp het.'",
+            "en": "No, she says she understands it."
+          }
+        },
+        {
+          "q": "Na de tekst maken ze een puzzel.",
+          "a": true,
+          "en": "After the text they do a puzzle.",
+          "why": {
+            "nl": "Ja: 'Nu maken we de puzzel.'",
+            "en": "Yes: 'Now we'll do the puzzle.'"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weten of begrijpen?",
+      "en": "Know or understand?",
+      "items": [
+        {
+          "q": "Ik ___ het antwoord niet. (know)",
+          "options": [
+            "weet",
+            "begrijp"
+          ],
+          "a": 0,
+          "en": "I don't know the answer.",
+          "why": {
+            "nl": "Een feit weten: weet.",
+            "en": "Knowing a fact: weet."
+          }
+        },
+        {
+          "q": "Ik ___ de tekst. (understand)",
+          "options": [
+            "weet",
+            "begrijp"
+          ],
+          "a": 1,
+          "en": "I understand the text.",
+          "why": {
+            "nl": "Begrijpen = understand.",
+            "en": "begrijpen = to understand."
+          }
+        },
+        {
+          "q": "Hij ___ het niet. (knows)",
+          "options": [
+            "weet",
+            "weett"
+          ],
+          "a": 0,
+          "en": "He doesn't know.",
+          "why": {
+            "nl": "Hij weet — geen extra t.",
+            "en": "hij weet — no extra t."
+          }
+        },
+        {
+          "q": "Wij ___ de titel. (know)",
+          "options": [
+            "weet",
+            "weten"
+          ],
+          "a": 1,
+          "en": "We know the title.",
+          "why": {
+            "nl": "wij → weten",
+            "en": "wij → weten"
+          }
+        },
+        {
+          "q": "___ je de opdracht? (understand)",
+          "options": [
+            "Weet",
+            "Begrijp"
+          ],
+          "a": 1,
+          "en": "Do you understand the exercise?",
+          "why": {
+            "nl": "Begrijp je …? = Do you understand …?",
+            "en": "Begrijp je …? = Do you understand?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De tekst staat op ___ twaalf.",
+          "options": [
+            "bladzijde",
+            "titel",
+            "les"
+          ],
+          "a": 0,
+          "en": "The text is on page twelve.",
+          "why": {
+            "nl": "Een getal bij een boek: bladzijde.",
+            "en": "A number in a book: page."
+          }
+        },
+        {
+          "q": "Het antwoord is niet goed. Het is ___.",
+          "options": [
+            "fout",
+            "weg",
+            "titel"
+          ],
+          "a": 0,
+          "en": "The answer isn't right. It's wrong.",
+          "why": {
+            "nl": "Niet goed = fout.",
+            "en": "Not right = fout."
+          }
+        },
+        {
+          "q": "Mijn pen is ___. Ik zie hem niet.",
+          "options": [
+            "weg",
+            "fout",
+            "goed"
+          ],
+          "a": 0,
+          "en": "My pen is gone. I can't see it.",
+          "why": {
+            "nl": "Weg = gone, missing.",
+            "en": "weg = gone, missing."
+          }
+        },
+        {
+          "q": "De ___ begint om negen uur.",
+          "options": [
+            "les",
+            "titel",
+            "puzzel"
+          ],
+          "a": 0,
+          "en": "The lesson starts at nine.",
+          "why": {
+            "nl": "De les begint.",
+            "en": "The lesson begins."
+          }
+        },
+        {
+          "q": "___ bladzijde is het?",
+          "options": [
+            "Welke",
+            "Welk",
+            "Wie"
+          ],
+          "a": 0,
+          "en": "Which page is it?",
+          "why": {
+            "nl": "de bladzijde → welke.",
+            "en": "de-word → welke."
+          }
+        },
+        {
+          "q": "De cursisten ___ naar het bord.",
+          "options": [
+            "kijken",
+            "kijkt",
+            "kijk"
+          ],
+          "a": 0,
+          "en": "The learners look at the board.",
+          "why": {
+            "nl": "Meer mensen → kijken.",
+            "en": "More people → kijken."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke bladzijde?",
+      "en": "Which page?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "bladzijde achtendertig",
+          "options": [
+            "38",
+            "83",
+            "28"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "bladzijde zeventien",
+          "options": [
+            "7",
+            "17",
+            "70"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bladzijde vierenvijftig",
+          "options": [
+            "45",
+            "54",
+            "44"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bladzijde negentig",
+          "options": [
+            "19",
+            "90",
+            "99"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't know.",
+          "nl": "Ik weet het niet."
+        },
+        {
+          "prompt": "Ask which page it is.",
+          "nl": "Welke bladzijde is het?"
+        },
+        {
+          "prompt": "Say: I understand it.",
+          "nl": "Ik begrijp het."
+        }
+      ]
+    }
+  ]
+}

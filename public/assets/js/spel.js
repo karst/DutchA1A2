@@ -358,7 +358,7 @@
     return Object.entries(need).every(([cat, keys]) =>
       words.filter((w) => recs[w.id] && (w.cats || []).includes(cat)).length >= keys.size);
   }
-  const PROPER = ["name", "place", "me_name", "me_from", "me_born", "me_home"];
+  const PROPER = ["name", "place", "day", "me_name", "me_from", "me_born", "me_home"];   // keep the English capital (Monday, Utrecht …)
   // Word-for-word meaning: the word's "gloss" (or its English), lower-case unless it's a name/place.
   function glossOf(w) {
     const g = w.gloss || w.en;

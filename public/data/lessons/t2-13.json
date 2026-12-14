@@ -1,0 +1,511 @@
+{
+  "id": "t2-13",
+  "number": "2.13",
+  "nl": "Ik drink, hij drinkt, wij drinken",
+  "en": "Present tense of regular verbs (1)",
+  "goals": [
+    "Find the ik-form (stem) of a verb: drinken → drink",
+    "Add -t for jij, u, hij and zij: jij drinkt",
+    "Use the whole verb for wij, jullie, zij: wij drinken"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Regelmatige werkwoorden",
+      "en": "Regular verbs",
+      "paragraphs": [
+        "zijn and hebben are irregular. Most verbs are regular and follow one pattern.",
+        "ik-vorm (the stem) = the whole verb minus -en: drink(en) → drink.",
+        "jij, u, hij, zij, het: stem + t → drinkt. wij, jullie, zij (they): the whole verb → drinken.",
+        "In a question with jij the verb comes first and loses the t: Drink jij koffie?"
+      ],
+      "table": [
+        [
+          "",
+          "drinken",
+          "werken",
+          "luisteren"
+        ],
+        [
+          "ik",
+          "drink",
+          "werk",
+          "luister"
+        ],
+        [
+          "jij / je",
+          "drinkt (drink jij?)",
+          "werkt",
+          "luistert"
+        ],
+        [
+          "u",
+          "drinkt",
+          "werkt",
+          "luistert"
+        ],
+        [
+          "hij / zij / het",
+          "drinkt",
+          "werkt",
+          "luistert"
+        ],
+        [
+          "wij / we",
+          "drinken",
+          "werken",
+          "luisteren"
+        ],
+        [
+          "jullie",
+          "drinken",
+          "werken",
+          "luisteren"
+        ],
+        [
+          "zij / ze",
+          "drinken",
+          "werken",
+          "luisteren"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik drink koffie.",
+          "en": "I drink coffee."
+        },
+        {
+          "nl": "Hij werkt vandaag.",
+          "en": "He works today."
+        },
+        {
+          "nl": "Wij luisteren naar de docent.",
+          "en": "We listen to the teacher."
+        },
+        {
+          "nl": "Drink jij thee?",
+          "en": "Do you drink tea?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "drinken",
+          "en": "to drink",
+          "say": "DRINK-uh"
+        },
+        {
+          "nl": "werken",
+          "en": "to work",
+          "say": "VER-kuh"
+        },
+        {
+          "nl": "luisteren",
+          "en": "to listen",
+          "say": "LOWS-tuh-ruh"
+        },
+        {
+          "nl": "typen",
+          "en": "to type",
+          "say": "TEE-puh"
+        },
+        {
+          "nl": "begrijpen",
+          "en": "to understand",
+          "say": "buh-KHREY-puh"
+        },
+        {
+          "nl": "kijken",
+          "en": "to look · to watch",
+          "say": "KEY-kuh"
+        },
+        {
+          "nl": "helpen",
+          "en": "to help",
+          "say": "HEL-puh"
+        },
+        {
+          "nl": "de ik-vorm",
+          "en": "the I-form (stem)",
+          "say": "duh IK-vorm"
+        },
+        {
+          "nl": "het hele werkwoord",
+          "en": "the whole verb (infinitive)",
+          "say": "ut HAY-luh VERK-vohrt"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ koffie.",
+          "verb": "drinken",
+          "a": [
+            "drink"
+          ],
+          "en": "I drink coffee.",
+          "why": {
+            "nl": "ik = ik-vorm: drink.",
+            "en": "ik = stem: drink."
+          }
+        },
+        {
+          "q": "Hij ___ thee.",
+          "verb": "drinken",
+          "a": [
+            "drinkt"
+          ],
+          "en": "He drinks tea.",
+          "why": {
+            "nl": "hij = ik-vorm + t: drinkt.",
+            "en": "hij = stem + t."
+          }
+        },
+        {
+          "q": "Wij ___ melk.",
+          "verb": "drinken",
+          "a": [
+            "drinken"
+          ],
+          "en": "We drink milk.",
+          "why": {
+            "nl": "wij = hele werkwoord: drinken.",
+            "en": "wij = whole verb."
+          }
+        },
+        {
+          "q": "Jij ___ vandaag.",
+          "verb": "werken",
+          "a": [
+            "werkt"
+          ],
+          "en": "You work today.",
+          "why": {
+            "nl": "jij = ik-vorm + t: werkt.",
+            "en": "jij = stem + t."
+          }
+        },
+        {
+          "q": "Jullie ___ op maandag.",
+          "verb": "werken",
+          "a": [
+            "werken"
+          ],
+          "en": "You work on Mondays.",
+          "why": {
+            "nl": "jullie = hele werkwoord.",
+            "en": "jullie = whole verb."
+          }
+        },
+        {
+          "q": "Ik ___ naar de docent.",
+          "verb": "luisteren",
+          "a": [
+            "luister"
+          ],
+          "en": "I listen to the teacher.",
+          "why": {
+            "nl": "ik = ik-vorm: luister.",
+            "en": "ik = stem: luister."
+          }
+        },
+        {
+          "q": "Zij ___ naar de docent.",
+          "verb": "luisteren",
+          "a": [
+            "luistert",
+            "luisteren"
+          ],
+          "en": "She listens / they listen to the teacher.",
+          "why": {
+            "nl": "Eén vrouw: luistert. Meer mensen: luisteren.",
+            "en": "She: luistert. They: luisteren."
+          }
+        },
+        {
+          "q": "U ___ de zin.",
+          "verb": "typen",
+          "a": [
+            "typt"
+          ],
+          "en": "You type the sentence.",
+          "why": {
+            "nl": "u = ik-vorm + t: typt.",
+            "en": "u = stem + t: typt."
+          }
+        },
+        {
+          "q": "Ik ___ het niet.",
+          "verb": "begrijpen",
+          "a": [
+            "begrijp"
+          ],
+          "en": "I don't understand it.",
+          "why": {
+            "nl": "ik = ik-vorm: begrijp.",
+            "en": "ik = stem: begrijp."
+          }
+        },
+        {
+          "q": "Hij ___ naar het bord.",
+          "verb": "kijken",
+          "a": [
+            "kijkt"
+          ],
+          "en": "He looks at the board.",
+          "why": {
+            "nl": "hij = ik-vorm + t: kijkt.",
+            "en": "hij = stem + t: kijkt."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Goed of fout?",
+      "en": "Right or wrong?",
+      "items": [
+        {
+          "q": "Ik drinkt koffie.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. Ik drink koffie (geen t).",
+            "en": "Wrong. ik → drink (no t)."
+          }
+        },
+        {
+          "q": "Zij werkt vandaag.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed: zij (she) → werkt.",
+            "en": "Right: she → werkt."
+          }
+        },
+        {
+          "q": "Wij luistert naar de docent.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. Wij luisteren.",
+            "en": "Wrong. wij → luisteren."
+          }
+        },
+        {
+          "q": "Drinkt jij thee?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. In een vraag: Drink jij thee?",
+            "en": "Wrong. In a question: Drink jij?"
+          }
+        },
+        {
+          "q": "Jullie begrijpen het.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed: jullie → begrijpen.",
+            "en": "Right: jullie → begrijpen."
+          }
+        },
+        {
+          "q": "Hij help de vrouw.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout. Hij helpt (ik-vorm + t).",
+            "en": "Wrong. hij → helpt."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik ___ de zin niet.",
+          "options": [
+            "begrijp",
+            "begrijpt",
+            "begrijpen"
+          ],
+          "a": 0,
+          "en": "I don't understand the sentence.",
+          "why": {
+            "nl": "ik → begrijp",
+            "en": "ik → begrijp"
+          }
+        },
+        {
+          "q": "Jij ___ het niet goed.",
+          "options": [
+            "luister",
+            "luistert",
+            "luisteren"
+          ],
+          "a": 1,
+          "en": "You aren't listening well.",
+          "why": {
+            "nl": "jij → luistert",
+            "en": "jij → luistert"
+          }
+        },
+        {
+          "q": "U ___ het woord goed.",
+          "options": [
+            "typ",
+            "typt",
+            "typen"
+          ],
+          "a": 1,
+          "en": "You type the word correctly.",
+          "why": {
+            "nl": "u → typt",
+            "en": "u → typt"
+          }
+        },
+        {
+          "q": "Eva en Ruben ___ veel koffie.",
+          "options": [
+            "drink",
+            "drinkt",
+            "drinken"
+          ],
+          "a": 2,
+          "en": "Eva and Ruben drink a lot of coffee.",
+          "why": {
+            "nl": "Twee mensen (zij) → drinken.",
+            "en": "Two people (they) → drinken."
+          }
+        },
+        {
+          "q": "___ jij naar de docent?",
+          "options": [
+            "Kijk",
+            "Kijkt",
+            "Kijken"
+          ],
+          "a": 0,
+          "en": "Are you looking at the teacher?",
+          "why": {
+            "nl": "Vraag met jij: kijk jij (zonder t).",
+            "en": "Question with jij: no t."
+          }
+        },
+        {
+          "q": "Wij ___ de docent.",
+          "options": [
+            "help",
+            "helpt",
+            "helpen"
+          ],
+          "a": 2,
+          "en": "We help the teacher.",
+          "why": {
+            "nl": "wij → helpen",
+            "en": "wij → helpen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "drink",
+            "jij",
+            "koffie"
+          ],
+          "a": [
+            "Drink jij koffie?"
+          ],
+          "en": "Do you drink coffee?"
+        },
+        {
+          "words": [
+            "werken",
+            "jullie",
+            "vandaag"
+          ],
+          "a": [
+            "Werken jullie vandaag?"
+          ],
+          "en": "Are you working today?"
+        },
+        {
+          "words": [
+            "hij",
+            "luistert",
+            "naar",
+            "de",
+            "docent"
+          ],
+          "a": [
+            "Hij luistert naar de docent."
+          ],
+          "en": "He listens to the teacher."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I drink tea.",
+          "nl": "Ik drink thee."
+        },
+        {
+          "prompt": "Say: She works on Monday.",
+          "nl": "Zij werkt op maandag."
+        },
+        {
+          "prompt": "Ask: Do you drink coffee?",
+          "nl": "Drink jij koffie?"
+        }
+      ]
+    }
+  ]
+}

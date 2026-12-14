@@ -1,0 +1,409 @@
+{
+  "id": "t2-08",
+  "number": "2.8",
+  "nl": "In de klas",
+  "en": "In the classroom",
+  "goals": [
+    "Name things in the classroom: het potlood, de gum, het papier",
+    "Say what people do: zitten, staan, zien",
+    "Ask: Hoe spel je dat?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de klas",
+          "en": "the class · the classroom",
+          "say": "duh KLAHS"
+        },
+        {
+          "nl": "zitten",
+          "en": "to sit",
+          "say": "ZIT-tuh"
+        },
+        {
+          "nl": "staan · hij staat",
+          "en": "to stand · he stands",
+          "say": "STAAHN · hey STAAHT"
+        },
+        {
+          "nl": "zien · ik zie",
+          "en": "to see · I see",
+          "say": "ZEEN · ik ZEE"
+        },
+        {
+          "nl": "het potlood",
+          "en": "the pencil",
+          "say": "ut POT-loht"
+        },
+        {
+          "nl": "de gum",
+          "en": "the eraser · the rubber",
+          "say": "duh KHUM"
+        },
+        {
+          "nl": "het papier",
+          "en": "the paper",
+          "say": "ut pah-PEER"
+        },
+        {
+          "nl": "de tafel",
+          "en": "the table",
+          "say": "duh TAAH-ful"
+        },
+        {
+          "nl": "de stoel",
+          "en": "the chair",
+          "say": "duh STOOL"
+        },
+        {
+          "nl": "de deur",
+          "en": "the door",
+          "say": "duh DUR"
+        },
+        {
+          "nl": "makkelijk",
+          "en": "easy",
+          "say": "MAHK-kuh-luk"
+        },
+        {
+          "nl": "beginnen",
+          "en": "to begin · to start",
+          "say": "buh-KHIN-nuh"
+        },
+        {
+          "nl": "het ding · de dingen",
+          "en": "the thing · the things",
+          "say": "ut DING · duh DING-uh"
+        },
+        {
+          "nl": "Hoe spel je dat?",
+          "en": "How do you spell that?",
+          "say": "hoo SPEL yuh daht"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat zie je in de klas?",
+      "en": "What do you see in the classroom?",
+      "lines": [
+        {
+          "nl": "Ik zit in de klas.",
+          "en": "I'm sitting in the classroom."
+        },
+        {
+          "nl": "De docent staat voor de klas.",
+          "en": "The teacher stands in front of the class."
+        },
+        {
+          "nl": "Ik zie een tafel, een stoel en een deur.",
+          "en": "I see a table, a chair and a door."
+        },
+        {
+          "nl": "Op de tafel zie ik papier, een potlood en een gum.",
+          "en": "On the table I see paper, a pencil and an eraser."
+        },
+        {
+          "nl": "De les begint.",
+          "en": "The lesson begins."
+        },
+        {
+          "nl": "'Hoe spel je potlood?' vraagt Milan.",
+          "en": "'How do you spell potlood?' asks Milan."
+        },
+        {
+          "nl": "'P-O-T-L-O-O-D,' zegt de docent.",
+          "en": "'P-O-T-L-O-O-D,' says the teacher."
+        },
+        {
+          "nl": "De opdracht is makkelijk.",
+          "en": "The exercise is easy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De docent zit.",
+          "a": false,
+          "en": "The teacher is sitting.",
+          "why": {
+            "nl": "Nee, de docent staat voor de klas.",
+            "en": "No, the teacher stands in front of the class."
+          }
+        },
+        {
+          "q": "Op de tafel is een gum.",
+          "a": true,
+          "en": "There's an eraser on the table.",
+          "why": {
+            "nl": "Ja: papier, een potlood en een gum.",
+            "en": "Yes: paper, a pencil and an eraser."
+          }
+        },
+        {
+          "q": "Milan spelt 'potlood'.",
+          "a": false,
+          "en": "Milan spells 'potlood'.",
+          "why": {
+            "nl": "Nee, Milan vraagt het. De docent spelt het.",
+            "en": "No, Milan asks. The teacher spells it."
+          }
+        },
+        {
+          "q": "De opdracht is moeilijk.",
+          "a": false,
+          "en": "The exercise is difficult.",
+          "why": {
+            "nl": "Nee, de opdracht is makkelijk.",
+            "en": "No, the exercise is easy."
+          }
+        },
+        {
+          "q": "Ik zie een deur.",
+          "a": true,
+          "en": "I see a door.",
+          "why": {
+            "nl": "Ja: een tafel, een stoel en een deur.",
+            "en": "Yes: a table, a chair and a door."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het potlood",
+          "the pencil"
+        ],
+        [
+          "de gum",
+          "the eraser"
+        ],
+        [
+          "het papier",
+          "the paper"
+        ],
+        [
+          "de tafel",
+          "the table"
+        ],
+        [
+          "de stoel",
+          "the chair"
+        ],
+        [
+          "zitten",
+          "to sit"
+        ],
+        [
+          "staan",
+          "to stand"
+        ],
+        [
+          "makkelijk",
+          "easy"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wij ___ in de klas.",
+          "options": [
+            "zitten",
+            "staat",
+            "zie"
+          ],
+          "a": 0,
+          "en": "We sit in the classroom.",
+          "why": {
+            "nl": "Wij zitten.",
+            "en": "wij → zitten."
+          }
+        },
+        {
+          "q": "De docent ___ voor de klas.",
+          "options": [
+            "zitten",
+            "staat",
+            "begin"
+          ],
+          "a": 1,
+          "en": "The teacher stands in front of the class.",
+          "why": {
+            "nl": "Hij staat.",
+            "en": "hij → staat."
+          }
+        },
+        {
+          "q": "Ik schrijf met een ___.",
+          "options": [
+            "potlood",
+            "stoel",
+            "deur"
+          ],
+          "a": 0,
+          "en": "I write with a pencil.",
+          "why": {
+            "nl": "Schrijven met een potlood.",
+            "en": "You write with a pencil."
+          }
+        },
+        {
+          "q": "Ik ___ de docent.",
+          "options": [
+            "zie",
+            "zitten",
+            "makkelijk"
+          ],
+          "a": 0,
+          "en": "I see the teacher.",
+          "why": {
+            "nl": "Ik zie = I see.",
+            "en": "ik zie = I see."
+          }
+        },
+        {
+          "q": "De opdracht is niet moeilijk. De opdracht is ___.",
+          "options": [
+            "makkelijk",
+            "papier",
+            "klein"
+          ],
+          "a": 0,
+          "en": "The exercise is not difficult. It's easy.",
+          "why": {
+            "nl": "Niet moeilijk = makkelijk.",
+            "en": "Not difficult = easy: makkelijk."
+          }
+        },
+        {
+          "q": "Om negen uur ___ de les.",
+          "options": [
+            "begint",
+            "zitten",
+            "staan"
+          ],
+          "a": 0,
+          "en": "At nine o'clock the lesson begins.",
+          "why": {
+            "nl": "De les begint.",
+            "en": "The lesson begins: begint."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk woord wordt gespeld?",
+      "en": "Which word is spelled?",
+      "instruction": "Listen to the spelling, then choose the word.",
+      "items": [
+        {
+          "audio": "P-A-P-I-E-R",
+          "options": [
+            "papier",
+            "potlood",
+            "pauze"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "G-U-M",
+          "options": [
+            "gum",
+            "gaan",
+            "groot"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "K-L-A-S",
+          "options": [
+            "klein",
+            "klas",
+            "kies"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "S-T-O-E-L",
+          "options": [
+            "staan",
+            "stoel",
+            "school"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "potlood",
+          "hint": "pencil"
+        },
+        {
+          "a": "papier",
+          "hint": "paper"
+        },
+        {
+          "a": "tafel",
+          "hint": "table"
+        },
+        {
+          "a": "stoel",
+          "hint": "chair"
+        },
+        {
+          "a": "makkelijk",
+          "hint": "easy"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask: How do you spell that?",
+          "nl": "Hoe spel je dat?"
+        },
+        {
+          "prompt": "Say: I see a table and a chair.",
+          "nl": "Ik zie een tafel en een stoel."
+        },
+        {
+          "prompt": "Say: The exercise is easy.",
+          "nl": "De opdracht is makkelijk."
+        }
+      ]
+    }
+  ]
+}

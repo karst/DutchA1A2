@@ -114,6 +114,119 @@
       ]
     },
     {
+      "id": 2,
+      "level": "A1",
+      "nl": "De school",
+      "en": "School — the classroom, numbers 0–100, days and months, asking for help, regular verbs",
+      "lessons": [
+        {
+          "id": "t2-01",
+          "number": "2.1",
+          "nl": "Naar school",
+          "en": "Going to school",
+          "ready": true
+        },
+        {
+          "id": "t2-02",
+          "number": "2.2",
+          "nl": "Eén, twee, drie",
+          "en": "Numbers 0 to 20",
+          "ready": true
+        },
+        {
+          "id": "t2-03",
+          "number": "2.3",
+          "nl": "De cursisten leren Nederlands",
+          "en": "Learning Dutch in class",
+          "ready": true
+        },
+        {
+          "id": "t2-04",
+          "number": "2.4",
+          "nl": "De dagen van de week",
+          "en": "The days of the week",
+          "ready": true
+        },
+        {
+          "id": "t2-05",
+          "number": "2.5",
+          "nl": "Hoeveel? Wanneer?",
+          "en": "Question words (2): how many, when",
+          "ready": true
+        },
+        {
+          "id": "t2-06",
+          "number": "2.6",
+          "nl": "Twintig, dertig, veertig",
+          "en": "Numbers 20 to 100",
+          "ready": true
+        },
+        {
+          "id": "t2-07",
+          "number": "2.7",
+          "nl": "Wat zegt u?",
+          "en": "When you don't understand",
+          "ready": true
+        },
+        {
+          "id": "t2-08",
+          "number": "2.8",
+          "nl": "In de klas",
+          "en": "In the classroom",
+          "ready": true
+        },
+        {
+          "id": "t2-09",
+          "number": "2.9",
+          "nl": "Een opdracht maken",
+          "en": "Doing an exercise",
+          "ready": true
+        },
+        {
+          "id": "t2-10",
+          "number": "2.10",
+          "nl": "De maanden van het jaar",
+          "en": "The months of the year",
+          "ready": true
+        },
+        {
+          "id": "t2-11",
+          "number": "2.11",
+          "nl": "In de pauze",
+          "en": "In the break: something to drink",
+          "ready": true
+        },
+        {
+          "id": "t2-12",
+          "number": "2.12",
+          "nl": "Woorden met -ch of -sch",
+          "en": "The sounds ch and sch",
+          "ready": true
+        },
+        {
+          "id": "t2-13",
+          "number": "2.13",
+          "nl": "Ik drink, hij drinkt, wij drinken",
+          "en": "Present tense of regular verbs (1)",
+          "ready": true
+        },
+        {
+          "id": "t2-14",
+          "number": "2.14",
+          "nl": "Begrijp je het?",
+          "en": "Do you get it? Working in class",
+          "ready": true
+        },
+        {
+          "id": "t2-15",
+          "number": "2.15",
+          "nl": "Alsjeblieft, dank je wel",
+          "en": "Please, thank you, you're welcome",
+          "ready": true
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",
