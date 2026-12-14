@@ -162,7 +162,8 @@ small code like `{"song":"zachtjes-zingen","lrclib":3600522,"lines":[12.3,15.8,�
 into the song's entry. Any other song: search LRCLIB on the page and pick a video; the URL
 (`?lrc=<id>&v=<youtube id>`) can be shared. Only this page may load YouTube/LRCLIB (own CSP in `docker/apache.conf`).
 
-**YouTube search (optional).** Without a key, the learner pastes a YouTube link. With a key the page searches
+**YouTube search (optional).** Without a working key — none set, a placeholder, or a key Google rejects — the
+page falls back to pasting a YouTube link (with a button that opens YouTube's own search). With a key the page searches
 YouTube itself (each search uses 100 of the free 10,000 daily units):
 1. Go to [console.cloud.google.com](https://console.cloud.google.com/) → create a project.
 2. *APIs & Services → Library* → **YouTube Data API v3** → *Enable*.

@@ -12,7 +12,7 @@
   const W = window.LeerNLWords;
   const SONGS = JSON.parse(root.dataset.songs || "[]");
   const OWN = JSON.parse(root.dataset.own || "[]");
-  const HAS_YT_KEY = root.dataset.yt === "1";
+  let HAS_YT_KEY = root.dataset.yt === "1";   // turns off for this visit if Google rejects the key
   const $ = (s) => root.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
@@ -355,14 +355,22 @@
     $(".ld-video-pick__for").textContent = `Video voor · Video for: ${x.trackName} — ${x.artistName}`;
     const ul = $(".ld-ytresults"); ul.replaceChildren();
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    if (!HAS_YT_KEY) { $(".ld-link").focus(); return; }
+    if (!HAS_YT_KEY) { linkOnly(); return; }
     ul.innerHTML = `<li class="body-medium">YouTube zoeken… · Searching YouTube…</li>`;
     try {
       const r = await (await fetch(`/yt.php?q=${encodeURIComponent(`${x.artistName} ${x.trackName}`)}`)).json();
+      if (!r.ok && r.error === "nokey") { HAS_YT_KEY = false; ul.replaceChildren(); linkOnly(); return; }
       if (!r.ok || !r.items.length) { ul.innerHTML = `<li class="body-medium">${r.error === "quota" ? "YouTube search is used up for today." : "No videos found."} Paste a link below.</li>`; return; }
       ul.innerHTML = r.items.map((v) => `<li><button type="button" class="ld-yt state-layer" data-v="${v.id}"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"><span><b>${esc(v.title)}</b><span class="body-small en">${esc(v.channel)}</span></span></button></li>`).join("");
       ul.querySelectorAll("[data-v]").forEach((b) => b.addEventListener("click", () => open({ lrclib: x.id, video: b.dataset.v, title: x.trackName, artist: x.artistName })));
     } catch { ul.innerHTML = `<li class="body-medium">YouTube search didn't work — paste a link below.</li>`; }
+  }
+  function linkOnly() {
+    // no (working) YouTube key: open YouTube's own search in a new tab, then paste the link here
+    const q = picked ? `${picked.artistName} ${picked.trackName}` : "";
+    $(".ld-ytresults").innerHTML = `<li class="body-medium">Find the song on YouTube, copy the link and paste it below.
+      <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener">Zoek op YouTube · Search YouTube</a></li>`;
+    $(".ld-link").focus();
   }
   $(".ld-link-form").addEventListener("submit", (e) => {
     e.preventDefault();

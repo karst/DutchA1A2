@@ -12,7 +12,8 @@ require __DIR__ . '/includes/layout.php';
 $songs  = load_json('liedjes.json')['songs'] ?? [];
 $themes = load_json('themes.json') ?? ['themes' => []];
 $own    = array_map(fn($e) => ['nl' => $e['nl'], 'en' => $e['en'], 'lesson' => $e['lesson'], 'num' => $e['num']], own_dictionary($themes));
-$hasKey = (getenv('YOUTUBE_API_KEY') ?: '') !== '';
+// Same check as yt.php: only a real-looking Google API key turns on YouTube search (else: paste a link)
+$hasKey = (bool)preg_match('/^AIza[0-9A-Za-z_\-]{35}$/', trim((string)(getenv('YOUTUBE_API_KEY') ?: '')));
 
 page_start('Liedjes · Dutch songs', [
     'back'        => '/spellen.php',
