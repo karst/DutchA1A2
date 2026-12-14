@@ -64,3 +64,4 @@ select.text-field { appearance: none; padding-right: 36px; }
   background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
 .spel-personal[hidden] { display: none; }
 .spel-personal .icon { width: 18px; height: 18px; }
+.spel-rec.is-finishing { opacity: .7; animation: none; }

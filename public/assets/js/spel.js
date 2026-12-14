@@ -146,10 +146,10 @@
     }
     const peak = Math.max(...rms, 0);
     if (peak < 0.002) return null; // silence: nothing recorded
-    const thr = Math.max(0.004, peak * 0.12);
+    const thr = Math.max(0.003, peak * 0.07);   // low threshold keeps soft endings (s, t, n)
     const first = rms.findIndex((v) => v > thr);
     const last = rms.length - 1 - [...rms].reverse().findIndex((v) => v > thr);
-    const out = mono.slice(Math.max(0, (first - 4) * frame), Math.min(len, (last + 8) * frame));
+    const out = mono.slice(Math.max(0, (first - 5) * frame), Math.min(len, (last + 15) * frame));
     let max = 0; for (const v of out) max = Math.max(max, Math.abs(v));
     const gain = max > 0 ? 0.85 / max : 1;
     for (let i = 0; i < out.length; i++) out[i] *= gain;
@@ -172,8 +172,8 @@
     unlock(); // inside the tap, before anything async
     const btn = li.querySelector(".spel-rec");
     if (!canRecord) { api.toast("Opnemen werkt alleen via https · Recording needs https."); return; }
-    if (active && active.li === li) { active.rec.stop(); return; }
-    if (active) active.rec.stop();
+    if (active && active.li === li) { finish(); return; }
+    if (active) finish(true);
     let stream;
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); }
     catch { api.toast("Geen microfoon · No microphone access."); return; }
@@ -183,7 +183,7 @@
     rec.onstop = async () => {
       stream.getTracks().forEach((t) => t.stop());
       clearTimeout(active && active.timer);
-      btn.classList.remove("is-recording");
+      btn.classList.remove("is-recording", "is-finishing");
       active = null;
       try {
         const raw = await new Blob(chunks, { type: rec.mimeType || "" }).arrayBuffer();
@@ -197,7 +197,48 @@
     };
     rec.start();
     btn.classList.add("is-recording");
-    active = { li, rec, timer: setTimeout(() => rec.state === "recording" && rec.stop(), 3000) };
+    active = { li, rec, stopping: false, timer: setTimeout(() => finish(true), 5000) };
+    watchSilence(stream, active);
+  }
+
+  // Stop recording. A tap keeps recording a little longer so word endings aren't cut off;
+  // the automatic stop already has silence at the end, so it stops right away.
+  const TAIL_MS = 600;
+  function finish(now = false) {
+    const a = active;
+    if (!a || a.stopping) return;
+    a.stopping = true;
+    a.li.querySelector(".spel-rec").classList.add("is-finishing");
+    setTimeout(() => { if (a.rec.state === "recording") a.rec.stop(); }, now ? 0 : TAIL_MS);
+  }
+
+  // Auto-stop: once speech has started, stop after ~0.7 s of quiet.
+  function watchSilence(stream, a) {
+    let c;
+    try { c = audioCtx(); c.resume(); } catch { return; }
+    let srcNode, an;
+    try { srcNode = c.createMediaStreamSource(stream); an = c.createAnalyser(); an.fftSize = 1024; srcNode.connect(an); }
+    catch { return; }
+    const buf = new Float32Array(an.fftSize);
+    const t0 = performance.now();
+    let noise = 0, nNoise = 0, spoke = false, quietSince = 0;
+    const tick = () => {
+      if (active !== a || a.stopping || a.rec.state !== "recording") { try { srcNode.disconnect(); } catch {} return; }
+      an.getFloatTimeDomainData(buf);
+      let s = 0; for (const v of buf) s += v * v;
+      const rms = Math.sqrt(s / buf.length);
+      const now = performance.now();
+      if (now - t0 < 250 && !spoke) { noise += rms; nNoise++; }            // learn the room noise first
+      const floor = nNoise ? noise / nNoise : 0.003;
+      const loud = rms > Math.max(0.015, floor * 4);
+      if (loud) { spoke = true; quietSince = 0; }
+      else if (spoke) {
+        quietSince = quietSince || now;
+        if (now - quietSince > 700) { finish(true); return; }
+      }
+      setTimeout(tick, 40);
+    };
+    tick();
   }
   function wireWord(li) {
     li.querySelector(".spel-rec").addEventListener("click", () => record(li));
