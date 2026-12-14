@@ -253,6 +253,10 @@
   let profile = loadProfile();
   let ME_WORDS = [];
 
+  // Dutch place names → English (profile places); unknown names stay as they are
+  const PLACE_EN = {"Nederland": "the Netherlands", "Holland": "Holland", "België": "Belgium", "Duitsland": "Germany", "Frankrijk": "France", "Engeland": "England", "Schotland": "Scotland", "Wales": "Wales", "Ierland": "Ireland", "Noord-Ierland": "Northern Ireland", "Groot-Brittannië": "Great Britain", "Verenigd Koninkrijk": "the United Kingdom", "Luxemburg": "Luxembourg", "Zwitserland": "Switzerland", "Oostenrijk": "Austria", "Italië": "Italy", "Spanje": "Spain", "Portugal": "Portugal", "Griekenland": "Greece", "Turkije": "Turkey", "Polen": "Poland", "Tsjechië": "the Czech Republic", "Slowakije": "Slovakia", "Hongarije": "Hungary", "Roemenië": "Romania", "Bulgarije": "Bulgaria", "Kroatië": "Croatia", "Servië": "Serbia", "Slovenië": "Slovenia", "Bosnië": "Bosnia", "Albanië": "Albania", "Noorwegen": "Norway", "Zweden": "Sweden", "Denemarken": "Denmark", "Finland": "Finland", "IJsland": "Iceland", "Estland": "Estonia", "Letland": "Latvia", "Litouwen": "Lithuania", "Oekraïne": "Ukraine", "Rusland": "Russia", "Wit-Rusland": "Belarus", "Moldavië": "Moldova", "Georgië": "Georgia", "Armenië": "Armenia", "Cyprus": "Cyprus", "Malta": "Malta", "Marokko": "Morocco", "Algerije": "Algeria", "Tunesië": "Tunisia", "Egypte": "Egypt", "Libië": "Libya", "Ethiopië": "Ethiopia", "Eritrea": "Eritrea", "Somalië": "Somalia", "Kenia": "Kenya", "Nigeria": "Nigeria", "Ghana": "Ghana", "Zuid-Afrika": "South Africa", "Kameroen": "Cameroon", "Soedan": "Sudan", "Syrië": "Syria", "Irak": "Iraq", "Iran": "Iran", "Afghanistan": "Afghanistan", "Libanon": "Lebanon", "Jordanië": "Jordan", "Israël": "Israel", "Saoedi-Arabië": "Saudi Arabia", "Jemen": "Yemen", "Pakistan": "Pakistan", "India": "India", "Bangladesh": "Bangladesh", "Nepal": "Nepal", "China": "China", "Japan": "Japan", "Zuid-Korea": "South Korea", "Noord-Korea": "North Korea", "Vietnam": "Vietnam", "Thailand": "Thailand", "Indonesië": "Indonesia", "Maleisië": "Malaysia", "Filipijnen": "the Philippines", "de Filipijnen": "the Philippines", "Australië": "Australia", "Nieuw-Zeeland": "New Zealand", "Amerika": "America", "Verenigde Staten": "the United States", "de Verenigde Staten": "the United States", "Canada": "Canada", "Mexico": "Mexico", "Brazilië": "Brazil", "Argentinië": "Argentina", "Chili": "Chile", "Colombia": "Colombia", "Peru": "Peru", "Venezuela": "Venezuela", "Suriname": "Suriname", "Curaçao": "Curaçao", "Aruba": "Aruba", "Bonaire": "Bonaire", "Sint Maarten": "Sint Maarten", "Antillen": "the Antilles", "Cuba": "Cuba", "Jamaica": "Jamaica", "Den Haag": "The Hague", "'s-Gravenhage": "The Hague", "Brussel": "Brussels", "Antwerpen": "Antwerp", "Gent": "Ghent", "Brugge": "Bruges", "Luik": "Liège", "Leuven": "Leuven", "Londen": "London", "Parijs": "Paris", "Berlijn": "Berlin", "Keulen": "Cologne", "Aken": "Aachen", "München": "Munich", "Rome": "Rome", "Milaan": "Milan", "Napels": "Naples", "Venetië": "Venice", "Florence": "Florence", "Turijn": "Turin", "Lissabon": "Lisbon", "Wenen": "Vienna", "Praag": "Prague", "Warschau": "Warsaw", "Krakau": "Krakow", "Boedapest": "Budapest", "Boekarest": "Bucharest", "Kopenhagen": "Copenhagen", "Athene": "Athens", "Moskou": "Moscow", "Sint-Petersburg": "Saint Petersburg", "Kiev": "Kyiv", "Kyiv": "Kyiv", "Genève": "Geneva", "Zürich": "Zurich", "Rijsel": "Lille", "Duinkerken": "Dunkirk", "Straatsburg": "Strasbourg", "Edinburgh": "Edinburgh", "Peking": "Beijing", "Kaapstad": "Cape Town", "Jeruzalem": "Jerusalem", "Caïro": "Cairo", "Mexico-Stad": "Mexico City", "Havana": "Havana"};
+  const PLACE_INDEX = Object.fromEntries(Object.entries(PLACE_EN).map(([k, v]) => [slug(k), v]));
+  const placeEn = (nl) => PLACE_INDEX[slug(nl)] || nl;
   const GENDER = {
     man: { nl: "man", en: "man", cat: "me_gender" }, vrouw: { nl: "vrouw", en: "woman", cat: "me_gender" },
     "non-binair": { nl: "non-binair", en: "non-binary", cat: "me_nb" },
@@ -261,9 +265,10 @@
     const w = [];
     const add = (nl, en, cats, note, plain) => { if (nl) w.push({ id: (plain ? "" : "me-") + slug(nl), nl, en, cats, note }); };
     if (p.naam) add(p.naam.trim(), p.naam.trim(), ["me_name", "name"], "jouw naam · your name");
-    if (p.herkomst) add(p.herkomst.trim(), p.herkomst.trim(), ["me_from", "place"], "waar je vandaan komt · where you're from");
-    if (p.geboren) add(p.geboren.trim(), p.geboren.trim(), ["me_born", "place"], "waar je geboren bent · where you were born");
-    if (p.woonplaats) add(p.woonplaats.trim(), p.woonplaats.trim(), ["me_home", "place"], "waar je woont · where you live");
+    const place = (nl, cats, note) => { const en = placeEn(nl); add(nl, en, cats, en !== nl ? `${note} — English: ${en}` : note); };
+    if (p.herkomst) place(p.herkomst.trim(), ["me_from", "place"], "waar je vandaan komt · where you're from");
+    if (p.geboren) place(p.geboren.trim(), ["me_born", "place"], "waar je geboren bent · where you were born");
+    if (p.woonplaats) place(p.woonplaats.trim(), ["me_home", "place"], "waar je woont · where you live");
     const age = parseInt(p.leeftijd, 10);
     if (age > 0 && age < 130) add(dutchNumber(age), String(age), ["me_age"], `${age}`);
     if (p.ik === "non-binair") add("non-binair", "non-binary", ["me_nb"], "");
@@ -382,11 +387,14 @@
     });
     const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
     parts[0].nl = cap(parts[0].nl);
-    const fillEn = (x) => cap(x.replace(slotRe, (_, c, n) => fill[c + n].en));
+    const fillEn = (x, how = (w) => w.en) => cap(x.replace(slotRe, (_, c, n) => how(fill[c + n])));
     const en = fillEn(t.en);
+    // Typing mode also accepts a place in Dutch (Nederland) and without "the" (Netherlands).
+    const isPlace = (w) => (w.cats || []).includes("place");
+    const variants = (x) => [x, fillEn(x, (w) => (isPlace(w) ? w.nl : w.en)), fillEn(x, (w) => (isPlace(w) ? w.en.replace(/^the /i, "") : w.en))];
     const answer = en.split(/\s+/).map((w) => w.replace(/[.,!?]/g, "")).filter(Boolean);
     return { nl: cap(nlTokens.join(" ")), en, answer, ids, parts, personal: !!t.personal,
-      alts: (t.alt || []).map(fillEn), sep: t.sep || [], note: t.note || "" };
+      alts: [...new Set([t.en, ...(t.alt || [])].flatMap(variants))].filter((x) => x !== en), sep: t.sep || [], note: t.note || "" };
   }
 
   /* ---------------- typing: forgiving comparison (we're not testing English spelling) ---------------- */
