@@ -323,8 +323,30 @@
     api.toast("Alles gewist · Recordings and profile deleted.");
   });
 
+  /* ---------------- unlocked words only ----------------
+     A word is playable once its lesson is finished, or when the learner imported it
+     (Duolingo / word list, see woorden.js). Hidden words keep their recordings in the browser. */
+  let HIDDEN = new Set();
+  function applyUnlocks() {
+    const WL = window.LeerNLWords;
+    if (!WL || !api.progress) return;
+    const known = WL.knownSet(), done = (id) => api.progress.done(id);
+    HIDDEN = new Set(BASE_WORDS.filter((w) => !WL.unlocked(w, { done, known })).map((w) => w.id));
+    if (!HIDDEN.size) return;
+    root.querySelectorAll(".spel-words .spel-word").forEach((li) => { if (HIDDEN.has(li.dataset.id)) li.remove(); });
+    root.querySelectorAll(".spel-group").forEach((g) => { if (!g.querySelector(".spel-word")) g.remove(); });
+    HIDDEN.forEach((id) => { delete recs[id]; });
+    items = [...root.querySelectorAll(".spel-words .spel-word")];
+    const total = BASE_WORDS.length - HIDDEN.size;
+    root.querySelectorAll(".spel-total").forEach((el) => (el.textContent = total));
+    const note = root.querySelector(".spel-locked-note");
+    if (note) {
+      note.hidden = false;
+      note.textContent = `${HIDDEN.size} more word${HIDDEN.size === 1 ? "" : "s"} appear here when you finish the lessons they're in (or import them from Duolingo on the progress page).`;
+    }
+  }
   function allWords() {
-    const words = BASE_WORDS.map((w) => ({ ...w, cats: [...(w.cats || [])] }));
+    const words = BASE_WORDS.filter((w) => !HIDDEN.has(w.id)).map((w) => ({ ...w, cats: [...(w.cats || [])] }));
     // the gender word the learner picked also counts as "their" word
     if (profile.ik && GENDER[profile.ik] && GENDER[profile.ik].cat === "me_gender") {
       const g = words.find((w) => w.nl === GENDER[profile.ik].nl);
@@ -505,6 +527,7 @@
         continue;
       }
       const core = tok.replace(/[.,!?]+$/, "");
+      if (HIDDEN.has(slug(core))) return null;          // needs a word that isn't unlocked yet
       if (!recs[slug(core)]) miss.add(core.toLowerCase());
     }
     return [...miss];
@@ -743,7 +766,7 @@
   window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h)) showTab(h, { scroll: false }); });
 
   /* ---------------- boot ---------------- */
-  const boot = () => { renderProfile(); initTabs(); };
+  const boot = () => { applyUnlocks(); renderProfile(); initTabs(); };
   if (window.indexedDB) Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {}).then(() => store.all()).then((all) => { recs = all; boot(); }).catch(boot);
   else boot();
 })();

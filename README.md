@@ -102,7 +102,10 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── station.php                       # "Op tijd!" station game
 │   ├── theorie.php                       # car theory exam practice (concept)
 │   ├── bronnen.php                       # sources / credits page
-│   ├── voortgang.php                     # export / import progress as a .leernl file
+│   ├── voortgang.php                     # export / import progress as a .leernl file + import Duolingo words
+│   ├── woordenboek.php                   # dictionary: lesson words, your words, FreeDict (data/freedict-nl-en.json)
+│   ├── kruiswoord.php                    # crossword from unlocked words (clues: data/kruiswoord.json)
+│   ├── duome.php                         # fetches a learner's public word list from duome.eu (nothing stored)
 │   ├── debug/index.php                   # /debug (not linked): force points/milestones/lessons + recording checklist
 │   ├── opnames.php                       # old address → redirects to /debug
 │   ├── healthz.php                       # health endpoint
@@ -128,6 +131,19 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 - **Shape:** the expressive corner scale (up to 48 px) plus generated shapes (cookie, clover, sunny, flower) that morph on interaction.
 - **Motion:** spring-style easing; buttons morph from round to squarer when pressed. Respects `prefers-reduced-motion`.
 - **Type:** Roboto Flex with emphasised weights/widths for headlines.
+
+## Vocabulary: dictionary, crossword, Duolingo
+
+- **Unlocked words** — a word counts as known once its lesson is finished, or when it was imported. The
+  Zinnenmixer and the crossword only use unlocked words; the dictionary shows everything.
+- **Duolingo import** (`/voortgang.php#woorden`) — the learner types their Duolingo username; `duome.php` fetches
+  the public duome.eu profile + word list, the browser (`assets/js/woorden.js`) keeps only the words duome marks
+  as learned. Fallbacks: paste a word list, or pick a saved duome page. Words stay on the device (and in the
+  `.leernl` file). If duome.eu changes its pages, fix `parseWords` in `woorden.js` (the test uses
+  `tests/fixtures/duome-sample.html`).
+- **Dictionary data** — `public/data/freedict-nl-en.json` is built from FreeDict by
+  `python3 tools/build_dictionary.py nld-eng.tei` (needs `pip install wordfreq`); our own words come from the
+  lesson word lists at request time (`own_dictionary()` in `layout.php`).
 
 ## Points and milestones
 
@@ -156,6 +172,8 @@ profiel.json           Zinnenmixer profile, if filled in                (localSt
 opnames/index.json     [{ "id": "<word id>", "file": "opnames/001-<id>.wav", "sampleRate": 48000 }]
 opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (IndexedDB "leernl-zinnenmixer")
 punten.json            points, unlocks, colour theme (v2+)              (localStorage "leernl-punten")
+woorden.json           imported words: Duolingo (via duome.eu) and      (localStorage "leernl-woorden")
+                       pasted lists (v3+)
 ```
 
 Everything happens in the browser (own ZIP writer/reader, deflated entries are read via `DecompressionStream`);
@@ -193,6 +211,11 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 - Rijksoverheid / Openbaar Ministerie — alcohol limits and novice drivers.
 - Tennessee Code Annotated, title 55 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160; § 55-10-401) — [law.justia.com](https://law.justia.com/codes/tennessee/title-55/chapter-8/), [tn.gov](https://www.tn.gov/) — optional comparison.
 
+### Dictionary, crossword and Duolingo import
+- [FreeDict](https://freedict.org/) Dutch–English dictionary (nld-eng 0.2, from [github.com/freedict/fd-dictionaries](https://github.com/freedict/fd-dictionaries)) — GNU General Public License 2.0 or later. Converted to `public/data/freedict-nl-en.json` by `tools/build_dictionary.py`; that file stays under the GPL. Used as the fallback part of the dictionary after our own lesson words.
+- [duome.eu](https://duome.eu/) — unofficial Duolingo statistics site. The progress page asks it for a learner's own public word list (`public/duome.php`); only words marked as learned are kept, on the device. Not affiliated with duome.eu or Duolingo. Duolingo's audio is never used.
+- Crossword clues (`data/kruiswoord.json`) are written for this site.
+
 ### Station game "Op tijd!"
 - Utrecht Centraal — the map is a simplified drawing inspired by the real platform layout. Announcements are our own recordings; the chime is an original synthesized sound. Not affiliated with NS or ProRail.
 
@@ -200,4 +223,4 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 - [Material 3 Expressive](https://m3.material.io/) — design language, rebuilt in plain CSS
 - Fonts: [Roboto Flex](https://github.com/googlefonts/roboto-flex) — SIL Open Font License 1.1
 - Icons: [Material Symbols](https://github.com/google/material-design-icons) — Apache 2.0
-- Tools (not shipped): Pillow, fontTools, pyloudnorm, FFmpeg, Playwright
+- Tools (not shipped): Pillow, fontTools, pyloudnorm, FFmpeg, Playwright, [wordfreq](https://github.com/rspeer/wordfreq) (filters broken translations when building the dictionary file)

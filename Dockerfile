@@ -7,7 +7,7 @@ LABEL org.opencontainers.image.title="Dutch A1-A2" \
 
 # Production PHP settings + Apache modules
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
- && a2enmod headers expires rewrite
+ && a2enmod headers expires rewrite deflate
 
 COPY docker/php.ini     "$PHP_INI_DIR/conf.d/zz-app.ini"
 COPY docker/apache.conf /etc/apache2/conf-available/app.conf

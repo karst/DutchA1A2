@@ -8,14 +8,17 @@
    3. there's an upgrade step for every old version and a fixture for every version;
    4. newer files: read best-effort when minReader allows it, refused when it doesn't;
    5. renamed ids: data/aliases.json renames keys (also chains), and NO lesson/word id that was ever
-      shipped (tests/known-ids.json) has disappeared without an alias; milestone ids are never removed. */
+      shipped (tests/known-ids.json) has disappeared without an alias; milestone ids are never removed;
+   6. the duome.eu word-list reader (tests/fixtures/duome-sample.html, anonymised) and the pasted-list reader. */
 import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
-const F = createRequire(import.meta.url)(join(ROOT, "public/assets/js/voortgang-format.js"));
+const req = createRequire(import.meta.url);
+const F = req(join(ROOT, "public/assets/js/voortgang-format.js"));
+const W = req(join(ROOT, "public/assets/js/woorden.js"));
 const json = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 let failed = 0;
 const ok = (cond, msg) => { console.log(`${cond ? "  ok  " : "  FAIL"} ${msg}`); if (!cond) failed++; };
@@ -32,6 +35,7 @@ for (const f of fixtures) {
     ok(r.profile && r.profile.naam === "Sam", `${f}: profile`);
     ok(sameKeys(r.recs, { ik: 1, ben: 1, hallo: 1, "me-sam": 1 }) && Object.values(r.recs).every((c) => c.sampleRate === 48000 && c.data.length === 4800), `${f}: recordings`);
     ok(r.bad === 0 && !r.newer, `${f}: nothing unreadable`);
+    if (f.startsWith("v1-")) ok(r.words === null, `${f}: upgraded — no imported words yet`);
     if (f.startsWith("v1-")) ok(r.points && JSON.stringify(r.points.legacy.sort()) === JSON.stringify(["h1-01", "t1-01", "t1-02"]) && !Object.keys(r.points.awarded).length,
       `${f}: upgraded to v${F.VERSION} — lessons from before points count as fully correct`);
   } else if (f.startsWith("v2-sample")) {
@@ -39,6 +43,13 @@ for (const f of fixtures) {
     const p = r.points || {};
     ok(p.awarded && p.awarded["t1-01"] && p.awarded["t1-01"]["1"] === 5 && p.awarded["t1-01"]["2"] === 3, `${f}: earned answers`);
     ok(JSON.stringify(p.legacy) === '["t1-02"]' && p.debug === 100 && p.forced && p.forced["palet-tulp"] === true && p.palette === "tulp", `${f}: legacy lessons, debug points, forced unlock, colour`);
+    ok(r.words === null, `${f}: upgraded — no imported words yet`);
+  } else if (f.startsWith("v3-sample")) {
+    ok(sameKeys(r.progress, { "t1-01": 1, "t1-02": 1, "h1-01": 1 }) && r.profile && r.profile.naam === "Sam" && Object.keys(r.recs).length === 4, `${f}: lessons, profile, recordings`);
+    ok(r.points && r.points.awarded["t1-01"]["1"] === 5 && r.points.palette === "tulp", `${f}: points`);
+    const w = r.words || {};
+    ok(w.duome && w.duome.user === "Voorbeeld_User" && w.duome.words.length === 3 && w.duome.words[1][0] === "fiets" && w.duome.words[1][2] === 71, `${f}: Duolingo words`);
+    ok(w.manual && w.manual.length === 2 && w.manual[0][0] === "stroopwafel", `${f}: pasted word list`);
   } else {
     ok(Object.keys(r.progress).length + Object.keys(r.recs).length > 0 && r.bad === 0, `${f}: reads`);
   }
@@ -51,6 +62,7 @@ const again = await F.read(F.write(base).bytes);
 ok(JSON.stringify(again.points) === JSON.stringify(base.points), "points identical");
 ok(JSON.stringify(again.progress) === JSON.stringify(base.progress), "lessons identical");
 ok(JSON.stringify(again.profile) === JSON.stringify(base.profile), "profile identical");
+ok(JSON.stringify(again.words) === JSON.stringify(base.words), "imported words identical");
 ok(Object.keys(base.recs).every((k) => again.recs[k] && again.recs[k].data.every((x, i) => x === base.recs[k].data[i])), "recordings identical, sample for sample");
 ok(again.manifest.version === F.VERSION && again.manifest.minReader === F.MIN_READER, `writes version ${F.VERSION}, minReader ${F.MIN_READER}`);
 
@@ -106,6 +118,23 @@ for (const kind of ["lessons", "words", "milestones"]) {
   else ok(!fresh.length, `all current ${kind} are recorded in tests/known-ids.json${fresh.length ? ` (${fresh.length} new — run with --update)` : ""}`);
 }
 if (process.argv.includes("--update")) { writeFileSync(KNOWN, JSON.stringify(known, null, 1) + "\n"); console.log("  tests/known-ids.json updated"); }
+
+/* ---- 6. word lists ---- */
+console.log("6. Reading word lists (duome.eu page, pasted list)");
+const page = readFileSync(join(FIX, "duome-sample.html"), "utf8");
+const prof = W.parseProfile(page);
+ok(prof.id === "1000000001" && prof.user === "Voorbeeld_User" && prof.words === 454 && prof.course && prof.course.learning === "Dutch", "duome profile: id, username, word count, course");
+const words = W.parseWords(page), learned = words.filter((x) => x.learned);
+ok(words.length === 61 && learned.length === 57, `duome words: ${learned.length} learned of ${words.length} (grey = not learned yet)`);
+ok(words.find((x) => x.nl === "appel").skill === 1 && words.find((x) => x.nl === "april").skill === 40 && !words.find((x) => x.nl === "april").learned, "duome words: skill numbers and grey words");
+ok(W.cleanEn("am, ben's, are, Ben (name), you're") === "am, are", "noisy Duolingo translations are cleaned");
+const pasted = W.parseList("1 Basics 1 Use basic phrases\nappel - apple\nben - am, ben's,\nare\nkat = cat\nfiets\tbike\nhagelslag\n");
+ok(JSON.stringify(pasted) === JSON.stringify([["appel", "apple"], ["ben", "am, ben's, are"], ["kat", "cat"], ["fiets", "bike"], ["hagelslag", ""]]), "pasted lists: separators, headings skipped, wrapped lines joined");
+const merged = W.merge({ duome: { user: "a", at: 1, words: [["x", "", 1]] }, manual: [["kat", "cat"]] }, { duome: { user: "b", at: 2, words: [["y", "", 2]] }, manual: [["Kat", "cat"], ["hond", "dog"]] });
+ok(merged.duome.user === "b" && merged.manual.length === 2, "merging: newest Duolingo import wins, lists are combined without duplicates");
+ok(W.unlocked({ nl: "de fiets", lesson: "t1-07" }, { done: () => false, known: W.knownSet({ duome: null, manual: [["fiets", ""]] }) }) &&
+   !W.unlocked({ nl: "de fiets", lesson: "t1-07" }, { done: () => false, known: new Set() }) &&
+   W.unlocked({ nl: "de fiets", lesson: "t1-07" }, { done: (id) => id === "t1-07", known: new Set() }), "unlocked = finished lesson or imported");
 
 console.log(failed ? `\n${failed} check(s) failed.` : "\nAll progress-file checks passed.");
 process.exit(failed ? 1 : 0);

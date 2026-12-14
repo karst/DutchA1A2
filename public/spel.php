@@ -32,7 +32,7 @@ page_start('Zinnenmixer · Sentence mixer', [
     'og_image'    => 'spel',
     'back'    => '/',
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
-    'scripts' => ['/assets/js/spel.js'],
+    'scripts' => ['/assets/js/woorden.js', '/assets/js/spel.js'],
     'unlock'  => 'zinnenmixer',
 ]);
 ?>
@@ -54,7 +54,7 @@ page_start('Zinnenmixer · Sentence mixer', [
 
       <div class="spel-tabs" role="tablist" aria-label="Zinnenmixer">
         <button type="button" class="spel-tab state-layer" role="tab" id="tab-spelen" data-tab="spelen" aria-controls="panel-spelen" aria-selected="true"><?= icon('casino') ?><span><span lang="nl">Spelen</span> <span class="spel-tab__en">Play</span></span></button>
-        <button type="button" class="spel-tab state-layer" role="tab" id="tab-opnemen" data-tab="opnemen" aria-controls="panel-opnemen" aria-selected="false" tabindex="-1"><?= icon('mic') ?><span><span lang="nl">Woorden</span> <span class="spel-tab__en">Words</span></span><span class="spel-tab__badge label-small"><span class="spel-count">0</span>/<?= count($words) ?></span></button>
+        <button type="button" class="spel-tab state-layer" role="tab" id="tab-opnemen" data-tab="opnemen" aria-controls="panel-opnemen" aria-selected="false" tabindex="-1"><?= icon('mic') ?><span><span lang="nl">Woorden</span> <span class="spel-tab__en">Words</span></span><span class="spel-tab__badge label-small"><span class="spel-count">0</span>/<span class="spel-total"><?= count($words) ?></span></span></button>
         <button type="button" class="spel-tab state-layer" role="tab" id="tab-profiel" data-tab="profiel" aria-controls="panel-profiel" aria-selected="false" tabindex="-1"><?= icon('face') ?><span><span lang="nl">Over jou</span> <span class="spel-tab__en">About you</span></span></button>
       </div>
 
@@ -109,7 +109,8 @@ page_start('Zinnenmixer · Sentence mixer', [
             <h2 class="headline-medium" lang="nl">Neem je woorden op</h2>
             <p class="body-large en">Tap <?= icon('mic') ?> and say the word — it stops by itself when you stop talking.
               You don't need all of them: the game uses whatever you've recorded.</p>
-            <p class="spel-progress score label-large"><span class="spel-count">0</span> / <?= count($words) ?> opgenomen · recorded</p>
+            <p class="spel-progress score label-large"><span class="spel-count">0</span> / <span class="spel-total"><?= count($words) ?></span> opgenomen · recorded</p>
+            <p class="spel-locked-note body-medium en" hidden></p>
           </header>
   <?php foreach ($byLesson as $lessonId => $list): $meta = $lessonMeta[$lessonId]; ?>
           <details class="card spel-group" open>

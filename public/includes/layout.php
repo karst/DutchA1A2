@@ -385,6 +385,7 @@ function page_start(string $title, array $opts = []): void
     <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)"><?= icon('slow_motion_video') ?></button>
     <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php" data-unlock="zinnenmixer"><?= icon('casino') ?><span>Spel</span></a>
     <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
+    <a class="btn btn--text btn--sm state-layer top-link top-link--dict" href="/woordenboek.php"><?= icon('menu_book') ?><span>Woorden</span></a>
     <?= points_chip() ?>
     <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
       <?= icon('dark_mode', 'icon icon--dark') ?>
@@ -447,4 +448,55 @@ function lesson_requires(array $themes, string $id): ?array
         }
     }
     return null;
+}
+
+/**
+ * The site's own vocabulary (dictionary page + crossword): every vocab item of every ready lesson,
+ * plus Zinnenmixer words that no lesson lists. Each entry knows its lesson, so the browser can tell
+ * which words are unlocked (lesson finished) — the dictionary page shows them all.
+ * @return list<array<string,mixed>>
+ */
+function own_dictionary(array $themes): array
+{
+    $out = [];
+    $seen = [];
+    $audioRoot = __DIR__ . '/../audio/';
+    foreach ($themes['themes'] as $theme) {
+        foreach ($theme['lessons'] as $meta) {
+            if (empty($meta['ready'])) { continue; }
+            $lesson = load_json('lessons/' . $meta['id'] . '.json');
+            if (!$lesson) { continue; }
+            foreach ($lesson['sections'] as $s) {
+                if (($s['type'] ?? '') !== 'vocab') { continue; }
+                foreach ($s['items'] as $it) {
+                    $key = mb_strtolower($it['nl']);
+                    if (isset($seen[$key])) { continue; }
+                    $seen[$key] = true;
+                    $slug = audio_slug($it['nl']);
+                    $e = ['nl' => $it['nl'], 'en' => $it['en'], 'lesson' => $meta['id'], 'num' => $meta['number']];
+                    if (!empty($it['say'])) { $e['say'] = $it['say']; }
+                    if (!empty($it['note'])) { $e['note'] = $it['note']; }
+                    if (is_file($audioRoot . audio_file($meta['id'], $slug, 'native'))
+                        || is_file($audioRoot . audio_file($meta['id'], $slug, 'accent'))) {
+                        $e['audio'] = $meta['id'] . '/' . $slug;
+                    }
+                    $out[] = $e;
+                }
+            }
+        }
+    }
+    // Zinnenmixer words not in any lesson word list (e.g. "op", "dat")
+    $ready = [];
+    foreach ($themes['themes'] as $theme) {
+        foreach ($theme['lessons'] as $meta) { if (!empty($meta['ready'])) { $ready[$meta['id']] = $meta['number']; } }
+    }
+    $heads = [];
+    foreach ($out as $e) { $heads[mb_strtolower(preg_replace('/^(de|het)\s+(?=\S+$)/iu', '', explode(' · ', $e['nl'])[0]))] = true; }
+    foreach ((load_json('spel.json')['words'] ?? []) as $w) {
+        $k = mb_strtolower($w['nl']);
+        if (isset($heads[$k]) || isset($seen[$k]) || !isset($ready[$w['lesson']])) { continue; }
+        $seen[$k] = true;
+        $out[] = ['nl' => $w['nl'], 'en' => $w['gloss'] ?? $w['en'], 'lesson' => $w['lesson'], 'num' => $ready[$w['lesson']]];
+    }
+    return $out;
 }

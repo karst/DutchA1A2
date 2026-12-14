@@ -12,7 +12,7 @@ page_start('Voortgang opslaan · Save progress', [
     'description' => 'Move your lessons, profile and recordings between your phone and computer with one small file.',
     'og_image'    => 'voortgang',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/voortgang.css'],
-    'scripts'     => ['/assets/js/voortgang-format.js', '/assets/js/voortgang.js'],
+    'scripts'     => ['/assets/js/voortgang-format.js', '/assets/js/woorden.js', '/assets/js/voortgang.js', '/assets/js/woordenschat.js'],
 ]);
 ?>
   <main id="main" class="voortgang">
@@ -66,6 +66,43 @@ page_start('Voortgang opslaan · Save progress', [
           </div>
         </div>
         <div class="vg-preview" hidden></div>
+      </section>
+
+      <section class="vg-block" id="woorden">
+        <h2 class="headline-small"><span lang="nl">4. Je woordenschat</span> <span class="en title-medium">· Your vocabulary from Duolingo</span></h2>
+        <div class="card vg-card ws">
+          <p class="body-large en">Already know words from Duolingo? Add them here. They count as <b>unlocked</b> in the Zinnenmixer and the crossword,
+            and show up in the <a href="/woordenboek.php">dictionary</a> as your words. They're kept on this device only (and in your progress file).</p>
+          <ul class="vg-list ws-here"><li class="body-medium">…</li></ul>
+          <form class="ws-duome" autocomplete="off">
+            <label class="ws-field">
+              <span class="label-large">Duolingo-gebruikersnaam · Duolingo username</span>
+              <span class="ws-row">
+                <input class="text-field ws-user" name="user" type="text" inputmode="text" autocapitalize="off" spellcheck="false" placeholder="bijv. · e.g. Hibiki_Specs" maxlength="40" pattern="[A-Za-z0-9_.\-]{1,40}" required>
+                <button type="submit" class="btn btn--filled state-layer ws-fetch"><?= icon('download') ?> Ophalen · Fetch</button>
+              </span>
+            </label>
+            <p class="body-small en">We ask <a href="https://duome.eu" target="_blank" rel="noopener">duome.eu</a> (an unofficial Duolingo statistics site) for your public word list. Only words you've <b>learned</b> are taken, and only from the Dutch course for English speakers. Your profile must be public on Duolingo.</p>
+          </form>
+          <div class="ws-result" hidden></div>
+          <details class="ws-manual">
+            <summary class="title-small">Lukt het niet? Plak je woordenlijst · Doesn't work? Paste a word list</summary>
+            <div class="ws-manual__body">
+              <p class="body-medium en">One word per line, like <code>appel - apple</code> (a translation is optional). You can copy the word list from your duome page or from a PDF of it.
+                Or pick a saved duome page (<code>.html</code>, saved after opening the <b>Words</b> tab).</p>
+              <textarea class="text-field ws-paste" rows="6" placeholder="appel - apple&#10;fiets - bike&#10;gezellig"></textarea>
+              <div class="vg-actions">
+                <button type="button" class="btn btn--tonal state-layer ws-add-list"><?= icon('check') ?> Lijst toevoegen · Add list</button>
+                <button type="button" class="btn btn--text state-layer ws-pick-page"><?= icon('upload') ?> Opgeslagen pagina · Saved page</button>
+                <input type="file" class="ws-page-file" accept=".html,.htm,text/html" hidden>
+              </div>
+            </div>
+          </details>
+          <div class="vg-actions">
+            <a class="btn btn--text state-layer" href="/woordenboek.php"><?= icon('menu_book') ?> Woordenboek · Dictionary</a>
+            <button type="button" class="btn btn--text state-layer ws-clear" hidden><?= icon('delete') ?> Woorden wissen · Remove imported words</button>
+          </div>
+        </div>
       </section>
     </div>
   </main>

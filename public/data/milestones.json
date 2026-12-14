@@ -58,6 +58,16 @@
       "href": "/station.php"
     },
     {
+      "id": "kruiswoord",
+      "theme": 1,
+      "share": 0.4,
+      "kind": "game",
+      "nl": "Kruiswoordpuzzel",
+      "en": "Crossword",
+      "desc": "A new crossword every time, with the words you know: read the English clue, type the Dutch word.",
+      "href": "/kruiswoord.php"
+    },
+    {
       "id": "palet-tulp",
       "theme": 1,
       "share": 0.5,

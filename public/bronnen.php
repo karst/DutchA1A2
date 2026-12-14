@@ -75,6 +75,26 @@ page_start('Bronnen · Sources', [
       </section>
 
       <section class="bronnen__group">
+        <h2 class="headline-small"><span lang="nl">Woordenboek, kruiswoordpuzzel en Duolingo</span> <span class="en title-medium">· Dictionary, crossword and Duolingo</span></h2>
+        <ul class="bronnen__list">
+          <li class="card">
+            <b class="title-medium">FreeDict — Dutch–English dictionary</b>
+            <span class="body-medium"><a href="https://freedict.org/" rel="noopener">freedict.org</a> · <a href="https://github.com/freedict/fd-dictionaries" rel="noopener">github.com/freedict/fd-dictionaries</a> · GNU GPL 2.0 or later</span>
+            <span class="body-medium en">About 20,000 extra words in the <a href="/woordenboek.php">dictionary</a>, shown after the words from our lessons. The converted word list stays under the GPL.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">duome.eu</b>
+            <span class="body-medium"><a href="https://duome.eu/" rel="noopener">duome.eu</a> · unofficial Duolingo statistics</span>
+            <span class="body-medium en">On the progress page you can import the words you learned on Duolingo: we ask duome.eu for your public word list and keep only the learned words, on your device. Not affiliated with duome.eu or Duolingo; Duolingo's audio is not used.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Kruiswoordpuzzel · Crossword</b>
+            <span class="body-medium en">The clues are written for this site; words without a clue use their English translation.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="bronnen__group">
         <h2 class="headline-small"><span lang="nl">Spel "Op tijd!"</span> <span class="en title-medium">· Station game</span></h2>
         <ul class="bronnen__list">
           <li class="card">

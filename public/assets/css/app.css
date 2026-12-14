@@ -298,6 +298,7 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 /* top bar text link (e.g. Uitspraak) */
 .top-link .icon { width: 20px; height: 20px; }
 @media (max-width: 480px) { .top-link span { display: none; } }
+@media (max-width: 480px) { .top-link--dict { display: none; } }   /* phones: the dictionary is on the home page */
 .slow-toggle[aria-pressed="true"] { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); border-radius: var(--md-sys-shape-corner-medium); }
 
 /* landing: practice cards (game + pronunciation) */
@@ -310,6 +311,10 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 .practice-card--station .level-badge path { fill: var(--md-sys-color-secondary); }
 .practice-card--review { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
 .practice-card--review .level-badge path { fill: var(--md-sys-color-primary); }
+.practice-card--puzzle { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
+.practice-card--puzzle .level-badge path { fill: var(--md-sys-color-primary); }
+.practice-card--dict { background: var(--md-sys-color-surface-container); color: var(--md-sys-color-on-surface); }
+.practice-card--dict .level-badge path { fill: var(--md-sys-color-tertiary); }
 .level-badge .practice-card__icon { position: relative; inset: auto; width: 44px; height: 44px; fill: var(--md-sys-color-surface); }
 .practice-card__cta { justify-self: start; margin-top: auto; }
 

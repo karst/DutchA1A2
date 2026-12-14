@@ -59,7 +59,9 @@
     const profile = readJSON(PROFILE_KEY);
     const recs = await allRecordings();
     const points = readJSON(POINTS_KEY);
-    return { progress, profile: profile && Object.values(profile).some(Boolean) ? profile : null, recs, points, here: true };
+    const W = window.LeerNLWords, wd = W ? W.store.read() : null;
+    const words = wd && (wd.duome || wd.manual.length) ? wd : null;
+    return { progress, profile: profile && Object.values(profile).some(Boolean) ? profile : null, recs, points, words, here: true };
   }
   const answersSaved = (p) => Object.values((p && p.awarded) || {}).reduce((a, ex) => a + Object.values(ex || {}).reduce((x, y) => x + (Number(y) || 0), 0), 0);
   function line(icon, nl, en) {
@@ -83,7 +85,10 @@
       const a = answersSaved(s.points), lg = (s.points.legacy || []).length;
       list.append(line("star", `Punten: ${a} goede antwoorden${lg ? ` + ${lg} lessen van vóór de punten` : ""}`, `Points: ${a} correct answers saved${lg ? `, ${lg} lessons from before points existed` : ""}`));
     }
+    const w = wordCount(s.words);
+    if (w) list.append(line("menu_book", `${w} ${w === 1 ? "eigen woord" : "eigen woorden"} (Duolingo / lijst)`, `${w} imported word${w === 1 ? "" : "s"} (Duolingo / list)`));
   }
+  const wordCount = (w) => (w ? (w.duome ? w.duome.words.length : 0) + (w.manual || []).length : 0);
   async function refreshHere() { describe($(".vg-here"), await deviceState()); }
 
   /* ---------------- export ---------------- */
@@ -140,7 +145,7 @@
       if (code === "toonew") return fail("Dit bestand is van een nieuwere versie.", "This file was made by a newer version of the site. Reload this page (or clear the cache) and try again.");
       return fail("Dit is geen voortgangsbestand.", `"${file.name}" is not a Leer NL progress file (${F.EXT}).`);
     }
-    pending = { progress: r.progress, profile: r.profile, recs: r.recs, points: r.points };
+    pending = { progress: r.progress, profile: r.profile, recs: r.recs, points: r.points, words: r.words || null };
     showPreview(file.name, r.manifest, r.bad, r.newer, r.renamed);
   }
   function showPreview(name, manifest, bad, newer, renamed) {
@@ -164,6 +169,7 @@
     chk("profile", "Profiel", "Zinnenmixer profile", !!pending.profile, !pending.profile);
     chk("recs", "Opnames", "Zinnenmixer recordings", !!Object.keys(pending.recs).length, !Object.keys(pending.recs).length);
     chk("points", "Punten", "Points, unlocks and colour", !!pending.points, !pending.points);
+    chk("words", "Eigen woorden", "Imported words (Duolingo, word lists)", !!wordCount(pending.words), !wordCount(pending.words));
     card.append(opts);
 
     const mode = make("fieldset", "vg-opts");
@@ -213,6 +219,11 @@
       if (want("profile")) writeJSON(PROFILE_KEY, pending.profile);
       if (want("recs")) await writeRecordings(pending.recs, replace);
       if (want("points")) writeJSON(POINTS_KEY, mergePoints(replace ? null : readJSON(POINTS_KEY), pending.points));
+      if (want("words") && window.LeerNLWords) {
+        const W = window.LeerNLWords;
+        W.store.write(replace ? pending.words : W.merge(W.store.read(), pending.words));
+      }
+      if (window.LeerNLWoordenschat) window.LeerNLWoordenschat.paint();
       if (api.refreshPoints) api.refreshPoints();
       api.sfx("correct");
       const ok = make("div", "feedback feedback--right");
@@ -230,6 +241,6 @@
     }
   }
 
-  window.LeerNLVoortgang = { buildFile, readFile };   // test hook
+  window.LeerNLVoortgang = { buildFile, readFile, refreshHere };   // test hook
   Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {}).then(refreshHere);
 })();

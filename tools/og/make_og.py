@@ -104,6 +104,10 @@ def main():
          "Move your lessons, profile and recordings between phone and computer with one small file.", "1:1", "sunny", ("pc", "onpc"))
     card("theorie", "Theorie · CBR · Licence B", "Theorie-examen",
          "Practise the Dutch car theory exam: random priority junctions, rules and a mock exam.", "B", "clover4", ("tc", "ontc"))
+    card("woordenboek", "Woordenboek · Dictionary", "Woordenboek",
+         "Look up Dutch and English words — lesson words with pronunciation and audio, plus your Duolingo words.", "a-z", "flower", ("tc", "ontc"))
+    card("kruiswoord", "Spel · Game", "Kruiswoordpuzzel",
+         "A new Dutch crossword every time, made from the words you know. English clue, Dutch answer.", "IJS", "clover4", ("pc", "onpc"))
     for theme in themes["themes"]:
         review = theme.get("kind") == "review"
         label = "Herhaling" if review else f"Thema {theme['id']}"

@@ -14,16 +14,28 @@
    ========================================================================== */
 (function (root) {
   "use strict";
-  const FORMAT = "leernl-voortgang", VERSION = 2, MIN_READER = 1, EXT = ".leernl";
+  const FORMAT = "leernl-voortgang", VERSION = 3, MIN_READER = 1, EXT = ".leernl";
   const enc = new TextEncoder(), dec = new TextDecoder();
 
   /* ---------- upgrades: UPGRADES[v](data) turns version-v data into version v+1 ----------
      data = { progress: {lessonId: ts}, profile: {…}|null, recs: {wordId: {sampleRate, data}},
-              points: { awarded: {lessonId: {exNo: bestRight}}, legacy: [lessonId], debug, forced: {id: true}, seen: [id], palette } | null }
-     History: v1 (2026-12-14) lessons, profile, recordings · v2 (2026-12-14) + punten.json (points). */
+              points: { awarded: {lessonId: {exNo: bestRight}}, legacy: [lessonId], debug, forced: {id: true}, seen: [id], palette } | null,
+              words: { duome: {user, at, words: [[nl, en, skill]]} | null, manual: [[nl, en]] } | null }
+     History: v1 (2026-12-14) lessons, profile, recordings · v2 (2026-12-14) + punten.json (points)
+              · v3 (2026-12-14) + woorden.json (imported vocabulary: Duolingo via duome, pasted lists). */
   const UPGRADES = {
     // v1 files were made before points existed: their finished lessons count as fully correct
     1: (d) => ({ ...d, points: { awarded: {}, legacy: Object.keys(d.progress || {}), debug: 0, forced: {}, seen: null, palette: "standaard" } }),
+    // v2 files have no imported vocabulary
+    2: (d) => ({ ...d, words: null }),
+  };
+  const cleanWords = (o) => {
+    if (!o || typeof o !== "object") return null;
+    const rows = (a, n) => (Array.isArray(a) ? a : []).filter((r) => Array.isArray(r) && typeof r[0] === "string" && r[0].trim())
+      .map((r) => (n === 3 ? [r[0], String(r[1] || ""), Number(r[2]) || null] : [r[0], String(r[1] || "")]));
+    const d = o.duome && typeof o.duome === "object" ? { user: String(o.duome.user || ""), at: Number(o.duome.at) || 0, words: rows(o.duome.words, 3) } : null;
+    const out = { duome: d && d.words.length ? d : null, manual: rows(o.manual, 2) };
+    return out.duome || out.manual.length ? out : null;
   };
   const cleanPoints = (p) => {
     if (!p || typeof p !== "object") return null;
@@ -160,16 +172,19 @@
 
   /* ---------- write ---------- */
   const stamp = (d) => { const z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
-  function write({ progress = {}, profile = null, recs = {}, points = null }, { site = "", date = new Date() } = {}) {
+  function write({ progress = {}, profile = null, recs = {}, points = null, words = null }, { site = "", date = new Date() } = {}) {
     const files = [], ids = Object.keys(recs);
     const index = ids.map((id, i) => ({ id, file: `opnames/${String(i + 1).padStart(3, "0")}-${id.replace(/[^a-z0-9-]+/gi, "_").slice(0, 40)}.wav`, sampleRate: recs[id].sampleRate }));
     const manifest = { format: FORMAT, version: VERSION, minReader: MIN_READER, app: "Leer NL", site, created: date.toISOString(),
-      contents: { lessons: Object.keys(progress).length, profile: !!profile, recordings: ids.length, points: !!points } };
+      contents: { lessons: Object.keys(progress).length, profile: !!profile, recordings: ids.length, points: !!points,
+        words: words ? (words.duome ? words.duome.words.length : 0) + (words.manual || []).length : 0 } };
     const json = (o) => enc.encode(JSON.stringify(o, null, 2));
     files.push({ name: "manifest.json", data: json(manifest) });
     files.push({ name: "voortgang.json", data: json(progress) });
     if (profile) files.push({ name: "profiel.json", data: json(profile) });
     if (points) files.push({ name: "punten.json", data: json(points) });
+    const w = cleanWords(words);
+    if (w) files.push({ name: "woorden.json", data: json(w) });
     if (ids.length) {
       files.push({ name: "opnames/index.json", data: json(index) });
       index.forEach((it) => files.push({ name: it.file, data: toWav(recs[it.id]) }));
@@ -197,6 +212,11 @@
       r.data.points = cleanPoints(get("punten.json"));
       return r;
     },
+    3: (get) => {
+      const r = READERS[2](get);
+      r.data.words = cleanWords(get("woorden.json"));
+      return r;
+    },
   };
   async function read(bytes, { aliases = null } = {}) {
     let entries;
@@ -219,7 +239,7 @@
     return { manifest, ...data, newer, bad, renamed };
   }
 
-  const api = { FORMAT, VERSION, MIN_READER, EXT, UPGRADES, READERS, write, read, zip, unzip, toWav, fromWav, applyAliases, resolve, renameKeys };
+  const api = { FORMAT, VERSION, MIN_READER, EXT, UPGRADES, READERS, cleanWords, write, read, zip, unzip, toWav, fromWav, applyAliases, resolve, renameKeys };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.LeerNLFormat = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
