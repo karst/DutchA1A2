@@ -152,6 +152,7 @@
       chip.textContent = total ? `${right} / ${total} goed` : "";
       if (done === total && total) {
         box.classList.add("is-complete");
+        box.dispatchEvent(new CustomEvent("exercise-complete", { bubbles: true }));
         msg.textContent = right === total ? "Heel goed! · Perfect!" : "Goed gedaan! Probeer het nog eens? · Try again?";
       }
     };
@@ -400,7 +401,72 @@
     },
   };
 
+  /* ---------------- progress: locks, completion and the cheat ---------------- */
+  const progress = window.LeerNL && window.LeerNL.progress;
+  const lessonId = root.dataset.id;
+  const requires = JSON.parse(root.dataset.requires || "null");
+  const before = JSON.parse(root.dataset.before || "[]");
+  const next = JSON.parse(root.dataset.next || "null");
+  const lessonUrl = (id) => `/les.php?id=${encodeURIComponent(id)}`;
+
+  function lockScreen() {
+    const go = el("a", { class: "btn btn--filled state-layer", href: lessonUrl(requires.id) },
+      icon("arrow_back"), `Naar les ${requires.number} · Go to lesson ${requires.number}`);
+    const cheat = el("button", { type: "button", class: "btn btn--text btn--sm state-layer" }, icon("lock_open"),
+      "Toch openen · Open anyway (marks the earlier lessons as done)");
+    cheat.addEventListener("click", () => { progress.set(before); location.reload(); });
+    return el("section", { class: "lesson-section" },
+      el("div", { class: "card lock-card" },
+        el("div", { class: "lock-card__icon", "aria-hidden": "true" }, icon("lock")),
+        el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: "Deze les is nog op slot" }), en(" · This lesson is still locked", "title-medium")),
+        el("p", { class: "body-large" }, "Doe eerst ", el("b", { lang: "nl", text: `les ${requires.number} ${requires.nl}` }), ".",
+          el("br"), en(`Finish the exercises of lesson ${requires.number} (${requires.en}) first — then this one opens.`, "body-medium")),
+        el("div", { class: "lock-card__actions" }, go, cheat)));
+  }
+
+  function finishCard(total) {
+    const doneBoxes = new Set();
+    const status = el("p", { class: "body-large finish-card__status" });
+    const nextBtn = next ? el("a", { class: "btn btn--filled state-layer", href: lessonUrl(next.id) },
+      `Volgende les · ${next.number}`, icon("arrow_forward")) : null;
+    const cheat = el("button", { type: "button", class: "btn btn--text btn--sm state-layer finish-card__cheat" });
+    const card = el("section", { class: "lesson-section" },
+      el("div", { class: "card finish-card" },
+        el("div", { class: "finish-card__icon", "aria-hidden": "true" }, icon("task_alt")),
+        el("div", { class: "finish-card__body" }, status, el("div", { class: "finish-card__actions" }, nextBtn, cheat))));
+    const paint = () => {
+      const done = progress.done(lessonId);
+      card.querySelector(".finish-card").classList.toggle("is-done", done);
+      if (nextBtn) nextBtn.hidden = !done;
+      status.replaceChildren(done
+        ? el("span", {}, el("b", { lang: "nl", text: "Les klaar!" }), " · Lesson complete." + (next ? ` Lesson ${next.number} is open.` : ""))
+        : el("span", {}, el("b", { lang: "nl", text: `Nog ${total - doneBoxes.size} van ${total} oefeningen` }),
+            ` · ${total - doneBoxes.size} of ${total} exercises to go — finish them to open the next lesson.`));
+      cheat.replaceChildren(icon(done ? "replay" : "check"), done ? "Markeer als niet klaar · Mark as not done" : "Markeer als klaar · Mark as complete");
+    };
+    cheat.addEventListener("click", () => { progress.set(lessonId, !progress.done(lessonId)); paint(); });
+    root.addEventListener("exercise-complete", (e) => {
+      doneBoxes.add(e.target);
+      if (doneBoxes.size >= total && !progress.done(lessonId)) {
+        progress.set(lessonId); paint();
+        window.LeerNL.toast(next ? `Les klaar! Les ${next.number} is open · Lesson complete — the next lesson is open.` : "Les klaar! · Lesson complete!");
+      } else paint();
+    });
+    // a lesson without scored exercises counts as done once you reach the end
+    if (!total && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) { io.disconnect(); if (!progress.done(lessonId)) { progress.set(lessonId); paint(); } } });
+      io.observe(card);
+    }
+    paint();
+    return card;
+  }
+
   /* ---------------- boot ---------------- */
+  if (progress && requires && !progress.done(requires.id) && !progress.done(lessonId)) {
+    root.replaceChildren(lockScreen());
+    document.querySelector(".lesson-nav")?.setAttribute("hidden", "");
+    return;
+  }
   fetch(root.dataset.src, { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((lesson) => {
@@ -410,6 +476,7 @@
         if (s.type === "exercise" && !exercises[s.kind]) return el("p", { text: `Unknown exercise: ${s.kind}` });
         return render[s.type](s, s.type === "exercise" ? ++n : undefined);
       }));
+      if (progress) root.append(finishCard(root.querySelectorAll(".exercise__foot").length));
       // Shapes inside rendered content (none yet), keep hook for future
     })
     .catch(() => {

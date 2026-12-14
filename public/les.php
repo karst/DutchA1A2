@@ -19,6 +19,12 @@ $pos     = array_search($id, array_column($lessons, 'id'), true);
 $prev    = $lessons[$pos - 1] ?? null;
 $next    = $lessons[$pos + 1] ?? null;
 $back    = '/thema.php?t=' . (int) $theme['id'];
+$requires = lesson_requires($themes, $id);
+$before   = [];
+foreach (lesson_order($themes) as $l) {
+    if ($l['id'] === $id) { break; }
+    $before[] = $l['id'];
+}
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'back'    => $back,
@@ -46,7 +52,10 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     </section>
 
     <div class="container lesson-body" id="lesson"
-         data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>">
+         data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>" data-number="<?= h($lesson['number']) ?>"
+         data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
+         data-before="<?= h(json_encode($before)) ?>"
+         data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number']]) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to use the lessons.</p></noscript>
     </div>
 

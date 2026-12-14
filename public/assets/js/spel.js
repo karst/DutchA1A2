@@ -294,9 +294,13 @@
   }
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    profile = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, String(v).trim()]).filter(([, v]) => v));
+    const next = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, String(v).trim()]).filter(([, v]) => v));
+    if (!Object.keys(next).length) { api.toast("Vul eerst iets in · Type something in at least one field first."); return; }
+    profile = next;
     saveProfile(profile); renderProfile(); round = null; updateGame();
-    api.toast("Profiel bewaard op dit apparaat · Profile saved on this device. Now record your words below.");
+    api.toast("Profiel bewaard op dit apparaat · Profile saved. Now record your own words, right below the form.");
+    const wrap = root.querySelector(".profiel-words-wrap");
+    if (!wrap.hidden) wrap.scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
   /* ---------------- word list + delete ---------------- */
@@ -349,23 +353,85 @@
     return Object.entries(need).every(([cat, keys]) =>
       words.filter((w) => recs[w.id] && (w.cats || []).includes(cat)).length >= keys.size);
   }
+  const PROPER = ["name", "place", "me_name", "me_from", "me_born", "me_home"];
+  // Word-for-word meaning: the word's "gloss" (or its English), lower-case unless it's a name/place.
+  function glossOf(w) {
+    const g = w.gloss || w.en;
+    const keep = g === "I" || /^I /.test(g) || /^[A-Z]/.test(w.nl) || (w.cats || []).some((c) => PROPER.includes(c));
+    return keep ? g : g.charAt(0).toLowerCase() + g.slice(1);
+  }
   function build(t, words) {
-    const fill = {}; const used = new Set(); const nlTokens = []; const ids = [];
-    for (const tok of t.nl.split(" ")) {
+    const index = {}; words.forEach((w) => { if (!index[w.id]) index[w.id] = w; });
+    const fill = {}; const used = new Set(); const nlTokens = []; const ids = []; const parts = [];
+    t.nl.split(" ").forEach((tok, i) => {
       const m = tok.match(SLOT);
+      let w, text, punct;
       if (m) {
         const key = m[1] + m[2];
         if (!fill[key]) {
-          fill[key] = pick(words.filter((w) => recs[w.id] && (w.cats || []).includes(m[1]) && !used.has(w.id)));
+          fill[key] = pick(words.filter((x) => recs[x.id] && (x.cats || []).includes(m[1]) && !used.has(x.id)));
           used.add(fill[key].id);
         }
-        nlTokens.push(fill[key].nl + m[3]); ids.push(fill[key].id);
-      } else { nlTokens.push(tok); ids.push(slug(tok)); }
-    }
-    let nl = nlTokens.join(" "); nl = nl.charAt(0).toUpperCase() + nl.slice(1);
-    const en = t.en.replace(slotRe, (_, c, n) => fill[c + n].en);
+        w = fill[key]; text = w.nl; punct = m[3];
+      } else {
+        text = tok.replace(/[.,!?]+$/, ""); punct = tok.slice(text.length);
+        w = index[slug(text)] || { id: slug(text), nl: text, en: text };
+      }
+      nlTokens.push(text + punct); ids.push(w.id);
+      parts.push({ nl: text, gloss: (t.gloss && t.gloss[i]) || glossOf(w) });
+    });
+    const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+    parts[0].nl = cap(parts[0].nl);
+    const fillEn = (x) => cap(x.replace(slotRe, (_, c, n) => fill[c + n].en));
+    const en = fillEn(t.en);
     const answer = en.split(/\s+/).map((w) => w.replace(/[.,!?]/g, "")).filter(Boolean);
-    return { nl, en: en.charAt(0).toUpperCase() + en.slice(1), answer, ids, personal: !!t.personal };
+    return { nl: cap(nlTokens.join(" ")), en, answer, ids, parts, personal: !!t.personal,
+      alts: (t.alt || []).map(fillEn), sep: t.sep || [], note: t.note || "" };
+  }
+
+  /* ---------------- typing: forgiving comparison (we're not testing English spelling) ---------------- */
+  const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+    "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+  const TENS_EN = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+  const enNumber = (n) => n < 20 ? ONES[n] : n < 100 ? TENS_EN[Math.floor(n / 10)] + (n % 10 ? " " + ONES[n % 10] : "")
+    : n < 1000 ? ONES[Math.floor(n / 100)] + " hundred" + (n % 100 ? " " + enNumber(n % 100) : "") : String(n);
+  const CONTRACTIONS = {
+    "i'm": "i am", "you're": "you are", "we're": "we are", "they're": "they are", "he's": "he is", "she's": "she is",
+    "it's": "it is", "isn't": "is not", "aren't": "are not", "don't": "do not", "doesn't": "does not", "i've": "i have",
+    "haven't": "have not", "hasn't": "has not", "who's": "who is", "where's": "where is", "how's": "how is", "what's": "what is",
+  };
+  // the same contractions typed without the apostrophe
+  const NO_APOSTROPHE = { im: "i am", ive: "i have", youre: "you are", theyre: "they are", dont: "do not", doesnt: "does not",
+    isnt: "is not", arent: "are not", havent: "have not", hasnt: "has not" };
+  function words_(text) {
+    let x = " " + text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’‘`´]/g, "'") + " ";
+    x = x.replace(/[a-z]+'[a-z]+/g, (w) => CONTRACTIONS[w] || w.replace(/'/g, ""));
+    x = x.replace(/\d+/g, (d) => " " + enNumber(parseInt(d, 10)) + " ").replace(/\band\b/g, " and ");
+    return x.replace(/[^a-z]+/g, " ").trim().split(" ").filter(Boolean)
+      .flatMap((w) => (NO_APOSTROPHE[w] || w).split(" "));
+  }
+  function lev(a, b) {
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); // swapped letters
+    }
+    return d[a.length][b.length];
+  }
+  const typoOk = (given, want) => lev(given, want) <= (want.length <= 3 ? 0 : want.length <= 6 ? 1 : 2);
+  // Word-level alignment: a word with a small typo counts as right; a missing/extra/wrong word doesn't.
+  function compare(givenText, wantText) {
+    const g = words_(givenText), w = words_(wantText);
+    const D = Array.from({ length: g.length + 1 }, (_, i) => Array.from({ length: w.length + 1 }, (_, j) => (i ? (j ? 0 : i) : j)));
+    for (let i = 1; i <= g.length; i++) for (let j = 1; j <= w.length; j++)
+      D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (typoOk(g[i - 1], w[j - 1]) ? 0 : 1));
+    const typos = [];
+    for (let i = g.length, j = w.length; i > 0 && j > 0;) {
+      if (D[i][j] === D[i - 1][j - 1] + (typoOk(g[i - 1], w[j - 1]) ? 0 : 1)) { if (g[i - 1] !== w[j - 1] && typoOk(g[i - 1], w[j - 1])) typos.unshift([g[i - 1], w[j - 1]]); i--; j--; }
+      else if (D[i][j] === D[i - 1][j] + 1) i--; else j--;
+    }
+    return { cost: D[g.length][w.length], typos };
   }
 
   /* ---------------- game ---------------- */
@@ -377,12 +443,46 @@
     answer: game.querySelector(".spel-answer"), tiles: game.querySelector(".spel-tiles"),
     feedback: game.querySelector(".spel-feedback"), check: game.querySelector(".spel-check"),
     next: game.querySelector(".spel-next"), badge: game.querySelector(".spel-personal"),
+    tilebox: game.querySelector(".spel-tilebox"), typebox: game.querySelector(".spel-typebox"),
+    input: game.querySelector(".spel-input"), hint: root.querySelector(".spel-personal-hint"),
   };
+  let mode = "tiles";
+  game.querySelectorAll(".spel-mode__btn").forEach((b) => b.addEventListener("click", () => {
+    mode = b.dataset.mode;
+    game.querySelectorAll(".spel-mode__btn").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    els.tilebox.hidden = mode !== "tiles"; els.typebox.hidden = mode !== "type";
+    if (mode === "type" && round && !round.done) els.input.focus();
+  }));
   let round = null, right = 0, total = 0, lastNl = "";
   const templates = () => [...BASE_TEMPLATES, ...PROFILE_TEMPLATES.map((t) => ({ ...t, personal: true }))];
 
+  // Which words does a sentence still need? (null = can't be made with this profile at all)
+  function missingFor(t, words) {
+    const miss = new Set();
+    for (const tok of t.nl.split(" ")) {
+      const m = tok.match(SLOT);
+      if (m) {
+        const c = words.filter((w) => (w.cats || []).includes(m[1]));
+        if (!c.length) return null;
+        if (!c.some((w) => recs[w.id])) miss.add(c[0].nl);
+        continue;
+      }
+      const core = tok.replace(/[.,!?]+$/, "");
+      if (!recs[slug(core)]) miss.add(core.toLowerCase());
+    }
+    return [...miss];
+  }
+  function personalHint(words) {
+    const opts = PROFILE_TEMPLATES.map((t) => missingFor(t, words)).filter(Boolean);
+    if (!ME_WORDS.length || !opts.length || opts.some((m) => !m.length)) { els.hint.hidden = true; return; }
+    const best = opts.sort((a, b) => a.length - b.length)[0];
+    els.hint.hidden = false;
+    els.hint.innerHTML = `${ICON("face")} <span><b>Over jou:</b> record <b class="spel-personal-hint__words" lang="nl"></b> to get sentences about you.</span>`;
+    els.hint.querySelector(".spel-personal-hint__words").textContent = best.join(", ");
+  }
   function updateGame() {
     const words = allWords();
+    personalHint(words);
     const any = templates().some((t) => playable(t, words));
     els.empty.hidden = any; els.play.hidden = !any;
     if (any && !round) newRound(false);
@@ -400,6 +500,8 @@
     els.nl.hidden = true; els.nl.textContent = r.nl;
     els.feedback.replaceChildren(); els.answer.replaceChildren();
     els.check.hidden = false;
+    els.input.value = ""; els.input.disabled = false;
+    if (mode === "type" && autoplay) els.input.focus();
     const lower = new Set(r.answer.map((w) => w.toLowerCase()));
     const pool = [...new Set(BASE_WORDS.flatMap((w) => w.en.split(/\s+/)).filter((w) => !lower.has(w.toLowerCase())))];
     const extra = shuffle(pool).slice(0, Math.min(3, Math.max(2, Math.round(r.answer.length / 2))));
@@ -417,11 +519,25 @@
   els.listen.addEventListener("click", () => { unlock(); say(); });
   els.showNl.addEventListener("click", () => (els.nl.hidden = false));
   els.next.addEventListener("click", () => { unlock(); newRound(true); });
+  els.input.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    e.preventDefault();
+    if (round && round.done) { unlock(); newRound(true); } else els.check.click();
+  });
   els.check.addEventListener("click", () => {
     if (!round || round.done) return;
-    const given = [...els.answer.children].map((b) => b.textContent.toLowerCase());
-    if (!given.length) { api.toast("Tik eerst woorden aan · Tap some words first."); return; }
-    const ok = given.join(" ") === round.answer.join(" ").toLowerCase();
+    let ok, typos = [], typed = "";
+    if (mode === "type") {
+      typed = els.input.value.trim();
+      if (!typed) { api.toast("Typ eerst je vertaling · Type your translation first."); els.input.focus(); return; }
+      const best = [round.en, ...round.alts].map((a) => compare(typed, a)).sort((a, b) => a.cost - b.cost)[0];
+      ok = best.cost === 0; typos = best.typos;
+      els.input.disabled = true;
+    } else {
+      const given = [...els.answer.children].map((b) => b.textContent.toLowerCase());
+      if (!given.length) { api.toast("Tik eerst woorden aan · Tap some words first."); return; }
+      ok = given.join(" ") === round.answer.join(" ").toLowerCase();
+    }
     round.done = true; total++; if (ok) right++;
     els.score.textContent = `${right} / ${total} goed`;
     els.check.hidden = true; els.nl.hidden = false;
@@ -434,7 +550,75 @@
       <span class="feedback__nl body-large" lang="nl"></span><span class="feedback__en body-medium"></span></div></div>`;
     els.feedback.querySelector(".feedback__nl").textContent = round.nl;
     els.feedback.querySelector(".feedback__en").textContent = round.en;
+    const body = els.feedback.querySelector(".feedback__body");
+    const line = (cls, label, text) => {
+      const p = document.createElement("span"); p.className = `${cls} body-medium`;
+      p.append(Object.assign(document.createElement("b"), { textContent: label }), document.createTextNode(text));
+      body.append(p);
+    };
+    if (ok && typos.length) line("feedback__typo", "Kleine typfout · Small typo: ", typos.map(([g, w]) => `${g} → ${w}`).join(", "));
+    if (!ok && typed) line("feedback__typed", "Jij typte · You typed: ", typed);
+    els.feedback.append(breakdown(round));
   });
+
+  /* ---------------- zinsontleding: word for word ---------------- */
+  const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  function breakdown(r) {
+    const box = make("div", "ontleding");
+    const title = make("p", "label-large ontleding__title");
+    title.innerHTML = `${ICON("translate")} <span><span lang="nl">Woord voor woord</span> · Word for word</span>`;
+    const wrap = make("div", "ontleding__wrap");
+    const row = make("ol", "ontleding__row");
+    r.parts.forEach((p) => {
+      const li = make("li", "ontleding__w");
+      const nlEl = make("b", "", p.nl); nlEl.lang = "nl";
+      li.append(nlEl, make("span", "", p.gloss));
+      row.append(li);
+    });
+    wrap.append(row); box.append(title, wrap);
+    // separable verbs: [first index, second index, infinitive, English], e.g. Ik druk een foto af → afdrukken
+    r.sep.forEach(([a, b, inf, en], k) => {
+      [a, b].forEach((i) => { row.children[i].classList.add("is-sep"); row.children[i].dataset.sep = k; });
+      const p = make("p", "ontleding__sep body-medium");
+      const pair = make("b", "", `${r.parts[a].nl.toLowerCase()} … ${r.parts[b].nl.toLowerCase()}`); pair.lang = "nl";
+      const infEl = make("b", "", inf); infEl.lang = "nl";
+      p.append(pair, " = ", infEl, ` · ${en} — `, make("span", "en", "one verb in two parts"));
+      const together = r.parts.filter((_, i) => i !== b).map((x, i) => (i === a ? (a === 0 ? inf.charAt(0).toUpperCase() + inf.slice(1) : inf) : x.nl));
+      const q = make("p", "ontleding__together body-medium");
+      const t = make("span", "", together.join(" ")); t.lang = "nl";
+      q.append(make("b", "", "Samen · Together: "), t);
+      box.append(p, q);
+    });
+    if (r.note) box.append(make("p", "ontleding__note body-medium", r.note));
+    requestAnimationFrame(() => drawLinks(wrap));
+    return box;
+  }
+  // Draw a line under the two parts of a separable verb (across lines when the row wraps).
+  function drawLinks(wrap) {
+    const old = wrap.querySelector("svg"); if (old) old.remove();
+    const groups = {};
+    wrap.querySelectorAll(".is-sep").forEach((li) => (groups[li.dataset.sep] = groups[li.dataset.sep] || []).push(li));
+    if (!Object.keys(groups).length) return;
+    const NS = "http://www.w3.org/2000/svg";
+    const base = wrap.getBoundingClientRect();
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class", "ontleding__links"); svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("viewBox", `0 0 ${base.width} ${base.height}`);
+    svg.setAttribute("width", base.width); svg.setAttribute("height", base.height);
+    Object.values(groups).forEach(([a, b]) => {
+      if (!b) return;
+      const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(), d = 7;
+      const xa = ra.left + ra.width / 2 - base.left, xb = rb.left + rb.width / 2 - base.left;
+      const ya = ra.bottom - base.top + 1, yb = rb.bottom - base.top + 1;
+      const path = Math.abs(ra.top - rb.top) < 4
+        ? `M${xa} ${ya} v${d} H${xb} v${-d}`
+        : `M${xa} ${ya} v${d} H${base.width - 2} M2 ${yb + d} H${xb} v${-d}`;
+      const pe = document.createElementNS(NS, "path"); pe.setAttribute("d", path); svg.append(pe);
+    });
+    wrap.append(svg);
+  }
+  let resizeT = 0;
+  window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => root.querySelectorAll(".ontleding__wrap").forEach(drawLinks), 120); });
 
   /* ---------------- boot ---------------- */
   const boot = () => renderProfile();

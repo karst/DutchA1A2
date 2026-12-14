@@ -327,7 +327,8 @@
     {
       "nl": "jij",
       "en": "you",
-      "lesson": "t1-06"
+      "lesson": "t1-06",
+      "gloss": "you (one person)"
     },
     {
       "nl": "hij",
@@ -337,7 +338,8 @@
     {
       "nl": "jullie",
       "en": "you",
-      "lesson": "t1-06"
+      "lesson": "t1-06",
+      "gloss": "you (more people)"
     },
     {
       "nl": "het",
@@ -488,7 +490,8 @@
     {
       "nl": "geen",
       "en": "no",
-      "lesson": "t1-13"
+      "lesson": "t1-13",
+      "gloss": "no / not a"
     },
     {
       "nl": "jongen",
@@ -529,7 +532,10 @@
     },
     {
       "nl": "Ik ben {name}.",
-      "en": "I am {name}."
+      "en": "I am {name}.",
+      "alt": [
+        "I'm {name}."
+      ]
     },
     {
       "nl": "Ik ben een {gender}.",
@@ -573,7 +579,15 @@
     },
     {
       "nl": "Ik heet {name}.",
-      "en": "My name is {name}."
+      "en": "My name is {name}.",
+      "alt": [
+        "I am called {name}.",
+        "I'm called {name}."
+      ],
+      "gloss": {
+        "1": "am called"
+      },
+      "note": "Heten = to be called. Ik heet … is the usual way to say your name."
     },
     {
       "nl": "{name} is mijn {person}.",
@@ -589,7 +603,11 @@
     },
     {
       "nl": "{name} is de {person} van {name2}.",
-      "en": "{name} is {name2}'s {person}."
+      "en": "{name} is {name2}'s {person}.",
+      "alt": [
+        "{name} is the {person} of {name2}."
+      ],
+      "note": "de … van … = …'s: de moeder van Anna = Anna's mother."
     },
     {
       "nl": "Mijn {person} woont in {place}.",
@@ -613,7 +631,11 @@
     },
     {
       "nl": "Jullie wonen in {place}.",
-      "en": "You live in {place}."
+      "en": "You live in {place}.",
+      "alt": [
+        "You all live in {place}.",
+        "You guys live in {place}."
+      ]
     },
     {
       "nl": "Wij spreken Nederlands.",
@@ -629,15 +651,36 @@
     },
     {
       "nl": "Hoe gaat het?",
-      "en": "How are you?"
+      "en": "How are you?",
+      "alt": [
+        "How is it going?",
+        "How are you doing?",
+        "How goes it?",
+        "How's it going?"
+      ],
+      "note": "Literally: how goes it? — the everyday way to ask how someone is."
     },
     {
       "nl": "Het gaat goed.",
-      "en": "I am doing well."
+      "en": "I am doing well.",
+      "alt": [
+        "It goes well.",
+        "It is going well.",
+        "I am fine.",
+        "I am good.",
+        "It's going well.",
+        "I'm fine.",
+        "I'm good.",
+        "I'm doing well."
+      ],
+      "note": "Literally: it goes good."
     },
     {
       "nl": "Jij bent {name}.",
-      "en": "You are {name}."
+      "en": "You are {name}.",
+      "alt": [
+        "You're {name}."
+      ]
     },
     {
       "nl": "Mijn {thing} is {adj}.",
@@ -645,11 +688,22 @@
     },
     {
       "nl": "Ik heb geen {thing}.",
-      "en": "I have no {thing}."
+      "en": "I have no {thing}.",
+      "alt": [
+        "I don't have a {thing}.",
+        "I do not have a {thing}.",
+        "I have not got a {thing}.",
+        "I haven't got a {thing}."
+      ],
+      "note": "geen = not a / no. Dutch uses geen instead of niet een."
     },
     {
       "nl": "Waar woont {name}?",
-      "en": "Where does {name} live?"
+      "en": "Where does {name} live?",
+      "alt": [
+        "Where lives {name}?"
+      ],
+      "note": "Literally: where lives …? — no 'does' in Dutch."
     },
     {
       "nl": "Wie is {name}?",
@@ -661,7 +715,12 @@
     },
     {
       "nl": "Heb jij een {thing}?",
-      "en": "Do you have a {thing}?"
+      "en": "Do you have a {thing}?",
+      "alt": [
+        "Have you got a {thing}?",
+        "Have you a {thing}?"
+      ],
+      "note": "A question starts with the verb: heb jij …? — no 'do' in Dutch."
     },
     {
       "nl": "Mijn {person} heeft een {thing}.",
@@ -683,7 +742,14 @@
       },
       {
         "nl": "Ik heet {me_name}.",
-        "en": "My name is {me_name}."
+        "en": "My name is {me_name}.",
+        "alt": [
+          "I am called {me_name}.",
+          "I'm called {me_name}."
+        ],
+        "gloss": {
+          "1": "am called"
+        }
       },
       {
         "nl": "Hallo, ik ben {me_name}!",
@@ -711,7 +777,8 @@
       },
       {
         "nl": "Ik ben {me_age} jaar.",
-        "en": "I am {me_age} years old."
+        "en": "I am {me_age} years old.",
+        "note": "Dutch says 'I am 29 year' — jaar stays singular after a number."
       },
       {
         "nl": "{me_name} woont in {me_home}.",

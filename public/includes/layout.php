@@ -235,3 +235,32 @@ function page_end(): void
 </html>
 <?php
 }
+
+/**
+ * Ready lessons in course order (all themes), for the lesson locks.
+ * @return list<array{id:string,number:string,nl:string,en:string}>
+ */
+function lesson_order(array $themes): array
+{
+    $out = [];
+    foreach ($themes['themes'] as $theme) {
+        foreach ($theme['lessons'] as $l) {
+            if (!empty($l['ready'])) {
+                $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en']];
+            }
+        }
+    }
+    return $out;
+}
+
+/** The lesson that has to be done before $id (null for the very first lesson). */
+function lesson_requires(array $themes, string $id): ?array
+{
+    $order = lesson_order($themes);
+    foreach ($order as $i => $l) {
+        if ($l['id'] === $id) {
+            return $order[$i - 1] ?? null;
+        }
+    }
+    return null;
+}

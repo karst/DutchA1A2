@@ -199,12 +199,60 @@
   }
 
   // Small API for page scripts (lessons, pronunciation tools) so all audio follows the same rules.
+  /* ---------------- Lesson progress (only in this browser) ---------------- */
+  const PROGRESS_KEY = "leernl-voortgang";
+  const progress = {
+    all() { try { return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {}; } catch { return {}; } },
+    done(id) { return !!this.all()[id]; },
+    set(ids, on = true) {
+      const p = this.all();
+      [].concat(ids).forEach((id) => { if (on) p[id] = p[id] || Date.now(); else delete p[id]; });
+      try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch {}
+    },
+    clear() { try { localStorage.removeItem(PROGRESS_KEY); } catch {} },
+    open(requires) { return !requires || this.done(requires); },
+  };
+
   window.LeerNL = {
     rate,
     toast,
     sfx,
+    progress,
     stop() { player.pause(); stopActive(); },
   };
+
+  // Theme page: show which lessons are done, open or still locked.
+  const lessonRows = document.querySelectorAll("[data-lesson-row]");
+  function paintRows() {
+    let n = 0;
+    lessonRows.forEach((row) => {
+      const done = progress.done(row.dataset.lessonRow);
+      const open = progress.open(row.dataset.requires);
+      if (done) n++;
+      row.classList.toggle("is-done", done);
+      row.classList.toggle("is-closed", !done && !open);
+      const use = row.querySelector(".lesson-row__status use");
+      if (use) use.setAttribute("href", `${ICONS}#${done ? "check_circle" : open ? "chevron_right" : "lock"}`);
+      const st = row.querySelector(".lesson-row__state");
+      if (st) st.textContent = done ? "gedaan · done" : open ? "" : "op slot · locked";
+    });
+    const count = document.querySelector(".progress-count");
+    if (count) count.textContent = n;
+  }
+  if (lessonRows.length) paintRows();
+  const resetBtn = document.querySelector(".progress-reset");
+  let resetArmed = 0;
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    if (Date.now() - resetArmed > 4000) {
+      resetArmed = Date.now(); resetBtn.classList.add("is-armed");
+      toast("Tik nog een keer om je voortgang te wissen · Tap again to reset your progress.");
+      setTimeout(() => resetBtn.classList.remove("is-armed"), 4000);
+      return;
+    }
+    resetArmed = 0; resetBtn.classList.remove("is-armed");
+    progress.clear(); paintRows();
+    toast("Voortgang gewist · Progress reset.");
+  });
 
   /* ---------------- Theme toggle (session only) ---------------- */
   const root = document.documentElement;

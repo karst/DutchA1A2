@@ -23,7 +23,7 @@ page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], ['back' => '/', 'style
       <div class="container">
         <p class="label-large eyebrow"><?= h($theme['level']) ?> · Thema <?= (int) $theme['id'] ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($theme['nl']) ?></span></h1>
-        <p class="body-large en"><?= h($theme['en']) ?> — <?= $ready ?> / <?= count($theme['lessons']) ?> lessen klaar · lessons ready</p>
+        <p class="body-large en"><?= h($theme['en']) ?> — <span class="progress-count">0</span> / <?= $ready ?> lessen gedaan · lessons done</p>
       </div>
     </section>
 
@@ -31,18 +31,19 @@ page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], ['back' => '/', 'style
       <div class="container">
         <ol class="lesson-list" role="list">
 <?php foreach ($theme['lessons'] as $i => $lesson): ?>
-<?php if (!empty($lesson['ready'])): ?>
+<?php if (!empty($lesson['ready'])): $req = lesson_requires($themes, $lesson['id']); ?>
           <li>
-            <a class="lesson-row card card--interactive state-layer" href="/les.php?id=<?= h($lesson['id']) ?>">
+            <a class="lesson-row card card--interactive state-layer" href="/les.php?id=<?= h($lesson['id']) ?>"
+               data-lesson-row="<?= h($lesson['id']) ?>" data-requires="<?= h($req['id'] ?? '') ?>">
               <span class="lesson-row__num" aria-hidden="true">
                 <svg viewBox="0 0 100 100"><path data-shape="<?= ['cookie9', 'sunny', 'clover4', 'flower'][$i % 4] ?>"/></svg>
                 <span><?= h($lesson['number']) ?></span>
               </span>
               <span class="lesson-row__text">
                 <span class="title-large nl" lang="nl"><?= h($lesson['nl']) ?></span>
-                <span class="body-medium en"><?= h($lesson['en']) ?></span>
+                <span class="body-medium en"><?= h($lesson['en']) ?> <span class="lesson-row__state label-medium"></span></span>
               </span>
-              <?= icon('chevron_right') ?>
+              <?= icon('chevron_right', 'icon lesson-row__status') ?>
             </a>
           </li>
 <?php else: ?>
@@ -62,6 +63,9 @@ page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], ['back' => '/', 'style
 <?php endif; ?>
 <?php endforeach; ?>
         </ol>
+        <p class="lesson-list__foot body-medium">Lessons open one by one: finish the exercises of a lesson to open the next one.
+          Your progress stays only in this browser.
+          <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button></p>
       </div>
     </section>
   </main>

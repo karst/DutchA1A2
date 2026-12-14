@@ -66,7 +66,7 @@ page_start('Zinnenmixer · Sentence mixer', [
         </header>
         <form class="card profiel-form" autocomplete="off">
           <label class="profiel-field"><span class="label-large"><span lang="nl">Naam</span> · Name</span>
-            <input class="text-field" name="naam" maxlength="30" placeholder="Karst"></label>
+            <input class="text-field" name="naam" maxlength="30" placeholder="bijv. · e.g. Sam"></label>
           <label class="profiel-field"><span class="label-large"><span lang="nl">Ik ben …</span> · I am …</span>
             <select class="text-field" name="ik">
               <option value="">— <?= h('liever niet · rather not say') ?></option>
@@ -75,13 +75,13 @@ page_start('Zinnenmixer · Sentence mixer', [
               <option value="non-binair">non-binair · non-binary</option>
             </select></label>
           <label class="profiel-field"><span class="label-large"><span lang="nl">Ik kom uit …</span> · I'm from …</span>
-            <input class="text-field" name="herkomst" maxlength="30" placeholder="Groningen"></label>
+            <input class="text-field" name="herkomst" maxlength="30" placeholder="bijv. · e.g. Manchester"></label>
           <label class="profiel-field"><span class="label-large"><span lang="nl">Ik ben geboren in …</span> · I was born in …</span>
-            <input class="text-field" name="geboren" maxlength="30" placeholder="Groningen"></label>
+            <input class="text-field" name="geboren" maxlength="30" placeholder="bijv. · e.g. Leeds"></label>
           <label class="profiel-field"><span class="label-large"><span lang="nl">Ik woon in …</span> · I live in …</span>
-            <input class="text-field" name="woonplaats" maxlength="30" placeholder="Thesinge"></label>
+            <input class="text-field" name="woonplaats" maxlength="30" placeholder="bijv. · e.g. Utrecht"></label>
           <label class="profiel-field"><span class="label-large"><span lang="nl">Leeftijd</span> · Age</span>
-            <input class="text-field" name="leeftijd" type="number" min="1" max="129" inputmode="numeric" placeholder="29"></label>
+            <input class="text-field" name="leeftijd" type="number" min="1" max="129" inputmode="numeric" placeholder="bijv. · e.g. 30"></label>
           <button type="submit" class="btn btn--filled state-layer profiel-save"><?= icon('check') ?> Bewaar · Save</button>
         </form>
         <div class="profiel-words-wrap" hidden>
@@ -95,7 +95,7 @@ page_start('Zinnenmixer · Sentence mixer', [
         <header class="section-head lesson-section__head">
           <p class="label-large eyebrow">Stap 1 · Step 1</p>
           <h2 class="headline-medium" lang="nl">Neem je woorden op</h2>
-          <p class="body-large en">Tap <?= icon('mic') ?> and say the word (it stops by itself after 3 seconds, or tap again).
+          <p class="body-large en">Tap <?= icon('mic') ?> and say the word — it stops by itself when you stop talking.
             You don't need all of them: the game uses whatever you've recorded.</p>
           <p class="spel-progress score label-large"><span class="spel-count">0</span> / <?= count($words) ?> opgenomen · recorded</p>
         </header>
@@ -121,8 +121,9 @@ page_start('Zinnenmixer · Sentence mixer', [
         <header class="section-head lesson-section__head">
           <p class="label-large eyebrow">Stap 2 · Step 2</p>
           <h2 class="headline-medium" lang="nl">Wat zeg je?</h2>
-          <p class="body-large en">Listen to the sentence in your own voice and tap the English words in the right order.</p>
+          <p class="body-large en">Listen to the sentence in your own voice, then build the English translation with word tiles — or type it.</p>
         </header>
+        <p class="spel-personal-hint body-medium" hidden></p>
         <div class="card spel-game">
           <p class="spel-game__empty body-large">Record a few words first — for example <b lang="nl">ik, ben, een, vrouw, man</b> — and the first sentences appear.</p>
           <div class="spel-game__play" hidden>
@@ -135,8 +136,18 @@ page_start('Zinnenmixer · Sentence mixer', [
               </div>
             </div>
             <p class="spel-nl headline-small" lang="nl" hidden></p>
-            <div class="spel-answer" aria-label="Jouw vertaling · Your translation" aria-live="polite"></div>
-            <div class="spel-tiles" role="group" aria-label="Woorden · Words"></div>
+            <div class="spel-mode" role="group" aria-label="Antwoorden met · Answer with">
+              <button type="button" class="spel-mode__btn state-layer" data-mode="tiles" aria-pressed="true"><?= icon('view_module') ?> Tegels · Tiles</button>
+              <button type="button" class="spel-mode__btn state-layer" data-mode="type" aria-pressed="false"><?= icon('keyboard') ?> Typen · Type</button>
+            </div>
+            <div class="spel-tilebox">
+              <div class="spel-answer" aria-label="Jouw vertaling · Your translation" aria-live="polite"></div>
+              <div class="spel-tiles" role="group" aria-label="Woorden · Words"></div>
+            </div>
+            <label class="spel-typebox" hidden>
+              <span class="label-large">Typ de Engelse vertaling · Type the English translation <span class="body-medium en">(small typos are fine)</span></span>
+              <input class="text-field spel-input" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done">
+            </label>
             <div class="spel-feedback"></div>
             <div class="spel-actions">
               <button type="button" class="btn btn--filled state-layer spel-check"><?= icon('check') ?> Controleer · Check</button>

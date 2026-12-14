@@ -283,3 +283,31 @@
 .rec-list__file { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
 .rec-play { --size: 28px; }
 .rec-play .icon { width: 18px; height: 18px; }
+
+/* ---------------- progress: theme list, lock screen, finish card ---------------- */
+.lesson-row.is-closed { opacity: .62; }
+.lesson-row.is-closed .lesson-row__num path { fill: var(--md-sys-color-surface-container-highest); }
+.lesson-row.is-done .lesson-row__num path { fill: var(--app-color-success-container); }
+.lesson-row.is-done .lesson-row__num span { color: var(--app-color-on-success-container); }
+.lesson-row.is-done > .lesson-row__status { fill: var(--app-color-success); }
+.lesson-row__state:empty { display: none; }
+.lesson-row__state::before { content: "· "; }
+.lesson-list__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 20px 0 0; color: var(--md-sys-color-on-surface-variant); }
+.progress-reset.is-armed { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); border-radius: var(--md-sys-shape-corner-medium); }
+
+.lock-card, .finish-card { display: grid; gap: 14px; padding: clamp(20px, 4vw, 32px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container); }
+.lock-card { justify-items: start; }
+.lock-card h2, .lock-card p { margin: 0; }
+.lock-card__icon, .finish-card__icon { width: 56px; height: 56px; display: grid; place-items: center; border-radius: var(--md-sys-shape-corner-large);
+  background: var(--md-sys-color-secondary-container); }
+.lock-card__icon .icon, .finish-card__icon .icon { width: 28px; height: 28px; fill: var(--md-sys-color-on-secondary-container); }
+.lock-card__actions, .finish-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.finish-card { grid-template-columns: auto 1fr; align-items: center; }
+.finish-card__body { display: grid; gap: 10px; }
+.finish-card__status { margin: 0; }
+.finish-card .btn[hidden] { display: none; }
+.finish-card.is-done { background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
+.finish-card.is-done .finish-card__icon { background: var(--app-color-success); }
+.finish-card.is-done .finish-card__icon .icon { fill: var(--app-color-on-success, #fff); }
+.finish-card__cheat { opacity: .8; }
+@media (max-width: 520px) { .finish-card { grid-template-columns: 1fr; } }
