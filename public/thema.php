@@ -21,7 +21,8 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
     'og_title'    => $review ? 'Herhaling · Review' : theme_label($theme) . ' · ' . $theme['nl'],
     'description' => $theme['en'] . ' — ' . $ready . ' Dutch ' . $theme['level'] . ' lessons with audio, for English speakers.',
     'og_image'    => 'thema-' . $theme['id'],
-    'back' => '/', 'styles' => ['/assets/css/lesson.css']]);
+    'back' => '/', 'styles' => ['/assets/css/lesson.css'],
+    'unlock' => $review ? 'herhaling' : null]);
 ?>
   <main id="main">
     <section class="lesson-hero">

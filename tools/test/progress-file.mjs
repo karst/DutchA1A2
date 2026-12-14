@@ -8,7 +8,7 @@
    3. there's an upgrade step for every old version and a fixture for every version;
    4. newer files: read best-effort when minReader allows it, refused when it doesn't;
    5. renamed ids: data/aliases.json renames keys (also chains), and NO lesson/word id that was ever
-      shipped (tests/known-ids.json) has disappeared without an alias. */
+      shipped (tests/known-ids.json) has disappeared without an alias; milestone ids are never removed. */
 import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
@@ -32,6 +32,13 @@ for (const f of fixtures) {
     ok(r.profile && r.profile.naam === "Sam", `${f}: profile`);
     ok(sameKeys(r.recs, { ik: 1, ben: 1, hallo: 1, "me-sam": 1 }) && Object.values(r.recs).every((c) => c.sampleRate === 48000 && c.data.length === 4800), `${f}: recordings`);
     ok(r.bad === 0 && !r.newer, `${f}: nothing unreadable`);
+    if (f.startsWith("v1-")) ok(r.points && JSON.stringify(r.points.legacy.sort()) === JSON.stringify(["h1-01", "t1-01", "t1-02"]) && !Object.keys(r.points.awarded).length,
+      `${f}: upgraded to v${F.VERSION} — lessons from before points count as fully correct`);
+  } else if (f.startsWith("v2-sample")) {
+    ok(sameKeys(r.progress, { "t1-01": 1, "t1-02": 1, "h1-01": 1 }) && r.profile && r.profile.naam === "Sam" && Object.keys(r.recs).length === 4, `${f}: lessons, profile, recordings`);
+    const p = r.points || {};
+    ok(p.awarded && p.awarded["t1-01"] && p.awarded["t1-01"]["1"] === 5 && p.awarded["t1-01"]["2"] === 3, `${f}: earned answers`);
+    ok(JSON.stringify(p.legacy) === '["t1-02"]' && p.debug === 100 && p.forced && p.forced["palet-tulp"] === true && p.palette === "tulp", `${f}: legacy lessons, debug points, forced unlock, colour`);
   } else {
     ok(Object.keys(r.progress).length + Object.keys(r.recs).length > 0 && r.bad === 0, `${f}: reads`);
   }
@@ -39,8 +46,9 @@ for (const f of fixtures) {
 
 /* ---- 2. round trip ---- */
 console.log("2. Write → read");
-const base = await F.read(new Uint8Array(readFileSync(join(FIX, "v1-sample.leernl"))));
+const base = await F.read(new Uint8Array(readFileSync(join(FIX, `v${F.VERSION}-sample.leernl`))));
 const again = await F.read(F.write(base).bytes);
+ok(JSON.stringify(again.points) === JSON.stringify(base.points), "points identical");
 ok(JSON.stringify(again.progress) === JSON.stringify(base.progress), "lessons identical");
 ok(JSON.stringify(again.profile) === JSON.stringify(base.profile), "profile identical");
 ok(Object.keys(base.recs).every((k) => again.recs[k] && again.recs[k].data.every((x, i) => x === base.recs[k].data[i])), "recordings identical, sample for sample");
@@ -73,6 +81,8 @@ ok(notzip, "not a zip: refused");
 console.log("5. Renamed lessons and words");
 const renamed = await F.read(new Uint8Array(readFileSync(join(FIX, "v1-sample.leernl"))), { aliases: { lessons: { "t1-02": "x-02", "x-02": "y-02" }, words: { ik: "ikke" } } });
 ok("y-02" in renamed.progress && !("t1-02" in renamed.progress) && "ikke" in renamed.recs && renamed.renamed, "aliases rename keys (chains included)");
+const renamed2 = await F.read(new Uint8Array(readFileSync(join(FIX, "v2-sample.leernl"))), { aliases: { lessons: { "t1-01": "t1-01x", "t1-02": "t1-02x" } } });
+ok(renamed2.points.awarded["t1-01x"] && !renamed2.points.awarded["t1-01"] && renamed2.points.legacy[0] === "t1-02x", "aliases also rename lessons inside points");
 
 const aliases = json("public/data/aliases.json");
 const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -80,14 +90,16 @@ const themes = json("public/data/themes.json"), spel = json("public/data/spel.js
 const now = {
   lessons: themes.themes.flatMap((t) => t.lessons.map((l) => l.id)),
   words: [...new Set([...spel.words.map((w) => slug(w.nl)), ...((spel.profile && spel.profile.helpers) || []).map((w) => slug(w.nl))])],
+  milestones: json("public/data/milestones.json").milestones.map((m) => m.id),
 };
 const KNOWN = join(ROOT, "tests/known-ids.json");
-const known = existsSync(KNOWN) ? JSON.parse(readFileSync(KNOWN, "utf8")) : { lessons: [], words: [] };
-for (const kind of ["lessons", "words"]) {
+const known = existsSync(KNOWN) ? JSON.parse(readFileSync(KNOWN, "utf8")) : {};
+for (const kind of ["lessons", "words", "milestones"]) {
+  known[kind] = known[kind] || [];
   const have = new Set(now[kind]);
   const lost = known[kind].filter((id) => !have.has(F.resolve(aliases[kind], id)));
-  ok(!lost.length, `no ${kind} lost${lost.length ? ": " + lost.join(", ") + " — add old → new to public/data/aliases.json" : ""}`);
-  const broken = Object.entries(aliases[kind] || {}).filter(([, to]) => !have.has(F.resolve(aliases[kind], to)));
+  ok(!lost.length, `no ${kind} lost${lost.length ? ": " + lost.join(", ") + (kind === "milestones" ? " — never remove or rename a milestone id (devices store them)" : " — add old → new to public/data/aliases.json") : ""}`);
+  const broken = kind === "milestones" ? [] : Object.entries(aliases[kind] || {}).filter(([, to]) => !have.has(F.resolve(aliases[kind], to)));
   ok(!broken.length, `aliases for ${kind} point to existing ids${broken.length ? ": " + broken.map((b) => b.join(" → ")).join(", ") : ""}`);
   const fresh = now[kind].filter((id) => !known[kind].includes(id));
   if (process.argv.includes("--update")) known[kind] = [...known[kind], ...fresh];

@@ -1,0 +1,187 @@
+{
+  "_readme": "Points: 10 per correct answer (best round per exercise counts) + `lessonBonus` per finished lesson; lessons finished before points existed count as fully correct. A milestone opens at fixed `points`, or at a share of a theme in the A1 path (`theme` + `share`: all earlier themes plus that share of this theme, computed in layout.php from the real lessons, estimated for themes that aren't built yet via data/boek.json), or at a share of a side track's own points (`track` + `share`, e.g. the review track). Once a milestone has been reached it stays open, even if thresholds move. `kind`: game | mode | review | palette | badge. Never remove or rename an id (devices store them); add new ones.",
+  "pointsPerAnswer": 10,
+  "lessonBonus": 50,
+  "milestones": [
+    {
+      "id": "badge-start",
+      "points": 100,
+      "kind": "badge",
+      "nl": "Eerste stappen",
+      "en": "First steps",
+      "desc": "Your first 100 points."
+    },
+    {
+      "id": "zinnenmixer",
+      "points": 300,
+      "kind": "game",
+      "nl": "Zinnenmixer",
+      "en": "Sentence mixer game",
+      "desc": "Record words in your own voice and build sentences.",
+      "href": "/spel.php"
+    },
+    {
+      "id": "herhaling",
+      "points": 700,
+      "kind": "review",
+      "nl": "Herhaling",
+      "en": "Review track",
+      "desc": "Five review lessons: verbs, de/het, word order, past tenses.",
+      "href": "/thema.php?t=h"
+    },
+    {
+      "id": "palet-delft",
+      "theme": 1,
+      "share": 0.2,
+      "kind": "palette",
+      "nl": "Kleur: Delfts blauw",
+      "en": "Colour theme: Delft blue",
+      "desc": "A blue colour theme for the whole site."
+    },
+    {
+      "id": "spel-typen",
+      "theme": 1,
+      "share": 0.25,
+      "kind": "mode",
+      "nl": "Zinnenmixer: Engels typen",
+      "en": "Sentence mixer: type English",
+      "desc": "Hear the sentence and type the English translation."
+    },
+    {
+      "id": "station",
+      "theme": 1,
+      "share": 0.35,
+      "kind": "game",
+      "nl": "Op tijd!",
+      "en": "Station game",
+      "desc": "Utrecht Centraal: listen to announcements and catch your train (levels 1–2).",
+      "href": "/station.php"
+    },
+    {
+      "id": "palet-tulp",
+      "theme": 1,
+      "share": 0.5,
+      "kind": "palette",
+      "nl": "Kleur: Tulp",
+      "en": "Colour theme: Tulip",
+      "desc": "A tulip-red colour theme."
+    },
+    {
+      "id": "spel-dictee",
+      "theme": 1,
+      "share": 0.6,
+      "kind": "mode",
+      "nl": "Zinnenmixer: Dictee",
+      "en": "Sentence mixer: dictation",
+      "desc": "Hear the sentence and type it in Dutch."
+    },
+    {
+      "id": "station-3",
+      "theme": 2,
+      "share": 0.5,
+      "kind": "mode",
+      "nl": "Op tijd! niveau 3",
+      "en": "Station game level 3",
+      "desc": "Only your ears: no platforms on the board. Opens halfway through Thema 2."
+    },
+    {
+      "id": "palet-polder",
+      "theme": 2,
+      "share": 0.9,
+      "kind": "palette",
+      "nl": "Kleur: Polder",
+      "en": "Colour theme: Polder",
+      "desc": "A green polder colour theme."
+    },
+    {
+      "id": "station-4",
+      "theme": 3,
+      "share": 0.5,
+      "kind": "mode",
+      "nl": "Op tijd! niveau 4",
+      "en": "Station game level 4",
+      "desc": "Rush hour: cancellations and transfers. Opens halfway through Thema 3."
+    },
+    {
+      "id": "badge-thema1",
+      "theme": 1,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "Thema 1 gehaald",
+      "en": "Theme 1 mastered",
+      "desc": "Thema 1 almost completely right."
+    },
+    {
+      "id": "badge-herhaling",
+      "track": "h",
+      "share": 0.9,
+      "kind": "badge",
+      "nl": "Herhaalkampioen",
+      "en": "Review champion",
+      "desc": "The review track almost completely right."
+    },
+    {
+      "id": "badge-thema2",
+      "theme": 2,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "Thema 2 gehaald",
+      "en": "Theme 2 mastered",
+      "desc": "Thema 2 (De school) almost completely right."
+    },
+    {
+      "id": "badge-thema3",
+      "theme": 3,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "Thema 3 gehaald",
+      "en": "Theme 3 mastered",
+      "desc": "Thema 3 (Wonen) almost completely right."
+    },
+    {
+      "id": "palet-heide",
+      "theme": 4,
+      "share": 0.5,
+      "kind": "palette",
+      "nl": "Kleur: Heide",
+      "en": "Colour theme: Heather",
+      "desc": "A purple heather colour theme."
+    },
+    {
+      "id": "badge-thema4",
+      "theme": 4,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "Thema 4 gehaald",
+      "en": "Theme 4 mastered",
+      "desc": "Thema 4 (Eten en drinken) almost completely right."
+    },
+    {
+      "id": "palet-zee",
+      "theme": 5,
+      "share": 0.5,
+      "kind": "palette",
+      "nl": "Kleur: Noordzee",
+      "en": "Colour theme: North Sea",
+      "desc": "A sea-green colour theme."
+    },
+    {
+      "id": "badge-thema5",
+      "theme": 5,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "Thema 5 gehaald",
+      "en": "Theme 5 mastered",
+      "desc": "Thema 5 (De dokter) almost completely right."
+    },
+    {
+      "id": "badge-a1",
+      "theme": 6,
+      "share": 0.95,
+      "kind": "badge",
+      "nl": "A1 gehaald!",
+      "en": "A1 complete!",
+      "desc": "All six themes of A1 almost completely right."
+    }
+  ]
+}

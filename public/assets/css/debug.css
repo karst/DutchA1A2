@@ -1,0 +1,17 @@
+/* /debug */
+.dbg { display: grid; gap: 16px; }
+.dbg-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.dbg-card { display: grid; gap: 12px; padding: clamp(16px, 3vw, 24px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container-low); scroll-margin-top: 80px; }
+.dbg-card h2 { margin: 0; display: flex; align-items: center; gap: 8px; }
+.dbg-card h2 .icon { width: 24px; height: 24px; fill: var(--md-sys-color-primary); }
+.dbg-card p { margin: 0; }
+.dbg-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.dbg-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.dbg-item { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--md-sys-shape-corner-medium); background: var(--md-sys-color-surface-container); }
+.dbg-item__icon .icon { width: 20px; height: 20px; fill: var(--md-sys-color-on-surface-variant); }
+.dbg-item.is-open .dbg-item__icon .icon { fill: var(--app-color-success, #2e7d32); }
+.dbg-item__text { display: grid; gap: 2px; }
+.dbg-item__text .en { color: var(--md-sys-color-on-surface-variant); }
+.dbg-state { color: var(--md-sys-color-on-surface-variant); }
+.lesson-hero .eyebrow .icon { width: 18px; height: 18px; fill: currentColor; vertical-align: -3px; }
+#opnames { scroll-margin-top: 72px; }

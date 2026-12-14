@@ -484,7 +484,9 @@
     const lastOfLevel = roundNo % level.rounds === 0;
     const nextLevel = LEVELS.find((l) => l.id === level.id + 1);
     next.innerHTML = `${ICON("arrow_forward")} ${ok && lastOfLevel && nextLevel ? `Niveau ${nextLevel.id} · Next level` : "Volgende rit · Next trip"}`;
-    next.addEventListener("click", () => { if (ok && lastOfLevel && nextLevel) setLevel(nextLevel); else { newRound(); start(); } });
+    const nextOpen = nextLevel && (!window.LeerNL || !window.LeerNL.points || window.LeerNL.points.unlocked(`station-${nextLevel.id}`));
+    if (ok && lastOfLevel && nextLevel && !nextOpen) next.innerHTML = `${ICON("arrow_forward")} Volgende rit · Next trip`;
+    next.addEventListener("click", () => { if (ok && lastOfLevel && nextLevel && nextOpen) setLevel(nextLevel); else { newRound(); start(); } });
     actions.append(next); box.append(actions);
     box.scrollIntoView({ block: "nearest", behavior: "smooth" });
     $(".st-start").hidden = false; $(".st-start span").textContent = "Nieuwe rit · New trip";
@@ -501,6 +503,7 @@
   LEVELS.forEach((l) => {
     const b = make("button", "st-level state-layer"); b.type = "button"; b.dataset.level = l.id;
     b.innerHTML = `<span class="st-level__num">${l.id}</span><span><b lang="nl"></b><span class="st-level__en"></span></span>`;
+    if (l.id >= 3) b.dataset.unlock = `station-${l.id}`;     // levels 3 and 4 open with points (app.js locks them)
     b.querySelector("b").textContent = l.nl; b.querySelector(".st-level__en").textContent = l.en;
     b.addEventListener("click", () => setLevel(l));
     lv.append(b);
@@ -513,4 +516,5 @@
   });
 
   drawStation(); drawGoButtons(); setLevel(LEVELS[0]);
+  if (window.LeerNL && window.LeerNL.refreshPoints) window.LeerNL.refreshPoints();   // lock the level buttons just made
 })();

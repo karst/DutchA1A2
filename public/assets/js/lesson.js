@@ -157,7 +157,15 @@
       }
     };
     update();
-    return { foot, answer(ok) { done++; if (ok) right++; update(); } };
+    const pts = window.LeerNL && window.LeerNL.points;
+    return { foot, answer(ok) {
+      done++; if (ok) right++; update();
+      // 10 points per correct answer; only a better round than before adds points
+      if (ok && pts && pts.award(root.dataset.id, box.dataset.ex, right)) {
+        const plus = el("span", { class: "points-plus label-large", "aria-hidden": "true", text: `+${pts.data ? pts.data.per : 10}` });
+        chip.after(plus); setTimeout(() => plus.remove(), 1200);
+      }
+    } };
   }
 
   /* ---------------- section renderers ---------------- */
@@ -213,7 +221,7 @@
     },
 
     exercise(s, number) {
-      const box = el("section", { class: "lesson-section exercise" });
+      const box = el("section", { class: "lesson-section exercise", "data-ex": String(number) });
       const build = () => {
         box.classList.remove("is-complete");
         box.replaceChildren(sectionHead(s, `Oefening ${number}`), exercises[s.kind](s, box, build));
@@ -519,27 +527,23 @@
     },
   };
 
-  /* ---------------- progress: locks, completion and the cheat ---------------- */
+  /* ---------------- progress: locks and completion (forcing lives on /debug) ---------------- */
   const progress = window.LeerNL && window.LeerNL.progress;
   const lessonId = root.dataset.id;
   const requires = JSON.parse(root.dataset.requires || "null");
-  const before = JSON.parse(root.dataset.before || "[]");
   const next = JSON.parse(root.dataset.next || "null");
   const lessonUrl = (id) => `/les.php?id=${encodeURIComponent(id)}`;
 
   function lockScreen() {
     const go = el("a", { class: "btn btn--filled state-layer", href: lessonUrl(requires.id) },
       icon("arrow_back"), `Naar les ${requires.number} · Go to lesson ${requires.number}`);
-    const cheat = el("button", { type: "button", class: "btn btn--text btn--sm state-layer" }, icon("lock_open"),
-      "Toch openen · Open anyway (marks the earlier lessons as done)");
-    cheat.addEventListener("click", () => { progress.set(before); location.reload(); });
     return el("section", { class: "lesson-section" },
       el("div", { class: "card lock-card" },
         el("div", { class: "lock-card__icon", "aria-hidden": "true" }, icon("lock")),
         el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: "Deze les is nog op slot" }), en(" · This lesson is still locked", "title-medium")),
         el("p", { class: "body-large" }, "Doe eerst ", el("b", { lang: "nl", text: `les ${requires.number} ${requires.nl}` }), ".",
           el("br"), en(`Finish the exercises of lesson ${requires.number} (${requires.en}) first — then this one opens.`, "body-medium")),
-        el("div", { class: "lock-card__actions" }, go, cheat)));
+        el("div", { class: "lock-card__actions" }, go)));
   }
 
   function finishCard(total) {
@@ -547,11 +551,10 @@
     const status = el("p", { class: "body-large finish-card__status" });
     const nextBtn = next ? el("a", { class: "btn btn--filled state-layer", href: lessonUrl(next.id) },
       `Volgende les · ${next.number}`, icon("arrow_forward")) : null;
-    const cheat = el("button", { type: "button", class: "btn btn--text btn--sm state-layer finish-card__cheat" });
     const card = el("section", { class: "lesson-section" },
       el("div", { class: "card finish-card" },
         el("div", { class: "finish-card__icon", "aria-hidden": "true" }, icon("task_alt")),
-        el("div", { class: "finish-card__body" }, status, el("div", { class: "finish-card__actions" }, nextBtn, cheat))));
+        el("div", { class: "finish-card__body" }, status, el("div", { class: "finish-card__actions" }, nextBtn))));
     const paint = () => {
       const done = progress.done(lessonId);
       card.querySelector(".finish-card").classList.toggle("is-done", done);
@@ -560,9 +563,7 @@
         ? el("span", {}, el("b", { lang: "nl", text: "Les klaar!" }), " · Lesson complete." + (next ? ` Lesson ${next.number} is open.` : ""))
         : el("span", {}, el("b", { lang: "nl", text: `Nog ${total - doneBoxes.size} van ${total} oefeningen` }),
             ` · ${total - doneBoxes.size} of ${total} exercises to go — finish them to open the next lesson.`));
-      cheat.replaceChildren(icon(done ? "replay" : "check"), done ? "Markeer als niet klaar · Mark as not done" : "Markeer als klaar · Mark as complete");
     };
-    cheat.addEventListener("click", () => { progress.set(lessonId, !progress.done(lessonId)); paint(); });
     root.addEventListener("exercise-complete", (e) => {
       doneBoxes.add(e.target);
       if (doneBoxes.size >= total && !progress.done(lessonId)) {

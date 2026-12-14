@@ -21,6 +21,7 @@ page_start('Op tijd! · Station game', [
     'og_image'    => 'station',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/station.css'],
     'scripts'     => ['/assets/js/station.js'],
+    'unlock'      => 'station',
 ]);
 ?>
   <main id="main" class="station"

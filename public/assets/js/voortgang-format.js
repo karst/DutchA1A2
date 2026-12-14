@@ -14,13 +14,26 @@
    ========================================================================== */
 (function (root) {
   "use strict";
-  const FORMAT = "leernl-voortgang", VERSION = 1, MIN_READER = 1, EXT = ".leernl";
+  const FORMAT = "leernl-voortgang", VERSION = 2, MIN_READER = 1, EXT = ".leernl";
   const enc = new TextEncoder(), dec = new TextDecoder();
 
   /* ---------- upgrades: UPGRADES[v](data) turns version-v data into version v+1 ----------
-     data = { progress: {lessonId: ts}, profile: {…}|null, recs: {wordId: {sampleRate, data}} } */
+     data = { progress: {lessonId: ts}, profile: {…}|null, recs: {wordId: {sampleRate, data}},
+              points: { awarded: {lessonId: {exNo: bestRight}}, legacy: [lessonId], debug, forced: {id: true}, seen: [id], palette } | null }
+     History: v1 (2026-12-14) lessons, profile, recordings · v2 (2026-12-14) + punten.json (points). */
   const UPGRADES = {
-    // 1: (d) => d,   ← example: add when VERSION becomes 2
+    // v1 files were made before points existed: their finished lessons count as fully correct
+    1: (d) => ({ ...d, points: { awarded: {}, legacy: Object.keys(d.progress || {}), debug: 0, forced: {}, seen: null, palette: "standaard" } }),
+  };
+  const cleanPoints = (p) => {
+    if (!p || typeof p !== "object") return null;
+    const awarded = {};
+    Object.entries(p.awarded || {}).forEach(([l, ex]) => {
+      if (ex && typeof ex === "object") { const o = {}; Object.entries(ex).forEach(([k, v]) => { const n = Number(v); if (n > 0) o[k] = n; }); awarded[l] = o; }
+    });
+    return { awarded, legacy: Array.isArray(p.legacy) ? p.legacy.filter((x) => typeof x === "string") : [],
+      debug: Number(p.debug) || 0, forced: p.forced && typeof p.forced === "object" ? { ...p.forced } : {},
+      seen: Array.isArray(p.seen) ? p.seen : null, palette: typeof p.palette === "string" ? p.palette : "standaard", since: Number(p.since) || undefined };
   };
 
   /* ---------- aliases (renamed ids) ---------- */
@@ -36,8 +49,15 @@
   }
   function applyAliases(d, aliases) {
     if (!aliases) return d;
+    let points = d.points;
+    if (points && aliases.lessons && Object.keys(aliases.lessons).length) {
+      points = { ...points,
+        awarded: renameKeys(points.awarded, aliases.lessons, (a, b) => { const o = { ...a }; Object.entries(b).forEach(([k, v]) => { o[k] = Math.max(o[k] || 0, v); }); return o; }),
+        legacy: [...new Set((points.legacy || []).map((id) => resolve(aliases.lessons, id)))] };
+    }
     return {
       ...d,
+      points,
       progress: renameKeys(d.progress, aliases.lessons, (a, b) => Math.min(a, b)),
       recs: renameKeys(d.recs, aliases.words, (a, b, isNew) => (isNew ? b : a)),
       profile: d.profile ? renameKeys(d.profile, aliases.profile, (a, b) => a || b) : d.profile,
@@ -140,15 +160,16 @@
 
   /* ---------- write ---------- */
   const stamp = (d) => { const z = (x) => String(x).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
-  function write({ progress = {}, profile = null, recs = {} }, { site = "", date = new Date() } = {}) {
+  function write({ progress = {}, profile = null, recs = {}, points = null }, { site = "", date = new Date() } = {}) {
     const files = [], ids = Object.keys(recs);
     const index = ids.map((id, i) => ({ id, file: `opnames/${String(i + 1).padStart(3, "0")}-${id.replace(/[^a-z0-9-]+/gi, "_").slice(0, 40)}.wav`, sampleRate: recs[id].sampleRate }));
     const manifest = { format: FORMAT, version: VERSION, minReader: MIN_READER, app: "Leer NL", site, created: date.toISOString(),
-      contents: { lessons: Object.keys(progress).length, profile: !!profile, recordings: ids.length } };
+      contents: { lessons: Object.keys(progress).length, profile: !!profile, recordings: ids.length, points: !!points } };
     const json = (o) => enc.encode(JSON.stringify(o, null, 2));
     files.push({ name: "manifest.json", data: json(manifest) });
     files.push({ name: "voortgang.json", data: json(progress) });
     if (profile) files.push({ name: "profiel.json", data: json(profile) });
+    if (points) files.push({ name: "punten.json", data: json(points) });
     if (ids.length) {
       files.push({ name: "opnames/index.json", data: json(index) });
       index.forEach((it) => files.push({ name: it.file, data: toWav(recs[it.id]) }));
@@ -170,6 +191,11 @@
       Object.entries(get("voortgang.json") || {}).forEach(([k, t]) => { if (typeof k === "string") progress[k] = Number(t) || 1; });
       const profile = get("profiel.json");
       return { data: { progress, profile: profile && typeof profile === "object" ? profile : null, recs }, bad };
+    },
+    2: (get) => {
+      const r = READERS[1](get);
+      r.data.points = cleanPoints(get("punten.json"));
+      return r;
     },
   };
   async function read(bytes, { aliases = null } = {}) {

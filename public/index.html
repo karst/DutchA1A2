@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/app.css">
   <link rel="stylesheet" href="/assets/css/lesson.css">
+  <link rel="stylesheet" href="/assets/css/palettes.css">
+  <script src="/assets/js/palette.js"></script>
   <script src="/assets/js/app.js" defer></script>
 </head>
 <body>
@@ -30,8 +32,9 @@
       <a class="btn btn--text btn--sm state-layer" href="#oefen">Oefen</a>
       <a class="btn btn--text btn--sm state-layer" href="#how">Hoe werkt het?</a>
     </nav>
-    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#casino"/></svg><span>Spel</span></a>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php" data-unlock="zinnenmixer"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#casino"/></svg><span>Spel</span></a>
     <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#record_voice_over"/></svg><span>Uitspraak</span></a>
+    <a class="points-chip state-layer" href="#mijlpalen" data-points-chip aria-label="Punten · Points" title="Punten · Points"><svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#star"/></svg><span class="points-chip__n">0</span></a>
     <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)">
       <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#slow_motion_video"/></svg>
     </button>
@@ -214,7 +217,7 @@
           <p class="body-large en">Extra practice next to the lessons.</p>
         </div>
         <div class="level-grid">
-          <a class="card card--interactive level-card practice-card practice-card--game reveal" href="/spel.php">
+          <a class="card card--interactive level-card practice-card practice-card--game reveal" data-unlock="zinnenmixer" href="/spel.php">
             <div class="level-badge" aria-hidden="true">
               <svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg>
               <svg class="icon icon--xl practice-card__icon"><use href="/assets/icons/icons.svg#casino"/></svg>
@@ -234,7 +237,7 @@
             <span class="btn btn--filled state-layer practice-card__cta">Luister · Listen
               <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg></span>
           </a>
-          <a class="card card--interactive level-card practice-card practice-card--station reveal" href="/station.php">
+          <a class="card card--interactive level-card practice-card practice-card--station reveal" data-unlock="station" href="/station.php">
             <div class="level-badge" aria-hidden="true">
               <svg viewBox="0 0 100 100"><path data-shape="softBurst"/></svg>
               <svg class="icon icon--xl practice-card__icon"><use href="/assets/icons/icons.svg#train"/></svg>
@@ -244,7 +247,7 @@
             <span class="btn btn--filled state-layer practice-card__cta">Instappen · Board
               <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg></span>
           </a>
-          <a class="card card--interactive level-card practice-card practice-card--review reveal" href="/thema.php?t=h">
+          <a class="card card--interactive level-card practice-card practice-card--review reveal" data-unlock="herhaling" href="/thema.php?t=h">
             <div class="level-badge" aria-hidden="true">
               <svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg>
               <svg class="icon icon--xl practice-card__icon"><use href="/assets/icons/icons.svg#replay"/></svg>
@@ -255,6 +258,18 @@
               <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#arrow_forward"/></svg></span>
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== Punten & mijlpalen (filled in by app.js) ===== -->
+    <section id="mijlpalen" class="milestones-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label-large eyebrow">Punten · Points</p>
+          <h2 class="headline-large"><span lang="nl">Mijlpalen</span> <span class="en title-medium">· Milestones</span></h2>
+          <p class="body-large en">Earn 10 points for every correct answer and a bonus for every lesson you finish. Points open new games, modes and colours.</p>
+        </div>
+        <div class="milestones" data-milestones></div>
       </div>
     </section>
 
@@ -316,7 +331,7 @@
         Can't Dutch This A1 course. All texts, exercises and audio are made for this site.
       </p>
       <p class="body-medium footer__links">
-        <a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a> · <a href="/opnames.php">Opnames · Recordings</a>
+        <a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a>
       </p>
     </div>
   </footer>

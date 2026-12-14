@@ -1,0 +1,117 @@
+/* Colour themes unlocked with points (data-palette on <html>, set by palette.js before first paint).
+   Only the primary colour family changes; everything else follows tokens.css. */
+:root[data-palette="delft"] {
+  --md-sys-color-primary: #2f5ca8;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #d9e2ff;
+  --md-sys-color-on-primary-container: #001a43;
+  --md-sys-color-inverse-primary: #afc6ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-palette="delft"]:not([data-theme="light"]) {
+    --md-sys-color-primary: #afc6ff;
+    --md-sys-color-on-primary: #002d6c;
+    --md-sys-color-primary-container: #134397;
+    --md-sys-color-on-primary-container: #d9e2ff;
+    --md-sys-color-inverse-primary: #2f5ca8;
+  }
+}
+:root[data-palette="delft"][data-theme="dark"] {
+  --md-sys-color-primary: #afc6ff;
+  --md-sys-color-on-primary: #002d6c;
+  --md-sys-color-primary-container: #134397;
+  --md-sys-color-on-primary-container: #d9e2ff;
+  --md-sys-color-inverse-primary: #2f5ca8;
+}
+:root[data-palette="tulp"] {
+  --md-sys-color-primary: #a8324a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #ffd9dd;
+  --md-sys-color-on-primary-container: #400012;
+  --md-sys-color-inverse-primary: #ffb2bc;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-palette="tulp"]:not([data-theme="light"]) {
+    --md-sys-color-primary: #ffb2bc;
+    --md-sys-color-on-primary: #670022;
+    --md-sys-color-primary-container: #872035;
+    --md-sys-color-on-primary-container: #ffd9dd;
+    --md-sys-color-inverse-primary: #a8324a;
+  }
+}
+:root[data-palette="tulp"][data-theme="dark"] {
+  --md-sys-color-primary: #ffb2bc;
+  --md-sys-color-on-primary: #670022;
+  --md-sys-color-primary-container: #872035;
+  --md-sys-color-on-primary-container: #ffd9dd;
+  --md-sys-color-inverse-primary: #a8324a;
+}
+:root[data-palette="polder"] {
+  --md-sys-color-primary: #3b6939;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #bcf0b4;
+  --md-sys-color-on-primary-container: #002204;
+  --md-sys-color-inverse-primary: #a1d39a;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-palette="polder"]:not([data-theme="light"]) {
+    --md-sys-color-primary: #a1d39a;
+    --md-sys-color-on-primary: #0a390f;
+    --md-sys-color-primary-container: #235024;
+    --md-sys-color-on-primary-container: #bcf0b4;
+    --md-sys-color-inverse-primary: #3b6939;
+  }
+}
+:root[data-palette="polder"][data-theme="dark"] {
+  --md-sys-color-primary: #a1d39a;
+  --md-sys-color-on-primary: #0a390f;
+  --md-sys-color-primary-container: #235024;
+  --md-sys-color-on-primary-container: #bcf0b4;
+  --md-sys-color-inverse-primary: #3b6939;
+}
+:root[data-palette="heide"] {
+  --md-sys-color-primary: #7b4f9e;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #f2daff;
+  --md-sys-color-on-primary-container: #2f0a4e;
+  --md-sys-color-inverse-primary: #e0b8ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-palette="heide"]:not([data-theme="light"]) {
+    --md-sys-color-primary: #e0b8ff;
+    --md-sys-color-on-primary: #46206b;
+    --md-sys-color-primary-container: #61378a;
+    --md-sys-color-on-primary-container: #f2daff;
+    --md-sys-color-inverse-primary: #7b4f9e;
+  }
+}
+:root[data-palette="heide"][data-theme="dark"] {
+  --md-sys-color-primary: #e0b8ff;
+  --md-sys-color-on-primary: #46206b;
+  --md-sys-color-primary-container: #61378a;
+  --md-sys-color-on-primary-container: #f2daff;
+  --md-sys-color-inverse-primary: #7b4f9e;
+}
+:root[data-palette="zee"] {
+  --md-sys-color-primary: #00696d;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #9cf1f4;
+  --md-sys-color-on-primary-container: #002021;
+  --md-sys-color-inverse-primary: #80d5d8;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-palette="zee"]:not([data-theme="light"]) {
+    --md-sys-color-primary: #80d5d8;
+    --md-sys-color-on-primary: #003739;
+    --md-sys-color-primary-container: #004f52;
+    --md-sys-color-on-primary-container: #9cf1f4;
+    --md-sys-color-inverse-primary: #00696d;
+  }
+}
+:root[data-palette="zee"][data-theme="dark"] {
+  --md-sys-color-primary: #80d5d8;
+  --md-sys-color-on-primary: #003739;
+  --md-sys-color-primary-container: #004f52;
+  --md-sys-color-on-primary-container: #9cf1f4;
+  --md-sys-color-inverse-primary: #00696d;
+}

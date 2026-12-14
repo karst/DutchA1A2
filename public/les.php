@@ -20,14 +20,6 @@ $prev    = $lessons[$pos - 1] ?? null;
 $next    = $lessons[$pos + 1] ?? null;
 $back    = '/thema.php?t=' . rawurlencode((string) $theme['id']);
 $requires = lesson_requires($themes, $id);
-$before   = [];
-$order    = lesson_order($themes);
-if (in_array($id, array_column($order, 'id'), true)) {
-    foreach ($order as $l) {
-        if ($l['id'] === $id) { break; }
-        $before[] = $l['id'];
-    }
-}
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'og_title'    => 'Les ' . $lesson['number'] . ' · ' . $lesson['nl'],
@@ -37,6 +29,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
     'scripts' => ['/assets/js/lesson.js'],
+    'unlock'  => ($theme['kind'] ?? '') === 'review' ? 'herhaling' : null,
 ]);
 ?>
   <main id="main">
@@ -61,7 +54,6 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     <div class="container lesson-body" id="lesson"
          data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>" data-number="<?= h($lesson['number']) ?>"
          data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
-         data-before="<?= h(json_encode($before)) ?>"
          data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number']]) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to use the lessons.</p></noscript>
     </div>

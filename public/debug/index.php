@@ -1,0 +1,187 @@
+<?php
+/**
+ * /debug — NOT linked anywhere (noindex). For the author and for testing:
+ *  - points & milestones: add/remove points, force milestones open, reset;
+ *  - lessons: mark lessons done / not done (the old "cheat" buttons live here now);
+ *  - recordings (was /opnames.php): every audio file the site expects, per page/lesson and per version
+ * (Dutch without accent / English accent), whether it exists yet, and a downloadable
+ * recording script (?script=1) with only the missing lines.
+ */
+declare(strict_types=1);
+require __DIR__ . '/../includes/layout.php';
+
+$themes = load_json('themes.json') ?? not_found();
+
+$VARIANTS = [
+    'native' => ['nl' => 'Zonder accent', 'en' => 'Dutch, no accent — for listening', 'suffix' => 'nl', 'icon' => 'hearing'],
+    'accent' => ['nl' => 'Met accent', 'en' => 'English accent — for repeating', 'suffix' => 'accent', 'icon' => 'record_voice_over'],
+];
+
+// Collect groups: pronunciation page first, then lessons.
+$groups = [];
+$groups[] = ['id' => 'landing', 'title' => 'Startpagina · Landing page', 'needs' => landing_audio_needs()];
+$uitspraak = load_json('uitspraak.json');
+if ($uitspraak) {
+    $groups[] = ['id' => 'uitspraak', 'title' => 'Uitspraak · Pronunciation page (sound + example word)', 'needs' => uitspraak_audio_needs($uitspraak)];
+    $groups[] = ['id' => 'letters', 'title' => 'Letters · Letter names for "Spel je naam"', 'needs' => letters_audio_needs($uitspraak)];
+    $groups[] = ['id' => 'klanken', 'title' => 'Klanken · Words for the sound drill "Wat hoor je?"', 'needs' => drill_audio_needs($uitspraak)];
+}
+$station = load_json('station.json');
+if ($station) {
+    $groups[] = ['id' => 'station', 'title' => 'Station · Announcement pieces for "Op tijd!" (announcer voice; say a = "aa", b = "bee")', 'needs' => station_audio_needs($station)];
+}
+foreach ($themes['themes'] as $theme) {
+    foreach ($theme['lessons'] as $meta) {
+        $lesson = load_json('lessons/' . $meta['id'] . '.json');
+        if ($lesson) {
+            $groups[] = ['id' => $meta['id'], 'title' => $meta['number'] . ' ' . $meta['nl'], 'needs' => lesson_audio_needs($lesson)];
+        }
+    }
+}
+
+$total = 0;
+$done = 0;
+foreach ($groups as &$g) {
+    foreach ($g['needs'] as $variant => $items) {
+        $rows = [];
+        foreach ($items as $slug => $text) {
+            $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
+            $rows[] = ['text' => $text, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
+                       'url' => '/audio/' . audio_file($g['id'], $slug, $variant)];
+            $total++;
+            $done += $exists ? 1 : 0;
+        }
+        $g['rows'][$variant] = $rows;
+    }
+}
+unset($g);
+
+// Plain-text recording script with only the missing lines.
+if (isset($_GET['script'])) {
+    $all = $_GET['script'] === 'all';
+    header('Content-Type: text/plain; charset=utf-8');
+    header('Content-Disposition: attachment; filename="opnamescript' . ($all ? '-alles' : '') . '.txt"');
+    echo "OPNAMESCRIPT · RECORDING SCRIPT — " . ($all ? "EVERYTHING (re-record all)" : "only lines that are still missing") . "\n";
+    echo "Make one recording per block and name the file as shown after the arrow.\n";
+    echo "Each block says which VOICE to use:\n";
+    echo "  VOICE: DUTCH  = natural Dutch, no accent (used where they LISTEN)\n";
+    echo "  VOICE: ACCENT = Dutch with a strong English accent (used where they REPEAT)\n";
+    echo "Read the lines in order, about 1 second of silence between lines.\n";
+    echo "Reading the === titles aloud is fine, they get skipped.\n";
+    foreach ($groups as $g) {
+        foreach ($VARIANTS as $variant => $v) {
+            $missing = array_values(array_filter($g['rows'][$variant] ?? [], fn($r) => $all || !$r['exists']));
+            if (!$missing) {
+                continue;
+            }
+            $voice = $variant === 'native' ? 'VOICE: DUTCH (no accent)' : 'VOICE: ACCENT (English accent)';
+            echo "\n=== {$g['title']} — {$voice} — " . count($missing) . " lines → {$g['id']}-{$v['suffix']}.wav ===\n";
+            foreach ($missing as $i => $r) {
+                printf("%3d. %s\n", $i + 1, $r['text']);
+            }
+        }
+    }
+    exit;
+}
+
+$lessonList = [];
+foreach ($themes['themes'] as $t) {
+    foreach ($t['lessons'] as $l) {
+        if (!empty($l['ready'])) $lessonList[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'theme' => theme_label($t)];
+    }
+}
+page_start('Debug', ['back' => '/', 'noindex' => true,
+    'styles' => ['/assets/css/lesson.css', '/assets/css/debug.css'], 'scripts' => ['/assets/js/debug.js']]);
+?>
+  <main id="main" class="debug" data-lessons="<?= h(json_encode($lessonList, JSON_UNESCAPED_UNICODE)) ?>">
+    <section class="lesson-hero">
+      <div class="container">
+        <p class="label-large eyebrow"><?= icon('bug_report') ?> Debug · Voor de maker</p>
+        <h1 class="display-small">Debug</h1>
+        <p class="body-large en">Only for testing. Everything here changes this browser only.</p>
+        <nav class="dbg-nav"><a href="#punten">Punten</a> · <a href="#mijlpalen">Mijlpalen</a> · <a href="#lessen">Lessen</a> · <a href="#opnames">Opnames</a></nav>
+      </div>
+    </section>
+
+    <div class="container lesson-body dbg">
+      <section class="card dbg-card" id="punten">
+        <h2 class="title-large"><?= icon('star') ?> Punten · Points</h2>
+        <p class="body-large dbg-total">…</p>
+        <div class="dbg-row">
+          <button type="button" class="btn btn--tonal btn--sm state-layer" data-add="100">+100</button>
+          <button type="button" class="btn btn--tonal btn--sm state-layer" data-add="500">+500</button>
+          <button type="button" class="btn btn--tonal btn--sm state-layer" data-add="1000">+1000</button>
+          <button type="button" class="btn btn--tonal btn--sm state-layer" data-add="-100">−100</button>
+          <button type="button" class="btn btn--text btn--sm state-layer" data-debug-reset>Debug-punten op 0 · Reset debug points</button>
+        </div>
+        <div class="dbg-row">
+          <button type="button" class="btn btn--text btn--sm state-layer" data-clear-awarded>Verdiende punten wissen · Clear earned points</button>
+          <button type="button" class="btn btn--text btn--sm state-layer" data-clear-seen>"Eerder gehaald" wissen · Forget reached-before (toasts show again)</button>
+        </div>
+      </section>
+
+      <section class="card dbg-card" id="mijlpalen">
+        <h2 class="title-large"><?= icon('emoji_events') ?> Mijlpalen forceren · Force milestones</h2>
+        <p class="body-medium en">"Geforceerd" opens a milestone regardless of points. Milestones per theme are spread over the whole A1 book (data/boek.json); "≈" = estimated because that theme isn't built yet. Once reached, a milestone stays open.</p>
+        <div class="dbg-row">
+          <button type="button" class="btn btn--filled btn--sm state-layer" data-force-all><?= icon('lock_open') ?> Alles ontgrendelen · Unlock all</button>
+          <button type="button" class="btn btn--text btn--sm state-layer" data-force-none>Forceren wissen · Clear forced</button>
+        </div>
+        <ul class="dbg-list dbg-milestones"></ul>
+      </section>
+
+      <section class="card dbg-card" id="lessen">
+        <h2 class="title-large"><?= icon('school') ?> Lessen · Lessons</h2>
+        <p class="body-medium en">Mark lessons done or not done (opens the next lesson in the chain). Done-by-debug lessons only give the lesson bonus.</p>
+        <div class="dbg-row">
+          <button type="button" class="btn btn--tonal btn--sm state-layer" data-lessons-all>Alles klaar · All done</button>
+          <button type="button" class="btn btn--text btn--sm state-layer" data-lessons-none>Alles wissen · Clear all</button>
+        </div>
+        <ul class="dbg-list dbg-lessons"></ul>
+      </section>
+    </div>
+
+    <section class="lesson-hero" id="opnames">
+      <div class="container">
+        <h2 class="display-small">Opnames</h2>
+        <p class="body-large en"><?= $done ?> / <?= $total ?> recordings done.
+          Every text has two versions: <b><?= icon('hearing') ?> zonder accent</b> (a Dutch speaker, used for listening) and
+          <b><?= icon('record_voice_over') ?> met accent</b> (English accent, used for repeating).</p>
+        <p class="rec-actions"><a class="btn btn--filled state-layer" href="/debug/?script=1"><?= icon('mic') ?> Opnamescript · Missing lines</a>
+          <a class="btn btn--tonal state-layer" href="/debug/?script=all"><?= icon('replay') ?> Alles · Everything (re-record)</a></p>
+      </div>
+    </section>
+    <div class="container lesson-body">
+<?php foreach ($groups as $g): ?>
+      <section class="card rec-card">
+        <h2 class="title-large"><?= h($g['title']) ?></h2>
+<?php foreach ($VARIANTS as $variant => $v):
+    $rows = $g['rows'][$variant] ?? [];
+    if (!$rows) { continue; }
+    $ok = count(array_filter($rows, fn($r) => $r['exists'])); ?>
+        <details class="rec-variant"<?= $ok < count($rows) ? ' open' : '' ?>>
+          <summary class="title-medium"><?= icon($v['icon']) ?> <?= h($v['nl']) ?> · <span class="en"><?= h($v['en']) ?></span>
+            — <?= $ok ?> / <?= count($rows) ?> <span class="en body-medium">(<?= h($g['id']) ?>-<?= h($v['suffix']) ?>.wav)</span></summary>
+          <ol class="rec-list body-medium">
+<?php foreach ($rows as $r): ?>
+            <li class="<?= $r['exists'] ? 'is-done' : '' ?>">
+              <?= icon($r['exists'] ? 'check_circle' : 'mic') ?>
+              <span class="rec-list__text" lang="nl"><?= h($r['text']) ?></span>
+              <span class="rec-list__file">
+                <code><?= h($r['file']) ?></code>
+<?php if ($r['exists']): ?>
+                <button type="button" class="icon-btn icon-btn--tonal audio-btn rec-play state-layer" data-audio="<?= h($r['url']) ?>"
+                        aria-label="Speel af · Play: <?= h($r['file']) ?>" title="<?= h($r['url']) ?>"><?= icon('play_arrow', 'icon icon--speaker') ?><?= icon('graphic_eq', 'icon icon--eq') ?></button>
+<?php endif; ?>
+              </span>
+            </li>
+<?php endforeach; ?>
+          </ol>
+        </details>
+<?php endforeach; ?>
+      </section>
+<?php endforeach; ?>
+    </div>
+  </main>
+<?php
+page_end();

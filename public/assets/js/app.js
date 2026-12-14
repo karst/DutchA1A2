@@ -251,14 +251,206 @@
     });
   })();
 
+  /* ---------------- Points & milestones (data/milestones.json via <meta name="leernl-punten">) ----------------
+     Stored in localStorage "leernl-punten" (also in the .leernl file):
+       { since, legacy: [lessons done before points existed], awarded: { lessonId: { exerciseNo: bestRight } },
+         debug: ±points from /debug, forced: { milestoneId: true }, seen: [celebrated ids], palette }
+     Total = debug + 10 × Σ best right answers + bonus per finished lesson; a lesson finished before points
+     existed counts as fully correct. Everything is derived, so merging/importing can't double-count. */
+  const POINTS_KEY = "leernl-punten";
+  const PDATA = (() => { try { return JSON.parse(document.querySelector('meta[name="leernl-punten"]').content); } catch { return null; } })();
+  const points = (() => {
+    const read = () => { try { return JSON.parse(localStorage.getItem(POINTS_KEY)) || {}; } catch { return {}; } };
+    const write = (s) => { try { localStorage.setItem(POINTS_KEY, JSON.stringify(s)); } catch {} };
+    const MS = (PDATA && PDATA.milestones) || [];
+    function state() {
+      const s = read();
+      s.awarded = s.awarded || {}; s.forced = s.forced || {}; s.legacy = s.legacy || []; s.debug = Number(s.debug) || 0;
+      s.palette = s.palette || "standaard";
+      return s;
+    }
+    const slots = (id) => { const l = PDATA && PDATA.lessons[id]; return l ? (typeof l === "object" ? l.n : l) : 0; };
+    const themeOf = (id) => { const l = PDATA && PDATA.lessons[id]; return l && typeof l === "object" ? l.t : null; };
+    // points of all lessons (track = null) or only the lessons of one theme/track (e.g. "h")
+    function sum(s, track) {
+      const done = progress.all(), legacy = new Set(s.legacy);
+      let t = 0;
+      new Set([...Object.keys(done), ...Object.keys(s.awarded)]).forEach((id) => {
+        if (track && themeOf(id) !== track) return;
+        const right = Object.values(s.awarded[id] || {}).reduce((a, b) => a + (Number(b) || 0), 0);
+        if (done[id] && legacy.has(id)) t += PDATA.bonus + Math.max(right, slots(id)) * PDATA.per;
+        else t += right * PDATA.per + (done[id] ? PDATA.bonus : 0);
+      });
+      return t;
+    }
+    function total(s = state()) { return PDATA ? Math.max(0, Math.round(s.debug + sum(s, null))) : 0; }
+    const byId = (id) => MS.find((m) => m.id === id);
+    const have = (m, s, t) => (m.track ? sum(s, m.track) : t);
+    // reached by points right now (without forcing / having been reached before)
+    const reached = (m, s = state(), t = total(s)) => have(m, s, t) >= m.points;
+    // open = forced, reached before (stays open when thresholds move), or reached now
+    const unlocked = (id, s = state(), t = total(s)) => {
+      const m = byId(id);
+      return !m || !!s.forced[id] || (s.seen || []).includes(id) || reached(m, s, t);
+    };
+    const need = (id, t = total(), s = state()) => { const m = byId(id); return m ? Math.max(0, m.points - have(m, s, t)) : 0; };
+    // first run: lessons already finished count as fully correct; don't celebrate what's already open
+    (function init() {
+      if (!PDATA) return;
+      const s = state();
+      if (s.since) return;
+      s.since = Date.now();
+      s.legacy = Object.keys(progress.all());
+      const t = total(s);
+      s.seen = MS.filter((m) => reached(m, s, t)).map((m) => m.id);
+      write(s);
+    })();
+    function award(lessonId, exNo, right) {
+      const s = state();
+      const a = (s.awarded[lessonId] = s.awarded[lessonId] || {});
+      if (right <= (a[exNo] || 0)) return false;
+      a[exNo] = right; write(s); refresh(); return true;
+    }
+    return { state, write, total, unlocked, reached, need, award, byId, sum, milestones: MS, data: PDATA };
+  })();
+  progress.set = ((orig) => function (...args) { orig.apply(this, args); refresh(); })(progress.set);
+  progress.clear = ((orig) => function () { orig.call(this); refresh(); })(progress.clear);
+
+  const KIND_ICON = { game: "casino", mode: "lock_open", review: "replay", palette: "palette", badge: "emoji_events" };
+  const PALETTES = { "palet-delft": "delft", "palet-tulp": "tulp", "palet-polder": "polder", "palet-heide": "heide", "palet-zee": "zee" };
+  // "Thema 2 · halverwege" style label for where in the book a milestone opens
+  const whereNl = (m) => m.track === "h" ? "in de herhaling" : m.theme ? `Thema ${m.theme}` : "";
+  const iconSvg = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  let lastTotal = null;
+  const paintBars = (root) => root.querySelectorAll(".ms-bar > span[data-p]").forEach((b) => b.style.setProperty("--p", `${b.dataset.p}%`));
+
+  function refresh() {
+    if (!PDATA) return;
+    const s = points.state(), t = points.total(s);
+    // chip(s) in the top bar
+    document.querySelectorAll("[data-points-chip]").forEach((c) => {
+      c.querySelector(".points-chip__n").textContent = t.toLocaleString("nl-NL");
+      if (lastTotal !== null && t > lastTotal) { c.classList.remove("is-bump"); void c.offsetWidth; c.classList.add("is-bump"); }
+    });
+    // newly reached milestones → celebrate once
+    const seen = new Set(s.seen || []);
+    const fresh = points.milestones.filter((m) => !seen.has(m.id) && (points.reached(m, s, t) || s.forced[m.id]));
+    if (fresh.length) {
+      s.seen = [...seen, ...fresh.map((m) => m.id)]; points.write(s);
+      setTimeout(() => { sfx("correct"); toast(`Ontgrendeld · Unlocked: ${fresh.map((m) => m.nl).join(", ")}!`); }, lastTotal === null ? 400 : 1600);
+    }
+    // a colour theme that is no longer unlocked (debug reset) falls back to the standard colours
+    const pal = Object.entries(PALETTES).find(([, v]) => v === s.palette);
+    if (pal && !points.unlocked(pal[0], s, t)) { s.palette = "standaard"; points.write(s); }
+    if (s.palette && s.palette !== "standaard") document.documentElement.dataset.palette = s.palette;
+    else delete document.documentElement.dataset.palette;
+    applyGates(s, t);
+    renderMilestones(s, t);
+    lastTotal = t;
+  }
+
+  // Elements with data-unlock="<milestone id>": cards, links and buttons that open with points.
+  function applyGates(s, t) {
+    document.querySelectorAll("[data-unlock]").forEach((el) => {
+      const id = el.dataset.unlock, open = points.unlocked(id, s, t), m = points.byId(id);
+      el.classList.toggle("is-locked", !open);
+      let badge = el.querySelector(":scope > .lock-badge");
+      if (!open) {
+        const n = points.need(id, t);
+        if (el.tagName === "A" && el.hasAttribute("href")) { el.dataset.href = el.getAttribute("href"); el.removeAttribute("href"); }
+        if (el.tagName === "BUTTON") el.disabled = true;
+        el.setAttribute("aria-disabled", "true");
+        el.title = `Op slot — nog ${n} punten · Locked — ${n} more points`;
+        if (!badge) { badge = document.createElement("span"); badge.className = "lock-badge label-medium"; el.append(badge); }
+        badge.innerHTML = `${iconSvg("lock")}<span>${n.toLocaleString("nl-NL")}</span>`;
+        if (!el.dataset.lockBound) {
+          el.dataset.lockBound = "1";
+          el.addEventListener("click", (e) => {
+            if (!el.classList.contains("is-locked")) return;
+            e.preventDefault(); e.stopImmediatePropagation();
+            toast(`${m ? m.nl : "Dit"} opent bij ${m ? m.points : "?"} punten — nog ${points.need(id)} te gaan · Opens at ${m ? m.points : "?"} points.`);
+          }, true);
+        }
+      } else {
+        if (el.dataset.href) { el.setAttribute("href", el.dataset.href); delete el.dataset.href; }
+        if (el.tagName === "BUTTON") el.disabled = false;
+        el.removeAttribute("aria-disabled");
+        if (badge) { badge.remove(); el.removeAttribute("title"); }
+      }
+    });
+  }
+
+  // A page that needs a milestone (body[data-unlock-page]) shows a lock card instead of its content.
+  // Runs before the page's own (deferred) script, which then finds nothing to start.
+  (function lockPage() {
+    const id = document.body.dataset.unlockPage;
+    if (!id || !PDATA || points.unlocked(id)) return;
+    const m = points.byId(id), t = points.total(), n = points.need(id, t);
+    const pct = m ? Math.min(100, Math.round((t / m.points) * 100)) : 0;
+    const main = document.createElement("main");
+    main.id = "main"; main.className = "locked-page";
+    main.innerHTML = `<div class="container"><div class="card lock-card locked-page__card">
+      <div class="lock-card__icon" aria-hidden="true">${iconSvg("lock")}</div>
+      <h1 class="headline-small"><span lang="nl">${m.nl} is nog op slot</span> <span class="en title-medium">· ${m.en} is still locked</span></h1>
+      <p class="body-large" lang="nl">Nog <b>${n.toLocaleString("nl-NL")}</b> punten${m.track ? " in de herhaling" : ""}. Je hebt er nu ${(m.track ? points.sum(points.state(), m.track) : t).toLocaleString("nl-NL")} van de ${m.points.toLocaleString("nl-NL")}.</p>
+      <p class="body-medium en">${n} more points to go. Earn 10 points for every correct answer in the lessons and a bonus for every lesson you finish.</p>
+      <div class="ms-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${m.points}" aria-valuenow="${t}"><span data-p="${pct}"></span></div>
+      <div class="lock-card__actions">
+        <a class="btn btn--filled state-layer" href="/thema.php?t=1">${iconSvg("school")} Naar de lessen · To the lessons</a>
+        <a class="btn btn--text state-layer" href="/#mijlpalen">${iconSvg("emoji_events")} Mijlpalen · Milestones</a>
+      </div></div></div>`;
+    document.getElementById("main").replaceWith(main);
+    paintBars(main);
+  })();
+
+  // Home page: total, next goal, all milestones, colour picker.
+  function renderMilestones(s, t) {
+    const box = document.querySelector("[data-milestones]");
+    if (!box) return;
+    const ms = points.milestones;
+    const main = ms.filter((m) => !m.track);
+    const next = main.find((m) => !points.unlocked(m.id, s, t));
+    const prevPts = next ? Math.max(0, ...main.filter((m) => m.points < next.points).map((m) => m.points)) : 0;
+    const pct = next ? Math.round(((t - prevPts) / Math.max(1, next.points - prevPts)) * 100) : 100;
+    const fmt = (n) => n.toLocaleString("nl-NL");
+    const head = `<div class="card ms-head">
+      <div class="ms-total">${iconSvg("star", "icon ms-total__star")}<span class="display-small ms-total__n">${fmt(t)}</span><span class="title-medium">punten · points</span></div>
+      ${next ? `<p class="body-large"><span lang="nl">Nog <b>${fmt(next.points - t)}</b> tot <b>${next.nl}</b></span> <span class="en body-medium">· ${fmt(next.points - t)} more for ${next.en}</span></p>
+      <div class="ms-bar" role="progressbar" aria-valuemin="${prevPts}" aria-valuemax="${next.points}" aria-valuenow="${t}"><span data-p="${Math.max(0, Math.min(100, pct))}"></span></div>`
+      : `<p class="body-large"><b lang="nl">Alles ontgrendeld!</b> <span class="en body-medium">· Everything unlocked!</span></p>`}
+    </div>`;
+    const items = ms.map((m) => {
+      const open = points.unlocked(m.id, s, t);
+      const go = open && m.href ? `<a class="btn btn--tonal btn--sm state-layer" href="${m.href}">Open ${iconSvg("arrow_forward")}</a>` : "";
+      return `<li class="ms-item ms-item--${m.kind}${open ? " is-open" : ""}">
+        <span class="ms-item__icon">${iconSvg(open ? KIND_ICON[m.kind] || "star" : "lock")}</span>
+        <span class="ms-item__text"><b class="title-small" lang="nl">${m.nl}</b><span class="body-small en">${m.en} — ${m.desc || ""}</span></span>
+        <span class="ms-item__pts label-large">${open ? iconSvg("check") : `${m.estimated ? "≈ " : ""}${fmt(m.points)}${m.track ? `<small>${whereNl(m)}</small>` : m.theme ? `<small>${whereNl(m)}</small>` : ""}`}</span>${go}</li>`;
+    }).join("");
+    const pals = [["standaard", "Standaard", "Standard"], ...Object.entries(PALETTES).filter(([id]) => points.unlocked(id, s, t)).map(([id, v]) => [v, points.byId(id).nl.replace("Kleur: ", ""), points.byId(id).en.replace("Colour theme: ", "")])];
+    const picker = `<div class="card ms-palette"><p class="label-large">${iconSvg("palette")} Kleuren · Colours</p>
+      <div class="ms-palette__row">${pals.map(([v, nl, en]) => `<button type="button" class="ms-swatch state-layer" data-palette-pick="${v}" aria-pressed="${s.palette === v}"><span class="ms-swatch__dot ms-swatch__dot--${v}"></span><span>${nl}<span class="en"> · ${en}</span></span></button>`).join("")}</div>
+      ${pals.length === 1 ? `<p class="body-small en">More colours open with points.</p>` : ""}</div>`;
+    box.innerHTML = head + `<ul class="ms-list">${items}</ul>` + picker;
+    paintBars(box);
+    box.querySelectorAll("[data-palette-pick]").forEach((b) => b.addEventListener("click", () => {
+      const st = points.state(); st.palette = b.dataset.palettePick; points.write(st); refresh();
+    }));
+  }
+
   window.LeerNL = {
     migrated,
     rate,
     toast,
     sfx,
     progress,
+    points,
+    refreshPoints: () => refresh(),
     stop() { player.pause(); stopActive(); },
   };
+
+  refresh();
+  window.addEventListener("storage", (e) => { if (e.key === POINTS_KEY || e.key === PROGRESS_KEY) refresh(); });
 
   // Theme page: show which lessons are done, open or still locked.
   const lessonRows = document.querySelectorAll("[data-lesson-row]");

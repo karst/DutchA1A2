@@ -1,0 +1,11 @@
+{
+  "_readme": "Outline of the A1 path (number of lessons per theme), used to spread the milestones over the whole book. Themes that aren't built yet are estimated with the average points per lesson of the built ones. Theme topics follow the order of TaalCompleet A1 (see Bronnen); no titles or texts are copied.",
+  "themes": [
+    { "id": 1, "nl": "Hallo",           "en": "Hello",          "lessons": 15 },
+    { "id": 2, "nl": "De school",       "en": "School",         "lessons": 15 },
+    { "id": 3, "nl": "Wonen",           "en": "Living",         "lessons": 13 },
+    { "id": 4, "nl": "Eten en drinken", "en": "Food and drink", "lessons": 15 },
+    { "id": 5, "nl": "De dokter",       "en": "The doctor",     "lessons": 14 },
+    { "id": 6, "nl": "De kleren",       "en": "Clothes",        "lessons": 15 }
+  ]
+}

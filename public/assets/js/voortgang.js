@@ -16,7 +16,7 @@
   const api = window.LeerNL || { toast: () => {}, sfx: () => {} };
   const $ = (s) => root.querySelector(s);
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-  const PROGRESS_KEY = "leernl-voortgang", PROFILE_KEY = "leernl-profiel", DB_NAME = "leernl-zinnenmixer";
+  const PROGRESS_KEY = "leernl-voortgang", PROFILE_KEY = "leernl-profiel", POINTS_KEY = "leernl-punten", DB_NAME = "leernl-zinnenmixer";
 
   /* ---------------- device storage ---------------- */
   const readJSON = (k) => { try { return JSON.parse(localStorage.getItem(k)) || null; } catch { return null; } };
@@ -58,8 +58,10 @@
     const progress = readJSON(PROGRESS_KEY) || {};
     const profile = readJSON(PROFILE_KEY);
     const recs = await allRecordings();
-    return { progress, profile: profile && Object.values(profile).some(Boolean) ? profile : null, recs };
+    const points = readJSON(POINTS_KEY);
+    return { progress, profile: profile && Object.values(profile).some(Boolean) ? profile : null, recs, points, here: true };
   }
+  const answersSaved = (p) => Object.values((p && p.awarded) || {}).reduce((a, ex) => a + Object.values(ex || {}).reduce((x, y) => x + (Number(y) || 0), 0), 0);
   function line(icon, nl, en) {
     const li = make("li", "vg-line");
     li.innerHTML = `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${icon}"/></svg>`;
@@ -74,6 +76,13 @@
       line("face", s.profile ? `Profiel${s.profile.naam ? ": " + s.profile.naam : ""}` : "Geen profiel", s.profile ? "Zinnenmixer profile" : "No Zinnenmixer profile"),
       line("mic", `${r} ${r === 1 ? "opname" : "opnames"} in de Zinnenmixer`, `${r} Zinnenmixer recording${r === 1 ? "" : "s"}`),
     );
+    if (s.here && api.points) {
+      const t = api.points.total();
+      list.append(line("star", `${t.toLocaleString("nl-NL")} punten`, `${t} points`));
+    } else if (s.points) {
+      const a = answersSaved(s.points), lg = (s.points.legacy || []).length;
+      list.append(line("star", `Punten: ${a} goede antwoorden${lg ? ` + ${lg} lessen van vóór de punten` : ""}`, `Points: ${a} correct answers saved${lg ? `, ${lg} lessons from before points existed` : ""}`));
+    }
   }
   async function refreshHere() { describe($(".vg-here"), await deviceState()); }
 
@@ -131,7 +140,7 @@
       if (code === "toonew") return fail("Dit bestand is van een nieuwere versie.", "This file was made by a newer version of the site. Reload this page (or clear the cache) and try again.");
       return fail("Dit is geen voortgangsbestand.", `"${file.name}" is not a Leer NL progress file (${F.EXT}).`);
     }
-    pending = { progress: r.progress, profile: r.profile, recs: r.recs };
+    pending = { progress: r.progress, profile: r.profile, recs: r.recs, points: r.points };
     showPreview(file.name, r.manifest, r.bad, r.newer, r.renamed);
   }
   function showPreview(name, manifest, bad, newer, renamed) {
@@ -154,6 +163,7 @@
     chk("progress", "Lessen", "Lesson progress", true, !progressCount(pending.progress));
     chk("profile", "Profiel", "Zinnenmixer profile", !!pending.profile, !pending.profile);
     chk("recs", "Opnames", "Zinnenmixer recordings", !!Object.keys(pending.recs).length, !Object.keys(pending.recs).length);
+    chk("points", "Punten", "Points, unlocks and colour", !!pending.points, !pending.points);
     card.append(opts);
 
     const mode = make("fieldset", "vg-opts");
@@ -173,6 +183,22 @@
     box.append(card);
     box.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+  // Points merge: best round per exercise, union of lessons/unlocks; replace = the file's points (device's `since` kept).
+  function mergePoints(here, file) {
+    const f = file || {};
+    if (!here) return { ...f, since: f.since || Date.now() };
+    const awarded = JSON.parse(JSON.stringify(here.awarded || {}));
+    Object.entries(f.awarded || {}).forEach(([l, ex]) => {
+      const o = (awarded[l] = awarded[l] || {});
+      Object.entries(ex || {}).forEach(([k, v]) => { o[k] = Math.max(Number(o[k]) || 0, Number(v) || 0); });
+    });
+    return { ...here, awarded,
+      legacy: [...new Set([...(here.legacy || []), ...(f.legacy || [])])],
+      forced: { ...(f.forced || {}), ...(here.forced || {}) },
+      debug: Math.max(Number(here.debug) || 0, Number(f.debug) || 0),
+      seen: [...new Set([...(here.seen || []), ...(f.seen || [])])],
+      since: here.since || f.since || Date.now() };
+  }
   async function doImport(card, go) {
     if (!pending) return;
     const want = (k) => { const c = card.querySelector(`input[name="${k}"]`); return c && c.checked && !c.disabled; };
@@ -186,6 +212,8 @@
       }
       if (want("profile")) writeJSON(PROFILE_KEY, pending.profile);
       if (want("recs")) await writeRecordings(pending.recs, replace);
+      if (want("points")) writeJSON(POINTS_KEY, mergePoints(replace ? null : readJSON(POINTS_KEY), pending.points));
+      if (api.refreshPoints) api.refreshPoints();
       api.sfx("correct");
       const ok = make("div", "feedback feedback--right");
       ok.innerHTML = `<svg class="icon feedback__icon" aria-hidden="true"><use href="/assets/icons/icons.svg#check_circle"/></svg>`;

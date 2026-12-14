@@ -103,7 +103,8 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── theorie.php                       # car theory exam practice (concept)
 │   ├── bronnen.php                       # sources / credits page
 │   ├── voortgang.php                     # export / import progress as a .leernl file
-│   ├── opnames.php                       # recording checklist + scripts
+│   ├── debug/index.php                   # /debug (not linked): force points/milestones/lessons + recording checklist
+│   ├── opnames.php                       # old address → redirects to /debug
 │   ├── healthz.php                       # health endpoint
 │   ├── assets/
 │   │   ├── css/tokens.css                # M3 Expressive tokens (color, shape, motion, type)
@@ -128,6 +129,21 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 - **Motion:** spring-style easing; buttons morph from round to squarer when pressed. Respects `prefers-reduced-motion`.
 - **Type:** Roboto Flex with emphasised weights/widths for headlines.
 
+## Points and milestones
+
+10 points per correct answer (the best round of each exercise counts, so repeating can't farm points) plus a
+bonus per finished lesson; lessons finished before points existed count as fully correct. Milestones in
+`public/data/milestones.json` unlock games (Zinnenmixer, Op tijd!), modes (typing, dictation, station levels 3–4),
+the review track, colour themes and badges. A milestone opens at fixed points, at a share of a theme of the A1 path
+(`theme` + `share`, spread over the six themes in `data/boek.json`; themes that aren't built yet are estimated with the
+average points per lesson, shown as "≈"), or at a share of a side track's own points (`track`, e.g. the review track).
+Once reached, a milestone stays open even if thresholds move. Elements with `data-unlock="<id>"` and pages with `page_start([... 'unlock' => '<id>'])`
+are locked by `app.js`. The total is calculated from the stored answers, so importing/merging can't double-count.
+Never remove or rename a milestone id — devices store them (the progress-file test checks this).
+
+`/debug` (not linked, `noindex`) adds/removes points, forces milestones, marks lessons done and holds the
+recording checklist (`/debug/?script=1` downloads the missing lines). Lessons no longer have cheat buttons.
+
 ## Progress file (`.leernl`)
 
 `/voortgang.php` saves everything the site keeps in the browser to one file and loads it on another device.
@@ -139,6 +155,7 @@ voortgang.json         finished lessons  { "t1-01": <timestamp>, … }   (localS
 profiel.json           Zinnenmixer profile, if filled in                (localStorage "leernl-profiel")
 opnames/index.json     [{ "id": "<word id>", "file": "opnames/001-<id>.wav", "sampleRate": 48000 }]
 opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (IndexedDB "leernl-zinnenmixer")
+punten.json            points, unlocks, colour theme (v2+)              (localStorage "leernl-punten")
 ```
 
 Everything happens in the browser (own ZIP writer/reader, deflated entries are read via `DecompressionStream`);
@@ -166,7 +183,7 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 *and* to `public/bronnen.php` in the same commit.
 
 ### Learning Dutch
-- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1 and the general approach (level 0 → A1).
+- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1, the general approach (level 0 → A1), and the outline of six themes with their number of lessons (`data/boek.json`, used to spread the milestones; no titles or texts copied).
 - [nt2taalmenu.nl](https://nt2taalmenu.nl/) — Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2).
 - Can't Dutch This — in-person A1 course (2025). The review track *Herhaling* (H1–H5) covers the same grammar topics as classes 1–5, with our own sentences and exercises. Course material is not published here.
 

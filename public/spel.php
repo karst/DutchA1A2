@@ -33,6 +33,7 @@ page_start('Zinnenmixer · Sentence mixer', [
     'back'    => '/',
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
     'scripts' => ['/assets/js/spel.js'],
+    'unlock'  => 'zinnenmixer',
 ]);
 ?>
   <main id="main" class="spel"
@@ -80,8 +81,8 @@ page_start('Zinnenmixer · Sentence mixer', [
               <p class="spel-nl headline-small" lang="nl" hidden></p>
               <div class="spel-mode" role="group" aria-label="Antwoorden met · Answer with">
                 <button type="button" class="spel-mode__btn state-layer" data-mode="tiles" aria-pressed="true"><?= icon('view_module') ?> <span class="spel-mode__txt"><span lang="nl">Tegels</span> <span class="spel-mode__en">Tiles</span></span></button>
-                <button type="button" class="spel-mode__btn state-layer" data-mode="type" aria-pressed="false"><?= icon('keyboard') ?> <span class="spel-mode__txt"><span lang="nl">Engels typen</span> <span class="spel-mode__en">Type English</span></span></button>
-                <button type="button" class="spel-mode__btn state-layer" data-mode="dictee" aria-pressed="false"><?= icon('hearing') ?> <span class="spel-mode__txt"><span lang="nl">Dictee</span> <span class="spel-mode__en">Type Dutch</span></span></button>
+                <button type="button" class="spel-mode__btn state-layer" data-mode="type" data-unlock="spel-typen" aria-pressed="false"><?= icon('keyboard') ?> <span class="spel-mode__txt"><span lang="nl">Engels typen</span> <span class="spel-mode__en">Type English</span></span></button>
+                <button type="button" class="spel-mode__btn state-layer" data-mode="dictee" data-unlock="spel-dictee" aria-pressed="false"><?= icon('hearing') ?> <span class="spel-mode__txt"><span lang="nl">Dictee</span> <span class="spel-mode__en">Type Dutch</span></span></button>
               </div>
               <div class="spel-tilebox">
                 <div class="spel-answer" aria-label="Jouw vertaling · Your translation" aria-live="polite"></div>

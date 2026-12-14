@@ -235,6 +235,83 @@ function alias_meta(): string
     return $map ? '  <meta name="leernl-aliases" content="' . h(json_encode($map, JSON_UNESCAPED_UNICODE)) . "\">\n" : '';
 }
 
+/**
+ * Points data for app.js: correct-answer slots + theme per lesson, point values and milestones
+ * (data/milestones.json) with their thresholds worked out here:
+ *  - `points`: fixed;
+ *  - `theme` + `share`: all earlier themes of the A1 path + that share of this theme. Built lessons count exactly;
+ *    lessons in data/boek.json that aren't built yet are estimated with the average of the built ones (`estimated`);
+ *  - `track` + `share`: a share of a side track's own maximum (e.g. the review track "h"), measured on that track only.
+ */
+function points_meta(): string
+{
+    static $out = null;
+    if ($out !== null) return $out;
+    $m = load_json('milestones.json') ?? ['milestones' => []];
+    $book = load_json('boek.json') ?? ['themes' => []];
+    $themes = load_json('themes.json') ?? ['themes' => []];
+    $per = $m['pointsPerAnswer'] ?? 10;
+    $bonus = $m['lessonBonus'] ?? 50;
+    $lessons = [];                 // id => ['n' => answer slots, 't' => theme id]
+    $built = [];                   // theme id => ['max' => points, 'count' => lessons]
+    foreach ($themes['themes'] as $t) {
+        foreach ($t['lessons'] as $l) {
+            if (empty($l['ready'])) continue;
+            $data = load_json('lessons/' . $l['id'] . '.json');
+            $n = 0;
+            foreach ($data['sections'] ?? [] as $sec) {
+                if (($sec['type'] ?? '') !== 'exercise') continue;
+                $n += ($sec['kind'] ?? '') === 'match' ? count($sec['pairs'] ?? []) : count($sec['items'] ?? []);
+            }
+            $tid = (string) $t['id'];
+            $lessons[$l['id']] = ['n' => $n, 't' => $tid];
+            $built[$tid]['max'] = ($built[$tid]['max'] ?? 0) + $n * $per + $bonus;
+            $built[$tid]['count'] = ($built[$tid]['count'] ?? 0) + 1;
+        }
+    }
+    // average points per lesson on the main path (numbered themes), for themes that aren't built yet
+    $mainMax = 0; $mainCount = 0;
+    foreach ($built as $tid => $b) { if (ctype_digit($tid)) { $mainMax += $b['max']; $mainCount += $b['count']; } }
+    $avg = $mainCount ? $mainMax / $mainCount : 300;
+    $start = []; $size = []; $estimated = []; $run = 0;
+    foreach ($book['themes'] as $bt) {
+        $tid = (string) $bt['id'];
+        $have = $built[$tid] ?? ['max' => 0, 'count' => 0];
+        $missing = max(0, ($bt['lessons'] ?? 0) - $have['count']);
+        $size[$tid] = $have['max'] + $missing * $avg;
+        $estimated[$tid] = $missing > 0;
+        $start[$tid] = $run;
+        $run += $size[$tid];
+    }
+    $ms = [];
+    foreach ($m['milestones'] as $x) {
+        $o = array_intersect_key($x, array_flip(['id', 'kind', 'nl', 'en', 'desc', 'href']));
+        if (isset($x['track'])) {
+            $tr = (string) $x['track'];
+            $o['track'] = $tr;
+            $o['points'] = (int) ceil(($built[$tr]['max'] ?? 0) * ($x['share'] ?? 1));
+        } elseif (isset($x['theme'])) {
+            $tid = (string) $x['theme'];
+            $o['theme'] = $tid;
+            $o['share'] = $x['share'] ?? 1;
+            $o['points'] = (int) (round(($start[$tid] ?? 0) + ($size[$tid] ?? 0) * $o['share']) / 50) * 50;   // round to 50
+            if (!empty($estimated[$tid])) $o['estimated'] = true;
+        } else {
+            $o['points'] = (int) ($x['points'] ?? 0);
+        }
+        $ms[] = $o;
+    }
+    usort($ms, fn ($a, $b) => isset($a['track']) <=> isset($b['track']) ?: $a['points'] <=> $b['points']);
+    $data = ['per' => $per, 'bonus' => $bonus, 'lessons' => $lessons, 'milestones' => $ms];
+    return $out = '  <meta name="leernl-punten" content="' . h(json_encode($data, JSON_UNESCAPED_UNICODE)) . "\">\n";
+}
+
+/** Points chip for the top bar (filled in by app.js). */
+function points_chip(): string
+{
+    return '<a class="points-chip state-layer" href="/#mijlpalen" data-points-chip aria-label="Punten · Points" title="Punten · Points">' . icon('star') . '<span class="points-chip__n">0</span></a>';
+}
+
 function og_tags(string $title, string $description, string $image = 'home'): string
 {
     $base = site_url();
@@ -265,6 +342,8 @@ function page_start(string $title, array $opts = []): void
     $back    = $opts['back'] ?? null;
     $scripts = $opts['scripts'] ?? [];
     $styles  = $opts['styles'] ?? [];
+    $unlock  = $opts['unlock'] ?? null;     // milestone id that must be reached to use this page
+    $robots  = $opts['noindex'] ?? false;
     header('Content-Type: text/html; charset=utf-8');
     ?>
 <!DOCTYPE html>
@@ -273,7 +352,10 @@ function page_start(string $title, array $opts = []): void
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= h($title) ?> · Leer Nederlands</title>
-<?= alias_meta() ?><?= og_tags($opts['og_title'] ?? $title, $opts['description'] ?? 'Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons.', $opts['og_image'] ?? 'home') ?>  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
+<?php if ($robots): ?>
+  <meta name="robots" content="noindex, nofollow">
+<?php endif; ?>
+<?= alias_meta() ?><?= points_meta() ?><?= og_tags($opts['og_title'] ?? $title, $opts['description'] ?? 'Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons.', $opts['og_image'] ?? 'home') ?>  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a120e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -282,12 +364,14 @@ function page_start(string $title, array $opts = []): void
 <?php foreach ($styles as $s): ?>
   <link rel="stylesheet" href="<?= h($s) ?>">
 <?php endforeach; ?>
+  <link rel="stylesheet" href="/assets/css/palettes.css">
+  <script src="/assets/js/palette.js"></script>
   <script src="/assets/js/app.js" defer></script>
 <?php foreach ($scripts as $s): ?>
   <script src="<?= h($s) ?>" defer></script>
 <?php endforeach; ?>
 </head>
-<body>
+<body<?= $unlock ? ' data-unlock-page="' . h($unlock) . '"' : '' ?>>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="top-app-bar" id="topbar">
 <?php if ($back): ?>
@@ -299,8 +383,9 @@ function page_start(string $title, array $opts = []): void
     </a>
     <div class="top-app-bar__spacer"></div>
     <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)"><?= icon('slow_motion_video') ?></button>
-    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php"><?= icon('casino') ?><span>Spel</span></a>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/spel.php" data-unlock="zinnenmixer"><?= icon('casino') ?><span>Spel</span></a>
     <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
+    <?= points_chip() ?>
     <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
       <?= icon('dark_mode', 'icon icon--dark') ?>
     </button>
@@ -317,7 +402,7 @@ function page_end(): void
         The order of topics is inspired by the approach of <i>TaalCompleet A1</i>, nt2taalmenu.nl and the
         Can't Dutch This A1 course. All texts, exercises and audio are made for this site.
       </p>
-      <p class="body-medium footer__links"><a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a> · <a href="/opnames.php">Opnames · Recordings</a></p>
+      <p class="body-medium footer__links"><a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a></p>
     </div>
   </footer>
   <div class="snackbar body-medium" id="snackbar" role="status" aria-live="polite"></div>
