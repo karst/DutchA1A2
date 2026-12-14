@@ -105,7 +105,18 @@ def main():
         if "--merge" in sys.argv:              # --merge 0.6 keeps spelled words (B-A-K-K-E-R) together
             from seg import merge
             segs = merge(segs, float(sys.argv[sys.argv.index("--merge") + 1]))
-        header, groups = align(segs, len(texts), ideal=ideal)
+        if "--groups" in sys.argv:            # manual grouping, e.g. --groups 10x1,2,2,1  (pieces per line, in order)
+            spec = []
+            for part in sys.argv[sys.argv.index("--groups") + 1].split(","):
+                n, _, k = part.partition("x")
+                spec += [int(k)] * int(n) if k else [int(n)]
+            assert sum(spec) == len(segs) and len(spec) == len(texts), f"groups {sum(spec)} pieces/{len(spec)} lines vs {len(segs)} pieces/{len(texts)} lines"
+            groups, i = [], 0
+            for k in spec:
+                groups.append((segs[i][0], segs[i + k - 1][1], k)); i += k
+            header = 0
+        else:
+            header, groups = align(segs, len(texts), ideal=ideal)
     sizes = [c for *_, c in groups]
     print(f"{os.path.basename(src)}: {len(segs)} pieces -> {len(groups)} lines (header pieces skipped: {header}; "
           f"parts per line: " + ", ".join(f"{k}x{sizes.count(k)}" for k in (1, 2, 3) if sizes.count(k)) + ")")
