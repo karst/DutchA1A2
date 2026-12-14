@@ -11,6 +11,7 @@
   <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/app.css">
+  <link rel="stylesheet" href="/assets/css/lesson.css">
   <script src="/assets/js/app.js" defer></script>
 </head>
 <body>
@@ -29,6 +30,9 @@
       <a class="btn btn--text btn--sm state-layer" href="#how">Hoe werkt het?</a>
       <a class="btn btn--text btn--sm state-layer" href="/uitspraak.php">Uitspraak</a>
     </nav>
+    <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#slow_motion_video"/></svg>
+    </button>
     <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
       <svg class="icon icon--dark" aria-hidden="true"><use href="/assets/icons/icons.svg#dark_mode"/></svg>
     </button>
@@ -68,7 +72,7 @@
             <p class="hero-art__word" lang="nl">Hallo!</p>
             <p class="hero-art__gloss">Hello!</p>
             <button class="icon-btn icon-btn--filled icon-btn--xl audio-btn state-layer" type="button"
-                    data-audio="/audio/landing/hallo.mp3" data-morph="#hero-shape" aria-label="Listen: Hallo">
+                    data-audio="/audio/landing/hallo.nl.mp3|/audio/landing/hallo.mp3" data-morph="#hero-shape" aria-label="Luister · Listen: Hallo">
               <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
               <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
             </button>
@@ -84,7 +88,7 @@
         <div class="section-head reveal">
           <p class="label-large eyebrow">Probeer het · Try it</p>
           <h2 class="headline-large">Your first three words</h2>
-          <p class="body-large en">Tap the speaker, listen, then say it out loud. That's the whole method.</p>
+          <p class="body-large en">Tap <b>👂</b> to hear a Dutch speaker, then <b>🗣</b> for the English-accent version you can copy — and say it out loud. That's the whole method.</p>
         </div>
         <div class="word-grid">
           <article class="card card--interactive word-card reveal">
@@ -92,11 +96,18 @@
               <p class="nl" lang="nl">Hallo</p>
               <p class="en">Hello</p>
             </div>
-            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
-                    data-audio="/audio/landing/hallo.mp3" aria-label="Listen: Hallo">
-              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
-              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
-            </button>
+            <div class="audio-pair">
+              <button class="icon-btn icon-btn--tonal audio-btn--native audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/hallo.nl.mp3" aria-label="Luister (Nederlands) · Listen (Dutch): Hallo" title="Luister (Nederlands) · Listen (Dutch)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#hearing"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+              <button class="icon-btn audio-btn--accent audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/hallo.mp3" aria-label="Zeg na (met accent) · Repeat (English accent): Hallo" title="Zeg na (met accent) · Repeat (English accent)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#record_voice_over"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+            </div>
             <p class="word-card__say">Say: <b>HAH-loh</b></p>
           </article>
           <article class="card card--interactive word-card reveal">
@@ -104,11 +115,18 @@
               <p class="nl" lang="nl">Dank je wel</p>
               <p class="en">Thank you</p>
             </div>
-            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
-                    data-audio="/audio/landing/dank-je-wel.mp3" aria-label="Listen: Dank je wel">
-              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
-              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
-            </button>
+            <div class="audio-pair">
+              <button class="icon-btn icon-btn--tonal audio-btn--native audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/dank-je-wel.nl.mp3" aria-label="Luister (Nederlands) · Listen (Dutch): Dank je wel" title="Luister (Nederlands) · Listen (Dutch)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#hearing"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+              <button class="icon-btn audio-btn--accent audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/dank-je-wel.mp3" aria-label="Zeg na (met accent) · Repeat (English accent): Dank je wel" title="Zeg na (met accent) · Repeat (English accent)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#record_voice_over"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+            </div>
             <p class="word-card__say">Say: <b>DAHNK yuh vel</b></p>
           </article>
           <article class="card card--interactive word-card reveal">
@@ -116,11 +134,18 @@
               <p class="nl" lang="nl">Tot ziens</p>
               <p class="en">Goodbye</p>
             </div>
-            <button class="icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer" type="button"
-                    data-audio="/audio/landing/tot-ziens.mp3" aria-label="Listen: Tot ziens">
-              <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#volume_up"/></svg>
-              <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
-            </button>
+            <div class="audio-pair">
+              <button class="icon-btn icon-btn--tonal audio-btn--native audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/tot-ziens.nl.mp3" aria-label="Luister (Nederlands) · Listen (Dutch): Tot ziens" title="Luister (Nederlands) · Listen (Dutch)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#hearing"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+              <button class="icon-btn audio-btn--accent audio-btn state-layer" type="button"
+                      data-audio="/audio/landing/tot-ziens.mp3" aria-label="Zeg na (met accent) · Repeat (English accent): Tot ziens" title="Zeg na (met accent) · Repeat (English accent)">
+                <svg class="icon icon--speaker" aria-hidden="true"><use href="/assets/icons/icons.svg#record_voice_over"/></svg>
+                <svg class="icon icon--eq" aria-hidden="true"><use href="/assets/icons/icons.svg#graphic_eq"/></svg>
+              </button>
+            </div>
             <p class="word-card__say">Say: <b>tot ZEENS</b></p>
           </article>
         </div>

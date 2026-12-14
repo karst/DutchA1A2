@@ -298,3 +298,4 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 /* top bar text link (e.g. Uitspraak) */
 .top-link .icon { width: 20px; height: 20px; }
 @media (max-width: 480px) { .top-link span { display: none; } }
+.slow-toggle[aria-pressed="true"] { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); border-radius: var(--md-sys-shape-corner-medium); }

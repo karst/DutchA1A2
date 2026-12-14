@@ -16,9 +16,12 @@ $VARIANTS = [
 
 // Collect groups: pronunciation page first, then lessons.
 $groups = [];
+$groups[] = ['id' => 'landing', 'title' => 'Startpagina · Landing page', 'needs' => landing_audio_needs()];
 $uitspraak = load_json('uitspraak.json');
 if ($uitspraak) {
-    $groups[] = ['id' => 'uitspraak', 'title' => 'Uitspraak · Pronunciation page', 'needs' => uitspraak_audio_needs($uitspraak)];
+    $groups[] = ['id' => 'uitspraak', 'title' => 'Uitspraak · Pronunciation page (sound + example word)', 'needs' => uitspraak_audio_needs($uitspraak)];
+    $groups[] = ['id' => 'letters', 'title' => 'Letters · Letter names for "Spel je naam"', 'needs' => letters_audio_needs($uitspraak)];
+    $groups[] = ['id' => 'klanken', 'title' => 'Klanken · Words for the sound drill "Wat hoor je?"', 'needs' => drill_audio_needs($uitspraak)];
 }
 foreach ($themes['themes'] as $theme) {
     foreach ($theme['lessons'] as $meta) {
@@ -47,18 +50,24 @@ unset($g);
 
 // Plain-text recording script with only the missing lines.
 if (isset($_GET['script'])) {
+    $all = $_GET['script'] === 'all';
     header('Content-Type: text/plain; charset=utf-8');
-    header('Content-Disposition: attachment; filename="opnamescript.txt"');
-    echo "OPNAMESCRIPT · RECORDING SCRIPT — only lines that are still missing\n";
-    echo "Make one recording per block, named as shown. Read the lines in order,\n";
-    echo "about 1 second of silence between lines. Don't read the === titles.\n";
+    header('Content-Disposition: attachment; filename="opnamescript' . ($all ? '-alles' : '') . '.txt"');
+    echo "OPNAMESCRIPT · RECORDING SCRIPT — " . ($all ? "EVERYTHING (re-record all)" : "only lines that are still missing") . "\n";
+    echo "Make one recording per block and name the file as shown after the arrow.\n";
+    echo "Each block says which VOICE to use:\n";
+    echo "  VOICE: DUTCH  = natural Dutch, no accent (used where she LISTENS)\n";
+    echo "  VOICE: ACCENT = Dutch with a strong English accent (used where she REPEATS)\n";
+    echo "Read the lines in order, about 1 second of silence between lines.\n";
+    echo "Reading the === titles aloud is fine, they get skipped.\n";
     foreach ($groups as $g) {
         foreach ($VARIANTS as $variant => $v) {
-            $missing = array_values(array_filter($g['rows'][$variant] ?? [], fn($r) => !$r['exists']));
+            $missing = array_values(array_filter($g['rows'][$variant] ?? [], fn($r) => $all || !$r['exists']));
             if (!$missing) {
                 continue;
             }
-            echo "\n=== {$g['title']} — {$v['nl']} ({$v['en']}) — " . count($missing) . " lines → {$g['id']}-{$v['suffix']}.wav ===\n";
+            $voice = $variant === 'native' ? 'VOICE: DUTCH (no accent)' : 'VOICE: ACCENT (English accent)';
+            echo "\n=== {$g['title']} — {$voice} — " . count($missing) . " lines → {$g['id']}-{$v['suffix']}.wav ===\n";
             foreach ($missing as $i => $r) {
                 printf("%3d. %s\n", $i + 1, $r['text']);
             }
@@ -77,7 +86,8 @@ page_start('Opnames · Recordings', ['back' => '/', 'styles' => ['/assets/css/le
         <p class="body-large en"><?= $done ?> / <?= $total ?> recordings done.
           Every text has two versions: <b><?= icon('hearing') ?> zonder accent</b> (a Dutch speaker, used for listening) and
           <b><?= icon('record_voice_over') ?> met accent</b> (English accent, used for repeating).</p>
-        <p><a class="btn btn--filled state-layer" href="/opnames.php?script=1"><?= icon('mic') ?> Opnamescript · Download recording script</a></p>
+        <p class="rec-actions"><a class="btn btn--filled state-layer" href="/opnames.php?script=1"><?= icon('mic') ?> Opnamescript · Missing lines</a>
+          <a class="btn btn--tonal state-layer" href="/opnames.php?script=all"><?= icon('replay') ?> Alles · Everything (re-record)</a></p>
       </div>
     </section>
     <div class="container lesson-body">

@@ -45,3 +45,71 @@
 .pron-card__tip { color: var(--md-sys-color-on-surface-variant); }
 .pron-card__lesson { margin-top: 2px; }
 
+
+/* ---------- card buttons: listen / repeat / record ---------- */
+.pron-card__btns { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.audio-btn--record { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.legend__btn--plain { background: var(--md-sys-color-surface-container-highest); }
+.record-btn .icon--stop { display: none; }
+.record-btn.is-recording { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); border-radius: var(--md-sys-shape-corner-medium); animation: rec-pulse 1s ease-in-out infinite; }
+.record-btn.is-recording .icon:not(.icon--stop) { display: none; }
+.record-btn.is-recording .icon--stop { display: block; }
+.record-btn.is-unavailable { opacity: .45; }
+@keyframes rec-pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--md-sys-color-error) 25%, transparent); } }
+.compare-btn { justify-self: start; }
+.compare-btn .icon { width: 18px; height: 18px; }
+
+/* ---------- mouth drawings ---------- */
+.mouth-details { border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container); }
+.mouth-details summary { display: flex; align-items: center; gap: 8px; padding: 8px 12px; cursor: pointer; list-style: none; border-radius: inherit; }
+.mouth-details summary::-webkit-details-marker { display: none; }
+.mouth-details summary .icon { width: 20px; height: 20px; fill: var(--md-sys-color-tertiary); }
+.mouth-details[open] summary { border-bottom: 1px solid var(--md-sys-color-outline-variant); border-radius: var(--md-sys-shape-corner-large) var(--md-sys-shape-corner-large) 0 0; }
+.mouth { margin: 0; padding: 12px; display: grid; gap: 10px; }
+.mouth__row { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.mouth__panel { display: grid; justify-items: center; gap: 2px; }
+.mouth__lips { width: 84px; height: 56px; }
+.mouth__to { font-size: 1.5rem; color: var(--md-sys-color-on-surface-variant); }
+.mouth__lip { fill: #e9a39b; stroke: #b8645b; stroke-width: 2; }
+.mouth__open { fill: #4a1f1c; }
+.mouth__teeth { fill: #fffaf6; }
+.mouth__side { width: 100%; max-width: 240px; justify-self: center; }
+.mouth__palate { fill: none; stroke: var(--md-sys-color-on-surface-variant); stroke-width: 3; stroke-linecap: round; }
+.mouth__tongue { fill: color-mix(in srgb, #e9a39b 70%, transparent); stroke: #b8645b; stroke-width: 2; }
+.mouth__air { fill: none; stroke: var(--md-sys-color-tertiary); stroke-width: 2.5; stroke-dasharray: 5 4; }
+.mouth__arrow { fill: var(--md-sys-color-tertiary); }
+.mouth__spot { fill: color-mix(in srgb, var(--md-sys-color-error) 35%, transparent); stroke: var(--md-sys-color-error); stroke-width: 1.5; }
+.mouth__label { font: 600 9px var(--md-ref-typeface-plain); fill: var(--md-sys-color-on-surface-variant); }
+.mouth figcaption { color: var(--md-sys-color-on-surface-variant); }
+
+/* ---------- spell your name ---------- */
+.spell-tool, .drill { gap: 16px; padding: clamp(20px, 3vw, 28px); background: var(--md-sys-color-surface-container); border-radius: var(--md-sys-shape-corner-extra-large); }
+.spell-tool__form { display: flex; flex-wrap: wrap; gap: 8px; }
+.text-field {
+  flex: 1 1 220px; min-height: 56px; padding: 0 20px; font: inherit; font-size: 1.125rem;
+  border: 0; border-radius: var(--md-sys-shape-corner-large);
+  background: var(--md-sys-color-surface-container-highest); color: var(--md-sys-color-on-surface);
+  box-shadow: inset 0 -2px 0 var(--md-sys-color-outline);
+}
+.text-field:focus { outline: none; box-shadow: inset 0 -3px 0 var(--md-sys-color-primary); }
+.spell-tool__stop[hidden] { display: none; }
+.spell-tool__letters { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.spell-letter {
+  display: grid; justify-items: center; min-width: 64px; padding: 8px 10px;
+  border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-surface-container-highest);
+  transition: transform var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial), border-radius var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial), background-color 150ms;
+}
+.spell-letter b { font-size: 1.5rem; font-weight: 900; }
+.spell-letter span { font-size: .8rem; color: var(--md-sys-color-on-surface-variant); }
+.spell-letter.is-current { background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); transform: scale(1.12); border-radius: var(--md-sys-shape-corner-extra-large); }
+.spell-letter.is-current span { color: inherit; }
+.spell-letter.is-done { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
+.spell-gap { width: 16px; }
+
+/* ---------- sound drill ---------- */
+.drill__top { display: flex; align-items: center; gap: 20px; }
+.drill__meta { display: grid; gap: 8px; justify-items: start; }
+.drill__sound { color: var(--md-sys-color-tertiary); }
+.drill__options .option { min-width: 120px; min-height: 56px; font-size: 1.25rem; }
+.drill__feedback { min-height: 1.75rem; }
+.drill__next { justify-self: start; }

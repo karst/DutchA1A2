@@ -131,6 +131,8 @@
     btn.setAttribute("aria-pressed", "true");
     const m = btn.dataset.morph && document.querySelector(btn.dataset.morph);
     if (m) { m._busy = true; morph(m, "flower", 500); }
+    player.playbackRate = rate();
+    player.preservesPitch = true;
     // data-audio may list fallbacks: "a.nl.mp3|a.mp3" — the first file that exists plays.
     const sources = src.split("|");
     for (let i = 0; i < sources.length; i++) {
@@ -151,6 +153,25 @@
     const btn = e.target.closest("[data-audio]");
     if (btn) play(btn);
   });
+
+  /* ---------------- Slow mode (this visit only — nothing is saved) ---------------- */
+  const SLOW = 0.75;
+  const rate = () => (document.documentElement.dataset.slow === "on" ? SLOW : 1);
+  document.querySelectorAll(".slow-toggle").forEach((b) => {
+    b.addEventListener("click", () => {
+      const on = document.documentElement.dataset.slow !== "on";
+      document.documentElement.dataset.slow = on ? "on" : "off";
+      document.querySelectorAll(".slow-toggle").forEach((x) => x.setAttribute("aria-pressed", String(on)));
+      player.playbackRate = rate();
+      toast(on ? "Langzaam aan · Slow playback on (75%)" : "Normale snelheid · Normal speed");
+    });
+  });
+  // Small API for page scripts (pronunciation tools) so all audio follows the same rules.
+  window.LeerNL = {
+    rate,
+    toast,
+    stop() { player.pause(); stopActive(); },
+  };
 
   /* ---------------- Theme toggle (session only) ---------------- */
   const root = document.documentElement;

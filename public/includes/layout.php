@@ -95,6 +95,38 @@ function uitspraak_audio_needs(array $data): array
     return $need;
 }
 
+/** Letter names for "spell your name": Dutch voice only (listening). */
+function letters_audio_needs(array $data): array
+{
+    $need = ['native' => [], 'accent' => []];
+    foreach ($data['sections'] ?? [] as $s) {
+        foreach ($s['items'] ?? [] as $i) {
+            if (isset($i['name'])) { $need['native'][audio_slug($i['name'])] = $i['name']; }
+        }
+    }
+    foreach ($data['spelling']['extra'] ?? [] as $x) { $need['native'][audio_slug($x['name'])] = $x['name']; }
+    return $need;
+}
+
+/** Words for the sound drill: Dutch voice only (listening). */
+function drill_audio_needs(array $data): array
+{
+    $need = ['native' => [], 'accent' => []];
+    foreach ($data['drill']['pairs'] ?? [] as $p) {
+        foreach ([$p['a'], $p['b']] as $w) { $need['native'][audio_slug($w)] = $w; }
+    }
+    return $need;
+}
+
+/** Landing page words: both voices. */
+function landing_audio_needs(): array
+{
+    $words = ['Hallo', 'Dank je wel', 'Tot ziens'];
+    $need = ['native' => [], 'accent' => []];
+    foreach ($words as $w) { foreach (['native', 'accent'] as $v) { $need[$v][audio_slug($w)] = $w; } }
+    return $need;
+}
+
 function audio_file(string $folder, string $slug, string $variant): string
 {
     return $folder . '/' . $slug . ($variant === 'native' ? '.nl.mp3' : '.mp3');
@@ -176,6 +208,7 @@ function page_start(string $title, array $opts = []): void
       <span class="brand__text">Leer <span>NL</span></span>
     </a>
     <div class="top-app-bar__spacer"></div>
+    <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)"><?= icon('slow_motion_video') ?></button>
     <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
     <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
       <?= icon('dark_mode', 'icon icon--dark') ?>

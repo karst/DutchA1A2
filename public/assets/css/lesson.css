@@ -242,3 +242,6 @@
 .audio-pair { display: inline-flex; gap: 4px; flex: none; }
 .audio-btn--native { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
 .audio-btn--accent { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
+.rec-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.rec-variant summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 0; cursor: pointer; }
+.rec-variant summary .icon { width: 20px; height: 20px; fill: var(--md-sys-color-primary); }
