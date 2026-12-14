@@ -58,7 +58,7 @@
         ["Goodbye", "Doei! · Dag!", "Tot ziens! · Dag!"]
       ],
       "paragraphs": [
-        "Goedemorgen until 12:00, goedemiddag from 12:00 to 18:00, goedenavond after 18:00.",
+        "Goedemorgen until 12:00, goedemiddag from 12:00 to 18:00, goedenavond after 18:00. The Netherlands uses the 24-hour clock: 18:00 is 6 PM.",
         "'Dag' works for both hello and goodbye, and fits almost every situation.",
         "Use meneer (Mr) and mevrouw (Mrs / Ms) with a surname: 'Goedemorgen, meneer Visser.'"
       ]
@@ -98,9 +98,9 @@
       "en": "What time is it?",
       "instruction": "Choose the right greeting.",
       "items": [
-        { "q": "Het is 09:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedenavond", "Goedemiddag"], "a": 0, "en": "It's 9:00. You say: Good morning!" },
-        { "q": "Het is 15:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedemiddag", "Goedenavond"], "a": 1, "en": "It's 15:00. You say: Good afternoon!" },
-        { "q": "Het is 20:00. Je zegt: ___ !", "options": ["Goedemiddag", "Goedemorgen", "Goedenavond"], "a": 2, "en": "It's 20:00. You say: Good evening!" },
+        { "q": "Het is 09:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedenavond", "Goedemiddag"], "a": 0, "en": "It's 9 AM. You say: Good morning!" },
+        { "q": "Het is 15:00. Je zegt: ___ !", "options": ["Goedemorgen", "Goedemiddag", "Goedenavond"], "a": 1, "en": "It's 3 PM. You say: Good afternoon!" },
+        { "q": "Het is 20:00. Je zegt: ___ !", "options": ["Goedemiddag", "Goedemorgen", "Goedenavond"], "a": 2, "en": "It's 8 PM. You say: Good evening!" },
         { "q": "Je gaat weg bij een vriend. Je zegt: ___ !", "options": ["Hoi", "Doei", "Goedemorgen"], "a": 1, "en": "You're leaving a friend. You say: Bye!" }
       ]
     },

@@ -200,3 +200,40 @@
 /* compact listen grid + finished spell items */
 .ex-list--grid:has(.ex-item--listen) { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 .ex-item--spell.is-answered .tiles { display: none; }
+
+/* ---------- Clock graphic (12h analog + digital) ---------- */
+.ex-item.has-clock { grid-template-columns: 1fr auto; align-items: center; column-gap: 20px; }
+.ex-item__body { display: grid; gap: 10px; min-width: 0; }
+.clocks { display: flex; flex-wrap: wrap; gap: 12px; }
+.info-card .clocks { margin-top: -4px; }
+.clock {
+  margin: 0; display: grid; justify-items: center; gap: 6px; width: 132px; padding: 12px 10px 10px;
+  border-radius: var(--md-sys-shape-corner-extra-large);
+  background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface);
+}
+.info-card .clock { background: color-mix(in srgb, var(--md-sys-color-surface) 70%, transparent); }
+.clock__face { width: 104px; height: 104px; }
+.clock__bg { fill: var(--md-sys-color-surface-container-lowest); stroke: var(--md-sys-color-outline-variant); stroke-width: 2; }
+.clock__tick { stroke: var(--md-sys-color-outline-variant); stroke-width: 1; }
+.clock__tick--major { stroke: var(--md-sys-color-on-surface-variant); stroke-width: 2.2; stroke-linecap: round; }
+.clock__num { fill: var(--md-sys-color-on-surface); font-size: 9px; font-weight: 700; font-family: var(--md-ref-typeface-plain); }
+.clock__hour { stroke: var(--md-sys-color-primary); stroke-width: 6; stroke-linecap: round; }
+.clock__min { stroke: var(--md-sys-color-on-surface); stroke-width: 3; stroke-linecap: round; }
+.clock__pin { fill: var(--md-sys-color-primary); }
+.clock__digital { display: grid; justify-items: center; gap: 2px; text-align: center; width: 100%; }
+.clock__12 {
+  display: block; width: 100%; padding: 2px 8px; border-radius: var(--md-sys-shape-corner-medium);
+  font-size: 1.5rem; line-height: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: .02em;
+  background: var(--md-sys-color-inverse-surface); color: var(--md-sys-color-inverse-on-surface);
+}
+.clock__12 small { font-size: .8rem; font-weight: 700; }
+.clock__24 { color: var(--md-sys-color-on-surface-variant); }
+.clock__part { color: var(--md-sys-color-on-surface-variant); }
+.clock__part span { font-weight: 700; color: var(--md-sys-color-on-surface); }
+.clock--morning .clock__bg { fill: color-mix(in srgb, #ffd54f 22%, var(--md-sys-color-surface-container-lowest)); }
+.clock--afternoon .clock__bg { fill: color-mix(in srgb, #ffb74d 22%, var(--md-sys-color-surface-container-lowest)); }
+.clock--evening .clock__bg, .clock--night .clock__bg { fill: color-mix(in srgb, #3f51b5 18%, var(--md-sys-color-surface-container-lowest)); }
+@media (max-width: 480px) {
+  .ex-item.has-clock { grid-template-columns: 1fr; }
+  .ex-item.has-clock .clocks { justify-content: center; }
+}

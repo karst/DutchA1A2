@@ -73,6 +73,56 @@
     return { nodes: out, blank };
   }
 
+
+  /* ---------------- clock graphic for times like 15:00 ----------------
+     Round 12-hour clock + digital 12-hour clock + Dutch part of day,
+     shown next to any exercise question or info paragraph with a time. */
+  const SVGNS = "http://www.w3.org/2000/svg";
+  const TIME_RE = /\b([01]?\d|2[0-3]):([0-5]\d)\b/g;
+  const findTimes = (text) => [...new Set([...(text || "").matchAll(TIME_RE)].map((m) => m[0]))];
+  function svg(tag, attrs) {
+    const n = document.createElementNS(SVGNS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    return n;
+  }
+  function dayPart(h) {
+    if (h < 6) return { nl: "'s nachts", en: "at night", cls: "night" };
+    if (h < 12) return { nl: "'s ochtends", en: "in the morning", cls: "morning" };
+    if (h < 18) return { nl: "'s middags", en: "in the afternoon", cls: "afternoon" };
+    return { nl: "'s avonds", en: "in the evening", cls: "evening" };
+  }
+  function clock(time) {
+    const [h, m] = time.split(":").map(Number);
+    const face = svg("svg", { viewBox: "0 0 100 100", class: "clock__face", "aria-hidden": "true" });
+    face.append(svg("circle", { cx: 50, cy: 50, r: 46, class: "clock__bg" }));
+    for (let i = 0; i < 60; i++) {
+      const major = i % 5 === 0;
+      face.append(svg("line", { x1: 50, y1: 6, x2: 50, y2: major ? 12 : 9, class: major ? "clock__tick clock__tick--major" : "clock__tick", transform: `rotate(${i * 6} 50 50)` }));
+    }
+    for (let n = 1; n <= 12; n++) {
+      const a = (n * 30 - 90) * Math.PI / 180;
+      const t = svg("text", { x: (50 + 28.5 * Math.cos(a)).toFixed(2), y: (50 + 28.5 * Math.sin(a)).toFixed(2), class: "clock__num", "text-anchor": "middle", "dominant-baseline": "central" });
+      t.textContent = n;
+      face.append(t);
+    }
+    face.append(svg("line", { x1: 50, y1: 50, x2: 50, y2: 27, class: "clock__hour", transform: `rotate(${((h % 12) + m / 60) * 30} 50 50)` }));
+    face.append(svg("line", { x1: 50, y1: 56, x2: 50, y2: 14, class: "clock__min", transform: `rotate(${m * 6} 50 50)` }));
+    face.append(svg("circle", { cx: 50, cy: 50, r: 3.5, class: "clock__pin" }));
+    const h12 = h % 12 === 0 ? 12 : h % 12;
+    const ampm = h < 12 ? "AM" : "PM";
+    const part = dayPart(h);
+    return el("figure", { class: `clock clock--${part.cls}`, "aria-label": `${time} = ${h12}:${String(m).padStart(2, "0")} ${ampm}, ${part.en}` },
+      face,
+      el("figcaption", { class: "clock__digital" },
+        el("span", { class: "clock__12" }, `${h12}:${String(m).padStart(2, "0")}`, el("small", { text: ` ${ampm}` })),
+        el("span", { class: "clock__24 label-medium", text: `${time} in het Nederlands` }),
+        el("span", { class: "clock__part label-medium" }, el("span", { lang: "nl", text: part.nl }), ` · ${part.en}`)));
+  }
+  const clocksFor = (text) => {
+    const times = findTimes(text);
+    return times.length ? el("div", { class: "clocks" }, times.map(clock)) : null;
+  };
+
   /* ---------------- score tracker per exercise ---------------- */
   function tracker(box, total, onReset) {
     let done = 0, right = 0;
@@ -135,7 +185,7 @@
         el("div", { class: "info-card__icon", "aria-hidden": "true" }, icon("lightbulb")),
         el("div", { class: "info-card__body" },
           el("h2", { class: "title-large" }, el("span", { lang: "nl", text: s.title }), s.en ? en(` · ${s.en}`, "title-medium") : null),
-          (s.paragraphs || []).map((p) => el("p", { class: "body-large", text: p })),
+          (s.paragraphs || []).flatMap((p) => [el("p", { class: "body-large", text: p }), clocksFor(p)]),
           s.table ? el("div", { class: "table-wrap" }, el("table", { class: "info-table body-medium" },
             el("thead", {}, el("tr", {}, s.table[0].map((c) => el("th", { text: c })))),
             el("tbody", {}, s.table.slice(1).map((r) => el("tr", {}, r.map((c, i) => el("td", { lang: i === 0 && s.tableNl ? "nl" : null, text: c }))))))) : null,
@@ -179,10 +229,12 @@
       return el("div", {},
         el("ol", { class: "ex-list" }, s.items.map((it) => {
           const trans = el("span", { class: "ex-item__en en body-medium", text: it.en || "" });
-          const li = el("li", { class: "ex-item" },
+          const clocks = clocksFor(it.q);
+          const li = el("li", { class: `ex-item${clocks ? " has-clock" : ""}` });
+          li.append(el("div", { class: "ex-item__body" },
             el("p", { class: "ex-item__q body-large", lang: "nl", text: it.q }),
             optionRow(["waar", "niet waar"], it.a ? 0 : 1, (ok) => { li.classList.add("is-answered"); t.answer(ok); }, "option--seg"),
-            trans);
+            trans), ...(clocks ? [clocks] : []));
           return li;
         })), t.foot);
     },
@@ -192,14 +244,16 @@
       return el("div", {},
         el("ol", { class: "ex-list" }, s.items.map((it) => {
           const q = it.q ? withBlank(it.q) : null;
-          const li = el("li", { class: "ex-item" },
+          const clocks = clocksFor(it.q);
+          const li = el("li", { class: `ex-item${clocks ? " has-clock" : ""}` });
+          li.append(el("div", { class: "ex-item__body" },
             q ? el("p", { class: "ex-item__q body-large", lang: "nl" }, q.nodes) : null,
-            optionRow(it.options, it.a, (ok, i) => {
+            optionRow(it.options, it.a, (ok) => {
               li.classList.add("is-answered");
               if (q) { q.blank.textContent = it.options[it.a]; q.blank.classList.add(ok ? "is-correct" : "is-wrong"); }
               t.answer(ok);
             }),
-            it.en ? el("span", { class: "ex-item__en en body-medium", text: it.en }) : null);
+            it.en ? el("span", { class: "ex-item__en en body-medium", text: it.en }) : null), ...(clocks ? [clocks] : []));
           return li;
         })), t.foot);
     },
