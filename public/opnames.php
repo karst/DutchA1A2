@@ -39,7 +39,8 @@ foreach ($groups as &$g) {
         $rows = [];
         foreach ($items as $slug => $text) {
             $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
-            $rows[] = ['text' => $text, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists];
+            $rows[] = ['text' => $text, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
+                       'url' => '/audio/' . audio_file($g['id'], $slug, $variant)];
             $total++;
             $done += $exists ? 1 : 0;
         }
@@ -106,7 +107,13 @@ page_start('Opnames · Recordings', ['back' => '/', 'styles' => ['/assets/css/le
             <li class="<?= $r['exists'] ? 'is-done' : '' ?>">
               <?= icon($r['exists'] ? 'check_circle' : 'mic') ?>
               <span class="rec-list__text" lang="nl"><?= h($r['text']) ?></span>
-              <code><?= h($r['file']) ?></code>
+              <span class="rec-list__file">
+                <code><?= h($r['file']) ?></code>
+<?php if ($r['exists']): ?>
+                <button type="button" class="icon-btn icon-btn--tonal audio-btn rec-play state-layer" data-audio="<?= h($r['url']) ?>"
+                        aria-label="Speel af · Play: <?= h($r['file']) ?>" title="<?= h($r['url']) ?>"><?= icon('play_arrow', 'icon icon--speaker') ?><?= icon('graphic_eq', 'icon icon--eq') ?></button>
+<?php endif; ?>
+              </span>
             </li>
 <?php endforeach; ?>
           </ol>

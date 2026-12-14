@@ -1,0 +1,251 @@
+{
+  "id": "t1-09",
+  "number": "1.9",
+  "nl": "Letter, woord, zin",
+  "en": "Letter, word, sentence",
+  "goals": [
+    "Know the words letter, woord and zin",
+    "A sentence starts with a capital letter and ends with a full stop",
+    "Names start with a capital letter too"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de letter",
+          "en": "the letter",
+          "say": "duh LET-tur"
+        },
+        {
+          "nl": "het woord",
+          "en": "the word",
+          "say": "ut VOHRT"
+        },
+        {
+          "nl": "de zin",
+          "en": "the sentence",
+          "say": "duh ZIN"
+        },
+        {
+          "nl": "de hoofdletter",
+          "en": "the capital letter",
+          "say": "duh HOHFT-let-tur"
+        },
+        {
+          "nl": "de punt",
+          "en": "the full stop",
+          "say": "duh PUHNT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een zin",
+      "en": "A sentence",
+      "paragraphs": [
+        "Een zin begint met een hoofdletter. — A sentence starts with a capital letter.",
+        "Een zin eindigt met een punt. — A sentence ends with a full stop.",
+        "Een naam begint ook met een hoofdletter: Sam, Utrecht, Nederland. — Names start with a capital letter too.",
+        "Watch out: unlike English, Dutch doesn't use capitals for days, months or 'ik' (I): 'Ik' only gets a capital at the start of a sentence."
+      ],
+      "examples": [
+        {
+          "nl": "Ik woon in Nederland.",
+          "en": "I live in the Netherlands."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Letter, woord of zin?",
+      "en": "Letter, word or sentence?",
+      "items": [
+        {
+          "q": "K",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "K is een letter.",
+            "en": "K is a letter."
+          }
+        },
+        {
+          "q": "man",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "man is een woord.",
+            "en": "man is a word."
+          }
+        },
+        {
+          "q": "Ik heb drie kinderen.",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Hoofdletter, woorden, punt: een zin.",
+            "en": "Capital letter, words, full stop: a sentence."
+          }
+        },
+        {
+          "q": "p",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "p is een letter.",
+            "en": "p is a letter."
+          }
+        },
+        {
+          "q": "kinderen",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "kinderen is een woord.",
+            "en": "kinderen is a word."
+          }
+        },
+        {
+          "q": "Hij heet Mark.",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Dit is een zin.",
+            "en": "This is a sentence."
+          }
+        },
+        {
+          "q": "wij",
+          "options": [
+            "letter",
+            "woord",
+            "zin"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "wij is een woord.",
+            "en": "wij is a word."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is written correctly?",
+      "items": [
+        {
+          "options": [
+            "ik woon in utrecht.",
+            "Ik woon in Utrecht.",
+            "Ik woon in utrecht"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Hoofdletter aan het begin, Utrecht is een naam, en een punt aan het eind.",
+            "en": "Capital at the start, Utrecht is a name, and a full stop at the end."
+          }
+        },
+        {
+          "options": [
+            "Mijn broer heet mano.",
+            "mijn broer heet Mano.",
+            "Mijn broer heet Mano."
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Mano is een naam: hoofdletter.",
+            "en": "Mano is a name: capital letter."
+          }
+        },
+        {
+          "options": [
+            "Wij komen uit Portugal.",
+            "wij komen uit portugal.",
+            "Wij komen uit Portugal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Hoofdletter, Portugal met hoofdletter, en een punt.",
+            "en": "Capital, Portugal with a capital, and a full stop."
+          }
+        },
+        {
+          "options": [
+            "Sam komt uit engeland.",
+            "Sam komt uit Engeland.",
+            "sam komt uit Engeland."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Sam en Engeland zijn namen: hoofdletters.",
+            "en": "Sam and Engeland are names: capitals."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoeveel woorden?",
+      "en": "How many words?",
+      "items": [
+        {
+          "q": "Ik ben getrouwd met Sam.",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Ik – ben – getrouwd – met – Sam: 5 woorden.",
+            "en": "5 words."
+          }
+        },
+        {
+          "q": "Wij wonen in Almere.",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Wij – wonen – in – Almere: 4 woorden.",
+            "en": "4 words."
+          }
+        }
+      ]
+    }
+  ]
+}

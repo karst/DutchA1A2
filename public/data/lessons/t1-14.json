@@ -1,0 +1,349 @@
+{
+  "id": "t1-14",
+  "number": "1.14",
+  "nl": "Wie? Wat? Waar?",
+  "en": "Question words: who, what, where",
+  "goals": [
+    "Ask questions with wie, wat and waar",
+    "Tell a question from an answer",
+    "A question ends with ? — an answer with ."
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "wie",
+          "en": "who",
+          "say": "VEE"
+        },
+        {
+          "nl": "wat",
+          "en": "what",
+          "say": "VAHT"
+        },
+        {
+          "nl": "waar",
+          "en": "where",
+          "say": "VAAHR"
+        },
+        {
+          "nl": "de vraag",
+          "en": "the question",
+          "say": "duh VRAAHKH"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "the answer",
+          "say": "ut AHNT-vohrt"
+        },
+        {
+          "nl": "het vraagteken",
+          "en": "the question mark",
+          "say": "ut VRAAHKH-tay-kuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vraag en antwoord",
+      "en": "Question and answer",
+      "paragraphs": [
+        "Een vraag begint met een hoofdletter en eindigt met een vraagteken: ?",
+        "Een antwoord begint met een hoofdletter en eindigt met een punt: .",
+        "Careful: 'Wat is je naam?' — Dutch says wat (what), just like English."
+      ],
+      "table": [
+        [
+          "Vraag · Question",
+          "Antwoord · Answer"
+        ],
+        [
+          "Wie ben jij?",
+          "Ik ben Linda. — wie = a person"
+        ],
+        [
+          "Wat hoor je?",
+          "Ik hoor een trein. — wat = a thing"
+        ],
+        [
+          "Waar woon jij?",
+          "Ik woon in Utrecht. — waar = a place"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Wie ben jij?",
+          "en": "Who are you?"
+        },
+        {
+          "nl": "Wat hoor je?",
+          "en": "What do you hear?"
+        },
+        {
+          "nl": "Waar woon jij?",
+          "en": "Where do you live?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Vraag of antwoord?",
+      "en": "Question or answer?",
+      "items": [
+        {
+          "q": "Waar woon je?",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Er staat een vraagteken: een vraag.",
+            "en": "It ends with a question mark: a question."
+          }
+        },
+        {
+          "q": "Mijn naam is Paula.",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Er staat een punt: een antwoord.",
+            "en": "It ends with a full stop: an answer."
+          }
+        },
+        {
+          "q": "Wie bent u?",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Er staat een vraagteken: een vraag.",
+            "en": "It ends with a question mark: a question."
+          }
+        },
+        {
+          "q": "Kees is mijn neef.",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Er staat een punt: een antwoord.",
+            "en": "It ends with a full stop: an answer."
+          }
+        },
+        {
+          "q": "Waar kom je vandaan?",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Er staat een vraagteken: een vraag.",
+            "en": "It ends with a question mark: a question."
+          }
+        },
+        {
+          "q": "Wij zijn getrouwd.",
+          "options": [
+            "vraag",
+            "antwoord"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Er staat een punt: een antwoord.",
+            "en": "It ends with a full stop: an answer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wie, wat of waar?",
+      "en": "Who, what or where?",
+      "items": [
+        {
+          "q": "___ woon jij? — Ik woon in Lelystad.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 2,
+          "en": "Where do you live? I live in Lelystad.",
+          "why": {
+            "nl": "Lelystad is een plaats: waar.",
+            "en": "Lelystad is a place: waar (where)."
+          }
+        },
+        {
+          "q": "___ ben jij? — Ik ben Bart.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "Who are you? I'm Bart.",
+          "why": {
+            "nl": "Bart is een persoon: wie.",
+            "en": "Bart is a person: wie (who)."
+          }
+        },
+        {
+          "q": "___ hoor jij? — Ik hoor een trein.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 1,
+          "en": "What do you hear? I hear a train.",
+          "why": {
+            "nl": "Een trein is een ding: wat.",
+            "en": "A train is a thing: wat (what)."
+          }
+        },
+        {
+          "q": "___ is zij? — Zij is Vera.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "Who is she? She is Vera.",
+          "why": {
+            "nl": "Vera is een persoon: wie.",
+            "en": "Vera is a person: wie (who)."
+          }
+        },
+        {
+          "q": "___ kom je vandaan? — Ik kom uit Eritrea.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 2,
+          "en": "Where are you from? I'm from Eritrea.",
+          "why": {
+            "nl": "Eritrea is een land: waar.",
+            "en": "Eritrea is a country: waar (where)."
+          }
+        },
+        {
+          "q": "___ is je naam? — Mijn naam is Ruth.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 1,
+          "en": "What is your name? My name is Ruth.",
+          "why": {
+            "nl": "Wat is je naam? Net als in het Engels.",
+            "en": "Wat is je naam? Just like English: what."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is een goed antwoord?",
+      "en": "What is a good answer?",
+      "items": [
+        {
+          "q": "Waar woon jij?",
+          "options": [
+            "Emma.",
+            "In Rotterdam.",
+            "Een vrouw."
+          ],
+          "a": 1,
+          "en": "Where do you live?",
+          "why": {
+            "nl": "Waar → een plaats: in Rotterdam.",
+            "en": "Where → a place: in Rotterdam."
+          }
+        },
+        {
+          "q": "Wat is je naam?",
+          "options": [
+            "In Arnhem.",
+            "Naomi.",
+            "Mijn opa."
+          ],
+          "a": 1,
+          "en": "What is your name?",
+          "why": {
+            "nl": "Je naam: Naomi.",
+            "en": "Your name: Naomi."
+          }
+        },
+        {
+          "q": "Wie is hij?",
+          "options": [
+            "Jeroen.",
+            "In Rotterdam.",
+            "Een bus."
+          ],
+          "a": 0,
+          "en": "Who is he?",
+          "why": {
+            "nl": "Wie → een persoon: Jeroen.",
+            "en": "Who → a person: Jeroen."
+          }
+        },
+        {
+          "q": "Wat hoor je?",
+          "options": [
+            "Een trein.",
+            "Uit Afghanistan.",
+            "In Den Haag."
+          ],
+          "a": 0,
+          "en": "What do you hear?",
+          "why": {
+            "nl": "Wat → een ding: een trein.",
+            "en": "What → a thing: a train."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask: Who are you?",
+          "nl": "Wie ben jij?"
+        },
+        {
+          "prompt": "Ask: Where do you live?",
+          "nl": "Waar woon jij?"
+        },
+        {
+          "prompt": "Ask: What is your name?",
+          "nl": "Wat is je naam?"
+        }
+      ]
+    }
+  ]
+}

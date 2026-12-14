@@ -1,0 +1,403 @@
+{
+  "id": "t1-05",
+  "number": "1.5",
+  "nl": "A, b, c",
+  "en": "The alphabet and spelling your name",
+  "uitspraak": "alfabet",
+  "goals": [
+    "Know the Dutch letter names",
+    "Spell your name: 'Hoe spel je dat?'",
+    "Know the vowels (klinkers) and consonants (medeklinkers)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het alfabet",
+          "en": "the alphabet",
+          "say": "ut AHL-fah-bet"
+        },
+        {
+          "nl": "de letter",
+          "en": "the letter",
+          "say": "duh LET-tur"
+        },
+        {
+          "nl": "de hoofdletter",
+          "en": "the capital letter",
+          "say": "duh HOHFT-let-tur"
+        },
+        {
+          "nl": "de kleine letter",
+          "en": "the small letter",
+          "say": "duh KLEYE-nuh LET-tur"
+        },
+        {
+          "nl": "de klinker",
+          "en": "the vowel",
+          "say": "duh KLINK-ur",
+          "note": "a, e, i, o, u (and y)"
+        },
+        {
+          "nl": "de medeklinker",
+          "en": "the consonant",
+          "say": "duh MAY-duh-klink-ur"
+        },
+        {
+          "nl": "spellen",
+          "en": "to spell",
+          "say": "SPEL-luh"
+        },
+        {
+          "nl": "Hoe spel je dat?",
+          "en": "How do you spell that?",
+          "say": "hoo SPEL yuh DAHT"
+        },
+        {
+          "nl": "de voornaam",
+          "en": "the first name",
+          "say": "duh VOHR-naahm"
+        },
+        {
+          "nl": "de achternaam",
+          "en": "the surname",
+          "say": "duh AHKH-tur-naahm"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het alfabet",
+      "en": "The alphabet",
+      "paragraphs": [
+        "The Dutch alphabet has 26 letters, the same as English — but most letter names sound different. J sounds like 'yay', G like 'khay', E like 'ay', I like 'ee'.",
+        "Klinkers (vowels): a, e, i, o, u, y. Medeklinkers (consonants): all the other letters.",
+        "The ij is spelled as one letter in names: 'lange ij' (long ij). Hear every letter, and spell your own name, on the pronunciation page."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de telefoon",
+      "en": "On the phone",
+      "lines": [
+        {
+          "who": "Mevrouw Jansen",
+          "nl": "Goedemorgen. Wat is uw naam?",
+          "en": "Good morning. What is your name?"
+        },
+        {
+          "who": "Tom",
+          "nl": "Mijn naam is Tom Bakker.",
+          "en": "My name is Tom Bakker."
+        },
+        {
+          "who": "Mevrouw Jansen",
+          "nl": "Hoe spelt u dat?",
+          "en": "How do you spell that? (formal)"
+        },
+        {
+          "who": "Tom",
+          "nl": "B-A-K-K-E-R.",
+          "en": "B-A-K-K-E-R."
+        },
+        {
+          "who": "Mevrouw Jansen",
+          "nl": "En uw voornaam?",
+          "en": "And your first name?"
+        },
+        {
+          "who": "Tom",
+          "nl": "T-O-M.",
+          "en": "T-O-M."
+        },
+        {
+          "who": "Mevrouw Jansen",
+          "nl": "Dank u wel, meneer Bakker.",
+          "en": "Thank you, Mr Bakker."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke letter hoor je?",
+      "en": "Which letter do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "gee",
+          "options": [
+            "G",
+            "H",
+            "J"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "jee",
+          "options": [
+            "G",
+            "J",
+            "Y"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "haa",
+          "options": [
+            "A",
+            "H",
+            "K"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "ie",
+          "options": [
+            "E",
+            "I",
+            "Y"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "ee",
+          "options": [
+            "A",
+            "E",
+            "I"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "uu",
+          "options": [
+            "U",
+            "Q",
+            "W"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "wee",
+          "options": [
+            "V",
+            "W",
+            "Y"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "kuu",
+          "options": [
+            "K",
+            "Q",
+            "U"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk woord hoor je?",
+      "en": "Which word is spelled?",
+      "instruction": "Listen to the spelling, then choose the word.",
+      "items": [
+        {
+          "audio": "B-O-E-K",
+          "options": [
+            "boek",
+            "boom",
+            "broer"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Z-U-S",
+          "options": [
+            "zon",
+            "zus",
+            "zoon"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "O-M-A",
+          "options": [
+            "opa",
+            "oma",
+            "oom"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "V-A-D-E-R",
+          "options": [
+            "vader",
+            "water",
+            "moeder"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Klinker of medeklinker?",
+      "en": "Vowel or consonant?",
+      "items": [
+        {
+          "q": "a",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "a is een klinker.",
+            "en": "a is a vowel."
+          }
+        },
+        {
+          "q": "b",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "b is een medeklinker.",
+            "en": "b is a consonant."
+          }
+        },
+        {
+          "q": "e",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "e is een klinker.",
+            "en": "e is a vowel."
+          }
+        },
+        {
+          "q": "k",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "k is een medeklinker.",
+            "en": "k is a consonant."
+          }
+        },
+        {
+          "q": "o",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "o is een klinker.",
+            "en": "o is a vowel."
+          }
+        },
+        {
+          "q": "s",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "s is een medeklinker.",
+            "en": "s is a consonant."
+          }
+        },
+        {
+          "q": "u",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "u is een klinker.",
+            "en": "u is a vowel."
+          }
+        },
+        {
+          "q": "t",
+          "options": [
+            "klinker",
+            "medeklinker"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "t is een medeklinker.",
+            "en": "t is a consonant."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "letter",
+          "hint": "letter"
+        },
+        {
+          "a": "klinker",
+          "hint": "vowel"
+        },
+        {
+          "a": "spellen",
+          "hint": "to spell"
+        },
+        {
+          "a": "voornaam",
+          "hint": "first name"
+        },
+        {
+          "a": "alfabet",
+          "hint": "alphabet"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask: How do you spell that?",
+          "nl": "Hoe spel je dat?"
+        },
+        {
+          "prompt": "Spell the name Julia.",
+          "nl": "J-U-L-I-A."
+        },
+        {
+          "prompt": "Spell the name Bakker.",
+          "nl": "B-A-K-K-E-R."
+        }
+      ]
+    }
+  ]
+}

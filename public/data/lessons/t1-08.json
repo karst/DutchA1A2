@@ -1,0 +1,311 @@
+{
+  "id": "t1-08",
+  "number": "1.8",
+  "nl": "Hoe gaat het?",
+  "en": "How are you?",
+  "goals": [
+    "Ask how someone is doing",
+    "Say how you are: goed, het gaat wel, niet goed",
+    "Ask back: En met jou? / En met u?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "Hoe gaat het?",
+          "en": "How are you?",
+          "say": "hoo KHAAHT ut"
+        },
+        {
+          "nl": "goed",
+          "en": "good · fine",
+          "say": "KHOOT"
+        },
+        {
+          "nl": "Het gaat wel.",
+          "en": "It's okay.",
+          "say": "ut KHAAHT VEL"
+        },
+        {
+          "nl": "Het gaat niet goed.",
+          "en": "I'm not doing well.",
+          "say": "ut KHAAHT neet KHOOT"
+        },
+        {
+          "nl": "En met jou?",
+          "en": "And you? (informal)",
+          "say": "en met YOW"
+        },
+        {
+          "nl": "En met u?",
+          "en": "And you? (formal)",
+          "say": "en met EW"
+        },
+        {
+          "nl": "Met mij ook.",
+          "en": "Me too · I'm fine too.",
+          "say": "met MEY ohk"
+        },
+        {
+          "nl": "Hoe is het?",
+          "en": "How's it going?",
+          "say": "hoo IS ut"
+        },
+        {
+          "nl": "ziek",
+          "en": "ill · sick",
+          "say": "ZEEK"
+        },
+        {
+          "nl": "Beterschap!",
+          "en": "Get well soon!",
+          "say": "BAY-tur-skhahp"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hoe gaat het?",
+      "en": "How are you?",
+      "lines": [
+        {
+          "heading": "Goed · Good"
+        },
+        {
+          "who": "Lisa",
+          "nl": "Hoi Bram! Hoe gaat het?",
+          "en": "Hi Bram! How are you?"
+        },
+        {
+          "who": "Bram",
+          "nl": "Goed! En met jou?",
+          "en": "Good! And you?"
+        },
+        {
+          "who": "Lisa",
+          "nl": "Met mij ook.",
+          "en": "I'm fine too."
+        },
+        {
+          "heading": "Het gaat wel · Okay"
+        },
+        {
+          "who": "Meneer Smit",
+          "nl": "Dag mevrouw Kok. Hoe gaat het met u?",
+          "en": "Hello Mrs Kok. How are you?"
+        },
+        {
+          "who": "Mevrouw Kok",
+          "nl": "Het gaat wel. En met u?",
+          "en": "It's okay. And you?"
+        },
+        {
+          "who": "Meneer Smit",
+          "nl": "Goed, dank u.",
+          "en": "Good, thank you."
+        },
+        {
+          "heading": "Niet goed · Not well"
+        },
+        {
+          "who": "Omar",
+          "nl": "Hoi Eva, hoe is het?",
+          "en": "Hi Eva, how's it going?"
+        },
+        {
+          "who": "Eva",
+          "nl": "Het gaat niet goed. Ik ben ziek.",
+          "en": "I'm not doing well. I'm ill."
+        },
+        {
+          "who": "Omar",
+          "nl": "O nee! Beterschap!",
+          "en": "Oh no! Get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or false?",
+      "items": [
+        {
+          "q": "Met Bram gaat het goed.",
+          "a": true,
+          "en": "Bram is doing well.",
+          "why": {
+            "nl": "Ja, Bram zegt: goed!",
+            "en": "Yes, Bram says: good!"
+          }
+        },
+        {
+          "q": "Met mevrouw Kok gaat het goed.",
+          "a": false,
+          "en": "Mrs Kok is doing well.",
+          "why": {
+            "nl": "Nee, het gaat wel met mevrouw Kok.",
+            "en": "No, Mrs Kok says: het gaat wel (it's okay)."
+          }
+        },
+        {
+          "q": "Eva is ziek.",
+          "a": true,
+          "en": "Eva is ill.",
+          "why": {
+            "nl": "Ja, Eva is ziek. Het gaat niet goed.",
+            "en": "Yes, Eva is ill. She's not doing well."
+          }
+        },
+        {
+          "q": "Met Lisa gaat het niet goed.",
+          "a": false,
+          "en": "Lisa is not doing well.",
+          "why": {
+            "nl": "Nee, Lisa zegt: met mij ook. Het gaat goed.",
+            "en": "No, Lisa says 'me too' — she's fine."
+          }
+        },
+        {
+          "q": "Meneer Smit zegt u tegen mevrouw Kok.",
+          "a": true,
+          "en": "Mr Smit says u (formal) to Mrs Kok.",
+          "why": {
+            "nl": "Ja: hoe gaat het met u?",
+            "en": "Yes: hoe gaat het met u? (formal)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "A: Hoe ___ het?\nB: Goed!",
+          "options": [
+            "gaat",
+            "met",
+            "ook"
+          ],
+          "a": 0,
+          "en": "A: How are you? B: Good!"
+        },
+        {
+          "q": "A: Hoe gaat het?\nB: Goed. En met ___?",
+          "options": [
+            "jou",
+            "ik",
+            "wij"
+          ],
+          "a": 0,
+          "en": "A: How are you? B: Good. And you?"
+        },
+        {
+          "q": "A: Het gaat goed.\nB: Met mij ___.",
+          "options": [
+            "ook",
+            "niet",
+            "hoe"
+          ],
+          "a": 0,
+          "en": "A: I'm fine. B: Me too."
+        },
+        {
+          "q": "A: Hoe gaat het?\nB: Het gaat ___ goed. Ik ben ziek.",
+          "options": [
+            "niet",
+            "ook",
+            "wel"
+          ],
+          "a": 0,
+          "en": "A: How are you? B: Not well. I'm ill.",
+          "why": {
+            "nl": "Ik ben ziek, dus: het gaat niet goed.",
+            "en": "I'm ill, so: het gaat niet goed (not well)."
+          }
+        },
+        {
+          "q": "A: Hoe gaat het met ___, meneer?\nB: Goed, dank u.",
+          "options": [
+            "u",
+            "jij",
+            "ik"
+          ],
+          "a": 0,
+          "en": "A: How are you, sir? B: Good, thank you.",
+          "why": {
+            "nl": "Tegen een meneer zeg je u.",
+            "en": "To a man you don't know you say u (formal)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "Hoe gaat het?",
+          "How are you?"
+        ],
+        [
+          "Goed!",
+          "Good!"
+        ],
+        [
+          "Het gaat wel.",
+          "It's okay."
+        ],
+        [
+          "Het gaat niet goed.",
+          "I'm not doing well."
+        ],
+        [
+          "En met jou?",
+          "And you?"
+        ],
+        [
+          "Met mij ook.",
+          "Me too."
+        ],
+        [
+          "Beterschap!",
+          "Get well soon!"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask a friend how they are.",
+          "nl": "Hoe gaat het?"
+        },
+        {
+          "prompt": "Say you're fine and ask back.",
+          "nl": "Goed! En met jou?"
+        },
+        {
+          "prompt": "Say: it's okay.",
+          "nl": "Het gaat wel."
+        },
+        {
+          "prompt": "Your friend is ill. What do you say?",
+          "nl": "Beterschap!"
+        }
+      ]
+    }
+  ]
+}

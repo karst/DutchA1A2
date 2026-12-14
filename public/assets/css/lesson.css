@@ -193,7 +193,7 @@
 .rec-list li { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 6px 8px; border-radius: var(--md-sys-shape-corner-small); }
 .rec-list li:nth-child(odd) { background: var(--md-sys-color-surface-container-low); }
 .rec-list .icon { width: 20px; height: 20px; fill: var(--md-sys-color-primary); }
-.rec-list li.is-done { opacity: .55; }
+.rec-list li.is-done .rec-list__text, .rec-list li.is-done code { opacity: .6; }
 .rec-list li.is-done .icon { fill: var(--app-color-success); }
 .rec-list code { font-size: .8rem; color: var(--md-sys-color-on-surface-variant); overflow-wrap: anywhere; }
 
@@ -280,3 +280,6 @@
    hide it until the question is answered, then show it as confirmation. */
 .ex-item:not(.is-answered) .clock__part { visibility: hidden; }
 .ex-item.is-answered .clock__part { animation: feedback-in 320ms var(--md-sys-motion-spring-default-spatial); }
+.rec-list__file { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
+.rec-play { --size: 28px; }
+.rec-play .icon { width: 18px; height: 18px; }

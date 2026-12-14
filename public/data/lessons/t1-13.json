@@ -1,0 +1,327 @@
+{
+  "id": "t1-13",
+  "number": "1.13",
+  "nl": "Waar kom je vandaan?",
+  "en": "Where are you from?",
+  "goals": [
+    "Ask and say where someone is from",
+    "Talk about your family: het gezin, de jongen, het meisje",
+    "Say no with geen: Ik heb geen kinderen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "Waar kom je vandaan?",
+          "en": "Where are you from?",
+          "say": "VAAHR kom yuh vahn-DAAHN"
+        },
+        {
+          "nl": "het gezin",
+          "en": "the family (parents + children)",
+          "say": "ut khuh-ZIN"
+        },
+        {
+          "nl": "de jongen",
+          "en": "the boy",
+          "say": "duh YONG-uh"
+        },
+        {
+          "nl": "het meisje",
+          "en": "the girl",
+          "say": "ut MEY-shuh"
+        },
+        {
+          "nl": "de baby",
+          "en": "the baby",
+          "say": "duh BAY-bee"
+        },
+        {
+          "nl": "groot",
+          "en": "big",
+          "say": "KHROHT"
+        },
+        {
+          "nl": "klein",
+          "en": "small",
+          "say": "KLEYEN"
+        },
+        {
+          "nl": "ja",
+          "en": "yes",
+          "say": "YAAH"
+        },
+        {
+          "nl": "nee",
+          "en": "no",
+          "say": "NAY"
+        },
+        {
+          "nl": "leuk",
+          "en": "nice · fun",
+          "say": "LURK"
+        },
+        {
+          "nl": "hier",
+          "en": "here",
+          "say": "HEER"
+        },
+        {
+          "nl": "geen",
+          "en": "no · not a",
+          "say": "KHAYN",
+          "note": "Ik heb geen kinderen = I don't have children"
+        },
+        {
+          "nl": "praten",
+          "en": "to talk",
+          "say": "PRAAH-tuh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar kom je vandaan?",
+      "en": "Where are you from?",
+      "lines": [
+        {
+          "who": "Noa",
+          "nl": "Hoi, ik ben Noa. Hoe heet jij?",
+          "en": "Hi, I'm Noa. What's your name?"
+        },
+        {
+          "who": "Amir",
+          "nl": "Ik heet Amir.",
+          "en": "My name is Amir."
+        },
+        {
+          "who": "Noa",
+          "nl": "Waar kom je vandaan, Amir?",
+          "en": "Where are you from, Amir?"
+        },
+        {
+          "who": "Amir",
+          "nl": "Ik kom uit Syrië. En jij?",
+          "en": "I'm from Syria. And you?"
+        },
+        {
+          "who": "Noa",
+          "nl": "Ik kom uit Nederland. Ik woon hier in Zwolle.",
+          "en": "I'm from the Netherlands. I live here in Zwolle."
+        },
+        {
+          "who": "Amir",
+          "nl": "Leuk! Heb je kinderen?",
+          "en": "Nice! Do you have children?"
+        },
+        {
+          "who": "Noa",
+          "nl": "Ja, ik heb twee kinderen: een jongen en een meisje.",
+          "en": "Yes, I have two children: a boy and a girl."
+        },
+        {
+          "who": "Amir",
+          "nl": "Ik heb een groot gezin: vier kinderen!",
+          "en": "I have a big family: four children!"
+        },
+        {
+          "who": "Noa",
+          "nl": "Heb je familie in Nederland?",
+          "en": "Do you have family in the Netherlands?"
+        },
+        {
+          "who": "Amir",
+          "nl": "Nee, ik heb hier geen familie.",
+          "en": "No, I don't have any family here."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or false?",
+      "items": [
+        {
+          "q": "Amir komt uit Syrië.",
+          "a": true,
+          "en": "Amir is from Syria.",
+          "why": {
+            "nl": "Ja, Amir komt uit Syrië.",
+            "en": "Yes, Amir is from Syria."
+          }
+        },
+        {
+          "q": "Noa woont in Zwolle.",
+          "a": true,
+          "en": "Noa lives in Zwolle.",
+          "why": {
+            "nl": "Ja, Noa woont in Zwolle.",
+            "en": "Yes, Noa lives in Zwolle."
+          }
+        },
+        {
+          "q": "Noa heeft drie kinderen.",
+          "a": false,
+          "en": "Noa has three children.",
+          "why": {
+            "nl": "Nee, Noa heeft twee kinderen: een jongen en een meisje.",
+            "en": "No, Noa has two children: a boy and a girl."
+          }
+        },
+        {
+          "q": "Amir heeft een klein gezin.",
+          "a": false,
+          "en": "Amir has a small family.",
+          "why": {
+            "nl": "Nee, Amir heeft een groot gezin: vier kinderen.",
+            "en": "No, Amir has a big family: four children."
+          }
+        },
+        {
+          "q": "Amir heeft familie in Nederland.",
+          "a": false,
+          "en": "Amir has family in the Netherlands.",
+          "why": {
+            "nl": "Nee, Amir heeft hier geen familie.",
+            "en": "No, Amir has no family here."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Waar kom je ___? Ik kom uit Soedan.",
+          "options": [
+            "vandaan",
+            "klein",
+            "praten"
+          ],
+          "a": 0,
+          "en": "Where are you from? I'm from Sudan."
+        },
+        {
+          "q": "Heb je kinderen? Nee, ik heb ___ kinderen.",
+          "options": [
+            "geen",
+            "ja",
+            "hier"
+          ],
+          "a": 0,
+          "en": "Do you have children? No, I don't have children.",
+          "why": {
+            "nl": "Nee … geen: Ik heb geen kinderen.",
+            "en": "No … geen: I have no children."
+          }
+        },
+        {
+          "q": "Heb je familie in Nederland? ___, mijn broer woont in Den Haag.",
+          "options": [
+            "Ja",
+            "Nee",
+            "Geen"
+          ],
+          "a": 0,
+          "en": "Do you have family in the Netherlands? Yes, my brother lives in The Hague.",
+          "why": {
+            "nl": "Mijn broer woont hier, dus: ja.",
+            "en": "My brother lives here, so: yes."
+          }
+        },
+        {
+          "q": "Een baby is niet groot. Een baby is ___ .",
+          "options": [
+            "klein",
+            "leuk",
+            "hier"
+          ],
+          "a": 0,
+          "en": "A baby isn't big. A baby is small.",
+          "why": {
+            "nl": "Niet groot = klein.",
+            "en": "Not big = small."
+          }
+        },
+        {
+          "q": "Een jongen en een meisje zijn twee ___ .",
+          "options": [
+            "kinderen",
+            "ouders",
+            "opa's"
+          ],
+          "a": 0,
+          "en": "A boy and a girl are two children."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de jongen",
+          "the boy"
+        ],
+        [
+          "het meisje",
+          "the girl"
+        ],
+        [
+          "de baby",
+          "the baby"
+        ],
+        [
+          "groot",
+          "big"
+        ],
+        [
+          "klein",
+          "small"
+        ],
+        [
+          "ja",
+          "yes"
+        ],
+        [
+          "nee",
+          "no"
+        ],
+        [
+          "leuk",
+          "nice"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask someone where they are from.",
+          "nl": "Waar kom je vandaan?"
+        },
+        {
+          "prompt": "Say: I don't have children.",
+          "nl": "Ik heb geen kinderen."
+        },
+        {
+          "prompt": "Say: I have a big family.",
+          "nl": "Ik heb een groot gezin."
+        }
+      ]
+    }
+  ]
+}

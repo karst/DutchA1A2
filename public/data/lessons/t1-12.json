@@ -1,0 +1,367 @@
+{
+  "id": "t1-12",
+  "number": "1.12",
+  "nl": "Ik ben, jij bent, hij is, wij zijn",
+  "en": "The verb zijn (to be)",
+  "goals": [
+    "Use all forms of zijn: ben, bent, is, zijn",
+    "Ask a question: Ben jij …?",
+    "Spot mistakes with zijn"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "zijn — to be",
+      "en": "The verb zijn",
+      "paragraphs": [
+        "In a question the verb comes first, and jij loses the t: Jij bent Kees → Ben jij Kees?"
+      ],
+      "table": [
+        [
+          "",
+          "zijn"
+        ],
+        [
+          "ik",
+          "ben"
+        ],
+        [
+          "jij / je",
+          "bent — but in a question: ben jij?"
+        ],
+        [
+          "u",
+          "bent"
+        ],
+        [
+          "hij / zij / het",
+          "is"
+        ],
+        [
+          "wij / we",
+          "zijn"
+        ],
+        [
+          "jullie",
+          "zijn"
+        ],
+        [
+          "zij / ze",
+          "zijn"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik ben Noor.",
+          "en": "I am Noor."
+        },
+        {
+          "nl": "Ben jij Sam?",
+          "en": "Are you Sam?"
+        },
+        {
+          "nl": "Hij is mijn broer.",
+          "en": "He is my brother."
+        },
+        {
+          "nl": "Wij zijn getrouwd.",
+          "en": "We are married."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Alle vormen",
+      "en": "All forms",
+      "items": [
+        {
+          "nl": "ik ben",
+          "en": "I am",
+          "say": "ik BEN"
+        },
+        {
+          "nl": "jij bent",
+          "en": "you are",
+          "say": "yey BENT"
+        },
+        {
+          "nl": "u bent",
+          "en": "you are (formal)",
+          "say": "ew BENT"
+        },
+        {
+          "nl": "hij is",
+          "en": "he is",
+          "say": "hey IS"
+        },
+        {
+          "nl": "zij is",
+          "en": "she is",
+          "say": "zey IS"
+        },
+        {
+          "nl": "wij zijn",
+          "en": "we are",
+          "say": "vey ZEYN"
+        },
+        {
+          "nl": "jullie zijn",
+          "en": "you are (plural)",
+          "say": "YUL-lee ZEYN"
+        },
+        {
+          "nl": "zij zijn",
+          "en": "they are",
+          "say": "zey ZEYN"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik ___ Karin.",
+          "options": [
+            "ben",
+            "bent",
+            "is"
+          ],
+          "a": 0,
+          "en": "I am Karin.",
+          "why": {
+            "nl": "ik → ben",
+            "en": "ik → ben"
+          }
+        },
+        {
+          "q": "Hij ___ mijn broer.",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "He is my brother.",
+          "why": {
+            "nl": "hij → is",
+            "en": "hij → is"
+          }
+        },
+        {
+          "q": "Jij ___ Fatima.",
+          "options": [
+            "ben",
+            "bent",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "You are Fatima.",
+          "why": {
+            "nl": "jij → bent",
+            "en": "jij → bent"
+          }
+        },
+        {
+          "q": "Wij ___ op school.",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 2,
+          "en": "We are at school.",
+          "why": {
+            "nl": "wij → zijn",
+            "en": "wij → zijn"
+          }
+        },
+        {
+          "q": "U ___ mijn oma.",
+          "options": [
+            "ben",
+            "bent",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "You are my grandma.",
+          "why": {
+            "nl": "u → bent",
+            "en": "u → bent"
+          }
+        },
+        {
+          "q": "Jullie ___ broer en zus.",
+          "options": [
+            "ben",
+            "bent",
+            "zijn"
+          ],
+          "a": 2,
+          "en": "You are brother and sister.",
+          "why": {
+            "nl": "jullie → zijn",
+            "en": "jullie → zijn"
+          }
+        },
+        {
+          "q": "Zij ___ een vrouw.",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "She is a woman.",
+          "why": {
+            "nl": "Eén vrouw: zij is.",
+            "en": "One woman (she): zij is."
+          }
+        },
+        {
+          "q": "Zij ___ Tim en Lisa.",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 2,
+          "en": "They are Tim and Lisa.",
+          "why": {
+            "nl": "Twee mensen: zij zijn.",
+            "en": "Two people (they): zij zijn."
+          }
+        },
+        {
+          "q": "___ jij Kees?",
+          "options": [
+            "Ben",
+            "Bent",
+            "Is"
+          ],
+          "a": 0,
+          "en": "Are you Kees?",
+          "why": {
+            "nl": "Een vraag: ben jij? (zonder t)",
+            "en": "A question: ben jij? (no t)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Ik zijn Lamar.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Ik ben Lamar.",
+            "en": "Correct: Ik ben Lamar."
+          }
+        },
+        {
+          "q": "Jullie is mijn ouders.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Jullie zijn mijn ouders.",
+            "en": "Correct: Jullie zijn mijn ouders."
+          }
+        },
+        {
+          "q": "Wij zijn Jet en Jan.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, wij → zijn.",
+            "en": "Yes, wij → zijn."
+          }
+        },
+        {
+          "q": "Jij bent mijn zus.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, jij → bent.",
+            "en": "Yes, jij → bent."
+          }
+        },
+        {
+          "q": "Zij bent mijn oma.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Zij is mijn oma.",
+            "en": "Correct: Zij is mijn oma."
+          }
+        },
+        {
+          "q": "Bent jij getrouwd?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Ben jij getrouwd? (vraag: zonder t)",
+            "en": "Correct: Ben jij getrouwd? (question: no t)"
+          }
+        },
+        {
+          "q": "U bent meneer Salmani.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, u → bent.",
+            "en": "Yes, u → bent."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I am married.",
+          "nl": "Ik ben getrouwd."
+        },
+        {
+          "prompt": "Ask: Are you Sam?",
+          "nl": "Ben jij Sam?"
+        },
+        {
+          "prompt": "Say: We are brother and sister.",
+          "nl": "Wij zijn broer en zus."
+        }
+      ]
+    }
+  ]
+}

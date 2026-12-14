@@ -39,77 +39,77 @@
           "number": "1.5",
           "nl": "A, b, c",
           "en": "The alphabet and spelling your name",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-06",
           "number": "1.6",
           "nl": "Ik, jij, wij",
           "en": "Personal pronouns",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-07",
           "number": "1.7",
           "nl": "Fiets, boek, trein",
           "en": "The sounds ie, oe, ei/ij",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-08",
           "number": "1.8",
           "nl": "Hoe gaat het?",
           "en": "How are you?",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-09",
           "number": "1.9",
           "nl": "Letter, woord, zin",
           "en": "Letter, word, sentence",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-10",
           "number": "1.10",
           "nl": "Familie (2)",
           "en": "Family (2)",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-11",
           "number": "1.11",
           "nl": "Huis, neus, touw",
           "en": "The sounds ui, eu, au/ou",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-12",
           "number": "1.12",
           "nl": "Ik ben, jij bent, hij is, wij zijn",
           "en": "The verb zijn (to be)",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-13",
           "number": "1.13",
           "nl": "Waar kom je vandaan?",
           "en": "Where are you from?",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-14",
           "number": "1.14",
           "nl": "Wie? Wat? Waar?",
           "en": "Question words: who, what, where",
-          "ready": false
+          "ready": true
         },
         {
           "id": "t1-15",
           "number": "1.15",
           "nl": "Ik heb, jij hebt, hij heeft, wij hebben",
           "en": "The verb hebben (to have)",
-          "ready": false
+          "ready": true
         }
       ]
     }

@@ -1,0 +1,361 @@
+{
+  "id": "t1-06",
+  "number": "1.6",
+  "nl": "Ik, jij, wij",
+  "en": "Personal pronouns",
+  "goals": [
+    "Use ik, jij, u, hij, zij, wij, jullie",
+    "Know when to say u (formal)",
+    "Know the short forms je, ze, we"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "ik",
+          "en": "I",
+          "say": "IK"
+        },
+        {
+          "nl": "jij / je",
+          "en": "you (informal)",
+          "say": "YEY / yuh"
+        },
+        {
+          "nl": "u",
+          "en": "you (formal)",
+          "say": "EW",
+          "note": "say 'ee' with round lips"
+        },
+        {
+          "nl": "hij",
+          "en": "he",
+          "say": "HEY"
+        },
+        {
+          "nl": "zij / ze",
+          "en": "she",
+          "say": "ZEY / zuh"
+        },
+        {
+          "nl": "het",
+          "en": "it",
+          "say": "UT"
+        },
+        {
+          "nl": "wij / we",
+          "en": "we",
+          "say": "VEY / vuh"
+        },
+        {
+          "nl": "jullie",
+          "en": "you (more people)",
+          "say": "YUL-lee"
+        },
+        {
+          "nl": "zij / ze",
+          "en": "they",
+          "say": "ZEY / zuh"
+        },
+        {
+          "nl": "spreken",
+          "en": "to speak",
+          "say": "SPRAY-kuh"
+        },
+        {
+          "nl": "wonen",
+          "en": "to live",
+          "say": "VOH-nuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik, jij, wij",
+      "en": "Who is who?",
+      "paragraphs": [
+        "Jij and je both mean 'you'. Jij gets more stress; je is the short, everyday form. The same goes for wij/we and zij/ze.",
+        "Say u to people you don't know well, to older people and at work. Say jij to friends, family and children.",
+        "Zij can mean 'she' or 'they' — the verb tells you which: zij is (she is), zij zijn (they are)."
+      ],
+      "table": [
+        [
+          "",
+          "Eén persoon · one person",
+          "Meer personen · more people"
+        ],
+        [
+          "1",
+          "ik — I",
+          "wij / we — we"
+        ],
+        [
+          "2",
+          "jij / je — you · u — you (formal)",
+          "jullie — you · u — you (formal)"
+        ],
+        [
+          "3",
+          "hij — he · zij / ze — she · het — it",
+          "zij / ze — they"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Wie is wie?",
+      "en": "Who is who?",
+      "lines": [
+        {
+          "nl": "Ik ben Noor.",
+          "en": "I am Noor."
+        },
+        {
+          "nl": "Jij bent Sam.",
+          "en": "You are Sam."
+        },
+        {
+          "nl": "U bent mevrouw De Vries.",
+          "en": "You are Mrs De Vries. (formal)"
+        },
+        {
+          "nl": "Hij komt uit Ierland.",
+          "en": "He comes from Ireland."
+        },
+        {
+          "nl": "Zij is een vrouw.",
+          "en": "She is a woman."
+        },
+        {
+          "nl": "Wij wonen in Utrecht.",
+          "en": "We live in Utrecht."
+        },
+        {
+          "nl": "Jullie spreken Nederlands.",
+          "en": "You (all) speak Dutch."
+        },
+        {
+          "nl": "Zij hebben twee kinderen.",
+          "en": "They have two children."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "ik",
+          "I"
+        ],
+        [
+          "jij",
+          "you (one friend)"
+        ],
+        [
+          "u",
+          "you (formal)"
+        ],
+        [
+          "hij",
+          "he"
+        ],
+        [
+          "zij is",
+          "she is"
+        ],
+        [
+          "wij",
+          "we"
+        ],
+        [
+          "jullie",
+          "you (more people)"
+        ],
+        [
+          "zij zijn",
+          "they are"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Peter komt uit Engeland. ___ woont in Leiden.",
+          "options": [
+            "Hij",
+            "Zij",
+            "Wij"
+          ],
+          "a": 0,
+          "en": "Peter comes from England. He lives in Leiden.",
+          "why": {
+            "nl": "Peter is een man: hij.",
+            "en": "Peter is a man: hij (he)."
+          }
+        },
+        {
+          "q": "Mijn dochter heet Sara. ___ is 10 jaar.",
+          "options": [
+            "Hij",
+            "Zij",
+            "Jullie"
+          ],
+          "a": 1,
+          "en": "My daughter is called Sara. She is 10.",
+          "why": {
+            "nl": "Sara is een meisje: zij.",
+            "en": "Sara is a girl: zij (she)."
+          }
+        },
+        {
+          "q": "Anna en ik zijn getrouwd. ___ hebben een zoon.",
+          "options": [
+            "Wij",
+            "Jullie",
+            "Hij"
+          ],
+          "a": 0,
+          "en": "Anna and I are married. We have a son.",
+          "why": {
+            "nl": "Anna en ik = wij.",
+            "en": "Anna and I = wij (we)."
+          }
+        },
+        {
+          "q": "Goedemorgen, meneer. Hoe heet ___ ?",
+          "options": [
+            "u",
+            "ik",
+            "hij"
+          ],
+          "a": 0,
+          "en": "Good morning, sir. What is your name?",
+          "why": {
+            "nl": "Tegen een meneer zeg je u.",
+            "en": "To a man you don't know you say u (formal you)."
+          }
+        },
+        {
+          "q": "Tom en Lisa, ___ spreken goed Nederlands!",
+          "options": [
+            "wij",
+            "jullie",
+            "ik"
+          ],
+          "a": 1,
+          "en": "Tom and Lisa, you speak Dutch well!",
+          "why": {
+            "nl": "Je praat tegen Tom en Lisa: jullie.",
+            "en": "You're talking to Tom and Lisa: jullie (you, plural)."
+          }
+        },
+        {
+          "q": "Mijn ouders wonen in Spanje. ___ komen uit Madrid.",
+          "options": [
+            "Zij",
+            "Wij",
+            "Jij"
+          ],
+          "a": 0,
+          "en": "My parents live in Spain. They come from Madrid.",
+          "why": {
+            "nl": "Mijn ouders = zij.",
+            "en": "My parents = zij (they)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Jij of u?",
+      "en": "Informal or formal?",
+      "items": [
+        {
+          "q": "Je praat met je zus.",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "en": "You're talking to your sister.",
+          "why": {
+            "nl": "Je zus ken je goed: jij.",
+            "en": "You know your sister well: jij."
+          }
+        },
+        {
+          "q": "Je praat met de dokter.",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 1,
+          "en": "You're talking to the doctor.",
+          "why": {
+            "nl": "De dokter: u. Dat is formeel.",
+            "en": "The doctor: u. That's formal."
+          }
+        },
+        {
+          "q": "Je praat met een kind.",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "en": "You're talking to a child.",
+          "why": {
+            "nl": "Tegen een kind zeg je jij.",
+            "en": "To a child you say jij."
+          }
+        },
+        {
+          "q": "Je praat met een oude meneer.",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 1,
+          "en": "You're talking to an old man.",
+          "why": {
+            "nl": "Tegen oudere mensen zeg je u.",
+            "en": "To older people you say u."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: We live in the Netherlands.",
+          "nl": "Wij wonen in Nederland."
+        },
+        {
+          "prompt": "Say: He comes from England.",
+          "nl": "Hij komt uit Engeland."
+        },
+        {
+          "prompt": "Ask a man politely where he lives.",
+          "nl": "Waar woont u?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "t1-07",
+  "number": "1.7",
+  "nl": "Fiets, boek, trein",
+  "en": "The sounds ie, oe, ei/ij",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Hear and say ie (fiets), oe (boek) and ei/ij (trein, ijs)",
+    "Know that ei and ij sound the same",
+    "Don't mix up oe and uu"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Tweetekenklanken",
+      "en": "Sounds spelled with two letters",
+      "paragraphs": [
+        "ei and ij sound the same — you just have to learn which spelling a word uses."
+      ],
+      "table": [
+        [
+          "Klank · Sound",
+          "Woord · Word",
+          "Sounds a bit like …"
+        ],
+        [
+          "ie",
+          "fiets",
+          "'ee' in 'see'"
+        ],
+        [
+          "oe",
+          "boek",
+          "'oo' in 'food' — not the same as uu (muur)!"
+        ],
+        [
+          "ei",
+          "trein",
+          "between 'ay' in 'day' and 'eye'"
+        ],
+        [
+          "ij",
+          "ijs",
+          "exactly the same sound as ei"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de fiets",
+          "en": "the bicycle",
+          "say": "duh FEETS"
+        },
+        {
+          "nl": "het boek",
+          "en": "the book",
+          "say": "ut BOOK"
+        },
+        {
+          "nl": "de trein",
+          "en": "the train",
+          "say": "duh TREYEN"
+        },
+        {
+          "nl": "het ijs",
+          "en": "the ice cream · the ice",
+          "say": "ut EYES"
+        },
+        {
+          "nl": "de koe",
+          "en": "the cow",
+          "say": "duh KOO"
+        },
+        {
+          "nl": "het bier",
+          "en": "the beer",
+          "say": "ut BEER"
+        },
+        {
+          "nl": "tien",
+          "en": "ten",
+          "say": "TEEN"
+        },
+        {
+          "nl": "fijn",
+          "en": "nice · pleasant",
+          "say": "FEYEN"
+        },
+        {
+          "nl": "hier",
+          "en": "here",
+          "say": "HEER"
+        },
+        {
+          "nl": "niet",
+          "en": "not",
+          "say": "NEET"
+        },
+        {
+          "nl": "de dijk",
+          "en": "the dike",
+          "say": "duh DEYEK"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "Which sound do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "tien",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "moet",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "fijn",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "hier",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "toen",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "geit",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "koe",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "mijn",
+          "options": [
+            "ie — fiets",
+            "oe — boek",
+            "ei/ij — trein"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk woord hoor je?",
+      "en": "Which word do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "zien",
+          "options": [
+            "zien",
+            "zoen"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "boer",
+          "options": [
+            "bier",
+            "boer"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "kijk",
+          "options": [
+            "kijk",
+            "koek"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "doek",
+          "options": [
+            "dijk",
+            "doek"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "biet",
+          "options": [
+            "biet",
+            "bijt"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zoet",
+          "options": [
+            "ziet",
+            "zoet"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "koe"
+        },
+        {
+          "nl": "moet"
+        },
+        {
+          "nl": "niet"
+        },
+        {
+          "nl": "tien"
+        },
+        {
+          "nl": "toen"
+        },
+        {
+          "nl": "zoet"
+        },
+        {
+          "nl": "trein"
+        },
+        {
+          "nl": "fijn"
+        },
+        {
+          "nl": "hier"
+        },
+        {
+          "nl": "hoek"
+        },
+        {
+          "nl": "bijt"
+        },
+        {
+          "nl": "ijs"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "ei of ij?",
+      "en": "Which spelling?",
+      "instruction": "Both sound the same — which one is right?",
+      "items": [
+        {
+          "q": "de tr__n (train)",
+          "options": [
+            "ei",
+            "ij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed is: de trein.",
+            "en": "Correct: de trein."
+          }
+        },
+        {
+          "q": "het __s (ice cream)",
+          "options": [
+            "ei",
+            "ij"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: het ijs.",
+            "en": "Correct: het ijs."
+          }
+        },
+        {
+          "q": "f__n (nice)",
+          "options": [
+            "ei",
+            "ij"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: fijn.",
+            "en": "Correct: fijn."
+          }
+        },
+        {
+          "q": "de g__t (goat)",
+          "options": [
+            "ei",
+            "ij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed is: de geit.",
+            "en": "Correct: de geit."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "t1-11",
+  "number": "1.11",
+  "nl": "Huis, neus, touw",
+  "en": "The sounds ui, eu, au/ou",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Hear and say ui (huis), eu (neus) and au/ou (touw, auto)",
+    "Know that au and ou sound the same",
+    "Practise these sounds, which English doesn't have"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Nieuwe klanken",
+      "en": "New sounds",
+      "paragraphs": [
+        "ui and eu don't exist in English, so they take practice. The pronunciation page has a mouth drawing for each — and you can record yourself and compare."
+      ],
+      "table": [
+        [
+          "Klank · Sound",
+          "Woord · Word",
+          "How to make it"
+        ],
+        [
+          "ui",
+          "huis",
+          "no English sound: start with the 'u' of 'hut', round your lips and glide toward uu"
+        ],
+        [
+          "eu",
+          "neus",
+          "no English sound: say 'ay' and round your lips tightly"
+        ],
+        [
+          "au / ou",
+          "auto, touw",
+          "'ow' in 'how', with rounder lips — au and ou sound the same"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het huis",
+          "en": "the house",
+          "say": "ut HOWS",
+          "note": "ui: see the tip above"
+        },
+        {
+          "nl": "de neus",
+          "en": "the nose",
+          "say": "duh NURS"
+        },
+        {
+          "nl": "het touw",
+          "en": "the rope",
+          "say": "ut TOW"
+        },
+        {
+          "nl": "de auto",
+          "en": "the car",
+          "say": "duh OW-toh"
+        },
+        {
+          "nl": "de tuin",
+          "en": "the garden",
+          "say": "duh TOWN"
+        },
+        {
+          "nl": "de keuken",
+          "en": "the kitchen",
+          "say": "duh KUR-kuh"
+        },
+        {
+          "nl": "leuk",
+          "en": "nice · fun",
+          "say": "LURK"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue",
+          "say": "BLOW"
+        },
+        {
+          "nl": "koud",
+          "en": "cold",
+          "say": "KOWT"
+        },
+        {
+          "nl": "uit",
+          "en": "out · from",
+          "say": "OWT"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "Which sound do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "huis",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "leuk",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "koud",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "tuin",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "deur",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "blauw",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "uit",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "keuken",
+          "options": [
+            "ui — huis",
+            "eu — neus",
+            "au/ou — touw"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk woord hoor je?",
+      "en": "Which word do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "luik",
+          "options": [
+            "luik",
+            "leuk"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "deuk",
+          "options": [
+            "duik",
+            "deuk"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "huid",
+          "options": [
+            "huid",
+            "hout"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "saus",
+          "options": [
+            "suis",
+            "saus"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "kuit",
+          "options": [
+            "kuit",
+            "koud"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "neus",
+          "options": [
+            "nuis",
+            "neus"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "huis"
+        },
+        {
+          "nl": "neus"
+        },
+        {
+          "nl": "touw"
+        },
+        {
+          "nl": "auto"
+        },
+        {
+          "nl": "tuin"
+        },
+        {
+          "nl": "keuken"
+        },
+        {
+          "nl": "blauw"
+        },
+        {
+          "nl": "koud"
+        },
+        {
+          "nl": "leuk"
+        },
+        {
+          "nl": "uit"
+        },
+        {
+          "nl": "bruin"
+        },
+        {
+          "nl": "jouw"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "au of ou?",
+      "en": "Which spelling?",
+      "instruction": "Both sound the same — which one is right?",
+      "items": [
+        {
+          "q": "de __to (car)",
+          "options": [
+            "au",
+            "ou"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed is: de auto.",
+            "en": "Correct: de auto."
+          }
+        },
+        {
+          "q": "k__d (cold)",
+          "options": [
+            "au",
+            "ou"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: koud.",
+            "en": "Correct: koud."
+          }
+        },
+        {
+          "q": "bl__w (blue)",
+          "options": [
+            "au",
+            "ou"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed is: blauw.",
+            "en": "Correct: blauw."
+          }
+        },
+        {
+          "q": "het t__w (rope)",
+          "options": [
+            "au",
+            "ou"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: het touw.",
+            "en": "Correct: het touw."
+          }
+        }
+      ]
+    }
+  ]
+}
