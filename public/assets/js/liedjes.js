@@ -92,6 +92,13 @@
     $(".ld-offset").textContent = `${cur && cur.offset >= 0 ? "+" : ""}${(cur ? cur.offset : 0).toFixed(1)} s`;
   }
 
+  // scroll the lyrics box (not the page) so this line sits about a third from the top.
+  // Measured on screen: offsetTop counts from the card, not from the box, and scrolled the line out of view.
+  function scrollToLine(el) {
+    const box = $(".ld-lines");
+    const top = box.scrollTop + el.getBoundingClientRect().top - box.getBoundingClientRect().top - box.clientHeight * 0.3;
+    box.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
   // follow the video
   let lastIdx = -2, raf = 0;
   function tick() {
@@ -104,7 +111,7 @@
     lastIdx = idx;
     root.querySelectorAll(".ld-line").forEach((li, i) => { li.classList.toggle("is-now", i === idx); li.classList.toggle("is-past", i < idx); });
     const el = root.querySelector(`.ld-line[data-i="${idx}"]`);
-    if (el) { const box = $(".ld-lines"); box.scrollTo({ top: el.offsetTop - box.clientHeight * 0.3, behavior: "smooth" }); }
+    if (el) scrollToLine(el);
   }
 
   /* ---------------- open a song ---------------- */
@@ -180,7 +187,7 @@
     if (!tl) return;
     const el = root.querySelector(`.ld-line[data-i="${tl[1]}"]`);
     el.classList.add("is-next-sync");
-    const box = $(".ld-lines"); box.scrollTo({ top: el.offsetTop - box.clientHeight * 0.3, behavior: "smooth" });
+    scrollToLine(el);
   }
   function startSync() {
     if (!cur || !cur.lines.some((l) => l.text)) return;
