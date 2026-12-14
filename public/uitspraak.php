@@ -33,7 +33,11 @@ $lessonLink = function (string $id) use ($themes): string {
     return '<span class="lesson-chip is-locked" title="Binnenkort · Coming soon">' . icon('lock') . $label . '</span>';
 };
 
-page_start('Uitspraak · Pronunciation', ['back' => '/', 'styles' => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'], 'scripts' => ['/assets/js/uitspraak.js']]);
+page_start('Uitspraak · Pronunciation', [
+    'og_title' => 'Uitspraak · Dutch pronunciation',
+    'description' => 'Every Dutch letter and sound, with examples — listen to it in Dutch, then say it yourself.',
+    'og_image' => 'uitspraak',
+    'back' => '/', 'styles' => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'], 'scripts' => ['/assets/js/uitspraak.js']]);
 ?>
   <main id="main">
     <section class="lesson-hero">

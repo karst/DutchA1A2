@@ -170,6 +170,49 @@ function not_found(string $message = 'Deze pagina bestaat niet · This page does
     exit;
 }
 
+/** The site's own address (https://dutch.glidersho.me), for link previews. APP_URL overrides it. */
+function site_url(): string
+{
+    $env = getenv('APP_URL');
+    if ($env) {
+        return rtrim($env, '/');
+    }
+    $proto = $_SERVER['HTTP_X_FORWARDED_PROTO'] ?? ((!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http');
+    $proto = str_contains($proto, 'https') ? 'https' : 'http';
+    $host  = $_SERVER['HTTP_X_FORWARDED_HOST'] ?? $_SERVER['HTTP_HOST'] ?? 'localhost';
+    $host  = preg_replace('/[^A-Za-z0-9.\-:\[\]]/', '', explode(',', $host)[0]);
+    return $proto . '://' . $host;
+}
+
+/**
+ * Open Graph / Twitter tags, so a pasted link shows a preview card (Discord, Telegram, WhatsApp, Signal, Slack …).
+ * $image is a file name in /assets/og/ without .png.
+ */
+function og_tags(string $title, string $description, string $image = 'home'): string
+{
+    $base = site_url();
+    $path = strtok($_SERVER['REQUEST_URI'] ?? '/', '#');
+    $img  = is_file(__DIR__ . "/../assets/og/$image.png") ? $image : 'home';
+    $tags = [
+        ['name', 'description', $description],
+        ['property', 'og:type', 'website'],
+        ['property', 'og:site_name', 'Leer NL · Dutch A1–A2'],
+        ['property', 'og:title', $title],
+        ['property', 'og:description', $description],
+        ['property', 'og:url', $base . $path],
+        ['property', 'og:image', "$base/assets/og/$img.png"],
+        ['property', 'og:image:width', '1200'],
+        ['property', 'og:image:height', '630'],
+        ['property', 'og:image:alt', $title],
+        ['property', 'og:locale', 'en_GB'],
+        ['name', 'twitter:card', 'summary_large_image'],
+        ['name', 'twitter:title', $title],
+        ['name', 'twitter:description', $description],
+        ['name', 'twitter:image', "$base/assets/og/$img.png"],
+    ];
+    return implode("\n", array_map(fn($t) => '  <meta ' . $t[0] . '="' . h($t[1]) . '" content="' . h($t[2]) . '">', $tags)) . "\n";
+}
+
 function page_start(string $title, array $opts = []): void
 {
     $back    = $opts['back'] ?? null;
@@ -183,7 +226,7 @@ function page_start(string $title, array $opts = []): void
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= h($title) ?> · Leer Nederlands</title>
-  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
+<?= og_tags($opts['og_title'] ?? $title, $opts['description'] ?? 'Learn Dutch basics (A1–A2) as an English speaker: listen, repeat and practise with short audio lessons.', $opts['og_image'] ?? 'home') ?>  <meta name="theme-color" content="#fff8f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a120e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>

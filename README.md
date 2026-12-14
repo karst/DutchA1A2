@@ -51,6 +51,13 @@ Each push also gets its own tag, `:sha-<short commit hash>` (visible under **Pac
 To go back to an earlier build, temporarily set `image: ghcr.io/karst/dutcha1a2:sha-abc1234`.
 Tagging a release (`git tag v1.0.0 && git push --tags`) is possible too, but never required.
 
+### Link previews (Discord, Telegram, WhatsApp …)
+
+Every page has Open Graph tags with its own preview image (`public/assets/og/`, made by `tools/og/make_og.py` —
+re-run it after adding lessons). The site works out its public address from the request (also behind Cloudflare
+or another proxy). If previews show the wrong address, set it in the compose file:
+`environment: - APP_URL=https://dutch.example.org`.
+
 ### Health check
 
 The container reports healthy via `GET /healthz.php` → `ok`. Check with `docker ps`.

@@ -16,7 +16,11 @@ if (!$theme) {
 
 $ready = count(array_filter($theme['lessons'], fn($l) => !empty($l['ready'])));
 
-page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], ['back' => '/', 'styles' => ['/assets/css/lesson.css']]);
+page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], [
+    'og_title'    => 'Thema ' . $theme['id'] . ' · ' . $theme['nl'],
+    'description' => $theme['en'] . ' — ' . $ready . ' Dutch ' . $theme['level'] . ' lessons with audio, for English speakers.',
+    'og_image'    => 'thema-' . (int) $theme['id'],
+    'back' => '/', 'styles' => ['/assets/css/lesson.css']]);
 ?>
   <main id="main">
     <section class="lesson-hero">

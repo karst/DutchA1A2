@@ -27,6 +27,9 @@ $byLesson = [];
 foreach ($words as $w) { $byLesson[$w['lesson']][] = $w; }
 
 page_start('Zinnenmixer · Sentence mixer', [
+    'og_title'    => 'Zinnenmixer · Dutch sentence game',
+    'description' => 'Record Dutch words in your own voice — the game mixes them into new sentences to translate, type or write down.',
+    'og_image'    => 'spel',
     'back'    => '/',
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
     'scripts' => ['/assets/js/spel.js'],

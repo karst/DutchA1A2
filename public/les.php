@@ -27,6 +27,10 @@ foreach (lesson_order($themes) as $l) {
 }
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
+    'og_title'    => 'Les ' . $lesson['number'] . ' · ' . $lesson['nl'],
+    'description' => $lesson['en'] . ' — Thema ' . (int) $theme['id'] . ' (' . $theme['nl'] . '), Dutch '
+                   . $theme['level'] . '.' . (!empty($lesson['goals']) ? ' ' . implode(' · ', $lesson['goals']) . '.' : ''),
+    'og_image'    => $id,
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
     'scripts' => ['/assets/js/lesson.js'],
