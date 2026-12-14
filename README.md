@@ -132,6 +132,10 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 - **Shape:** the expressive corner scale (up to 48 px) plus generated shapes (cookie, clover, sunny, flower) that morph on interaction.
 - **Motion:** spring-style easing; buttons morph from round to squarer when pressed. Respects `prefers-reduced-motion`.
 - **Type:** Roboto Flex with emphasised weights/widths for headlines.
+- **Navigation:** the same top app bar on every page — menu (phones/tablets), back, brand, points. The menu is a
+  navigation rail on the left from 1024 px and a modal drawer from the left below that (`app_shell()` in
+  `layout.php`; the home page gets it through `index.php`). Items: Home, Lessen, Spel, Uitspraak, Woorden,
+  Voortgang (floppy-disk icon), plus the Langzaam and light/dark switches.
 
 ## Vocabulary: dictionary, crossword, Duolingo
 

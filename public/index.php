@@ -13,5 +13,6 @@ $tags = og_tags(
 );
 // replace the plain description with the full set of tags
 $html = preg_replace('~^\s*<meta name="description"[^>]*>\n~m', alias_meta() . points_meta() . $tags, $html, 1);
+$html = str_replace('  <!-- app-shell -->' . "\n", app_shell(null), $html);
 header('Content-Type: text/html; charset=utf-8');
 echo $html;

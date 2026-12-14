@@ -496,6 +496,9 @@
     const dark = isDark();
     toggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
     toggle.querySelector("use").setAttribute("href", `${ICONS}#${dark ? "light_mode" : "dark_mode"}`);
+    const nl = toggle.querySelector(".theme-nl"), en = toggle.querySelector(".theme-en");
+    if (nl) nl.textContent = dark ? "Licht" : "Donker";
+    if (en) en.textContent = dark ? "Light mode" : "Dark mode";
     document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
       m.setAttribute("content", dark ? "#1a120e" : "#fff8f5");
     });
@@ -508,6 +511,30 @@
     mq.addEventListener("change", syncToggle);
     syncToggle();
   }
+
+  /* ---------------- Navigation: drawer on small screens, rail on desktop ---------------- */
+  (function navigation() {
+    const nav = document.getElementById("app-nav"), btn = document.querySelector(".nav-toggle"), scrim = document.querySelector(".nav-scrim");
+    if (!nav || !btn) return;
+    const wide = window.matchMedia("(min-width: 1024px)");
+    const isOpen = () => root.classList.contains("nav-open");
+    const sync = () => { if (wide.matches || isOpen()) nav.removeAttribute("inert"); else nav.setAttribute("inert", ""); };
+    function set(open, focus = true) {
+      root.classList.toggle("nav-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      if (scrim) scrim.hidden = !open;
+      sync();
+      if (open && focus) (nav.querySelector('[aria-current="page"]') || nav.querySelector("a")).focus();
+      else if (!open && focus && nav.contains(document.activeElement)) btn.focus();
+    }
+    btn.addEventListener("click", () => set(!isOpen()));
+    nav.querySelector(".nav-close")?.addEventListener("click", () => set(false));
+    scrim?.addEventListener("click", () => set(false));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isOpen()) set(false); });
+    nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { if (isOpen()) set(false, false); }));
+    wide.addEventListener("change", () => { if (isOpen()) set(false, false); sync(); });
+    sync();
+  })();
 
   /* ---------------- Top app bar ---------------- */
   const bar = document.getElementById("topbar");

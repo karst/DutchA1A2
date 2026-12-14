@@ -394,3 +394,65 @@ button.is-locked:disabled { opacity: .6; }
 }
 @media (max-width: 400px) { .brand__text { display: none; } }
 .points-chip { flex: none; }
+
+/* ==========================================================================
+   Navigation — same on every page. Phones/tablets: a drawer from the left,
+   opened with the menu button. Desktop (≥1024px): a navigation rail on the left.
+   ========================================================================== */
+.nav-toggle { margin-inline-start: -4px; }
+.top-back + .brand, .nav-toggle + .brand { margin-inline-start: 0; }
+.app-nav {
+  position: fixed; z-index: 40; top: 0; bottom: 0; left: 0;
+  width: min(320px, 86vw); padding: 12px; display: flex; flex-direction: column; gap: 8px;
+  background: var(--md-sys-color-surface-container-low); color: var(--md-sys-color-on-surface);
+  border-radius: 0 var(--md-sys-shape-corner-extra-large) var(--md-sys-shape-corner-extra-large) 0;
+  transform: translateX(-105%); visibility: hidden; overflow-y: auto; overscroll-behavior: contain;
+  transition: transform 320ms var(--md-sys-motion-spring-default-spatial, cubic-bezier(.3,1.2,.4,1)), visibility 0s linear 320ms;
+}
+html.nav-open .app-nav { transform: none; visibility: visible; transition: transform 320ms var(--md-sys-motion-spring-default-spatial, cubic-bezier(.3,1.2,.4,1)), visibility 0s; box-shadow: 0 8px 32px rgb(0 0 0 / .18); }
+.nav-scrim { position: fixed; inset: 0; z-index: 39; background: rgb(0 0 0 / .32); }
+.nav-scrim[hidden] { display: none; }
+html.nav-open { overflow: hidden; }
+.app-nav__head { display: flex; align-items: center; justify-content: space-between; padding: 4px 4px 8px 16px; }
+.app-nav__head b { color: var(--md-sys-color-primary); }
+.app-nav__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.app-nav__item {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 0 16px;
+  border: 0; background: transparent; color: var(--md-sys-color-on-surface-variant);
+  font: inherit; font-weight: 600; text-decoration: none; text-align: left; cursor: pointer;
+  border-radius: var(--md-sys-shape-corner-full);
+}
+.app-nav__icon { display: grid; place-items: center; flex: none; }
+.app-nav__item .icon { width: 24px; height: 24px; fill: currentColor; }
+.app-nav__label { display: grid; line-height: 1.25; }
+.app-nav__en { font-weight: 400; font-size: .8125rem; opacity: .8; }
+.app-nav__item[aria-current="page"] { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.app-nav__item[aria-pressed="true"] { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.app-nav__settings { margin-top: auto; display: grid; gap: 2px; padding-top: 8px; border-top: 1px solid var(--md-sys-color-outline-variant); }
+
+@media (min-width: 1024px) {
+  body { padding-left: 96px; }
+  .nav-toggle, .nav-scrim, .app-nav__head { display: none !important; }
+  html.nav-open { overflow: auto; }
+  .app-nav {
+    width: 96px; padding: 20px 8px 16px; gap: 4px; transform: none; visibility: visible; border-radius: 0; box-shadow: none !important;
+    background: var(--md-sys-color-surface); border-right: 1px solid var(--md-sys-color-surface-container-high); transition: none;
+  }
+  .app-nav__list { gap: 6px; }
+  .app-nav__item {
+    flex-direction: column; justify-content: center; gap: 4px; min-height: 0; padding: 2px 0 6px;
+    text-align: center; font-size: .75rem; letter-spacing: .01em; background: transparent !important; border-radius: var(--md-sys-shape-corner-medium);
+  }
+  .app-nav__icon {
+    width: 56px; height: 32px; border-radius: var(--md-sys-shape-corner-full);
+    transition: background-color 200ms, width 250ms var(--md-sys-motion-spring-fast-spatial, ease);
+  }
+  .app-nav__item:hover .app-nav__icon { background: var(--md-sys-color-surface-container-high); }
+  .app-nav__label { justify-items: center; }
+  .app-nav__en { display: none; }
+  .app-nav__item[aria-current="page"] { color: var(--md-sys-color-on-surface); }
+  .app-nav__item[aria-current="page"] .app-nav__icon { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+  .app-nav__item[aria-pressed="true"] .app-nav__icon { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+  .app-nav__settings { gap: 6px; border-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .app-nav { transition: none !important; } }

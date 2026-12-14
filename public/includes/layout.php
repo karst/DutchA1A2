@@ -312,6 +312,72 @@ function points_chip(): string
     return '<a class="points-chip state-layer" href="/#mijlpalen" data-points-chip aria-label="Punten · Points" title="Punten · Points">' . icon('star') . '<span class="points-chip__n">0</span></a>';
 }
 
+/**
+ * The same top bar + navigation on every page (home included, via index.php).
+ * Top bar: [menu (phones/tablets)] [back] [brand] … [points]. Navigation: a rail on the left on
+ * desktop, a drawer from the left on smaller screens (Material 3) — same element, styled per width.
+ */
+function nav_current(): string
+{
+    $script = $_SERVER['SCRIPT_NAME'] ?? '';
+    if ($script === '/index.php' || $script === '/') { return 'home'; }
+    $page = basename($script, '.php');
+    return match ($page) {
+        'thema', 'les' => 'lessen',
+        'spellen', 'spel', 'station', 'kruiswoord' => 'spel',
+        'uitspraak' => 'uitspraak',
+        'woordenboek' => 'woorden',
+        'voortgang' => 'voortgang',
+        default => '',
+    };
+}
+
+function app_shell(?string $back = null): string
+{
+    $cur = nav_current();
+    $items = [
+        ['home', '/', 'home', 'Home', 'Start page'],
+        ['lessen', '/#levels', 'school', 'Lessen', 'Lessons'],
+        ['spel', '/spellen.php', 'casino', 'Spel', 'Games'],
+        ['uitspraak', '/uitspraak.php', 'record_voice_over', 'Uitspraak', 'Pronunciation'],
+        ['woorden', '/woordenboek.php', 'menu_book', 'Woorden', 'Dictionary'],
+        ['voortgang', '/voortgang.php', 'save', 'Voortgang', 'Save progress'],
+    ];
+    $o = '  <header class="top-app-bar" id="topbar">' . "\n";
+    $o .= '    <button class="icon-btn state-layer nav-toggle" type="button" aria-controls="app-nav" aria-expanded="false" aria-label="Menu">' . icon('menu') . '</button>' . "\n";
+    if ($back) {
+        $o .= '    <a class="icon-btn state-layer top-back" href="' . h($back) . '" aria-label="Terug · Back">' . icon('arrow_back') . '</a>' . "\n";
+    }
+    $o .= '    <a class="brand" href="/" aria-label="Leer Nederlands — home">'
+        . '<svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><path data-shape="cookie9"/></svg>'
+        . '<span class="brand__text">Leer <span>NL</span></span></a>' . "\n";
+    $o .= '    <div class="top-app-bar__spacer"></div>' . "\n";
+    $o .= '    ' . points_chip() . "\n";
+    $o .= '  </header>' . "\n";
+    $o .= '  <div class="nav-scrim" hidden></div>' . "\n";
+    $o .= '  <nav class="app-nav" id="app-nav" aria-label="Menu">' . "\n";
+    $o .= '    <div class="app-nav__head"><span class="title-medium">Leer <b>NL</b></span>'
+        . '<button class="icon-btn state-layer nav-close" type="button" aria-label="Sluiten · Close">' . icon('close') . '</button></div>' . "\n";
+    $o .= '    <ul class="app-nav__list">' . "\n";
+    foreach ($items as [$key, $href, $ic, $nl, $en]) {
+        $here = $key === $cur ? ' aria-current="page"' : '';
+        $o .= '      <li><a class="app-nav__item state-layer" href="' . h($href) . '"' . $here . '>'
+            . '<span class="app-nav__icon">' . icon($ic) . '</span>'
+            . '<span class="app-nav__label"><span lang="nl">' . h($nl) . '</span><span class="app-nav__en">' . h($en) . '</span></span></a></li>' . "\n";
+    }
+    $o .= '    </ul>' . "\n";
+    $o .= '    <div class="app-nav__settings">' . "\n";
+    $o .= '      <button class="app-nav__item state-layer slow-toggle" type="button" aria-pressed="false" title="Langzaam · Slow playback (75%)">'
+        . '<span class="app-nav__icon">' . icon('slow_motion_video') . '</span>'
+        . '<span class="app-nav__label"><span lang="nl">Langzaam</span><span class="app-nav__en">Slow audio</span></span></button>' . "\n";
+    $o .= '      <button class="app-nav__item state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Licht / donker · Light / dark (not saved)">'
+        . '<span class="app-nav__icon">' . icon('dark_mode', 'icon icon--dark') . '</span>'
+        . '<span class="app-nav__label"><span lang="nl" class="theme-nl">Donker</span><span class="app-nav__en theme-en">Dark mode</span></span></button>' . "\n";
+    $o .= '    </div>' . "\n";
+    $o .= '  </nav>' . "\n";
+    return $o;
+}
+
 function og_tags(string $title, string $description, string $image = 'home'): string
 {
     $base = site_url();
@@ -373,24 +439,7 @@ function page_start(string $title, array $opts = []): void
 </head>
 <body<?= $unlock ? ' data-unlock-page="' . h($unlock) . '"' : '' ?>>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="top-app-bar" id="topbar">
-<?php if ($back): ?>
-    <a class="icon-btn state-layer" href="<?= h($back) ?>" aria-label="Terug · Back"><?= icon('arrow_back') ?></a>
-<?php endif; ?>
-    <a class="brand" href="/" aria-label="Leer Nederlands — home">
-      <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><path data-shape="cookie9"/></svg>
-      <span class="brand__text">Leer <span>NL</span></span>
-    </a>
-    <div class="top-app-bar__spacer"></div>
-    <button class="icon-btn state-layer slow-toggle" type="button" aria-pressed="false" aria-label="Langzaam · Slow playback" title="Langzaam · Slow playback (75%)"><?= icon('slow_motion_video') ?></button>
-    <a class="btn btn--text btn--sm state-layer top-link" href="/spellen.php"><?= icon('casino') ?><span>Spel</span></a>
-    <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
-    <a class="btn btn--text btn--sm state-layer top-link top-link--dict" href="/woordenboek.php"><?= icon('menu_book') ?><span>Woorden</span></a>
-    <?= points_chip() ?>
-    <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
-      <?= icon('dark_mode', 'icon icon--dark') ?>
-    </button>
-  </header>
+<?= app_shell($back) ?>
 <?php
 }
 
