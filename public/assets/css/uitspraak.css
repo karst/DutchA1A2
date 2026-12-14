@@ -1,0 +1,47 @@
+/* ==========================================================================
+   Uitspraak · Pronunciation page + shared audio-pair buttons
+   ========================================================================== */
+
+.legend {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; padding: 20px 24px;
+  background: var(--md-sys-color-surface-container); border-radius: var(--md-sys-shape-corner-extra-large);
+}
+@media (max-width: 700px) { .legend { grid-template-columns: 1fr; } }
+.legend__item { display: flex; gap: 14px; align-items: center; }
+.legend__btn { flex: none; cursor: default; }
+
+.section-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.pron-section { scroll-margin-top: 88px; }
+.lesson-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 4px; }
+.lesson-chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 14px 6px 10px;
+  border-radius: var(--md-sys-shape-corner-small); text-decoration: none; font-weight: 600; font-size: .875rem;
+  background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container);
+  transition: border-radius var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial);
+}
+.lesson-chip:hover { border-radius: var(--md-sys-shape-corner-large); }
+.lesson-chip .icon { width: 18px; height: 18px; }
+.lesson-chip.is-locked { background: var(--md-sys-color-surface-container-highest); color: var(--md-sys-color-on-surface-variant); opacity: .75; }
+
+.pron-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.pron-grid--letters { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.pron-card { gap: 8px; padding: 16px 16px 18px; background: var(--md-sys-color-surface-container-low); border-radius: var(--md-sys-shape-corner-extra-large); }
+.pron-card__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pron-card__show { position: relative; display: grid; place-items: center; min-width: 72px; height: 72px; padding: 0 6px; }
+.pron-card__show svg { position: absolute; inset: 0; width: 72px; height: 72px; margin: auto; }
+.pron-card__show path { fill: var(--md-sys-color-primary-container); }
+.pron-card__show > span { position: relative; font-size: 1.75rem; font-weight: 900; font-stretch: 115%; color: var(--md-sys-color-on-primary-container); white-space: nowrap; }
+.pron-card--letter .pron-card__show > span { font-size: 1.6rem; letter-spacing: .04em; }
+.pron-card:nth-child(3n+2) .pron-card__show path { fill: var(--md-sys-color-tertiary-container); }
+.pron-card:nth-child(3n+2) .pron-card__show > span { color: var(--md-sys-color-on-tertiary-container); }
+.pron-card:nth-child(3n) .pron-card__show path { fill: var(--md-sys-color-secondary-container); }
+.pron-card:nth-child(3n) .pron-card__show > span { color: var(--md-sys-color-on-secondary-container); }
+.pron-card__show svg { transition: transform var(--md-sys-motion-spring-slow-spatial-duration) var(--md-sys-motion-spring-slow-spatial); }
+.pron-card:hover .pron-card__show svg { transform: rotate(40deg) scale(1.05); }
+.pron-card__name { font-size: 1.25rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pron-card__name .say-hint { font-size: .875rem; margin: 0; }
+.pron-card__word .nl { font-size: 1.25rem; }
+.pron-card__tip { color: var(--md-sys-color-on-surface-variant); }
+.pron-card__lesson { margin-top: 2px; }
+

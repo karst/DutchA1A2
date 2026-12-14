@@ -1,31 +1,70 @@
 <?php
 /**
- * Recording checklist: lists every audio file the lessons expect,
- * whether it exists yet, and a recording script for what's missing.
+ * Recording checklist: every audio file the site expects, per page/lesson and per version
+ * (Dutch without accent / English accent), whether it exists yet, and a downloadable
+ * recording script (?script=1) with only the missing lines.
  */
 declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $themes = load_json('themes.json') ?? not_found();
-$rows = [];
-$totalMissing = 0;
-$total = 0;
+
+$VARIANTS = [
+    'native' => ['nl' => 'Zonder accent', 'en' => 'Dutch, no accent — for listening', 'suffix' => 'nl', 'icon' => 'hearing'],
+    'accent' => ['nl' => 'Met accent', 'en' => 'English accent — for repeating', 'suffix' => 'accent', 'icon' => 'record_voice_over'],
+];
+
+// Collect groups: pronunciation page first, then lessons.
+$groups = [];
+$uitspraak = load_json('uitspraak.json');
+if ($uitspraak) {
+    $groups[] = ['id' => 'uitspraak', 'title' => 'Uitspraak · Pronunciation page', 'needs' => uitspraak_audio_needs($uitspraak)];
+}
 foreach ($themes['themes'] as $theme) {
     foreach ($theme['lessons'] as $meta) {
         $lesson = load_json('lessons/' . $meta['id'] . '.json');
-        if (!$lesson) {
-            continue;
+        if ($lesson) {
+            $groups[] = ['id' => $meta['id'], 'title' => $meta['number'] . ' ' . $meta['nl'], 'needs' => lesson_audio_needs($lesson)];
         }
-        $items = [];
-        foreach (lesson_audio_texts($lesson) as $slug => $text) {
-            $file = $meta['id'] . '/' . $slug . '.mp3';
-            $exists = is_file(AUDIO_DIR . '/' . $file);
-            $items[] = ['text' => $text, 'file' => $file, 'exists' => $exists];
-            $total++;
-            $totalMissing += $exists ? 0 : 1;
-        }
-        $rows[] = ['meta' => $meta, 'items' => $items];
     }
+}
+
+$total = 0;
+$done = 0;
+foreach ($groups as &$g) {
+    foreach ($g['needs'] as $variant => $items) {
+        $rows = [];
+        foreach ($items as $slug => $text) {
+            $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
+            $rows[] = ['text' => $text, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists];
+            $total++;
+            $done += $exists ? 1 : 0;
+        }
+        $g['rows'][$variant] = $rows;
+    }
+}
+unset($g);
+
+// Plain-text recording script with only the missing lines.
+if (isset($_GET['script'])) {
+    header('Content-Type: text/plain; charset=utf-8');
+    header('Content-Disposition: attachment; filename="opnamescript.txt"');
+    echo "OPNAMESCRIPT · RECORDING SCRIPT — only lines that are still missing\n";
+    echo "Make one recording per block, named as shown. Read the lines in order,\n";
+    echo "about 1 second of silence between lines. Don't read the === titles.\n";
+    foreach ($groups as $g) {
+        foreach ($VARIANTS as $variant => $v) {
+            $missing = array_values(array_filter($g['rows'][$variant] ?? [], fn($r) => !$r['exists']));
+            if (!$missing) {
+                continue;
+            }
+            echo "\n=== {$g['title']} — {$v['nl']} ({$v['en']}) — " . count($missing) . " lines → {$g['id']}-{$v['suffix']}.wav ===\n";
+            foreach ($missing as $i => $r) {
+                printf("%3d. %s\n", $i + 1, $r['text']);
+            }
+        }
+    }
+    exit;
 }
 
 page_start('Opnames · Recordings', ['back' => '/', 'styles' => ['/assets/css/lesson.css']]);
@@ -35,25 +74,34 @@ page_start('Opnames · Recordings', ['back' => '/', 'styles' => ['/assets/css/le
       <div class="container">
         <p class="label-large eyebrow">Voor de maker · For the author</p>
         <h1 class="display-small">Opnames</h1>
-        <p class="body-large en"><?= $total - $totalMissing ?> / <?= $total ?> recordings done. Record one file per lesson, in this order,
-          with about one second of silence between lines.</p>
+        <p class="body-large en"><?= $done ?> / <?= $total ?> recordings done.
+          Every text has two versions: <b><?= icon('hearing') ?> zonder accent</b> (a Dutch speaker, used for listening) and
+          <b><?= icon('record_voice_over') ?> met accent</b> (English accent, used for repeating).</p>
+        <p><a class="btn btn--filled state-layer" href="/opnames.php?script=1"><?= icon('mic') ?> Opnamescript · Download recording script</a></p>
       </div>
     </section>
     <div class="container lesson-body">
-<?php foreach ($rows as $row):
-    $missing = array_filter($row['items'], fn($i) => !$i['exists']); ?>
+<?php foreach ($groups as $g): ?>
       <section class="card rec-card">
-        <h2 class="title-large"><?= h($row['meta']['number']) ?> <span lang="nl"><?= h($row['meta']['nl']) ?></span></h2>
-        <p class="body-medium en"><?= count($row['items']) - count($missing) ?> / <?= count($row['items']) ?> klaar · done — folder <code>public/audio/<?= h($row['meta']['id']) ?>/</code></p>
-        <ol class="rec-list body-medium">
-<?php foreach ($row['items'] as $item): ?>
-          <li class="<?= $item['exists'] ? 'is-done' : '' ?>">
-            <?= icon($item['exists'] ? 'check_circle' : 'mic') ?>
-            <span class="rec-list__text" lang="nl"><?= h($item['text']) ?></span>
-            <code><?= h(basename($item['file'])) ?></code>
-          </li>
+        <h2 class="title-large"><?= h($g['title']) ?></h2>
+<?php foreach ($VARIANTS as $variant => $v):
+    $rows = $g['rows'][$variant] ?? [];
+    if (!$rows) { continue; }
+    $ok = count(array_filter($rows, fn($r) => $r['exists'])); ?>
+        <details class="rec-variant"<?= $ok < count($rows) ? ' open' : '' ?>>
+          <summary class="title-medium"><?= icon($v['icon']) ?> <?= h($v['nl']) ?> · <span class="en"><?= h($v['en']) ?></span>
+            — <?= $ok ?> / <?= count($rows) ?> <span class="en body-medium">(<?= h($g['id']) ?>-<?= h($v['suffix']) ?>.wav)</span></summary>
+          <ol class="rec-list body-medium">
+<?php foreach ($rows as $r): ?>
+            <li class="<?= $r['exists'] ? 'is-done' : '' ?>">
+              <?= icon($r['exists'] ? 'check_circle' : 'mic') ?>
+              <span class="rec-list__text" lang="nl"><?= h($r['text']) ?></span>
+              <code><?= h($r['file']) ?></code>
+            </li>
 <?php endforeach; ?>
-        </ol>
+          </ol>
+        </details>
+<?php endforeach; ?>
       </section>
 <?php endforeach; ?>
     </div>

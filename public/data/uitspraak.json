@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "id": "alfabet",
+      "nl": "Het alfabet",
+      "en": "The alphabet — how you say each letter, with an example word",
+      "intro": "This is how Dutch people say the letters, for example when they spell a name: 'J-U-L-I-A' sounds like 'yay-ew-el-ee-aah'.",
+      "lessons": ["t1-05"],
+      "style": "letters",
+      "items": [
+        { "show": "A a", "name": "aa",  "say": "aah",  "nl": "aa — aap",          "word": "aap",       "en": "monkey" },
+        { "show": "B b", "name": "bee", "say": "bay",  "nl": "bee — boek",        "word": "boek",      "en": "book" },
+        { "show": "C c", "name": "cee", "say": "say",  "nl": "cee — cola",        "word": "cola",      "en": "cola", "tip": "c sounds like k (cola) or s (cent)" },
+        { "show": "D d", "name": "dee", "say": "day",  "nl": "dee — dag",         "word": "dag",       "en": "day · hello" },
+        { "show": "E e", "name": "ee",  "say": "ay",   "nl": "ee — Engeland",     "word": "Engeland",  "en": "England" },
+        { "show": "F f", "name": "ef",  "say": "ef",   "nl": "ef — fiets",        "word": "fiets",     "en": "bicycle" },
+        { "show": "G g", "name": "gee", "say": "khay", "nl": "gee — goed",        "word": "goed",      "en": "good", "tip": "a rough 'kh', like Scottish 'loch'" },
+        { "show": "H h", "name": "haa", "say": "haah", "nl": "haa — huis",        "word": "huis",      "en": "house" },
+        { "show": "I i", "name": "ie",  "say": "ee",   "nl": "ie — ik",           "word": "ik",        "en": "I" },
+        { "show": "J j", "name": "jee", "say": "yay",  "nl": "jee — ja",          "word": "ja",        "en": "yes", "tip": "j sounds like English y" },
+        { "show": "K k", "name": "kaa", "say": "kaah", "nl": "kaa — kind",        "word": "kind",      "en": "child" },
+        { "show": "L l", "name": "el",  "say": "el",   "nl": "el — laat",         "word": "laat",      "en": "late" },
+        { "show": "M m", "name": "em",  "say": "em",   "nl": "em — moeder",       "word": "moeder",    "en": "mother" },
+        { "show": "N n", "name": "en",  "say": "en",   "nl": "en — naam",         "word": "naam",      "en": "name" },
+        { "show": "O o", "name": "oo",  "say": "oh",   "nl": "oo — opa",          "word": "opa",       "en": "grandfather" },
+        { "show": "P p", "name": "pee", "say": "pay",  "nl": "pee — pen",         "word": "pen",       "en": "pen" },
+        { "show": "Q q", "name": "kuu", "say": "kew",  "nl": "kuu — quiz",        "word": "quiz",      "en": "quiz", "tip": "qu sounds like 'kw'" },
+        { "show": "R r", "name": "er",  "say": "er",   "nl": "er — rood",         "word": "rood",      "en": "red", "tip": "always pronounce the r — rolled or in the throat" },
+        { "show": "S s", "name": "es",  "say": "es",   "nl": "es — sok",          "word": "sok",       "en": "sock" },
+        { "show": "T t", "name": "tee", "say": "tay",  "nl": "tee — trein",       "word": "trein",     "en": "train" },
+        { "show": "U u", "name": "uu",  "say": "ew",   "nl": "uu — uur",          "word": "uur",       "en": "hour", "tip": "say 'ee' and round your lips" },
+        { "show": "V v", "name": "vee", "say": "vay",  "nl": "vee — vader",       "word": "vader",     "en": "father" },
+        { "show": "W w", "name": "wee", "say": "vway", "nl": "wee — water",       "word": "water",     "en": "water", "tip": "between English v and w" },
+        { "show": "X x", "name": "iks", "say": "iks",  "nl": "iks — taxi",        "word": "taxi",      "en": "taxi" },
+        { "show": "Y y", "name": "griekse ij", "say": "KHREEK-suh eye", "nl": "griekse ij — yoghurt", "word": "yoghurt", "en": "yogurt", "tip": "also called 'i-grec' (ee-KHREK)" },
+        { "show": "Z z", "name": "zet", "say": "zet",  "nl": "zet — zoon",        "word": "zoon",      "en": "son" }
+      ]
+    },
+    {
+      "id": "klinkers",
+      "nl": "Klinkers: lang en kort",
+      "en": "Vowels: long and short",
+      "intro": "A double letter is long (aa, ee, oo, uu). A single letter before a consonant is short. The difference changes the meaning: maan (moon) is not man (man).",
+      "lessons": ["t1-03"],
+      "items": [
+        { "show": "aa", "nl": "aa — maan", "word": "maan", "en": "moon",  "say": "aah", "tip": "the middle 'a' in 'banana' (ba-NAAH-na), or 'spa' — open and long" },
+        { "show": "a",  "nl": "a — man",   "word": "man",  "en": "man",   "say": "ah",  "tip": "short and dark, like 'a' in 'father' cut short" },
+        { "show": "ee", "nl": "ee — been", "word": "been", "en": "leg",   "say": "ay",  "tip": "'ay' in 'day', without sliding to 'ee'" },
+        { "show": "e",  "nl": "e — pen",   "word": "pen",  "en": "pen",   "say": "eh",  "tip": "'e' in 'bed'" },
+        { "show": "oo", "nl": "oo — boom", "word": "boom", "en": "tree",  "say": "oh",  "tip": "'o' in 'go', without sliding to 'oo'" },
+        { "show": "o",  "nl": "o — sok",   "word": "sok",  "en": "sock",  "say": "o",   "tip": "'o' in British 'hot'" },
+        { "show": "uu", "nl": "uu — muur", "word": "muur", "en": "wall",  "say": "ew",  "tip": "no exact English sound. Closest: 'ew' in 'few' without the y. Say 'ee', keep your tongue there and round your lips" },
+        { "show": "u",  "nl": "u — bus",   "word": "bus",  "en": "bus",   "say": "uh",  "tip": "'u' in 'hurt', but short" },
+        { "show": "i",  "nl": "i — ik",    "word": "ik",   "en": "I",     "say": "i",   "tip": "'i' in 'bit'" }
+      ]
+    },
+    {
+      "id": "combinaties",
+      "nl": "Klinkercombinaties",
+      "en": "Vowel combinations — two or more letters, one sound",
+      "intro": "Some sounds are spelled with two letters. Two pairs sound exactly the same: ei = ij, and au = ou.",
+      "lessons": ["t1-07", "t1-11"],
+      "items": [
+        { "show": "ie",   "nl": "ie — fiets",  "word": "fiets",  "en": "bicycle",     "say": "ee",      "tip": "'ee' in 'see'", "lesson": "t1-07" },
+        { "show": "oe",   "nl": "oe — boek",   "word": "boek",   "en": "book",        "say": "oo",      "tip": "'oo' in 'food' or 'true' — not the same as uu!", "lesson": "t1-07" },
+        { "show": "ei",   "nl": "ei — trein",  "word": "trein",  "en": "train",       "say": "eye/ay",  "tip": "between 'ay' in 'day' and 'eye' — same sound as ij", "lesson": "t1-07" },
+        { "show": "ij",   "nl": "ij — ijs",    "word": "ijs",    "en": "ice cream",   "say": "eye/ay",  "tip": "same sound as ei; called 'lange ij' (long ij)", "lesson": "t1-07" },
+        { "show": "eu",   "nl": "eu — neus",   "word": "neus",   "en": "nose",        "say": "ur",      "tip": "no English sound: say 'ay' and round your lips tightly", "lesson": "t1-11" },
+        { "show": "ui",   "nl": "ui — huis",   "word": "huis",   "en": "house",       "say": "ow-ew",   "tip": "no English sound: start with the 'u' of 'hut', round your lips and glide toward uu", "lesson": "t1-11" },
+        { "show": "au",   "nl": "au — auto",   "word": "auto",   "en": "car",         "say": "ow",      "tip": "'ow' in 'how', with rounder lips — same sound as ou", "lesson": "t1-11" },
+        { "show": "ou",   "nl": "ou — touw",   "word": "touw",   "en": "rope",        "say": "ow",      "tip": "same sound as au", "lesson": "t1-11" },
+        { "show": "aai",  "nl": "aai — haai",  "word": "haai",   "en": "shark",       "say": "aah-ee",  "tip": "long aa sliding into ee — like 'eye' but longer" },
+        { "show": "ooi",  "nl": "ooi — mooi",  "word": "mooi",   "en": "beautiful",   "say": "oh-ee",   "tip": "long oo sliding into ee" },
+        { "show": "oei",  "nl": "oei — doei",  "word": "doei",   "en": "bye",         "say": "oo-ee",   "tip": "oe sliding into ee — you know this one from lesson 1.2!", "lesson": "t1-02" },
+        { "show": "eeuw", "nl": "eeuw — leeuw","word": "leeuw",  "en": "lion",        "say": "ay-oo",   "tip": "long ee sliding into a soft w" },
+        { "show": "ieuw", "nl": "ieuw — nieuw","word": "nieuw",  "en": "new",         "say": "ee-oo",   "tip": "ie sliding into a soft w" },
+        { "show": "uw",   "nl": "uw — uw naam","word": "uw naam","en": "your name (formal)", "say": "ew-oo", "tip": "uu sliding into a soft w" }
+      ]
+    },
+    {
+      "id": "medeklinkers",
+      "nl": "Medeklinkers",
+      "en": "Consonants that work differently from English",
+      "intro": "Most consonants sound like in English. These are the ones English speakers find tricky.",
+      "lessons": [],
+      "items": [
+        { "show": "g",    "nl": "g — goed",       "word": "goed",     "en": "good",       "say": "kh",     "tip": "a rough sound in the throat, like Scottish 'loch' — never like English 'go'" },
+        { "show": "ch",   "nl": "ch — acht",      "word": "acht",     "en": "eight",      "say": "kh",     "tip": "same sound as g" },
+        { "show": "sch",  "nl": "sch — school",   "word": "school",   "en": "school",     "say": "s-kh",   "tip": "s + kh — not 'sk' and not 'sh'" },
+        { "show": "-isch","nl": "isch — logisch", "word": "logisch",  "en": "logical",    "say": "ees",    "tip": "at the end of a word: just 'ees', the ch is silent" },
+        { "show": "w",    "nl": "w — water",      "word": "water",    "en": "water",      "say": "v/w",    "tip": "between v and w: touch your lower lip lightly with your top teeth" },
+        { "show": "v",    "nl": "v — vader",      "word": "vader",    "en": "father",     "say": "v/f",    "tip": "softer than English v, almost an f" },
+        { "show": "j",    "nl": "j — ja",         "word": "ja",       "en": "yes",        "say": "y",      "tip": "like English y in 'yes'" },
+        { "show": "r",    "nl": "r — rood",       "word": "rood",     "en": "red",        "say": "r",      "tip": "rolled, or in the back of the throat — never silent, also at the end: 'vader'" },
+        { "show": "ng",   "nl": "ng — zingen",    "word": "zingen",   "en": "to sing",    "say": "ng",     "tip": "like 'ng' in 'singer' — no hard g after it" },
+        { "show": "-d",   "nl": "d — kind",       "word": "kind",     "en": "child",      "say": "t",      "tip": "a d at the end of a word sounds like t: 'kint'" },
+        { "show": "-en",  "nl": "en — kinderen",  "word": "kinderen", "en": "children",   "say": "-uh",    "tip": "at the end of a word the n is usually silent: 'KIN-duh-ruh'" },
+        { "show": "sj / -sje", "nl": "sj — meisje", "word": "meisje", "en": "girl",       "say": "sh",     "tip": "sounds like English 'sh'" },
+        { "show": "th",   "nl": "th — thee",      "word": "thee",     "en": "tea",        "say": "t",      "tip": "just a t — Dutch has no English 'th' sound" }
+      ]
+    }
+  ]
+}

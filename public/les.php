@@ -22,7 +22,7 @@ $back    = '/thema.php?t=' . (int) $theme['id'];
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'back'    => $back,
-    'styles'  => ['/assets/css/lesson.css'],
+    'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
     'scripts' => ['/assets/js/lesson.js'],
 ]);
 ?>
@@ -32,6 +32,9 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
         <p class="label-large eyebrow">Thema <?= (int) $theme['id'] ?> · <?= h($theme['nl']) ?> · Les <?= h($lesson['number']) ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($lesson['nl']) ?></span></h1>
         <p class="body-large en"><?= h($lesson['en']) ?></p>
+<?php if (!empty($lesson['uitspraak'])): ?>
+        <p><a class="lesson-chip state-layer" href="/uitspraak.php#<?= h($lesson['uitspraak']) ?>"><?= icon('record_voice_over') ?> Alle klanken · All sounds on the pronunciation page</a></p>
+<?php endif; ?>
 <?php if (!empty($lesson['goals'])): ?>
         <ul class="goals body-medium">
 <?php foreach ($lesson['goals'] as $goal): ?>

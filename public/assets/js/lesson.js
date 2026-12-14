@@ -17,7 +17,14 @@
   // Keep in sync with audio_slug() in includes/layout.php
   const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-  const audioSrc = (text) => `/audio/${LESSON_ID}/${slug(text)}.mp3`;
+  // Two recordings per text: <slug>.nl.mp3 = Dutch speaker (no accent, for LISTENING)
+  // and <slug>.mp3 = English-accent version (for REPEATING). Keep in sync with layout.php.
+  const audioSrc = (text, mode = "listen") => {
+    const base = `/audio/${LESSON_ID}/${slug(text)}`;
+    if (mode === "native") return `${base}.nl.mp3`;
+    if (mode === "accent") return `${base}.mp3`;
+    return `${base}.nl.mp3|${base}.mp3`; // listen: Dutch, fall back to accent while not recorded
+  };
 
   function el(tag, attrs = {}, ...children) {
     const n = document.createElement(tag);
@@ -43,14 +50,24 @@
     svg.append(use);
     return svg;
   }
-  function audioBtn(text, size = "", label) {
+  const MODES = {
+    listen: { icon: "volume_up", cls: "icon-btn--tonal", label: "Luister · Listen" },
+    native: { icon: "hearing", cls: "icon-btn--tonal audio-btn--native", label: "Luister (Nederlands) · Listen (Dutch)" },
+    accent: { icon: "record_voice_over", cls: "audio-btn--accent", label: "Zeg na (met accent) · Repeat (English accent)" },
+  };
+  function audioBtn(text, size = "", label, mode = "listen") {
+    const m = MODES[mode];
     return el("button", {
       type: "button",
-      class: `icon-btn icon-btn--tonal ${size} audio-btn state-layer`,
-      "data-audio": audioSrc(text),
-      "aria-label": `Listen: ${label || text}`,
-    }, icon("volume_up", "icon icon--speaker"), icon("graphic_eq", "icon icon--eq"));
+      class: `icon-btn ${m.cls} ${size} audio-btn state-layer`,
+      "data-audio": audioSrc(text, mode),
+      "aria-label": `${m.label}: ${label || text}`,
+      title: m.label,
+    }, icon(m.icon, "icon icon--speaker"), icon("graphic_eq", "icon icon--eq"));
   }
+  // Pair for words you both hear and repeat: Dutch + English-accent version
+  const audioPair = (text, size = "icon-btn--sm") =>
+    el("div", { class: "audio-pair" }, audioBtn(text, size, null, "native"), audioBtn(text, size, null, "accent"));
   const nl = (text, cls = "") => el("span", { class: `nl ${cls}`, lang: "nl", text });
   const en = (text, cls = "") => el("span", { class: `en ${cls}`, text });
   const shuffle = (arr) => {
@@ -153,7 +170,7 @@
               en(w.en),
               w.say ? el("span", { class: "say-hint body-medium" }, "Say: ", el("b", { text: w.say })) : null,
               w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null),
-            audioBtn(w.nl)))));
+            audioPair(w.nl)))));
     },
 
     text(s) {
@@ -168,7 +185,7 @@
         if (line.heading) { box.append(el("h3", { class: "title-medium text-card__heading", text: line.heading })); continue; }
         const enLine = el("span", { class: "text-line__en body-medium", text: line.en || "" });
         const row = el("div", { class: "text-line" },
-          audioBtn(line.nl, "icon-btn--sm"),
+          audioBtn(line.nl, "icon-btn--sm", null, "listen"),
           el("div", { class: "text-line__body" },
             line.who ? el("span", { class: "text-line__who label-medium", text: line.who }) : null,
             el("span", { class: "text-line__nl body-large", lang: "nl", text: line.nl }),
@@ -190,7 +207,7 @@
             el("thead", {}, el("tr", {}, s.table[0].map((c) => el("th", { text: c })))),
             el("tbody", {}, s.table.slice(1).map((r) => el("tr", {}, r.map((c, i) => el("td", { lang: i === 0 && s.tableNl ? "nl" : null, text: c }))))))) : null,
           s.examples ? el("ul", { class: "examples" }, s.examples.map((x) =>
-            el("li", {}, audioBtn(x.nl, "icon-btn--sm"), el("span", {}, nl(x.nl), en(x.en))))) : null));
+            el("li", {}, audioPair(x.nl), el("span", {}, nl(x.nl), en(x.en))))) : null));
       return el("section", { class: "lesson-section lesson-section--info" }, card);
     },
 
@@ -263,7 +280,7 @@
       return el("div", {},
         el("ol", { class: "ex-list ex-list--grid" }, s.items.map((it) => {
           const li = el("li", { class: "ex-item ex-item--listen card" },
-            audioBtn(it.audio, "icon-btn--lg", "audio clip"),
+            audioBtn(it.audio, "icon-btn--lg", "audio clip", "listen"),
             optionRow(it.options, it.a, (ok) => { li.classList.add("is-answered"); t.answer(ok); }));
           return li;
         })), t.foot);
@@ -320,7 +337,6 @@
             li.classList.add("is-answered", ok ? "is-correct" : "is-wrong");
             tiles.forEach((b) => (b.disabled = true)); back.disabled = true;
             if (!ok) li.append(el("p", { class: "body-medium" }, "Goed is · Correct: ", el("b", { lang: "nl", text: target })));
-            li.append(audioBtn(target, "icon-btn--sm"));
             t.answer(ok);
           };
           tiles.forEach((b) => b.addEventListener("click", () => {
@@ -335,7 +351,7 @@
 
     say(s) {
       return el("ol", { class: "ex-list ex-list--grid" }, s.items.map((it) => {
-        const answer = el("div", { class: "say-answer", hidden: true }, audioBtn(it.nl, "icon-btn--sm"), nl(it.nl, "body-large"));
+        const answer = el("div", { class: "say-answer", hidden: true }, audioBtn(it.nl, "icon-btn--sm", null, "accent"), nl(it.nl, "body-large"));
         const show = el("button", { type: "button", class: "btn btn--tonal btn--sm state-layer" }, icon("lightbulb"), "Voorbeeld · Example");
         show.addEventListener("click", () => { answer.hidden = false; show.remove(); });
         return el("li", { class: "ex-item ex-item--say card" },
@@ -345,7 +361,7 @@
 
     repeat(s) {
       return el("ul", { class: "repeat-grid" }, s.items.map((it) =>
-        el("li", { class: "repeat-chip" }, audioBtn(it.nl, "icon-btn--sm"), nl(it.nl), it.en ? en(it.en, "body-medium") : null)));
+        el("li", { class: "repeat-chip" }, audioBtn(it.nl, "icon-btn--sm", null, "accent"), nl(it.nl), it.en ? en(it.en, "body-medium") : null)));
     },
   };
 

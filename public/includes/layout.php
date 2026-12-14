@@ -45,24 +45,76 @@ function audio_slug(string $text): string
     return trim((string) $t, '-');
 }
 
-/** All texts in a lesson that have an audio recording, in order of appearance. */
-function lesson_audio_texts(array $node): array
+/**
+ * Which recordings a lesson needs, in order of appearance.
+ *  - native: Dutch speaker, no accent — <slug>.nl.mp3 — used for LISTENING
+ *  - accent: English-accent version   — <slug>.mp3    — used for REPEATING
+ * Rules must match lesson.js: vocab + info examples = both, text lines + listen = native,
+ * say + repeat = accent.
+ * @return array{native: array<string,string>, accent: array<string,string>} slug => text
+ */
+function lesson_audio_needs(array $lesson): array
 {
-    $out = [];
-    $walk = function ($n) use (&$walk, &$out) {
-        if (!is_array($n)) {
+    $need = ['native' => [], 'accent' => []];
+    $add = function (string $text, array $variants) use (&$need) {
+        if ($text === '') {
             return;
         }
-        foreach ($n as $k => $v) {
-            if (($k === 'nl' || $k === 'audio') && is_string($v) && $v !== '') {
-                $out[audio_slug($v)] = $v;
-            } elseif (is_array($v)) {
-                $walk($v);
-            }
+        foreach ($variants as $v) {
+            $need[$v][audio_slug($text)] = $text;
         }
     };
-    $walk($node['sections'] ?? []);
-    return $out; // slug => text
+    foreach ($lesson['sections'] ?? [] as $s) {
+        $type = $s['type'] ?? '';
+        if ($type === 'vocab') {
+            foreach ($s['items'] ?? [] as $i) { $add($i['nl'] ?? '', ['native', 'accent']); }
+        } elseif ($type === 'text') {
+            foreach ($s['lines'] ?? [] as $l) { $add($l['nl'] ?? '', ['native']); }
+        } elseif ($type === 'info') {
+            foreach ($s['examples'] ?? [] as $x) { $add($x['nl'] ?? '', ['native', 'accent']); }
+        } elseif ($type === 'exercise') {
+            $kind = $s['kind'] ?? '';
+            foreach ($s['items'] ?? [] as $i) {
+                if ($kind === 'listen') { $add($i['audio'] ?? '', ['native']); }
+                if ($kind === 'say' || $kind === 'repeat') { $add($i['nl'] ?? '', ['accent']); }
+            }
+        }
+    }
+    return $need;
+}
+
+/** Recordings the pronunciation page needs (every item: both versions). */
+function uitspraak_audio_needs(array $data): array
+{
+    $need = ['native' => [], 'accent' => []];
+    foreach ($data['sections'] ?? [] as $s) {
+        foreach ($s['items'] ?? [] as $i) {
+            foreach (['native', 'accent'] as $v) { $need[$v][audio_slug($i['nl'])] = $i['nl']; }
+        }
+    }
+    return $need;
+}
+
+function audio_file(string $folder, string $slug, string $variant): string
+{
+    return $folder . '/' . $slug . ($variant === 'native' ? '.nl.mp3' : '.mp3');
+}
+
+/** Two buttons: Dutch speaker (listen) + English accent (repeat). */
+function audio_pair(string $folder, string $text, string $size = 'icon-btn--sm'): string
+{
+    $slug = audio_slug($text);
+    $out = '<div class="audio-pair">';
+    foreach ([
+        'native' => ['hearing', 'icon-btn--tonal audio-btn--native', 'Luister (Nederlands) · Listen (Dutch)'],
+        'accent' => ['record_voice_over', 'audio-btn--accent', 'Zeg na (met accent) · Repeat (English accent)'],
+    ] as $variant => [$ic, $cls, $label]) {
+        $out .= '<button type="button" class="icon-btn ' . $cls . ' ' . h($size) . ' audio-btn state-layer"'
+            . ' data-audio="/audio/' . h(audio_file($folder, $slug, $variant)) . '"'
+            . ' aria-label="' . h($label . ': ' . $text) . '" title="' . h($label) . '">'
+            . icon($ic, 'icon icon--speaker') . icon('graphic_eq', 'icon icon--eq') . '</button>';
+    }
+    return $out . '</div>';
 }
 
 function find_lesson_meta(array $themes, string $id): ?array
@@ -124,6 +176,7 @@ function page_start(string $title, array $opts = []): void
       <span class="brand__text">Leer <span>NL</span></span>
     </a>
     <div class="top-app-bar__spacer"></div>
+    <a class="btn btn--text btn--sm state-layer top-link" href="/uitspraak.php"><?= icon('record_voice_over') ?><span>Uitspraak</span></a>
     <button class="icon-btn state-layer" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Light / dark (not saved)">
       <?= icon('dark_mode', 'icon icon--dark') ?>
     </button>

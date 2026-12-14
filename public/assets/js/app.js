@@ -118,7 +118,7 @@
   player.addEventListener("ended", stopActive);
 
   function labelOf(btn) {
-    return (btn.getAttribute("aria-label") || "").replace(/^Listen:\s*/, "");
+    return (btn.getAttribute("aria-label") || "").replace(/^[^:]*:\s*/, "");
   }
 
   async function play(btn) {
@@ -131,14 +131,20 @@
     btn.setAttribute("aria-pressed", "true");
     const m = btn.dataset.morph && document.querySelector(btn.dataset.morph);
     if (m) { m._busy = true; morph(m, "flower", 500); }
-    try {
-      player.src = src;
-      await player.play();
-    } catch (err) {
-      stopActive();
-      if (err && err.name === "NotAllowedError") return; // autoplay rules; user can tap again
-      toast(`Audio voor “${labelOf(btn)}” komt nog — not recorded yet.`);
+    // data-audio may list fallbacks: "a.nl.mp3|a.mp3" — the first file that exists plays.
+    const sources = src.split("|");
+    for (let i = 0; i < sources.length; i++) {
+      try {
+        player.src = sources[i];
+        await player.play();
+        return;
+      } catch (err) {
+        if (err && err.name === "NotAllowedError") { stopActive(); return; } // autoplay rules; user can tap again
+        if (activeBtn !== btn) return; // user tapped something else meanwhile
+      }
     }
+    stopActive();
+    toast(`Audio voor “${labelOf(btn)}” komt nog — not recorded yet.`);
   }
 
   document.addEventListener("click", (e) => {
