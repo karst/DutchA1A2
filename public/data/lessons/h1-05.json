@@ -1,0 +1,830 @@
+{
+  "id": "h1-05",
+  "number": "H5",
+  "nl": "Ik heb gewerkt",
+  "en": "The present perfect: hebben or zijn",
+  "goals": [
+    "Make the present perfect: hebben/zijn + ge- … -t/-d",
+    "Choose hebben or zijn",
+    "Put the past participle at the end of the sentence"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Voltooide deelwoorden",
+      "en": "Past participles",
+      "items": [
+        {
+          "nl": "gewerkt",
+          "en": "worked",
+          "say": "khuh-VERKT"
+        },
+        {
+          "nl": "gestudeerd",
+          "en": "studied",
+          "say": "khuh-stew-DAYRT"
+        },
+        {
+          "nl": "gefietst",
+          "en": "cycled",
+          "say": "khuh-FEETST"
+        },
+        {
+          "nl": "gewoond",
+          "en": "lived",
+          "say": "khuh-VOHNT"
+        },
+        {
+          "nl": "gereisd",
+          "en": "travelled",
+          "say": "khuh-REYST"
+        },
+        {
+          "nl": "gegeten",
+          "en": "eaten",
+          "say": "khuh-KHAY-tuh"
+        },
+        {
+          "nl": "gezien",
+          "en": "seen",
+          "say": "khuh-ZEEN"
+        },
+        {
+          "nl": "gegaan",
+          "en": "gone",
+          "say": "khuh-KHAAHN"
+        },
+        {
+          "nl": "geweest",
+          "en": "been",
+          "say": "khuh-VAYST"
+        },
+        {
+          "nl": "gehad",
+          "en": "had",
+          "say": "khuh-HAHT"
+        },
+        {
+          "nl": "gedaan",
+          "en": "done",
+          "say": "khuh-DAAHN"
+        },
+        {
+          "nl": "gebleven",
+          "en": "stayed",
+          "say": "khuh-BLAY-vuh"
+        },
+        {
+          "nl": "geworden",
+          "en": "become",
+          "say": "khuh-VOR-duh"
+        },
+        {
+          "nl": "gelezen",
+          "en": "read",
+          "say": "khuh-LAY-zuh"
+        },
+        {
+          "nl": "geslapen",
+          "en": "slept",
+          "say": "khuh-SLAAH-puh"
+        },
+        {
+          "nl": "bezocht",
+          "en": "visited",
+          "say": "buh-ZOKHT",
+          "note": "bezoeken: no extra ge- (it starts with be-)"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Zo maak je het deelwoord",
+      "en": "How to make the past participle",
+      "paragraphs": [
+        "1. Take the stem: werken → werk.",
+        "2. Soft sexy ketchup again: stem ends in s, f, t, x, k, ch or p → add -t. Otherwise → add -d.",
+        "3. Put ge- in front: gewerkt, gestudeerd. Reizen has a z → gereisd.",
+        "4. No double letter at the end: wachten → gewacht.",
+        "5. Verbs that start with be-, ver-, ge- or her- get no extra ge-: betalen → betaald, vertellen → verteld.",
+        "The helper (hebben or zijn) is the verb that changes; the participle goes to the end."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "infinitief",
+          "stam",
+          "+ t / d",
+          "deelwoord"
+        ],
+        [
+          "werken",
+          "werk",
+          "k → t",
+          "gewerkt"
+        ],
+        [
+          "fietsen",
+          "fiets",
+          "t → t",
+          "gefietst"
+        ],
+        [
+          "studeren",
+          "studeer",
+          "r → d",
+          "gestudeerd"
+        ],
+        [
+          "wonen",
+          "woon",
+          "n → d",
+          "gewoond"
+        ],
+        [
+          "reizen",
+          "reis",
+          "z → d",
+          "gereisd"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb gewerkt.",
+          "en": "I have worked."
+        },
+        {
+          "nl": "Zij heeft in Gent gestudeerd.",
+          "en": "She studied in Ghent."
+        },
+        {
+          "nl": "Wij hebben in Utrecht gewoond.",
+          "en": "We lived in Utrecht."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hebben of zijn?",
+      "en": "Hebben or zijn?",
+      "paragraphs": [
+        "Most verbs use hebben: ik heb gewerkt, wij hebben gegeten.",
+        "Use zijn with zijn, blijven and worden: ik ben geweest, ik ben gebleven, zij is moeder geworden.",
+        "Use zijn when something changes state: zij is verhuisd (she has moved house).",
+        "Use zijn for movement to a place, from A to B: ik ben naar Utrecht gefietst. No destination? Then hebben: ik heb gefietst."
+      ],
+      "table": [
+        [
+          "hebben",
+          "zijn"
+        ],
+        [
+          "Ik heb gewerkt.",
+          "Ik ben thuis gebleven."
+        ],
+        [
+          "Wij hebben gegeten.",
+          "Hij is naar huis gegaan."
+        ],
+        [
+          "Ik heb een uur gefietst.",
+          "Ik ben naar Utrecht gefietst."
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik ben naar Utrecht gefietst.",
+          "en": "I cycled to Utrecht."
+        },
+        {
+          "nl": "Ik heb een uur gefietst.",
+          "en": "I cycled for an hour."
+        },
+        {
+          "nl": "Wij zijn thuis gebleven.",
+          "en": "We stayed at home."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Onregelmatig",
+      "en": "Irregular — learn by heart",
+      "paragraphs": [
+        "Many irregular participles end in -en. These are the most common:"
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "infinitief",
+          "deelwoord",
+          "hulpwerkwoord · helper"
+        ],
+        [
+          "zijn",
+          "geweest",
+          "zijn"
+        ],
+        [
+          "hebben",
+          "gehad",
+          "hebben"
+        ],
+        [
+          "gaan",
+          "gegaan",
+          "zijn"
+        ],
+        [
+          "eten",
+          "gegeten",
+          "hebben"
+        ],
+        [
+          "zien",
+          "gezien",
+          "hebben"
+        ],
+        [
+          "doen",
+          "gedaan",
+          "hebben"
+        ],
+        [
+          "lezen",
+          "gelezen",
+          "hebben"
+        ],
+        [
+          "slapen",
+          "geslapen",
+          "hebben"
+        ],
+        [
+          "blijven",
+          "gebleven",
+          "zijn"
+        ],
+        [
+          "komen",
+          "gekomen",
+          "zijn"
+        ],
+        [
+          "worden",
+          "geworden",
+          "zijn"
+        ],
+        [
+          "bezoeken",
+          "bezocht",
+          "hebben"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat heb je gedaan?",
+      "en": "What did you do?",
+      "lines": [
+        {
+          "who": "Sanne",
+          "nl": "Hoi Bram! Hoe was je weekend?",
+          "en": "Hi Bram! How was your weekend?"
+        },
+        {
+          "who": "Bram",
+          "nl": "Heel leuk! Ik ben naar Antwerpen gegaan.",
+          "en": "Great! I went to Antwerp."
+        },
+        {
+          "who": "Sanne",
+          "nl": "Wat heb je daar gedaan?",
+          "en": "What did you do there?"
+        },
+        {
+          "who": "Bram",
+          "nl": "Ik heb een museum bezocht en lekker gegeten.",
+          "en": "I visited a museum and had good food."
+        },
+        {
+          "who": "Sanne",
+          "nl": "Leuk! Waar heb je geslapen?",
+          "en": "Nice! Where did you sleep?"
+        },
+        {
+          "who": "Bram",
+          "nl": "In een hotel. En jij?",
+          "en": "In a hotel. And you?"
+        },
+        {
+          "who": "Sanne",
+          "nl": "Ik ben thuis gebleven. Ik heb gelezen en veel geslapen.",
+          "en": "I stayed at home. I read and slept a lot."
+        },
+        {
+          "who": "Bram",
+          "nl": "Ook lekker!",
+          "en": "That's nice too!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Bram is naar Antwerpen gegaan.",
+          "a": true,
+          "en": "Bram went to Antwerp.",
+          "why": {
+            "nl": "Ja, in het weekend.",
+            "en": "Yes, at the weekend."
+          }
+        },
+        {
+          "q": "Bram heeft een museum bezocht.",
+          "a": true,
+          "en": "Bram visited a museum.",
+          "why": {
+            "nl": "Ja, en hij heeft lekker gegeten.",
+            "en": "Yes, and he had good food."
+          }
+        },
+        {
+          "q": "Bram heeft bij een vriend geslapen.",
+          "a": false,
+          "en": "Bram slept at a friend's place.",
+          "why": {
+            "nl": "Nee, in een hotel.",
+            "en": "No, in a hotel."
+          }
+        },
+        {
+          "q": "Sanne is ook naar Antwerpen gegaan.",
+          "a": false,
+          "en": "Sanne went to Antwerp too.",
+          "why": {
+            "nl": "Nee, Sanne is thuis gebleven.",
+            "en": "No, Sanne stayed at home."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hebben of zijn?",
+      "en": "Hebben or zijn?",
+      "items": [
+        {
+          "q": "Ik ___ gisteren gewerkt.",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "en": "I worked yesterday.",
+          "why": {
+            "nl": "De meeste werkwoorden gaan met hebben.",
+            "en": "Most verbs use hebben."
+          }
+        },
+        {
+          "q": "Wij ___ thuis gebleven.",
+          "options": [
+            "hebben",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "We stayed at home.",
+          "why": {
+            "nl": "blijven gaat altijd met zijn.",
+            "en": "blijven always uses zijn."
+          }
+        },
+        {
+          "q": "Hij ___ naar Utrecht gefietst.",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 1,
+          "en": "He cycled to Utrecht.",
+          "why": {
+            "nl": "Van A naar B (naar Utrecht): zijn.",
+            "en": "From A to B (to Utrecht): zijn."
+          }
+        },
+        {
+          "q": "Hij ___ een uur gefietst.",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 0,
+          "en": "He cycled for an hour.",
+          "why": {
+            "nl": "Geen plek waar hij naartoe gaat: hebben.",
+            "en": "No destination: hebben."
+          }
+        },
+        {
+          "q": "Zij ___ moeder geworden.",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 1,
+          "en": "She has become a mother.",
+          "why": {
+            "nl": "worden gaat met zijn.",
+            "en": "worden uses zijn."
+          }
+        },
+        {
+          "q": "Jullie ___ lekker gegeten.",
+          "options": [
+            "hebben",
+            "zijn"
+          ],
+          "a": 0,
+          "en": "You had good food.",
+          "why": {
+            "nl": "eten: hebben.",
+            "en": "eten: hebben."
+          }
+        },
+        {
+          "q": "Ik ___ in Parijs geweest.",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 1,
+          "en": "I have been to Paris.",
+          "why": {
+            "nl": "zijn → ik ben geweest.",
+            "en": "zijn → ik ben geweest."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "-t of -d?",
+      "en": "-t or -d?",
+      "items": [
+        {
+          "q": "werken → ik heb ___",
+          "options": [
+            "gewerkt",
+            "gewerkd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werk eindigt op k: -t.",
+            "en": "werk ends in k: -t."
+          }
+        },
+        {
+          "q": "studeren → ik heb ___",
+          "options": [
+            "gestudeert",
+            "gestudeerd"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "studeer eindigt op r: -d.",
+            "en": "studeer ends in r: -d."
+          }
+        },
+        {
+          "q": "wonen → wij hebben ___",
+          "options": [
+            "gewoont",
+            "gewoond"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "woon eindigt op n: -d.",
+            "en": "woon ends in n: -d."
+          }
+        },
+        {
+          "q": "fietsen → ik heb ___",
+          "options": [
+            "gefietst",
+            "gefietsd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "fiets eindigt op t: -t.",
+            "en": "fiets ends in t: -t."
+          }
+        },
+        {
+          "q": "reizen → zij heeft ___",
+          "options": [
+            "gereist",
+            "gereisd"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Kijk naar reizen: een z → -d.",
+            "en": "Look at the infinitive: reizen has a z → -d."
+          }
+        },
+        {
+          "q": "koken → hij heeft ___",
+          "options": [
+            "gekookt",
+            "gekookd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kook eindigt op k: -t.",
+            "en": "kook ends in k: -t."
+          }
+        },
+        {
+          "q": "betalen → ik heb ___",
+          "options": [
+            "gebetaald",
+            "betaald"
+          ],
+          "a": 1,
+          "en": "I have paid",
+          "why": {
+            "nl": "be- aan het begin: geen ge-.",
+            "en": "Starts with be-: no ge-."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Maak de zin af",
+      "en": "Finish the sentence",
+      "instruction": "Type the helper verb and the past participle (2 words).",
+      "items": [
+        {
+          "q": "Ik ___ gisteren ___.",
+          "verb": "werken",
+          "a": [
+            "heb",
+            "gewerkt"
+          ],
+          "en": "I worked yesterday.",
+          "why": {
+            "nl": "hebben + gewerkt (werk → k → t).",
+            "en": "hebben + gewerkt (k → t)."
+          }
+        },
+        {
+          "q": "Wij ___ in Utrecht ___.",
+          "verb": "wonen",
+          "a": [
+            "hebben",
+            "gewoond"
+          ],
+          "en": "We lived in Utrecht.",
+          "why": {
+            "nl": "hebben + gewoond (n → d).",
+            "en": "hebben + gewoond (n → d)."
+          }
+        },
+        {
+          "q": "Zij ___ naar huis ___.",
+          "verb": "gaan",
+          "a": [
+            "is",
+            "gegaan"
+          ],
+          "en": "She went home.",
+          "why": {
+            "nl": "Naar huis = van A naar B: zijn. gaan → gegaan.",
+            "en": "Going home = from A to B: zijn. gaan → gegaan."
+          }
+        },
+        {
+          "q": "Jij ___ lekker ___.",
+          "verb": "eten",
+          "a": [
+            "hebt",
+            "gegeten"
+          ],
+          "en": "You had good food.",
+          "why": {
+            "nl": "jij hebt + gegeten.",
+            "en": "jij hebt + gegeten."
+          }
+        },
+        {
+          "q": "Hij ___ thuis ___.",
+          "verb": "blijven",
+          "a": [
+            "is",
+            "gebleven"
+          ],
+          "en": "He stayed at home.",
+          "why": {
+            "nl": "blijven gaat met zijn: hij is gebleven.",
+            "en": "blijven uses zijn."
+          }
+        },
+        {
+          "q": "Ik ___ een mooie film ___.",
+          "verb": "zien",
+          "a": [
+            "heb",
+            "gezien"
+          ],
+          "en": "I saw a beautiful film.",
+          "why": {
+            "nl": "zien → gezien, met hebben.",
+            "en": "zien → gezien, with hebben."
+          }
+        },
+        {
+          "q": "___ jij in Antwerpen ___?",
+          "verb": "zijn",
+          "a": [
+            "Ben",
+            "geweest"
+          ],
+          "en": "Have you been to Antwerp?",
+          "why": {
+            "nl": "Een vraag: ben jij … geweest? zijn gaat met zijn.",
+            "en": "A question: ben jij … geweest?"
+          }
+        },
+        {
+          "q": "Wij ___ naar Gent ___.",
+          "verb": "fietsen",
+          "a": [
+            "zijn",
+            "gefietst"
+          ],
+          "en": "We cycled to Ghent.",
+          "why": {
+            "nl": "Naar Gent = van A naar B: zijn. fiets → t → gefietst.",
+            "en": "To Ghent = from A to B: zijn."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Het deelwoord aan het eind",
+      "en": "The participle at the end",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "gisteren",
+            "hard",
+            "gewerkt"
+          ],
+          "a": [
+            "Ik heb gisteren hard gewerkt.",
+            "Gisteren heb ik hard gewerkt."
+          ],
+          "en": "I worked hard yesterday.",
+          "why": {
+            "nl": "Het voltooid deelwoord staat aan het eind.",
+            "en": "The past participle goes to the end."
+          }
+        },
+        {
+          "words": [
+            "wij",
+            "zijn",
+            "naar",
+            "Antwerpen",
+            "gegaan"
+          ],
+          "a": [
+            "Wij zijn naar Antwerpen gegaan.",
+            "Naar Antwerpen zijn wij gegaan."
+          ],
+          "en": "We went to Antwerp."
+        },
+        {
+          "words": [
+            "heb",
+            "jij",
+            "de",
+            "film",
+            "gezien"
+          ],
+          "a": [
+            "Heb jij de film gezien?"
+          ],
+          "en": "Have you seen the film?"
+        },
+        {
+          "words": [
+            "zij",
+            "heeft",
+            "twee",
+            "jaar",
+            "in",
+            "Gent",
+            "gewoond"
+          ],
+          "a": [
+            "Zij heeft twee jaar in Gent gewoond."
+          ],
+          "en": "She lived in Ghent for two years."
+        },
+        {
+          "words": [
+            "vorige",
+            "week",
+            "ben",
+            "ik",
+            "thuis",
+            "gebleven"
+          ],
+          "a": [
+            "Vorige week ben ik thuis gebleven.",
+            "Ik ben vorige week thuis gebleven."
+          ],
+          "en": "Last week I stayed at home."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "items": [
+        {
+          "audio": "Ik heb gegeten.",
+          "options": [
+            "I have eaten.",
+            "I have been."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Ik ben geweest.",
+          "options": [
+            "I have eaten.",
+            "I have been."
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Hij is gebleven.",
+          "options": [
+            "He stayed.",
+            "He went."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Hij is gegaan.",
+          "options": [
+            "He stayed.",
+            "He went."
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I worked yesterday.",
+          "nl": "Ik heb gisteren gewerkt."
+        },
+        {
+          "prompt": "Ask: What did you do at the weekend?",
+          "nl": "Wat heb je in het weekend gedaan?"
+        },
+        {
+          "prompt": "Say: I stayed at home.",
+          "nl": "Ik ben thuis gebleven."
+        },
+        {
+          "prompt": "Say: We went to Antwerp.",
+          "nl": "Wij zijn naar Antwerpen gegaan."
+        }
+      ]
+    }
+  ]
+}

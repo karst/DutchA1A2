@@ -1,7 +1,7 @@
 /* ==========================================================================
    Lesson engine — renders a lesson JSON file into the page.
    Section types: vocab, text, info, exercise
-   Exercise kinds: truefalse, choice, listen, match, spell, say, repeat
+   Exercise kinds: truefalse, choice, listen, match, spell, say, repeat, conjugate, order
    Audio: /audio/<lesson-id>/<slug(text)>.mp3 for every "nl" and "audio" field
    (played by app.js through [data-audio] buttons). Nothing is saved.
    ========================================================================== */
@@ -259,6 +259,27 @@
     return el("div", { class: "options", role: "group" }, btns);
   }
 
+  // Conjugate: the whole sentence with the answers filled in (also the audio name — keep in sync with layout.php).
+  function fullSentence(it) {
+    const want = [].concat(it.a);
+    let i = 0;
+    return it.q.replace(/___/g, () => want[i++] || "").replace(/\s*\n\s*/g, " ").replace(/\s+([.!?,])/g, "$1").replace(/\s+/g, " ").trim();
+  }
+  // One typed word: "ok", "typo" (one slip in the middle of a longer word) or "wrong".
+  function wordCheck(given, want) {
+    const strip = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const g = strip(given), w = strip(want);
+    if (g === w) return "ok";
+    if (w.length < 5 || g.slice(0, 2) !== w.slice(0, 2) || g.slice(-2) !== w.slice(-2)) return "wrong";
+    const d = Array.from({ length: g.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= w.length; j++) d[0][j] = j;
+    for (let i = 1; i <= g.length; i++) for (let j = 1; j <= w.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (g[i - 1] === w[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && g[i - 1] === w[j - 2] && g[i - 2] === w[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[g.length][w.length] <= 1 ? "typo" : "wrong";
+  }
+
   const exercises = {
     truefalse(s, box, rebuild) {
       const t = tracker(box, s.items.length, rebuild);
@@ -381,6 +402,103 @@
           }));
           back.addEventListener("click", () => { const b = typed.pop(); if (b) b.disabled = false; draw(); });
           draw();
+          return li;
+        })), t.foot);
+    },
+
+    // Vervoegen · Conjugate: type the missing verb form(s). Item: { q: "Jij ___ vandaag.", verb: "werken",
+    // a: ["werkt"], en, why }. One "___" per answer word. A small typo is only forgiven in the middle of a
+    // word — the start (ge-) and the ending (-t, -d, -te, -en) are what you're practising.
+    conjugate(s, box, rebuild) {
+      const t = tracker(box, s.items.length, rebuild);
+      return el("div", {},
+        el("ol", { class: "ex-list" }, s.items.map((it) => {
+          const want = [].concat(it.a);
+          const parts = it.q.split("___");
+          const blanks = want.map(() => el("span", { class: "blank", "aria-label": "blank" }, "  "));
+          const qNodes = parts.flatMap((p, i) => (i < blanks.length ? [p, blanks[i]] : [p]));
+          const input = el("input", { class: "text-field conj-input", type: "text", lang: "nl", autocomplete: "off",
+            autocapitalize: "off", spellcheck: "false", enterkeyhint: "done",
+            "aria-label": `Typ · Type: ${want.length > 1 ? `${want.length} words` : "the missing word"}` });
+          const go = el("button", { type: "button", class: "btn btn--tonal btn--sm state-layer" }, icon("check"), "Check");
+          const li = el("li", { class: "ex-item ex-item--conj" });
+          const body = el("div", { class: "ex-item__body" },
+            el("p", { class: "ex-item__q body-large", lang: "nl" }, qNodes,
+              it.verb ? el("span", { class: "conj-verb label-large", lang: "nl", text: ` (${it.verb})` }) : null),
+            el("div", { class: "conj-row" }, input, go),
+            want.length > 1 ? el("p", { class: "conj-hint body-medium en", text: `Type ${want.length} words, in order.` }) : null);
+          li.append(body);
+          const check = () => {
+            const typed = input.value.trim().toLowerCase().replace(/[.,!?]/g, "").split(/\s+/).filter(Boolean);
+            if (!typed.length) { input.focus(); return; }
+            const res = want.map((w, i) => wordCheck(typed[i] || "", w));
+            const ok = typed.length === want.length && res.every((r) => r !== "wrong");
+            input.disabled = true; go.disabled = true; go.hidden = true;
+            blanks.forEach((b, i) => { b.textContent = want[i]; b.classList.add(res[i] === "wrong" ? "is-wrong" : "is-correct"); });
+            mark(li, ok);
+            const fb = feedback(ok, it.why ? it.why.nl : (ok ? null : `Goed is: ${fullSentence(it)}`), it.why ? it.why.en : it.en);
+            const fbBody = fb.querySelector(".feedback__body");
+            const typos = want.map((w, i) => (res[i] === "typo" ? [typed[i], w] : null)).filter(Boolean);
+            if (typos.length) {
+              fbBody.append(el("span", { class: "feedback__typed body-medium" }, el("b", { text: "Kleine typfout · Small typo: " }),
+                ...typos.flatMap(([g, w]) => [el("mark", { class: "ans ans--typo", text: g }), el("span", { class: "ans__fix", text: `→ ${w} ` })])));
+            }
+            fbBody.append(el("span", { class: "feedback__full" }, audioBtn(fullSentence(it), "icon-btn--sm", null, "native"),
+              el("span", { class: "body-large", lang: "nl", text: fullSentence(it) })));
+            body.append(fb);
+            t.answer(ok);
+          };
+          go.addEventListener("click", check);
+          input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); check(); } });
+          return li;
+        })), t.foot);
+    },
+
+    // Zinsbouw · Word order: tap the word tiles into the right order. Item: { words: [...],
+    // a: ["Morgen ga ik werken.", "Ik ga morgen werken."], en, why } — every sentence in a is correct.
+    order(s, box, rebuild) {
+      const t = tracker(box, s.items.length, rebuild);
+      return el("div", {},
+        el("ol", { class: "ex-list" }, s.items.map((it) => {
+          const answers = [].concat(it.a);
+          const norm = (x) => x.toLowerCase().replace(/[.,!?¿]/g, "").replace(/\s+/g, " ").trim();
+          let tiles = shuffle(it.words);
+          if (answers.some((a) => norm(a) === norm(tiles.join(" ")))) tiles = tiles.reverse();
+          const row = el("div", { class: "order-answer", "aria-live": "polite", "aria-label": "Jouw zin · Your sentence" });
+          const pool = el("div", { class: "order-pool", role: "group", "aria-label": "Woorden · Words" });
+          const go = el("button", { type: "button", class: "btn btn--tonal btn--sm state-layer", disabled: true }, icon("check"), "Check");
+          const li = el("li", { class: "ex-item ex-item--order" });
+          const body = el("div", { class: "ex-item__body" },
+            it.en ? el("p", { class: "ex-item__q body-large en", text: it.en }) : null, row, pool, el("div", { class: "order-actions" }, go));
+          li.append(body);
+          let done = false;
+          const refresh = () => { go.disabled = done || pool.children.length > 0; };
+          tiles.forEach((w) => {
+            const b = el("button", { type: "button", class: "tile-word state-layer", lang: "nl", text: w });
+            b.addEventListener("click", () => { if (done) return; (b.parentElement === pool ? row : pool).append(b); refresh(); });
+            pool.append(b);
+          });
+          go.addEventListener("click", () => {
+            if (done) return;
+            done = true; refresh();
+            pool.hidden = true; go.parentElement.hidden = true;
+            const given = norm([...row.children].map((b) => b.textContent).join(" "));
+            const hit = answers.find((a) => norm(a) === given);
+            const ok = !!hit;
+            row.classList.add(ok ? "is-correct" : "is-wrong");
+            mark(li, ok);
+            const shown = hit || answers[0];
+            const fb = feedback(ok, it.why ? it.why.nl : (ok ? null : `Goed is: ${answers[0]}`), it.why ? it.why.en : null);
+            const fbBody = fb.querySelector(".feedback__body");
+            if (ok && answers.length > 1) {
+              const others = answers.filter((a) => a !== hit);
+              fbBody.append(el("span", { class: "body-medium" }, el("b", { text: "Ook goed · Also right: " }), el("span", { lang: "nl", text: others.join(" · ") })));
+            }
+            fbBody.append(el("span", { class: "feedback__full" }, audioBtn(shown, "icon-btn--sm", null, "native"),
+              el("span", { class: "body-large", lang: "nl", text: shown })));
+            body.append(fb);
+            t.answer(ok);
+          });
           return li;
         })), t.foot);
     },

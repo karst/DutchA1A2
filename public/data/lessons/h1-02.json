@@ -1,0 +1,815 @@
+{
+  "id": "h1-02",
+  "number": "H2",
+  "nl": "Tellen, tijd en de tegenwoordige tijd",
+  "en": "Numbers, the clock and the present tense",
+  "goals": [
+    "Count to 100: zesenveertig = six-and-forty",
+    "Tell the time: kwart over, half, kwart voor",
+    "Conjugate verbs in the present: ik werk, jij werkt, wij werken"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Getallen",
+      "en": "Numbers",
+      "items": [
+        {
+          "nl": "eenentwintig",
+          "en": "21",
+          "say": "EYN-en-TVIN-tukh"
+        },
+        {
+          "nl": "tweeëntwintig",
+          "en": "22",
+          "say": "TVAY-en-TVIN-tukh",
+          "note": "ë: a new syllable starts here"
+        },
+        {
+          "nl": "vijfendertig",
+          "en": "35",
+          "say": "VEYF-en-DER-tukh"
+        },
+        {
+          "nl": "vierenveertig",
+          "en": "44",
+          "say": "VEER-en-VAYR-tukh"
+        },
+        {
+          "nl": "zesenzestig",
+          "en": "66",
+          "say": "ZES-en-ZES-tukh"
+        },
+        {
+          "nl": "achtentachtig",
+          "en": "88",
+          "say": "AKHT-en-TAKH-tukh"
+        },
+        {
+          "nl": "honderd",
+          "en": "100",
+          "say": "HON-durt"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Tellen tot 100",
+      "en": "Counting to 100",
+      "paragraphs": [
+        "From 21, Dutch says the units first: 46 = zes-en-veertig (six-and-forty). Written as one word.",
+        "When the first number ends in e, write ë: tweeëntwintig, drieëndertig.",
+        "Careful: vier (4) has ie, but veertig (40) has ee. And it's tachtig (80), not achtig."
+      ],
+      "examples": [
+        {
+          "nl": "zesenveertig",
+          "en": "46"
+        },
+        {
+          "nl": "drieëndertig",
+          "en": "33"
+        },
+        {
+          "nl": "negenennegentig",
+          "en": "99"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Werkwoorden",
+      "en": "Verbs",
+      "items": [
+        {
+          "nl": "werken",
+          "en": "to work",
+          "say": "VER-kuh"
+        },
+        {
+          "nl": "studeren",
+          "en": "to study",
+          "say": "stew-DAY-ruh"
+        },
+        {
+          "nl": "wonen",
+          "en": "to live",
+          "say": "VOH-nuh"
+        },
+        {
+          "nl": "reizen",
+          "en": "to travel",
+          "say": "REY-zuh"
+        },
+        {
+          "nl": "blijven",
+          "en": "to stay",
+          "say": "BLEY-vuh"
+        },
+        {
+          "nl": "leren",
+          "en": "to learn",
+          "say": "LAY-ruh"
+        },
+        {
+          "nl": "praten",
+          "en": "to talk",
+          "say": "PRAAH-tuh"
+        },
+        {
+          "nl": "eten",
+          "en": "to eat",
+          "say": "AY-tuh"
+        },
+        {
+          "nl": "nemen",
+          "en": "to take",
+          "say": "NAY-muh"
+        },
+        {
+          "nl": "geven",
+          "en": "to give",
+          "say": "KHAY-vuh"
+        },
+        {
+          "nl": "zien",
+          "en": "to see",
+          "say": "ZEEN"
+        },
+        {
+          "nl": "willen",
+          "en": "to want",
+          "say": "VIL-luh"
+        },
+        {
+          "nl": "kunnen",
+          "en": "can, to be able to",
+          "say": "KUHN-nuh"
+        },
+        {
+          "nl": "moeten",
+          "en": "must, to have to",
+          "say": "MOO-tuh"
+        },
+        {
+          "nl": "mogen",
+          "en": "may, to be allowed to",
+          "say": "MOH-khuh"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Wanneer en waar?",
+      "en": "When and where?",
+      "items": [
+        {
+          "nl": "vandaag",
+          "en": "today",
+          "say": "fun-DAAHKH"
+        },
+        {
+          "nl": "nu",
+          "en": "now",
+          "say": "NEW"
+        },
+        {
+          "nl": "morgen",
+          "en": "tomorrow",
+          "say": "MOR-khuh"
+        },
+        {
+          "nl": "vanavond",
+          "en": "tonight",
+          "say": "fun-AAH-vont"
+        },
+        {
+          "nl": "samen",
+          "en": "together",
+          "say": "SAAH-muh"
+        },
+        {
+          "nl": "de winkel",
+          "en": "the shop",
+          "say": "duh VIN-kul"
+        },
+        {
+          "nl": "de collega",
+          "en": "the colleague",
+          "say": "duh kol-LAY-khaah"
+        },
+        {
+          "nl": "de universiteit",
+          "en": "the university",
+          "say": "duh ew-nee-ver-see-TEYT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe laat is het?",
+      "en": "What time is it?",
+      "paragraphs": [
+        "Whole hours: 08:00 = acht uur.",
+        "Quarter past and quarter to: 08:15 = kwart over acht, 08:45 = kwart voor negen.",
+        "Half points to the NEXT hour: 08:30 = half negen — 'half to nine'.",
+        "Minutes: 12:10 = tien over twaalf, 12:50 = tien voor één."
+      ],
+      "examples": [
+        {
+          "nl": "Hoe laat is het?",
+          "en": "What time is it?"
+        },
+        {
+          "nl": "Het is half negen.",
+          "en": "It's half past eight."
+        },
+        {
+          "nl": "Het is kwart voor negen.",
+          "en": "It's quarter to nine."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De tegenwoordige tijd",
+      "en": "The present tense",
+      "paragraphs": [
+        "Find the stem: the infinitive minus -en. werken → werk.",
+        "ik = stem · jij, u, hij, zij, het = stem + t · wij, jullie, zij (they) = the infinitive.",
+        "Keep the sound the same: studeren → ik studeer (long ee, so two e's). hebben → ik heb (no double letter at the end).",
+        "A stem never ends in z or v: reizen → ik reis, blijven → ik blijf.",
+        "Questions start with the verb. With jij/je the t falls off: jij werkt → werk jij? The same when the sentence starts with something else: Vandaag werk jij."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "werken",
+          "studeren",
+          "reizen"
+        ],
+        [
+          "ik",
+          "werk",
+          "studeer",
+          "reis"
+        ],
+        [
+          "jij / u",
+          "werkt",
+          "studeert",
+          "reist"
+        ],
+        [
+          "hij / zij / het",
+          "werkt",
+          "studeert",
+          "reist"
+        ],
+        [
+          "wij / jullie / zij",
+          "werken",
+          "studeren",
+          "reizen"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik werk vandaag.",
+          "en": "I'm working today."
+        },
+        {
+          "nl": "Werk jij vandaag?",
+          "en": "Are you working today?"
+        },
+        {
+          "nl": "Vandaag werk ik.",
+          "en": "Today I'm working."
+        },
+        {
+          "nl": "Zij studeert in Utrecht.",
+          "en": "She studies in Utrecht."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Onregelmatig",
+      "en": "Irregular verbs to learn by heart",
+      "paragraphs": [
+        "These verbs don't follow the rule. You use them all the time, so learn them by heart."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "zijn",
+          "hebben",
+          "gaan",
+          "kunnen"
+        ],
+        [
+          "ik",
+          "ben",
+          "heb",
+          "ga",
+          "kan"
+        ],
+        [
+          "jij / u",
+          "bent",
+          "hebt (u heeft)",
+          "gaat",
+          "kunt / kan"
+        ],
+        [
+          "hij / zij / het",
+          "is",
+          "heeft",
+          "gaat",
+          "kan"
+        ],
+        [
+          "wij / jullie / zij",
+          "zijn",
+          "hebben",
+          "gaan",
+          "kunnen"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Zij heeft een fiets.",
+          "en": "She has a bike."
+        },
+        {
+          "nl": "Wij zijn moe.",
+          "en": "We are tired."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De dag van Sam",
+      "en": "Sam's day",
+      "lines": [
+        {
+          "nl": "Sam woont in Rotterdam.",
+          "en": "Sam lives in Rotterdam."
+        },
+        {
+          "nl": "Hij werkt in een winkel.",
+          "en": "He works in a shop."
+        },
+        {
+          "nl": "Vandaag werkt hij van negen tot vijf.",
+          "en": "Today he works from nine to five."
+        },
+        {
+          "nl": "Om half één eet hij samen met een collega.",
+          "en": "At half past twelve he eats with a colleague."
+        },
+        {
+          "nl": "Zijn vriendin Noor studeert aan de universiteit.",
+          "en": "His girlfriend Noor studies at the university."
+        },
+        {
+          "nl": "Vanavond koken ze samen.",
+          "en": "Tonight they cook together."
+        },
+        {
+          "nl": "Morgen reist Noor naar Gent.",
+          "en": "Tomorrow Noor travels to Ghent."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ in Rotterdam.",
+          "verb": "wonen",
+          "a": [
+            "woon"
+          ],
+          "en": "I live in Rotterdam.",
+          "why": {
+            "nl": "ik = stam. Lange oo, dus twee o's: woon.",
+            "en": "ik = stem. Long oo, so two o's."
+          }
+        },
+        {
+          "q": "Jij ___ vandaag.",
+          "verb": "werken",
+          "a": [
+            "werkt"
+          ],
+          "en": "You work today.",
+          "why": {
+            "nl": "jij = stam + t: werkt.",
+            "en": "jij = stem + t."
+          }
+        },
+        {
+          "q": "Zij ___ aan de universiteit.",
+          "verb": "studeren",
+          "a": [
+            "studeert"
+          ],
+          "en": "She studies at the university.",
+          "why": {
+            "nl": "zij (één persoon) = stam + t: studeer + t.",
+            "en": "zij (she) = stem + t."
+          }
+        },
+        {
+          "q": "Wij ___ samen.",
+          "verb": "eten",
+          "a": [
+            "eten"
+          ],
+          "en": "We eat together.",
+          "why": {
+            "nl": "wij = de infinitief: eten.",
+            "en": "wij = the infinitive."
+          }
+        },
+        {
+          "q": "Hij ___ naar Gent.",
+          "verb": "reizen",
+          "a": [
+            "reist"
+          ],
+          "en": "He travels to Ghent.",
+          "why": {
+            "nl": "De stam van reizen is reis (geen z aan het eind). Hij: reis + t.",
+            "en": "The stem of reizen is reis — no z at the end. Then + t."
+          }
+        },
+        {
+          "q": "Ik ___ vanavond thuis.",
+          "verb": "blijven",
+          "a": [
+            "blijf"
+          ],
+          "en": "I'm staying home tonight.",
+          "why": {
+            "nl": "De stam is blijf: een v wordt een f aan het eind.",
+            "en": "The stem is blijf: v becomes f at the end."
+          }
+        },
+        {
+          "q": "___ jij morgen?",
+          "verb": "werken",
+          "a": [
+            "Werk"
+          ],
+          "en": "Are you working tomorrow?",
+          "why": {
+            "nl": "Een vraag begint met het werkwoord. Bij jij valt de t weg: werk jij?",
+            "en": "A question starts with the verb. With jij the t falls off."
+          }
+        },
+        {
+          "q": "Morgen ___ ik naar Amsterdam.",
+          "verb": "gaan",
+          "a": [
+            "ga"
+          ],
+          "en": "Tomorrow I'm going to Amsterdam.",
+          "why": {
+            "nl": "gaan is onregelmatig: ik ga.",
+            "en": "gaan is irregular: ik ga."
+          }
+        },
+        {
+          "q": "Jullie ___ een kind.",
+          "verb": "hebben",
+          "a": [
+            "hebben"
+          ],
+          "en": "You (all) have a child.",
+          "why": {
+            "nl": "jullie = de infinitief: hebben.",
+            "en": "jullie = the infinitive."
+          }
+        },
+        {
+          "q": "Zij ___ moe.",
+          "verb": "zijn",
+          "a": [
+            "is"
+          ],
+          "en": "She is tired.",
+          "why": {
+            "nl": "zij (één persoon): is.",
+            "en": "zij (she) is."
+          }
+        },
+        {
+          "q": "Hij ___ een fiets.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "He has a bike.",
+          "why": {
+            "nl": "Onregelmatig: hij heeft.",
+            "en": "Irregular: hij heeft."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "werk",
+            "jij",
+            "vandaag"
+          ],
+          "a": [
+            "Werk jij vandaag?"
+          ],
+          "en": "Are you working today?",
+          "why": {
+            "nl": "Een vraag: eerst het werkwoord, dan jij — zonder t.",
+            "en": "A question: the verb first, then jij — without the t."
+          }
+        },
+        {
+          "words": [
+            "vandaag",
+            "werk",
+            "ik"
+          ],
+          "a": [
+            "Vandaag werk ik.",
+            "Ik werk vandaag."
+          ],
+          "en": "Today I'm working.",
+          "why": {
+            "nl": "Begin je met vandaag? Dan eerst het werkwoord en dan ik.",
+            "en": "Start with vandaag? Then the verb comes before ik."
+          }
+        },
+        {
+          "words": [
+            "waar",
+            "woon",
+            "je",
+            "nu"
+          ],
+          "a": [
+            "Waar woon je nu?"
+          ],
+          "en": "Where do you live now?"
+        },
+        {
+          "words": [
+            "morgen",
+            "reist",
+            "Noor",
+            "naar",
+            "Gent"
+          ],
+          "a": [
+            "Morgen reist Noor naar Gent.",
+            "Noor reist morgen naar Gent."
+          ],
+          "en": "Tomorrow Noor travels to Ghent."
+        },
+        {
+          "words": [
+            "studeert",
+            "zij",
+            "in",
+            "Utrecht"
+          ],
+          "a": [
+            "Studeert zij in Utrecht?"
+          ],
+          "en": "Does she study in Utrecht?",
+          "why": {
+            "nl": "Een vraag zonder vraagwoord begint met het werkwoord.",
+            "en": "A yes/no question starts with the verb."
+          }
+        },
+        {
+          "words": [
+            "vanavond",
+            "koken",
+            "we",
+            "samen"
+          ],
+          "a": [
+            "Vanavond koken we samen.",
+            "We koken vanavond samen."
+          ],
+          "en": "Tonight we cook together."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe laat is het?",
+      "en": "What time is it?",
+      "items": [
+        {
+          "q": "Het is 08:30.",
+          "options": [
+            "half acht",
+            "half negen",
+            "acht uur dertig"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Half wijst naar het volgende uur: half negen.",
+            "en": "Half points to the next hour: 'half to nine'."
+          }
+        },
+        {
+          "q": "Het is 09:15.",
+          "options": [
+            "kwart over negen",
+            "kwart voor negen",
+            "kwart over tien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een kwartier na negen: kwart over negen.",
+            "en": "Fifteen minutes after nine."
+          }
+        },
+        {
+          "q": "Het is 07:45.",
+          "options": [
+            "kwart voor zeven",
+            "kwart over zeven",
+            "kwart voor acht"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Nog een kwartier tot acht uur: kwart voor acht.",
+            "en": "Fifteen minutes before eight."
+          }
+        },
+        {
+          "q": "Het is 12:10.",
+          "options": [
+            "tien over twaalf",
+            "tien voor twaalf",
+            "tien over één"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tien minuten na twaalf: tien over twaalf.",
+            "en": "Ten minutes after twelve."
+          }
+        },
+        {
+          "q": "Het is 13:30.",
+          "options": [
+            "half één",
+            "half twee",
+            "half drie"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "13:30 is 1:30 PM: half twee.",
+            "en": "1:30 PM: 'half to two'."
+          }
+        },
+        {
+          "q": "Het is 16:50.",
+          "options": [
+            "tien voor vier",
+            "tien over vijf",
+            "tien voor vijf"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Nog tien minuten tot vijf uur (5 PM): tien voor vijf.",
+            "en": "Ten minutes before five (PM)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk getal hoor je?",
+      "en": "Which number do you hear?",
+      "items": [
+        {
+          "audio": "vierendertig",
+          "options": [
+            "34",
+            "43"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "drieënveertig",
+          "options": [
+            "34",
+            "43"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zesenzeventig",
+          "options": [
+            "67",
+            "76"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "achtentachtig",
+          "options": [
+            "88",
+            "38"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch verb, then its English meaning.",
+      "pairs": [
+        [
+          "werken",
+          "to work"
+        ],
+        [
+          "reizen",
+          "to travel"
+        ],
+        [
+          "blijven",
+          "to stay"
+        ],
+        [
+          "praten",
+          "to talk"
+        ],
+        [
+          "nemen",
+          "to take"
+        ],
+        [
+          "geven",
+          "to give"
+        ],
+        [
+          "zien",
+          "to see"
+        ],
+        [
+          "leren",
+          "to learn"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm working today.",
+          "nl": "Ik werk vandaag."
+        },
+        {
+          "prompt": "Ask a friend: Are you working tomorrow?",
+          "nl": "Werk jij morgen?"
+        },
+        {
+          "prompt": "Say: It's half past seven (7:30).",
+          "nl": "Het is half acht."
+        },
+        {
+          "prompt": "Say: We live together.",
+          "nl": "Wij wonen samen."
+        }
+      ]
+    }
+  ]
+}

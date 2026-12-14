@@ -57,8 +57,8 @@ if (isset($_GET['script'])) {
     echo "OPNAMESCRIPT · RECORDING SCRIPT — " . ($all ? "EVERYTHING (re-record all)" : "only lines that are still missing") . "\n";
     echo "Make one recording per block and name the file as shown after the arrow.\n";
     echo "Each block says which VOICE to use:\n";
-    echo "  VOICE: DUTCH  = natural Dutch, no accent (used where she LISTENS)\n";
-    echo "  VOICE: ACCENT = Dutch with a strong English accent (used where she REPEATS)\n";
+    echo "  VOICE: DUTCH  = natural Dutch, no accent (used where they LISTEN)\n";
+    echo "  VOICE: ACCENT = Dutch with a strong English accent (used where they REPEAT)\n";
     echo "Read the lines in order, about 1 second of silence between lines.\n";
     echo "Reading the === titles aloud is fine, they get skipped.\n";
     foreach ($groups as $g) {

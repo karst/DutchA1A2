@@ -112,6 +112,50 @@
           "ready": true
         }
       ]
+    },
+    {
+      "id": "h",
+      "kind": "review",
+      "level": "A1",
+      "nl": "Herhaling",
+      "en": "Review — what you learned in class (Can't Dutch This A1, classes 1–5)",
+      "lessons": [
+        {
+          "id": "h1-01",
+          "number": "H1",
+          "nl": "Klanken en kennismaken",
+          "en": "Sounds and introducing yourself",
+          "ready": true
+        },
+        {
+          "id": "h1-02",
+          "number": "H2",
+          "nl": "Tellen, tijd en de tegenwoordige tijd",
+          "en": "Numbers, the clock and the present tense",
+          "ready": true
+        },
+        {
+          "id": "h1-03",
+          "number": "H3",
+          "nl": "Ik ga … · de of het?",
+          "en": "The future with gaan, de/het and word order",
+          "ready": true
+        },
+        {
+          "id": "h1-04",
+          "number": "H4",
+          "nl": "Gisteren werkte ik",
+          "en": "The past simple and prepositions",
+          "ready": true
+        },
+        {
+          "id": "h1-05",
+          "number": "H5",
+          "nl": "Ik heb gewerkt",
+          "en": "The present perfect: hebben or zijn",
+          "ready": true
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,742 @@
+{
+  "id": "h1-03",
+  "number": "H3",
+  "nl": "Ik ga … · de of het?",
+  "en": "The future with gaan, de/het and word order",
+  "goals": [
+    "Talk about plans: ik ga + infinitive (ik ga zwemmen)",
+    "Choose de or het with a few handy rules",
+    "Build sentences: left – middle – right"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Plannen",
+      "en": "Plans",
+      "items": [
+        {
+          "nl": "het weekend",
+          "en": "the weekend",
+          "say": "ut VEEK-ent"
+        },
+        {
+          "nl": "zaterdag",
+          "en": "Saturday",
+          "say": "ZAAH-tur-dahkh"
+        },
+        {
+          "nl": "zondag",
+          "en": "Sunday",
+          "say": "ZON-dahkh"
+        },
+        {
+          "nl": "overmorgen",
+          "en": "the day after tomorrow",
+          "say": "OH-vur-mor-khuh"
+        },
+        {
+          "nl": "volgend jaar",
+          "en": "next year",
+          "say": "VOL-khunt YAAHR"
+        },
+        {
+          "nl": "de zomer",
+          "en": "the summer",
+          "say": "duh ZOH-mur"
+        },
+        {
+          "nl": "de zee",
+          "en": "the sea",
+          "say": "duh ZAY"
+        },
+        {
+          "nl": "zwemmen",
+          "en": "to swim",
+          "say": "ZVEM-muh"
+        },
+        {
+          "nl": "slapen",
+          "en": "to sleep",
+          "say": "SLAAH-puh"
+        },
+        {
+          "nl": "rusten",
+          "en": "to rest",
+          "say": "RUHS-tuh"
+        },
+        {
+          "nl": "bezoeken",
+          "en": "to visit",
+          "say": "buh-ZOO-kuh"
+        },
+        {
+          "nl": "de vriend",
+          "en": "the friend",
+          "say": "duh VREENT"
+        },
+        {
+          "nl": "het restaurant",
+          "en": "the restaurant",
+          "say": "ut res-toh-RAHNT"
+        },
+        {
+          "nl": "het park",
+          "en": "the park",
+          "say": "ut PAHRK"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De toekomst met gaan",
+      "en": "The future with gaan",
+      "paragraphs": [
+        "To say what you're going to do: subject + gaan + infinitive.",
+        "Only gaan changes. The infinitive goes to the very end of the sentence."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "gaan",
+          "+ infinitief"
+        ],
+        [
+          "ik",
+          "ga",
+          "zwemmen"
+        ],
+        [
+          "jij / u",
+          "gaat",
+          "werken"
+        ],
+        [
+          "hij / zij / het",
+          "gaat",
+          "slapen"
+        ],
+        [
+          "wij / jullie / zij",
+          "gaan",
+          "eten"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik ga zwemmen.",
+          "en": "I'm going to swim."
+        },
+        {
+          "nl": "Wij gaan zaterdag in een restaurant eten.",
+          "en": "On Saturday we're going to eat in a restaurant."
+        },
+        {
+          "nl": "Wat ga je morgen doen?",
+          "en": "What are you going to do tomorrow?"
+        },
+        {
+          "nl": "Ga jij in het weekend werken?",
+          "en": "Are you going to work at the weekend?"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Links – midden – rechts",
+      "en": "Left – middle – right",
+      "paragraphs": [
+        "Left: the subject + the verb that changes (ik ga).",
+        "Middle: the rest — first when, then where (morgen · in het park).",
+        "Right: the other verbs (lopen).",
+        "Start with the time? Then the verb and subject swap places: Morgen ga ik in het park lopen."
+      ],
+      "table": [
+        [
+          "Links · left",
+          "Midden · middle",
+          "Rechts · right"
+        ],
+        [
+          "Ik ga",
+          "morgen in het park",
+          "lopen."
+        ],
+        [
+          "Wij gaan",
+          "in de zomer in de zee",
+          "zwemmen."
+        ],
+        [
+          "Morgen ga ik",
+          "in het park",
+          "lopen."
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik ga morgen in het park lopen.",
+          "en": "Tomorrow I'm going to walk in the park."
+        },
+        {
+          "nl": "Morgen ga ik in het park lopen.",
+          "en": "Tomorrow I'm going to walk in the park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "De of het?",
+      "en": "De or het?",
+      "items": [
+        {
+          "nl": "het meisje",
+          "en": "the girl",
+          "say": "ut MEY-shuh"
+        },
+        {
+          "nl": "het bloempje",
+          "en": "the little flower",
+          "say": "ut BLOOM-pyuh"
+        },
+        {
+          "nl": "het Nederlands",
+          "en": "Dutch (the language)",
+          "say": "ut NAY-dur-lahnts"
+        },
+        {
+          "nl": "de appel",
+          "en": "the apple",
+          "say": "duh AHP-pul"
+        },
+        {
+          "nl": "de banaan",
+          "en": "the banana",
+          "say": "duh baah-NAAHN"
+        },
+        {
+          "nl": "de ober",
+          "en": "the waiter",
+          "say": "duh OH-bur"
+        },
+        {
+          "nl": "de brandweerman",
+          "en": "the firefighter",
+          "say": "duh BRAHNT-vayr-mahn"
+        },
+        {
+          "nl": "de kinderen",
+          "en": "the children",
+          "say": "duh KIN-dur-uh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De of het?",
+      "en": "De or het?",
+      "paragraphs": [
+        "There's no rule for every word, but these help:",
+        "Het: small words ending in -je, -tje or -pje (het meisje, het bloempje) and languages (het Nederlands, het Engels).",
+        "De: all plurals (de kinderen), fruit, vegetables and trees (de appel, de banaan), and most words for people (de ober, de vriend).",
+        "Een (a, an) is the same for de- and het-words.",
+        "About two out of three words are de-words: if you have to guess, guess de."
+      ],
+      "examples": [
+        {
+          "nl": "het meisje — de meisjes",
+          "en": "the girl — the girls"
+        },
+        {
+          "nl": "het Engels",
+          "en": "English (the language)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat ga je doen?",
+      "en": "What are you going to do?",
+      "lines": [
+        {
+          "who": "Daan",
+          "nl": "Hoi Mila, hoe gaat het?",
+          "en": "Hi Mila, how are you?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Goed, dankjewel! En met jou?",
+          "en": "Good, thanks! And you?"
+        },
+        {
+          "who": "Daan",
+          "nl": "Ook goed. Wat ga je in het weekend doen?",
+          "en": "Good too. What are you going to do at the weekend?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Zaterdag ga ik mijn oma bezoeken.",
+          "en": "On Saturday I'm going to visit my grandma."
+        },
+        {
+          "who": "Daan",
+          "nl": "Leuk! En zondag?",
+          "en": "Nice! And on Sunday?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Zondag ga ik rusten en lezen.",
+          "en": "On Sunday I'm going to rest and read."
+        },
+        {
+          "who": "Daan",
+          "nl": "Ik ga zondag in het park lopen. Ga je mee?",
+          "en": "I'm going to walk in the park on Sunday. Do you want to come?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Ja, leuk! Hoe laat?",
+          "en": "Yes, nice! What time?"
+        },
+        {
+          "who": "Daan",
+          "nl": "Om tien uur.",
+          "en": "At ten o'clock."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Mila gaat zaterdag naar haar oma.",
+          "a": true,
+          "en": "Mila is going to her grandma on Saturday.",
+          "why": {
+            "nl": "Ja: zaterdag gaat ze haar oma bezoeken.",
+            "en": "Yes: on Saturday she's going to visit her grandma."
+          }
+        },
+        {
+          "q": "Mila gaat zondag werken.",
+          "a": false,
+          "en": "Mila is going to work on Sunday.",
+          "why": {
+            "nl": "Nee, ze gaat rusten en lezen.",
+            "en": "No, she's going to rest and read."
+          }
+        },
+        {
+          "q": "Daan gaat zondag in het park lopen.",
+          "a": true,
+          "en": "Daan is going to walk in the park on Sunday.",
+          "why": {
+            "nl": "Ja, en Mila gaat mee.",
+            "en": "Yes, and Mila is coming along."
+          }
+        },
+        {
+          "q": "Ze gaan om negen uur lopen.",
+          "a": false,
+          "en": "They're going for a walk at nine.",
+          "why": {
+            "nl": "Nee, om tien uur.",
+            "en": "No, at ten o'clock."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De of het?",
+      "en": "De or het?",
+      "items": [
+        {
+          "q": "___ meisje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the girl",
+          "why": {
+            "nl": "Het woord eindigt op -je: het meisje.",
+            "en": "It ends in -je: het."
+          }
+        },
+        {
+          "q": "___ banaan",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the banana",
+          "why": {
+            "nl": "Fruit: de banaan.",
+            "en": "Fruit: de."
+          }
+        },
+        {
+          "q": "___ Nederlands",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "Dutch (the language)",
+          "why": {
+            "nl": "Een taal: het Nederlands.",
+            "en": "A language: het."
+          }
+        },
+        {
+          "q": "___ kinderen",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the children",
+          "why": {
+            "nl": "Meervoud is altijd de.",
+            "en": "Plurals are always de."
+          }
+        },
+        {
+          "q": "___ ober",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the waiter",
+          "why": {
+            "nl": "De meeste woorden voor personen: de.",
+            "en": "Most words for people: de."
+          }
+        },
+        {
+          "q": "___ bloempje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the little flower",
+          "why": {
+            "nl": "Het eindigt op -pje: het bloempje.",
+            "en": "It ends in -pje: het."
+          }
+        },
+        {
+          "q": "___ appels",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the apples",
+          "why": {
+            "nl": "Meervoud: de appels.",
+            "en": "Plural: de."
+          }
+        },
+        {
+          "q": "___ Engels",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "English (the language)",
+          "why": {
+            "nl": "Een taal: het Engels.",
+            "en": "A language: het."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Wat ga je doen?",
+      "en": "Conjugate gaan",
+      "instruction": "Type the missing word.",
+      "items": [
+        {
+          "q": "Ik ___ morgen zwemmen.",
+          "verb": "gaan",
+          "a": [
+            "ga"
+          ],
+          "en": "I'm going to swim tomorrow.",
+          "why": {
+            "nl": "ik ga",
+            "en": "ik ga"
+          }
+        },
+        {
+          "q": "Jij ___ in het weekend werken.",
+          "verb": "gaan",
+          "a": [
+            "gaat"
+          ],
+          "en": "You're going to work at the weekend.",
+          "why": {
+            "nl": "jij gaat",
+            "en": "jij gaat"
+          }
+        },
+        {
+          "q": "Wij ___ zaterdag in een restaurant eten.",
+          "verb": "gaan",
+          "a": [
+            "gaan"
+          ],
+          "en": "We're going to eat in a restaurant on Saturday.",
+          "why": {
+            "nl": "wij gaan",
+            "en": "wij gaan"
+          }
+        },
+        {
+          "q": "___ jij morgen werken?",
+          "verb": "gaan",
+          "a": [
+            "Ga"
+          ],
+          "en": "Are you going to work tomorrow?",
+          "why": {
+            "nl": "Een vraag: ga jij — de t valt weg.",
+            "en": "A question: ga jij — the t falls off."
+          }
+        },
+        {
+          "q": "Hij gaat vanavond ___.",
+          "verb": "slapen",
+          "a": [
+            "slapen"
+          ],
+          "en": "He's going to sleep tonight.",
+          "why": {
+            "nl": "Het tweede werkwoord blijft de infinitief: slapen.",
+            "en": "The second verb stays the infinitive."
+          }
+        },
+        {
+          "q": "Zij gaat haar oma ___.",
+          "verb": "bezoeken",
+          "a": [
+            "bezoeken"
+          ],
+          "en": "She's going to visit her grandma.",
+          "why": {
+            "nl": "Na gaan: de infinitief, aan het eind.",
+            "en": "After gaan: the infinitive, at the end."
+          }
+        },
+        {
+          "q": "Morgen ___ wij naar het park.",
+          "verb": "gaan",
+          "a": [
+            "gaan"
+          ],
+          "en": "Tomorrow we're going to the park.",
+          "why": {
+            "nl": "wij gaan — na morgen eerst het werkwoord.",
+            "en": "wij gaan — after morgen the verb comes first."
+          }
+        },
+        {
+          "q": "Mila en Daan ___ zondag lopen.",
+          "verb": "gaan",
+          "a": [
+            "gaan"
+          ],
+          "en": "Mila and Daan are going for a walk on Sunday.",
+          "why": {
+            "nl": "Mila en Daan = zij (meer personen): gaan.",
+            "en": "Mila and Daan = they: gaan."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Links – midden – rechts",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ga",
+            "morgen",
+            "zwemmen"
+          ],
+          "a": [
+            "Ik ga morgen zwemmen.",
+            "Morgen ga ik zwemmen."
+          ],
+          "en": "I'm going to swim tomorrow.",
+          "why": {
+            "nl": "Het tweede werkwoord (zwemmen) staat aan het eind.",
+            "en": "The second verb goes to the end."
+          }
+        },
+        {
+          "words": [
+            "wat",
+            "ga",
+            "je",
+            "morgen",
+            "doen"
+          ],
+          "a": [
+            "Wat ga je morgen doen?"
+          ],
+          "en": "What are you going to do tomorrow?"
+        },
+        {
+          "words": [
+            "zaterdag",
+            "gaan",
+            "we",
+            "in",
+            "een",
+            "restaurant",
+            "eten"
+          ],
+          "a": [
+            "Zaterdag gaan we in een restaurant eten.",
+            "We gaan zaterdag in een restaurant eten."
+          ],
+          "en": "On Saturday we're going to eat in a restaurant."
+        },
+        {
+          "words": [
+            "hij",
+            "gaat",
+            "volgend",
+            "jaar",
+            "in",
+            "Londen",
+            "studeren"
+          ],
+          "a": [
+            "Hij gaat volgend jaar in Londen studeren.",
+            "Volgend jaar gaat hij in Londen studeren."
+          ],
+          "en": "He's going to study in London next year.",
+          "why": {
+            "nl": "Eerst wanneer (volgend jaar), dan waar (in Londen), en studeren aan het eind.",
+            "en": "First when, then where, and the infinitive at the end."
+          }
+        },
+        {
+          "words": [
+            "in",
+            "de",
+            "zomer",
+            "ga",
+            "ik",
+            "in",
+            "de",
+            "zee",
+            "zwemmen"
+          ],
+          "a": [
+            "In de zomer ga ik in de zee zwemmen.",
+            "Ik ga in de zomer in de zee zwemmen."
+          ],
+          "en": "In summer I'm going to swim in the sea."
+        },
+        {
+          "words": [
+            "ga",
+            "je",
+            "mee",
+            "naar",
+            "het",
+            "park"
+          ],
+          "a": [
+            "Ga je mee naar het park?"
+          ],
+          "en": "Are you coming along to the park?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Nu of straks?",
+      "en": "Now or later?",
+      "instruction": "Listen. Is it happening now, or is it a plan?",
+      "items": [
+        {
+          "audio": "Ik ga zwemmen.",
+          "options": [
+            "I swim.",
+            "I'm going to swim."
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Wij gaan eten.",
+          "options": [
+            "We're going to eat.",
+            "We eat."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Hij gaat slapen.",
+          "options": [
+            "He sleeps.",
+            "He's going to sleep."
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Ik zwem.",
+          "options": [
+            "I swim.",
+            "I'm going to swim."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say that you're going to work tomorrow.",
+          "nl": "Ik ga morgen werken."
+        },
+        {
+          "prompt": "Ask a friend what they're going to do at the weekend.",
+          "nl": "Wat ga je in het weekend doen?"
+        },
+        {
+          "prompt": "Say: On Saturday I'm going to visit a friend.",
+          "nl": "Zaterdag ga ik een vriend bezoeken."
+        },
+        {
+          "prompt": "Say: I'm going to rest.",
+          "nl": "Ik ga rusten."
+        }
+      ]
+    }
+  ]
+}

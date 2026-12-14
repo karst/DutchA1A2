@@ -77,10 +77,23 @@ function lesson_audio_needs(array $lesson): array
             foreach ($s['items'] ?? [] as $i) {
                 if ($kind === 'listen') { $add($i['audio'] ?? '', ['native']); }
                 if ($kind === 'say' || $kind === 'repeat') { $add($i['nl'] ?? '', ['accent']); }
+                if ($kind === 'conjugate') { $add(conjugate_full($i), ['native']); }
+                if ($kind === 'order') { foreach ((array) ($i['a'] ?? []) as $ans) { $add((string) $ans, ['native']); } }
             }
         }
     }
     return $need;
+}
+
+/** Conjugate exercise: the sentence with the answers filled in. Keep in sync with fullSentence() in lesson.js. */
+function conjugate_full(array $item): string
+{
+    $want = (array) ($item['a'] ?? []);
+    $i = 0;
+    $out = preg_replace_callback('/___/', function () use (&$i, $want) { return $want[$i++] ?? ''; }, (string) ($item['q'] ?? ''));
+    $out = preg_replace('/\s*\n\s*/', ' ', $out);
+    $out = preg_replace('/\s+([.!?,])/', '$1', $out);
+    return trim(preg_replace('/\s+/', ' ', $out));
 }
 
 /** Recordings the pronunciation page needs (every item: both versions). */
@@ -287,6 +300,9 @@ function lesson_order(array $themes): array
 {
     $out = [];
     foreach ($themes['themes'] as $theme) {
+        if (($theme['kind'] ?? '') === 'review') {
+            continue; // review lessons are always open and not part of the chain
+        }
         foreach ($theme['lessons'] as $l) {
             if (!empty($l['ready'])) {
                 $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en']];
@@ -294,6 +310,12 @@ function lesson_order(array $themes): array
         }
     }
     return $out;
+}
+
+/** "Thema 1" for a normal theme, "Herhaling" for the review track. */
+function theme_label(array $theme): string
+{
+    return ($theme['kind'] ?? '') === 'review' ? 'Herhaling' : 'Thema ' . $theme['id'];
 }
 
 /** The lesson that has to be done before $id (null for the very first lesson). */

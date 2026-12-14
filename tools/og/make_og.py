@@ -99,11 +99,18 @@ def main():
     card("spel", "Spel · Game", "Zinnenmixer",
          "Record words in your own voice — the game mixes them into new sentences.", "mix", "softBurst", ("tc", "ontc"))
     for theme in themes["themes"]:
-        card(f"thema-{theme['id']}", f"{theme['level']} · Thema {theme['id']}", theme["nl"], theme["en"], str(theme["id"]), "cookie9")
+        review = theme.get("kind") == "review"
+        label = "Herhaling" if review else f"Thema {theme['id']}"
+        colors = ("tc", "ontc") if review else ("pc", "onpc")
+        if review:
+            card(f"thema-{theme['id']}", f"{theme['level']} · Herhaling · Review", "Herhaling",
+                 "Go over what you learned in class: verbs, de or het, word order — with lots of practice.", "H", "sunny", colors)
+        else:
+            card(f"thema-{theme['id']}", f"{theme['level']} · {label}", theme["nl"], theme["en"], str(theme["id"]), "cookie9")
         for i, l in enumerate(theme["lessons"]):
             if not l.get("ready"): continue
-            card(l["id"], f"Thema {theme['id']} · {theme['nl']} · Les {l['number']}", l["nl"], l["en"], l["number"],
-                 ["cookie9", "sunny", "clover4", "flower"][i % 4])
+            eyebrow = f"{label} · Les {l['number']}" if review else f"{label} · {theme['nl']} · Les {l['number']}"
+            card(l["id"], eyebrow, l["nl"], l["en"], l["number"], ["cookie9", "sunny", "clover4", "flower"][i % 4], colors)
 
 if __name__ == "__main__":
     main()

@@ -3,10 +3,10 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $themes = load_json('themes.json') ?? not_found();
-$t = (int) ($_GET['t'] ?? 1);
+$t = preg_replace('/[^a-z0-9]/', '', strtolower((string) ($_GET['t'] ?? '1')));
 $theme = null;
 foreach ($themes['themes'] as $candidate) {
-    if ((int) $candidate['id'] === $t) {
+    if ((string) $candidate['id'] === $t) {
         $theme = $candidate;
     }
 }
@@ -16,16 +16,17 @@ if (!$theme) {
 
 $ready = count(array_filter($theme['lessons'], fn($l) => !empty($l['ready'])));
 
-page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], [
-    'og_title'    => 'Thema ' . $theme['id'] . ' · ' . $theme['nl'],
+$review = ($theme['kind'] ?? '') === 'review';
+page_start(theme_label($theme) . ': ' . $theme['nl'], [
+    'og_title'    => $review ? 'Herhaling · Review' : theme_label($theme) . ' · ' . $theme['nl'],
     'description' => $theme['en'] . ' — ' . $ready . ' Dutch ' . $theme['level'] . ' lessons with audio, for English speakers.',
-    'og_image'    => 'thema-' . (int) $theme['id'],
+    'og_image'    => 'thema-' . $theme['id'],
     'back' => '/', 'styles' => ['/assets/css/lesson.css']]);
 ?>
   <main id="main">
     <section class="lesson-hero">
       <div class="container">
-        <p class="label-large eyebrow"><?= h($theme['level']) ?> · Thema <?= (int) $theme['id'] ?></p>
+        <p class="label-large eyebrow"><?= h($theme['level']) ?> · <?= h($review ? 'Herhaling · Review' : theme_label($theme)) ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($theme['nl']) ?></span></h1>
         <p class="body-large en"><?= h($theme['en']) ?> — <span class="progress-count">0</span> / <?= $ready ?> lessen gedaan · lessons done</p>
       </div>
@@ -67,8 +68,9 @@ page_start('Thema ' . $theme['id'] . ': ' . $theme['nl'], [
 <?php endif; ?>
 <?php endforeach; ?>
         </ol>
-        <p class="lesson-list__foot body-medium">Lessons open one by one: finish the exercises of a lesson to open the next one.
-          Your progress stays only in this browser.
+        <p class="lesson-list__foot body-medium"><?= $review
+            ? 'Review lessons are always open — do them in any order, as often as you like. Your progress stays only in this browser.'
+            : 'Lessons open one by one: finish the exercises of a lesson to open the next one. Your progress stays only in this browser.' ?>
           <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button></p>
       </div>
     </section>

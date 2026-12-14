@@ -306,5 +306,7 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 .practice-card--pron { background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface); }
 .practice-card--game .level-badge path { fill: var(--md-sys-color-secondary); }
 .practice-card--pron .level-badge path { fill: var(--md-sys-color-tertiary); }
+.practice-card--review { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.practice-card--review .level-badge path { fill: var(--md-sys-color-primary); }
 .level-badge .practice-card__icon { position: relative; inset: auto; width: 44px; height: 44px; fill: var(--md-sys-color-surface); }
 .practice-card__cta { justify-self: start; margin-top: auto; }

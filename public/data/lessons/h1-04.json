@@ -1,0 +1,842 @@
+{
+  "id": "h1-04",
+  "number": "H4",
+  "nl": "Gisteren werkte ik",
+  "en": "The past simple and prepositions",
+  "goals": [
+    "Make the past simple of regular verbs: werkte, studeerde",
+    "Use soft sexy ketchup to choose -te or -de",
+    "Know the most important irregular past forms and prepositions"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Toen",
+      "en": "Back then",
+      "items": [
+        {
+          "nl": "gisteren",
+          "en": "yesterday",
+          "say": "KHIS-tur-uh"
+        },
+        {
+          "nl": "vorige week",
+          "en": "last week",
+          "say": "VOH-ri-khuh VAYK"
+        },
+        {
+          "nl": "vorig jaar",
+          "en": "last year",
+          "say": "VOH-rukh YAAHR"
+        },
+        {
+          "nl": "het feestje",
+          "en": "the party",
+          "say": "ut FAYS-yuh"
+        },
+        {
+          "nl": "dansen",
+          "en": "to dance",
+          "say": "DAHN-suh"
+        },
+        {
+          "nl": "wachten",
+          "en": "to wait",
+          "say": "VAHKH-tuh"
+        },
+        {
+          "nl": "de brug",
+          "en": "the bridge",
+          "say": "duh BRUHKH"
+        },
+        {
+          "nl": "het station",
+          "en": "the station",
+          "say": "ut stah-SHON"
+        },
+        {
+          "nl": "de trein",
+          "en": "the train",
+          "say": "duh TREYEN"
+        },
+        {
+          "nl": "tijdens",
+          "en": "during",
+          "say": "TEY-duns"
+        },
+        {
+          "nl": "na",
+          "en": "after",
+          "say": "NAAH"
+        },
+        {
+          "nl": "daarna",
+          "en": "after that, then",
+          "say": "DAAHR-naah"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Regelmatig: -te of -de?",
+      "en": "Regular verbs: -te or -de?",
+      "paragraphs": [
+        "Take the stem: werken → werk.",
+        "Does the stem end in a letter from soft sexy ketchup (s, f, t, x, k, ch, p)? Add -te (one person) or -ten (more people). Otherwise add -de or -den.",
+        "werk ends in k → ik werkte, wij werkten. studeer ends in r → ik studeerde, wij studeerden.",
+        "Look at the infinitive for z and v: reizen and leven take -de, even though the stem ends in s or f → reisde, leefde.",
+        "In the past, ik, jij and hij all have the same form — no extra t."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "werken",
+          "studeren",
+          "fietsen",
+          "reizen"
+        ],
+        [
+          "ik / jij / hij / zij",
+          "werkte",
+          "studeerde",
+          "fietste",
+          "reisde"
+        ],
+        [
+          "wij / jullie / zij",
+          "werkten",
+          "studeerden",
+          "fietsten",
+          "reisden"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik werkte gisteren.",
+          "en": "I worked yesterday."
+        },
+        {
+          "nl": "Wij fietsten naar huis.",
+          "en": "We cycled home."
+        },
+        {
+          "nl": "Zij studeerde in Gent.",
+          "en": "She studied in Ghent."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Onregelmatig",
+      "en": "Irregular — learn by heart",
+      "paragraphs": [
+        "Some verbs change their vowel in the past. These are the ones you'll need most:"
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "ik / jij / hij",
+          "wij / jullie / zij"
+        ],
+        [
+          "zijn",
+          "was",
+          "waren"
+        ],
+        [
+          "hebben",
+          "had",
+          "hadden"
+        ],
+        [
+          "gaan",
+          "ging",
+          "gingen"
+        ],
+        [
+          "eten",
+          "at",
+          "aten"
+        ],
+        [
+          "zien",
+          "zag",
+          "zagen"
+        ],
+        [
+          "kunnen",
+          "kon",
+          "konden"
+        ],
+        [
+          "willen",
+          "wilde",
+          "wilden"
+        ],
+        [
+          "moeten",
+          "moest",
+          "moesten"
+        ],
+        [
+          "slapen",
+          "sliep",
+          "sliepen"
+        ],
+        [
+          "geven",
+          "gaf",
+          "gaven"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "Ik was moe.",
+          "en": "I was tired."
+        },
+        {
+          "nl": "Wij aten samen.",
+          "en": "We ate together."
+        },
+        {
+          "nl": "Hij ging naar het station.",
+          "en": "He went to the station."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Voorzetsels",
+      "en": "Prepositions",
+      "items": [
+        {
+          "nl": "in",
+          "en": "in",
+          "say": "IN"
+        },
+        {
+          "nl": "op",
+          "en": "on",
+          "say": "OP"
+        },
+        {
+          "nl": "onder",
+          "en": "under",
+          "say": "ON-dur"
+        },
+        {
+          "nl": "boven",
+          "en": "above",
+          "say": "BOH-vuh"
+        },
+        {
+          "nl": "achter",
+          "en": "behind",
+          "say": "AHKH-tur"
+        },
+        {
+          "nl": "voor",
+          "en": "in front of, before",
+          "say": "VOHR"
+        },
+        {
+          "nl": "naast",
+          "en": "next to",
+          "say": "NAAHST"
+        },
+        {
+          "nl": "tussen",
+          "en": "between",
+          "say": "TUHS-suh"
+        },
+        {
+          "nl": "houden van",
+          "en": "to love",
+          "say": "HOW-duh fahn"
+        },
+        {
+          "nl": "kijken naar",
+          "en": "to look at",
+          "say": "KEY-kuh naahr"
+        },
+        {
+          "nl": "luisteren naar",
+          "en": "to listen to",
+          "say": "LOWS-tur-uh naahr"
+        },
+        {
+          "nl": "wachten op",
+          "en": "to wait for",
+          "say": "VAHKH-tuh op"
+        },
+        {
+          "nl": "denken aan",
+          "en": "to think of",
+          "say": "DENG-kuh aahn"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Voorzetsels",
+      "en": "Prepositions",
+      "paragraphs": [
+        "Where: in, op (on), onder (under), boven (above), achter (behind), voor (in front of), naast (next to), tussen (between).",
+        "Time: op for days, om for clock times — op maandag om vijf uur.",
+        "Some verbs come with their own preposition. Learn them as one: houden van, kijken naar, luisteren naar, wachten op, denken aan."
+      ],
+      "examples": [
+        {
+          "nl": "De kat zit onder de tafel.",
+          "en": "The cat is under the table."
+        },
+        {
+          "nl": "Op maandag om vijf uur.",
+          "en": "On Monday at five o'clock."
+        },
+        {
+          "nl": "Ik wacht op de trein.",
+          "en": "I'm waiting for the train."
+        },
+        {
+          "nl": "Ik denk aan jou.",
+          "en": "I'm thinking of you."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het feestje",
+      "en": "The party",
+      "lines": [
+        {
+          "nl": "Gisteren was het feestje van Iris.",
+          "en": "Yesterday was Iris's party."
+        },
+        {
+          "nl": "Ik fietste na mijn werk naar haar huis.",
+          "en": "After work I cycled to her house."
+        },
+        {
+          "nl": "Eerst aten we pizza in de tuin.",
+          "en": "First we ate pizza in the garden."
+        },
+        {
+          "nl": "Daarna dansten we tot twaalf uur.",
+          "en": "Then we danced until twelve."
+        },
+        {
+          "nl": "Mijn vriend Ravi wachtte op de laatste trein.",
+          "en": "My friend Ravi waited for the last train."
+        },
+        {
+          "nl": "Ik was heel moe, maar het was een leuk feestje.",
+          "en": "I was very tired, but it was a fun party."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het feestje was gisteren.",
+          "a": true,
+          "en": "The party was yesterday.",
+          "why": {
+            "nl": "Ja: gisteren was het feestje van Iris.",
+            "en": "Yes: Iris's party was yesterday."
+          }
+        },
+        {
+          "q": "Ik ging met de trein naar Iris.",
+          "a": false,
+          "en": "I went to Iris by train.",
+          "why": {
+            "nl": "Nee, ik fietste naar haar huis.",
+            "en": "No, I cycled to her house."
+          }
+        },
+        {
+          "q": "We aten pizza.",
+          "a": true,
+          "en": "We ate pizza.",
+          "why": {
+            "nl": "Ja, in de tuin.",
+            "en": "Yes, in the garden."
+          }
+        },
+        {
+          "q": "Ravi wachtte op de bus.",
+          "a": false,
+          "en": "Ravi waited for the bus.",
+          "why": {
+            "nl": "Nee, hij wachtte op de trein.",
+            "en": "No, he waited for the train."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "-te of -de?",
+      "en": "-te or -de?",
+      "instruction": "Soft sexy ketchup: s, f, t, x, k, ch, p → -te. Otherwise → -de.",
+      "items": [
+        {
+          "q": "werken → ik ___",
+          "options": [
+            "werkte",
+            "werkde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werk eindigt op k: -te.",
+            "en": "werk ends in k: -te."
+          }
+        },
+        {
+          "q": "studeren → ik ___",
+          "options": [
+            "studeerte",
+            "studeerde"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "studeer eindigt op r — die zit niet in soft sexy ketchup: -de.",
+            "en": "studeer ends in r — not in soft sexy ketchup: -de."
+          }
+        },
+        {
+          "q": "dansen → wij ___",
+          "options": [
+            "dansten",
+            "dansden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dans eindigt op s: -ten.",
+            "en": "dans ends in s: -ten."
+          }
+        },
+        {
+          "q": "wonen → hij ___",
+          "options": [
+            "woonte",
+            "woonde"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "woon eindigt op n: -de.",
+            "en": "woon ends in n: -de."
+          }
+        },
+        {
+          "q": "fietsen → jij ___",
+          "options": [
+            "fietste",
+            "fietsde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "fiets eindigt op t: -te.",
+            "en": "fiets ends in t: -te."
+          }
+        },
+        {
+          "q": "reizen → zij ___",
+          "options": [
+            "reiste",
+            "reisde"
+          ],
+          "a": 1,
+          "en": "she travelled",
+          "why": {
+            "nl": "Kijk naar reizen: een z → -de.",
+            "en": "Look at the infinitive: reizen has a z, so -de."
+          }
+        },
+        {
+          "q": "koken → wij ___",
+          "options": [
+            "kookten",
+            "kookden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kook eindigt op k: -ten.",
+            "en": "kook ends in k: -ten."
+          }
+        },
+        {
+          "q": "leren → ik ___",
+          "options": [
+            "leerde",
+            "leerte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "leer eindigt op r: -de.",
+            "en": "leer ends in r: -de."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Gisteren …",
+      "en": "Yesterday … (past simple)",
+      "instruction": "Type the verb in the past simple.",
+      "items": [
+        {
+          "q": "Gisteren ___ ik tot zes uur.",
+          "verb": "werken",
+          "a": [
+            "werkte"
+          ],
+          "en": "Yesterday I worked until six.",
+          "why": {
+            "nl": "werk + te: werkte.",
+            "en": "werk + te."
+          }
+        },
+        {
+          "q": "Vorig jaar ___ zij in Gent.",
+          "verb": "studeren",
+          "a": [
+            "studeerde"
+          ],
+          "en": "Last year she studied in Ghent.",
+          "why": {
+            "nl": "studeer + de: studeerde.",
+            "en": "studeer + de."
+          }
+        },
+        {
+          "q": "Wij ___ naar het station.",
+          "verb": "fietsen",
+          "a": [
+            "fietsten"
+          ],
+          "en": "We cycled to the station.",
+          "why": {
+            "nl": "Wij: fiets + ten.",
+            "en": "wij: fiets + ten."
+          }
+        },
+        {
+          "q": "Ik ___ heel moe.",
+          "verb": "zijn",
+          "a": [
+            "was"
+          ],
+          "en": "I was very tired.",
+          "why": {
+            "nl": "Onregelmatig: ik was.",
+            "en": "Irregular: ik was."
+          }
+        },
+        {
+          "q": "Jullie ___ een leuk feestje.",
+          "verb": "hebben",
+          "a": [
+            "hadden"
+          ],
+          "en": "You had a fun party.",
+          "why": {
+            "nl": "Onregelmatig: jullie hadden.",
+            "en": "Irregular: jullie hadden."
+          }
+        },
+        {
+          "q": "Hij ___ naar huis.",
+          "verb": "gaan",
+          "a": [
+            "ging"
+          ],
+          "en": "He went home.",
+          "why": {
+            "nl": "Onregelmatig: hij ging.",
+            "en": "Irregular: hij ging."
+          }
+        },
+        {
+          "q": "Wij ___ pizza in de tuin.",
+          "verb": "eten",
+          "a": [
+            "aten"
+          ],
+          "en": "We ate pizza in the garden.",
+          "why": {
+            "nl": "Onregelmatig: wij aten.",
+            "en": "Irregular: wij aten."
+          }
+        },
+        {
+          "q": "Ravi ___ op de trein.",
+          "verb": "wachten",
+          "a": [
+            "wachtte"
+          ],
+          "en": "Ravi waited for the train.",
+          "why": {
+            "nl": "wacht eindigt op t: wacht + te = wachtte, met twee t's.",
+            "en": "wacht ends in t: wacht + te = wachtte, with two t's."
+          }
+        },
+        {
+          "q": "Gisteren ___ ik een film.",
+          "verb": "zien",
+          "a": [
+            "zag"
+          ],
+          "en": "Yesterday I saw a film.",
+          "why": {
+            "nl": "Onregelmatig: ik zag.",
+            "en": "Irregular: ik zag."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk voorzetsel?",
+      "en": "Which preposition?",
+      "items": [
+        {
+          "q": "Wij hebben les ___ maandag.",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "en": "We have class on Monday.",
+          "why": {
+            "nl": "Dagen: op maandag.",
+            "en": "Days: op."
+          }
+        },
+        {
+          "q": "De les begint ___ zeven uur.",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 1,
+          "en": "The class starts at seven.",
+          "why": {
+            "nl": "Een tijd op de klok: om.",
+            "en": "A clock time: om."
+          }
+        },
+        {
+          "q": "Ik wacht ___ de bus.",
+          "options": [
+            "op",
+            "aan",
+            "naar"
+          ],
+          "a": 0,
+          "en": "I'm waiting for the bus.",
+          "why": {
+            "nl": "wachten op",
+            "en": "wachten op = to wait for"
+          }
+        },
+        {
+          "q": "Zij kijkt ___ de film.",
+          "options": [
+            "naar",
+            "op",
+            "van"
+          ],
+          "a": 0,
+          "en": "She's watching the film.",
+          "why": {
+            "nl": "kijken naar",
+            "en": "kijken naar = to look at, to watch"
+          }
+        },
+        {
+          "q": "Ik hou ___ koken.",
+          "options": [
+            "van",
+            "aan",
+            "op"
+          ],
+          "a": 0,
+          "en": "I love cooking.",
+          "why": {
+            "nl": "houden van",
+            "en": "houden van = to love"
+          }
+        },
+        {
+          "q": "Hij denkt ___ zijn moeder.",
+          "options": [
+            "aan",
+            "van",
+            "naar"
+          ],
+          "a": 0,
+          "en": "He's thinking of his mother.",
+          "why": {
+            "nl": "denken aan",
+            "en": "denken aan = to think of"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "gisteren",
+            "werkte",
+            "ik",
+            "tot",
+            "zes",
+            "uur"
+          ],
+          "a": [
+            "Gisteren werkte ik tot zes uur.",
+            "Ik werkte gisteren tot zes uur."
+          ],
+          "en": "Yesterday I worked until six."
+        },
+        {
+          "words": [
+            "wij",
+            "aten",
+            "pizza",
+            "in",
+            "de",
+            "tuin"
+          ],
+          "a": [
+            "Wij aten pizza in de tuin.",
+            "In de tuin aten wij pizza."
+          ],
+          "en": "We ate pizza in the garden."
+        },
+        {
+          "words": [
+            "waar",
+            "studeerde",
+            "je"
+          ],
+          "a": [
+            "Waar studeerde je?"
+          ],
+          "en": "Where did you study?"
+        },
+        {
+          "words": [
+            "op",
+            "maandag",
+            "fietste",
+            "zij",
+            "naar",
+            "school"
+          ],
+          "a": [
+            "Op maandag fietste zij naar school.",
+            "Zij fietste op maandag naar school."
+          ],
+          "en": "On Monday she cycled to school."
+        },
+        {
+          "words": [
+            "hij",
+            "wachtte",
+            "op",
+            "de",
+            "trein"
+          ],
+          "a": [
+            "Hij wachtte op de trein."
+          ],
+          "en": "He waited for the train."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Nu of vroeger?",
+      "en": "Now or in the past?",
+      "items": [
+        {
+          "audio": "Ik werk in Utrecht.",
+          "options": [
+            "nu · now",
+            "vroeger · in the past"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Ik werkte in Utrecht.",
+          "options": [
+            "nu · now",
+            "vroeger · in the past"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Hij woont in Gent.",
+          "options": [
+            "nu · now",
+            "vroeger · in the past"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Hij woonde in Gent.",
+          "options": [
+            "nu · now",
+            "vroeger · in the past"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: Yesterday I was tired.",
+          "nl": "Gisteren was ik moe."
+        },
+        {
+          "prompt": "Say: We danced until twelve.",
+          "nl": "Wij dansten tot twaalf uur."
+        },
+        {
+          "prompt": "Ask: Where did you study?",
+          "nl": "Waar studeerde jij?"
+        },
+        {
+          "prompt": "Say: I'm waiting for the train.",
+          "nl": "Ik wacht op de trein."
+        }
+      ]
+    }
+  ]
+}

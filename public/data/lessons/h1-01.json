@@ -1,0 +1,707 @@
+{
+  "id": "h1-01",
+  "number": "H1",
+  "nl": "Klanken en kennismaken",
+  "en": "Sounds and introducing yourself",
+  "goals": [
+    "Know when to write one vowel or two (open and closed syllables)",
+    "Hear and say ui, oe, eu, ei/ij and au/ou",
+    "Introduce yourself: name, age, where you're from, work and hobbies"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de man",
+          "en": "the man",
+          "say": "duh MAHN"
+        },
+        {
+          "nl": "de mannen",
+          "en": "the men",
+          "say": "duh MAHN-nuh"
+        },
+        {
+          "nl": "de maan",
+          "en": "the moon",
+          "say": "duh MAAHN"
+        },
+        {
+          "nl": "de manen",
+          "en": "the moons",
+          "say": "duh MAAH-nuh"
+        },
+        {
+          "nl": "de boom",
+          "en": "the tree",
+          "say": "duh BOHM"
+        },
+        {
+          "nl": "de bomen",
+          "en": "the trees",
+          "say": "duh BOH-muh"
+        },
+        {
+          "nl": "ik loop",
+          "en": "I walk",
+          "say": "ik LOHP"
+        },
+        {
+          "nl": "lopen",
+          "en": "to walk",
+          "say": "LOH-puh"
+        },
+        {
+          "nl": "het huis",
+          "en": "the house",
+          "say": "ut HOWS",
+          "note": "ui: no English sound — say 'ow' with round lips"
+        },
+        {
+          "nl": "de keuken",
+          "en": "the kitchen",
+          "say": "duh KUR-kuh"
+        },
+        {
+          "nl": "de koe",
+          "en": "the cow",
+          "say": "duh KOO"
+        },
+        {
+          "nl": "moe",
+          "en": "tired",
+          "say": "MOO"
+        },
+        {
+          "nl": "het ei",
+          "en": "the egg",
+          "say": "ut EY"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue",
+          "say": "BLOW"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "the woman",
+          "say": "duh VROW"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh",
+          "say": "LAH-khuh",
+          "note": "ch = the rough 'kh' sound, like g"
+        },
+        {
+          "nl": "zeggen",
+          "en": "to say",
+          "say": "ZEKH-khuh"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Over jezelf",
+      "en": "About yourself",
+      "items": [
+        {
+          "nl": "de leeftijd",
+          "en": "the age",
+          "say": "duh LAYF-teyt"
+        },
+        {
+          "nl": "het werk",
+          "en": "the work, the job",
+          "say": "ut VERK"
+        },
+        {
+          "nl": "de hobby",
+          "en": "the hobby",
+          "say": "duh HOB-bee"
+        },
+        {
+          "nl": "koken",
+          "en": "to cook",
+          "say": "KOH-kuh"
+        },
+        {
+          "nl": "lezen",
+          "en": "to read",
+          "say": "LAY-zuh"
+        },
+        {
+          "nl": "hardlopen",
+          "en": "to run, to jog",
+          "say": "HAHRT-loh-puh"
+        },
+        {
+          "nl": "fietsen",
+          "en": "to cycle",
+          "say": "FEET-suh"
+        },
+        {
+          "nl": "Hoe heet je?",
+          "en": "What's your name?",
+          "say": "hoo HAYT yuh"
+        },
+        {
+          "nl": "Hoe oud ben je?",
+          "en": "How old are you?",
+          "say": "hoo OWT ben yuh"
+        },
+        {
+          "nl": "Waar kom je vandaan?",
+          "en": "Where are you from?",
+          "say": "vaahr KOM yuh fun-DAAHN"
+        },
+        {
+          "nl": "Wat doe je voor werk?",
+          "en": "What do you do for work?",
+          "say": "vut DOO yuh fohr VERK"
+        },
+        {
+          "nl": "Leuk je te ontmoeten!",
+          "en": "Nice to meet you!",
+          "say": "LURK yuh tuh ont-MOO-tuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Eén klinker of twee?",
+      "en": "One vowel or two?",
+      "paragraphs": [
+        "A syllable is open when it ends in a vowel (ma-nen) and closed when it ends in a consonant (man, maan).",
+        "Long sound in a closed syllable → write two vowels: maan, boom, loop.",
+        "Long sound in an open syllable → one vowel is enough: ma-nen, bo-men, lo-pen.",
+        "Short sound → always one vowel in a closed syllable. To keep it closed in a longer word, double the consonant: man → man-nen.",
+        "The sound never changes — long stays long, short stays short, also in plurals and verbs. Only the spelling follows the sound."
+      ],
+      "table": [
+        [
+          "",
+          "Lang · long",
+          "Kort · short"
+        ],
+        [
+          "gesloten · closed",
+          "maan, boom, loop",
+          "man, bom, kip"
+        ],
+        [
+          "open · in a longer word",
+          "ma-nen, bo-men, lo-pen",
+          "man-nen, bom-men, kip-pen"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "de maan — de manen",
+          "en": "the moon — the moons"
+        },
+        {
+          "nl": "de man — de mannen",
+          "en": "the man — the men"
+        },
+        {
+          "nl": "de boom — de bomen",
+          "en": "the tree — the trees"
+        },
+        {
+          "nl": "ik loop — wij lopen",
+          "en": "I walk — we walk"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Klinkercombinaties",
+      "en": "Vowel combinations",
+      "paragraphs": [
+        "Two vowels together can make a new sound. ei and ij sound the same, and so do au and ou — you just have to learn which word uses which."
+      ],
+      "tableNl": true,
+      "table": [
+        [
+          "",
+          "Klinkt als · sounds like",
+          "Voorbeeld · example"
+        ],
+        [
+          "oe",
+          "'oo' in 'choose'",
+          "de koe, moe"
+        ],
+        [
+          "ui",
+          "no English sound — 'ow' with round lips",
+          "het huis"
+        ],
+        [
+          "eu",
+          "'ur' in 'nurse', with round lips",
+          "de keuken"
+        ],
+        [
+          "ei / ij",
+          "'ay' in 'day', a bit wider",
+          "het ei, het ijs"
+        ],
+        [
+          "au / ou",
+          "'ow' in 'how'",
+          "blauw, de vrouw"
+        ]
+      ],
+      "examples": [
+        {
+          "nl": "het huis",
+          "en": "the house"
+        },
+        {
+          "nl": "de keuken",
+          "en": "the kitchen"
+        },
+        {
+          "nl": "het ei",
+          "en": "the egg"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hoi, ik ben Lotte",
+      "en": "Hi, I'm Lotte",
+      "lines": [
+        {
+          "nl": "Hoi! Ik ben Lotte.",
+          "en": "Hi! I'm Lotte."
+        },
+        {
+          "nl": "Ik ben vierendertig jaar.",
+          "en": "I'm thirty-four."
+        },
+        {
+          "nl": "Ik kom uit Canada, maar ik woon in Den Haag.",
+          "en": "I'm from Canada, but I live in The Hague."
+        },
+        {
+          "nl": "Ik werk als kok in een restaurant.",
+          "en": "I work as a cook in a restaurant."
+        },
+        {
+          "nl": "Mijn hobby's zijn hardlopen en lezen.",
+          "en": "My hobbies are running and reading."
+        },
+        {
+          "nl": "En jij? Hoe heet jij?",
+          "en": "And you? What's your name?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "instruction": "About Lotte.",
+      "items": [
+        {
+          "q": "Lotte komt uit Canada.",
+          "a": true,
+          "en": "Lotte is from Canada.",
+          "why": {
+            "nl": "Ja, ze komt uit Canada.",
+            "en": "Yes, she's from Canada."
+          }
+        },
+        {
+          "q": "Lotte woont in Canada.",
+          "a": false,
+          "en": "Lotte lives in Canada.",
+          "why": {
+            "nl": "Nee, ze woont in Den Haag.",
+            "en": "No, she lives in The Hague."
+          }
+        },
+        {
+          "q": "Lotte is vierendertig jaar.",
+          "a": true,
+          "en": "Lotte is 34.",
+          "why": {
+            "nl": "Ja: vier-en-dertig = 34.",
+            "en": "Yes: four-and-thirty = 34."
+          }
+        },
+        {
+          "q": "Lotte werkt in een restaurant.",
+          "a": true,
+          "en": "Lotte works in a restaurant.",
+          "why": {
+            "nl": "Ja, ze werkt als kok.",
+            "en": "Yes, she works as a cook."
+          }
+        },
+        {
+          "q": "Lotte houdt van tennis.",
+          "a": false,
+          "en": "Lotte loves tennis.",
+          "why": {
+            "nl": "Nee, haar hobby's zijn hardlopen en lezen.",
+            "en": "No, her hobbies are running and reading."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een eerste gesprek",
+      "en": "A first conversation",
+      "lines": [
+        {
+          "who": "Tom",
+          "nl": "Hallo, hoe gaat het met je?",
+          "en": "Hello, how are you?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Het gaat goed, dankjewel. En met jou?",
+          "en": "I'm well, thanks. And you?"
+        },
+        {
+          "who": "Tom",
+          "nl": "Ook goed! Hoe heet je?",
+          "en": "Good too! What's your name?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Ik heet Yara. Leuk je te ontmoeten!",
+          "en": "I'm Yara. Nice to meet you!"
+        },
+        {
+          "who": "Tom",
+          "nl": "Waar kom je vandaan?",
+          "en": "Where are you from?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Ik kom uit Brazilië. Wat doe jij voor werk?",
+          "en": "I'm from Brazil. What do you do for work?"
+        },
+        {
+          "who": "Tom",
+          "nl": "Ik studeer in Utrecht.",
+          "en": "I study in Utrecht."
+        },
+        {
+          "who": "Yara",
+          "nl": "Leuk! Tot ziens!",
+          "en": "Nice! See you!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Eén of twee?",
+      "en": "One vowel or two?",
+      "instruction": "Choose the right spelling.",
+      "items": [
+        {
+          "q": "Ik ___ naar huis.",
+          "options": [
+            "loop",
+            "lop"
+          ],
+          "a": 0,
+          "en": "I walk home.",
+          "why": {
+            "nl": "Lange oo in een gesloten lettergreep: twee o's — loop.",
+            "en": "Long oo in a closed syllable: two o's."
+          }
+        },
+        {
+          "q": "Wij ___ naar huis.",
+          "options": [
+            "loopen",
+            "lopen"
+          ],
+          "a": 1,
+          "en": "We walk home.",
+          "why": {
+            "nl": "lo-pen: open lettergreep, dus één o.",
+            "en": "lo-pen: open syllable, so one o is enough."
+          }
+        },
+        {
+          "q": "Eén boom, twee ___.",
+          "options": [
+            "bomen",
+            "boomen",
+            "bommen"
+          ],
+          "a": 0,
+          "en": "One tree, two trees.",
+          "why": {
+            "nl": "bo-men: open en lang, één o.",
+            "en": "bo-men: open and long, one o. Bommen are bombs!"
+          }
+        },
+        {
+          "q": "Eén man, twee ___.",
+          "options": [
+            "manen",
+            "mannen"
+          ],
+          "a": 1,
+          "en": "One man, two men.",
+          "why": {
+            "nl": "De korte a blijft kort: man-nen, met dubbele n.",
+            "en": "The short a stays short: double the n. Manen are moons!"
+          }
+        },
+        {
+          "q": "De ___ is wit.",
+          "options": [
+            "man",
+            "maan"
+          ],
+          "a": 1,
+          "en": "The moon is white.",
+          "why": {
+            "nl": "Lange aa in een gesloten lettergreep: maan.",
+            "en": "Long aa in a closed syllable: maan."
+          }
+        },
+        {
+          "q": "Eén kip, twee ___.",
+          "options": [
+            "kippen",
+            "kipen"
+          ],
+          "a": 0,
+          "en": "One chicken, two chickens.",
+          "why": {
+            "nl": "Korte i: kip-pen, met dubbele p.",
+            "en": "Short i: double the p."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Lang of kort?",
+      "en": "Long or short?",
+      "instruction": "Listen and choose the word you hear.",
+      "items": [
+        {
+          "audio": "de maan",
+          "options": [
+            "de maan",
+            "de man"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de mannen",
+          "options": [
+            "de manen",
+            "de mannen"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de bomen",
+          "options": [
+            "de bomen",
+            "de bommen"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de man",
+          "options": [
+            "de maan",
+            "de man"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Vraag en antwoord",
+      "en": "Question and answer",
+      "instruction": "Tap a question, then the answer that fits.",
+      "pairs": [
+        [
+          "Hoe heet je?",
+          "Ik heet Yara."
+        ],
+        [
+          "Hoe oud ben je?",
+          "Ik ben 28 jaar."
+        ],
+        [
+          "Waar kom je vandaan?",
+          "Ik kom uit Brazilië."
+        ],
+        [
+          "Waar woon je?",
+          "Ik woon in Utrecht."
+        ],
+        [
+          "Wat doe je voor werk?",
+          "Ik werk als kok."
+        ],
+        [
+          "Wat zijn je hobby's?",
+          "Koken en lezen."
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "hoe",
+            "oud",
+            "ben",
+            "je"
+          ],
+          "a": [
+            "Hoe oud ben je?"
+          ],
+          "en": "How old are you?"
+        },
+        {
+          "words": [
+            "waar",
+            "kom",
+            "je",
+            "vandaan"
+          ],
+          "a": [
+            "Waar kom je vandaan?"
+          ],
+          "en": "Where are you from?"
+        },
+        {
+          "words": [
+            "wat",
+            "doe",
+            "je",
+            "voor",
+            "werk"
+          ],
+          "a": [
+            "Wat doe je voor werk?"
+          ],
+          "en": "What do you do for work?"
+        },
+        {
+          "words": [
+            "mijn",
+            "hobby's",
+            "zijn",
+            "koken",
+            "en",
+            "lezen"
+          ],
+          "a": [
+            "Mijn hobby's zijn koken en lezen.",
+            "Mijn hobby's zijn lezen en koken."
+          ],
+          "en": "My hobbies are cooking and reading."
+        },
+        {
+          "words": [
+            "leuk",
+            "je",
+            "te",
+            "ontmoeten"
+          ],
+          "a": [
+            "Leuk je te ontmoeten!"
+          ],
+          "en": "Nice to meet you!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Stel jezelf voor",
+      "en": "Introduce yourself — out loud",
+      "items": [
+        {
+          "prompt": "Say your name.",
+          "nl": "Ik heet Lotte."
+        },
+        {
+          "prompt": "Say how old you are (34).",
+          "nl": "Ik ben vierendertig jaar."
+        },
+        {
+          "prompt": "Say where you're from.",
+          "nl": "Ik kom uit Canada."
+        },
+        {
+          "prompt": "Say what your hobbies are.",
+          "nl": "Mijn hobby's zijn koken en lezen."
+        },
+        {
+          "prompt": "Say: Nice to meet you!",
+          "nl": "Leuk je te ontmoeten!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat after me",
+      "items": [
+        {
+          "nl": "het huis",
+          "en": "the house"
+        },
+        {
+          "nl": "de keuken",
+          "en": "the kitchen"
+        },
+        {
+          "nl": "de koe",
+          "en": "the cow"
+        },
+        {
+          "nl": "het ei",
+          "en": "the egg"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "the woman"
+        }
+      ]
+    }
+  ]
+}

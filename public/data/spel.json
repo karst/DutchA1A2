@@ -523,6 +523,179 @@
       "nl": "heeft",
       "en": "has",
       "lesson": "t1-15"
+    },
+    {
+      "nl": "werk",
+      "en": "work",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "werkt",
+      "en": "works",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "studeert",
+      "en": "studies",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "vandaag",
+      "en": "today",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "morgen",
+      "en": "tomorrow",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "vanavond",
+      "en": "tonight",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "samen",
+      "en": "together",
+      "lesson": "h1-02"
+    },
+    {
+      "nl": "eten",
+      "en": "eat",
+      "lesson": "h1-02",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "ga",
+      "en": "go",
+      "lesson": "h1-03",
+      "gloss": "go (am going)"
+    },
+    {
+      "nl": "gaan",
+      "en": "go",
+      "lesson": "h1-03",
+      "gloss": "go (are going)"
+    },
+    {
+      "nl": "zwemmen",
+      "en": "swim",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "slapen",
+      "en": "sleep",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "lezen",
+      "en": "read",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "koken",
+      "en": "cook",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "werken",
+      "en": "work",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "rusten",
+      "en": "rest",
+      "lesson": "h1-03",
+      "cats": [
+        "act"
+      ]
+    },
+    {
+      "nl": "gisteren",
+      "en": "yesterday",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "werkte",
+      "en": "worked",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "was",
+      "en": "was",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "had",
+      "en": "had",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "ging",
+      "en": "went",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "gingen",
+      "en": "went",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "fietste",
+      "en": "cycled",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "naar",
+      "en": "to",
+      "lesson": "h1-04"
+    },
+    {
+      "nl": "gewerkt",
+      "en": "worked",
+      "lesson": "h1-05"
+    },
+    {
+      "nl": "gegeten",
+      "en": "eaten",
+      "lesson": "h1-05"
+    },
+    {
+      "nl": "gezien",
+      "en": "seen",
+      "lesson": "h1-05"
+    },
+    {
+      "nl": "gegaan",
+      "en": "gone",
+      "lesson": "h1-05"
+    },
+    {
+      "nl": "gebleven",
+      "en": "stayed",
+      "lesson": "h1-05"
+    },
+    {
+      "nl": "thuis",
+      "en": "at home",
+      "lesson": "h1-05"
     }
   ],
   "templates": [
@@ -725,6 +898,174 @@
     {
       "nl": "Mijn {person} heeft een {thing}.",
       "en": "My {person} has a {thing}."
+    },
+    {
+      "nl": "Ik werk vandaag.",
+      "en": "I work today.",
+      "alt": [
+        "I am working today.",
+        "Today I work.",
+        "Today I am working."
+      ]
+    },
+    {
+      "nl": "Werk jij morgen?",
+      "en": "Are you working tomorrow?",
+      "alt": [
+        "Do you work tomorrow?"
+      ],
+      "note": "A question starts with the verb; with jij the t falls off: werk jij?"
+    },
+    {
+      "nl": "{name} studeert in {place}.",
+      "en": "{name} studies in {place}.",
+      "alt": [
+        "{name} is studying in {place}."
+      ]
+    },
+    {
+      "nl": "Wij eten samen.",
+      "en": "We eat together.",
+      "alt": [
+        "We are eating together."
+      ]
+    },
+    {
+      "nl": "Vandaag werkt {name}.",
+      "en": "Today {name} works.",
+      "alt": [
+        "{name} works today.",
+        "{name} is working today.",
+        "Today {name} is working."
+      ],
+      "note": "Starts with vandaag, so the verb comes before the subject."
+    },
+    {
+      "nl": "Ik ga {act}.",
+      "en": "I am going to {act}.",
+      "alt": [
+        "I'm going to {act}."
+      ],
+      "note": "gaan + infinitive = going to …; the infinitive goes to the end."
+    },
+    {
+      "nl": "Morgen ga ik {act}.",
+      "en": "Tomorrow I am going to {act}.",
+      "alt": [
+        "I am going to {act} tomorrow.",
+        "I'm going to {act} tomorrow.",
+        "Tomorrow I'm going to {act}."
+      ],
+      "note": "Starts with morgen, so ga comes before ik."
+    },
+    {
+      "nl": "Wij gaan vanavond {act}.",
+      "en": "We are going to {act} tonight.",
+      "alt": [
+        "Tonight we are going to {act}.",
+        "We're going to {act} tonight."
+      ]
+    },
+    {
+      "nl": "Ga jij morgen {act}?",
+      "en": "Are you going to {act} tomorrow?",
+      "note": "A question: ga jij — the t falls off."
+    },
+    {
+      "nl": "{name} gaat vanavond {act}.",
+      "en": "{name} is going to {act} tonight.",
+      "alt": [
+        "Tonight {name} is going to {act}.",
+        "{name}'s going to {act} tonight."
+      ]
+    },
+    {
+      "nl": "Gisteren werkte ik.",
+      "en": "Yesterday I worked.",
+      "alt": [
+        "I worked yesterday."
+      ],
+      "note": "werk + te: soft sexy ketchup (k) → -te."
+    },
+    {
+      "nl": "Ik was gisteren in {place}.",
+      "en": "I was in {place} yesterday.",
+      "alt": [
+        "Yesterday I was in {place}."
+      ]
+    },
+    {
+      "nl": "{name} werkte gisteren.",
+      "en": "{name} worked yesterday.",
+      "alt": [
+        "Yesterday {name} worked."
+      ]
+    },
+    {
+      "nl": "Wij gingen naar {place}.",
+      "en": "We went to {place}.",
+      "note": "gaan is irregular: ging, gingen."
+    },
+    {
+      "nl": "Ik had een {thing}.",
+      "en": "I had a {thing}."
+    },
+    {
+      "nl": "Gisteren fietste ik naar {place}.",
+      "en": "Yesterday I cycled to {place}.",
+      "alt": [
+        "I cycled to {place} yesterday."
+      ]
+    },
+    {
+      "nl": "Ik heb gisteren gewerkt.",
+      "en": "I worked yesterday.",
+      "alt": [
+        "I have worked yesterday.",
+        "Yesterday I worked."
+      ],
+      "note": "hebben + ge-werk-t; the participle goes to the end."
+    },
+    {
+      "nl": "Wij hebben gegeten.",
+      "en": "We have eaten.",
+      "alt": [
+        "We ate.",
+        "We've eaten."
+      ]
+    },
+    {
+      "nl": "Ik ben naar {place} gegaan.",
+      "en": "I went to {place}.",
+      "alt": [
+        "I have gone to {place}.",
+        "I've gone to {place}."
+      ],
+      "note": "From A to B: zijn, not hebben."
+    },
+    {
+      "nl": "{name} is thuis gebleven.",
+      "en": "{name} stayed at home.",
+      "alt": [
+        "{name} has stayed at home.",
+        "{name} stayed home."
+      ],
+      "note": "blijven always takes zijn."
+    },
+    {
+      "nl": "Ik heb een {thing} gezien.",
+      "en": "I saw a {thing}.",
+      "alt": [
+        "I have seen a {thing}.",
+        "I've seen a {thing}."
+      ]
+    },
+    {
+      "nl": "Heb jij gegeten?",
+      "en": "Have you eaten?",
+      "alt": [
+        "Did you eat?"
+      ]
     }
   ],
   "profile": {

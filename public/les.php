@@ -3,7 +3,7 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $id = (string) ($_GET['id'] ?? '');
-if (!preg_match('/^t\d{1,2}-\d{2}$/', $id)) {
+if (!preg_match('/^(t\d{1,2}|h\d)-\d{2}$/', $id)) {
     not_found();
 }
 $themes = load_json('themes.json') ?? not_found();
@@ -18,17 +18,20 @@ $lessons = array_values(array_filter($theme['lessons'], fn($l) => !empty($l['rea
 $pos     = array_search($id, array_column($lessons, 'id'), true);
 $prev    = $lessons[$pos - 1] ?? null;
 $next    = $lessons[$pos + 1] ?? null;
-$back    = '/thema.php?t=' . (int) $theme['id'];
+$back    = '/thema.php?t=' . rawurlencode((string) $theme['id']);
 $requires = lesson_requires($themes, $id);
 $before   = [];
-foreach (lesson_order($themes) as $l) {
-    if ($l['id'] === $id) { break; }
-    $before[] = $l['id'];
+$order    = lesson_order($themes);
+if (in_array($id, array_column($order, 'id'), true)) {
+    foreach ($order as $l) {
+        if ($l['id'] === $id) { break; }
+        $before[] = $l['id'];
+    }
 }
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'og_title'    => 'Les ' . $lesson['number'] . ' · ' . $lesson['nl'],
-    'description' => $lesson['en'] . ' — Thema ' . (int) $theme['id'] . ' (' . $theme['nl'] . '), Dutch '
+    'description' => $lesson['en'] . ' — ' . theme_label($theme) . ' (' . $theme['nl'] . '), Dutch '
                    . $theme['level'] . '.' . (!empty($lesson['goals']) ? ' ' . implode(' · ', $lesson['goals']) . '.' : ''),
     'og_image'    => $id,
     'back'    => $back,
@@ -39,7 +42,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
   <main id="main">
     <section class="lesson-hero">
       <div class="container">
-        <p class="label-large eyebrow">Thema <?= (int) $theme['id'] ?> · <?= h($theme['nl']) ?> · Les <?= h($lesson['number']) ?></p>
+        <p class="label-large eyebrow"><?= h(theme_label($theme)) ?><?= ($theme['kind'] ?? '') === 'review' ? '' : ' · ' . h($theme['nl']) ?> · Les <?= h($lesson['number']) ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($lesson['nl']) ?></span></h1>
         <p class="body-large en"><?= h($lesson['en']) ?></p>
 <?php if (!empty($lesson['uitspraak'])): ?>
@@ -67,7 +70,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
 <?php if ($prev): ?>
       <a class="btn btn--tonal state-layer" href="/les.php?id=<?= h($prev['id']) ?>"><?= icon('arrow_back') ?> <?= h($prev['number']) ?></a>
 <?php else: ?>
-      <a class="btn btn--tonal state-layer" href="<?= h($back) ?>"><?= icon('arrow_back') ?> Thema <?= (int) $theme['id'] ?></a>
+      <a class="btn btn--tonal state-layer" href="<?= h($back) ?>"><?= icon('arrow_back') ?> <?= h(theme_label($theme)) ?></a>
 <?php endif; ?>
 <?php if ($next): ?>
       <a class="btn btn--filled state-layer" href="/les.php?id=<?= h($next['id']) ?>">Volgende les · <?= h($next['number']) ?> <?= icon('arrow_forward') ?></a>
