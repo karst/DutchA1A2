@@ -38,7 +38,9 @@
     "'s-Hertogenbosch", "Eindhoven Centraal", "Assen", "Almere Centrum", "Lelystad Centrum", "Amsterdam Bijlmer ArenA"]);
   const mainOf = (L, s) => (L.type === "sprinter" ? s.slice(0, -1).slice(0, 3) : s.slice(0, -1).filter((x) => MAJOR.has(x)).slice(0, 3));
   function genStation(name) {
-    const lay = (RZ.stations || {})[name] || [["1", "2"]];
+    const def = (RZ.stations || {})[name] || {};
+    const lay = Array.isArray(def) ? def : def.islands || [["1", "2"]];
+    const real = def.tracks || {};                                    // platforms from 9292 per "LINE>END"
     const tracks = lay.flat(), lines = [], byNext = new Map();
     RAIL.forEach((L) => {
       const k = L.stops.indexOf(name); if (k < 0) return;
@@ -46,7 +48,7 @@
         if (!goesOn(L, k, dir)) return;
         const s = after(L, k, dir);
         if (!byNext.has(s[0])) byNext.set(s[0], tracks[byNext.size % tracks.length]);   // trains to the same next station share a platform
-        lines.push({ line: L.nr, type: L.type, stops: s, main: mainOf(L, s), min: depMin(L, k, dir), every: L.every, track: byNext.get(s[0]) });
+        lines.push({ line: L.nr, type: L.type, stops: s, main: mainOf(L, s), min: depMin(L, k, dir), every: L.every, track: real[`${L.nr}>${s[s.length - 1]}`] || byNext.get(s[0]) });
       });
     });
     return { station: name, islands: lay.map((t) => ({ tracks: t })), lines, simplified: true };
@@ -338,7 +340,7 @@
         <b lang="nl">reizigers</b> = passengers · <b lang="nl">ongeveer</b> = about.</p>
       <p class="body-large">Since 13 December 2026 every Dutch train has a <b>line number</b>, like a bus: <b>IC</b> = intercity, <b>S</b> = sprinter.
         IC31 to Venlo and IC31 to Dordrecht are the same line in opposite directions. The board shows the last stop and the main stops <span lang="nl">via</span> the way —
-        to get to Schiphol you take a train <i>via</i> Schiphol Airport. (Line numbers and routes are the real ones; the platforms in this game are made up.)</p>
+        to get to Schiphol you take a train <i>via</i> Schiphol Airport. (Line numbers, routes, times and platforms come from the real timetable — NS and 9292, December 2026.)</p>
       <p class="body-large">Platforms have an <b>a</b> part (near the hall) and a <b>b</b> part (further down). 7b means: track 7, the far end.
         Times are said as two numbers: <span lang="nl">veertien twaalf</span> = 14:12.</p>`,
   };

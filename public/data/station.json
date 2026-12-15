@@ -3321,9 +3321,9 @@
      ],
      "minutes": [
       17,
-      37,
-      35,
-      15
+      41,
+      36,
+      17
      ],
      "every": 60,
      "fwd": [
@@ -3331,8 +3331,8 @@
       18
      ],
      "back": [
-      "Utrecht Centraal",
-      10
+      "Zwolle",
+      46
      ]
     },
     {
@@ -3349,17 +3349,17 @@
       "Den Haag Centraal"
      ],
      "minutes": [
-      35,
-      15
+      36,
+      17
      ],
      "every": 60,
      "fwd": [
-      "Utrecht Centraal",
-      43
+      "Zwolle",
+      45
      ],
      "back": [
-      "Utrecht Centraal",
-      40
+      "Zwolle",
+      18
      ]
     },
     {
@@ -3381,11 +3381,11 @@
      ],
      "minutes": [
       17,
-      35,
+      44,
       23,
       13,
       17,
-      9
+      10
      ],
      "every": 60,
      "fwd": [
@@ -3393,8 +3393,8 @@
       48
      ],
      "back": [
-      "Schiphol Airport",
-      17
+      "Zwolle",
+      16
      ]
     },
     {
@@ -3422,16 +3422,16 @@
       10,
       10,
       12,
-      14
+      15
      ],
-     "every": 60,
+     "every": 30,
      "fwd": [
       "Groningen",
       2
      ],
      "back": [
       "Zwolle",
-      30
+      21
      ]
     },
     {
@@ -3467,12 +3467,12 @@
       3,
       3,
       4,
-      6,
+      5,
       5,
       5,
       7,
-      5,
-      5,
+      6,
+      6,
       8
      ],
      "every": 30,
@@ -3482,7 +3482,7 @@
      ],
      "back": [
       "Zwolle",
-      4
+      23
      ]
     },
     {
@@ -3501,8 +3501,8 @@
      ],
      "minutes": [
       16,
-      7,
-      9
+      6,
+      10
      ],
      "every": 30,
      "fwd": [
@@ -3510,8 +3510,8 @@
       51
      ],
      "back": [
-      "Utrecht Centraal",
-      43
+      "Amsterdam Zuid",
+      16
      ]
     },
     {
@@ -3534,8 +3534,8 @@
       19,
       28,
       16,
-      7,
-      9
+      6,
+      10
      ],
      "every": 30,
      "fwd": [
@@ -3543,8 +3543,8 @@
       41
      ],
      "back": [
-      "Utrecht Centraal",
-      54
+      "Amsterdam Bijlmer ArenA",
+      2
      ]
     },
     {
@@ -3563,8 +3563,8 @@
      ],
      "minutes": [
       16,
-      7,
-      9
+      6,
+      10
      ],
      "every": 30,
      "fwd": [
@@ -3572,8 +3572,8 @@
       1
      ],
      "back": [
-      "Utrecht Centraal",
-      34
+      "Amsterdam Zuid",
+      6
      ]
     },
     {
@@ -3592,19 +3592,19 @@
       "Maastricht"
      ],
      "minutes": [
-      7,
+      8,
       19,
       28,
       19
      ],
      "every": 30,
      "fwd": [
-      "Utrecht Centraal",
-      34
+      "Amsterdam Centraal",
+      4
      ],
      "back": [
-      "Utrecht Centraal",
-      29
+      "'s-Hertogenbosch",
+      0
      ]
     },
     {
@@ -3621,13 +3621,13 @@
       "Nijmegen"
      ],
      "minutes": [
-      7,
+      8,
       19
      ],
-     "every": 60,
+     "every": 30,
      "fwd": [
-      "Utrecht Centraal",
-      54
+      "Amsterdam Amstel",
+      2
      ],
      "back": [
       "Utrecht Centraal",
@@ -3650,7 +3650,7 @@
       "Heerlen"
      ],
      "minutes": [
-      7,
+      8,
       19,
       28,
       19
@@ -3680,18 +3680,18 @@
       "Hoofddorp"
      ],
      "minutes": [
-      6,
-      4,
-      9
+      5,
+      3,
+      7
      ],
      "every": 30,
      "fwd": [
       "Amsterdam Centraal",
-      11
+      5
      ],
      "back": [
       "Schiphol Airport",
-      5
+      9
      ]
     }
    ],
@@ -3753,7 +3753,7 @@
      "info": "The screen in the train is off. Listen for 'Volgende station' and get off at your station."
     }
    ],
-   "source": "NS lijnnummers 2027 (stop order); times between stations estimated; departure minutes at Utrecht Centraal and Groningen from 9292 (15 Dec 2026)."
+   "source": "NS lijnnummers 2027 (stop order); travel times, departure minutes and platforms from 9292 (15-16 Dec 2026)."
   },
   "bushdw": {
    "folder": "bus",
@@ -3764,11 +3764,11 @@
     "en": "bus"
    },
    "namedAt": [
-    "Station"
+    "Busstation"
    ],
    "stops": {
-    "Station": {
-     "en": "Harderwijk station",
+    "Busstation": {
+     "en": "Harderwijk bus station",
      "landmark": null,
      "train": true
     },
@@ -3799,16 +3799,16 @@
    "lines": [
     {
      "nr": "247",
-     "track": "G",
+     "track": "A",
      "stops": [
-      "Station",
+      "Busstation",
       "Harderhaven",
       "Camping Flevostrand",
       "Bremerbergweg",
       "Walibi Holland"
      ],
      "ends": [
-      "Station",
+      "Busstation",
       "Walibi Holland"
      ],
      "minutes": [
@@ -3819,57 +3819,112 @@
      ]
     },
     {
-     "nr": "147",
-     "track": "E",
+     "nr": "206",
+     "track": "B",
      "stops": [
-      "Station"
+      "Busstation"
      ],
      "ends": [
-      "Station",
-      "Dronten"
+      "Busstation",
+      "Apeldoorn"
      ]
     },
     {
      "nr": "207",
-     "track": "F",
+     "track": "B",
      "stops": [
-      "Station"
+      "Busstation"
      ],
      "ends": [
-      "Station",
+      "Busstation",
       "Lelystad"
      ]
     },
     {
      "nr": "216",
-     "track": "F",
+     "track": "C",
      "stops": [
-      "Station"
+      "Busstation"
      ],
      "ends": [
-      "Station",
+      "Busstation",
       "Almere Stad"
      ]
     },
     {
-     "nr": "101",
-     "track": "A",
+     "nr": "147",
+     "track": "D",
      "stops": [
-      "Station"
+      "Busstation"
      ],
      "ends": [
-      "Station",
-      "Amersfoort"
+      "Busstation",
+      "Dronten via Biddinghuizen"
+     ]
+    },
+    {
+     "nr": "513",
+     "track": "D",
+     "stops": [
+      "Busstation"
+     ],
+     "ends": [
+      "Busstation",
+      "Ermelo"
+     ]
+    },
+    {
+     "nr": "101",
+     "track": "E",
+     "stops": [
+      "Busstation"
+     ],
+     "ends": [
+      "Busstation",
+      "Amersfoort via Putten"
+     ]
+    },
+    {
+     "nr": "142",
+     "track": "E",
+     "stops": [
+      "Busstation"
+     ],
+     "ends": [
+      "Busstation",
+      "Amersfoort via Zeewolde"
+     ]
+    },
+    {
+     "nr": "104",
+     "track": "F",
+     "stops": [
+      "Busstation"
+     ],
+     "ends": [
+      "Busstation",
+      "Barneveld via Wittenberg"
+     ]
+    },
+    {
+     "nr": "114",
+     "track": "F",
+     "stops": [
+      "Busstation"
+     ],
+     "ends": [
+      "Busstation",
+      "Barneveld via Putten"
      ]
     },
     {
      "nr": "111",
-     "track": "B",
+     "track": "G",
      "stops": [
-      "Station"
+      "Busstation"
      ],
      "ends": [
-      "Station",
+      "Busstation",
       "Nunspeet"
      ]
     }
@@ -3950,7 +4005,7 @@
      "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
     }
    ],
-   "source": "Line 247 (Walibi Express) Harderwijk station - Harderhaven - Camping Flevostrand - Bremerbergweg - Walibi Holland (walibi.nl, Wikipedia); other lines from Wikipedia/Moovit. Stop letters and times are estimates."
+   "source": "Harderwijk bus station departures (9292, 16 Dec 2026); line 247 Walibi Express (walibi.nl, Wikipedia) only runs on park days: its stop letter and times are estimates."
   },
   "busdbs": {
    "folder": "bus",
@@ -3969,38 +4024,28 @@
      "landmark": null,
      "train": true
     },
-    "Paleiskwartier": {
-     "en": "Paleiskwartier",
+    "Willemspoort": {
+     "en": "Willemspoort",
      "landmark": null,
      "train": false
     },
-    "Jeroen Bosch Ziekenhuis": {
-     "en": "Jeroen Bosch Ziekenhuis",
+    "Vlijmenseweg": {
+     "en": "Vlijmenseweg",
      "landmark": null,
      "train": false
     },
-    "Vlijmen": {
-     "en": "Vlijmen",
+    "Noorder Allee": {
+     "en": "Noorder Allee",
      "landmark": null,
      "train": false
     },
-    "Nieuwkuijk": {
-     "en": "Nieuwkuijk",
+    "Sprang Kruispunt": {
+     "en": "Sprang Kruispunt",
      "landmark": null,
      "train": false
     },
-    "Drunen": {
-     "en": "Drunen",
-     "landmark": null,
-     "train": false
-    },
-    "Waalwijk": {
-     "en": "Waalwijk",
-     "landmark": null,
-     "train": false
-    },
-    "Sprang-Capelle": {
-     "en": "Sprang-Capelle",
+    "Vaartstraat": {
+     "en": "Vaartstraat",
      "landmark": null,
      "train": false
     },
@@ -4020,119 +4065,126 @@
    },
    "lines": [
     {
-     "nr": "300",
-     "track": "C",
+     "nr": "531",
+     "track": "B",
      "stops": [
       "Centraal Station",
-      "Paleiskwartier",
-      "Waalwijk",
-      "Sprang-Capelle",
+      "Willemspoort",
+      "Vlijmenseweg",
+      "Noorder Allee",
+      "Sprang Kruispunt",
+      "Vaartstraat",
       "Horst",
       "Efteling"
      ],
      "ends": [
       "Centraal Station",
-      "Tilburg"
+      "Tilburg CS"
      ],
      "minutes": [
-      4,
+      5,
+      2,
       16,
-      5,
-      5,
-      3
-     ]
-    },
-    {
-     "nr": "301",
-     "track": "C",
-     "stops": [
-      "Centraal Station",
-      "Paleiskwartier",
-      "Vlijmen",
-      "Drunen",
-      "Waalwijk",
-      "Sprang-Capelle",
-      "Horst",
-      "Efteling"
-     ],
-     "ends": [
-      "Centraal Station",
-      "Tilburg"
-     ],
-     "minutes": [
-      4,
-      8,
-      6,
-      7,
-      5,
-      5,
+      2,
+      2,
+      2,
       3
      ]
     },
     {
      "nr": "136",
-     "track": "D",
-     "stops": [
-      "Centraal Station",
-      "Paleiskwartier",
-      "Jeroen Bosch Ziekenhuis",
-      "Vlijmen",
-      "Nieuwkuijk",
-      "Drunen",
-      "Waalwijk",
-      "Sprang-Capelle",
-      "Efteling"
-     ],
-     "ends": [
-      "Centraal Station",
-      "Tilburg"
-     ],
-     "minutes": [
-      4,
-      4,
-      7,
-      4,
-      5,
-      9,
-      5,
-      7
-     ]
-    },
-    {
-     "nr": "800",
-     "track": "E",
+     "track": "B",
      "stops": [
       "Centraal Station",
       "Efteling"
      ],
      "ends": [
       "Centraal Station",
-      "Efteling"
+      "Tilburg CS"
      ],
      "minutes": [
-      25
+      45
      ]
     },
     {
-     "nr": "90",
-     "track": "A",
+     "nr": "330",
+     "track": "C",
+     "stops": [
+      "Centraal Station",
+      "Efteling"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Tilburg CS"
+     ],
+     "minutes": [
+      35
+     ]
+    },
+    {
+     "nr": "340",
+     "track": "C",
      "stops": [
       "Centraal Station"
      ],
      "ends": [
       "Centraal Station",
-      "Oss"
+      "Eindhoven CS"
      ]
     },
     {
-     "nr": "135",
-     "track": "B",
+     "nr": "140",
+     "track": "D",
+     "stops": [
+      "Centraal Station"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Tilburg CS"
+     ]
+    },
+    {
+     "nr": "532",
+     "track": "D",
+     "stops": [
+      "Centraal Station"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Tilburg CS"
+     ]
+    },
+    {
+     "nr": "181",
+     "track": "D",
+     "stops": [
+      "Centraal Station"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Gorinchem"
+     ]
+    },
+    {
+     "nr": "335",
+     "track": "D",
      "stops": [
       "Centraal Station"
      ],
      "ends": [
       "Centraal Station",
       "Wijk en Aalburg"
+     ]
+    },
+    {
+     "nr": "330",
+     "track": "E",
+     "stops": [
+      "Centraal Station"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Uden"
      ]
     }
    ],
@@ -4212,132 +4264,209 @@
      "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
     }
    ],
-   "source": "Efteling buses 300, 301, 136 and 800 from 's-Hertogenbosch Centraal Station (efteling.com, Wikipedia); stop letters and times are estimates."
+   "source": "'s-Hertogenbosch bus station and Efteling stop departures, bus 531 stops and times (9292, 16 Dec 2026). 136 and 330 are shown without their stops in between."
   }
  },
  "reizen": {
   "note": "Random journeys: a scenario, a home stop, a place and a direction are picked at random; the route is planned over the real lines.",
   "stations": {
-   "Zwolle": [
-    [
-     "3",
-     "4"
+   "Zwolle": {
+    "islands": [
+     [
+      "1",
+      "3"
+     ],
+     [
+      "5",
+      "6"
+     ],
+     [
+      "7",
+      "8"
+     ],
+     [
+      "14",
+      "15"
+     ]
     ],
-    [
-     "5",
-     "7"
+    "tracks": {
+     "IC5>Den Haag Centraal": "5",
+     "IC6>Den Haag Centraal": "5",
+     "IC5>Groningen": "6",
+     "ICD7>Groningen": "6",
+     "ICD7>Rotterdam Centraal": "3",
+     "IC6>Leeuwarden": "7",
+     "S56>Utrecht Centraal": "1",
+     "S61>Groningen": "14"
+    }
+   },
+   "Amersfoort Centraal": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ],
+     [
+      "4",
+      "5"
+     ],
+     [
+      "6",
+      "7"
+     ]
     ],
-    [
-     "10",
-     "11"
+    "tracks": {
+     "IC5>Groningen": "5",
+     "IC6>Leeuwarden": "5"
+    }
+   },
+   "Harderwijk": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ]
     ],
-    [
-     "12",
-     "14"
-    ]
-   ],
-   "Amersfoort Centraal": [
-    [
-     "2",
-     "3"
+    "tracks": {
+     "S56>Zwolle": "1",
+     "S56>Utrecht Centraal": "2"
+    }
+   },
+   "Amsterdam Centraal": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ],
+     [
+      "4",
+      "5"
+     ],
+     [
+      "7",
+      "8"
+     ],
+     [
+      "10",
+      "11"
+     ],
+     [
+      "13",
+      "14"
+     ],
+     [
+      "15"
+     ]
     ],
-    [
-     "4",
-     "5"
+    "tracks": {
+     "IC27>Maastricht": "4",
+     "IC29>Heerlen": "4",
+     "IC28>Nijmegen": "5",
+     "S81>Hoofddorp": "11"
+    }
+   },
+   "Amsterdam Zuid": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ],
+     [
+      "3",
+      "4"
+     ]
     ],
-    [
-     "6",
-     "7"
-    ]
-   ],
-   "Harderwijk": [
-    [
-     "1",
-     "2"
-    ]
-   ],
-   "Amsterdam Centraal": [
-    [
-     "1",
-     "2"
+    "tracks": {
+     "IC30>Nijmegen": "2",
+     "IC31>Venlo": "2",
+     "IC32>Arnhem Centraal": "2",
+     "IC30>Den Haag Centraal": "4",
+     "IC31>Dordrecht": "4",
+     "IC32>Rotterdam Centraal": "4",
+     "ICD7>Rotterdam Centraal": "3",
+     "ICD7>Groningen": "1"
+    }
+   },
+   "Amsterdam Amstel": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ],
+     [
+      "3",
+      "4"
+     ]
     ],
-    [
-     "4",
-     "5"
+    "tracks": {
+     "IC27>Maastricht": "4",
+     "IC28>Nijmegen": "4",
+     "IC29>Heerlen": "4"
+    }
+   },
+   "Amsterdam Bijlmer ArenA": {
+    "islands": [
+     [
+      "5",
+      "6"
+     ],
+     [
+      "7",
+      "8"
+     ]
     ],
-    [
-     "7",
-     "8"
+    "tracks": {
+     "IC30>Nijmegen": "7",
+     "IC31>Venlo": "7",
+     "IC32>Arnhem Centraal": "7"
+    }
+   },
+   "Schiphol Airport": {
+    "islands": [
+     [
+      "1",
+      "2"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "5",
+      "6"
+     ]
     ],
-    [
-     "10",
-     "11"
+    "tracks": {
+     "S81>Amsterdam Centraal": "3",
+     "IC30>Nijmegen": "1",
+     "IC31>Venlo": "1",
+     "IC32>Arnhem Centraal": "1",
+     "ICD7>Groningen": "2"
+    }
+   },
+   "'s-Hertogenbosch": {
+    "islands": [
+     [
+      "1"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "6",
+      "7"
+     ]
     ],
-    [
-     "13",
-     "14"
-    ],
-    [
-     "15"
-    ]
-   ],
-   "Amsterdam Zuid": [
-    [
-     "1",
-     "2"
-    ],
-    [
-     "3",
-     "4"
-    ]
-   ],
-   "Amsterdam Amstel": [
-    [
-     "1",
-     "2"
-    ],
-    [
-     "3",
-     "4"
-    ]
-   ],
-   "Amsterdam Bijlmer ArenA": [
-    [
-     "1",
-     "2"
-    ],
-    [
-     "3",
-     "4"
-    ]
-   ],
-   "Schiphol Airport": [
-    [
-     "1",
-     "2"
-    ],
-    [
-     "3",
-     "4"
-    ],
-    [
-     "5",
-     "6"
-    ]
-   ],
-   "'s-Hertogenbosch": [
-    [
-     "1"
-    ],
-    [
-     "3",
-     "4"
-    ],
-    [
-     "6",
-     "7"
-    ]
-   ]
+    "tracks": {
+     "IC27>Den Helder": "3",
+     "IC29>Enkhuizen": "3",
+     "IC31>Dordrecht": "3",
+     "IC27>Maastricht": "6",
+     "IC29>Heerlen": "6",
+     "IC31>Venlo": "6"
+    }
+   }
   },
   "hubs": [
    {
@@ -4378,7 +4507,7 @@
    },
    {
     "net": "bushdw",
-    "stop": "Station",
+    "stop": "Busstation",
     "station": "Harderwijk",
     "walk": 2
    },
@@ -4515,8 +4644,8 @@
     "walk": 3,
     "close": "18:00",
     "tip": {
-     "nl": "Neem de trein naar Harderwijk. Vanaf het station rijdt bus 247 (de Walibi Express) naar het park.",
-     "en": "Take the train to Harderwijk. From the station, bus 247 (the Walibi Express) goes to the park."
+     "nl": "Neem de trein naar Harderwijk. Vanaf het busstation rijdt bus 247 (de Walibi Express) naar het park.",
+     "en": "Take the train to Harderwijk. From the bus station, bus 247 (the Walibi Express) goes to the park."
     }
    },
    {
@@ -4529,8 +4658,8 @@
     "walk": 8,
     "close": "18:00",
     "tip": {
-     "nl": "Neem de trein naar 's-Hertogenbosch. Daar rijden de bussen 300, 301, 136 en 800 naar de halte Efteling.",
-     "en": "Take the train to 's-Hertogenbosch (Den Bosch). From there, buses 300, 301, 136 and 800 go to the Efteling stop."
+     "nl": "Neem de trein naar 's-Hertogenbosch. Daar rijden de bussen 531, 136 en 330 naar de halte Efteling.",
+     "en": "Take the train to 's-Hertogenbosch (Den Bosch). From there, buses 531, 136 and 330 go to the Efteling stop."
     }
    },
    {

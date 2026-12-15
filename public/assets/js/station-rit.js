@@ -381,9 +381,9 @@
     note: "Real NS line numbers and stop order (2027 timetable); the times between stations are estimates.",
     intro: "In the train. Listen for 'Volgende station' and get off at the right station." });
   if (L.bushdw) OT.scenes.bushdw = makeScene("bushdw", L.bushdw, { icon: "directions_bus", nl: "Bus", en: "Bus", hidden: true,
-    note: "Bus 247, the Walibi Express, runs from Harderwijk station to Walibi Holland (on days the park is open). The stop letters and times in this game are estimates.",
-    intro: "Harderwijk station. Find the right bus stop, get on the right bus and listen for your stop." });
+    note: "Bus 247, the Walibi Express, runs from Harderwijk bus station to Walibi Holland on days the park is open. The other stop letters are the real ones (9292); 247's letter and times are estimates. Careful: bus 147 goes via Biddinghuizen, but not past the park.",
+    intro: "Harderwijk bus station. Find the right bus stop, get on the right bus and listen for your stop." });
   if (L.busdbs) OT.scenes.busdbs = makeScene("busdbs", L.busdbs, { icon: "directions_bus", nl: "Bus", en: "Bus", hidden: true,
-    note: "Buses 300, 301, 136 and 800 run from 's-Hertogenbosch Centraal Station to the Efteling; 800 is the Efteling express. The stop letters and times in this game are estimates.",
+    note: "Buses 531, 136 and 330 run from 's-Hertogenbosch Centraal Station to the Efteling (stops and times of 531 from 9292). Careful: 140 and 532 also say Tilburg CS, but they don't stop at the Efteling.",
     intro: "The bus station at 's-Hertogenbosch. Find the right bus stop, get on the right bus and press STOP in time." });
 })();

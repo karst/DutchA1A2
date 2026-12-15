@@ -19,21 +19,21 @@ def line(nr, typ, stops, ends, minutes, every, fwd=None, back=None):
     return {"nr": nr, "type": typ, "track": nr.lower(), "stops": stops, "ends": ends, "minutes": minutes, "every": every, "fwd": fwd, "back": back}
 
 UC, AC, AZ, BA, AA, SA, DB = "Utrecht Centraal", "Amsterdam Centraal", "Amsterdam Zuid", "Amsterdam Bijlmer ArenA", "Amsterdam Amstel", "Schiphol Airport", "'s-Hertogenbosch"
-RAIL = [
-    line("IC5", "intercity", ["Groningen", "Assen", "Zwolle", "Amersfoort Centraal", UC], ["Groningen", "Den Haag Centraal"], [17, 37, 35, 15], 60, ["Groningen", 18], [UC, 10]),
-    line("IC6", "intercity", ["Zwolle", "Amersfoort Centraal", UC], ["Leeuwarden", "Den Haag Centraal"], [35, 15], 60, [UC, 43], [UC, 40]),
-    line("ICD7", "intercity", ["Groningen", "Assen", "Zwolle", "Lelystad Centrum", "Almere Centrum", AZ, SA], ["Groningen", "Rotterdam Centraal"], [17, 35, 23, 13, 17, 9], 60, ["Groningen", 48], [SA, 17]),
-    line("S61", "sprinter", ["Groningen", "Groningen Europapark", "Haren", "Assen", "Beilen", "Hoogeveen", "Meppel", "Zwolle"], ["Groningen", "Zwolle"], [4, 4, 10, 10, 10, 12, 14], 60, ["Groningen", 2], ["Zwolle", 30]),
+RAIL = [   # departure refs from 9292 (planner and boards, 16 Dec 2026, around 10:00-12:00); minutes = 9292 travel times
+    line("IC5", "intercity", ["Groningen", "Assen", "Zwolle", "Amersfoort Centraal", UC], ["Groningen", "Den Haag Centraal"], [17, 41, 36, 17], 60, ["Groningen", 18], ["Zwolle", 46]),
+    line("IC6", "intercity", ["Zwolle", "Amersfoort Centraal", UC], ["Leeuwarden", "Den Haag Centraal"], [36, 17], 60, ["Zwolle", 45], ["Zwolle", 18]),
+    line("ICD7", "intercity", ["Groningen", "Assen", "Zwolle", "Lelystad Centrum", "Almere Centrum", AZ, SA], ["Groningen", "Rotterdam Centraal"], [17, 44, 23, 13, 17, 10], 60, ["Groningen", 48], ["Zwolle", 16]),
+    line("S61", "sprinter", ["Groningen", "Groningen Europapark", "Haren", "Assen", "Beilen", "Hoogeveen", "Meppel", "Zwolle"], ["Groningen", "Zwolle"], [4, 4, 10, 10, 10, 12, 15], 30, ["Groningen", 2], ["Zwolle", 21]),
     line("S56", "sprinter", [UC, "Utrecht Overvecht", "Bilthoven", "Den Dolder", "Amersfoort Centraal", "Amersfoort Schothorst", "Amersfoort Vathorst",
                              "Nijkerk", "Putten", "Ermelo", "Harderwijk", "Nunspeet", "'t Harde", "Wezep", "Zwolle"], [UC, "Zwolle"],
-         [5, 4, 4, 9, 3, 3, 4, 6, 5, 5, 7, 5, 5, 8], 30, [UC, 51], ["Zwolle", 4]),
-    line("IC30", "intercity", [UC, BA, AZ, SA], ["Nijmegen", "Den Haag Centraal"], [16, 7, 9], 30, [UC, 51], [UC, 43]),
-    line("IC31", "intercity", ["Eindhoven Centraal", DB, UC, BA, AZ, SA], ["Venlo", "Dordrecht"], [19, 28, 16, 7, 9], 30, [UC, 41], [UC, 54]),
-    line("IC32", "intercity", [UC, BA, AZ, SA], ["Arnhem Centraal", "Rotterdam Centraal"], [16, 7, 9], 30, [UC, 1], [UC, 34]),
-    line("IC27", "intercity", [AC, AA, UC, DB, "Eindhoven Centraal"], ["Den Helder", "Maastricht"], [7, 19, 28, 19], 30, [UC, 34], [UC, 29]),
-    line("IC28", "intercity", [AC, AA, UC], ["Den Helder", "Nijmegen"], [7, 19], 60, [UC, 54], [UC, 39]),
-    line("IC29", "intercity", [AC, AA, UC, DB, "Eindhoven Centraal"], ["Enkhuizen", "Heerlen"], [7, 19, 28, 19], 30, [UC, 44], [UC, 49]),
-    line("S81", "sprinter", [AC, "Amsterdam Sloterdijk", "Amsterdam Lelylaan", SA], [AC, "Hoofddorp"], [6, 4, 9], 30, [AC, 11], [SA, 5]),
+         [5, 4, 4, 9, 3, 3, 4, 5, 5, 5, 7, 6, 6, 8], 30, [UC, 51], ["Zwolle", 23]),
+    line("IC30", "intercity", [UC, BA, AZ, SA], ["Nijmegen", "Den Haag Centraal"], [16, 6, 10], 30, [UC, 51], [AZ, 16]),
+    line("IC31", "intercity", ["Eindhoven Centraal", DB, UC, BA, AZ, SA], ["Venlo", "Dordrecht"], [19, 28, 16, 6, 10], 30, [UC, 41], [BA, 2]),
+    line("IC32", "intercity", [UC, BA, AZ, SA], ["Arnhem Centraal", "Rotterdam Centraal"], [16, 6, 10], 30, [UC, 1], [AZ, 6]),
+    line("IC27", "intercity", [AC, AA, UC, DB, "Eindhoven Centraal"], ["Den Helder", "Maastricht"], [8, 19, 28, 19], 30, [AC, 4], [DB, 0]),
+    line("IC28", "intercity", [AC, AA, UC], ["Den Helder", "Nijmegen"], [8, 19], 30, [AA, 2], [UC, 39]),
+    line("IC29", "intercity", [AC, AA, UC, DB, "Eindhoven Centraal"], ["Enkhuizen", "Heerlen"], [8, 19, 28, 19], 30, [UC, 44], [UC, 49]),
+    line("S81", "sprinter", [AC, "Amsterdam Sloterdijk", "Amsterdam Lelylaan", SA], [AC, "Hoofddorp"], [5, 3, 7], 30, [AC, 5], [SA, 9]),
 ]
 EN = {x["nl"]: x["en"] for x in L["trein"]["destinations"]}
 EN.update({DB: "'s-Hertogenbosch (Den Bosch)", "Den Haag Centraal": EN.get("Den Haag Centraal", "The Hague Central")})
@@ -55,7 +55,7 @@ L["treinrit"] = {
         {"id": 3, "nl": "Goed luisteren", "en": "Listen carefully", "screen": False, "subtitles": False, "task": "stop", "distractors": 0, "speed": 12, "rounds": 3,
          "info": "The screen in the train is off. Listen for 'Volgende station' and get off at your station."},
     ],
-    "source": "NS lijnnummers 2027 (stop order); times between stations estimated; departure minutes at Utrecht Centraal and Groningen from 9292 (15 Dec 2026).",
+    "source": "NS lijnnummers 2027 (stop order); travel times, departure minutes and platforms from 9292 (15-16 Dec 2026).",
 }
 
 bus_pieces = L["busrit"]["pieces"]
@@ -65,51 +65,69 @@ def stops(*names, train=(), lm=None):
     lm = lm or {}
     return {n: {"en": n, "landmark": lm.get(n), "train": n in train} for n in names}
 
+HB = "Busstation"
 L["bushdw"] = {
-    "folder": "bus", "kind": "bus", "name": "Harderwijk", "vehicle": {"nl": "bus", "en": "bus"}, "namedAt": ["Station"],
-    "stops": stops("Station", "Harderhaven", "Camping Flevostrand", "Bremerbergweg", "Walibi Holland", train=("Station",),
+    "folder": "bus", "kind": "bus", "name": "Harderwijk", "vehicle": {"nl": "bus", "en": "bus"}, "namedAt": [HB],
+    "stops": stops(HB, "Harderhaven", "Camping Flevostrand", "Bremerbergweg", "Walibi Holland", train=(HB,),
                    lm={"Walibi Holland": {"nl": "Walibi Holland", "en": "Walibi Holland (amusement park)"}}),
-    "lines": [
-        {"nr": "247", "track": "G", "stops": ["Station", "Harderhaven", "Camping Flevostrand", "Bremerbergweg", "Walibi Holland"], "ends": ["Station", "Walibi Holland"], "minutes": [5, 6, 4, 5]},
-        {"nr": "147", "track": "E", "stops": ["Station"], "ends": ["Station", "Dronten"]},
-        {"nr": "207", "track": "F", "stops": ["Station"], "ends": ["Station", "Lelystad"]},
-        {"nr": "216", "track": "F", "stops": ["Station"], "ends": ["Station", "Almere Stad"]},
-        {"nr": "101", "track": "A", "stops": ["Station"], "ends": ["Station", "Amersfoort"]},
-        {"nr": "111", "track": "B", "stops": ["Station"], "ends": ["Station", "Nunspeet"]},
+    "lines": [   # stop letters (perrons) from 9292, 16 Dec 2026; 247 only runs when the park is open (letter and times estimated)
+        {"nr": "247", "track": "A", "stops": [HB, "Harderhaven", "Camping Flevostrand", "Bremerbergweg", "Walibi Holland"], "ends": [HB, "Walibi Holland"], "minutes": [5, 6, 4, 5]},
+        {"nr": "206", "track": "B", "stops": [HB], "ends": [HB, "Apeldoorn"]},
+        {"nr": "207", "track": "B", "stops": [HB], "ends": [HB, "Lelystad"]},
+        {"nr": "216", "track": "C", "stops": [HB], "ends": [HB, "Almere Stad"]},
+        {"nr": "147", "track": "D", "stops": [HB], "ends": [HB, "Dronten via Biddinghuizen"]},
+        {"nr": "513", "track": "D", "stops": [HB], "ends": [HB, "Ermelo"]},
+        {"nr": "101", "track": "E", "stops": [HB], "ends": [HB, "Amersfoort via Putten"]},
+        {"nr": "142", "track": "E", "stops": [HB], "ends": [HB, "Amersfoort via Zeewolde"]},
+        {"nr": "104", "track": "F", "stops": [HB], "ends": [HB, "Barneveld via Wittenberg"]},
+        {"nr": "114", "track": "F", "stops": [HB], "ends": [HB, "Barneveld via Putten"]},
+        {"nr": "111", "track": "G", "stops": [HB], "ends": [HB, "Nunspeet"]},
     ],
     "termini": [], "pieces": bus_pieces, "extras": bus_extras, "levels": bus_levels,
-    "source": "Line 247 (Walibi Express) Harderwijk station - Harderhaven - Camping Flevostrand - Bremerbergweg - Walibi Holland (walibi.nl, Wikipedia); other lines from Wikipedia/Moovit. Stop letters and times are estimates.",
+    "source": "Harderwijk bus station departures (9292, 16 Dec 2026); line 247 Walibi Express (walibi.nl, Wikipedia) only runs on park days: its stop letter and times are estimates.",
 }
+CS = "Centraal Station"
 L["busdbs"] = {
-    "folder": "bus", "kind": "bus", "name": "'s-Hertogenbosch", "vehicle": {"nl": "bus", "en": "bus"}, "namedAt": ["Centraal Station"],
-    "stops": stops("Centraal Station", "Paleiskwartier", "Jeroen Bosch Ziekenhuis", "Vlijmen", "Nieuwkuijk", "Drunen", "Waalwijk", "Sprang-Capelle", "Horst", "Efteling",
-                   train=("Centraal Station",), lm={"Efteling": {"nl": "de Efteling", "en": "the Efteling (amusement park)"}}),
-    "lines": [
-        {"nr": "300", "track": "C", "stops": ["Centraal Station", "Paleiskwartier", "Waalwijk", "Sprang-Capelle", "Horst", "Efteling"], "ends": ["Centraal Station", "Tilburg"], "minutes": [4, 16, 5, 5, 3]},
-        {"nr": "301", "track": "C", "stops": ["Centraal Station", "Paleiskwartier", "Vlijmen", "Drunen", "Waalwijk", "Sprang-Capelle", "Horst", "Efteling"], "ends": ["Centraal Station", "Tilburg"], "minutes": [4, 8, 6, 7, 5, 5, 3]},
-        {"nr": "136", "track": "D", "stops": ["Centraal Station", "Paleiskwartier", "Jeroen Bosch Ziekenhuis", "Vlijmen", "Nieuwkuijk", "Drunen", "Waalwijk", "Sprang-Capelle", "Efteling"], "ends": ["Centraal Station", "Tilburg"], "minutes": [4, 4, 7, 4, 5, 9, 5, 7]},
-        {"nr": "800", "track": "E", "stops": ["Centraal Station", "Efteling"], "ends": ["Centraal Station", "Efteling"], "minutes": [25]},
-        {"nr": "90", "track": "A", "stops": ["Centraal Station"], "ends": ["Centraal Station", "Oss"]},
-        {"nr": "135", "track": "B", "stops": ["Centraal Station"], "ends": ["Centraal Station", "Wijk en Aalburg"]},
+    "folder": "bus", "kind": "bus", "name": "'s-Hertogenbosch", "vehicle": {"nl": "bus", "en": "bus"}, "namedAt": [CS],
+    "stops": stops(CS, "Willemspoort", "Vlijmenseweg", "Noorder Allee", "Sprang Kruispunt", "Vaartstraat", "Horst", "Efteling",
+                   train=(CS,), lm={"Efteling": {"nl": "de Efteling", "en": "the Efteling (amusement park)"}}),
+    "lines": [   # 9292, 16 Dec 2026: 531, 136 and 330 stop at the Efteling; 140 and 532 also go to Tilburg CS but not past the park
+        {"nr": "531", "track": "B", "stops": [CS, "Willemspoort", "Vlijmenseweg", "Noorder Allee", "Sprang Kruispunt", "Vaartstraat", "Horst", "Efteling"],
+         "ends": [CS, "Tilburg CS"], "minutes": [5, 2, 16, 2, 2, 2, 3]},
+        {"nr": "136", "track": "B", "stops": [CS, "Efteling"], "ends": [CS, "Tilburg CS"], "minutes": [45]},
+        {"nr": "330", "track": "C", "stops": [CS, "Efteling"], "ends": [CS, "Tilburg CS"], "minutes": [35]},
+        {"nr": "340", "track": "C", "stops": [CS], "ends": [CS, "Eindhoven CS"]},
+        {"nr": "140", "track": "D", "stops": [CS], "ends": [CS, "Tilburg CS"]},
+        {"nr": "532", "track": "D", "stops": [CS], "ends": [CS, "Tilburg CS"]},
+        {"nr": "181", "track": "D", "stops": [CS], "ends": [CS, "Gorinchem"]},
+        {"nr": "335", "track": "D", "stops": [CS], "ends": [CS, "Wijk en Aalburg"]},
+        {"nr": "330", "track": "E", "stops": [CS], "ends": [CS, "Uden"]},
     ],
     "termini": [], "pieces": bus_pieces, "extras": bus_extras, "levels": bus_levels,
-    "source": "Efteling buses 300, 301, 136 and 800 from 's-Hertogenbosch Centraal Station (efteling.com, Wikipedia); stop letters and times are estimates.",
+    "source": "'s-Hertogenbosch bus station and Efteling stop departures, bus 531 stops and times (9292, 16 Dec 2026). 136 and 330 are shown without their stops in between.",
 }
-L["bushdw"]["stops"]["Station"]["en"] = "Harderwijk station"
+L["bushdw"]["stops"][HB]["en"] = "Harderwijk bus station"
 L["busdbs"]["stops"]["Centraal Station"]["en"] = "'s-Hertogenbosch Centraal Station"
 
 d["reizen"] = {
     "note": "Random journeys: a scenario, a home stop, a place and a direction are picked at random; the route is planned over the real lines.",
-    "stations": {   # simplified platform layouts for the stations a journey can leave from (platform numbers made up)
-        "Zwolle": [["3", "4"], ["5", "7"], ["10", "11"], ["12", "14"]],
-        "Amersfoort Centraal": [["2", "3"], ["4", "5"], ["6", "7"]],
-        "Harderwijk": [["1", "2"]],
-        "Amsterdam Centraal": [["1", "2"], ["4", "5"], ["7", "8"], ["10", "11"], ["13", "14"], ["15"]],
-        "Amsterdam Zuid": [["1", "2"], ["3", "4"]],
-        "Amsterdam Amstel": [["1", "2"], ["3", "4"]],
-        "Amsterdam Bijlmer ArenA": [["1", "2"], ["3", "4"]],
-        "Schiphol Airport": [["1", "2"], ["3", "4"], ["5", "6"]],
-        "'s-Hertogenbosch": [["1"], ["3", "4"], ["6", "7"]],
+    "stations": {   # platforms from 9292 where a journey asked (16 Dec 2026); islands simplified. "LINE>END": platform
+        "Zwolle": {"islands": [["1", "3"], ["5", "6"], ["7", "8"], ["14", "15"]],
+                   "tracks": {"IC5>Den Haag Centraal": "5", "IC6>Den Haag Centraal": "5", "IC5>Groningen": "6", "ICD7>Groningen": "6", "ICD7>Rotterdam Centraal": "3",
+                              "IC6>Leeuwarden": "7", "S56>Utrecht Centraal": "1", "S61>Groningen": "14"}},
+        "Amersfoort Centraal": {"islands": [["1", "2"], ["4", "5"], ["6", "7"]], "tracks": {"IC5>Groningen": "5", "IC6>Leeuwarden": "5"}},
+        "Harderwijk": {"islands": [["1", "2"]], "tracks": {"S56>Zwolle": "1", "S56>Utrecht Centraal": "2"}},
+        "Amsterdam Centraal": {"islands": [["1", "2"], ["4", "5"], ["7", "8"], ["10", "11"], ["13", "14"], ["15"]],
+                               "tracks": {"IC27>Maastricht": "4", "IC29>Heerlen": "4", "IC28>Nijmegen": "5", "S81>Hoofddorp": "11"}},
+        "Amsterdam Zuid": {"islands": [["1", "2"], ["3", "4"]],
+                           "tracks": {"IC30>Nijmegen": "2", "IC31>Venlo": "2", "IC32>Arnhem Centraal": "2", "IC30>Den Haag Centraal": "4", "IC31>Dordrecht": "4",
+                                      "IC32>Rotterdam Centraal": "4", "ICD7>Rotterdam Centraal": "3", "ICD7>Groningen": "1"}},
+        "Amsterdam Amstel": {"islands": [["1", "2"], ["3", "4"]], "tracks": {"IC27>Maastricht": "4", "IC28>Nijmegen": "4", "IC29>Heerlen": "4"}},
+        "Amsterdam Bijlmer ArenA": {"islands": [["5", "6"], ["7", "8"]], "tracks": {"IC30>Nijmegen": "7", "IC31>Venlo": "7", "IC32>Arnhem Centraal": "7"}},
+        "Schiphol Airport": {"islands": [["1", "2"], ["3", "4"], ["5", "6"]],
+                             "tracks": {"S81>Amsterdam Centraal": "3", "IC30>Nijmegen": "1", "IC31>Venlo": "1", "IC32>Arnhem Centraal": "1", "ICD7>Groningen": "2"}},
+        "'s-Hertogenbosch": {"islands": [["1"], ["3", "4"], ["6", "7"]],
+                             "tracks": {"IC27>Den Helder": "3", "IC29>Enkhuizen": "3", "IC31>Dordrecht": "3", "IC27>Maastricht": "6", "IC29>Heerlen": "6", "IC31>Venlo": "6"}},
     },
     "hubs": [
         {"net": "tram", "stop": "Centraal Station Centrumzijde", "station": UC, "walk": 5},
@@ -118,7 +136,7 @@ d["reizen"] = {
         {"net": "metro", "stop": "Amstel", "station": AA, "walk": 3},
         {"net": "metro", "stop": "Bijlmer ArenA", "station": BA, "walk": 3},
         {"net": "busrit", "stop": "Hoofdstation", "station": "Groningen", "walk": 4},
-        {"net": "bushdw", "stop": "Station", "station": "Harderwijk", "walk": 2},
+        {"net": "bushdw", "stop": HB, "station": "Harderwijk", "walk": 2},
         {"net": "busdbs", "stop": "Centraal Station", "station": DB, "walk": 4},
     ],
     "homes": [
@@ -136,9 +154,9 @@ d["reizen"] = {
     # tag: pretpark | dagje | werk ; net+stop (local network) or station (walk from the station) or bus (Groningen bus station, one way)
     "places": [
         {"id": "walibi", "tag": "pretpark", "nl": "Walibi Holland", "en": "Walibi Holland", "net": "bushdw", "stop": "Walibi Holland", "walk": 3, "close": "18:00",
-         "tip": {"nl": "Neem de trein naar Harderwijk. Vanaf het station rijdt bus 247 (de Walibi Express) naar het park.", "en": "Take the train to Harderwijk. From the station, bus 247 (the Walibi Express) goes to the park."}},
+         "tip": {"nl": "Neem de trein naar Harderwijk. Vanaf het busstation rijdt bus 247 (de Walibi Express) naar het park.", "en": "Take the train to Harderwijk. From the bus station, bus 247 (the Walibi Express) goes to the park."}},
         {"id": "efteling", "tag": "pretpark", "nl": "de Efteling", "en": "the Efteling", "net": "busdbs", "stop": "Efteling", "walk": 8, "close": "18:00",
-         "tip": {"nl": "Neem de trein naar 's-Hertogenbosch. Daar rijden de bussen 300, 301, 136 en 800 naar de halte Efteling.", "en": "Take the train to 's-Hertogenbosch (Den Bosch). From there, buses 300, 301, 136 and 800 go to the Efteling stop."}},
+         "tip": {"nl": "Neem de trein naar 's-Hertogenbosch. Daar rijden de bussen 531, 136 en 330 naar de halte Efteling.", "en": "Take the train to 's-Hertogenbosch (Den Bosch). From there, buses 531, 136 and 330 go to the Efteling stop."}},
         {"id": "artis", "tag": "dagje", "nl": "Artis, de dierentuin", "en": "Artis zoo", "net": "metro", "stop": "Waterlooplein", "walk": 8,
          "tip": {"nl": "Artis ligt in Amsterdam. Neem de metro naar Waterlooplein en loop nog acht minuten.", "en": "Artis is in Amsterdam. Take the metro to Waterlooplein and walk eight more minutes."}},
         {"id": "rijksmuseum", "tag": "dagje", "nl": "het Rijksmuseum", "en": "the Rijksmuseum", "net": "metro", "stop": "Vijzelgracht", "walk": 6,
