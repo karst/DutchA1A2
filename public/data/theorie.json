@@ -298,142 +298,6 @@
     "United States (general) — NHTSA (BAC limits, Move Over), IIHS (maximum speed limits), Education Week (school bus laws in all 50 states), state vehicle codes (e.g. Utah 41-6a-901, Washington RCW 46.61.570, Pennsylvania driver's manual)"
   ],
   "compare": {
-    "tn": {
-      "label": {
-        "nl": "Vergelijk met Tennessee (VS)",
-        "en": "Compare with Tennessee (USA)"
-      },
-      "title": {
-        "nl": "In Tennessee",
-        "en": "In Tennessee"
-      },
-      "note": {
-        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels.",
-        "en": "For comparison only. The CBR exam is only about the Dutch rules."
-      },
-      "rules": {
-        "speed": {
-          "nl": "Tennessee: zonder borden 65 mph (± 105 km/u), op snelwegen 70 mph (± 113 km/u); steden zetten lagere limieten op borden. Er is geen vaste limiet per soort weg zoals in Nederland.",
-          "en": "Tennessee: without signs 65 mph (about 105 km/h), 70 mph (about 113 km/h) on interstates; cities post lower limits. There's no fixed limit per type of road like in the Netherlands."
-        },
-        "parkJunction": {
-          "nl": "Tennessee: niet parkeren binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt. Nederland: 5 m van het kruispunt.",
-          "en": "Tennessee: no parking within 20 ft (about 6 m) of a crosswalk at an intersection. Netherlands: 5 m from the junction."
-        },
-        "stopCrossing": {
-          "nl": "Tennessee: niet stoppen of parkeren óp een oversteekplaats, en niet parkeren binnen 20 voet (± 6 m) ervan bij een kruispunt. Ook daar mag je stoppen voor een voetganger — en moet je wachten tot die is overgestoken.",
-          "en": "Tennessee: no stopping or parking on a crosswalk, and no parking within 20 ft (about 6 m) of it at an intersection. There too you may stop for a pedestrian — and must wait until they've crossed."
-        },
-        "alcohol": {
-          "nl": "Tennessee: 0,08% BAC (= 0,8 promille) vanaf 21 jaar, 0,02% onder 21 — op leeftijd, niet op rijervaring.",
-          "en": "Tennessee: 0.08% BAC (= 0.8 per mille) from 21, 0.02% under 21 — by age, not by driving experience."
-        },
-        "overtakeRight": {
-          "nl": "Tennessee: rechts inhalen mag op wegen met twee of meer rijstroken per richting en bij iemand die linksaf gaat, als het veilig kan.",
-          "en": "Tennessee: passing on the right is allowed on roads with two or more lanes each way and past someone turning left, when it's safe."
-        },
-        "authority": {
-          "nl": "Ook in Tennessee gaat een agent die het verkeer regelt boven verkeerslichten en borden.",
-          "en": "In Tennessee too, an officer directing traffic overrides lights and signs."
-        }
-      },
-      "why": {
-        "right": {
-          "nl": "Tennessee: ook rechts gaat voor bij gelijktijdig aankomen, maar wie al op het kruispunt is gaat eerst. Bij een four-way stop: wie het eerst stopt.",
-          "en": "Tennessee: also yield to the right when arriving together, but whoever is already in the intersection goes first. At a four-way stop: first to stop goes first."
-        },
-        "left": {
-          "nl": "Tennessee: hetzelfde — linksaf wacht op tegemoetkomend verkeer.",
-          "en": "Tennessee: the same — turning left waits for oncoming traffic."
-        },
-        "haai": {
-          "nl": "Tennessee: een 'Yield'-bord werkt hetzelfde. Haaientanden zie je daar weinig.",
-          "en": "Tennessee: a 'Yield' sign works the same. Shark's teeth are rare there."
-        },
-        "stop": {
-          "nl": "Tennessee: stoppen en voorrang verlenen aan de doorgaande weg, hetzelfde. Maar bij een all-way/four-way stop gaat wie het eerst stopte — dat bestaat in Nederland niet.",
-          "en": "Tennessee: stop and yield to the through road — the same. But at an all-way/four-way stop the first to stop goes first — that doesn't exist in the Netherlands."
-        },
-        "unpaved": {
-          "nl": "Tennessee kent deze regel niet; daar gaat het om borden en wie rechts is.",
-          "en": "Tennessee doesn't have this rule; there it depends on signs and who is on the right."
-        },
-        "exit": {
-          "nl": "Tennessee: hetzelfde — wie van een oprit of privéweg komt, laat al het verkeer op de weg voorgaan.",
-          "en": "Tennessee: the same — coming from a driveway or private road, you yield to all traffic on the road."
-        },
-        "tram": {
-          "nl": "Tennessee: geen aparte tramregel zoals in Nederland. Hier gaat de tram altijd voor, ook van links.",
-          "en": "Tennessee: no special tram rule like in the Netherlands. Here the tram always goes first, even from the left."
-        },
-        "ped": {
-          "nl": "Tennessee: voetgangers op een oversteekplaats gaan voor, en daar heeft elk kruispunt er één, ook zonder strepen.",
-          "en": "Tennessee: pedestrians in a crosswalk go first, and every intersection has one there, even without markings."
-        },
-        "nood": {
-          "nl": "Tennessee: naar rechts en stoppen. Nederland: ruim baan maken, stoppen is niet verplicht.",
-          "en": "Tennessee: pull to the right and stop. Netherlands: make way, stopping isn't required."
-        }
-      },
-      "chapters": {
-        "wet": [
-          {
-            "nl": "Alcohol: in Tennessee is de grens 0,08% BAC (= 0,8 promille) vanaf 21 jaar en 0,02% (= 0,2 promille) onder de 21. In Nederland is het 0,5 promille, en 0,2 promille voor beginnende bestuurders — die regel hangt af van hoe lang je je rijbewijs hebt, niet van je leeftijd.",
-            "en": "Alcohol: in Tennessee the limit is 0.08% BAC (= 0.8 per mille) from age 21 and 0.02% (= 0.2 per mille) under 21. In the Netherlands it is 0.5 per mille, and 0.2 for novice drivers — that depends on how long you've had your licence, not on your age."
-          }
-        ],
-        "weg": [
-          {
-            "nl": "Snelheid: Tennessee rekent in mijl per uur. Zonder borden is het maximum 65 mph (± 105 km/u) en 70 mph (± 113 km/u) op interstates en andere snelwegen met vier of meer rijstroken. Steden en county's zetten lagere limieten op borden. In Nederland geldt per soort weg een vaste limiet, ook zonder borden: 50 binnen de kom, 80 buiten de kom, 100 op een autoweg, 130 op de snelweg (overdag vaak 100 via borden).",
-            "en": "Speed: Tennessee uses miles per hour. Without signs the maximum is 65 mph (about 105 km/h), and 70 mph (about 113 km/h) on interstates and other controlled-access highways with four or more lanes. Cities and counties post lower limits. In the Netherlands each type of road has a fixed limit even without signs: 50 in built-up areas, 80 outside, 100 on an autoweg, 130 on a motorway (often 100 in daytime by signs)."
-          },
-          {
-            "nl": "Rechts inhalen: in Tennessee mag dat op wegen met twee of meer rijstroken per richting (als het veilig kan) en bij iemand die linksaf gaat. In Nederland niet: alleen bij iemand die links is voorgesorteerd, een tram, of in een file.",
-            "en": "Passing on the right: in Tennessee it's allowed on roads with two or more lanes in each direction (when safe) and past someone turning left. In the Netherlands it isn't: only past a driver who has moved left to turn left, a tram, or in a traffic jam."
-          },
-          {
-            "nl": "Door rood: in Tennessee mag je na volledig stoppen rechtsaf door rood, tenzij een bord het verbiedt. In Nederland mag je met de auto nooit door rood.",
-            "en": "Red light: in Tennessee you may turn right on red after a full stop unless a sign forbids it. In the Netherlands a car may never go through red."
-          }
-        ],
-        "voorrang": [
-          {
-            "nl": "Gelijkwaardig kruispunt: ook in Tennessee wijkt de bestuurder links voor de bestuurder rechts als ze tegelijk aankomen — maar wie al op het kruispunt is, gaat eerst. In Nederland telt alleen 'rechts gaat voor', niet wie er eerst was.",
-            "en": "Uncontrolled junction: in Tennessee too the driver on the left yields to the driver on the right when they arrive at about the same time — but a vehicle already in the intersection goes first. In the Netherlands only 'right goes first' counts, not who got there first."
-          },
-          {
-            "nl": "Four-way stop (stopbord voor iedereen, wie eerst stopt mag eerst) bestaat in Nederland niet. Een stopbord betekent hier altijd: stoppen én voorrang verlenen aan de andere weg.",
-            "en": "The four-way stop (everyone stops, first to stop goes first) doesn't exist in the Netherlands. A stop sign here always means: stop and give way to the other road."
-          },
-          {
-            "nl": "Linksaf: hetzelfde als in Tennessee — je laat tegemoetkomend verkeer voorgaan. Uitrit of oprit: ook hetzelfde, je laat al het verkeer op de weg voorgaan.",
-            "en": "Turning left: same as Tennessee — you let oncoming traffic go first. Coming out of a driveway: also the same, you give way to all traffic on the road."
-          },
-          {
-            "nl": "Alleen in Nederland: verharde wegen gaan voor onverharde wegen, en iedereen laat de tram voorgaan (ook van links). Fietsers en bromfietsers hebben dezelfde voorrangsregels als auto's, en ze zijn er heel veel.",
-            "en": "Only in the Netherlands: paved roads go before unpaved roads, and everyone lets the tram go first (also from the left). Cyclists and moped riders follow the same priority rules as cars, and there are a lot of them."
-          },
-          {
-            "nl": "Voetgangers: in Tennessee is er op elk kruispunt een oversteekplaats, ook zonder strepen. In Nederland moet je voetgangers voor laten gaan op een zebrapad, en als je afslaat voor voetgangers die de weg oversteken waar je in rijdt.",
-            "en": "Pedestrians: in Tennessee every intersection has a crosswalk, even without markings. In the Netherlands you must let pedestrians go on a zebra crossing, and when turning, pedestrians crossing the road you turn into."
-          },
-          {
-            "nl": "Ambulance, brandweer, politie met zwaailicht en sirene: in Tennessee ga je naar de rechterkant en stop je. In Nederland maak je ruim baan, maar stoppen is niet verplicht.",
-            "en": "Ambulance, fire or police with lights and siren: in Tennessee you pull over to the right and stop. In the Netherlands you make way, but stopping isn't required."
-          }
-        ],
-        "bijzonder": [
-          {
-            "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m vóór een oversteekplaats.",
-            "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m before a crossing."
-          }
-        ]
-      },
-      "name": {
-        "nl": "Tennessee (VS)",
-        "en": "Tennessee (USA)"
-      }
-    },
     "on": {
       "name": {
         "nl": "Ontario (Canada)",
@@ -956,7 +820,6 @@
     },
     "order": [
       "us",
-      "tn",
       "on",
       "uk",
       "ie",
@@ -973,13 +836,13 @@
         "en": "In the United States"
       },
       "note": {
-        "nl": "Ter vergelijking, niet voor het examen. Elke staat heeft eigen verkeerswetten; dit is wat in (bijna) alle staten geldt, met de bekendste verschillen erbij.",
-        "en": "For comparison only, not for the exam. Every state has its own traffic laws; this is what applies in (almost) every state, with the best-known differences."
+        "nl": "Ter vergelijking, niet voor het examen. Elke staat heeft eigen verkeerswetten; dit is wat in (bijna) alle staten geldt, met de bekendste verschillen erbij. Waar Tennessee iets eigens heeft, staat dat erbij.",
+        "en": "For comparison only, not for the exam. Every state has its own traffic laws; this is what applies in (almost) every state, with the best-known differences. Where Tennessee has its own rule, it's noted."
       },
       "why": {
         "right": {
-          "nl": "VS: in de meeste staten laat wie links komt de bestuurder rechts voorgaan als ze tegelijk een kruispunt zonder borden bereiken. Bij een all-way/four-way stop gaat wie het eerst stopte het eerst — dat bestaat in Nederland niet.",
-          "en": "US: in most states the driver on the left yields to the driver on the right when they reach an uncontrolled intersection at about the same time. At an all-way/four-way stop, the first to stop goes first — that doesn't exist in the Netherlands."
+          "nl": "VS: in de meeste staten laat wie links komt de bestuurder rechts voorgaan als ze tegelijk een kruispunt zonder borden bereiken. Bij een all-way/four-way stop gaat wie het eerst stopte het eerst — dat bestaat in Nederland niet. Tennessee: wie al op het kruispunt is, gaat eerst.",
+          "en": "US: in most states the driver on the left yields to the driver on the right when they reach an uncontrolled intersection at about the same time. At an all-way/four-way stop, the first to stop goes first — that doesn't exist in the Netherlands. Tennessee: whoever is already in the intersection goes first."
         },
         "left": {
           "nl": "VS: hetzelfde — linksaf wacht je op tegemoetkomend verkeer.",
@@ -1004,20 +867,40 @@
         "nood": {
           "nl": "VS: in bijna alle staten ga je zo ver mogelijk naar rechts (niet op een kruispunt) en stop je tot de hulpdienst voorbij is. Nederland: ruim baan maken, stoppen hoeft niet.",
           "en": "US: in almost every state you pull over as far right as you can (not in an intersection) and stop until the emergency vehicle has passed. Netherlands: make way, stopping isn't required."
+        },
+        "exit": {
+          "nl": "Tennessee: hetzelfde — wie van een oprit of privéweg komt, laat al het verkeer op de weg voorgaan.",
+          "en": "Tennessee: the same — coming from a driveway or private road, you yield to all traffic on the road."
+        },
+        "ped": {
+          "nl": "Tennessee: voetgangers op een oversteekplaats gaan voor, en daar heeft elk kruispunt er één, ook zonder strepen.",
+          "en": "Tennessee: pedestrians in a crosswalk go first, and every intersection has one there, even without markings."
         }
       },
       "rules": {
         "speed": {
-          "nl": "VS: in mijl per uur en per staat geregeld. De hoogste limiet is meestal 70 mph (± 113 km/u), in het westen vaak 75–80; het hoogst is 85 mph (± 137 km/u) op één tolweg in Texas, het laagst 55 mph in Washington DC.",
-          "en": "US: in miles per hour, set by each state. The top limit is usually 70 mph (about 113 km/h), often 75–80 in the West; the highest is 85 mph (about 137 km/h) on one toll road in Texas, the lowest 55 mph in Washington DC."
+          "nl": "VS: in mijl per uur en per staat geregeld. De hoogste limiet is meestal 70 mph (± 113 km/u), in het westen vaak 75–80; het hoogst is 85 mph (± 137 km/u) op één tolweg in Texas, het laagst 55 mph in Washington DC. Tennessee: zonder borden 65 mph (± 105 km/u), 70 mph (± 113 km/u) op interstates.",
+          "en": "US: in miles per hour, set by each state. The top limit is usually 70 mph (about 113 km/h), often 75–80 in the West; the highest is 85 mph (about 137 km/h) on one toll road in Texas, the lowest 55 mph in Washington DC. Tennessee: without signs 65 mph (about 105 km/h), 70 mph (about 113 km/h) on interstates."
         },
         "parkJunction": {
-          "nl": "VS: veel staten volgen hetzelfde model: niet parkeren binnen 20 voet (± 6 m) van een oversteekplaats, 30 voet (± 9 m) vóór een stopbord of verkeerslicht en 15 voet (± 4,5 m) van een brandkraan. Nederland: 5 m van een kruispunt.",
-          "en": "US: many states follow the same model: no parking within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. Netherlands: 5 m from a junction."
+          "nl": "VS: veel staten volgen hetzelfde model: niet parkeren binnen 20 voet (± 6 m) van een oversteekplaats, 30 voet (± 9 m) vóór een stopbord of verkeerslicht en 15 voet (± 4,5 m) van een brandkraan. Nederland: 5 m van een kruispunt. Tennessee: ook 50 voet (± 15 m) van een spoorwegovergang, en 7½–15 voet van een brandkraan.",
+          "en": "US: many states follow the same model: no parking within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. Netherlands: 5 m from a junction. Tennessee: also 50 ft (about 15 m) from a railroad crossing, and 7½–15 ft from a fire hydrant."
         },
         "alcohol": {
-          "nl": "VS: 0,08% (0,8 promille) in elke staat behalve Utah, waar het 0,05% is. Onder de 21 geldt overal 0,02% of minder (in sommige staten nul) — op leeftijd, niet op rijervaring.",
-          "en": "US: 0.08% (0.8 per mille) in every state except Utah, where it's 0.05%. Under 21 the limit is 0.02% or lower everywhere (zero in some states) — by age, not by driving experience."
+          "nl": "VS: 0,08% (0,8 promille) in elke staat behalve Utah, waar het 0,05% is. Onder de 21 geldt overal 0,02% of minder (in sommige staten nul) — op leeftijd, niet op rijervaring. Tennessee volgt dit: 0,08%, en 0,02% onder de 21.",
+          "en": "US: 0.08% (0.8 per mille) in every state except Utah, where it's 0.05%. Under 21 the limit is 0.02% or lower everywhere (zero in some states) — by age, not by driving experience. Tennessee follows this: 0.08%, and 0.02% under 21."
+        },
+        "stopCrossing": {
+          "nl": "Tennessee: niet stoppen of parkeren óp een oversteekplaats, en niet parkeren binnen 20 voet (± 6 m) ervan bij een kruispunt. Ook daar mag je stoppen voor een voetganger — en moet je wachten tot die is overgestoken.",
+          "en": "Tennessee: no stopping or parking on a crosswalk, and no parking within 20 ft (about 6 m) of it at an intersection. There too you may stop for a pedestrian — and must wait until they've crossed."
+        },
+        "overtakeRight": {
+          "nl": "Tennessee: rechts inhalen mag op wegen met twee of meer rijstroken per richting en bij iemand die linksaf gaat, als het veilig kan.",
+          "en": "Tennessee: passing on the right is allowed on roads with two or more lanes each way and past someone turning left, when it's safe."
+        },
+        "authority": {
+          "nl": "Ook in Tennessee gaat een agent die het verkeer regelt boven verkeerslichten en borden.",
+          "en": "In Tennessee too, an officer directing traffic overrides lights and signs."
         }
       },
       "chapters": {
@@ -1033,14 +916,30 @@
             "en": "Speed: in mph and different per state — usually max. 70, 75–80 in the West, one road in Texas 85."
           },
           {
+            "nl": "Tennessee: zonder borden 65 mph (± 105 km/u), en 70 mph (± 113 km/u) op interstates en andere snelwegen met vier of meer rijstroken; steden zetten lagere limieten. Nederland heeft per soort weg een vaste limiet: 50 bebouwde kom, 80 erbuiten, 100 autoweg, 130 snelweg (overdag vaak 100 via borden).",
+            "en": "Tennessee: without signs 65 mph (about 105 km/h), and 70 mph (about 113 km/h) on interstates and other highways with four or more lanes; cities post lower limits. The Netherlands has a fixed limit per type of road: 50 built-up, 80 outside, 100 autoweg, 130 motorway (often 100 in daytime by signs)."
+          },
+          {
             "nl": "Rood licht: rechtsaf door rood mag na een volledige stop in alle 50 staten, tenzij een bord het verbiedt — behalve in New York City, waar het juist alleen mag als een bord het toestaat. Linksaf door rood van eenrichtingsweg naar eenrichtingsweg mag in de meeste staten. In Nederland mag een auto nooit door rood.",
             "en": "Red light: right on red after a full stop is allowed in all 50 states unless a sign forbids it — except in New York City, where it's only allowed where a sign permits it. Left on red from a one-way onto a one-way street is allowed in most states. In the Netherlands a car may never go through red."
+          },
+          {
+            "nl": "Rechts inhalen: in Tennessee mag dat op wegen met twee of meer rijstroken per richting (als het veilig kan) en bij iemand die linksaf gaat. In Nederland niet: alleen bij iemand die links is voorgesorteerd, een tram, of in een file.",
+            "en": "Passing on the right: in Tennessee it's allowed on roads with two or more lanes in each direction (when safe) and past someone turning left. In the Netherlands it isn't: only past a driver who has moved left to turn left, a tram, or in a traffic jam."
           }
         ],
         "voorrang": [
           {
             "nl": "Kruispunt zonder borden: in de meeste staten gaat rechts voor als je tegelijk aankomt. De four-way stop (wie het eerst stopt, gaat eerst) zie je overal in de VS, maar niet in Nederland.",
             "en": "Uncontrolled intersection: in most states the right goes first when you arrive together. The four-way stop (first to stop goes first) is everywhere in the US, but not in the Netherlands."
+          },
+          {
+            "nl": "Alleen in Nederland: verharde wegen gaan voor onverharde wegen, en iedereen laat de tram voorgaan (ook van links). Fietsers en bromfietsers hebben dezelfde voorrangsregels als auto's, en ze zijn er heel veel.",
+            "en": "Only in the Netherlands: paved roads go before unpaved roads, and everyone lets the tram go first (also from the left). Cyclists and moped riders follow the same priority rules as cars, and there are a lot of them."
+          },
+          {
+            "nl": "Voetgangers: in Tennessee is er op elk kruispunt een oversteekplaats, ook zonder strepen. In Nederland moet je voetgangers voor laten gaan op een zebrapad, en als je afslaat voor voetgangers die de weg oversteken waar je in rijdt.",
+            "en": "Pedestrians: in Tennessee every intersection has a crosswalk, even without markings. In the Netherlands you must let pedestrians go on a zebra crossing, and when turning, pedestrians crossing the road you turn into."
           },
           {
             "nl": "Hulpdiensten met zwaailicht en sirene: naar rechts en stoppen. Elke staat heeft ook een 'Move Over'-wet: langs een stilstaande hulpdienst met zwaailichten ga je een rijstrook opzij of rijd je flink langzamer.",
@@ -1055,6 +954,10 @@
           {
             "nl": "Parkeren: in veel staten niet binnen 20 voet (± 6 m) van een oversteekplaats, 30 voet (± 9 m) vóór een stopbord of verkeerslicht en 15 voet (± 4,5 m) van een brandkraan. In Nederland: 5 m van een kruispunt.",
             "en": "Parking: in many states not within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. In the Netherlands: 5 m from a junction."
+          },
+          {
+            "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m vóór een oversteekplaats.",
+            "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m before a crossing."
           }
         ]
       }
