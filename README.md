@@ -268,6 +268,14 @@ lines; past the last line it goes on to the next set (and before the first, to t
 played next to. Every file should sit within about ±1 dB of its neighbours, the batch median within ~1 dB of the site
 (≈ −20.5). Fix outliers (re-process, or ask for a retake) and report the numbers with the push.
 
+**Rule: rate every audio batch.** Then run `python3 tools/audio/review.py rate`: it measures new or changed files
+(unchanged ones keep their status) and writes `public/data/audio-review.json`. Files where something may be off
+(cut-off start/end, noise, much louder/softer than their set, too short/long for the text) are listed on
+`/debug` › **Controleren** with a control sample from the same set and voice. There you mark them *Goed* or
+*Opnieuw*; *Opnieuw* lines show up in the Opnamestudio as the set "Opnieuw opnemen". **Exporteer** gives a text file
+for `review.py apply <file>`, which stores the marks for good (`review.py ok <path>` = Claude checked it and it's fine).
+The studio also shows how many lines you've recorded that aren't on the site yet.
+
 ## Credits
 
 All texts, exercises, drawings and recordings in this project are made for it. From the teaching methods

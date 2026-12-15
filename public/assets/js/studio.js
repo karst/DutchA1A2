@@ -212,19 +212,43 @@
   let takes = {};          // key → take (from IndexedDB)
   let list = [], pos = 0;
   const groupSel = $(".studio-group"), variantSel = $(".studio-variant"), missingBox = $(".studio-missing");
-  groupSel.replaceChildren(...GROUPS.map((g) => {
-    const o = document.createElement("option"); o.value = g.id;
-    const todo = g.lines.filter((l) => !l[3]).length;
-    o.textContent = `${g.title}${todo ? ` — ${todo} ontbreekt · missing` : " ✓"}`;
-    return o;
-  }));
+  function fillOptions() {
+    const keep = groupSel.value;
+    groupSel.replaceChildren(...GROUPS.map((g) => {
+      const o = document.createElement("option"); o.value = g.id;
+      const todo = g.lines.filter((l) => !l[3]).length;
+      o.textContent = `${g.title}${todo ? ` — ${todo} ontbreekt · missing` : " ✓"}`;
+      return o;
+    }));
+    if (keep && GROUPS.some((g) => g.id === keep)) groupSel.value = keep;
+  }
+  /* "Opnieuw opnemen · Redo": lines marked for a retake on /debug › Controleren (review.js). Each line keeps its
+     real set as 5th element, so the take is saved under the right file name. */
+  function refreshRedo() {
+    const R = window.LeerNLReview ? window.LeerNLReview.redo() : [];
+    const i = GROUPS.findIndex((g) => g.id === "redo");
+    if (i >= 0) GROUPS.splice(i, 1);
+    if (R.length) {
+      const lines = R.map((r) => {
+        const src = (GROUPS.find((g) => g.id === r.group) || { lines: [] }).lines.find((l) => l[0] === r.variant && l[1] === r.slug);
+        return [r.variant, r.slug, r.text, src ? src[3] : 1, r.group];
+      });
+      GROUPS.unshift({ id: "redo", title: "Opnieuw opnemen · Redo (marked on Controleren)", lines });
+    }
+    fillOptions();
+  }
+  fillOptions();
   const firstTodo = GROUPS.find((g) => g.lines.some((l) => !l[3])); if (firstTodo) groupSel.value = firstTodo.id;
-  const linesOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && (!missingBox.checked || !l[3]));
+  // the Redo set ignores "only missing": its lines are on the site, that's the point
+  const linesOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && (g.id === "redo" || !missingBox.checked || !l[3]));
+  // recorded in this browser but not on the site yet: a take for a missing line, or a take newer than the site's file
+  const pendingTake = (l, grp) => { const t = takes[keyOf(l[0], l[4] || grp, l[1])]; return !!t && (!l[3] || t.at / 1000 > l[3]); };
   // start: undefined = first line without a take · "first" · "last"
   function buildList(start) {
     const g = GROUPS.find((x) => x.id === groupSel.value);
-    list = g ? linesOf(g).map(([variant, slug, text, exists]) => ({ group: g.id, variant, slug, text, exists: !!exists })) : [];
-    if (start === "first") pos = 0;
+    list = g ? linesOf(g).map(([variant, slug, text, exists, real]) => ({ group: real || g.id, variant, slug, text, exists: !!exists, mtime: exists || 0 })) : [];
+    if (start === "keep") pos = Math.min(pos, Math.max(0, list.length - 1));
+    else if (start === "first") pos = 0;
     else if (start === "last") pos = Math.max(0, list.length - 1);
     else { pos = list.findIndex((l) => !takes[keyOf(l.variant, l.group, l.slug)]); if (pos < 0) pos = 0; }
     renderReel();
@@ -256,13 +280,22 @@
   const pill = $(".studio-pill--group"), menu = $(".studio-menu");
   // "Op tijd! · Schiphol: airport …" → "Schiphol" · "1.3 Maan – man" stays · "Uitspraak · Pronunciation page …" → "Uitspraak"
   const shortTitle = (t) => (t.startsWith("Op tijd! · ") ? t.slice(11) : t).split(" · ")[0].split(":")[0].replace(/ \(.*\)$/, "");
-  const todoOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && !l[3]).length;
+  const todoOf = (g) => g.id === "redo" ? g.lines.filter((l) => l[0] === variantSel.value).length : g.lines.filter((l) => l[0] === variantSel.value && !l[3]).length;
+  const recOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && (g.id === "redo" || !l[3]) && pendingTake(l, g.id)).length;
+  const allPending = () => GROUPS.filter((g) => g.id !== "redo").reduce((n, g) => n + g.lines.filter((l) => pendingTake(l, g.id)).length, 0);
   function syncBubbles() {
     const g = GROUPS.find((x) => x.id === groupSel.value);
     if (pill && g) {
       pill.querySelector(".studio-pill__value").textContent = g.title;
-      const n = todoOf(g), b = pill.querySelector(".studio-pill__badge");
-      b.textContent = n ? `${n} ontbreekt · missing` : "✓ compleet · done"; b.classList.toggle("is-done", !n);
+      const n = todoOf(g), r = recOf(g), b = pill.querySelector(".studio-pill__badge");
+      b.textContent = !n ? "✓ compleet · done" : r ? `${r} / ${n} opgenomen · recorded` : g.id === "redo" ? `${n} opnieuw · to redo` : `${n} ontbreekt · missing`;
+      b.title = r ? "Opgenomen in deze browser, nog niet op de site · Recorded in this browser, not on the site yet" : "";
+      b.classList.toggle("is-done", !n); b.classList.toggle("is-pending", !!r);
+    }
+    const sum = $(".studio-summary"), tot = allPending();
+    if (sum) {
+      sum.hidden = !tot;
+      sum.textContent = `${tot} regel${tot === 1 ? "" : "s"} opgenomen in deze browser, nog niet op de site · ${tot} line${tot === 1 ? "" : "s"} recorded here, not on the site yet — exporteer de zip en stuur hem naar Claude · export the zip and send it to Claude.`;
     }
     root.querySelectorAll(".studio-seg__btn").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.variant === variantSel.value)));
     const chip = $(".studio-missing-chip"); if (chip) chip.setAttribute("aria-pressed", String(missingBox.checked));
@@ -271,7 +304,7 @@
     if (!menu) return;
     menu.hidden = !on; pill.setAttribute("aria-expanded", String(on));
     if (!on) return;
-    const section = (id) => /^t(\d+)-/.test(id) ? `Thema ${id.match(/^t(\d+)-/)[1]}` : /^h\d/.test(id) ? "Herhaling · Review"
+    const section = (id) => id === "redo" ? "Opnieuw · Redo" : /^t(\d+)-/.test(id) ? `Thema ${id.match(/^t(\d+)-/)[1]}` : /^h\d/.test(id) ? "Herhaling · Review"
       : ["station", "schiphol", "metro", "tram", "bus"].includes(id) ? "Op tijd!" : "Algemeen · General";
     let last = null;
     menu.replaceChildren(...GROUPS.flatMap((g) => {
@@ -281,7 +314,8 @@
       b.type = "button"; b.className = "studio-bubble state-layer" + (g.id === groupSel.value ? " is-selected" : "") + (n ? "" : " is-done");
       b.dataset.group = g.id;
       const t = document.createElement("span"); t.className = "studio-bubble__title"; t.textContent = shortTitle(g.title);
-      const c = document.createElement("span"); c.className = "studio-bubble__count label-small"; c.textContent = n ? String(n) : "✓";
+      const r = recOf(g);
+      const c = document.createElement("span"); c.className = "studio-bubble__count label-small" + (r ? " is-pending" : ""); c.textContent = !n ? "✓" : r ? `${r}/${n}` : String(n);
       b.title = g.title; b.append(t, c); out.push(b); return out;
     }));
     const sel = menu.querySelector(".is-selected"); if (sel) { sel.scrollIntoView({ block: "nearest" }); sel.focus(); }
@@ -299,6 +333,11 @@
     if (variantSel.value === b.dataset.variant) return;
     variantSel.value = b.dataset.variant; buildList();
   }));
+  window.addEventListener("leernl-review", () => { const was = groupSel.value; refreshRedo(); if (list.length || was === "redo") buildList(was === "redo" ? undefined : "keep"); });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-to-studio]")) return;
+    refreshRedo(); if (GROUPS.some((g) => g.id === "redo")) { groupSel.value = "redo"; buildList(); }
+  });
   const missChip = $(".studio-missing-chip");
   if (missChip) missChip.addEventListener("click", () => { missingBox.checked = !missingBox.checked; buildList(); });
   /* Carousel: every line of the list in a column; the current one sits in the middle, big. Tap a line above or
@@ -326,7 +365,9 @@
       b.classList.toggle("is-warn", !!(t && t.warnings.length));
       b.tabIndex = Math.abs(i - pos) <= 1 ? 0 : -1;
       b.setAttribute("aria-current", i === pos ? "true" : "false");
-      b.querySelector(".studio-reel__state").textContent = t ? (t.warnings.length ? "⚠ opgenomen, controleer · recorded, check it" : "opgenomen · recorded")
+      const pend = t && (!l.mtime || t.at / 1000 > l.mtime);
+      b.classList.toggle("is-pending", !!pend);
+      b.querySelector(".studio-reel__state").textContent = t ? (t.warnings.length ? "⚠ opgenomen, controleer · recorded, check it" : pend ? "opgenomen, nog niet op de site · recorded, not on the site yet" : "opgenomen · recorded")
         : l.exists ? "staat al op de site · already on the site" : "";
     });
     centerReel();
@@ -454,6 +495,7 @@
 
   /* ---------------- 4 · export / list ---------------- */
   function renderTakes() {
+    if (typeof syncBubbles === "function") syncBubbles();
     const keys = Object.keys(takes).sort();
     $(".studio-count").textContent = keys.length ? `${keys.length} opname${keys.length === 1 ? "" : "s"} in deze browser · take${keys.length === 1 ? "" : "s"} in this browser, ready to export.` : "Nog geen opnames · No takes yet.";
     $(".studio-export-go").disabled = !keys.length;

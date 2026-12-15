@@ -53,6 +53,7 @@ foreach ($groups as &$g) {
         foreach ($items as $slug => $text) {
             $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
             $rows[] = ['text' => $text, 'slug' => (string)$slug, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
+                       'mtime' => $exists ? filemtime(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant)) : 0,
                        'url' => '/audio/' . audio_file($g['id'], $slug, $variant)];
             $total++;
             $done += $exists ? 1 : 0;
@@ -61,6 +62,18 @@ foreach ($groups as &$g) {
     }
 }
 unset($g);
+
+// CLI for tools/audio/review.py: `php public/debug/index.php lines` → every expected line as JSON.
+if (PHP_SAPI === 'cli' && ($argv[1] ?? '') === 'lines') {
+    $out = [];
+    foreach ($groups as $g) {
+        foreach ($g['rows'] ?? [] as $variant => $rows) {
+            foreach ($rows as $r) { $out[] = ['group' => $g['id'], 'title' => $g['title'], 'variant' => $variant, 'slug' => $r['slug'], 'text' => $r['text'], 'path' => audio_file($g['id'], $r['slug'], $variant), 'exists' => $r['exists']]; }
+        }
+    }
+    echo json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
 
 // Plain-text recording script with only the missing lines.
 if (isset($_GET['script'])) {
@@ -101,14 +114,33 @@ $studio = [];
 foreach ($groups as $g) {
     $lines = [];
     foreach ($VARIANTS as $variant => $v) {
-        foreach ($g['rows'][$variant] ?? [] as $r) { $lines[] = [$variant, $r['slug'], $r['text'], $r['exists'] ? 1 : 0]; }
+        foreach ($g['rows'][$variant] ?? [] as $r) { $lines[] = [$variant, $r['slug'], $r['text'], $r['exists'] ? $r['mtime'] : 0]; }   // 4th = file time (0 = missing)
     }
     if ($lines) { $studio[] = ['id' => $g['id'], 'title' => $g['title'], 'lines' => $lines]; }
 }
 
+// Review list (tools/audio/review.py → data/audio-review.json): flagged / redo / approved recordings with their
+// line text and a control sample of the same set and voice, for /debug › Controleren.
+$review = load_json('audio-review.json') ?? ['files' => [], 'controls' => [], 'reasons' => []];
+$lineOf = [];
+foreach ($groups as $g) {
+    foreach ($g['rows'] ?? [] as $variant => $rows) {
+        foreach ($rows as $r) { $lineOf[audio_file($g['id'], $r['slug'], $variant)] = ['group' => $g['id'], 'title' => $g['title'], 'variant' => $variant, 'slug' => $r['slug'], 'text' => $r['text']]; }
+    }
+}
+$reviewItems = [];
+foreach ($review['files'] as $path => $e) {
+    if (!in_array($e['status'], ['check', 'redo', 'ok-user', 'ok-claude'], true) || !isset($lineOf[$path])) { continue; }
+    $L = $lineOf[$path];
+    $ctrl = $review['controls'][$L['group'] . '|' . $L['variant']] ?? null;
+    $reviewItems[] = $L + ['path' => $path, 'hash' => $e['hash'], 'status' => $e['status'], 'reasons' => $e['reasons'] ?? [], 'dloud' => $e['dloud'] ?? 0,
+        'note' => $e['note'] ?? '', 'control' => $ctrl && isset($lineOf[$ctrl]) ? ['path' => $ctrl, 'text' => $lineOf[$ctrl]['text']] : null];
+}
+$reviewOpen = count(array_filter($reviewItems, fn($i) => $i['status'] === 'check'));
+
 page_start('Debug', ['back' => '/', 'noindex' => true,
     'styles' => ['/assets/css/lesson.css', '/assets/css/debug.css'],
-    'scripts' => ['/assets/js/debug.js', '/assets/js/voortgang-format.js', '/assets/js/studio.js']]);
+    'scripts' => ['/assets/js/debug.js', '/assets/js/voortgang-format.js', '/assets/js/studio.js', '/assets/js/review.js']]);
 ?>
   <main id="main" class="debug" data-lessons="<?= h(json_encode($lessonList, JSON_UNESCAPED_UNICODE)) ?>">
     <section class="lesson-hero">
@@ -124,6 +156,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <button type="button" class="dbg-tab state-layer" role="tab" id="tab-cheats" data-tab="cheats" aria-controls="panel-cheats" aria-selected="true"><?= icon('lock_open') ?><span><span lang="nl">Cheats</span> <span class="dbg-tab__en">Points · lessons</span></span></button>
         <button type="button" class="dbg-tab state-layer" role="tab" id="tab-studio" data-tab="studio" aria-controls="panel-studio" aria-selected="false" tabindex="-1"><?= icon('mic') ?><span><span lang="nl">Opnamestudio</span> <span class="dbg-tab__en">Record</span></span></button>
         <button type="button" class="dbg-tab state-layer" role="tab" id="tab-opnames" data-tab="opnames" aria-controls="panel-opnames" aria-selected="false" tabindex="-1"><?= icon('graphic_eq') ?><span><span lang="nl">Opnames</span> <span class="dbg-tab__en">Checklist · <?= $done ?>/<?= $total ?></span></span></button>
+        <button type="button" class="dbg-tab state-layer" role="tab" id="tab-controle" data-tab="controle" aria-controls="panel-controle" aria-selected="false" tabindex="-1"><?= icon('hearing') ?><span><span lang="nl">Controleren</span> <span class="dbg-tab__en">Check · <span class="review-tab-count"><?= $reviewOpen ?></span></span></span></button>
       </div>
     </div>
 
@@ -225,6 +258,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
           </div>
           <button type="button" class="studio-chip state-layer studio-missing-chip" aria-pressed="true"><?= icon('check') ?> Alleen wat ontbreekt · Only missing</button>
         </div>
+        <p class="studio-summary body-medium" role="status" hidden></p>
         <div class="studio-card">
           <p class="label-large studio-pos"></p>
           <div class="studio-reel" aria-label="Zinnen · Lines (tap one to go there)">
@@ -252,6 +286,27 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         </div>
         <ol class="studio-takes body-medium"></ol>
       </section>
+    </div>
+    </div>
+
+    <div class="dbg-panel" id="panel-controle" role="tabpanel" aria-labelledby="tab-controle" hidden>
+    <section class="lesson-hero dbg-panel__hero">
+      <div class="container">
+        <h2 class="headline-medium"><span lang="nl">Opnames controleren</span> <span class="en title-medium">· Check recordings</span></h2>
+        <p class="body-large en">Claude measured every recording on the site and lists the ones where something may be off (cut-off start, noise, much louder/softer than the rest of the set, shorter or longer than expected), with a <b>control sample</b> from the same set and voice to compare. Listen, then mark it <b>Goed</b> (fine) or <b>Opnieuw</b> (redo). Redo lines show up as a set in the Opnamestudio. Send the export to Claude so the marks are saved for good — files that are fine are never measured again unless they change.</p>
+      </div>
+    </section>
+    <div class="container lesson-body review" data-review="<?= h(json_encode(['items' => $reviewItems, 'reasons' => $review['reasons'] ?? (object) [], 'updated' => $review['updated'] ?? ''], JSON_UNESCAPED_UNICODE)) ?>">
+      <div class="review-bar">
+        <div class="studio-seg review-filter" role="radiogroup" aria-label="Toon · Show">
+          <button type="button" class="studio-seg__btn state-layer" role="radio" data-filter="check" aria-checked="true">Te controleren <span class="review-n label-small"></span></button>
+          <button type="button" class="studio-seg__btn state-layer" role="radio" data-filter="redo" aria-checked="false">Opnieuw <span class="review-n label-small"></span></button>
+          <button type="button" class="studio-seg__btn state-layer" role="radio" data-filter="ok" aria-checked="false">Goed <span class="review-n label-small"></span></button>
+        </div>
+        <button type="button" class="btn btn--filled state-layer review-export"><?= icon('download') ?> Exporteer · Export <span class="review-pending"></span></button>
+      </div>
+      <p class="body-medium review-note"></p>
+      <ol class="review-list" role="list"></ol>
     </div>
     </div>
 

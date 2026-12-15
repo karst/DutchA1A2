@@ -1,7 +1,7 @@
 /* /debug */
 .dbg { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 /* tabs: Cheats · Opnamestudio · Opnames (same look as the Zinnenmixer tabs) */
-.dbg-tabs { position: sticky; top: 72px; z-index: 10; display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 8px;
+.dbg-tabs { position: sticky; top: 72px; z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 8px;
   background: color-mix(in srgb, var(--md-sys-color-surface) 92%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   box-shadow: inset 0 -1px 0 var(--md-sys-color-outline-variant); }
 .dbg-tab { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 6px 8px;
@@ -148,3 +148,53 @@
 .studio-reel { touch-action: none; overscroll-behavior: contain; }
 @media (max-width: 600px) { .studio-pill__badge { display: none; } .studio-seg { flex: 1 1 auto; } .studio-seg__btn { flex: 1; justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .studio-pill, .studio-bubble, .studio-pill__chev { transition: none; } }
+
+/* recorded here, not on the site yet */
+.studio-pill__badge.is-pending, .studio-bubble__count.is-pending { background: var(--app-color-typo-container); color: var(--app-color-on-typo-container); }
+.studio-summary { margin: 0; padding: 10px 16px; border-radius: var(--md-sys-shape-corner-large); background: var(--app-color-typo-container); color: var(--app-color-on-typo-container); font-weight: 600; }
+.studio-summary[hidden] { display: none; }
+.studio-reel__line.is-pending .studio-reel__state { color: var(--app-color-on-typo-container); }
+
+/* ---------------- Controleren · Check ---------------- */
+.review { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding-bottom: 64px; }
+.review-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.review-n { padding: 1px 7px; border-radius: var(--md-sys-shape-corner-full); background: color-mix(in srgb, currentColor 16%, transparent); }
+.review-filter .studio-seg__btn[aria-checked="true"] { background: var(--md-sys-color-secondary); color: var(--md-sys-color-on-secondary); }
+.review-note { margin: 0; color: var(--md-sys-color-on-surface-variant); }
+.review-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); align-items: start; }
+.review-empty { padding: 24px; }
+.review-item { display: grid; gap: 12px; padding: 18px; border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container-low);
+  box-shadow: inset 4px 0 0 var(--md-sys-color-tertiary); }
+.review-item.is-ok { box-shadow: inset 4px 0 0 var(--app-color-success, #3a7d44); }
+.review-item.is-redo { box-shadow: inset 4px 0 0 var(--md-sys-color-error); }
+.review-item__text { margin: 0; }
+.review-item__meta { margin: 4px 0 0; color: var(--md-sys-color-on-surface-variant); overflow-wrap: anywhere; }
+.review-voice--native { color: var(--md-sys-color-tertiary); } .review-voice--accent { color: var(--md-sys-color-primary); }
+.review-reasons { display: flex; flex-wrap: wrap; gap: 6px; }
+.review-reason { padding: 4px 10px; border-radius: var(--md-sys-shape-corner-full); background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.review-reason .en { font-weight: 400; opacity: .8; }
+.review-play { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.review-btn { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 14px 8px 10px; border: 0; cursor: pointer; text-align: left; font: inherit;
+  border-radius: var(--md-sys-shape-corner-large); transition: border-radius .25s cubic-bezier(.2, 0, 0, 1); }
+.review-btn > span { display: grid; min-width: 0; }
+.review-btn .icon { flex: none; width: 36px; height: 36px; padding: 6px; border-radius: 50%; fill: currentColor; background: color-mix(in srgb, currentColor 14%, transparent); }
+.review-btn.is-playing { border-radius: var(--md-sys-shape-corner-full); }
+.review-btn.is-playing .icon { animation: review-pulse 1s ease-in-out infinite; }
+@keyframes review-pulse { 50% { transform: scale(1.12); } }
+.review-btn--native { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.review-btn--accent { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
+.review-btn--control { background: var(--md-sys-color-surface-container-highest); color: var(--md-sys-color-on-surface); }
+.review-btn__text { font-weight: 600; font-size: .9375rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.review-noctrl { align-self: center; color: var(--md-sys-color-on-surface-variant); }
+.review-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.review-mark { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; cursor: pointer; font: inherit; font-weight: 700;
+  border-radius: var(--md-sys-shape-corner-full); border: 1px solid var(--md-sys-color-outline); background: none; color: var(--md-sys-color-on-surface); transition: border-radius .25s, background-color .2s; }
+.review-mark .icon { width: 18px; height: 18px; fill: currentColor; }
+.review-mark:hover { border-radius: var(--md-sys-shape-corner-medium); }
+.review-mark--ok[aria-pressed="true"] { border-color: transparent; background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
+.review-mark--redo[aria-pressed="true"] { border-color: transparent; background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); }
+.review-who { color: var(--md-sys-color-on-surface-variant); flex-basis: 100%; }
+@media (max-width: 600px) { .review-play { grid-template-columns: 1fr; } .dbg-tab__en { display: none; } }
+@media (prefers-reduced-motion: reduce) { .review-btn.is-playing .icon { animation: none; } }
+.review-btn__en { opacity: .75; font-weight: 400; }
+.review-btn .label-large { white-space: nowrap; }
