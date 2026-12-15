@@ -1,0 +1,534 @@
+{
+  "id": "t3-06",
+  "number": "3.6",
+  "nl": "Ik woon, wij wonen",
+  "en": "Verbs with a long vowel: ik woon, wij wonen",
+  "goals": [
+    "Make the ik-form of verbs like wonen, spreken and maken",
+    "Know when to write o or oo, e or ee, a or aa",
+    "Say which languages you speak"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "wonen · ik woon",
+          "en": "to live · I live",
+          "say": "VOH-nuh · ik VOHN"
+        },
+        {
+          "nl": "spreken · ik spreek",
+          "en": "to speak · I speak",
+          "say": "SPRAY-kuh · ik SPRAYK"
+        },
+        {
+          "nl": "maken · ik maak",
+          "en": "to make · I make",
+          "say": "MAAH-kuh · ik MAAHK"
+        },
+        {
+          "nl": "leren · ik leer",
+          "en": "to learn · I learn",
+          "say": "LAY-ruh · ik LAYR"
+        },
+        {
+          "nl": "horen · ik hoor",
+          "en": "to hear · I hear",
+          "say": "HOH-ruh · ik HOHR"
+        },
+        {
+          "nl": "de taal · de talen",
+          "en": "the language · the languages",
+          "say": "duh TAAHL · duh TAAH-luh"
+        },
+        {
+          "nl": "Engels",
+          "en": "English",
+          "say": "ENG-uls"
+        },
+        {
+          "nl": "Duits",
+          "en": "German",
+          "say": "DOWTS"
+        },
+        {
+          "nl": "Frans",
+          "en": "French",
+          "say": "FRAHNS"
+        },
+        {
+          "nl": "Spaans",
+          "en": "Spanish",
+          "say": "SPAAHNS"
+        },
+        {
+          "nl": "Arabisch",
+          "en": "Arabic",
+          "say": "ah-RAAH-bees"
+        },
+        {
+          "nl": "nog niet",
+          "en": "not yet",
+          "say": "NOKH NEET"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik woon, wij wonen",
+      "en": "Long vowel: two letters in the ik-form",
+      "paragraphs": [
+        "wo-nen: the o is long, and at the end of a syllable one o is enough. In the ik-form a consonant comes after it (woon), so you write it twice: oo.",
+        "wonen → ik woon · spreken → ik spreek · maken → ik maak · leren → ik leer · horen → ik hoor.",
+        "jij woont, hij spreekt: still two letters. wij wonen, wij spreken: back to one.",
+        "Short vowel (3.2): two consonants in the verb → one in the ik-form (zeggen → zeg). Long vowel: one letter in the verb → two in the ik-form (wonen → woon)."
+      ],
+      "table": [
+        [
+          "",
+          "wonen",
+          "spreken"
+        ],
+        [
+          "ik",
+          "woon",
+          "spreek"
+        ],
+        [
+          "jij · je",
+          "woont",
+          "spreekt"
+        ],
+        [
+          "vraag · question",
+          "woon jij?",
+          "spreek jij?"
+        ],
+        [
+          "u",
+          "woont",
+          "spreekt"
+        ],
+        [
+          "hij · zij · het",
+          "woont",
+          "spreekt"
+        ],
+        [
+          "wij · jullie · zij",
+          "wonen",
+          "spreken"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik woon in Utrecht.",
+          "en": "I live in Utrecht."
+        },
+        {
+          "nl": "Spreek jij Engels?",
+          "en": "Do you speak English?"
+        },
+        {
+          "nl": "Wij maken de opdracht.",
+          "en": "We're doing the exercise."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Welke talen spreek jij?",
+      "en": "Which languages do you speak?",
+      "lines": [
+        {
+          "who": "Hanna",
+          "nl": "Hoi! Waar woon jij?",
+          "en": "Hi! Where do you live?"
+        },
+        {
+          "who": "Kofi",
+          "nl": "Ik woon in Utrecht. En jij?",
+          "en": "I live in Utrecht. And you?"
+        },
+        {
+          "who": "Hanna",
+          "nl": "Ik woon ook in Utrecht, maar ik kom uit Duitsland.",
+          "en": "I live in Utrecht too, but I'm from Germany."
+        },
+        {
+          "who": "Kofi",
+          "nl": "Dus je spreekt Duits?",
+          "en": "So you speak German?"
+        },
+        {
+          "who": "Hanna",
+          "nl": "Ja, en een beetje Frans. Welke talen spreek jij?",
+          "en": "Yes, and a little French. Which languages do you speak?"
+        },
+        {
+          "who": "Kofi",
+          "nl": "Ik kom uit Ghana. Ik spreek Engels en Twi.",
+          "en": "I'm from Ghana. I speak English and Twi."
+        },
+        {
+          "who": "Hanna",
+          "nl": "En Nederlands?",
+          "en": "And Dutch?"
+        },
+        {
+          "who": "Kofi",
+          "nl": "Ik leer Nederlands. Ik spreek het nog niet goed!",
+          "en": "I'm learning Dutch. I don't speak it well yet!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kofi woont in Utrecht.",
+          "a": true,
+          "en": "Kofi lives in Utrecht.",
+          "why": {
+            "nl": "Ja: 'Ik woon in Utrecht.'",
+            "en": "Yes: 'I live in Utrecht.'"
+          }
+        },
+        {
+          "q": "Hanna komt uit Frankrijk.",
+          "a": false,
+          "en": "Hanna is from France.",
+          "why": {
+            "nl": "Nee, Hanna komt uit Duitsland.",
+            "en": "No, Hanna is from Germany."
+          }
+        },
+        {
+          "q": "Hanna spreekt een beetje Frans.",
+          "a": true,
+          "en": "Hanna speaks a little French.",
+          "why": {
+            "nl": "Ja: 'Ja, en een beetje Frans.'",
+            "en": "Yes: 'and a little French.'"
+          }
+        },
+        {
+          "q": "Kofi spreekt Engels.",
+          "a": true,
+          "en": "Kofi speaks English.",
+          "why": {
+            "nl": "Ja: Engels en Twi.",
+            "en": "Yes: English and Twi."
+          }
+        },
+        {
+          "q": "Kofi spreekt al goed Nederlands.",
+          "a": false,
+          "en": "Kofi already speaks Dutch well.",
+          "why": {
+            "nl": "Nee: 'Ik spreek het nog niet goed!'",
+            "en": "No: 'I don't speak it well yet!'"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Vul in: o of oo?",
+      "en": "Fill in: o or oo?",
+      "items": [
+        {
+          "q": "Femke w_nt in een flat.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 1,
+          "en": "Femke lives in an apartment.",
+          "why": {
+            "nl": "woont: na de oo komt nt → oo.",
+            "en": "woont: a consonant follows → oo."
+          }
+        },
+        {
+          "q": "Ik w_n in Leiden.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 1,
+          "en": "I live in Leiden.",
+          "why": {
+            "nl": "ik woon → oo.",
+            "en": "ik woon → oo."
+          }
+        },
+        {
+          "q": "Wij w_nen in een klein huis.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 0,
+          "en": "We live in a small house.",
+          "why": {
+            "nl": "wo-nen: o aan het eind van een klankgroep.",
+            "en": "wo-nen: one o at the end of a syllable."
+          }
+        },
+        {
+          "q": "Mijn zus w_nt in Spanje.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 1,
+          "en": "My sister lives in Spain.",
+          "why": {
+            "nl": "woont → oo.",
+            "en": "woont → oo."
+          }
+        },
+        {
+          "q": "Jullie w_nen in Delft.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 0,
+          "en": "You live in Delft.",
+          "why": {
+            "nl": "wo-nen → o.",
+            "en": "wo-nen → o."
+          }
+        },
+        {
+          "q": "Ik h_r je niet.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 1,
+          "en": "I can't hear you.",
+          "why": {
+            "nl": "ik hoor → oo.",
+            "en": "ik hoor → oo."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ Engels.",
+          "verb": "spreken",
+          "a": [
+            "spreek"
+          ],
+          "en": "I speak English.",
+          "why": {
+            "nl": "ik → spreek (ee)",
+            "en": "ik → spreek (ee)"
+          }
+        },
+        {
+          "q": "Mijn buurman ___ Arabisch.",
+          "verb": "spreken",
+          "a": [
+            "spreekt"
+          ],
+          "en": "My neighbor speaks Arabic.",
+          "why": {
+            "nl": "mijn buurman = hij → spreek + t",
+            "en": "my neighbor = he → spreek + t"
+          }
+        },
+        {
+          "q": "Wij ___ in een groot huis.",
+          "verb": "wonen",
+          "a": [
+            "wonen"
+          ],
+          "en": "We live in a big house.",
+          "why": {
+            "nl": "wij → wonen",
+            "en": "wij → wonen"
+          }
+        },
+        {
+          "q": "Waar ___ jij?",
+          "verb": "wonen",
+          "a": [
+            "woon"
+          ],
+          "en": "Where do you live?",
+          "why": {
+            "nl": "Vraag: woon jij — zonder t.",
+            "en": "Question: woon jij — the t falls off."
+          }
+        },
+        {
+          "q": "Ik ___ de opdracht.",
+          "verb": "maken",
+          "a": [
+            "maak"
+          ],
+          "en": "I'm doing the exercise.",
+          "why": {
+            "nl": "ik → maak (aa)",
+            "en": "ik → maak (aa)"
+          }
+        },
+        {
+          "q": "Zij ___ Nederlands op school.",
+          "verb": "leren",
+          "a": [
+            "leert"
+          ],
+          "en": "She's learning Dutch at school.",
+          "why": {
+            "nl": "zij → leer + t",
+            "en": "she → leer + t"
+          }
+        },
+        {
+          "q": "Jullie ___ goed Frans.",
+          "verb": "spreken",
+          "a": [
+            "spreken"
+          ],
+          "en": "You speak French well.",
+          "why": {
+            "nl": "jullie → spreken",
+            "en": "jullie → spreken"
+          }
+        },
+        {
+          "q": "Ik ___ de docent niet.",
+          "verb": "horen",
+          "a": [
+            "hoor"
+          ],
+          "en": "I can't hear the teacher.",
+          "why": {
+            "nl": "ik → hoor (oo)",
+            "en": "ik → hoor (oo)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Welke taal?",
+      "en": "Which language?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "Engels",
+          "English"
+        ],
+        [
+          "Duits",
+          "German"
+        ],
+        [
+          "Frans",
+          "French"
+        ],
+        [
+          "Spaans",
+          "Spanish"
+        ],
+        [
+          "Arabisch",
+          "Arabic"
+        ],
+        [
+          "Nederlands",
+          "Dutch"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "spreek",
+            "een",
+            "beetje",
+            "Nederlands"
+          ],
+          "a": [
+            "Ik spreek een beetje Nederlands."
+          ],
+          "en": "I speak a little Dutch."
+        },
+        {
+          "words": [
+            "welke",
+            "talen",
+            "spreek",
+            "jij"
+          ],
+          "a": [
+            "Welke talen spreek jij?"
+          ],
+          "en": "Which languages do you speak?"
+        },
+        {
+          "words": [
+            "wij",
+            "wonen",
+            "in",
+            "een",
+            "flat"
+          ],
+          "a": [
+            "Wij wonen in een flat."
+          ],
+          "en": "We live in an apartment."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I speak English and a little Dutch.",
+          "nl": "Ik spreek Engels en een beetje Nederlands."
+        },
+        {
+          "prompt": "Ask: Do you speak English?",
+          "nl": "Spreek jij Engels?"
+        },
+        {
+          "prompt": "Say: I'm learning Dutch.",
+          "nl": "Ik leer Nederlands."
+        }
+      ]
+    }
+  ]
+}

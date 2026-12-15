@@ -1,0 +1,476 @@
+{
+  "id": "t3-12",
+  "number": "3.12",
+  "nl": "Ik ben mijn sleutel vergeten",
+  "en": "I forgot my key",
+  "goals": [
+    "Say what's wrong: De deur is op slot. Ik kan mijn sleutel niet vinden.",
+    "Use kunnen + another verb at the end",
+    "Use liggen for things that lie flat"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de sleutel",
+          "en": "the key",
+          "say": "duh SLUR-tul"
+        },
+        {
+          "nl": "op slot",
+          "en": "locked",
+          "say": "op SLOT"
+        },
+        {
+          "nl": "vinden · ik vind",
+          "en": "to find · I find",
+          "say": "VIN-duh · ik VINT"
+        },
+        {
+          "nl": "kunnen · ik kan",
+          "en": "can · I can",
+          "say": "KUN-nuh · ik KAHN"
+        },
+        {
+          "nl": "vergeten · ik vergeet",
+          "en": "to forget · I forget",
+          "say": "vur-KHAY-tuh · ik vur-KHAYT"
+        },
+        {
+          "nl": "liggen · het ligt",
+          "en": "to lie (flat) · it lies",
+          "say": "LIKH-khuh · ut LIKHT"
+        },
+        {
+          "nl": "lachen · zij lacht",
+          "en": "to laugh · she laughs",
+          "say": "LAH-khuh · zey LAHKHT"
+        },
+        {
+          "nl": "pakken · ik pak",
+          "en": "to take · to grab · I take",
+          "say": "PAHK-kuh · ik PAHK"
+        },
+        {
+          "nl": "vaak",
+          "en": "often",
+          "say": "VAAHK"
+        },
+        {
+          "nl": "de tas",
+          "en": "the bag",
+          "say": "duh TAHS"
+        },
+        {
+          "nl": "Ik ben mijn sleutel vergeten.",
+          "en": "I forgot my key.",
+          "say": "ik ben mein SLUR-tul vur-KHAY-tuh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De deur is op slot",
+      "en": "The door is locked",
+      "lines": [
+        {
+          "nl": "Bram komt thuis.",
+          "en": "Bram comes home."
+        },
+        {
+          "nl": "Hij zoekt zijn sleutel in zijn tas.",
+          "en": "He looks for his key in his bag."
+        },
+        {
+          "nl": "Hij kan de sleutel niet vinden.",
+          "en": "He can't find the key."
+        },
+        {
+          "nl": "De deur is op slot.",
+          "en": "The door is locked."
+        },
+        {
+          "nl": "Zijn sleutel ligt binnen, op de tafel in de keuken.",
+          "en": "His key is inside, on the table in the kitchen."
+        },
+        {
+          "nl": "Bram belt zijn zus Mila. Zij heeft ook een sleutel van zijn huis.",
+          "en": "Bram calls his sister Mila. She has a key to his house too."
+        },
+        {
+          "nl": "Mila komt en lacht: 'Je vergeet je sleutel vaak, Bram!'",
+          "en": "Mila comes and laughs: 'You often forget your key, Bram!'"
+        },
+        {
+          "nl": "Ze pakt haar sleutel. De deur is open.",
+          "en": "She takes out her key. The door is open."
+        },
+        {
+          "nl": "'Dank je wel, Mila!'",
+          "en": "'Thank you, Mila!'"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Kunnen, liggen, van",
+      "en": "Can, lie, of",
+      "paragraphs": [
+        "kunnen = can: ik kan, jij kunt (or kan), hij kan, wij kunnen. The other verb goes to the END: Ik kan de sleutel niet vinden. Kun jij mij helpen?",
+        "liggen for things that lie flat: De sleutel ligt op de tafel. Things standing up: staan (De lamp staat op de tafel). People: Ik lig in bed.",
+        "van shows whose something is: de sleutel van Bram = Bram's key. Een sleutel van zijn huis = a key to his house.",
+        "Ik ben … vergeten = I forgot … — learn it as one phrase for now."
+      ],
+      "examples": [
+        {
+          "nl": "Ik kan mijn sleutel niet vinden.",
+          "en": "I can't find my key."
+        },
+        {
+          "nl": "De sleutel ligt in de tas.",
+          "en": "The key is in the bag."
+        },
+        {
+          "nl": "Dat is de fiets van Mila.",
+          "en": "That's Mila's bike."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De deur van Bram is op slot.",
+          "a": true,
+          "en": "Bram's door is locked.",
+          "why": {
+            "nl": "Ja: 'De deur is op slot.'",
+            "en": "Yes, it's locked."
+          }
+        },
+        {
+          "q": "De sleutel zit in zijn tas.",
+          "a": false,
+          "en": "The key is in his bag.",
+          "why": {
+            "nl": "Nee, de sleutel ligt binnen op de tafel.",
+            "en": "No, it's inside on the table."
+          }
+        },
+        {
+          "q": "Bram belt zijn buurman.",
+          "a": false,
+          "en": "Bram calls his neighbor.",
+          "why": {
+            "nl": "Nee, hij belt zijn zus Mila.",
+            "en": "No, he calls his sister Mila."
+          }
+        },
+        {
+          "q": "Mila heeft een sleutel van het huis van Bram.",
+          "a": true,
+          "en": "Mila has a key to Bram's house.",
+          "why": {
+            "nl": "Ja, zij heeft ook een sleutel.",
+            "en": "Yes, she has one too."
+          }
+        },
+        {
+          "q": "Bram vergeet zijn sleutel vaak.",
+          "a": true,
+          "en": "Bram often forgets his key.",
+          "why": {
+            "nl": "Ja, dat zegt Mila — en ze lacht.",
+            "en": "Yes, Mila says so — and laughs."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik ___ mijn pen niet vinden.",
+          "options": [
+            "kan",
+            "pak",
+            "lacht"
+          ],
+          "a": 0,
+          "en": "I can't find my pen.",
+          "why": {
+            "nl": "kan + vinden aan het eind.",
+            "en": "can = kan, with vinden at the end."
+          }
+        },
+        {
+          "q": "De sleutel ___ op de tafel.",
+          "options": [
+            "ligt",
+            "lacht",
+            "vaak"
+          ],
+          "a": 0,
+          "en": "The key is on the table.",
+          "why": {
+            "nl": "Een sleutel ligt (plat).",
+            "en": "A key lies flat: ligt."
+          }
+        },
+        {
+          "q": "Ik kom ___ te laat. Sorry!",
+          "options": [
+            "vaak",
+            "slot",
+            "van"
+          ],
+          "a": 0,
+          "en": "I'm often late. Sorry!",
+          "why": {
+            "nl": "vaak = often.",
+            "en": "often = vaak."
+          }
+        },
+        {
+          "q": "Het is de fiets ___ mijn zus.",
+          "options": [
+            "van",
+            "kan",
+            "op"
+          ],
+          "a": 0,
+          "en": "It's my sister's bike.",
+          "why": {
+            "nl": "de fiets van mijn zus = my sister's bike.",
+            "en": "of = van."
+          }
+        },
+        {
+          "q": "Ik ga naar binnen. De deur is niet op ___.",
+          "options": [
+            "slot",
+            "vaak",
+            "tas"
+          ],
+          "a": 0,
+          "en": "I go inside. The door isn't locked.",
+          "why": {
+            "nl": "op slot = locked.",
+            "en": "locked = op slot."
+          }
+        },
+        {
+          "q": "Hij vertelt een grap. Iedereen ___.",
+          "options": [
+            "lacht",
+            "ligt",
+            "pakt"
+          ],
+          "a": 0,
+          "en": "He tells a joke. Everyone laughs.",
+          "why": {
+            "nl": "Een grap → lachen.",
+            "en": "A joke → laughing."
+          }
+        },
+        {
+          "q": "Ik ___ mijn tas en ga naar school.",
+          "options": [
+            "pak",
+            "lig",
+            "vergeet"
+          ],
+          "a": 0,
+          "en": "I grab my bag and go to school.",
+          "why": {
+            "nl": "pakken = to grab, to take.",
+            "en": "to grab = pakken."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Staan of liggen?",
+      "en": "Stand or lie?",
+      "items": [
+        {
+          "q": "De lamp ___ op de tafel.",
+          "options": [
+            "staat",
+            "ligt"
+          ],
+          "a": 0,
+          "en": "The lamp is on the table.",
+          "why": {
+            "nl": "Een lamp staat (rechtop).",
+            "en": "A lamp stands upright."
+          }
+        },
+        {
+          "q": "Mijn sleutel ___ in de tas.",
+          "options": [
+            "staat",
+            "ligt"
+          ],
+          "a": 1,
+          "en": "My key is in the bag.",
+          "why": {
+            "nl": "Een sleutel ligt.",
+            "en": "A key lies flat."
+          }
+        },
+        {
+          "q": "De kast ___ in de slaapkamer.",
+          "options": [
+            "staat",
+            "ligt"
+          ],
+          "a": 0,
+          "en": "The closet is in the bedroom.",
+          "why": {
+            "nl": "Meubels staan.",
+            "en": "Furniture stands."
+          }
+        },
+        {
+          "q": "Het boek ___ op de bank.",
+          "options": [
+            "staat",
+            "ligt"
+          ],
+          "a": 1,
+          "en": "The book is on the couch.",
+          "why": {
+            "nl": "Plat op de bank: ligt.",
+            "en": "Flat on the couch: ligt."
+          }
+        },
+        {
+          "q": "Ik ___ in bed.",
+          "options": [
+            "sta",
+            "lig"
+          ],
+          "a": 1,
+          "en": "I'm lying in bed.",
+          "why": {
+            "nl": "In bed lig je.",
+            "en": "In bed you lie: lig."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Wij ___ de sleutel niet vinden.",
+          "verb": "kunnen",
+          "a": [
+            "kunnen"
+          ],
+          "en": "We can't find the key.",
+          "why": {
+            "nl": "wij → kunnen",
+            "en": "wij → kunnen"
+          }
+        },
+        {
+          "q": "Ik ___ je niet helpen.",
+          "verb": "kunnen",
+          "a": [
+            "kan"
+          ],
+          "en": "I can't help you.",
+          "why": {
+            "nl": "ik → kan",
+            "en": "ik → kan"
+          }
+        },
+        {
+          "q": "Hij ___ zijn tas.",
+          "verb": "pakken",
+          "a": [
+            "pakt"
+          ],
+          "en": "He takes his bag.",
+          "why": {
+            "nl": "hij → pak + t (kk → k)",
+            "en": "he → pak + t (no kk)"
+          }
+        },
+        {
+          "q": "Ik ___ mijn telefoon niet.",
+          "verb": "vinden",
+          "a": [
+            "vind"
+          ],
+          "en": "I can't find my phone.",
+          "why": {
+            "nl": "ik → vind",
+            "en": "ik → vind"
+          }
+        },
+        {
+          "q": "Zij ___ vaak.",
+          "verb": "lachen",
+          "a": [
+            "lacht"
+          ],
+          "en": "She laughs often.",
+          "why": {
+            "nl": "zij → lach + t",
+            "en": "she → lach + t"
+          }
+        },
+        {
+          "q": "Ik ___ altijd mijn sleutel!",
+          "verb": "vergeten",
+          "a": [
+            "vergeet"
+          ],
+          "en": "I always forget my key!",
+          "why": {
+            "nl": "ik → vergeet (ee)",
+            "en": "ik → vergeet (ee)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I forgot my key.",
+          "nl": "Ik ben mijn sleutel vergeten."
+        },
+        {
+          "prompt": "Say: The door is locked.",
+          "nl": "De deur is op slot."
+        },
+        {
+          "prompt": "Say: I can't find my bag.",
+          "nl": "Ik kan mijn tas niet vinden."
+        }
+      ]
+    }
+  ]
+}

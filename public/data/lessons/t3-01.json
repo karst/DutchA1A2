@@ -1,0 +1,652 @@
+{
+  "id": "t3-01",
+  "number": "3.1",
+  "nl": "Het huis",
+  "en": "The house",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Name the parts of a house: het dak, de muur, het raam, de deur …",
+    "Say where you live: in een huis, in een flat",
+    "Learn every new word with de or het",
+    "Hear the difference between ui and uu"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het huis",
+          "en": "the house",
+          "say": "ut HOWS"
+        },
+        {
+          "nl": "de flat",
+          "en": "the apartment (building)",
+          "say": "duh FLET",
+          "note": "a flat = an apartment in a block"
+        },
+        {
+          "nl": "het dak",
+          "en": "the roof",
+          "say": "ut DAHK"
+        },
+        {
+          "nl": "de muur",
+          "en": "the wall",
+          "say": "duh MEWR"
+        },
+        {
+          "nl": "het raam",
+          "en": "the window",
+          "say": "ut RAAHM"
+        },
+        {
+          "nl": "de deur",
+          "en": "the door",
+          "say": "duh DUR"
+        },
+        {
+          "nl": "het balkon",
+          "en": "the balcony",
+          "say": "ut bahl-KON"
+        },
+        {
+          "nl": "de garage",
+          "en": "the garage",
+          "say": "duh khah-RAAH-zhuh"
+        },
+        {
+          "nl": "de tuin",
+          "en": "the garden · the yard",
+          "say": "duh TOWN"
+        },
+        {
+          "nl": "de schuur",
+          "en": "the shed",
+          "say": "duh SKHEWR"
+        },
+        {
+          "nl": "wonen · ik woon",
+          "en": "to live · I live",
+          "say": "VOH-nuh · ik VOHN"
+        },
+        {
+          "nl": "Waar woon je?",
+          "en": "Where do you live?",
+          "say": "VAAHR VOHN yuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De of het?",
+      "en": "De or het — two words for 'the'",
+      "paragraphs": [
+        "Dutch has two words for 'the': de and het. Most words are de-words: de deur, de tuin, de muur.",
+        "Some are het-words: het huis, het dak, het raam. There's no easy rule, so learn every new word together with de or het.",
+        "With more than one it is always de: de huizen, de ramen.",
+        "een (a) is the same for both: een deur, een huis."
+      ],
+      "examples": [
+        {
+          "nl": "Het huis heeft een tuin.",
+          "en": "The house has a garden."
+        },
+        {
+          "nl": "De deur is groot.",
+          "en": "The door is big."
+        },
+        {
+          "nl": "Ik woon in een flat.",
+          "en": "I live in an apartment building."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar woon je?",
+      "en": "Where do you live?",
+      "lines": [
+        {
+          "who": "Joris",
+          "nl": "Waar woon jij, Femke?",
+          "en": "Where do you live, Femke?"
+        },
+        {
+          "who": "Femke",
+          "nl": "Ik woon in een flat in Utrecht.",
+          "en": "I live in an apartment building in Utrecht."
+        },
+        {
+          "who": "Joris",
+          "nl": "Heb je een tuin?",
+          "en": "Do you have a garden?"
+        },
+        {
+          "who": "Femke",
+          "nl": "Nee, ik heb geen tuin. Ik heb een balkon.",
+          "en": "No, I don't have a garden. I have a balcony."
+        },
+        {
+          "who": "Femke",
+          "nl": "En jij? Woon jij ook in een flat?",
+          "en": "And you? Do you live in an apartment too?"
+        },
+        {
+          "who": "Joris",
+          "nl": "Nee, ik woon in een huis in Leiden. Het huis is klein, maar de tuin is groot.",
+          "en": "No, I live in a house in Leiden. The house is small, but the garden is big."
+        },
+        {
+          "who": "Femke",
+          "nl": "Heb je ook een garage?",
+          "en": "Do you have a garage too?"
+        },
+        {
+          "who": "Joris",
+          "nl": "Nee, ik heb geen auto. Mijn fiets staat in de schuur.",
+          "en": "No, I don't have a car. My bike is in the shed."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Femke woont in een huis.",
+          "a": false,
+          "en": "Femke lives in a house.",
+          "why": {
+            "nl": "Nee, Femke woont in een flat.",
+            "en": "No, Femke lives in an apartment building."
+          }
+        },
+        {
+          "q": "Femke heeft een balkon.",
+          "a": true,
+          "en": "Femke has a balcony.",
+          "why": {
+            "nl": "Ja: 'Ik heb een balkon.'",
+            "en": "Yes: 'I have a balcony.'"
+          }
+        },
+        {
+          "q": "Joris woont in Leiden.",
+          "a": true,
+          "en": "Joris lives in Leiden.",
+          "why": {
+            "nl": "Ja, in een huis in Leiden.",
+            "en": "Yes, in a house in Leiden."
+          }
+        },
+        {
+          "q": "De tuin van Joris is klein.",
+          "a": false,
+          "en": "Joris's garden is small.",
+          "why": {
+            "nl": "Nee, het huis is klein. De tuin is groot.",
+            "en": "No, the house is small; the garden is big."
+          }
+        },
+        {
+          "q": "Joris heeft een auto.",
+          "a": false,
+          "en": "Joris has a car.",
+          "why": {
+            "nl": "Nee: 'Ik heb geen auto.'",
+            "en": "No: 'I don't have a car.'"
+          }
+        },
+        {
+          "q": "De fiets van Joris staat in de schuur.",
+          "a": true,
+          "en": "Joris's bike is in the shed.",
+          "why": {
+            "nl": "Ja, in de schuur.",
+            "en": "Yes, in the shed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het dak",
+          "the roof"
+        ],
+        [
+          "de muur",
+          "the wall"
+        ],
+        [
+          "het raam",
+          "the window"
+        ],
+        [
+          "de deur",
+          "the door"
+        ],
+        [
+          "de tuin",
+          "the garden"
+        ],
+        [
+          "de schuur",
+          "the shed"
+        ],
+        [
+          "het balkon",
+          "the balcony"
+        ],
+        [
+          "de flat",
+          "the apartment building"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De of het?",
+      "en": "De or het?",
+      "items": [
+        {
+          "q": "___ huis",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the house",
+          "why": {
+            "nl": "Het huis.",
+            "en": "het huis"
+          }
+        },
+        {
+          "q": "___ deur",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the door",
+          "why": {
+            "nl": "De deur.",
+            "en": "de deur"
+          }
+        },
+        {
+          "q": "___ raam",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the window",
+          "why": {
+            "nl": "Het raam.",
+            "en": "het raam"
+          }
+        },
+        {
+          "q": "___ tuin",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the garden",
+          "why": {
+            "nl": "De tuin.",
+            "en": "de tuin"
+          }
+        },
+        {
+          "q": "___ dak",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the roof",
+          "why": {
+            "nl": "Het dak.",
+            "en": "het dak"
+          }
+        },
+        {
+          "q": "___ muur",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the wall",
+          "why": {
+            "nl": "De muur.",
+            "en": "de muur"
+          }
+        },
+        {
+          "q": "___ balkon",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the balcony",
+          "why": {
+            "nl": "Het balkon.",
+            "en": "het balkon"
+          }
+        },
+        {
+          "q": "___ huizen (more houses)",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the houses",
+          "why": {
+            "nl": "Meer dan één: altijd de.",
+            "en": "More than one: always de."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de goede vorm van hebben?",
+      "en": "Which form of hebben?",
+      "items": [
+        {
+          "q": "Wij ___ geen schuur.",
+          "options": [
+            "heb",
+            "heeft",
+            "hebben"
+          ],
+          "a": 2,
+          "en": "We don't have a shed.",
+          "why": {
+            "nl": "wij → hebben",
+            "en": "wij → hebben"
+          }
+        },
+        {
+          "q": "Ik ___ een klein balkon.",
+          "options": [
+            "heb",
+            "hebt",
+            "heeft"
+          ],
+          "a": 0,
+          "en": "I have a small balcony.",
+          "why": {
+            "nl": "ik → heb",
+            "en": "ik → heb"
+          }
+        },
+        {
+          "q": "Jij ___ een grote garage.",
+          "options": [
+            "heb",
+            "hebt",
+            "hebben"
+          ],
+          "a": 1,
+          "en": "You have a big garage.",
+          "why": {
+            "nl": "jij → hebt",
+            "en": "jij → hebt"
+          }
+        },
+        {
+          "q": "Mijn flat ___ twee balkons.",
+          "options": [
+            "heb",
+            "heeft",
+            "hebben"
+          ],
+          "a": 1,
+          "en": "My apartment has two balconies.",
+          "why": {
+            "nl": "de flat = hij → heeft",
+            "en": "the flat = it → heeft"
+          }
+        },
+        {
+          "q": "___ jij een schuur?",
+          "options": [
+            "Heb",
+            "Hebt",
+            "Heeft"
+          ],
+          "a": 0,
+          "en": "Do you have a shed?",
+          "why": {
+            "nl": "Vraag: heb jij — zonder t.",
+            "en": "Question: heb jij — the t falls off."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede antwoord",
+      "en": "Choose the right answer",
+      "items": [
+        {
+          "q": "Je gaat naar binnen door …",
+          "options": [
+            "de deur",
+            "het dak",
+            "de muur"
+          ],
+          "a": 0,
+          "en": "You go inside through …",
+          "why": {
+            "nl": "Door de deur ga je naar binnen.",
+            "en": "You go in through the door."
+          }
+        },
+        {
+          "q": "Je kijkt naar buiten door …",
+          "options": [
+            "de schuur",
+            "het raam",
+            "de garage"
+          ],
+          "a": 1,
+          "en": "You look outside through …",
+          "why": {
+            "nl": "Door het raam kijk je naar buiten.",
+            "en": "You look out through the window."
+          }
+        },
+        {
+          "q": "De auto staat in …",
+          "options": [
+            "de garage",
+            "het raam",
+            "het balkon"
+          ],
+          "a": 0,
+          "en": "The car is in …",
+          "why": {
+            "nl": "Een auto staat in de garage.",
+            "en": "A car goes in the garage."
+          }
+        },
+        {
+          "q": "Boven op het huis is …",
+          "options": [
+            "de tuin",
+            "het dak",
+            "de deur"
+          ],
+          "a": 1,
+          "en": "On top of the house is …",
+          "why": {
+            "nl": "Boven op het huis: het dak.",
+            "en": "On top of the house: the roof."
+          }
+        },
+        {
+          "q": "In de flat heb je geen tuin, maar wel een …",
+          "options": [
+            "schuur",
+            "balkon",
+            "garage"
+          ],
+          "a": 1,
+          "en": "In the apartment you have no garden, but a …",
+          "why": {
+            "nl": "Een flat heeft vaak een balkon.",
+            "en": "An apartment often has a balcony."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Hoor je /ui/ of /uu/?",
+      "en": "Do you hear ui or uu?",
+      "instruction": "ui sounds a bit like 'ow' with rounded lips; uu is like 'ee' with rounded lips.",
+      "items": [
+        {
+          "audio": "tuin",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "muur",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "schuur",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "buiten",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "uur",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "thuis",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "duur",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "huis",
+          "options": [
+            "/ui/ — huis",
+            "/uu/ — muur"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "dak",
+          "hint": "roof"
+        },
+        {
+          "a": "raam",
+          "hint": "window"
+        },
+        {
+          "a": "deur",
+          "hint": "door"
+        },
+        {
+          "a": "muur",
+          "hint": "wall"
+        },
+        {
+          "a": "tuin",
+          "hint": "garden"
+        },
+        {
+          "a": "schuur",
+          "hint": "shed"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you live: in a house.",
+          "nl": "Ik woon in een huis."
+        },
+        {
+          "prompt": "Say: I don't have a garden.",
+          "nl": "Ik heb geen tuin."
+        },
+        {
+          "prompt": "Ask: Do you have a balcony?",
+          "nl": "Heb jij een balkon?"
+        }
+      ]
+    }
+  ]
+}

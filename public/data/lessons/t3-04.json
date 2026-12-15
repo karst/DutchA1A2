@@ -1,0 +1,574 @@
+{
+  "id": "t3-04",
+  "number": "3.4",
+  "nl": "Ik wil me graag voorstellen",
+  "en": "Meeting the neighbors",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Introduce yourself to a new neighbor",
+    "Invite someone in: Kom binnen! Wil je een kopje koffie?",
+    "Know that -je words are het-words",
+    "Hear the difference between ou and oe"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de buurman",
+          "en": "the neighbor (man)",
+          "say": "duh BEWR-mahn"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "the neighbor (woman)",
+          "say": "duh BEWR-vrow"
+        },
+        {
+          "nl": "de buren",
+          "en": "the neighbors",
+          "say": "duh BEW-ruh"
+        },
+        {
+          "nl": "nieuw · nieuwe",
+          "en": "new",
+          "say": "NEEW · NEE-vuh"
+        },
+        {
+          "nl": "de straat",
+          "en": "the street",
+          "say": "duh STRAAHT"
+        },
+        {
+          "nl": "Ik wil me graag voorstellen.",
+          "en": "I'd like to introduce myself.",
+          "say": "ik VIL muh KHRAAHKH VOHR-stel-luh"
+        },
+        {
+          "nl": "Kom binnen!",
+          "en": "Come in!",
+          "say": "kom BIN-nuh"
+        },
+        {
+          "nl": "thuis",
+          "en": "at home",
+          "say": "TOWS"
+        },
+        {
+          "nl": "alleen",
+          "en": "alone · only",
+          "say": "ah-LAYN"
+        },
+        {
+          "nl": "gezellig",
+          "en": "cozy · fun · nice to be with",
+          "say": "khuh-ZEL-lukh"
+        },
+        {
+          "nl": "het kopje",
+          "en": "the cup",
+          "say": "ut KOP-yuh"
+        },
+        {
+          "nl": "een beetje",
+          "en": "a little · a bit",
+          "say": "un BAY-tyuh"
+        },
+        {
+          "nl": "het koekje",
+          "en": "the cookie",
+          "say": "ut KOOK-yuh"
+        },
+        {
+          "nl": "de vriend",
+          "en": "the friend · the boyfriend",
+          "say": "duh VREENT"
+        },
+        {
+          "nl": "Zeg maar je.",
+          "en": "Just call me je.",
+          "say": "ZEKH maahr YUH"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De nieuwe buurman",
+      "en": "The new neighbor",
+      "lines": [
+        {
+          "who": "Sven",
+          "nl": "Goedemiddag! Ik wil me graag voorstellen. Ik ben Sven, uw nieuwe buurman.",
+          "en": "Good afternoon! I'd like to introduce myself. I'm Sven, your new neighbor."
+        },
+        {
+          "who": "Ilse",
+          "nl": "O, welkom in de straat! Ik ben Ilse. Zeg maar je. Kom binnen!",
+          "en": "Oh, welcome to the street! I'm Ilse. Just say je. Come in!"
+        },
+        {
+          "who": "Sven",
+          "nl": "Dank je!",
+          "en": "Thanks!"
+        },
+        {
+          "who": "Ilse",
+          "nl": "Wil je een kopje thee?",
+          "en": "Would you like a cup of tea?"
+        },
+        {
+          "who": "Sven",
+          "nl": "Ja, graag.",
+          "en": "Yes, please."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Met suiker?",
+          "en": "With sugar?"
+        },
+        {
+          "who": "Sven",
+          "nl": "Een beetje, graag.",
+          "en": "A little, please."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Wil je ook een koekje?",
+          "en": "Would you like a cookie too?"
+        },
+        {
+          "who": "Sven",
+          "nl": "Ja, lekker! Woon jij hier alleen?",
+          "en": "Yes, lovely! Do you live here alone?"
+        },
+        {
+          "who": "Ilse",
+          "nl": "Ja. En jij?",
+          "en": "Yes. And you?"
+        },
+        {
+          "who": "Sven",
+          "nl": "Ik woon samen met mijn vriend Kofi. Hij is nu niet thuis.",
+          "en": "I live together with my boyfriend Kofi. He's not home right now."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Gezellig! Kom samen een keer koffie drinken.",
+          "en": "How nice! Come over for coffee together some time."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Kennismaken met de buren",
+      "en": "Meeting the neighbors",
+      "paragraphs": [
+        "In the Netherlands, when you move in, you often ring your neighbors' bell to introduce yourself: Ik wil me graag voorstellen.",
+        "Sven starts with u (polite). Ilse says Zeg maar je — 'just call me je'. That's the friendly switch from u to je.",
+        "Words that end in -je mean something small, and they are ALWAYS het-words: de kop → het kopje, de koek → het koekje, het huis → het huisje.",
+        "gezellig has no English twin: cozy, fun, friendly, nice to be together. You'll hear it every day."
+      ],
+      "examples": [
+        {
+          "nl": "Kom binnen!",
+          "en": "Come in!"
+        },
+        {
+          "nl": "Een kopje koffie, graag.",
+          "en": "A cup of coffee, please."
+        },
+        {
+          "nl": "Het is gezellig.",
+          "en": "It's nice and cozy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Sven is de nieuwe buurman van Ilse.",
+          "a": true,
+          "en": "Sven is Ilse's new neighbor.",
+          "why": {
+            "nl": "Ja: 'Ik ben Sven, uw nieuwe buurman.'",
+            "en": "Yes, he says so."
+          }
+        },
+        {
+          "q": "Sven drinkt koffie.",
+          "a": false,
+          "en": "Sven drinks coffee.",
+          "why": {
+            "nl": "Nee, hij drinkt thee.",
+            "en": "No, he drinks tea."
+          }
+        },
+        {
+          "q": "Sven wil een beetje suiker.",
+          "a": true,
+          "en": "Sven wants a little sugar.",
+          "why": {
+            "nl": "Ja: 'Een beetje, graag.'",
+            "en": "Yes: 'A little, please.'"
+          }
+        },
+        {
+          "q": "Ilse woont alleen.",
+          "a": true,
+          "en": "Ilse lives alone.",
+          "why": {
+            "nl": "Ja, Ilse woont alleen.",
+            "en": "Yes, Ilse lives alone."
+          }
+        },
+        {
+          "q": "Kofi is thuis.",
+          "a": false,
+          "en": "Kofi is at home.",
+          "why": {
+            "nl": "Nee: 'Hij is nu niet thuis.'",
+            "en": "No: 'He's not home right now.'"
+          }
+        },
+        {
+          "q": "Ilse zegt 'u' tegen Sven.",
+          "a": false,
+          "en": "Ilse says 'u' to Sven.",
+          "why": {
+            "nl": "Nee, Ilse zegt 'Zeg maar je.'",
+            "en": "No, she says 'just call me je'."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ilse is de ___ van Sven.",
+          "options": [
+            "buurvrouw",
+            "buurman",
+            "straat"
+          ],
+          "a": 0,
+          "en": "Ilse is Sven's neighbor.",
+          "why": {
+            "nl": "Ilse is een vrouw: de buurvrouw.",
+            "en": "Ilse is a woman: buurvrouw."
+          }
+        },
+        {
+          "q": "Ik woon in de Dorpsstraat. Het is een kleine ___.",
+          "options": [
+            "straat",
+            "koekje",
+            "alleen"
+          ],
+          "a": 0,
+          "en": "I live on Dorpsstraat. It's a small street.",
+          "why": {
+            "nl": "De Dorpsstraat is een straat.",
+            "en": "Dorpsstraat is a street."
+          }
+        },
+        {
+          "q": "Wil je een ___ koffie?",
+          "options": [
+            "kopje",
+            "beetje",
+            "buurman"
+          ],
+          "a": 0,
+          "en": "Would you like a cup of coffee?",
+          "why": {
+            "nl": "Een kopje koffie = a cup of coffee.",
+            "en": "a cup = een kopje."
+          }
+        },
+        {
+          "q": "Ik wil me graag ___. Ik ben Noa.",
+          "options": [
+            "voorstellen",
+            "nieuw",
+            "thuis"
+          ],
+          "a": 0,
+          "en": "I'd like to introduce myself. I'm Noa.",
+          "why": {
+            "nl": "Ik wil me graag voorstellen.",
+            "en": "I'd like to introduce myself."
+          }
+        },
+        {
+          "q": "Mijn zus is niet ___. Ze is op school.",
+          "options": [
+            "thuis",
+            "kopje",
+            "gezellig"
+          ],
+          "a": 0,
+          "en": "My sister isn't home. She's at school.",
+          "why": {
+            "nl": "Niet thuis = not at home.",
+            "en": "not at home = niet thuis."
+          }
+        },
+        {
+          "q": "Met suiker? — Ja, een ___, graag.",
+          "options": [
+            "beetje",
+            "koekje",
+            "nieuwe"
+          ],
+          "a": 0,
+          "en": "With sugar? — Yes, a little, please.",
+          "why": {
+            "nl": "Een beetje = a little.",
+            "en": "a little = een beetje."
+          }
+        },
+        {
+          "q": "Wij drinken thee en eten een ___.",
+          "options": [
+            "koekje",
+            "straat",
+            "buurman"
+          ],
+          "a": 0,
+          "en": "We drink tea and eat a cookie.",
+          "why": {
+            "nl": "Bij de thee: een koekje.",
+            "en": "With tea: a cookie."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De of het?",
+      "en": "De or het?",
+      "items": [
+        {
+          "q": "___ kopje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the cup",
+          "why": {
+            "nl": "-je → het",
+            "en": "-je → het"
+          }
+        },
+        {
+          "q": "___ straat",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the street",
+          "why": {
+            "nl": "De straat.",
+            "en": "de straat"
+          }
+        },
+        {
+          "q": "___ koekje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the cookie",
+          "why": {
+            "nl": "-je → het",
+            "en": "-je → het"
+          }
+        },
+        {
+          "q": "___ buurman",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "en": "the neighbor",
+          "why": {
+            "nl": "De buurman.",
+            "en": "de buurman"
+          }
+        },
+        {
+          "q": "___ meisje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "en": "the girl",
+          "why": {
+            "nl": "-je → het, ook bij een meisje!",
+            "en": "-je → het, even for a girl!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Hoor je /ou/ of /oe/?",
+      "en": "Do you hear ou or oe?",
+      "instruction": "ou (and au) sound like 'ow' in English 'how'; oe sounds like 'oo' in 'book' or 'food'.",
+      "items": [
+        {
+          "audio": "blauw",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "koekje",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vrouw",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "goed",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "oud",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "moeder",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "buurvrouw",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "boek",
+          "options": [
+            "/ou/ — vrouw",
+            "/oe/ — boek"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "me",
+            "graag",
+            "voorstellen"
+          ],
+          "a": [
+            "Ik wil me graag voorstellen."
+          ],
+          "en": "I'd like to introduce myself."
+        },
+        {
+          "words": [
+            "wil",
+            "je",
+            "een",
+            "kopje",
+            "thee"
+          ],
+          "a": [
+            "Wil je een kopje thee?"
+          ],
+          "en": "Would you like a cup of tea?"
+        },
+        {
+          "words": [
+            "ik",
+            "woon",
+            "niet",
+            "alleen"
+          ],
+          "a": [
+            "Ik woon niet alleen."
+          ],
+          "en": "I don't live alone."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce yourself to a new neighbor (you're Sam).",
+          "nl": "Ik wil me graag voorstellen. Ik ben Sam."
+        },
+        {
+          "prompt": "Invite someone in.",
+          "nl": "Kom binnen!"
+        },
+        {
+          "prompt": "Offer a cup of coffee.",
+          "nl": "Wil je een kopje koffie?"
+        },
+        {
+          "prompt": "Answer: a little sugar, please.",
+          "nl": "Een beetje suiker, graag."
+        }
+      ]
+    }
+  ]
+}

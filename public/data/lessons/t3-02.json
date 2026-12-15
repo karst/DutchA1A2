@@ -1,0 +1,503 @@
+{
+  "id": "t3-02",
+  "number": "3.2",
+  "nl": "Ik zeg, wij zeggen",
+  "en": "Verbs with a short vowel: ik zeg, wij zeggen",
+  "goals": [
+    "Make the ik-form of verbs like zeggen, spellen and zitten",
+    "Know the rule: a Dutch word never ends in two of the same consonants",
+    "Use bellen and kennen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "zeggen · ik zeg",
+          "en": "to say · I say",
+          "say": "ZEKH-khuh · ik ZEKH"
+        },
+        {
+          "nl": "spellen · ik spel",
+          "en": "to spell · I spell",
+          "say": "SPEL-luh · ik SPEL"
+        },
+        {
+          "nl": "zitten · ik zit",
+          "en": "to sit · I sit",
+          "say": "ZIT-tuh · ik ZIT"
+        },
+        {
+          "nl": "beginnen · ik begin",
+          "en": "to begin · I begin",
+          "say": "buh-KHIN-nuh · ik buh-KHIN"
+        },
+        {
+          "nl": "bellen · ik bel",
+          "en": "to call (on the phone) · I call",
+          "say": "BEL-luh · ik BEL"
+        },
+        {
+          "nl": "kennen · ik ken",
+          "en": "to know (a person) · I know",
+          "say": "KEN-nuh · ik KEN"
+        },
+        {
+          "nl": "Hoe spel je dat?",
+          "en": "How do you spell that?",
+          "say": "HOO SPEL yuh DAHT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik zeg, wij zeggen",
+      "en": "Short vowel: one consonant in the ik-form",
+      "paragraphs": [
+        "In 2.13 you made the ik-form: the verb minus -en. zeggen → zegg … but a Dutch word never ends in two of the same consonants (gg, ll, tt, nn). So you drop one: ik zeg.",
+        "zeggen → ik zeg · spellen → ik spel · zitten → ik zit · beginnen → ik begin · bellen → ik bel · kennen → ik ken.",
+        "Then the normal rules: jij/hij + t (zegt, spelt), and wij/jullie/zij get the whole verb (zeggen). zit + t is still zit: no tt at the end!"
+      ],
+      "table": [
+        [
+          "",
+          "zeggen",
+          "spellen",
+          "zitten"
+        ],
+        [
+          "ik",
+          "zeg",
+          "spel",
+          "zit"
+        ],
+        [
+          "jij · je",
+          "zegt",
+          "spelt",
+          "zit"
+        ],
+        [
+          "vraag · question",
+          "zeg jij?",
+          "spel jij?",
+          "zit jij?"
+        ],
+        [
+          "u",
+          "zegt",
+          "spelt",
+          "zit"
+        ],
+        [
+          "hij · zij · het",
+          "zegt",
+          "spelt",
+          "zit"
+        ],
+        [
+          "wij · jullie · zij",
+          "zeggen",
+          "spellen",
+          "zitten"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik zeg hallo.",
+          "en": "I say hello."
+        },
+        {
+          "nl": "Zij spelt haar naam.",
+          "en": "She spells her name."
+        },
+        {
+          "nl": "Wij zitten in de tuin.",
+          "en": "We're sitting in the garden."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de telefoon",
+      "en": "On the phone",
+      "lines": [
+        {
+          "who": "Bram",
+          "nl": "Hoi Yara, met Bram!",
+          "en": "Hi Yara, it's Bram!"
+        },
+        {
+          "who": "Yara",
+          "nl": "Hoi Bram! Ik zit in de tuin. En jij?",
+          "en": "Hi Bram! I'm sitting in the garden. And you?"
+        },
+        {
+          "who": "Bram",
+          "nl": "Ik zit op het balkon. Zeg, ken jij Sven?",
+          "en": "I'm sitting on the balcony. Say, do you know Sven?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Ja, ik ken Sven. Hij woont in Leiden.",
+          "en": "Yes, I know Sven. He lives in Leiden."
+        },
+        {
+          "who": "Bram",
+          "nl": "Hoe spel je zijn naam? Met een v of een f?",
+          "en": "How do you spell his name? With a v or an f?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Met een v: S-V-E-N.",
+          "en": "With a v: S-V-E-N."
+        },
+        {
+          "who": "Bram",
+          "nl": "Dank je! Ik bel hem vanavond.",
+          "en": "Thanks! I'll call him tonight."
+        }
+      ],
+      "instruction": "On the phone Dutch people say 'met' + their name: Met Bram = It's Bram (speaking)."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Bram belt Yara.",
+          "a": true,
+          "en": "Bram calls Yara.",
+          "why": {
+            "nl": "Ja: 'Hoi Yara, met Bram!'",
+            "en": "Yes: 'Hi Yara, it's Bram!'"
+          }
+        },
+        {
+          "q": "Yara zit op het balkon.",
+          "a": false,
+          "en": "Yara is sitting on the balcony.",
+          "why": {
+            "nl": "Nee, Yara zit in de tuin. Bram zit op het balkon.",
+            "en": "No, Yara is in the garden; Bram is on the balcony."
+          }
+        },
+        {
+          "q": "Yara kent Sven.",
+          "a": true,
+          "en": "Yara knows Sven.",
+          "why": {
+            "nl": "Ja: 'Ik ken Sven.'",
+            "en": "Yes: 'I know Sven.'"
+          }
+        },
+        {
+          "q": "Sven spel je met een f.",
+          "a": false,
+          "en": "You spell Sven with an f.",
+          "why": {
+            "nl": "Nee, met een v: S-V-E-N.",
+            "en": "No, with a v: S-V-E-N."
+          }
+        },
+        {
+          "q": "Bram belt Sven vanavond.",
+          "a": true,
+          "en": "Bram calls Sven tonight.",
+          "why": {
+            "nl": "Ja: 'Ik bel hem vanavond.'",
+            "en": "Yes: 'I'll call him tonight.'"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de zin goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Ik zegg hallo.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I say hello.",
+          "why": {
+            "nl": "Fout: ik zeg — nooit gg aan het eind.",
+            "en": "Wrong: ik zeg — never gg at the end."
+          }
+        },
+        {
+          "q": "Wij spellen zijn naam.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "We spell his name.",
+          "why": {
+            "nl": "Goed: wij spellen.",
+            "en": "Right: wij spellen."
+          }
+        },
+        {
+          "q": "Hij zegt goedenavond.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "He says good evening.",
+          "why": {
+            "nl": "Goed: hij zegt.",
+            "en": "Right: hij zegt."
+          }
+        },
+        {
+          "q": "Jij zitt in de tuin.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "You're sitting in the garden.",
+          "why": {
+            "nl": "Fout: jij zit — zit + t = zit.",
+            "en": "Wrong: jij zit — no tt at the end."
+          }
+        },
+        {
+          "q": "Ik spell mijn naam.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I spell my name.",
+          "why": {
+            "nl": "Fout: ik spel.",
+            "en": "Wrong: ik spel."
+          }
+        },
+        {
+          "q": "De les begint om negen uur.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "The lesson starts at nine.",
+          "why": {
+            "nl": "Goed: de les begint.",
+            "en": "Right: de les begint."
+          }
+        },
+        {
+          "q": "Jullie kennen mijn broer.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "You know my brother.",
+          "why": {
+            "nl": "Goed: jullie kennen.",
+            "en": "Right: jullie kennen."
+          }
+        },
+        {
+          "q": "Ik bell mijn moeder.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I call my mother.",
+          "why": {
+            "nl": "Fout: ik bel.",
+            "en": "Wrong: ik bel."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ niets.",
+          "verb": "zeggen",
+          "a": [
+            "zeg"
+          ],
+          "en": "I say nothing.",
+          "why": {
+            "nl": "ik → zeg",
+            "en": "ik → zeg"
+          }
+        },
+        {
+          "q": "Zij ___ haar naam.",
+          "verb": "spellen",
+          "a": [
+            "spelt"
+          ],
+          "en": "She spells her name.",
+          "why": {
+            "nl": "zij → spel + t",
+            "en": "she → spel + t"
+          }
+        },
+        {
+          "q": "Wij ___ op de bank.",
+          "verb": "zitten",
+          "a": [
+            "zitten"
+          ],
+          "en": "We're sitting on the couch.",
+          "why": {
+            "nl": "wij → hele werkwoord",
+            "en": "wij → the whole verb"
+          }
+        },
+        {
+          "q": "Hij ___ in de klas.",
+          "verb": "zitten",
+          "a": [
+            "zit"
+          ],
+          "en": "He's sitting in the classroom.",
+          "why": {
+            "nl": "hij → zit (geen tt)",
+            "en": "hij → zit (no tt)"
+          }
+        },
+        {
+          "q": "De les ___ om tien uur.",
+          "verb": "beginnen",
+          "a": [
+            "begint"
+          ],
+          "en": "The lesson starts at ten.",
+          "why": {
+            "nl": "de les = hij → begint",
+            "en": "the lesson = it → begint"
+          }
+        },
+        {
+          "q": "Ik ___ mijn zus.",
+          "verb": "bellen",
+          "a": [
+            "bel"
+          ],
+          "en": "I call my sister.",
+          "why": {
+            "nl": "ik → bel",
+            "en": "ik → bel"
+          }
+        },
+        {
+          "q": "___ jij Femke?",
+          "verb": "kennen",
+          "a": [
+            "Ken"
+          ],
+          "en": "Do you know Femke?",
+          "why": {
+            "nl": "Vraag: ken jij — zonder t.",
+            "en": "Question: ken jij — the t falls off."
+          }
+        },
+        {
+          "q": "Jullie ___ 'doei'.",
+          "verb": "zeggen",
+          "a": [
+            "zeggen"
+          ],
+          "en": "You say 'bye'.",
+          "why": {
+            "nl": "jullie → zeggen",
+            "en": "jullie → zeggen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "zit",
+            "in",
+            "de",
+            "tuin"
+          ],
+          "a": [
+            "Ik zit in de tuin."
+          ],
+          "en": "I'm sitting in the garden."
+        },
+        {
+          "words": [
+            "hoe",
+            "spel",
+            "je",
+            "dat"
+          ],
+          "a": [
+            "Hoe spel je dat?"
+          ],
+          "en": "How do you spell that?"
+        },
+        {
+          "words": [
+            "ik",
+            "bel",
+            "mijn",
+            "moeder"
+          ],
+          "a": [
+            "Ik bel mijn moeder."
+          ],
+          "en": "I call my mother."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm sitting on the balcony.",
+          "nl": "Ik zit op het balkon."
+        },
+        {
+          "prompt": "Ask: Do you know Joris?",
+          "nl": "Ken jij Joris?"
+        },
+        {
+          "prompt": "Answer the phone as Sam.",
+          "nl": "Met Sam."
+        }
+      ]
+    }
+  ]
+}

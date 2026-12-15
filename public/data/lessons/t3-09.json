@@ -1,0 +1,477 @@
+{
+  "id": "t3-09",
+  "number": "3.9",
+  "nl": "Eerste, tweede, derde",
+  "en": "First, second, third",
+  "goals": [
+    "Count in order: eerste, tweede, derde … tiende",
+    "Say on which floor you live — and know the Dutch floors start at 0",
+    "Use the order of days and months: maandag is de eerste dag"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Eerste, tweede, derde …",
+      "en": "Ordinal numbers",
+      "paragraphs": [
+        "Most add -de: twee → tweede, vier → vierde, tien → tiende. Three are different: eerste (1e), derde (3e), achtste (8e).",
+        "From 20 on you add -ste: twintigste (20e), dertigste (30e).",
+        "You write them with a small e: 1e, 2e, 3e."
+      ],
+      "table": [
+        [
+          "",
+          ""
+        ],
+        [
+          "1e",
+          "eerste"
+        ],
+        [
+          "2e",
+          "tweede"
+        ],
+        [
+          "3e",
+          "derde"
+        ],
+        [
+          "4e",
+          "vierde"
+        ],
+        [
+          "5e",
+          "vijfde"
+        ],
+        [
+          "6e",
+          "zesde"
+        ],
+        [
+          "7e",
+          "zevende"
+        ],
+        [
+          "8e",
+          "achtste"
+        ],
+        [
+          "9e",
+          "negende"
+        ],
+        [
+          "10e",
+          "tiende"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Hij woont op de zevende verdieping.",
+          "en": "He lives on the seventh floor."
+        },
+        {
+          "nl": "Januari is de eerste maand van het jaar.",
+          "en": "January is the first month of the year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Tellen in volgorde",
+      "en": "Counting in order",
+      "items": [
+        {
+          "nl": "eerste",
+          "en": "1e · first",
+          "say": "AYR-stuh"
+        },
+        {
+          "nl": "tweede",
+          "en": "2e · second",
+          "say": "TVAY-duh"
+        },
+        {
+          "nl": "derde",
+          "en": "3e · third",
+          "say": "DER-duh"
+        },
+        {
+          "nl": "vierde",
+          "en": "4e · fourth",
+          "say": "VEER-duh"
+        },
+        {
+          "nl": "vijfde",
+          "en": "5e · fifth",
+          "say": "VEYF-duh"
+        },
+        {
+          "nl": "zesde",
+          "en": "6e · sixth",
+          "say": "ZES-duh"
+        },
+        {
+          "nl": "zevende",
+          "en": "7e · seventh",
+          "say": "ZAY-vun-duh"
+        },
+        {
+          "nl": "achtste",
+          "en": "8e · eighth",
+          "say": "AHKHT-stuh"
+        },
+        {
+          "nl": "negende",
+          "en": "9e · ninth",
+          "say": "NAY-khun-duh"
+        },
+        {
+          "nl": "tiende",
+          "en": "10e · tenth",
+          "say": "TEEN-duh"
+        },
+        {
+          "nl": "de begane grond",
+          "en": "the ground floor",
+          "say": "duh buh-KHAAH-nuh KHRONT"
+        },
+        {
+          "nl": "Op welke verdieping woon je?",
+          "en": "Which floor do you live on?",
+          "say": "op VEL-kuh vur-DEE-ping VOHN yuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Let op: de verdiepingen!",
+      "en": "Watch out: the floors!",
+      "paragraphs": [
+        "In the Netherlands the street level is de begane grond (the ground floor). De eerste verdieping is one floor UP — in the US you'd call that the 2nd floor!",
+        "So 'Ik woon op de derde verdieping' means three floors above the street: the 4th floor in American terms.",
+        "And the Dutch week starts on Monday: maandag is de eerste dag van de week, zondag de zevende."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de lift",
+      "en": "In the elevator",
+      "lines": [
+        {
+          "who": "Fleur",
+          "nl": "Goedemorgen! Welke verdieping?",
+          "en": "Good morning! Which floor?"
+        },
+        {
+          "who": "Kofi",
+          "nl": "De zevende, graag. En jij?",
+          "en": "The seventh, please. And you?"
+        },
+        {
+          "who": "Fleur",
+          "nl": "Ik woon op de tweede.",
+          "en": "I live on the second."
+        },
+        {
+          "who": "Kofi",
+          "nl": "Dus jij bent mijn nieuwe buurvrouw niet. Die woont op de zevende.",
+          "en": "So you're not my new neighbor. She lives on the seventh."
+        },
+        {
+          "who": "Fleur",
+          "nl": "Nee, maar mijn zus woont op de zevende! Nummer 72.",
+          "en": "No, but my sister lives on the seventh! Number 72."
+        },
+        {
+          "who": "Kofi",
+          "nl": "O! Dan is zij mijn nieuwe buurvrouw. Ik woon op nummer 71.",
+          "en": "Oh! Then she is my new neighbor. I live at number 71."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kofi woont op de zevende verdieping.",
+          "a": true,
+          "en": "Kofi lives on the seventh floor.",
+          "why": {
+            "nl": "Ja: 'De zevende, graag.'",
+            "en": "Yes: 'The seventh, please.'"
+          }
+        },
+        {
+          "q": "Fleur woont op de tweede verdieping.",
+          "a": true,
+          "en": "Fleur lives on the second floor.",
+          "why": {
+            "nl": "Ja: 'Ik woon op de tweede.'",
+            "en": "Yes: 'I live on the second.'"
+          }
+        },
+        {
+          "q": "Fleur is de nieuwe buurvrouw van Kofi.",
+          "a": false,
+          "en": "Fleur is Kofi's new neighbor.",
+          "why": {
+            "nl": "Nee, de zus van Fleur is zijn nieuwe buurvrouw.",
+            "en": "No, Fleur's sister is."
+          }
+        },
+        {
+          "q": "De zus van Fleur woont op nummer 71.",
+          "a": false,
+          "en": "Fleur's sister lives at number 71.",
+          "why": {
+            "nl": "Nee, op nummer 72. Kofi woont op 71.",
+            "en": "No, at 72. Kofi lives at 71."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Maart is de ___ maand van het jaar.",
+          "options": [
+            "eerste",
+            "tweede",
+            "derde"
+          ],
+          "a": 2,
+          "en": "March is the … month of the year.",
+          "why": {
+            "nl": "Maart is maand 3: de derde.",
+            "en": "March = month 3: derde."
+          }
+        },
+        {
+          "q": "Vrijdag is de ___ dag van de week.",
+          "options": [
+            "vierde",
+            "vijfde",
+            "zesde"
+          ],
+          "a": 1,
+          "en": "Friday is the … day of the week.",
+          "why": {
+            "nl": "ma 1, di 2, wo 3, do 4, vr 5: de vijfde.",
+            "en": "Mon 1 … Fri 5: vijfde."
+          }
+        },
+        {
+          "q": "Juni is de ___ maand van het jaar.",
+          "options": [
+            "zesde",
+            "zevende",
+            "achtste"
+          ],
+          "a": 0,
+          "en": "June is the … month of the year.",
+          "why": {
+            "nl": "Juni is maand 6: de zesde.",
+            "en": "June = month 6: zesde."
+          }
+        },
+        {
+          "q": "Zaterdag is de ___ dag van de week.",
+          "options": [
+            "vierde",
+            "vijfde",
+            "zesde"
+          ],
+          "a": 2,
+          "en": "Saturday is the … day of the week.",
+          "why": {
+            "nl": "Zaterdag is dag 6: de zesde.",
+            "en": "Saturday = day 6: zesde."
+          }
+        },
+        {
+          "q": "September is de ___ maand van het jaar.",
+          "options": [
+            "achtste",
+            "negende",
+            "tiende"
+          ],
+          "a": 1,
+          "en": "September is the … month of the year.",
+          "why": {
+            "nl": "September is maand 9: de negende.",
+            "en": "September = month 9: negende."
+          }
+        },
+        {
+          "q": "Zondag is de ___ dag van de week.",
+          "options": [
+            "zesde",
+            "zevende",
+            "eerste"
+          ],
+          "a": 1,
+          "en": "Sunday is the … day of the week.",
+          "why": {
+            "nl": "In Nederland: zondag is dag 7.",
+            "en": "In the Netherlands Sunday is day 7: zevende."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "zesde",
+          "options": [
+            "6e",
+            "7e",
+            "8e"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "achtste",
+          "options": [
+            "7e",
+            "8e",
+            "9e"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "derde",
+          "options": [
+            "2e",
+            "3e",
+            "4e"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vijfde",
+          "options": [
+            "4e",
+            "5e",
+            "6e"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "eerste",
+          "options": [
+            "1e",
+            "2e",
+            "3e"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "negende",
+          "options": [
+            "7e",
+            "9e",
+            "10e"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat komt erna?",
+      "en": "What comes next?",
+      "items": [
+        {
+          "q": "eerste, tweede, ___",
+          "options": [
+            "derde",
+            "drieste",
+            "driede"
+          ],
+          "a": 0,
+          "en": "first, second, …",
+          "why": {
+            "nl": "3e = derde.",
+            "en": "3rd = derde."
+          }
+        },
+        {
+          "q": "zesde, zevende, ___",
+          "options": [
+            "achtde",
+            "achtste",
+            "achste"
+          ],
+          "a": 1,
+          "en": "sixth, seventh, …",
+          "why": {
+            "nl": "8e = achtste.",
+            "en": "8th = achtste."
+          }
+        },
+        {
+          "q": "vierde, vijfde, ___",
+          "options": [
+            "zesde",
+            "zeste",
+            "zesste"
+          ],
+          "a": 0,
+          "en": "fourth, fifth, …",
+          "why": {
+            "nl": "6e = zesde.",
+            "en": "6th = zesde."
+          }
+        },
+        {
+          "q": "achtste, negende, ___",
+          "options": [
+            "tienste",
+            "tiende",
+            "tiendste"
+          ],
+          "a": 1,
+          "en": "eighth, ninth, …",
+          "why": {
+            "nl": "10e = tiende.",
+            "en": "10th = tiende."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you live on the second floor.",
+          "nl": "Ik woon op de tweede verdieping."
+        },
+        {
+          "prompt": "Say: Monday is the first day of the week.",
+          "nl": "Maandag is de eerste dag van de week."
+        },
+        {
+          "prompt": "In the elevator, ask for the third floor.",
+          "nl": "De derde, graag."
+        }
+      ]
+    }
+  ]
+}

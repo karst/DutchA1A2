@@ -1,0 +1,505 @@
+{
+  "id": "t3-08",
+  "number": "3.8",
+  "nl": "De buurt",
+  "en": "The neighborhood",
+  "goals": [
+    "Talk about where you live: in een stad, in een dorp",
+    "Describe your neighborhood: veel winkels, een mooi park",
+    "Say: Er zijn veel winkels."
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de buurt",
+          "en": "the neighborhood",
+          "say": "duh BEWRT"
+        },
+        {
+          "nl": "de stad",
+          "en": "the city · the town",
+          "say": "duh STAHT"
+        },
+        {
+          "nl": "het dorp",
+          "en": "the village",
+          "say": "ut DORP"
+        },
+        {
+          "nl": "het park",
+          "en": "the park",
+          "say": "ut PAHRK"
+        },
+        {
+          "nl": "de winkel · de winkels",
+          "en": "the shop · the shops",
+          "say": "duh VIN-kul · duh VIN-kuls"
+        },
+        {
+          "nl": "hoog",
+          "en": "high · tall",
+          "say": "HOHKH"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "the floor · the story",
+          "say": "duh vur-DEE-ping"
+        },
+        {
+          "nl": "de lift",
+          "en": "the elevator",
+          "say": "duh LIFT"
+        },
+        {
+          "nl": "de trap",
+          "en": "the stairs",
+          "say": "duh TRAHP"
+        },
+        {
+          "nl": "veel",
+          "en": "a lot · many",
+          "say": "VAYL"
+        },
+        {
+          "nl": "weinig",
+          "en": "little · few",
+          "say": "VEY-nukh"
+        },
+        {
+          "nl": "mooi · mooie",
+          "en": "beautiful · pretty",
+          "say": "MOY · MOY-uh"
+        },
+        {
+          "nl": "aardig",
+          "en": "nice · kind",
+          "say": "AAHR-dukh"
+        },
+        {
+          "nl": "heel",
+          "en": "very",
+          "say": "HAYL"
+        },
+        {
+          "nl": "Er zijn veel winkels.",
+          "en": "There are a lot of shops.",
+          "say": "ur ZEYN VAYL VIN-kuls"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar woon jij?",
+      "en": "Where do you live?",
+      "lines": [
+        {
+          "who": "Dewi",
+          "nl": "Ik woon in Rotterdam. Rotterdam is een grote stad.",
+          "en": "I live in Rotterdam. Rotterdam is a big city."
+        },
+        {
+          "who": "Dewi",
+          "nl": "Mijn flat is heel hoog: twintig verdiepingen!",
+          "en": "My apartment building is very tall: twenty floors!"
+        },
+        {
+          "who": "Dewi",
+          "nl": "Ik ga met de lift naar boven.",
+          "en": "I take the elevator up."
+        },
+        {
+          "who": "Dewi",
+          "nl": "In mijn buurt zijn veel winkels.",
+          "en": "There are a lot of shops in my neighborhood."
+        },
+        {
+          "who": "Bram",
+          "nl": "Ik woon in een dorp. Mijn dorp is klein.",
+          "en": "I live in a village. My village is small."
+        },
+        {
+          "who": "Bram",
+          "nl": "Er zijn weinig winkels, maar er is een mooi park.",
+          "en": "There are few shops, but there's a beautiful park."
+        },
+        {
+          "who": "Bram",
+          "nl": "Mijn huis heeft een trap naar de zolder.",
+          "en": "My house has stairs to the attic."
+        },
+        {
+          "who": "Bram",
+          "nl": "De buren zijn heel aardig.",
+          "en": "The neighbors are very nice."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Er is · er zijn",
+      "en": "There is · there are",
+      "paragraphs": [
+        "er is = there is (one thing): Er is een park. — er zijn = there are (more things): Er zijn veel winkels.",
+        "Question: Is er een park? Zijn er veel winkels?",
+        "veel = a lot, many, much · weinig = few, little. mooi gets -e like a color: een mooi park (het park), een mooie stad (de stad)."
+      ],
+      "examples": [
+        {
+          "nl": "Er is een school in mijn straat.",
+          "en": "There's a school on my street."
+        },
+        {
+          "nl": "Zijn er veel winkels in je buurt?",
+          "en": "Are there many shops in your neighborhood?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wie zegt het?",
+      "en": "Who says it?",
+      "items": [
+        {
+          "q": "Ik woon in een dorp.",
+          "options": [
+            "Dewi",
+            "Bram"
+          ],
+          "a": 1,
+          "en": "I live in a village.",
+          "why": {
+            "nl": "Bram woont in een dorp.",
+            "en": "Bram lives in a village."
+          }
+        },
+        {
+          "q": "Ik ga met de lift naar boven.",
+          "options": [
+            "Dewi",
+            "Bram"
+          ],
+          "a": 0,
+          "en": "I take the elevator up.",
+          "why": {
+            "nl": "Dewi woont in een hoge flat.",
+            "en": "Dewi lives in a tall building."
+          }
+        },
+        {
+          "q": "Er zijn veel winkels.",
+          "options": [
+            "Dewi",
+            "Bram"
+          ],
+          "a": 0,
+          "en": "There are a lot of shops.",
+          "why": {
+            "nl": "In de stad van Dewi zijn veel winkels.",
+            "en": "Dewi's city has many shops."
+          }
+        },
+        {
+          "q": "Er is een mooi park.",
+          "options": [
+            "Dewi",
+            "Bram"
+          ],
+          "a": 1,
+          "en": "There's a beautiful park.",
+          "why": {
+            "nl": "In het dorp van Bram is een park.",
+            "en": "Bram's village has a park."
+          }
+        },
+        {
+          "q": "De buren zijn heel aardig.",
+          "options": [
+            "Dewi",
+            "Bram"
+          ],
+          "a": 1,
+          "en": "The neighbors are very nice.",
+          "why": {
+            "nl": "Dat zegt Bram.",
+            "en": "Bram says that."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Rotterdam is een klein dorp.",
+          "a": false,
+          "en": "Rotterdam is a small village.",
+          "why": {
+            "nl": "Nee, Rotterdam is een grote stad.",
+            "en": "No, it's a big city."
+          }
+        },
+        {
+          "q": "De flat van Dewi heeft twintig verdiepingen.",
+          "a": true,
+          "en": "Dewi's building has twenty floors.",
+          "why": {
+            "nl": "Ja: twintig verdiepingen!",
+            "en": "Yes: twenty floors!"
+          }
+        },
+        {
+          "q": "In het dorp van Bram zijn veel winkels.",
+          "a": false,
+          "en": "There are a lot of shops in Bram's village.",
+          "why": {
+            "nl": "Nee, er zijn weinig winkels.",
+            "en": "No, there are few shops."
+          }
+        },
+        {
+          "q": "Bram heeft een zolder.",
+          "a": true,
+          "en": "Bram has an attic.",
+          "why": {
+            "nl": "Ja, een trap naar de zolder.",
+            "en": "Yes, stairs to the attic."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past niet?",
+      "en": "Which word doesn't belong?",
+      "items": [
+        {
+          "options": [
+            "de winkel",
+            "het park",
+            "de school",
+            "het bed"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Winkel, park, school: in de buurt. Een bed staat in huis.",
+            "en": "Shop, park, school: in the neighborhood. A bed is inside."
+          }
+        },
+        {
+          "options": [
+            "de lift",
+            "de trap",
+            "de verdieping",
+            "de koffie"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Lift, trap, verdieping: in een flat.",
+            "en": "Elevator, stairs, floor: in a building."
+          }
+        },
+        {
+          "options": [
+            "rood",
+            "groen",
+            "hoog",
+            "blauw"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Hoog is geen kleur.",
+            "en": "Hoog (tall) isn't a color."
+          }
+        },
+        {
+          "options": [
+            "de stad",
+            "het dorp",
+            "de keuken",
+            "de buurt"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "De keuken is een kamer, geen plaats.",
+            "en": "A kitchen is a room, not a place to live."
+          }
+        },
+        {
+          "options": [
+            "de buurman",
+            "de buurvrouw",
+            "de buren",
+            "de douche"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Een douche is geen persoon.",
+            "en": "A shower isn't a person."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Mijn oma loopt niet graag. Ze neemt de ___.",
+          "options": [
+            "lift",
+            "park",
+            "dorp"
+          ],
+          "a": 0,
+          "en": "My grandma doesn't like walking. She takes the elevator.",
+          "why": {
+            "nl": "Niet lopen: de lift.",
+            "en": "No walking: the elevator."
+          }
+        },
+        {
+          "q": "Een ___ is kleiner dan een stad.",
+          "options": [
+            "dorp",
+            "flat",
+            "trap"
+          ],
+          "a": 0,
+          "en": "A village is smaller than a city.",
+          "why": {
+            "nl": "Een dorp is klein.",
+            "en": "A village is small."
+          }
+        },
+        {
+          "q": "In de stad zijn ___ mensen.",
+          "options": [
+            "veel",
+            "weinig",
+            "hoog"
+          ],
+          "a": 0,
+          "en": "There are a lot of people in the city.",
+          "why": {
+            "nl": "Een stad: veel mensen.",
+            "en": "A city: a lot of people."
+          }
+        },
+        {
+          "q": "Mijn buurvrouw zegt altijd hallo. Ze is heel ___.",
+          "options": [
+            "aardig",
+            "hoog",
+            "weinig"
+          ],
+          "a": 0,
+          "en": "My neighbor always says hello. She's very nice.",
+          "why": {
+            "nl": "Altijd hallo zeggen: aardig.",
+            "en": "Always saying hello: nice."
+          }
+        },
+        {
+          "q": "Mijn flat heeft maar drie verdiepingen. Hij is niet ___.",
+          "options": [
+            "hoog",
+            "mooi",
+            "aardig"
+          ],
+          "a": 0,
+          "en": "My building only has three floors. It isn't tall.",
+          "why": {
+            "nl": "Weinig verdiepingen: niet hoog.",
+            "en": "Few floors: not tall."
+          }
+        },
+        {
+          "q": "Ik neem de ___ naar boven. Ik loop graag.",
+          "options": [
+            "trap",
+            "lift",
+            "winkel"
+          ],
+          "a": 0,
+          "en": "I take the stairs up. I like walking.",
+          "why": {
+            "nl": "Lopen: de trap.",
+            "en": "Walking up: the stairs."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de buurt",
+          "the neighborhood"
+        ],
+        [
+          "de stad",
+          "the city"
+        ],
+        [
+          "het dorp",
+          "the village"
+        ],
+        [
+          "de winkels",
+          "the shops"
+        ],
+        [
+          "de lift",
+          "the elevator"
+        ],
+        [
+          "de trap",
+          "the stairs"
+        ],
+        [
+          "hoog",
+          "tall"
+        ],
+        [
+          "aardig",
+          "nice"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I live in a city.",
+          "nl": "Ik woon in een stad."
+        },
+        {
+          "prompt": "Ask: Are there many shops in your neighborhood?",
+          "nl": "Zijn er veel winkels in je buurt?"
+        },
+        {
+          "prompt": "Say: My neighbors are very nice.",
+          "nl": "Mijn buren zijn heel aardig."
+        }
+      ]
+    }
+  ]
+}

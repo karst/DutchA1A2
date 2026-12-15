@@ -1,0 +1,474 @@
+{
+  "id": "t3-05",
+  "number": "3.5",
+  "nl": "De meubels",
+  "en": "Furniture",
+  "goals": [
+    "Name the furniture: de tafel, de stoel, de bank, de kast, het bed …",
+    "Say where things are with staan: De bank staat in de woonkamer",
+    "Make plurals: stoel → stoelen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de meubels",
+          "en": "the furniture",
+          "say": "duh MUR-buls"
+        },
+        {
+          "nl": "de tafel",
+          "en": "the table",
+          "say": "duh TAAH-ful"
+        },
+        {
+          "nl": "de stoel · de stoelen",
+          "en": "the chair · the chairs",
+          "say": "duh STOOL · duh STOO-luh"
+        },
+        {
+          "nl": "de bank",
+          "en": "the couch",
+          "say": "duh BAHNK",
+          "note": "also: the bank (money)"
+        },
+        {
+          "nl": "de lamp",
+          "en": "the lamp",
+          "say": "duh LAHMP"
+        },
+        {
+          "nl": "de televisie · de tv",
+          "en": "the television · the TV",
+          "say": "duh tay-luh-VEE-zee · duh tay-VAY"
+        },
+        {
+          "nl": "de kast",
+          "en": "the cupboard · the closet",
+          "say": "duh KAHST"
+        },
+        {
+          "nl": "het bed",
+          "en": "the bed",
+          "say": "ut BET"
+        },
+        {
+          "nl": "de douche",
+          "en": "the shower",
+          "say": "duh DOOSH"
+        },
+        {
+          "nl": "het bad",
+          "en": "the bathtub",
+          "say": "ut BAHT"
+        },
+        {
+          "nl": "staan · het staat",
+          "en": "to stand · it stands",
+          "say": "STAAHN · ut STAAHT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar staat de bank?",
+      "en": "Where is the couch?",
+      "paragraphs": [
+        "Dutch says furniture 'stands': De bank staat in de woonkamer = The couch is in the living room. Waar staat de tafel? = Where is the table?",
+        "staan is irregular: ik sta, jij staat, hij staat, wij staan.",
+        "More than one: most words get -en (de stoel → de stoelen, de lamp → de lampen, de kast → de kasten, het bed → de bedden). Words in -el, -er get -s (de tafel → de tafels, het meubel → de meubels)."
+      ],
+      "examples": [
+        {
+          "nl": "De tafel staat in de keuken.",
+          "en": "The table is in the kitchen."
+        },
+        {
+          "nl": "Het bed staat in de slaapkamer.",
+          "en": "The bed is in the bedroom."
+        },
+        {
+          "nl": "In de keuken staan vier stoelen.",
+          "en": "There are four chairs in the kitchen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn kamer",
+      "en": "My room",
+      "lines": [
+        {
+          "nl": "Ik ben Fleur. Ik studeer in Groningen.",
+          "en": "I'm Fleur. I study in Groningen."
+        },
+        {
+          "nl": "Ik woon op een kamer in een groot huis.",
+          "en": "I live in a rented room in a big house."
+        },
+        {
+          "nl": "In mijn kamer staan een bed, een tafel en twee stoelen.",
+          "en": "In my room there's a bed, a table and two chairs."
+        },
+        {
+          "nl": "De kast is klein. Ik heb geen bank.",
+          "en": "The closet is small. I don't have a couch."
+        },
+        {
+          "nl": "Mijn lamp staat op de tafel.",
+          "en": "My lamp is on the table."
+        },
+        {
+          "nl": "De keuken en de douche zijn beneden.",
+          "en": "The kitchen and the shower are downstairs."
+        },
+        {
+          "nl": "Een bad heb ik niet.",
+          "en": "I don't have a bathtub."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op kamers wonen",
+      "en": "Living in a student room",
+      "paragraphs": [
+        "Many Dutch students live op kamers: they rent one room (een kamer) in a shared house and share the keuken, douche and wc with housemates."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fleur woont in een flat.",
+          "a": false,
+          "en": "Fleur lives in an apartment.",
+          "why": {
+            "nl": "Nee, ze woont op een kamer in een groot huis.",
+            "en": "No, she rents a room in a big house."
+          }
+        },
+        {
+          "q": "In haar kamer staan twee stoelen.",
+          "a": true,
+          "en": "There are two chairs in her room.",
+          "why": {
+            "nl": "Ja: een bed, een tafel en twee stoelen.",
+            "en": "Yes: a bed, a table and two chairs."
+          }
+        },
+        {
+          "q": "Fleur heeft een bank.",
+          "a": false,
+          "en": "Fleur has a couch.",
+          "why": {
+            "nl": "Nee: 'Ik heb geen bank.'",
+            "en": "No: 'I don't have a couch.'"
+          }
+        },
+        {
+          "q": "De lamp staat op de tafel.",
+          "a": true,
+          "en": "The lamp is on the table.",
+          "why": {
+            "nl": "Ja, op de tafel.",
+            "en": "Yes, on the table."
+          }
+        },
+        {
+          "q": "De douche is in haar kamer.",
+          "a": false,
+          "en": "The shower is in her room.",
+          "why": {
+            "nl": "Nee, de douche is beneden.",
+            "en": "No, the shower is downstairs."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede antwoord",
+      "en": "Choose the right answer",
+      "items": [
+        {
+          "q": "Waar zit je op?",
+          "options": [
+            "een stoel",
+            "een lamp",
+            "een kast"
+          ],
+          "a": 0,
+          "en": "What do you sit on?",
+          "why": {
+            "nl": "Op een stoel zit je.",
+            "en": "You sit on a chair."
+          }
+        },
+        {
+          "q": "Waar kijk je naar?",
+          "options": [
+            "de douche",
+            "de televisie",
+            "het bed"
+          ],
+          "a": 1,
+          "en": "What do you watch?",
+          "why": {
+            "nl": "Je kijkt naar de televisie.",
+            "en": "You watch television."
+          }
+        },
+        {
+          "q": "Wat staat niet in een slaapkamer?",
+          "options": [
+            "het bed",
+            "de kast",
+            "het bad"
+          ],
+          "a": 2,
+          "en": "What's not in a bedroom?",
+          "why": {
+            "nl": "Het bad staat in de badkamer.",
+            "en": "The bathtub is in the bathroom."
+          }
+        },
+        {
+          "q": "Wat zijn een kast en een bed?",
+          "options": [
+            "kamers",
+            "meubels",
+            "deuren"
+          ],
+          "a": 1,
+          "en": "What are a closet and a bed?",
+          "why": {
+            "nl": "Een kast en een bed zijn meubels.",
+            "en": "They're furniture."
+          }
+        },
+        {
+          "q": "Wat staat in de keuken?",
+          "options": [
+            "een tafel",
+            "een bad",
+            "een bed"
+          ],
+          "a": 0,
+          "en": "What's in the kitchen?",
+          "why": {
+            "nl": "In de keuken staat een tafel.",
+            "en": "A table is in the kitchen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik slaap in mijn ___.",
+          "options": [
+            "bed",
+            "bank",
+            "kast"
+          ],
+          "a": 0,
+          "en": "I sleep in my bed.",
+          "why": {
+            "nl": "Slapen doe je in bed.",
+            "en": "You sleep in bed."
+          }
+        },
+        {
+          "q": "Wij eten aan de ___.",
+          "options": [
+            "tafel",
+            "douche",
+            "lamp"
+          ],
+          "a": 0,
+          "en": "We eat at the table.",
+          "why": {
+            "nl": "Eten aan de tafel.",
+            "en": "Eating at the table."
+          }
+        },
+        {
+          "q": "Ik zit op de ___ en kijk naar de tv.",
+          "options": [
+            "bank",
+            "kast",
+            "deur"
+          ],
+          "a": 0,
+          "en": "I sit on the couch and watch TV.",
+          "why": {
+            "nl": "Op de bank zitten = sitting on the couch.",
+            "en": "sitting on the couch = op de bank."
+          }
+        },
+        {
+          "q": "Waar zijn de kopjes? In de ___ in de keuken.",
+          "options": [
+            "kast",
+            "douche",
+            "stoel"
+          ],
+          "a": 0,
+          "en": "Where are the cups? In the cupboard in the kitchen.",
+          "why": {
+            "nl": "Kopjes staan in de kast.",
+            "en": "Cups go in the cupboard."
+          }
+        },
+        {
+          "q": "Ik zit in ___. Het water is warm.",
+          "options": [
+            "het bad",
+            "de lamp",
+            "de tafel"
+          ],
+          "a": 0,
+          "en": "I'm in the bathtub. The water is warm.",
+          "why": {
+            "nl": "In het bad zit je in het water.",
+            "en": "In the tub you sit in water."
+          }
+        },
+        {
+          "q": "De bank ___ in de woonkamer.",
+          "options": [
+            "staat",
+            "staan",
+            "sta"
+          ],
+          "a": 0,
+          "en": "The couch is in the living room.",
+          "why": {
+            "nl": "De bank = hij → staat",
+            "en": "the couch = it → staat"
+          }
+        },
+        {
+          "q": "In de keuken ___ vier stoelen.",
+          "options": [
+            "staat",
+            "staan",
+            "sta"
+          ],
+          "a": 1,
+          "en": "There are four chairs in the kitchen.",
+          "why": {
+            "nl": "Vier stoelen → staan",
+            "en": "four chairs → staan"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de tafel",
+          "the table"
+        ],
+        [
+          "de stoel",
+          "the chair"
+        ],
+        [
+          "de bank",
+          "the couch"
+        ],
+        [
+          "de lamp",
+          "the lamp"
+        ],
+        [
+          "de kast",
+          "the closet"
+        ],
+        [
+          "het bed",
+          "the bed"
+        ],
+        [
+          "de douche",
+          "the shower"
+        ],
+        [
+          "het bad",
+          "the bathtub"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "meubels",
+          "hint": "furniture"
+        },
+        {
+          "a": "tafel",
+          "hint": "table"
+        },
+        {
+          "a": "bank",
+          "hint": "couch"
+        },
+        {
+          "a": "kast",
+          "hint": "cupboard"
+        },
+        {
+          "a": "douche",
+          "hint": "shower"
+        },
+        {
+          "a": "lamp",
+          "hint": "lamp"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: The couch is in the living room.",
+          "nl": "De bank staat in de woonkamer."
+        },
+        {
+          "prompt": "Ask: Where is the table?",
+          "nl": "Waar staat de tafel?"
+        },
+        {
+          "prompt": "Say: I don't have a bathtub.",
+          "nl": "Ik heb geen bad."
+        }
+      ]
+    }
+  ]
+}

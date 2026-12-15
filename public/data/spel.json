@@ -935,6 +935,432 @@
       "nl": "drinkt",
       "en": "drinks",
       "lesson": "t2-13"
+    },
+    {
+      "nl": "flat",
+      "en": "apartment",
+      "lesson": "t3-01",
+      "cats": [
+        "thing"
+      ]
+    },
+    {
+      "nl": "balkon",
+      "en": "balcony",
+      "lesson": "t3-01",
+      "cats": [
+        "thing"
+      ]
+    },
+    {
+      "nl": "garage",
+      "en": "garage",
+      "lesson": "t3-01",
+      "cats": [
+        "thing"
+      ]
+    },
+    {
+      "nl": "zeg",
+      "en": "say",
+      "lesson": "t3-02"
+    },
+    {
+      "nl": "zit",
+      "en": "sit",
+      "lesson": "t3-02"
+    },
+    {
+      "nl": "bel",
+      "en": "call",
+      "lesson": "t3-02"
+    },
+    {
+      "nl": "keuken",
+      "en": "kitchen",
+      "lesson": "t3-03",
+      "cats": [
+        "room"
+      ]
+    },
+    {
+      "nl": "woonkamer",
+      "en": "living room",
+      "lesson": "t3-03",
+      "cats": [
+        "room"
+      ]
+    },
+    {
+      "nl": "slaapkamer",
+      "en": "bedroom",
+      "lesson": "t3-03",
+      "cats": [
+        "room"
+      ]
+    },
+    {
+      "nl": "badkamer",
+      "en": "bathroom",
+      "lesson": "t3-03",
+      "cats": [
+        "room"
+      ]
+    },
+    {
+      "nl": "boven",
+      "en": "upstairs",
+      "lesson": "t3-03"
+    },
+    {
+      "nl": "beneden",
+      "en": "downstairs",
+      "lesson": "t3-03"
+    },
+    {
+      "nl": "buurman",
+      "en": "neighbor",
+      "lesson": "t3-04",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "buurvrouw",
+      "en": "neighbor",
+      "lesson": "t3-04",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "alleen",
+      "en": "alone",
+      "lesson": "t3-04"
+    },
+    {
+      "nl": "gezellig",
+      "en": "cozy",
+      "lesson": "t3-04"
+    },
+    {
+      "nl": "tafel",
+      "en": "table",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ]
+    },
+    {
+      "nl": "stoel",
+      "en": "chair",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ]
+    },
+    {
+      "nl": "bank",
+      "en": "couch",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ],
+      "note": "also: the bank (money)"
+    },
+    {
+      "nl": "lamp",
+      "en": "lamp",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ]
+    },
+    {
+      "nl": "kast",
+      "en": "closet",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ]
+    },
+    {
+      "nl": "bed",
+      "en": "bed",
+      "lesson": "t3-05",
+      "cats": [
+        "thing",
+        "furniture"
+      ]
+    },
+    {
+      "nl": "staat",
+      "en": "stands",
+      "lesson": "t3-05"
+    },
+    {
+      "nl": "spreek",
+      "en": "speak",
+      "lesson": "t3-06"
+    },
+    {
+      "nl": "beetje",
+      "en": "bit",
+      "lesson": "t3-06",
+      "gloss": "a little bit"
+    },
+    {
+      "nl": "Engels",
+      "en": "English",
+      "lesson": "t3-06"
+    },
+    {
+      "nl": "welke",
+      "en": "which",
+      "lesson": "t3-07"
+    },
+    {
+      "nl": "kleur",
+      "en": "color",
+      "lesson": "t3-07"
+    },
+    {
+      "nl": "rood",
+      "en": "red",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "oranje",
+      "en": "orange",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "geel",
+      "en": "yellow",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "groen",
+      "en": "green",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "blauw",
+      "en": "blue",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "paars",
+      "en": "purple",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "roze",
+      "en": "pink",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "wit",
+      "en": "white",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "zwart",
+      "en": "black",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "grijs",
+      "en": "gray",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "bruin",
+      "en": "brown",
+      "lesson": "t3-07",
+      "cats": [
+        "color"
+      ]
+    },
+    {
+      "nl": "stad",
+      "en": "city",
+      "lesson": "t3-08",
+      "cats": [
+        "town"
+      ]
+    },
+    {
+      "nl": "dorp",
+      "en": "village",
+      "lesson": "t3-08",
+      "cats": [
+        "town"
+      ]
+    },
+    {
+      "nl": "mooi",
+      "en": "beautiful",
+      "lesson": "t3-08",
+      "cats": [
+        "adj"
+      ]
+    },
+    {
+      "nl": "aardig",
+      "en": "nice",
+      "lesson": "t3-08"
+    },
+    {
+      "nl": "eerste",
+      "en": "first",
+      "lesson": "t3-09",
+      "cats": [
+        "ord"
+      ]
+    },
+    {
+      "nl": "tweede",
+      "en": "second",
+      "lesson": "t3-09",
+      "cats": [
+        "ord"
+      ]
+    },
+    {
+      "nl": "derde",
+      "en": "third",
+      "lesson": "t3-09",
+      "cats": [
+        "ord"
+      ]
+    },
+    {
+      "nl": "vierde",
+      "en": "fourth",
+      "lesson": "t3-09",
+      "cats": [
+        "ord"
+      ]
+    },
+    {
+      "nl": "vijfde",
+      "en": "fifth",
+      "lesson": "t3-09",
+      "cats": [
+        "ord"
+      ]
+    },
+    {
+      "nl": "verdieping",
+      "en": "floor",
+      "lesson": "t3-09"
+    },
+    {
+      "nl": "zoek",
+      "en": "look for",
+      "lesson": "t3-10"
+    },
+    {
+      "nl": "huren",
+      "en": "rent",
+      "lesson": "t3-10"
+    },
+    {
+      "nl": "te",
+      "en": "for",
+      "lesson": "t3-10",
+      "gloss": "for (te huur)"
+    },
+    {
+      "nl": "huur",
+      "en": "rent",
+      "lesson": "t3-10",
+      "gloss": "rent (the noun)"
+    },
+    {
+      "nl": "geef",
+      "en": "give",
+      "lesson": "t3-11"
+    },
+    {
+      "nl": "verhuis",
+      "en": "move",
+      "lesson": "t3-11"
+    },
+    {
+      "nl": "sleutel",
+      "en": "key",
+      "lesson": "t3-12",
+      "cats": [
+        "thing"
+      ]
+    },
+    {
+      "nl": "vergeten",
+      "en": "forgotten",
+      "lesson": "t3-12"
+    },
+    {
+      "nl": "deur",
+      "en": "door",
+      "lesson": "t3-12"
+    },
+    {
+      "nl": "slot",
+      "en": "lock",
+      "lesson": "t3-12",
+      "gloss": "lock"
+    },
+    {
+      "nl": "kan",
+      "en": "can",
+      "lesson": "t3-12"
+    },
+    {
+      "nl": "vinden",
+      "en": "find",
+      "lesson": "t3-12"
+    },
+    {
+      "nl": "ligt",
+      "en": "lies",
+      "lesson": "t3-12"
     }
   ],
   "templates": [
@@ -1434,6 +1860,217 @@
       "alt": [
         "My {person} is going to school."
       ]
+    },
+    {
+      "nl": "Ik woon in een flat.",
+      "en": "I live in an apartment.",
+      "alt": [
+        "I live in a flat.",
+        "I live in an apartment building."
+      ]
+    },
+    {
+      "nl": "Wij wonen in een huis.",
+      "en": "We live in a house."
+    },
+    {
+      "nl": "Ik zit in de tuin.",
+      "en": "I am sitting in the garden.",
+      "alt": [
+        "I'm sitting in the garden.",
+        "I sit in the garden.",
+        "I'm sitting in the yard.",
+        "I am sitting in the yard.",
+        "I sit in the yard."
+      ]
+    },
+    {
+      "nl": "Ik bel mijn {person}.",
+      "en": "I call my {person}.",
+      "alt": [
+        "I am calling my {person}.",
+        "I'm calling my {person}.",
+        "I phone my {person}."
+      ]
+    },
+    {
+      "nl": "Ik zeg hallo.",
+      "en": "I say hello."
+    },
+    {
+      "nl": "De {room} is boven.",
+      "en": "The {room} is upstairs."
+    },
+    {
+      "nl": "De {room} is beneden.",
+      "en": "The {room} is downstairs."
+    },
+    {
+      "nl": "Mijn {room} is {adj}.",
+      "en": "My {room} is {adj}."
+    },
+    {
+      "nl": "Kom binnen!",
+      "en": "Come in!",
+      "alt": [
+        "Come inside!"
+      ],
+      "sep": [
+        [
+          0,
+          1,
+          "binnenkomen",
+          "to come in"
+        ]
+      ],
+      "note": "binnenkomen is a separable verb: kom … binnen."
+    },
+    {
+      "nl": "Ik woon alleen.",
+      "en": "I live alone.",
+      "alt": [
+        "I live by myself."
+      ]
+    },
+    {
+      "nl": "Het is gezellig.",
+      "en": "It is cozy.",
+      "alt": [
+        "It's cozy.",
+        "It is nice.",
+        "It's nice.",
+        "It is fun.",
+        "It's fun.",
+        "It is cosy.",
+        "It's cosy."
+      ],
+      "note": "gezellig = cozy, fun, nice to be together — a very Dutch word."
+    },
+    {
+      "nl": "De {furniture} staat in de {room}.",
+      "en": "The {furniture} is in the {room}.",
+      "alt": [
+        "The {furniture} stands in the {room}."
+      ],
+      "note": "Furniture 'stands' in Dutch: staan."
+    },
+    {
+      "nl": "Ik spreek een beetje Nederlands.",
+      "en": "I speak a little Dutch.",
+      "alt": [
+        "I speak a bit of Dutch.",
+        "I speak a little bit of Dutch."
+      ]
+    },
+    {
+      "nl": "Ik spreek Engels.",
+      "en": "I speak English."
+    },
+    {
+      "nl": "Mijn {thing} is {color}.",
+      "en": "My {thing} is {color}."
+    },
+    {
+      "nl": "Welke kleur is de {furniture}?",
+      "en": "What color is the {furniture}?",
+      "alt": [
+        "What colour is the {furniture}?",
+        "Which color is the {furniture}?",
+        "Which colour is the {furniture}?"
+      ]
+    },
+    {
+      "nl": "Ik woon in een {town}.",
+      "en": "I live in a {town}."
+    },
+    {
+      "nl": "Mijn {person} is aardig.",
+      "en": "My {person} is nice.",
+      "alt": [
+        "My {person} is kind.",
+        "My {person} is friendly."
+      ]
+    },
+    {
+      "nl": "Ik woon op de {ord} verdieping.",
+      "en": "I live on the {ord} floor.",
+      "note": "Dutch floors start at the ground floor (de begane grond): de eerste verdieping is the American 2nd floor."
+    },
+    {
+      "nl": "Ik zoek een {thing}.",
+      "en": "I am looking for a {thing}.",
+      "alt": [
+        "I'm looking for a {thing}.",
+        "I look for a {thing}.",
+        "I am searching for a {thing}.",
+        "I'm searching for a {thing}."
+      ]
+    },
+    {
+      "nl": "Het huis is te huur.",
+      "en": "The house is for rent.",
+      "alt": [
+        "The house is for let."
+      ],
+      "note": "te huur = for rent."
+    },
+    {
+      "nl": "Wij huren een flat.",
+      "en": "We rent an apartment.",
+      "alt": [
+        "We are renting an apartment.",
+        "We're renting an apartment.",
+        "We rent a flat."
+      ]
+    },
+    {
+      "nl": "Ik verhuis naar {place}.",
+      "en": "I am moving to {place}.",
+      "alt": [
+        "I'm moving to {place}.",
+        "I move to {place}."
+      ]
+    },
+    {
+      "nl": "Ik geef mijn {person} een {thing}.",
+      "en": "I give my {person} a {thing}.",
+      "alt": [
+        "I am giving my {person} a {thing}.",
+        "I'm giving my {person} a {thing}.",
+        "I give a {thing} to my {person}."
+      ]
+    },
+    {
+      "nl": "Ik ben mijn sleutel vergeten.",
+      "en": "I forgot my key.",
+      "alt": [
+        "I have forgotten my key.",
+        "I've forgotten my key."
+      ],
+      "note": "Literally: I am my key forgotten."
+    },
+    {
+      "nl": "De deur is op slot.",
+      "en": "The door is locked.",
+      "note": "Literally: the door is on lock."
+    },
+    {
+      "nl": "Ik kan mijn {thing} niet vinden.",
+      "en": "I can't find my {thing}.",
+      "alt": [
+        "I cannot find my {thing}.",
+        "I can not find my {thing}."
+      ],
+      "note": "kan … vinden: the second verb goes to the end, niet right before it."
+    },
+    {
+      "nl": "Mijn sleutel ligt op de tafel.",
+      "en": "My key is on the table.",
+      "alt": [
+        "My key lies on the table.",
+        "My key is lying on the table."
+      ],
+      "note": "Flat things 'lie' in Dutch: liggen."
     }
   ],
   "profile": {

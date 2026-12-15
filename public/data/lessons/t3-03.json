@@ -1,0 +1,476 @@
+{
+  "id": "t3-03",
+  "number": "3.3",
+  "nl": "De kamers",
+  "en": "The rooms",
+  "goals": [
+    "Name the rooms: de woonkamer, de keuken, de slaapkamer …",
+    "Say where they are: boven, beneden",
+    "Ask: Hoeveel kamers heeft het huis?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de kamer",
+          "en": "the room",
+          "say": "duh KAAH-mur"
+        },
+        {
+          "nl": "de woonkamer",
+          "en": "the living room",
+          "say": "duh VOHN-kaah-mur"
+        },
+        {
+          "nl": "de keuken",
+          "en": "the kitchen",
+          "say": "duh KUR-kuh"
+        },
+        {
+          "nl": "de slaapkamer",
+          "en": "the bedroom",
+          "say": "duh SLAAHP-kaah-mur"
+        },
+        {
+          "nl": "de badkamer",
+          "en": "the bathroom",
+          "say": "duh BAHT-kaah-mur"
+        },
+        {
+          "nl": "de wc",
+          "en": "the toilet",
+          "say": "duh vay-SAY",
+          "note": "w + c, said as letters"
+        },
+        {
+          "nl": "de gang",
+          "en": "the hall",
+          "say": "duh KHAHNG"
+        },
+        {
+          "nl": "de zolder",
+          "en": "the attic",
+          "say": "duh ZOL-dur"
+        },
+        {
+          "nl": "boven",
+          "en": "upstairs · above",
+          "say": "BOH-vuh"
+        },
+        {
+          "nl": "beneden",
+          "en": "downstairs · below",
+          "say": "buh-NAY-duh"
+        },
+        {
+          "nl": "maar",
+          "en": "but",
+          "say": "MAAHR"
+        },
+        {
+          "nl": "Hoeveel kamers?",
+          "en": "How many rooms?",
+          "say": "hoo-VAYL KAAH-murs"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een Nederlands huis",
+      "en": "A Dutch house",
+      "paragraphs": [
+        "Many Dutch houses are narrow and tall: the woonkamer and keuken are beneden, the slaapkamers and badkamer boven, and on top under the roof is the zolder.",
+        "The wc is often a tiny separate room — downstairs in the gang, not in the badkamer. Visiting? Ask: Waar is de wc?",
+        "kamer + er: one kamer, two kamers. Words in -er, -el and -en get an s: de kamers, de zolders."
+      ],
+      "examples": [
+        {
+          "nl": "De keuken is beneden.",
+          "en": "The kitchen is downstairs."
+        },
+        {
+          "nl": "De slaapkamers zijn boven.",
+          "en": "The bedrooms are upstairs."
+        },
+        {
+          "nl": "Waar is de wc?",
+          "en": "Where is the toilet?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bij Mila thuis",
+      "en": "At Mila's place",
+      "lines": [
+        {
+          "who": "Omar",
+          "nl": "Leuk huis, Mila! Hoeveel kamers heeft het?",
+          "en": "Nice house, Mila! How many rooms does it have?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Vijf. Beneden zijn de woonkamer en de keuken.",
+          "en": "Five. Downstairs are the living room and the kitchen."
+        },
+        {
+          "who": "Omar",
+          "nl": "En waar is de wc?",
+          "en": "And where is the toilet?"
+        },
+        {
+          "who": "Mila",
+          "nl": "De wc is ook beneden, in de gang.",
+          "en": "The toilet is downstairs too, in the hall."
+        },
+        {
+          "who": "Omar",
+          "nl": "Zijn de slaapkamers boven?",
+          "en": "Are the bedrooms upstairs?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Ja. Boven zijn twee slaapkamers en de badkamer.",
+          "en": "Yes. Upstairs are two bedrooms and the bathroom."
+        },
+        {
+          "who": "Omar",
+          "nl": "Heb je ook een zolder?",
+          "en": "Do you have an attic too?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Ja, maar de zolder is klein.",
+          "en": "Yes, but the attic is small."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De keuken is boven.",
+          "a": false,
+          "en": "The kitchen is upstairs.",
+          "why": {
+            "nl": "Nee, de keuken is beneden.",
+            "en": "No, the kitchen is downstairs."
+          }
+        },
+        {
+          "q": "De wc is in de gang.",
+          "a": true,
+          "en": "The toilet is in the hall.",
+          "why": {
+            "nl": "Ja, beneden in de gang.",
+            "en": "Yes, downstairs in the hall."
+          }
+        },
+        {
+          "q": "Het huis heeft drie slaapkamers.",
+          "a": false,
+          "en": "The house has three bedrooms.",
+          "why": {
+            "nl": "Nee, twee slaapkamers.",
+            "en": "No, two bedrooms."
+          }
+        },
+        {
+          "q": "De badkamer is boven.",
+          "a": true,
+          "en": "The bathroom is upstairs.",
+          "why": {
+            "nl": "Ja, boven zijn de slaapkamers en de badkamer.",
+            "en": "Yes, upstairs with the bedrooms."
+          }
+        },
+        {
+          "q": "Mila heeft geen zolder.",
+          "a": false,
+          "en": "Mila has no attic.",
+          "why": {
+            "nl": "Nee, ze heeft een zolder, maar hij is klein.",
+            "en": "No, she has one, but it's small."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke kamer?",
+      "en": "Which room?",
+      "items": [
+        {
+          "q": "You sleep here.",
+          "options": [
+            "de slaapkamer",
+            "de keuken",
+            "de gang"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Slapen: in de slaapkamer.",
+            "en": "Sleeping: de slaapkamer."
+          }
+        },
+        {
+          "q": "You cook here.",
+          "options": [
+            "de badkamer",
+            "de keuken",
+            "de zolder"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Koken: in de keuken.",
+            "en": "Cooking: de keuken."
+          }
+        },
+        {
+          "q": "You take a shower here.",
+          "options": [
+            "de woonkamer",
+            "de gang",
+            "de badkamer"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Douchen: in de badkamer.",
+            "en": "Showering: de badkamer."
+          }
+        },
+        {
+          "q": "You sit on the couch and watch TV here.",
+          "options": [
+            "de woonkamer",
+            "de wc",
+            "de zolder"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "In de woonkamer zit je samen.",
+            "en": "The living room."
+          }
+        },
+        {
+          "q": "At the very top, under the roof.",
+          "options": [
+            "de gang",
+            "de zolder",
+            "de keuken"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Onder het dak: de zolder.",
+            "en": "Under the roof: the attic."
+          }
+        },
+        {
+          "q": "You come in the front door and you're in …",
+          "options": [
+            "de gang",
+            "de slaapkamer",
+            "de badkamer"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Achter de voordeur is de gang.",
+            "en": "Behind the front door is the hall."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de goede vorm van hebben of zijn?",
+      "en": "Which form of hebben or zijn?",
+      "items": [
+        {
+          "q": "Mijn flat ___ één slaapkamer.",
+          "options": [
+            "heeft",
+            "hebben",
+            "is"
+          ],
+          "a": 0,
+          "en": "My apartment has one bedroom.",
+          "why": {
+            "nl": "Het huis = het → heeft",
+            "en": "the house = it → heeft"
+          }
+        },
+        {
+          "q": "De slaapkamers ___ boven.",
+          "options": [
+            "is",
+            "zijn",
+            "heeft"
+          ],
+          "a": 1,
+          "en": "The bedrooms are upstairs.",
+          "why": {
+            "nl": "Meer kamers → zijn",
+            "en": "More rooms → zijn"
+          }
+        },
+        {
+          "q": "De keuken ___ beneden.",
+          "options": [
+            "is",
+            "zijn",
+            "hebben"
+          ],
+          "a": 0,
+          "en": "The kitchen is downstairs.",
+          "why": {
+            "nl": "Eén keuken → is",
+            "en": "One kitchen → is"
+          }
+        },
+        {
+          "q": "Jullie ___ twee wc's.",
+          "options": [
+            "heeft",
+            "hebt",
+            "hebben"
+          ],
+          "a": 2,
+          "en": "You have two toilets.",
+          "why": {
+            "nl": "jullie → hebben",
+            "en": "jullie → hebben"
+          }
+        },
+        {
+          "q": "Mijn opa en oma ___ geen garage.",
+          "options": [
+            "heeft",
+            "hebben",
+            "zijn"
+          ],
+          "a": 1,
+          "en": "My grandpa and grandma don't have a garage.",
+          "why": {
+            "nl": "opa en oma = zij → hebben",
+            "en": "grandpa and grandma = they → hebben"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de woonkamer",
+          "the living room"
+        ],
+        [
+          "de keuken",
+          "the kitchen"
+        ],
+        [
+          "de slaapkamer",
+          "the bedroom"
+        ],
+        [
+          "de badkamer",
+          "the bathroom"
+        ],
+        [
+          "de gang",
+          "the hall"
+        ],
+        [
+          "de zolder",
+          "the attic"
+        ],
+        [
+          "boven",
+          "upstairs"
+        ],
+        [
+          "beneden",
+          "downstairs"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "keuken",
+            "is",
+            "beneden"
+          ],
+          "a": [
+            "De keuken is beneden."
+          ],
+          "en": "The kitchen is downstairs."
+        },
+        {
+          "words": [
+            "waar",
+            "is",
+            "de",
+            "wc"
+          ],
+          "a": [
+            "Waar is de wc?"
+          ],
+          "en": "Where is the toilet?"
+        },
+        {
+          "words": [
+            "mijn",
+            "huis",
+            "heeft",
+            "drie",
+            "slaapkamers"
+          ],
+          "a": [
+            "Mijn huis heeft drie slaapkamers."
+          ],
+          "en": "My house has three bedrooms."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask where the toilet is.",
+          "nl": "Waar is de wc?"
+        },
+        {
+          "prompt": "Say: The bedroom is upstairs.",
+          "nl": "De slaapkamer is boven."
+        },
+        {
+          "prompt": "Ask: How many rooms does your house have?",
+          "nl": "Hoeveel kamers heeft je huis?"
+        }
+      ]
+    }
+  ]
+}

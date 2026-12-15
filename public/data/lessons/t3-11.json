@@ -1,0 +1,488 @@
+{
+  "id": "t3-11",
+  "number": "3.11",
+  "nl": "Ik schrijf, wij schrijven",
+  "en": "v becomes f, z becomes s: ik schrijf, ik kies",
+  "goals": [
+    "Make the ik-form of verbs with v or z: schrijven → ik schrijf, kiezen → ik kies",
+    "Use geven, lezen and verhuizen",
+    "Talk about moving house"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "schrijven · ik schrijf",
+          "en": "to write · I write",
+          "say": "SKHREY-vuh · ik SKHREYF"
+        },
+        {
+          "nl": "kiezen · ik kies",
+          "en": "to choose · I choose",
+          "say": "KEE-zuh · ik KEES"
+        },
+        {
+          "nl": "lezen · ik lees",
+          "en": "to read · I read",
+          "say": "LAY-zuh · ik LAYS"
+        },
+        {
+          "nl": "geven · ik geef",
+          "en": "to give · I give",
+          "say": "KHAY-vuh · ik KHAYF"
+        },
+        {
+          "nl": "verhuizen · ik verhuis",
+          "en": "to move (house) · I move",
+          "say": "vur-HOW-zuh · ik vur-HOWS"
+        },
+        {
+          "nl": "het adres",
+          "en": "the address",
+          "say": "ut ah-DRES"
+        },
+        {
+          "nl": "Echt?",
+          "en": "Really?",
+          "say": "EKHT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik schrijf, ik kies",
+      "en": "No v or z at the end",
+      "paragraphs": [
+        "A Dutch word never ends in v or z. So in the ik-form: v → f and z → s.",
+        "schrijven → ik schrijf · geven → ik geef · kiezen → ik kies · lezen → ik lees · verhuizen → ik verhuis.",
+        "Then the normal rules: jij schrijft, hij kiest. With wij/jullie/zij the v and z come back: wij schrijven, wij kiezen.",
+        "Combine with 3.6: le-zen has a long e → ik lees (two e's), ge-ven → ik geef."
+      ],
+      "table": [
+        [
+          "",
+          "schrijven",
+          "kiezen"
+        ],
+        [
+          "ik",
+          "schrijf",
+          "kies"
+        ],
+        [
+          "jij · je",
+          "schrijft",
+          "kiest"
+        ],
+        [
+          "vraag · question",
+          "schrijf jij?",
+          "kies jij?"
+        ],
+        [
+          "u",
+          "schrijft",
+          "kiest"
+        ],
+        [
+          "hij · zij · het",
+          "schrijft",
+          "kiest"
+        ],
+        [
+          "wij · jullie · zij",
+          "schrijven",
+          "kiezen"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik schrijf met een pen.",
+          "en": "I write with a pen."
+        },
+        {
+          "nl": "Welke kleur kies jij?",
+          "en": "Which color do you choose?"
+        },
+        {
+          "nl": "Wij verhuizen in mei.",
+          "en": "We're moving in May."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ik verhuis!",
+      "en": "I'm moving!",
+      "lines": [
+        {
+          "who": "Yara",
+          "nl": "Hoi Sven! Ik verhuis zaterdag.",
+          "en": "Hi Sven! I'm moving on Saturday."
+        },
+        {
+          "who": "Sven",
+          "nl": "Leuk! Waar ga je wonen?",
+          "en": "Great! Where are you going to live?"
+        },
+        {
+          "who": "Yara",
+          "nl": "In Leiden. Ik kies vandaag de kleur voor mijn kamer.",
+          "en": "In Leiden. Today I'm choosing the color for my room."
+        },
+        {
+          "who": "Sven",
+          "nl": "Welke kleur kies je?",
+          "en": "Which color are you choosing?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Groen of blauw. Ik weet het nog niet.",
+          "en": "Green or blue. I don't know yet."
+        },
+        {
+          "who": "Sven",
+          "nl": "Kies groen! Ik geef je een lamp voor je nieuwe huis.",
+          "en": "Choose green! I'll give you a lamp for your new house."
+        },
+        {
+          "who": "Yara",
+          "nl": "Echt? Dank je wel!",
+          "en": "Really? Thank you!"
+        },
+        {
+          "who": "Sven",
+          "nl": "Geef je mij je nieuwe adres?",
+          "en": "Will you give me your new address?"
+        },
+        {
+          "who": "Yara",
+          "nl": "Ja, ik schrijf het op een papiertje.",
+          "en": "Yes, I'll write it on a slip of paper."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Yara verhuist zaterdag.",
+          "a": true,
+          "en": "Yara is moving on Saturday.",
+          "why": {
+            "nl": "Ja: 'Ik verhuis zaterdag.'",
+            "en": "Yes: 'I'm moving on Saturday.'"
+          }
+        },
+        {
+          "q": "Yara gaat in Utrecht wonen.",
+          "a": false,
+          "en": "Yara is going to live in Utrecht.",
+          "why": {
+            "nl": "Nee, in Leiden.",
+            "en": "No, in Leiden."
+          }
+        },
+        {
+          "q": "Yara weet de kleur al.",
+          "a": false,
+          "en": "Yara already knows the color.",
+          "why": {
+            "nl": "Nee: 'Ik weet het nog niet.'",
+            "en": "No: 'I don't know yet.'"
+          }
+        },
+        {
+          "q": "Sven geeft Yara een lamp.",
+          "a": true,
+          "en": "Sven gives Yara a lamp.",
+          "why": {
+            "nl": "Ja, voor haar nieuwe huis.",
+            "en": "Yes, for her new house."
+          }
+        },
+        {
+          "q": "Yara schrijft haar adres op een papiertje.",
+          "a": true,
+          "en": "Yara writes her address on a slip of paper.",
+          "why": {
+            "nl": "Ja, op een papiertje.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de goede vorm?",
+      "en": "Which form is right?",
+      "items": [
+        {
+          "q": "Ik ___ een kaart aan mijn oma.",
+          "options": [
+            "schrijv",
+            "schrijf",
+            "schrijft"
+          ],
+          "a": 1,
+          "en": "I write a card to my grandma.",
+          "why": {
+            "nl": "ik → schrijf (v → f)",
+            "en": "ik → schrijf (v → f)"
+          }
+        },
+        {
+          "q": "Wij ___ een nieuwe bank.",
+          "options": [
+            "kies",
+            "kiest",
+            "kiezen"
+          ],
+          "a": 2,
+          "en": "We're choosing a new couch.",
+          "why": {
+            "nl": "wij → kiezen",
+            "en": "wij → kiezen"
+          }
+        },
+        {
+          "q": "Femke ___ de grijze stoel.",
+          "options": [
+            "kies",
+            "kiest",
+            "kiezen"
+          ],
+          "a": 1,
+          "en": "Femke chooses the gray chair.",
+          "why": {
+            "nl": "Femke = zij → kies + t",
+            "en": "Femke = she → kies + t"
+          }
+        },
+        {
+          "q": "Ik ___ elke dag een beetje Nederlands.",
+          "options": [
+            "lees",
+            "leez",
+            "lezen"
+          ],
+          "a": 0,
+          "en": "I read a little Dutch every day.",
+          "why": {
+            "nl": "ik → lees (z → s)",
+            "en": "ik → lees (z → s)"
+          }
+        },
+        {
+          "q": "Mijn buurman ___ mij een koekje.",
+          "options": [
+            "geef",
+            "geeft",
+            "geven"
+          ],
+          "a": 1,
+          "en": "My neighbor gives me a cookie.",
+          "why": {
+            "nl": "mijn buurman = hij → geef + t",
+            "en": "my neighbor = he → geef + t"
+          }
+        },
+        {
+          "q": "Mijn ouders ___ een tafel voor de keuken.",
+          "options": [
+            "kies",
+            "kiest",
+            "kiezen"
+          ],
+          "a": 2,
+          "en": "My parents are choosing a table for the kitchen.",
+          "why": {
+            "nl": "mijn ouders = zij → kiezen",
+            "en": "my parents = they → kiezen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ een kaartje naar mijn moeder.",
+          "verb": "schrijven",
+          "a": [
+            "schrijf"
+          ],
+          "en": "I write a card to my mother.",
+          "why": {
+            "nl": "ik → schrijf",
+            "en": "ik → schrijf"
+          }
+        },
+        {
+          "q": "De kinderen ___ hun naam.",
+          "verb": "schrijven",
+          "a": [
+            "schrijven"
+          ],
+          "en": "The children write their names.",
+          "why": {
+            "nl": "de kinderen = zij → schrijven",
+            "en": "the children = they → schrijven"
+          }
+        },
+        {
+          "q": "Jij ___ altijd rood.",
+          "verb": "kiezen",
+          "a": [
+            "kiest"
+          ],
+          "en": "You always choose red.",
+          "why": {
+            "nl": "jij → kies + t",
+            "en": "jij → kies + t"
+          }
+        },
+        {
+          "q": "Ik ___ de grijze lamp.",
+          "verb": "kiezen",
+          "a": [
+            "kies"
+          ],
+          "en": "I choose the gray lamp.",
+          "why": {
+            "nl": "ik → kies (z → s)",
+            "en": "ik → kies (z → s)"
+          }
+        },
+        {
+          "q": "Mijn vader ___ elke avond.",
+          "verb": "lezen",
+          "a": [
+            "leest"
+          ],
+          "en": "My father reads every evening.",
+          "why": {
+            "nl": "mijn vader = hij → lees + t",
+            "en": "my father = he → lees + t"
+          }
+        },
+        {
+          "q": "Ik ___ mijn buurvrouw een kopje thee.",
+          "verb": "geven",
+          "a": [
+            "geef"
+          ],
+          "en": "I give my neighbor a cup of tea.",
+          "why": {
+            "nl": "ik → geef (v → f)",
+            "en": "ik → geef (v → f)"
+          }
+        },
+        {
+          "q": "Wanneer ___ jullie?",
+          "verb": "verhuizen",
+          "a": [
+            "verhuizen"
+          ],
+          "en": "When are you moving?",
+          "why": {
+            "nl": "jullie → verhuizen",
+            "en": "jullie → verhuizen"
+          }
+        },
+        {
+          "q": "Ik ___ naar Groningen.",
+          "verb": "verhuizen",
+          "a": [
+            "verhuis"
+          ],
+          "en": "I'm moving to Groningen.",
+          "why": {
+            "nl": "ik → verhuis (z → s)",
+            "en": "ik → verhuis (z → s)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "verhuis",
+            "naar",
+            "Leiden"
+          ],
+          "a": [
+            "Ik verhuis naar Leiden."
+          ],
+          "en": "I'm moving to Leiden."
+        },
+        {
+          "words": [
+            "welke",
+            "kleur",
+            "kies",
+            "jij"
+          ],
+          "a": [
+            "Welke kleur kies jij?"
+          ],
+          "en": "Which color do you choose?"
+        },
+        {
+          "words": [
+            "ik",
+            "schrijf",
+            "mijn",
+            "adres",
+            "op",
+            "het",
+            "papier"
+          ],
+          "a": [
+            "Ik schrijf mijn adres op het papier."
+          ],
+          "en": "I write my address on the paper."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm moving on Saturday.",
+          "nl": "Ik verhuis zaterdag."
+        },
+        {
+          "prompt": "Ask: Which color do you choose?",
+          "nl": "Welke kleur kies jij?"
+        },
+        {
+          "prompt": "Say: I'm reading a book.",
+          "nl": "Ik lees een boek."
+        }
+      ]
+    }
+  ]
+}

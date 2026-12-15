@@ -1,0 +1,564 @@
+{
+  "id": "t3-07",
+  "number": "3.7",
+  "nl": "De kleuren",
+  "en": "Colors",
+  "goals": [
+    "Name eleven colors",
+    "Ask and answer: Welke kleur is de bank? De bank is blauw.",
+    "See when a color gets an -e: de blauwe bank"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Kleuren",
+      "en": "Colors",
+      "items": [
+        {
+          "nl": "de kleur",
+          "en": "the color",
+          "say": "duh KLUR"
+        },
+        {
+          "nl": "rood",
+          "en": "red",
+          "say": "ROHT"
+        },
+        {
+          "nl": "oranje",
+          "en": "orange",
+          "say": "oh-RAHN-yuh"
+        },
+        {
+          "nl": "geel",
+          "en": "yellow",
+          "say": "KHAYL"
+        },
+        {
+          "nl": "groen",
+          "en": "green",
+          "say": "KHROON"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue",
+          "say": "BLOW"
+        },
+        {
+          "nl": "paars",
+          "en": "purple",
+          "say": "PAAHRS"
+        },
+        {
+          "nl": "roze",
+          "en": "pink",
+          "say": "RAW-zuh"
+        },
+        {
+          "nl": "wit",
+          "en": "white",
+          "say": "VIT"
+        },
+        {
+          "nl": "zwart",
+          "en": "black",
+          "say": "ZVAHRT"
+        },
+        {
+          "nl": "grijs",
+          "en": "gray",
+          "say": "KHREYS"
+        },
+        {
+          "nl": "bruin",
+          "en": "brown",
+          "say": "BROWN"
+        },
+        {
+          "nl": "Welke kleur is …?",
+          "en": "What color is …?",
+          "say": "VEL-kuh KLUR is"
+        },
+        {
+          "nl": "mijn lievelingskleur",
+          "en": "my favorite color",
+          "say": "mein LEE-vuh-lings-klur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn kamer",
+      "en": "My room",
+      "lines": [
+        {
+          "who": "Joris",
+          "nl": "Mijn kamer heeft veel kleuren.",
+          "en": "My room has lots of colors."
+        },
+        {
+          "who": "Joris",
+          "nl": "De muren zijn wit.",
+          "en": "The walls are white."
+        },
+        {
+          "who": "Joris",
+          "nl": "Mijn bed is groen en de kast is zwart.",
+          "en": "My bed is green and the closet is black."
+        },
+        {
+          "who": "Joris",
+          "nl": "Ik heb een rode bank en een gele lamp.",
+          "en": "I have a red couch and a yellow lamp."
+        },
+        {
+          "who": "Joris",
+          "nl": "De deur is blauw.",
+          "en": "The door is blue."
+        },
+        {
+          "who": "Joris",
+          "nl": "Mijn lievelingskleur is paars. Maar ik heb niets paars!",
+          "en": "My favorite color is purple. But I don't have anything purple!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De bank is blauw — de blauwe bank",
+      "en": "When does a color get -e?",
+      "paragraphs": [
+        "After is/zijn the color stays the same: De bank is blauw. De stoelen zijn zwart.",
+        "Before a word it usually gets -e: de blauwe bank, een blauwe bank, de zwarte stoelen.",
+        "Not with een + a het-word: een wit bed, een groen huis (but: het witte bed).",
+        "Spelling follows the vowel rules: rood → rode, geel → gele (long, one letter), wit → witte (short, double t). Oranje and roze never change.",
+        "Oranje is the color of the Dutch royal family and the national teams — on Koningsdag (King's Day, 27 April) the whole country wears orange."
+      ],
+      "examples": [
+        {
+          "nl": "Welke kleur is de bank?",
+          "en": "What color is the couch?"
+        },
+        {
+          "nl": "Ik heb een rode fiets.",
+          "en": "I have a red bike."
+        },
+        {
+          "nl": "Het huis heeft een groene deur.",
+          "en": "The house has a green door."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De muren van Joris zijn wit.",
+          "a": true,
+          "en": "Joris's walls are white.",
+          "why": {
+            "nl": "Ja: 'De muren zijn wit.'",
+            "en": "Yes: 'The walls are white.'"
+          }
+        },
+        {
+          "q": "Het bed is zwart.",
+          "a": false,
+          "en": "The bed is black.",
+          "why": {
+            "nl": "Nee, het bed is groen. De kast is zwart.",
+            "en": "No, the bed is green; the closet is black."
+          }
+        },
+        {
+          "q": "Joris heeft een rode bank.",
+          "a": true,
+          "en": "Joris has a red couch.",
+          "why": {
+            "nl": "Ja, een rode bank.",
+            "en": "Yes, a red couch."
+          }
+        },
+        {
+          "q": "De lamp is blauw.",
+          "a": false,
+          "en": "The lamp is blue.",
+          "why": {
+            "nl": "Nee, de lamp is geel.",
+            "en": "No, the lamp is yellow."
+          }
+        },
+        {
+          "q": "Zijn lievelingskleur is paars.",
+          "a": true,
+          "en": "His favorite color is purple.",
+          "why": {
+            "nl": "Ja, paars.",
+            "en": "Yes, purple."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke kleur hoor je?",
+      "en": "Which color do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "rood",
+          "options": [
+            "rood",
+            "roze",
+            "oranje"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "geel",
+          "options": [
+            "groen",
+            "geel",
+            "grijs"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bruin",
+          "options": [
+            "blauw",
+            "bruin",
+            "grijs"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zwart",
+          "options": [
+            "wit",
+            "zwart",
+            "paars"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "paars",
+          "options": [
+            "paars",
+            "roze",
+            "rood"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "grijs",
+          "options": [
+            "groen",
+            "geel",
+            "grijs"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "roze",
+          "options": [
+            "rood",
+            "roze",
+            "oranje"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "rood",
+          "red"
+        ],
+        [
+          "oranje",
+          "orange"
+        ],
+        [
+          "geel",
+          "yellow"
+        ],
+        [
+          "groen",
+          "green"
+        ],
+        [
+          "blauw",
+          "blue"
+        ],
+        [
+          "paars",
+          "purple"
+        ],
+        [
+          "roze",
+          "pink"
+        ],
+        [
+          "wit",
+          "white"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke kleur?",
+      "en": "Which color?",
+      "items": [
+        {
+          "q": "Melk is …",
+          "options": [
+            "wit",
+            "zwart",
+            "groen"
+          ],
+          "a": 0,
+          "en": "Milk is …",
+          "why": {
+            "nl": "Melk is wit.",
+            "en": "Milk is white."
+          }
+        },
+        {
+          "q": "Gras in de tuin is …",
+          "options": [
+            "paars",
+            "groen",
+            "roze"
+          ],
+          "a": 1,
+          "en": "Grass in the garden is …",
+          "why": {
+            "nl": "Gras is groen.",
+            "en": "Grass is green."
+          }
+        },
+        {
+          "q": "Blauw + rood = …",
+          "options": [
+            "oranje",
+            "paars",
+            "bruin"
+          ],
+          "a": 1,
+          "en": "Blue + red = …",
+          "why": {
+            "nl": "Blauw en rood samen: paars.",
+            "en": "Blue and red make purple."
+          }
+        },
+        {
+          "q": "Rood + wit = …",
+          "options": [
+            "roze",
+            "grijs",
+            "geel"
+          ],
+          "a": 0,
+          "en": "Red + white = …",
+          "why": {
+            "nl": "Rood en wit samen: roze.",
+            "en": "Red and white make pink."
+          }
+        },
+        {
+          "q": "Zwart + wit = …",
+          "options": [
+            "bruin",
+            "grijs",
+            "blauw"
+          ],
+          "a": 1,
+          "en": "Black + white = …",
+          "why": {
+            "nl": "Zwart en wit samen: grijs.",
+            "en": "Black and white make gray."
+          }
+        },
+        {
+          "q": "Geel + blauw = …",
+          "options": [
+            "groen",
+            "rood",
+            "oranje"
+          ],
+          "a": 0,
+          "en": "Yellow + blue = …",
+          "why": {
+            "nl": "Geel en blauw samen: groen.",
+            "en": "Yellow and blue make green."
+          }
+        },
+        {
+          "q": "Op Koningsdag dragen veel mensen …",
+          "options": [
+            "oranje",
+            "grijs",
+            "bruin"
+          ],
+          "a": 0,
+          "en": "On King's Day many people wear …",
+          "why": {
+            "nl": "Oranje! De kleur van Nederland.",
+            "en": "Orange — the Dutch color."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Met of zonder -e?",
+      "en": "With or without -e?",
+      "items": [
+        {
+          "q": "De bank is ___.",
+          "options": [
+            "blauw",
+            "blauwe"
+          ],
+          "a": 0,
+          "en": "The couch is blue.",
+          "why": {
+            "nl": "Na is: geen -e.",
+            "en": "After is: no -e."
+          }
+        },
+        {
+          "q": "Ik heb een ___ fiets.",
+          "options": [
+            "rood",
+            "rode"
+          ],
+          "a": 1,
+          "en": "I have a red bike.",
+          "why": {
+            "nl": "Voor een de-woord: rode (één o).",
+            "en": "Before a de-word: rode (one o)."
+          }
+        },
+        {
+          "q": "Wij hebben een ___ huis.",
+          "options": [
+            "groen",
+            "groene"
+          ],
+          "a": 0,
+          "en": "We have a green house.",
+          "why": {
+            "nl": "een + het-woord: geen -e.",
+            "en": "een + het-word: no -e."
+          }
+        },
+        {
+          "q": "De ___ stoelen staan in de keuken.",
+          "options": [
+            "zwart",
+            "zwarte"
+          ],
+          "a": 1,
+          "en": "The black chairs are in the kitchen.",
+          "why": {
+            "nl": "de + kleur + woord: -e.",
+            "en": "de + color + word: -e."
+          }
+        },
+        {
+          "q": "Het bed is ___.",
+          "options": [
+            "wit",
+            "witte"
+          ],
+          "a": 0,
+          "en": "The bed is white.",
+          "why": {
+            "nl": "Na is: geen -e.",
+            "en": "After is: no -e."
+          }
+        },
+        {
+          "q": "Ik zie een ___ lamp.",
+          "options": [
+            "oranje",
+            "oranjee"
+          ],
+          "a": 0,
+          "en": "I see an orange lamp.",
+          "why": {
+            "nl": "Oranje verandert nooit.",
+            "en": "Oranje never changes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden met de letters",
+      "en": "Make the right words with the letters",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "rood",
+          "hint": "red"
+        },
+        {
+          "a": "geel",
+          "hint": "yellow"
+        },
+        {
+          "a": "blauw",
+          "hint": "blue"
+        },
+        {
+          "a": "zwart",
+          "hint": "black"
+        },
+        {
+          "a": "grijs",
+          "hint": "gray"
+        },
+        {
+          "a": "oranje",
+          "hint": "orange"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what color the couch is.",
+          "nl": "Welke kleur is de bank?"
+        },
+        {
+          "prompt": "Say your favorite color is blue.",
+          "nl": "Mijn lievelingskleur is blauw."
+        },
+        {
+          "prompt": "Say: My bike is black.",
+          "nl": "Mijn fiets is zwart."
+        }
+      ]
+    }
+  ]
+}

@@ -227,6 +227,105 @@
       ]
     },
     {
+      "id": 3,
+      "level": "A1",
+      "nl": "Wonen",
+      "en": "Living — house and rooms, furniture, colors, the neighborhood, renting",
+      "lessons": [
+        {
+          "id": "t3-01",
+          "number": "3.1",
+          "nl": "Het huis",
+          "en": "The house",
+          "ready": true
+        },
+        {
+          "id": "t3-02",
+          "number": "3.2",
+          "nl": "Ik zeg, wij zeggen",
+          "en": "Verbs with a short vowel: ik zeg, wij zeggen",
+          "ready": true
+        },
+        {
+          "id": "t3-03",
+          "number": "3.3",
+          "nl": "De kamers",
+          "en": "The rooms",
+          "ready": true
+        },
+        {
+          "id": "t3-04",
+          "number": "3.4",
+          "nl": "Ik wil me graag voorstellen",
+          "en": "Meeting the neighbors",
+          "ready": true
+        },
+        {
+          "id": "t3-05",
+          "number": "3.5",
+          "nl": "De meubels",
+          "en": "Furniture",
+          "ready": true
+        },
+        {
+          "id": "t3-06",
+          "number": "3.6",
+          "nl": "Ik woon, wij wonen",
+          "en": "Verbs with a long vowel: ik woon, wij wonen",
+          "ready": true
+        },
+        {
+          "id": "t3-07",
+          "number": "3.7",
+          "nl": "De kleuren",
+          "en": "Colors",
+          "ready": true
+        },
+        {
+          "id": "t3-08",
+          "number": "3.8",
+          "nl": "De buurt",
+          "en": "The neighborhood",
+          "ready": true
+        },
+        {
+          "id": "t3-09",
+          "number": "3.9",
+          "nl": "Eerste, tweede, derde",
+          "en": "First, second, third",
+          "ready": true
+        },
+        {
+          "id": "t3-10",
+          "number": "3.10",
+          "nl": "Te huur",
+          "en": "For rent",
+          "ready": true
+        },
+        {
+          "id": "t3-11",
+          "number": "3.11",
+          "nl": "Ik schrijf, wij schrijven",
+          "en": "v becomes f, z becomes s: ik schrijf, ik kies",
+          "ready": true
+        },
+        {
+          "id": "t3-12",
+          "number": "3.12",
+          "nl": "Ik ben mijn sleutel vergeten",
+          "en": "I forgot my key",
+          "ready": true
+        },
+        {
+          "id": "t3-13",
+          "number": "3.13",
+          "nl": "Zinnen maken (1)",
+          "en": "Making sentences (1): the verb in second place",
+          "ready": true
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

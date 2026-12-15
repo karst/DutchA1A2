@@ -1,0 +1,423 @@
+{
+  "id": "t3-13",
+  "number": "3.13",
+  "nl": "Zinnen maken (1)",
+  "en": "Making sentences (1): the verb in second place",
+  "goals": [
+    "Build a normal sentence: who/what + verb + the rest",
+    "Know the rule: the verb is always in the second place",
+    "Put words in the right order"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de zin · de zinnen",
+          "en": "the sentence · the sentences",
+          "say": "duh ZIN · duh ZIN-nuh"
+        },
+        {
+          "nl": "de hoofdzin",
+          "en": "the main clause",
+          "say": "duh HOHFT-zin"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "the verb",
+          "say": "ut VERK-vohrt"
+        },
+        {
+          "nl": "wie of wat",
+          "en": "who or what",
+          "say": "VEE of VAHT"
+        },
+        {
+          "nl": "de plaats",
+          "en": "the place · the position",
+          "say": "duh PLAAHTS"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het werkwoord op de tweede plaats",
+      "en": "The verb in second place",
+      "paragraphs": [
+        "A normal sentence is a hoofdzin. The werkwoord (verb) is ALWAYS in the second place. Place 1 is who or what (Ik, Mijn zus, De buren) — that can be more than one word!",
+        "Then comes the rest: when, what, where.",
+        "Coming up later: when place 1 is something else, the verb still stays second and ik moves behind it: Morgen kom ik. (English says 'Tomorrow I come' — Dutch doesn't!)"
+      ],
+      "table": [
+        [
+          "1 · wie of wat",
+          "2 · werkwoord",
+          "3 · rest"
+        ],
+        [
+          "Ik",
+          "woon",
+          "in een flat."
+        ],
+        [
+          "Mijn zus",
+          "drinkt",
+          "geen koffie."
+        ],
+        [
+          "De buren",
+          "zijn",
+          "heel aardig."
+        ],
+        [
+          "Wij",
+          "hebben",
+          "een grote tuin."
+        ],
+        [
+          "Sanne",
+          "zoekt",
+          "haar sleutel."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Thijs belt zijn moeder.",
+          "en": "Thijs calls his mother."
+        },
+        {
+          "nl": "Het huis heeft drie kamers.",
+          "en": "The house has three rooms."
+        },
+        {
+          "nl": "De lamp staat op de tafel.",
+          "en": "The lamp is on the table."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een dag thuis",
+      "en": "A day at home",
+      "lines": [
+        {
+          "nl": "Ik woon in een klein huis.",
+          "en": "I live in a small house."
+        },
+        {
+          "nl": "Mijn huis heeft een mooie tuin.",
+          "en": "My house has a beautiful garden."
+        },
+        {
+          "nl": "Ik zit vaak in de tuin.",
+          "en": "I often sit in the garden."
+        },
+        {
+          "nl": "Mijn buurvrouw komt op zaterdag.",
+          "en": "My neighbor comes on Saturday."
+        },
+        {
+          "nl": "We drinken samen een kopje koffie.",
+          "en": "We have a cup of coffee together."
+        },
+        {
+          "nl": "Het is heel gezellig.",
+          "en": "It's very cozy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is het werkwoord?",
+      "en": "Which word is the verb?",
+      "items": [
+        {
+          "q": "Ik woon in Utrecht.",
+          "options": [
+            "Ik",
+            "woon",
+            "Utrecht"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "woon = het werkwoord, op plaats 2.",
+            "en": "woon is the verb, in place 2."
+          }
+        },
+        {
+          "q": "Sanne zoekt haar tas.",
+          "options": [
+            "Sanne",
+            "zoekt",
+            "tas"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "zoekt = het werkwoord.",
+            "en": "zoekt is the verb."
+          }
+        },
+        {
+          "q": "Wij kijken naar de tv.",
+          "options": [
+            "Wij",
+            "kijken",
+            "tv"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "kijken = het werkwoord.",
+            "en": "kijken is the verb."
+          }
+        },
+        {
+          "q": "Mo en Jesse verhuizen naar Delft.",
+          "options": [
+            "Jesse",
+            "verhuizen",
+            "Delft"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Mo en Jesse = plaats 1. verhuizen = plaats 2.",
+            "en": "Mo en Jesse is place 1; verhuizen is place 2."
+          }
+        },
+        {
+          "q": "De keuken is beneden.",
+          "options": [
+            "keuken",
+            "is",
+            "beneden"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "is = het werkwoord.",
+            "en": "is is the verb."
+          }
+        },
+        {
+          "q": "Mijn buurvrouw drinkt thee.",
+          "options": [
+            "buurvrouw",
+            "drinkt",
+            "thee"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Mijn buurvrouw = plaats 1. drinkt = plaats 2.",
+            "en": "Mijn buurvrouw is place 1; drinkt is place 2."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik woon in een groot huis.",
+            "Ik in een groot huis woon."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het werkwoord (woon) staat op plaats 2.",
+            "en": "The verb (woon) goes second."
+          }
+        },
+        {
+          "options": [
+            "Geel de lamp is.",
+            "De lamp is geel."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "De lamp = plaats 1, is = plaats 2.",
+            "en": "De lamp first, then is."
+          }
+        },
+        {
+          "options": [
+            "Lieke zit op het balkon.",
+            "Lieke op het balkon zit."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zit op plaats 2.",
+            "en": "zit goes second."
+          }
+        },
+        {
+          "options": [
+            "Wij een flat huren.",
+            "Wij huren een flat."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "huren op plaats 2.",
+            "en": "huren goes second."
+          }
+        },
+        {
+          "options": [
+            "Mijn tas ligt op de stoel.",
+            "Op de stoel mijn tas ligt."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Mijn tas = plaats 1, ligt = plaats 2.",
+            "en": "Mijn tas first, then ligt."
+          }
+        },
+        {
+          "options": [
+            "Een rode fiets Thijs heeft.",
+            "Thijs heeft een rode fiets."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Thijs = plaats 1, heeft = plaats 2.",
+            "en": "Thijs first, then heeft."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "woont",
+            "Lieke",
+            "in",
+            "een",
+            "dorp"
+          ],
+          "a": [
+            "Lieke woont in een dorp."
+          ],
+          "en": "Lieke lives in a village."
+        },
+        {
+          "words": [
+            "belt",
+            "zijn",
+            "zus",
+            "Daan"
+          ],
+          "a": [
+            "Daan belt zijn zus."
+          ],
+          "en": "Daan calls his sister."
+        },
+        {
+          "words": [
+            "Mo",
+            "en",
+            "Jesse",
+            "in",
+            "Delft",
+            "wonen"
+          ],
+          "a": [
+            "Mo en Jesse wonen in Delft."
+          ],
+          "en": "Mo and Jesse live in Delft."
+        },
+        {
+          "words": [
+            "ik",
+            "met",
+            "een",
+            "pen",
+            "schrijf"
+          ],
+          "a": [
+            "Ik schrijf met een pen."
+          ],
+          "en": "I write with a pen."
+        },
+        {
+          "words": [
+            "op",
+            "het",
+            "balkon",
+            "Sanne",
+            "zit"
+          ],
+          "a": [
+            "Sanne zit op het balkon."
+          ],
+          "en": "Sanne is sitting on the balcony."
+        },
+        {
+          "words": [
+            "de",
+            "buren",
+            "heel",
+            "aardig",
+            "zijn"
+          ],
+          "a": [
+            "De buren zijn heel aardig."
+          ],
+          "en": "The neighbors are very nice."
+        },
+        {
+          "words": [
+            "is",
+            "de",
+            "keuken",
+            "beneden"
+          ],
+          "a": [
+            "De keuken is beneden."
+          ],
+          "en": "The kitchen is downstairs."
+        },
+        {
+          "words": [
+            "thee",
+            "Noa",
+            "drinkt"
+          ],
+          "a": [
+            "Noa drinkt thee."
+          ],
+          "en": "Noa drinks tea."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I live in an apartment. My apartment has a balcony.",
+          "nl": "Ik woon in een flat. Mijn flat heeft een balkon."
+        },
+        {
+          "prompt": "Say where you sit at home.",
+          "nl": "Ik zit op de bank."
+        },
+        {
+          "prompt": "Say what your neighbor is like.",
+          "nl": "Mijn buurman is aardig."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": "t3-10",
+  "number": "3.10",
+  "nl": "Te huur",
+  "en": "For rent",
+  "goals": [
+    "Read a simple rental ad: plaats, aantal kamers, prijs",
+    "Say prices with honderd: zevenhonderdvijftig euro",
+    "Use zoeken, huren, druk, rustig, zonder"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "zoeken · ik zoek",
+          "en": "to look for · I look for",
+          "say": "ZOO-kuh · ik ZOOK"
+        },
+        {
+          "nl": "huren · ik huur",
+          "en": "to rent · I rent",
+          "say": "HEW-ruh · ik HEWR"
+        },
+        {
+          "nl": "te huur",
+          "en": "for rent",
+          "say": "tuh HEWR"
+        },
+        {
+          "nl": "de huur",
+          "en": "the rent",
+          "say": "duh HEWR"
+        },
+        {
+          "nl": "de prijs",
+          "en": "the price",
+          "say": "duh PREYS"
+        },
+        {
+          "nl": "per maand",
+          "en": "per month · a month",
+          "say": "per MAAHNT"
+        },
+        {
+          "nl": "het aantal",
+          "en": "the number (of)",
+          "say": "ut AAHN-tahl"
+        },
+        {
+          "nl": "de plaats",
+          "en": "the place · the town",
+          "say": "duh PLAAHTS"
+        },
+        {
+          "nl": "zonder",
+          "en": "without",
+          "say": "ZON-dur"
+        },
+        {
+          "nl": "nu",
+          "en": "now",
+          "say": "NEW"
+        },
+        {
+          "nl": "druk",
+          "en": "busy · crowded",
+          "say": "DRUHK"
+        },
+        {
+          "nl": "rustig",
+          "en": "quiet · calm",
+          "say": "RUHS-tukh"
+        },
+        {
+          "nl": "het internet",
+          "en": "the internet",
+          "say": "ut IN-tur-net"
+        },
+        {
+          "nl": "honderd",
+          "en": "a hundred",
+          "say": "HON-durt"
+        },
+        {
+          "nl": "nog",
+          "en": "still",
+          "say": "NOKH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Honderd",
+      "en": "Hundreds",
+      "paragraphs": [
+        "Just like English, but in one word and without 'one': 100 = honderd (not 'één honderd').",
+        "Prices: € 750,- per maand = zevenhonderdvijftig euro per maand. The ,- means 'no cents'. Dutch uses a comma for cents: € 7,50 = zeven euro vijftig."
+      ],
+      "table": [
+        [
+          "",
+          ""
+        ],
+        [
+          "100",
+          "honderd"
+        ],
+        [
+          "200",
+          "tweehonderd"
+        ],
+        [
+          "450",
+          "vierhonderdvijftig"
+        ],
+        [
+          "750",
+          "zevenhonderdvijftig"
+        ],
+        [
+          "900",
+          "negenhonderd"
+        ],
+        [
+          "1000",
+          "duizend"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Fleur zoekt een flat",
+      "en": "Fleur is looking for an apartment",
+      "lines": [
+        {
+          "nl": "Fleur woont nu in een dorp.",
+          "en": "Fleur lives in a village now."
+        },
+        {
+          "nl": "Het dorp is heel rustig, maar er zijn weinig winkels.",
+          "en": "The village is very quiet, but there are few shops."
+        },
+        {
+          "nl": "Fleur wil in de stad wonen.",
+          "en": "Fleur wants to live in the city."
+        },
+        {
+          "nl": "Ze zoekt een flat te huur in Utrecht.",
+          "en": "She's looking for an apartment for rent in Utrecht."
+        },
+        {
+          "nl": "Op internet ziet ze een flat met twee kamers.",
+          "en": "On the internet she sees an apartment with two rooms."
+        },
+        {
+          "nl": "De flat heeft geen balkon, maar wel een lift.",
+          "en": "The apartment has no balcony, but it does have an elevator."
+        },
+        {
+          "nl": "De huur is negenhonderd euro per maand.",
+          "en": "The rent is nine hundred euros a month."
+        },
+        {
+          "nl": "Fleur belt: 'Goedemiddag, is de flat nog te huur?'",
+          "en": "Fleur calls: 'Good afternoon, is the apartment still for rent?'"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "TE HUUR",
+      "en": "FOR RENT",
+      "paragraphs": [
+        "The ad Fleur finds (a made-up street)."
+      ],
+      "table": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Plaats",
+          "Utrecht"
+        ],
+        [
+          "Straat",
+          "Lindelaan 18"
+        ],
+        [
+          "Verdieping",
+          "3e"
+        ],
+        [
+          "Aantal kamers",
+          "2"
+        ],
+        [
+          "Prijs",
+          "€ 900,- per maand"
+        ],
+        [
+          "Balkon",
+          "nee"
+        ],
+        [
+          "Lift",
+          "ja"
+        ],
+        [
+          "Internet",
+          "ja"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fleur woont nu in de stad.",
+          "a": false,
+          "en": "Fleur lives in the city now.",
+          "why": {
+            "nl": "Nee, ze woont nu in een dorp.",
+            "en": "No, she lives in a village now."
+          }
+        },
+        {
+          "q": "In het dorp zijn weinig winkels.",
+          "a": true,
+          "en": "There are few shops in the village.",
+          "why": {
+            "nl": "Ja, weinig winkels.",
+            "en": "Yes, few shops."
+          }
+        },
+        {
+          "q": "De flat heeft drie kamers.",
+          "a": false,
+          "en": "The apartment has three rooms.",
+          "why": {
+            "nl": "Nee, twee kamers.",
+            "en": "No, two rooms."
+          }
+        },
+        {
+          "q": "De flat heeft een balkon.",
+          "a": false,
+          "en": "The apartment has a balcony.",
+          "why": {
+            "nl": "Nee, geen balkon, wel een lift.",
+            "en": "No balcony, but an elevator."
+          }
+        },
+        {
+          "q": "De huur is € 900,- per maand.",
+          "a": true,
+          "en": "The rent is €900 a month.",
+          "why": {
+            "nl": "Ja, negenhonderd euro.",
+            "en": "Yes, nine hundred euros."
+          }
+        },
+        {
+          "q": "De flat is op de derde verdieping.",
+          "a": true,
+          "en": "The apartment is on the third floor.",
+          "why": {
+            "nl": "Ja: verdieping 3e.",
+            "en": "Yes: 3rd floor (Dutch counting)."
+          }
+        },
+        {
+          "q": "Er is geen lift.",
+          "a": false,
+          "en": "There's no elevator.",
+          "why": {
+            "nl": "Nee, er is wel een lift.",
+            "en": "No, there is an elevator."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat is de prijs?",
+      "en": "What's the price?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "zevenhonderdvijftig euro",
+          "options": [
+            "€ 570",
+            "€ 750",
+            "€ 715"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "negenhonderd euro",
+          "options": [
+            "€ 19",
+            "€ 90",
+            "€ 900"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "vierhonderdvijfentwintig euro",
+          "options": [
+            "€ 425",
+            "€ 452",
+            "€ 245"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zeshonderd euro",
+          "options": [
+            "€ 600",
+            "€ 700",
+            "€ 16"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "achthonderddertig euro",
+          "options": [
+            "€ 813",
+            "€ 830",
+            "€ 380"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wij ___ een huis met drie slaapkamers.",
+          "options": [
+            "zoeken",
+            "zonder",
+            "druk"
+          ],
+          "a": 0,
+          "en": "We're looking for a house with three bedrooms.",
+          "why": {
+            "nl": "Een huis zoeken = looking for a house.",
+            "en": "zoeken = to look for."
+          }
+        },
+        {
+          "q": "Het is ___ acht uur. De les begint!",
+          "options": [
+            "nu",
+            "per",
+            "prijs"
+          ],
+          "a": 0,
+          "en": "It's eight o'clock now. The lesson is starting!",
+          "why": {
+            "nl": "nu = now.",
+            "en": "now = nu."
+          }
+        },
+        {
+          "q": "Op zaterdag zijn er veel mensen in de winkels. Het is ___.",
+          "options": [
+            "druk",
+            "rustig",
+            "zonder"
+          ],
+          "a": 0,
+          "en": "On Saturday there are lots of people in the shops. It's busy.",
+          "why": {
+            "nl": "Veel mensen = druk.",
+            "en": "Lots of people = busy: druk."
+          }
+        },
+        {
+          "q": "Een dorp is vaak ___: weinig mensen, weinig auto's.",
+          "options": [
+            "rustig",
+            "druk",
+            "nu"
+          ],
+          "a": 0,
+          "en": "A village is often quiet: few people, few cars.",
+          "why": {
+            "nl": "Weinig mensen = rustig.",
+            "en": "Few people = quiet: rustig."
+          }
+        },
+        {
+          "q": "Ik betaal € 700,- ___ maand.",
+          "options": [
+            "per",
+            "nu",
+            "te"
+          ],
+          "a": 0,
+          "en": "I pay €700 a month.",
+          "why": {
+            "nl": "per maand = a month.",
+            "en": "a month = per maand."
+          }
+        },
+        {
+          "q": "Wat is de ___? — € 400,-.",
+          "options": [
+            "prijs",
+            "plaats",
+            "aantal"
+          ],
+          "a": 0,
+          "en": "What's the price? — €400.",
+          "why": {
+            "nl": "Euro's: de prijs.",
+            "en": "Euros: the price."
+          }
+        },
+        {
+          "q": "Ik drink koffie ___ suiker.",
+          "options": [
+            "zonder",
+            "zoeken",
+            "rustig"
+          ],
+          "a": 0,
+          "en": "I drink coffee without sugar.",
+          "why": {
+            "nl": "zonder = without.",
+            "en": "without = zonder."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik zoek een flat met een lift.",
+            "Ik zonder een flat met een lift."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik zoek = I'm looking for.",
+            "en": "zoek = look for."
+          }
+        },
+        {
+          "options": [
+            "De straat is heel huur.",
+            "De straat is heel rustig."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een straat kan rustig zijn.",
+            "en": "A street can be quiet: rustig."
+          }
+        },
+        {
+          "options": [
+            "Wat is de prijs van het huis?",
+            "Wat is de nu van het huis?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de prijs = the price.",
+            "en": "the price = de prijs."
+          }
+        },
+        {
+          "options": [
+            "Het per slaapkamers is twee.",
+            "Het aantal slaapkamers is twee."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "het aantal = the number of.",
+            "en": "the number of = het aantal."
+          }
+        },
+        {
+          "options": [
+            "Wij huren een kamer in Delft.",
+            "Wij te huren een kamer in Delft."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wij huren = we rent.",
+            "en": "we rent = wij huren."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm looking for an apartment.",
+          "nl": "Ik zoek een flat."
+        },
+        {
+          "prompt": "Ask: Is the house still for rent?",
+          "nl": "Is het huis nog te huur?"
+        },
+        {
+          "prompt": "Ask what the rent is a month.",
+          "nl": "Wat is de huur per maand?"
+        },
+        {
+          "prompt": "Say the price: €750.",
+          "nl": "Zevenhonderdvijftig euro."
+        }
+      ]
+    }
+  ]
+}
