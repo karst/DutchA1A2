@@ -204,3 +204,11 @@
 .st-gate__num { font-size: 19px; font-weight: 800; fill: var(--md-sys-color-on-surface); }
 .st-lm { margin: 0; padding-left: 1.2em; }
 .st-board__table td { vertical-align: top; }
+
+.st-badge--ic { background: #ffc917; color: #003082; }
+.st-badge--spr { background: #ffffff; color: #003082; outline: 1.5px solid #ffc917; }
+.st-badge--q { color: #fff; }
+.st-badge--q-groen { background: #2e8b3d; }
+.st-badge--q-blauw { background: #1d5fb8; }
+.st-badge--q-paars { background: #7b3fa0; }
+.st-badge--q-oranje { background: #e3700f; }

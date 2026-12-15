@@ -20,12 +20,20 @@
     let gVeh, gPlayer;
 
     /* ---------------- platforms at a stop ---------------- */
+    // Platforms by direction. Metro: one line per direction (+ the 51/53/54 platform at Centraal Station).
+    // Tram: trams 20, 21 and 22 all run Centrumzijde ⇄ P+R Science Park; towards the city 20 and 21 go on to Nieuwegein-Zuid / IJsselstein-Zuid.
+    const towards = (dir) => (dir > 0 ? S[LAST].nl : D.lines ? "Centraal Station" : S[0].nl);
     function platformsAt(i) {
       const list = [];
-      if (i < LAST) list.push({ line: D.line, to: S[LAST].nl, dir: 1 });
-      if (i > 0) list.push({ line: D.line, to: S[0].nl, dir: -1 });
-      if (D.others && S[i].train && (id === "tram" ? i === 0 : S[i].nl === "Centraal Station")) D.others.forEach((o) => list.push({ line: o.nr, to: o.to, dir: 0 }));
+      if (i < LAST) list.push({ dir: 1, label: `${D.lines ? "" : D.line + "  "}richting ${towards(1)}` });
+      if (i > 0) list.push({ dir: -1, label: `${D.lines ? "" : D.line + "  "}richting ${towards(-1)}` });
+      if (D.others && S[i].nl === "Centraal Station") list.push({ dir: 0, label: D.others.map((o) => o.nr).join(" · "), others: D.others });
       return U.shuffle(list).map((p, k) => ({ ...p, n: k + 1 }));
+    }
+    function vehicleFor(p) {
+      if (p.others) { const o = U.pick(p.others); return { line: o.nr, to: o.to }; }
+      if (D.lines) { const o = U.pick(D.lines[p.dir > 0 ? "up" : "down"]); return { line: o.nr, to: o.to }; }
+      return { line: D.line, to: towards(p.dir) };
     }
     const Y0 = 150, GAP = 108;
     const platY = (k) => Y0 + k * GAP;
@@ -46,7 +54,7 @@
         U.svgText(map, 90, y + 12, `${k + 1}`, "st-island__label");
         const sign = U.svgEl("g", { class: "st-psign" }, map);
         U.svgEl("rect", { x: 330, y: y - 10, width: 260, height: 32, rx: 8 }, sign);
-        U.svgText(sign, 342, y + 12, `${p.line}  ${p.dir ? "richting " : ""}${p.to}`, "st-psign__text");
+        U.svgText(sign, 342, y + 12, p.label, "st-psign__text");
         const r = U.svgEl("rect", { x: 60, y: y - 56, width: 935, height: 86, class: "st-hit", "data-spot": `p${k + 1}` }, map);
         r.addEventListener("click", () => (G.round && G.round.player.at === `p${k + 1}` && !G.round.player.path && vehHere(G.round) ? getOn(G) : G.walkTo(`p${k + 1}`)));
       });
@@ -62,7 +70,7 @@
       const x0 = 70, x1 = 930, step = (x1 - x0) / Math.max(1, order.length - 1);
       R.ride.xs = order.map((_, k) => x0 + k * step);
       U.svgEl("rect", { x: 8, y: 18, width: 984, height: 60, rx: 24, class: "st-hall" }, map);
-      U.svgText(map, 500, 56, `${VEH === "metro" ? "Metro" : "Tram"} ${D.line} · richting ${S[order[order.length - 1]].nl}`, "st-hall__label", { "text-anchor": "middle" });
+      U.svgText(map, 500, 56, `${VEH === "metro" ? "Metro" : "Tram"} ${R.on.line} · richting ${R.on.to}`, "st-hall__label", { "text-anchor": "middle" });
       U.svgEl("line", { x1: x0, y1: 210, x2: x1, y2: 210, class: "st-line" }, map);
       order.forEach((si, k) => {
         const x = R.ride.xs[k];
@@ -90,7 +98,7 @@
       R.vehs = plats.map((p) => {
         const mine = p.dir === dir;
         const arrive = t0 + (mine ? U.rnd(150, 230) : U.rnd(60, 320));
-        return { plat: p, arrive, depart: arrive + 45, mine };
+        return { plat: p, ...vehicleFor(p), arrive, depart: arrive + 45, mine };
       });
       R.task = level.task === "landmark" && S[to].landmark ? { kind: "landmark", lm: S[to].landmark } : { kind: "stop" };
       return R;
@@ -101,7 +109,7 @@
       const R = G.round; if (!R || !R.running || R.phase !== "perron") return;
       const v = vehHere(R); if (!v) return;
       R.phase = "board"; R.on = v;
-      G.announce([piece("dezeMetroNaar"), stopP(v.plat.to)]);
+      G.announce([piece("dezeMetroNaar"), stopP(v.to)]);
     }
     function getOff(G) {
       const R = G.round; if (!R || !R.running) return;
@@ -150,16 +158,16 @@
             if (R.on === v) {
               if (v.mine) return startRide(G, R, level);
               return G.finish({ ok: false, title: "Verkeerde richting · Wrong direction",
-                text: `Deze ${VEH} gaat naar ${v.plat.to} (${v.plat.line}). Je moest ${D.line} richting ${S[R.dir > 0 ? LAST : 0].nl} hebben · You needed line ${D.line} towards ${S[R.dir > 0 ? LAST : 0].nl}.`,
+                text: `Deze ${VEH} (${v.line}) gaat naar ${v.to}. Je moest richting ${towards(R.dir)} gaan · You needed to go towards ${towards(R.dir)}.`,
                 retry: R.time + 8 * 60 });
             }
             if (v.mine) return G.finish({ ok: false, title: `${VEH === "metro" ? "Metro" : "Tram"} gemist · Missed it`,
-              text: `Je ${VEH} (${D.line} richting ${v.plat.to}) vertrok van perron ${v.plat.n} · Your ${D.vehicle.en} left from platform ${v.plat.n}.`, retry: R.time + 8 * 60 });
+              text: `Je ${VEH} (${v.line} naar ${v.to}) vertrok van perron ${v.plat.n} · Your ${D.vehicle.en} left from platform ${v.plat.n}.`, retry: R.time + 8 * 60 });
           }
         }
         const here = vehHere(R);
         if (R.phase === "board") G.setAction({ label: "Uitstappen · Get off", icon: "directions_walk", onClick: () => getOff(G) });
-        else G.setAction(here ? { label: `Instappen · Get on (${here.plat.line} ${here.plat.to})`, icon: meta.icon, onClick: () => getOn(G) } : { label: "Instappen · Get on", icon: meta.icon, disabled: true });
+        else G.setAction(here ? { label: `Instappen · Get on (${here.line} ${here.to})`, icon: meta.icon, onClick: () => getOn(G) } : { label: "Instappen · Get on", icon: meta.icon, disabled: true });
         return;
       }
       // riding
@@ -167,7 +175,7 @@
       if (R.time >= ride.until) {
         if (ride.state === "moving") {
           ride.k++; ride.state = "dwell"; ride.until = R.time + DWELL;
-          if (ride.k === ride.order.length - 1) G.announce([piece("eindhalte")]);
+          if (ride.k === ride.order.length - 1 && R.on.to === S[ride.order[ride.k]].nl) G.announce([piece("eindhalte")]);
         } else {
           if (ride.order[ride.k] === R.to) return G.finish({ ok: false, title: "Halte gemist · Missed your stop", text: needText(R), retry: R.time + 8 * 60 });
           if (ride.k === ride.order.length - 1) return G.finish({ ok: false, title: "Eindhalte · Last stop", text: needText(R), retry: R.time + 8 * 60 });
@@ -181,16 +189,17 @@
     /* ---------------- rendering ---------------- */
     function render(G, R, level) {
       const goal = S[R.to];
-      if (R.task.kind === "landmark") G.setTicket({ label: "Waar ga je heen? · Where to?", icon: meta.icon, nl: `Je wilt naar ${R.task.lm.nl}.`, en: `You want to go to ${R.task.lm.en}. Which stop is that? Take ${D.vehicle.en} ${D.line}.` });
-      else G.setTicket({ label: `Jouw ${VEH} · Your ${D.vehicle.en}`, icon: meta.icon, nl: `Neem ${VEH} ${D.line} naar ${goal.nl}.`, en: `Take ${D.vehicle.en} ${D.line} to ${goal.en}. You are at ${S[R.from].en}.` });
+      const lines = D.lines ? "20, 21 of 22" : D.line, linesEn = D.lines ? "20, 21 or 22" : D.line;
+      if (R.task.kind === "landmark") G.setTicket({ label: "Waar ga je heen? · Where to?", icon: meta.icon, nl: `Je wilt naar ${R.task.lm.nl}.`, en: `You want to go to ${R.task.lm.en}. Which stop is that? Take ${D.vehicle.en} ${linesEn}.` });
+      else G.setTicket({ label: `Jouw ${VEH} · Your ${D.vehicle.en}`, icon: meta.icon, nl: `Neem ${VEH} ${lines} naar ${goal.nl}.`, en: `Take ${D.vehicle.en} ${linesEn} to ${goal.en}. You are at ${S[R.from].en}.` });
       if (R.phase === "ride") return renderRide(G, R, level);
       // board: line map + departures
       const rows = R.vehs.slice().sort((a, b) => a.arrive - b.arrive).filter((v) => !v.gone).map((v) => {
         const m = Math.max(0, Math.ceil((v.arrive - R.time) / 60));
-        return { cells: [{ t: v.plat.line, badge: true }, { t: v.plat.to, nl: true }, String(v.plat.n), { t: R.time >= v.arrive ? "nu" : `${m} min`, nl: true, hot: R.time >= v.arrive }] };
+        return { cells: [{ t: v.line, badge: true }, { t: v.to, nl: true }, String(v.plat.n), { t: R.time >= v.arrive ? "nu" : `${m} min`, nl: true, hot: R.time >= v.arrive }] };
       });
       G.setBoard({ title: "Vertrek · Departures", head: ["Lijn", "Richting", "Perron", "Over"], rows,
-        line: { name: `${VEH === "metro" ? "Metro" : "Tram"} ${D.line}`, stops: S.map((s, k) => ({ nl: s.nl, here: k === R.from, goal: level.id === 1 && k === R.to })) },
+        line: { name: `${VEH === "metro" ? "Metro" : "Tram"} ${D.lines ? "20 · 21 · 22" : D.line}`, stops: S.map((s, k) => ({ nl: s.nl, here: k === R.from, goal: level.id === 1 && k === R.to })) },
         note: level.id === 1 ? "Your stop is marked on the line. Which end is it closer to? That's your richting." : "Richting = the last stop in that direction." });
       gVeh.replaceChildren();
       R.vehs.forEach((v) => {
@@ -201,7 +210,7 @@
         const g = U.svgEl("g", { class: `st-veh st-veh--${id}${R.on === v ? " is-on" : ""}`, transform: `translate(${x} ${y})` }, gVeh);
         U.svgEl("rect", { width: 720, height: 30, rx: 12, class: "st-veh__body" }, g);
         U.svgEl("rect", { x: 8, y: 4, width: 170, height: 22, rx: 5, class: "st-bus__sign" }, g);
-        U.svgText(g, 16, 21, `${v.plat.line}  ${v.plat.to}`, "st-bus__text st-bus__text--sm");
+        U.svgText(g, 16, 21, `${v.line}  ${v.to}`, "st-bus__text st-bus__text--sm");
       });
       if (R.phase === "board" && R.on) { R.player.x = 560; R.player.y = platY(R.on.plat.n - 1) - 35; }
       G.placePlayer(gPlayer, R.player);
@@ -223,7 +232,7 @@
 
     function goButtons(R) {
       if (!R || R.phase === "ride") return [];
-      return [{ label: "Loop naar perron · Walk to platform", buttons: R.plats.map((p) => ({ key: `p${p.n}`, label: `${p.n} · ${p.line} ${p.to}`, aria: `Perron ${p.n}, ${p.line} ${p.to}` })) }];
+      return [{ label: "Loop naar perron · Walk to platform", buttons: R.plats.map((p) => ({ key: `p${p.n}`, label: `${p.n} · ${p.label}`, aria: `Perron ${p.n}, ${p.label}` })) }];
     }
     function pathTo(R, key) {
       const k = Number(key.slice(1)) - 1, y = platY(k), p = R.player, pts = [];
@@ -252,6 +261,6 @@
   const L = OT.DATA.locations;
   OT.scenes.metro = makeScene("metro", L.metro, { icon: "subway", nl: "Metro", en: "Metro", line: "Metro 52 (Noord/Zuidlijn)",
     intro: "Amsterdam, metro 52. Pick the right direction, then listen for your stop and get off in time." });
-  OT.scenes.tram = makeScene("tram", L.tram, { icon: "tram", nl: "Tram", en: "Tram", line: "Tram 22 (Uithoflijn)",
-    intro: "Utrecht, tram 22 to the Science Park. Pick the right tram, then listen for your stop and get off in time." });
+  OT.scenes.tram = makeScene("tram", L.tram, { icon: "tram", nl: "Tram", en: "Tram", line: "Trams 20, 21 and 22 (Uithoflijn; on weekdays 20 and 21 continue to Nieuwegein-Zuid / IJsselstein-Zuid)",
+    intro: "Utrecht, the tram to the Science Park (lines 20, 21 and 22). Pick the right direction, then listen for your stop and get off in time." });
 })();

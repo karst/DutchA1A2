@@ -11,7 +11,11 @@
   const F = D.folder;
   const P = D.pieces;
   const piece = (k, comma = false) => A.p(P[k], F, comma);
-  const dest = (d, comma = false) => A.word(d.nl, d.en, F, comma);
+  const DEST = Object.fromEntries(D.destinations.map((d) => [d.nl, d]));
+  const dest = (d, comma = false) => { d = typeof d === "string" ? DEST[d] : d; return A.word(d.nl, d.en, F, comma); };
+  // NS line numbers (2027 timetable): every line-direction from Utrecht with its main stops; the last stop is where it goes.
+  const LDS = D.lines.map((l, i) => ({ ...l, i, dest: DEST[l.stops[l.stops.length - 1]] }));
+  const serves = (ld, place) => ld.stops.includes(place);
   const track = (t, sec, comma = false) => [A.num(Number(t)), { ...A.p(P[sec], F, comma), tight: true }];
   const head = (tr) => [piece(D.types[tr.type].piece), dest(tr.dest, true), piece("van"), ...A.time(tr.planTime)];   // always the planned time
   const ANN = {
@@ -20,10 +24,10 @@
     delay: (tr, min) => [...head(tr), piece("heeftOngeveer"), A.num(min), piece("minutenVertraging")],
     ready: (tr) => [...head(tr), piece("staatKlaarOpSpoor"), ...track(tr.track, tr.sec)],
     soon: (tr) => [...head(tr), piece("vertrektOverTweeMinuten")],
-    cancel: (tr, alt) => [piece("letOp"), ...head(tr), piece("rijdtVandaagNiet"), piece("reizigersNaar"), dest(tr.dest, true),
+    cancel: (tr, alt, goal) => [piece("letOp"), ...head(tr), piece("rijdtVandaagNiet"), piece("reizigersNaar"), dest(goal, true),
       piece(D.types[alt.type].piece2), ...A.time(alt.planTime), piece("vanafSpoor"), ...track(alt.track, alt.sec)],
-    transfer: (tr, alt) => [piece("letOp"), ...head(tr), piece("rijdtVandaagNiet"), piece("reizigersNaar"), dest(tr.dest, true),
-      piece("reizenVia"), dest(alt.dest, true), piece(D.types[alt.type].piece3), ...A.time(alt.planTime), piece("vanafSpoor"), ...track(alt.track, alt.sec, true), piece("enStappenOver")],
+    transfer: (tr, alt, goal, via) => [piece("letOp"), ...head(tr), piece("rijdtVandaagNiet"), piece("reizigersNaar"), dest(goal, true),
+      piece("reizenVia"), dest(via, true), piece(D.types[alt.type].piece3), ...A.time(alt.planTime), piece("vanafSpoor"), ...track(alt.track, alt.sec, true), piece("enStappenOver")],
   };
 
   /* ---------------- layout ---------------- */
@@ -70,12 +74,31 @@
 
   /* ---------------- trains ---------------- */
   function freeTrack(used) { return U.pick(ALL_TRACKS.filter((t) => !used.has(t))); }
-  function makeTrain(t0, used, opts = {}) {
-    const d = opts.dest || U.pick(D.destinations.filter((x) => !opts.not || !opts.not.includes(x.nl)));
-    const type = opts.type || U.pick(d.types);
+  function makeTrain(ld, t0, used, opts = {}) {
     const t = opts.track || freeTrack(used); used.add(t);
     const time = opts.time || t0 + 60 * U.rnd(4, 14);
-    return { dest: d, type, track: t, sec: opts.sec || U.pick(["a", "b"]), time, planTime: time, plan: null };
+    return { ld, line: ld.line, type: ld.type, dest: ld.dest, track: t, sec: opts.sec || U.pick(["a", "b"]), time, planTime: time, plan: null };
+  }
+  // Choose the train on your ticket and where you are going. Cancel/transfer need a real alternative line.
+  function chooseTicket(kind, goalWanted) {
+    for (let n = 0; n < 300; n++) {
+      const ld = U.pick(goalWanted ? LDS.filter((x) => serves(x, goalWanted)) : LDS);
+      const goal = goalWanted || ld.dest.nl;
+      if (kind === "cancel") {
+        const alts = LDS.filter((x) => x.line !== ld.line && serves(x, goal));
+        if (!alts.length) continue;
+        return { ld, goal, alt: U.pick(alts) };
+      }
+      if (kind === "transfer") {
+        const before = ld.stops.slice(0, ld.stops.indexOf(goal));
+        const opts = before.flatMap((v) => LDS.filter((x) => x.line !== ld.line && serves(x, v) && !serves(x, goal)).map((x) => ({ v, x })));
+        if (!opts.length) continue;
+        const o = U.pick(opts);
+        return { ld, goal, alt: o.x, via: o.v };
+      }
+      return { ld, goal };
+    }
+    return null;
   }
 
   function newRound(G, level, opts = {}) {
@@ -84,12 +107,12 @@
     const dep = opts.start != null ? U.niceTime(opts.start + lead + 60 * U.rnd(0, 3)) : U.niceTime(60 * U.rnd(7 * 60, 20 * 60));
     const t0 = dep - lead;
     let kind = U.pick(level.events);
-    let tdest = opts.dest ? D.destinations.find((d) => d.nl === opts.dest) : U.pick(D.destinations);
-    const viaOf = (d) => D.destinations.filter((v) => (v.via || []).includes(d.nl));
-    if (kind === "transfer") { if (opts.dest && !viaOf(tdest).length) kind = "cancel"; else if (!opts.dest) tdest = U.pick(D.destinations.filter((d) => viaOf(d).length)); }
-    const ticket = makeTrain(t0, used, { dest: tdest, time: dep });
+    let pick = chooseTicket(kind, opts.dest);
+    if (!pick && kind === "transfer") { kind = "cancel"; pick = chooseTicket(kind, opts.dest); }
+    if (!pick) { kind = "change"; pick = chooseTicket(kind, opts.dest); }
+    const ticket = makeTrain(pick.ld, t0, used, { time: dep });
     ticket.plan = { track: ticket.track, sec: ticket.sec };
-    const R = { t0, time: t0, ticket, target: ticket, trains: [ticket], events: [], kind, ride: opts.ride || 0, player: { x: 500, y: HALL_Y, at: null, path: null } };
+    const R = { t0, time: t0, ticket, target: ticket, goal: pick.goal, trains: [ticket], events: [], kind, ride: opts.ride || 0, player: { x: 500, y: HALL_Y, at: null, path: null } };
     const say = (at, ann, apply) => R.events.push({ at, ann, apply });
     if (level.board === "blank") say(t0 + 25, () => ANN.plan(ticket));
     if (kind.includes("change")) {
@@ -103,19 +126,20 @@
     }
     if (kind.includes("ready")) say(t0 + Math.round(lead * 0.8), () => ANN.ready(ticket));
     if (kind === "cancel") {
-      const alt = makeTrain(t0, used, { dest: ticket.dest, type: U.pick(ticket.dest.types), time: U.niceTime(dep + 60 * U.rnd(3, 6)) });
+      const alt = makeTrain(pick.alt, t0, used, { time: U.niceTime(dep + 60 * U.rnd(3, 6)) });
       R.trains.push(alt);
-      say(t0 + Math.round(lead * 0.4), () => ANN.cancel(ticket, alt), () => { ticket.cancelled = true; R.target = alt; });
+      say(t0 + Math.round(lead * 0.4), () => ANN.cancel(ticket, alt, pick.goal), () => { ticket.cancelled = true; R.target = alt; });
     }
     if (kind === "transfer") {
-      const via = U.pick(viaOf(ticket.dest));
-      const alt = makeTrain(t0, used, { dest: via, time: U.niceTime(dep + 60 * U.rnd(2, 5)) });
+      const alt = makeTrain(pick.alt, t0, used, { time: U.niceTime(dep + 60 * U.rnd(2, 5)) });
       R.trains.push(alt); R.transfer = true;
-      say(t0 + Math.round(lead * 0.4), () => ANN.transfer(ticket, alt), () => { ticket.cancelled = true; R.target = alt; });
+      say(t0 + Math.round(lead * 0.4), () => ANN.transfer(ticket, alt, pick.goal, pick.via), () => { ticket.cancelled = true; R.target = alt; });
     }
     // "vertrekt over twee minuten" for your train (helpful in the first levels)
     if (level.id <= 2) R.events.push({ due: () => R.time >= R.ticket.time - 120 && !R.ticket.cancelled, ann: () => ANN.soon(ticket) });
-    for (let i = 0; i < 4; i++) R.trains.push(makeTrain(t0, used, { not: [ticket.dest.nl], time: U.niceTime(t0 + 60 * U.rnd(3, 16)) }));
+    const usedLd = new Set(R.trains.map((t) => t.ld));
+    U.shuffle(LDS.filter((x) => !usedLd.has(x) && x.dest !== ticket.dest)).slice(0, 4)
+      .forEach((x) => R.trains.push(makeTrain(x, t0, used, { time: U.niceTime(t0 + 60 * U.rnd(3, 16)) })));
     U.shuffle(R.trains.slice(1).filter((t) => t.dest !== ticket.dest)).slice(0, level.distractors).forEach((tr, i) => {
       const at = t0 + Math.round(lead * (0.12 + 0.22 * (i + 1)));
       if (Math.random() < 0.5 && level.id >= 2) {
@@ -151,7 +175,7 @@
       G.finish({
         ok,
         title: ok ? "Gehaald! · You made it!" : "Trein gemist · Missed it",
-        text: ok ? `Je zit in de ${label} · You're on the train to ${tgt.dest.en}.`
+        text: ok ? `Je zit in de ${label} · You're on the ${tgt.line} to ${tgt.dest.en}.`
           : `Je trein vertrok van spoor ${tgt.track}${tgt.sec} · Your train left from platform ${tgt.track}${tgt.sec}.` + (nearly ? " (Right track, wrong part — a or b!)" : ""),
         arrive: tgt.time + 60 * (R.ride + (R.transfer ? 25 : 0)),
         retry: tgt.time + 10 * 60,
@@ -160,19 +184,22 @@
   }
 
   /* ---------------- rendering ---------------- */
-  function trainLabel(tr) { return `${tr.type === "intercity" ? "Intercity" : "Sprinter"} naar ${tr.dest.nl}`; }
+  function trainLabel(tr) { return `${tr.type === "intercity" ? "intercity" : "sprinter"} ${tr.line} naar ${tr.dest.nl}`; }
+  const via = (tr) => tr.ld.stops.slice(0, -1);
   function render(G, R, level) {
     const t = R.ticket;
-    G.setTicket({ label: "Jouw trein · Your train", icon: "train", nl: `${trainLabel(t)} · ${U.hhmm(t.planTime)}`,
-      en: `${D.types[t.type].en} to ${t.dest.en}, leaves at ${U.hhmm(t.planTime)}` + (level.board === "blank" ? " — listen for the platform!" : ` — planned: platform ${t.plan.track}${t.plan.sec}`) });
+    const goal = R.goal !== t.dest.nl ? ` You're going to ${(DEST[R.goal] || {}).en || R.goal}.` : "";
+    G.setTicket({ label: "Jouw trein · Your train", icon: "train", nl: `${t.line} naar ${t.dest.nl} · ${U.hhmm(t.planTime)}`,
+      en: `${t.type === "intercity" ? "Intercity" : "Sprinter"} ${t.line} to ${t.dest.en}, leaves at ${U.hhmm(t.planTime)}.${goal}` + (level.board === "blank" ? " Listen for the platform!" : ` Planned: platform ${t.plan.track}${t.plan.sec}.`) });
     const live = level.board === "live";
     const rows = R.trains.slice().sort((a, b) => a.planTime - b.planTime).map((tr) => {
       const plat = level.board === "blank" ? "—" : live ? `${tr.track}${tr.sec}` : `${tr.plan.track}${tr.plan.sec}`;
       let note = "";
       if (live) note = tr.cancelled ? "Rijdt niet" : [tr.changed ? "Spoorwijziging" : "", tr.delay ? `+${tr.delay} min` : ""].filter(Boolean).join(" · ");
-      return { mine: tr === R.ticket, cells: [U.hhmm(tr.planTime), { t: tr.dest.nl, nl: true }, { t: plat, hot: live && tr.changed }, { t: note, nl: true, hot: !!note }] };
+      return { mine: tr === R.ticket, cells: [U.hhmm(tr.planTime), { t: tr.line, badge: true, cls: tr.type === "intercity" ? "st-badge--ic" : "st-badge--spr" },
+        { t: tr.dest.nl, sub: via(tr).length ? `via ${via(tr).join(", ")}` : "", nl: true }, { t: plat, hot: live && tr.changed }, { t: note, nl: true, hot: !!note }] };
     });
-    G.setBoard({ title: "Vertrek · Departures", head: ["Tijd", "Naar", "Spoor", "Opm."], rows,
+    G.setBoard({ title: "Vertrek · Departures", head: ["Tijd", "Lijn", "Naar", "Spoor", "Opm."], rows,
       note: { live: "This board updates when something changes.", planned: "This board only shows the plan — changes are announced, not shown.", blank: "No platforms on this board. Listen!" }[level.board] });
     // trains on the map
     gTrains.replaceChildren();
@@ -186,7 +213,7 @@
       const g = U.svgEl("g", { class: `st-train st-train--${tr.type}` }, gTrains);
       U.svgEl("rect", { x: s.tx - 13, y: y0, width: 26, height: (MID - TOP) - 16, rx: 12 }, g);
       if (level.id <= 2) {
-        U.svgText(g, s.tx, y0 + (MID - TOP) / 2, tr.dest.nl.replace(" Centraal", " C."), "st-train__label",
+        U.svgText(g, s.tx, y0 + (MID - TOP) / 2, `${tr.line} ${tr.dest.nl.replace(" Centraal", " C.").replace("'s-Hertogenbosch", "'s-Hertogenb.")}`, "st-train__label",
           { "text-anchor": "middle", transform: `rotate(-90 ${s.tx} ${y0 + (MID - TOP) / 2})` });
       }
     }
@@ -207,6 +234,9 @@
       <p class="body-large"><b lang="nl">spoor</b> = platform/track · <b lang="nl">vertrekt</b> = departs · <b lang="nl">in plaats van</b> = instead of ·
         <b lang="nl">vertraging</b> = delay · <b lang="nl">rijdt niet</b> = isn't running · <b lang="nl">overstappen</b> = to change trains ·
         <b lang="nl">reizigers</b> = passengers · <b lang="nl">ongeveer</b> = about.</p>
+      <p class="body-large">Since 13 December 2026 every Dutch train has a <b>line number</b>, like a bus: <b>IC</b> = intercity, <b>S</b> = sprinter.
+        IC31 to Venlo and IC31 to Dordrecht are the same line in opposite directions. The board shows the last stop and the main stops <span lang="nl">via</span> the way —
+        to get to Schiphol you take a train <i>via</i> Schiphol Airport. (Line numbers and routes are the real ones; the platforms in this game are made up.)</p>
       <p class="body-large">Platforms have an <b>a</b> part (near the hall) and a <b>b</b> part (further down). 7b means: track 7, the far end.
         Times are said as two numbers: <span lang="nl">veertien twaalf</span> = 14:12.</p>`,
   };

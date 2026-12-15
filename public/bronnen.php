@@ -147,16 +147,20 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">The station map is a simplified drawing inspired by the real platform layout. The announcements are our own recordings and the chime is an original sound made for this site — not NS material. Not affiliated with NS or ProRail.</span>
           </li>
           <li class="card">
+            <b class="title-medium"><a href="https://ocp.ns.nl/caas/v1/media/195582/data/1947740bc771f6d9e7c9e97a18053f49/lijnnummers-2027-download.pdf">NS lijnnummers 2027</a></b>
+            <span class="body-medium en">The real train line numbers (IC5, S44 …) and routes from the 2027 timetable, in use since 13 December 2026. Only the main stops are shown; the platforms in the game are made up.</span>
+          </li>
+          <li class="card">
             <b class="title-medium"><a href="https://news.schiphol.com/how-your-gate-number-is-selected/">Schiphol</a></b>
-            <span class="body-medium en">A simplified drawing inspired by the real piers and the Schengen / non-Schengen areas. Flight numbers, gates and announcements are made up for the game, and the chime is our own. Not affiliated with Royal Schiphol Group or any airline.</span>
+            <span class="body-medium en">A simplified drawing inspired by the real piers and the Schengen / non-Schengen areas. The flight numbers are real KLM and Transavia numbers (checked on <a href="https://www.schiphol.nl/en/departures/">schiphol.nl</a>); gates, times and announcements are made up for the game, and the chime is our own. Not affiliated with Royal Schiphol Group or any airline.</span>
           </li>
           <li class="card">
             <b class="title-medium"><a href="https://www.provinciegroningen.nl/actueel/nieuws/nieuwsartikel/opening-nieuwe-busstation/">Busstation Groningen Hoofdstation</a></b>
-            <span class="body-medium en">Inspired by the new bus station on the south side of Groningen Hoofdstation (opened 28 June 2026, see also <a href="https://www.groningenspoorzone.nl/nieuws/nieuw-busstation-opent-deze-zomer-aan-de-zuidzijde-hoofdstation">Groningen Spoorzone</a>). Line numbers and stops are made up; the place names are real. Not affiliated with Qbuzz or OV-bureau Groningen Drenthe.</span>
+            <span class="body-medium en">Inspired by the new bus station on the south side of Groningen Hoofdstation (opened 28 June 2026, see also <a href="https://www.groningenspoorzone.nl/nieuws/nieuw-busstation-opent-deze-zomer-aan-de-zuidzijde-hoofdstation">Groningen Spoorzone</a>). The lines are real Qbuzz lines (<a href="https://www.ovbureau.nl/wp-content/uploads/2026/02/Vrijgave-definitieve-hoofdlijnen-dienstregeling-2026.pdf">OV-bureau Groningen Drenthe</a>, <a href="https://transitapp.com/en/region/netherlands/qbuzz">Transit</a>); stops follow the real station where we found them, the rest and the timetable are made up. Not affiliated with Qbuzz or OV-bureau Groningen Drenthe.</span>
           </li>
           <li class="card">
             <b class="title-medium">Metro 52 Amsterdam · Tram 22 Utrecht</b>
-            <span class="body-medium en">Real stop names in the real order (<a href="https://en.wikipedia.org/wiki/Line_52_(Amsterdam_Metro)">Wikipedia: Line 52</a>, <a href="https://www.uu.nl/en/in-the-media/festive-start-of-tram-22">Utrecht University: tram 22</a>). Drawings, timings and announcements are our own. Not affiliated with GVB, U-OV or Qbuzz.</span>
+            <span class="body-medium en">Real stop names in the real order (<a href="https://en.wikipedia.org/wiki/Line_52_(Amsterdam_Metro)">Wikipedia: Line 52</a>, <a href="https://www.uu.nl/en/in-the-media/festive-start-of-tram-22">Utrecht University: tram 22</a>, <a href="https://en.wikipedia.org/wiki/Utrechtse_sneltram">Wikipedia: Utrechtse sneltram</a> for trams 20, 21 and 22). Drawings, timings and announcements are our own. Not affiliated with GVB, U-OV or Qbuzz.</span>
           </li>
         </ul>
       </section>

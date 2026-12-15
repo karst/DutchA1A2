@@ -40,140 +40,110 @@
      ]
     }
    ],
-   "types": {
-    "intercity": {
-     "nl": "intercity",
-     "en": "intercity",
-     "piece": "deIntercity",
-     "piece2": "nemenIntercity",
-     "piece3": "metDeIntercity"
-    },
-    "sprinter": {
-     "nl": "sprinter",
-     "en": "local train (sprinter)",
-     "piece": "deSprinter",
-     "piece2": "nemenSprinter",
-     "piece3": "metDeSprinter"
-    }
-   },
    "destinations": [
     {
      "nl": "Amersfoort Centraal",
-     "en": "Amersfoort Central",
-     "types": [
-      "intercity",
-      "sprinter"
-     ],
-     "via": [
-      "Zwolle",
-      "Deventer",
-      "Groningen"
-     ]
+     "en": "Amersfoort Central"
     },
     {
      "nl": "Zwolle",
-     "en": "Zwolle",
-     "types": [
-      "intercity"
-     ],
-     "via": [
-      "Groningen"
-     ]
-    },
-    {
-     "nl": "Deventer",
-     "en": "Deventer",
-     "types": [
-      "intercity"
-     ]
+     "en": "Zwolle"
     },
     {
      "nl": "Groningen",
-     "en": "Groningen",
-     "types": [
-      "intercity"
-     ]
-    },
-    {
-     "nl": "Amsterdam Centraal",
-     "en": "Amsterdam Central",
-     "types": [
-      "intercity",
-      "sprinter"
-     ]
-    },
-    {
-     "nl": "Schiphol Airport",
-     "en": "Schiphol Airport",
-     "types": [
-      "intercity"
-     ]
-    },
-    {
-     "nl": "Rotterdam Centraal",
-     "en": "Rotterdam Central",
-     "types": [
-      "intercity"
-     ]
-    },
-    {
-     "nl": "Den Haag Centraal",
-     "en": "The Hague Central",
-     "types": [
-      "intercity"
-     ]
+     "en": "Groningen"
     },
     {
      "nl": "Gouda",
-     "en": "Gouda",
-     "types": [
-      "sprinter"
-     ],
-     "via": [
-      "Leiden Centraal"
-     ]
+     "en": "Gouda"
     },
     {
-     "nl": "Leiden Centraal",
-     "en": "Leiden Central",
-     "types": [
-      "intercity"
-     ]
+     "nl": "Den Haag Centraal",
+     "en": "The Hague Central"
     },
     {
-     "nl": "Arnhem Centraal",
-     "en": "Arnhem Central",
-     "types": [
-      "intercity"
-     ],
-     "via": [
-      "Nijmegen"
-     ]
+     "nl": "Leeuwarden",
+     "en": "Leeuwarden"
     },
     {
-     "nl": "Nijmegen",
-     "en": "Nijmegen",
-     "types": [
-      "intercity"
-     ]
+     "nl": "Deventer",
+     "en": "Deventer"
+    },
+    {
+     "nl": "Enschede",
+     "en": "Enschede"
+    },
+    {
+     "nl": "Rotterdam Centraal",
+     "en": "Rotterdam Central"
+    },
+    {
+     "nl": "'s-Hertogenbosch",
+     "en": "'s-Hertogenbosch (Den Bosch)"
     },
     {
      "nl": "Eindhoven Centraal",
-     "en": "Eindhoven Central",
-     "types": [
-      "intercity"
-     ]
+     "en": "Eindhoven Central"
     },
     {
-     "nl": "Den Bosch",
-     "en": "Den Bosch ('s-Hertogenbosch)",
-     "types": [
-      "intercity",
-      "sprinter"
-     ],
-     "via": [
-      "Eindhoven Centraal"
-     ]
+     "nl": "Maastricht",
+     "en": "Maastricht"
+    },
+    {
+     "nl": "Amsterdam Centraal",
+     "en": "Amsterdam Central"
+    },
+    {
+     "nl": "Den Helder",
+     "en": "Den Helder"
+    },
+    {
+     "nl": "Arnhem Centraal",
+     "en": "Arnhem Central"
+    },
+    {
+     "nl": "Nijmegen",
+     "en": "Nijmegen"
+    },
+    {
+     "nl": "Heerlen",
+     "en": "Heerlen"
+    },
+    {
+     "nl": "Enkhuizen",
+     "en": "Enkhuizen"
+    },
+    {
+     "nl": "Schiphol Airport",
+     "en": "Schiphol Airport"
+    },
+    {
+     "nl": "Leiden Centraal",
+     "en": "Leiden Central"
+    },
+    {
+     "nl": "Dordrecht",
+     "en": "Dordrecht"
+    },
+    {
+     "nl": "Venlo",
+     "en": "Venlo"
+    },
+    {
+     "nl": "Almere Centrum",
+     "en": "Almere Centrum (center)"
+    },
+    {
+     "nl": "Baarn",
+     "en": "Baarn"
+    },
+    {
+     "nl": "Uitgeest",
+     "en": "Uitgeest"
+    },
+    {
+     "nl": "Rhenen",
+     "en": "Rhenen"
     }
    ],
    "pieces": {
@@ -328,7 +298,247 @@
      "info": "Busy! Trains get cancelled and you may have to change trains."
     }
    ],
-   "folder": "station"
+   "folder": "station",
+   "lines": [
+    {
+     "line": "IC5",
+     "type": "intercity",
+     "stops": [
+      "Amersfoort Centraal",
+      "Zwolle",
+      "Groningen"
+     ]
+    },
+    {
+     "line": "IC5",
+     "type": "intercity",
+     "stops": [
+      "Gouda",
+      "Den Haag Centraal"
+     ]
+    },
+    {
+     "line": "IC6",
+     "type": "intercity",
+     "stops": [
+      "Amersfoort Centraal",
+      "Zwolle",
+      "Leeuwarden"
+     ]
+    },
+    {
+     "line": "IC6",
+     "type": "intercity",
+     "stops": [
+      "Gouda",
+      "Den Haag Centraal"
+     ]
+    },
+    {
+     "line": "IC15",
+     "type": "intercity",
+     "stops": [
+      "Amersfoort Centraal",
+      "Deventer",
+      "Enschede"
+     ]
+    },
+    {
+     "line": "IC15",
+     "type": "intercity",
+     "stops": [
+      "Gouda",
+      "Den Haag Centraal"
+     ]
+    },
+    {
+     "line": "IC25",
+     "type": "intercity",
+     "stops": [
+      "Gouda",
+      "Rotterdam Centraal"
+     ]
+    },
+    {
+     "line": "IC27",
+     "type": "intercity",
+     "stops": [
+      "'s-Hertogenbosch",
+      "Eindhoven Centraal",
+      "Maastricht"
+     ]
+    },
+    {
+     "line": "IC27",
+     "type": "intercity",
+     "stops": [
+      "Amsterdam Centraal",
+      "Den Helder"
+     ]
+    },
+    {
+     "line": "IC28",
+     "type": "intercity",
+     "stops": [
+      "Arnhem Centraal",
+      "Nijmegen"
+     ]
+    },
+    {
+     "line": "IC28",
+     "type": "intercity",
+     "stops": [
+      "Amsterdam Centraal",
+      "Den Helder"
+     ]
+    },
+    {
+     "line": "IC29",
+     "type": "intercity",
+     "stops": [
+      "'s-Hertogenbosch",
+      "Eindhoven Centraal",
+      "Heerlen"
+     ]
+    },
+    {
+     "line": "IC29",
+     "type": "intercity",
+     "stops": [
+      "Amsterdam Centraal",
+      "Enkhuizen"
+     ]
+    },
+    {
+     "line": "IC30",
+     "type": "intercity",
+     "stops": [
+      "Schiphol Airport",
+      "Leiden Centraal",
+      "Den Haag Centraal"
+     ]
+    },
+    {
+     "line": "IC30",
+     "type": "intercity",
+     "stops": [
+      "Arnhem Centraal",
+      "Nijmegen"
+     ]
+    },
+    {
+     "line": "IC31",
+     "type": "intercity",
+     "stops": [
+      "Schiphol Airport",
+      "Leiden Centraal",
+      "Rotterdam Centraal",
+      "Dordrecht"
+     ]
+    },
+    {
+     "line": "IC31",
+     "type": "intercity",
+     "stops": [
+      "'s-Hertogenbosch",
+      "Eindhoven Centraal",
+      "Venlo"
+     ]
+    },
+    {
+     "line": "IC32",
+     "type": "intercity",
+     "stops": [
+      "Schiphol Airport",
+      "Leiden Centraal",
+      "Rotterdam Centraal"
+     ]
+    },
+    {
+     "line": "IC32",
+     "type": "intercity",
+     "stops": [
+      "Arnhem Centraal"
+     ]
+    },
+    {
+     "line": "S44",
+     "type": "sprinter",
+     "stops": [
+      "Schiphol Airport",
+      "Leiden Centraal"
+     ]
+    },
+    {
+     "line": "S45",
+     "type": "sprinter",
+     "stops": [
+      "Almere Centrum"
+     ]
+    },
+    {
+     "line": "S55",
+     "type": "sprinter",
+     "stops": [
+      "Baarn"
+     ]
+    },
+    {
+     "line": "S56",
+     "type": "sprinter",
+     "stops": [
+      "Amersfoort Centraal",
+      "Zwolle"
+     ]
+    },
+    {
+     "line": "S73",
+     "type": "sprinter",
+     "stops": [
+      "Amsterdam Centraal",
+      "Uitgeest"
+     ]
+    },
+    {
+     "line": "S73",
+     "type": "sprinter",
+     "stops": [
+      "Rhenen"
+     ]
+    },
+    {
+     "line": "S77",
+     "type": "sprinter",
+     "stops": [
+      "'s-Hertogenbosch"
+     ]
+    },
+    {
+     "line": "S77",
+     "type": "sprinter",
+     "stops": [
+      "Gouda",
+      "Den Haag Centraal"
+     ]
+    }
+   ],
+   "types": {
+    "intercity": {
+     "nl": "intercity",
+     "en": "intercity",
+     "piece": "deIntercity",
+     "piece2": "nemenIntercity",
+     "piece3": "metDeIntercity"
+    },
+    "sprinter": {
+     "nl": "sprinter",
+     "en": "local train (sprinter)",
+     "piece": "deSprinter",
+     "piece2": "nemenSprinter",
+     "piece3": "metDeSprinter"
+    }
+   },
+   "note": "Line numbers and routes: NS line numbers from the 2027 timetable (from 13 December 2026). Only the main stops are listed. Platforms are made up."
   },
   "schiphol": {
    "folder": "schiphol",
@@ -431,90 +641,198 @@
      ]
     }
    ],
-   "airlines": [
-    "KL",
-    "HV"
-   ],
    "destinations": [
     {
      "nl": "Parijs",
      "en": "Paris",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1401"
+      }
+     ]
     },
     {
      "nl": "Rome",
      "en": "Rome",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1601"
+      }
+     ]
     },
     {
      "nl": "Barcelona",
      "en": "Barcelona",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1521"
+      },
+      {
+       "code": "HV",
+       "num": "5131"
+      }
+     ]
     },
     {
      "nl": "Lissabon",
      "en": "Lisbon",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1587"
+      },
+      {
+       "code": "HV",
+       "num": "5951"
+      },
+      {
+       "code": "HV",
+       "num": "5955"
+      }
+     ]
     },
     {
      "nl": "Kopenhagen",
      "en": "Copenhagen",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1267"
+      }
+     ]
     },
     {
      "nl": "Berlijn",
      "en": "Berlin",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1785"
+      }
+     ]
     },
     {
      "nl": "Wenen",
      "en": "Vienna",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1905"
+      }
+     ]
     },
     {
      "nl": "Praag",
      "en": "Prague",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1351"
+      }
+     ]
     },
     {
      "nl": "Athene",
      "en": "Athens",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1955"
+      }
+     ]
     },
     {
      "nl": "Oslo",
      "en": "Oslo",
-     "schengen": true
+     "schengen": true,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1207"
+      }
+     ]
     },
     {
      "nl": "Londen",
      "en": "London",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1017"
+      }
+     ]
     },
     {
      "nl": "Dublin",
      "en": "Dublin",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1139"
+      }
+     ]
     },
     {
      "nl": "New York",
      "en": "New York",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "641"
+      },
+      {
+       "code": "KL",
+       "num": "643"
+      }
+     ]
     },
     {
      "nl": "Toronto",
      "en": "Toronto",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "691"
+      }
+     ]
     },
     {
      "nl": "Istanbul",
      "en": "Istanbul",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "1959"
+      }
+     ]
     },
     {
      "nl": "Dubai",
      "en": "Dubai",
-     "schengen": false
+     "schengen": false,
+     "flights": [
+      {
+       "code": "KL",
+       "num": "427"
+      }
+     ]
     }
    ],
    "pieces": {
@@ -687,49 +1005,71 @@
    ],
    "lines": [
     {
-     "nr": "2",
+     "nr": "1",
+     "q": "groen",
      "dirs": [
       {
-       "to": "Zernike",
+       "to": "P+R Reitdiep",
        "via": [
-        "Paddepoel"
-       ]
-      },
-      {
-       "to": "Kardinge",
-       "via": [
-        "Oosterpark"
+        "Station Noord",
+        "Zernike"
        ]
       }
      ]
     },
     {
-     "nr": "4",
+     "nr": "3",
+     "q": "blauw",
      "dirs": [
       {
-       "to": "Vinkhuizen",
+       "to": "Leek",
+       "via": []
+      },
+      {
+       "to": "Lewenborg",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "4",
+     "q": "blauw",
+     "dirs": [
+      {
+       "to": "Roden",
        "via": []
       },
       {
        "to": "Beijum",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "5",
+     "q": "paars",
+     "dirs": [
+      {
+       "to": "Annen",
        "via": [
-        "De Hoogte"
+        "Haren"
        ]
       }
      ]
     },
     {
      "nr": "6",
+     "q": "paars",
      "dirs": [
       {
-       "to": "Hoogkerk",
-       "via": []
+       "to": "Delfzijl",
+       "via": [
+        "Appingedam"
+       ]
       },
       {
-       "to": "Lewenborg",
-       "via": [
-        "Oosterpark"
-       ]
+       "to": "P+R Haren",
+       "via": []
       }
      ]
     },
@@ -737,41 +1077,37 @@
      "nr": "9",
      "dirs": [
       {
-       "to": "UMCG",
+       "to": "Zernike",
        "via": []
       },
       {
-       "to": "Europapark",
-       "via": []
+       "to": "De Punt",
+       "via": [
+        "Eelde"
+       ],
+       "halte": "B5"
       }
      ]
     },
     {
-     "nr": "11",
+     "nr": "10",
      "dirs": [
       {
-       "to": "Haren",
-       "via": [
-        "Helpman"
-       ]
+       "to": "Station Noord",
+       "via": []
       },
       {
-       "to": "Paddepoel",
+       "to": "P+R Hoogkerk",
        "via": []
       }
      ]
     },
     {
      "nr": "15",
+     "q": "oranje",
      "dirs": [
       {
        "to": "Zernike",
-       "via": [
-        "UMCG"
-       ]
-      },
-      {
-       "to": "Meerstad",
        "via": []
       }
      ]
@@ -780,41 +1116,47 @@
      "nr": "39",
      "dirs": [
       {
-       "to": "Leek",
+       "to": "Surhuisterveen",
        "via": [
-        "Hoogkerk"
+        "Zuidhorn"
+       ],
+       "halte": "A6"
+      }
+     ]
+    },
+    {
+     "nr": "133",
+     "dirs": [
+      {
+       "to": "Surhuisterveen",
+       "via": [
+        "Leek"
+       ],
+       "halte": "A6"
+      }
+     ]
+    },
+    {
+     "nr": "300",
+     "dirs": [
+      {
+       "to": "Emmen",
+       "via": [
+        "Gieten",
+        "Borger"
        ]
       }
      ]
     },
     {
-     "nr": "61",
+     "nr": "304",
      "dirs": [
       {
-       "to": "Winsum",
+       "to": "Drachten",
        "via": [
-        "Zernike"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "73",
-     "dirs": [
-      {
-       "to": "Hoogezand",
-       "via": [
-        "Meerstad"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "78",
-     "dirs": [
-      {
-       "to": "Delfzijl",
-       "via": []
+        "Marum"
+       ],
+       "halte": "A1"
       }
      ]
     },
@@ -823,33 +1165,58 @@
      "dirs": [
       {
        "to": "Assen",
+       "via": [],
+       "halte": "A3"
+      }
+     ]
+    },
+    {
+     "nr": "312",
+     "dirs": [
+      {
+       "to": "Stadskanaal",
        "via": [
-        "Haren"
+        "Gieten"
        ]
+      }
+     ]
+    },
+    {
+     "nr": "314",
+     "dirs": [
+      {
+       "to": "Drachten",
+       "via": [],
+       "halte": "A1"
       }
      ]
     }
    ],
    "places": {
+    "P+R Reitdiep": "P+R Reitdiep (park and ride, north-west)",
+    "Station Noord": "Groningen Noord train station",
     "Zernike": "the university campus (Zernike)",
-    "Kardinge": "Kardinge (sports park)",
-    "Paddepoel": "Paddepoel (neighborhood)",
-    "Oosterpark": "Oosterpark (neighborhood)",
-    "Vinkhuizen": "Vinkhuizen (neighborhood)",
-    "Beijum": "Beijum (neighborhood)",
-    "De Hoogte": "De Hoogte (neighborhood)",
-    "Hoogkerk": "Hoogkerk (village)",
-    "Lewenborg": "Lewenborg (neighborhood)",
-    "UMCG": "the university hospital (UMCG)",
-    "Europapark": "Europapark (station and stadium)",
-    "Haren": "Haren (village)",
-    "Helpman": "Helpman (neighborhood)",
-    "Meerstad": "Meerstad (new neighborhood)",
     "Leek": "Leek (town)",
-    "Winsum": "Winsum (village)",
-    "Hoogezand": "Hoogezand (town)",
+    "Lewenborg": "Lewenborg (neighborhood)",
+    "Roden": "Roden (town in Drenthe)",
+    "Beijum": "Beijum (neighborhood)",
+    "Annen": "Annen (village in Drenthe)",
+    "Haren": "Haren (village)",
     "Delfzijl": "Delfzijl (port town)",
-    "Assen": "Assen (city in Drenthe)"
+    "Appingedam": "Appingedam (town)",
+    "P+R Haren": "P+R Haren (park and ride)",
+    "De Punt": "De Punt (village in Drenthe)",
+    "Eelde": "Eelde (village, airport)",
+    "P+R Hoogkerk": "P+R Hoogkerk (park and ride)",
+    "Surhuisterveen": "Surhuisterveen (village in Friesland)",
+    "Zuidhorn": "Zuidhorn (town)",
+    "Emmen": "Emmen (city in Drenthe)",
+    "Gieten": "Gieten (village)",
+    "Borger": "Borger (village)",
+    "Drachten": "Drachten (town in Friesland)",
+    "Marum": "Marum (village)",
+    "Assen": "Assen (city in Drenthe)",
+    "Stadskanaal": "Stadskanaal (town)"
    },
    "words": [
     {
@@ -1195,16 +1562,6 @@
      "train": false
     }
    ],
-   "others": [
-    {
-     "nr": "20",
-     "to": "Nieuwegein-Zuid"
-    },
-    {
-     "nr": "21",
-     "to": "IJsselstein-Zuid"
-    }
-   ],
    "pieces": {
     "volgendeHalte": {
      "nl": "Volgende halte:",
@@ -1289,6 +1646,40 @@
      "rounds": 3,
      "info": "You know where you want to go, not the stop. Which stop is it? (The help card below lists them.)"
     }
+   ],
+   "lines": {
+    "up": [
+     {
+      "nr": "20",
+      "to": "P+R Science Park"
+     },
+     {
+      "nr": "21",
+      "to": "P+R Science Park"
+     },
+     {
+      "nr": "22",
+      "to": "P+R Science Park"
+     }
+    ],
+    "down": [
+     {
+      "nr": "20",
+      "to": "Nieuwegein-Zuid"
+     },
+     {
+      "nr": "21",
+      "to": "IJsselstein-Zuid"
+     },
+     {
+      "nr": "22",
+      "to": "Centraal Station Centrumzijde"
+     }
+    ]
+   },
+   "termini": [
+    "Nieuwegein-Zuid",
+    "IJsselstein-Zuid"
    ]
   }
  },

@@ -62,17 +62,20 @@
   }
 
   /* ---------------- flights ---------------- */
-  const code = () => U.pick(D.airlines) + String(U.rnd(1, 9)) + String(U.rnd(0, 9)) + String(U.rnd(0, 9)) + String(U.rnd(1, 9));
-  const nice = (f) => `${f.code.slice(0, 2)}\u00a0${f.code.slice(2)}`;
-  function makeFlight(t, usedGates, opts = {}) {
-    const dest = opts.dest || U.pick(D.destinations.filter((d) => !(opts.not || []).includes(d.nl)));
-    const gate = opts.gate || U.pick(GATES.filter((g) => SPOTS[g].schengen === dest.schengen && !usedGates.has(g)));
-    usedGates.add(gate);
-    return { code: opts.code || code(), dest, gate, plan: gate, time: t, planTime: t };
+  // Real flight numbers from Schiphol (KLM / Transavia), see data/station.json.
+  const nice = (f) => `${f.code}\u00a0${f.num}`;
+  function makeFlight(t, used, opts = {}) {
+    const dests = D.destinations.filter((d) => !(opts.not || []).includes(d.nl) && d.flights.some((x) => !used.flights.has(x.code + x.num)));
+    const dest = opts.dest || U.pick(dests);
+    const fl = opts.flight || U.pick(dest.flights.filter((x) => !used.flights.has(x.code + x.num)) || dest.flights) || dest.flights[0];
+    used.flights.add(fl.code + fl.num);
+    const gate = opts.gate || U.pick(GATES.filter((g) => SPOTS[g].schengen === dest.schengen && !used.has(g)));
+    used.add(gate);
+    return { code: fl.code, num: fl.num, dest, gate, plan: gate, time: t, planTime: t };
   }
   // KL 1734 → kaa · el · een · zeven · drie · vier
   const flightP = (f, comma = false) => {
-    const L = f.code.slice(0, 2), N = f.code.slice(2);
+    const L = f.code, N = f.num;
     return [A.letter(L[0], { show: L, en: L }), A.letter(L[1], { show: "", en: "", tight: true }),
       ...[...N].map((d, i) => ({ ...A.num(Number(d), comma && i === N.length - 1), show: i ? "" : N, en: i ? "" : N }))];
   };
@@ -88,7 +91,7 @@
   };
 
   function newRound(G, level, opts = {}) {
-    const used = new Set();
+    const used = new Set(); used.flights = new Set();
     const lead = 45 * 60;
     const dep = opts.start != null ? U.niceTime(opts.start + lead + 60 * U.rnd(0, 4)) : U.niceTime(60 * U.rnd(7 * 60, 20 * 60));
     const t0 = dep - lead;
@@ -111,12 +114,17 @@
     R.events.push({ due: () => R.time >= mine.time - CLOSE - 5 * 60 && !(R.player.at === mine.gate && !R.player.path), ann: () => ANN.final(mine), apply: () => { mine.final = true; } });
     // other flights: board rows + announcements that are NOT about your flight
     const others = [];
-    for (let i = 0; i < 6; i++) others.push(makeFlight(U.niceTime(t0 + 60 * U.rnd(20, 70)), used, { not: [mine.dest.nl] }));
-    if (level.id >= 2) {                                                          // a flight number that sounds almost the same
-      const c = mine.code;
-      others[0].code = c[4] !== c[5] ? c.slice(0, 4) + c[5] + c[4] : c.slice(0, 5) + String((Number(c[5]) % 9) + 1);
+    const later = () => U.niceTime(t0 + 60 * U.rnd(20, 70));
+    if (level.id >= 2) {                                   // a real flight number that sounds almost the same (KL 1955 Athene / KL 1959 Istanbul)
+      const near = D.destinations.filter((d) => d !== mine.dest).flatMap((d) => d.flights.map((f) => ({ d, f })))
+        .filter(({ f }) => f.code === mine.code && f.num.length === mine.num.length && f.num.slice(0, 2) === mine.num.slice(0, 2));
+      if (near.length) { const n = U.pick(near); others.push(makeFlight(later(), used, { dest: n.d, flight: n.f })); }
     }
-    if (level.id >= 3) { others[1].dest = mine.dest; others[1].gate = U.pick(GATES.filter((g) => SPOTS[g].schengen === mine.dest.schengen && !used.has(g))); used.add(others[1].gate); others[1].plan = others[1].gate; }
+    if (level.id >= 3) {                                   // another flight to the same city (HV 5951 and HV 5955 to Lissabon)
+      const f2 = mine.dest.flights.find((x) => !used.flights.has(x.code + x.num));
+      if (f2) others.push(makeFlight(later(), used, { dest: mine.dest, flight: f2 }));
+    }
+    while (others.length < 6) others.push(makeFlight(later(), used, { not: [mine.dest.nl] }));
     R.flights.push(...others);
     const slots = [];
     for (let i = 0; i < level.distractors; i++) slots.push(t0 + Math.round((60 + i * (26 * 60) / Math.max(1, level.distractors)) + U.rnd(0, 60)));
@@ -220,7 +228,8 @@
         <b lang="nl">laatste oproep</b> = final call · <b lang="nl">de gate sluit</b> = the gate closes · <b lang="nl">vertraging</b> = delay ·
         <b lang="nl">in plaats van</b> = instead of · <b lang="nl">ga direct naar</b> = go straight to · <b lang="nl">bagage</b> = luggage ·
         <b lang="nl">onbeheerd</b> = unattended · <b lang="nl">informatiebalie</b> = information desk.</p>
-      <p class="body-large">Flight numbers are read letter by letter, then digit by digit: <span lang="nl">KL 1734</span> = <span lang="nl">kaa el een zeven drie vier</span>.
+      <p class="body-large">Flight numbers are read letter by letter, then digit by digit: <span lang="nl">KL 1017</span> = <span lang="nl">kaa el een nul een zeven</span>.
+        The flight numbers are real: KL = KLM, HV = Transavia. Long flights have 3 digits (KL 641 to New York), flights in Europe 4.
         Gates are a pier letter and a number: <span lang="nl">D43</span> = <span lang="nl">dee drieënveertig</span>.
         Flights outside the Schengen area (London, Dublin, New York …) leave from piers E–H (marked *), behind <b lang="nl">paspoortcontrole</b> (passport control) — that takes time.
         This map is simplified: at the real Schiphol pier D has both Schengen and non-Schengen gates, and H and M are one pier.</p>`,

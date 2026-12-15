@@ -22,7 +22,9 @@
     SPOTS[h] = { perron: pl.id, x, y: top ? isl.y + 4 : isl.y + isl.h - 4, side: top ? -1 : 1, busY: top ? isl.y - 50 : isl.y + isl.h + 8, stairX: isl.stairX, cy: isl.y + isl.h / 2 };
   }));
   const HALTES = Object.keys(SPOTS);
-  const LINEDIRS = D.lines.flatMap((l) => l.dirs.map((d, k) => ({ nr: l.nr, to: d.to, via: d.via || [], key: `${l.nr}-${k}`, line: l })));
+  const LINEDIRS = D.lines.flatMap((l) => l.dirs.map((d, k) => ({ nr: l.nr, to: d.to, via: d.via || [], halte: d.halte || null, q: l.q || null, key: `${l.nr}-${k}`, line: l })));
+  const FIXED = new Set(LINEDIRS.map((x) => x.halte).filter(Boolean));
+  const badge = (ld) => (ld.q ? `st-badge--q st-badge--q-${ld.q}` : "");
   const WALK = 5.5;
   let gBuses, gSigns, gPlayer;
 
@@ -67,13 +69,15 @@
     const R = { t0, time: t0, task, deps: [], events: [], player: { x: 520, y: TUN_Y, at: null, path: null }, changes: [] };
     // every line-direction gets one stop this round (two may share a stop at different times)
     const stopOf = new Map();
-    const order = U.shuffle(HALTES);
-    U.shuffle(LINEDIRS).forEach((x, i) => stopOf.set(x.key, order[i % order.length]));
+    // real stops where we know them (309 → A3, 39/133 → A6, 304/314 → A1, 9 De Punt → B5); the rest are spread over the other stops
+    const order = U.shuffle(HALTES.filter((h) => !FIXED.has(h)));
+    U.shuffle(LINEDIRS).forEach((x, i) => stopOf.set(x.key, x.halte || order[i % order.length]));
     const busy = {};    // halte → [times]
     const free = (h, t) => !(busy[h] || []).some((x) => Math.abs(x - t) < 5 * 60);
     const add = (x, t, h) => {
       h = h || stopOf.get(x.key);
-      if (!free(h, t)) h = U.pick(HALTES.filter((k) => free(k, t)));
+      if (x.halte) { while (!free(h, t)) t += 60; }
+      else if (!free(h, t)) h = U.pick(HALTES.filter((k) => free(k, t) && !FIXED.has(k)));
       (busy[h] = busy[h] || []).push(t);
       const dep = { ld: x, time: t, planTime: t, halte: h, plan: h };
       R.deps.push(dep); return dep;
@@ -95,7 +99,7 @@
       const what = U.pick(["cancel", "halte", "delay"]);
       const at = t0 + 60 * U.rnd(2, 4);
       if (what === "cancel") R.events.push({ at, apply: () => { target.cancelled = true; R.target = second; R.changes.push("cancel"); } });
-      if (what === "halte") { const h = U.pick(HALTES.filter((k) => k !== target.halte && free(k, tt))); (busy[h] = busy[h] || []).push(tt); R.events.push({ at, apply: () => { target.halte = h; target.moved = true; } }); }
+      if (what === "halte") { const h = U.pick(HALTES.filter((k) => k !== target.halte && free(k, target.time))); (busy[h] = busy[h] || []).push(tt); R.events.push({ at, apply: () => { target.halte = h; target.moved = true; } }); }
       if (what === "delay") R.events.push({ at, apply: () => { target.time += 5 * 60; target.delay = 5; } });
       // and one change to a bus that is not yours
       const noise = U.pick(R.deps.filter((d) => !isValidLd(d.ld)));
@@ -155,7 +159,7 @@
       : { label: "Waar ga je heen? · Where to?", icon: "directions_bus", nl: `Je wilt naar ${t.goal}.`, en: `You want to go to ${D.places[t.goal] || t.goal}. Which bus goes there?` });
     const rows = R.deps.filter((d) => !d.gone && d.time >= R.time - 30).slice(0, 9).map((d) => {
       const n = note(d), wait = Math.max(0, Math.ceil((d.time - R.time) / 60));
-      return { cells: [U.hhmm(d.planTime), { t: d.ld.nr, badge: true }, { t: d.ld.to, sub: d.ld.via.length ? `via ${d.ld.via.join(", ")}` : "", nl: true },
+      return { cells: [U.hhmm(d.planTime), { t: d.ld.nr, badge: true, cls: badge(d.ld) }, { t: d.ld.to, sub: d.ld.via.length ? `via ${d.ld.via.join(", ")}` : "", nl: true },
         { t: d.halte, hot: !!d.moved }, { t: n || (wait <= 5 ? `over ${wait} min.` : ""), nl: true, hot: !!n }] };
     });
     G.setBoard({ title: en ? "Vertrek · Departures" : "Vertrek", head: en ? ["Tijd", "Lijn · Line", "Richting · To", "Halte · Stop", "Opm."] : ["Tijd", "Lijn", "Richting", "Halte", ""], rows,
@@ -177,7 +181,7 @@
       const g = U.svgEl("g", { class: "st-bus", transform: `translate(${x} ${s.busY})` }, gBuses);
       U.svgEl("rect", { width: 190, height: 42, rx: 12, class: "st-bus__body" }, g);
       U.svgEl("rect", { x: 6, y: 7, width: 150, height: 28, rx: 6, class: "st-bus__sign" }, g);
-      U.svgText(g, 14, 27, `${d.ld.nr}  ${d.ld.to}`, "st-bus__text");
+      U.svgText(g, 14, 27, `${d.ld.nr}  ${d.ld.to}`, "st-bus__text" + (d.ld.to.length > 12 ? " st-bus__text--sm" : ""));
     });
     G.placePlayer(gPlayer, R.player);
   }
@@ -195,6 +199,7 @@
       <p class="body-large">${D.words.map((w) => `<b lang="nl">${w.nl}</b> = ${w.en}`).join(" · ")}.</p>
       <p class="body-large">A bus number goes two ways: <span lang="nl">15 Zernike</span> and <span lang="nl">15 Meerstad</span> are the same line in opposite directions,
         from different stops. The front of the bus shows the number and the last stop. Tap the stop you stand at (or <b>Instappen</b>) to get on.
-        This bus station is simplified and the line numbers are made up — the place names are real.</p>`,
+        The lines are real Qbuzz lines from Groningen Hoofdstation; <b>Q-link</b> lines have a color (groen 1, blauw 3 and 4, paars 5 and 6, oranje 15).
+        Where we could find the real stop it is used (A1 Drachten, A3 Assen, A6 Surhuisterveen, B5 bus 9 to De Punt); the other stops and the timetable are made up.</p>`,
   };
 })();

@@ -103,7 +103,7 @@
       r.cells.forEach((c) => {
         const cell = typeof c === "object" ? c : { t: c };
         const td = U.make("td", cell.hot ? "is-note" : "");
-        if (cell.badge) td.append(U.make("span", "st-badge", cell.t)); else td.append(document.createTextNode(cell.t));
+        if (cell.badge) td.append(U.make("span", `st-badge ${cell.cls || ""}`, cell.t)); else td.append(document.createTextNode(cell.t));
         if (cell.sub) td.append(U.make("small", "st-sub-line", cell.sub));
         if (cell.nl) td.lang = "nl";
         tr.append(td);
@@ -282,7 +282,7 @@
     if (leg.loc === "trein") return `Trein naar ${leg.dest}`;
     if (leg.loc === "schiphol") return "Naar de gate";
     if (leg.loc === "bus") return `Bus naar ${leg.to}`;
-    return `${s.nl} ${s === SCENES.metro ? DATA.locations.metro.line : DATA.locations.tram.line} naar ${leg.to.replace(" Centrumzijde", "")}`;
+    return `${s.nl}${s === SCENES.metro ? " " + DATA.locations.metro.line : ""} naar ${leg.to.replace(" Centrumzijde", "")}`;
   };
   function startJourney(def, lv) {
     J = { def, idx: 0, lv, misses: 0, clock: U.niceTime(60 * U.rnd(8 * 60, 15 * 60)), log: [] };
