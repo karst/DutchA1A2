@@ -11,10 +11,13 @@
   const F = D.folder;
   const P = D.pieces;
   const piece = (k, comma = false) => A.p(P[k], F, comma);
+  // Stations: Utrecht Centraal (the main one) and Groningen (journeys). Each has its own platforms and lines.
+  const STATIONS = { utrecht: { station: D.station, islands: D.islands, lines: D.lines }, ...(D.more || {}) };
   const DEST = Object.fromEntries(D.destinations.map((d) => [d.nl, d]));
+  Object.values(STATIONS).forEach((st) => st.lines.forEach((l) => l.stops.forEach((n) => { if (!DEST[n]) DEST[n] = { nl: n, en: n }; })));
   const dest = (d, comma = false) => { d = typeof d === "string" ? DEST[d] : d; return A.word(d.nl, d.en, F, comma); };
   // NS line numbers (2027 timetable): every line-direction from Utrecht with its main stops; the last stop is where it goes.
-  const LDS = D.lines.map((l, i) => ({ ...l, i, dest: DEST[l.stops[l.stops.length - 1]] }));
+  let LDS = [];
   const serves = (ld, place) => ld.stops.includes(place);
   const track = (t, sec, comma = false) => [A.num(Number(t)), { ...A.p(P[sec], F, comma), tight: true }];
   const head = (tr) => [piece(D.types[tr.type].piece), dest(tr.dest, true), piece("van"), ...A.time(tr.planTime)];   // always the planned time
@@ -32,25 +35,32 @@
 
   /* ---------------- layout ---------------- */
   const HALL_Y = 60, TOP = 132, MID = 376, BOT = 620;
-  const islands = D.islands.map((isl, i) => ({ ...isl, cx: 105 + i * 158 }));
-  const SPOTS = {};    // "7b" → { x, y, island, side }
-  islands.forEach((isl, i) => isl.tracks.forEach((t, k) => {
-    const side = k === 0 ? -1 : 1;
-    ["a", "b"].forEach((sec) => { SPOTS[t + sec] = { track: t, sec, island: i, side, x: isl.cx + side * 17, y: sec === "a" ? (TOP + MID) / 2 : (MID + BOT) / 2, tx: isl.cx + side * 54 }; });
-  }));
-  const ALL_TRACKS = islands.flatMap((i) => i.tracks);
+  let islands = [], SPOTS = {}, ALL_TRACKS = [], ST = null;
+  function useStation(key) {
+    ST = STATIONS[key] || STATIONS.utrecht;
+    const n = ST.islands.length;
+    islands = ST.islands.map((isl, i) => ({ ...isl, cx: 500 + (i - (n - 1) / 2) * 158 }));
+    SPOTS = {};    // "7b" → { x, y, island, side }
+    islands.forEach((isl, i) => isl.tracks.forEach((t, k) => {
+      const side = isl.tracks.length === 1 ? 1 : k === 0 ? -1 : 1;
+      ["a", "b"].forEach((sec) => { SPOTS[t + sec] = { track: t, sec, island: i, side, x: isl.cx + side * 17, y: sec === "a" ? (TOP + MID) / 2 : (MID + BOT) / 2, tx: isl.cx + side * 54 }; });
+    }));
+    ALL_TRACKS = islands.flatMap((i) => i.tracks);
+    LDS = ST.lines.map((l, i) => ({ ...l, i, dest: DEST[l.stops[l.stops.length - 1]] }));
+  }
+  useStation("utrecht");
   const WALK = 11;   // map units per game second
   let gTrains, gPlayer;
 
   function draw(G) {
     const map = G.map; map.replaceChildren();
     map.setAttribute("viewBox", "0 0 1000 640");
-    map.setAttribute("aria-label", "Plattegrond van Utrecht Centraal · Station map");
+    map.setAttribute("aria-label", `Plattegrond van ${ST.station} · Station map`);
     U.svgEl("rect", { x: 8, y: 18, width: 984, height: 86, rx: 28, class: "st-hall" }, map);
-    U.svgText(map, 500, 50, "Stationshal · Utrecht Centraal", "st-hall__label", { "text-anchor": "middle" });
+    U.svgText(map, 500, 50, `Stationshal · ${ST.station}`, "st-hall__label", { "text-anchor": "middle" });
     islands.forEach((isl) => {
       isl.tracks.forEach((t, k) => {
-        const x = isl.cx + (k === 0 ? -54 : 54);
+        const x = isl.cx + (SPOTS[t + "a"].side * 54);
         U.svgEl("rect", { x: x - 16, y: TOP - 4, width: 32, height: BOT - TOP + 8, rx: 6, class: "st-bed" }, map);
         [-7, 7].forEach((d) => U.svgEl("line", { x1: x + d, y1: TOP, x2: x + d, y2: BOT, class: "st-rail" }, map));
       });
@@ -60,7 +70,7 @@
       U.svgText(map, isl.cx, 88, isl.tracks.join(" | "), "st-island__label", { "text-anchor": "middle" });
       isl.tracks.forEach((t, k) => ["a", "b"].forEach((sec) => {
         const s = SPOTS[t + sec];
-        U.svgText(map, isl.cx + (k === 0 ? -20 : 20), s.y - 94 + 6, t + sec, "st-spot__label", { "text-anchor": "middle" });
+        U.svgText(map, isl.cx + s.side * 20, s.y - 94 + 6, t + sec, "st-spot__label", { "text-anchor": "middle" });
       }));
     });
     gTrains = U.svgEl("g", { class: "st-trains" }, map);
@@ -73,14 +83,27 @@
   }
 
   /* ---------------- trains ---------------- */
-  function freeTrack(used) { return U.pick(ALL_TRACKS.filter((t) => !used.has(t))); }
+  function freeTrack(used) { return U.pick(ALL_TRACKS.filter((t) => !used.has(t))) || U.pick(ALL_TRACKS); }   // small stations: tracks get shared
+  // Real timetable (9292, 15 Dec 2026): a line leaves at minute `min` past the hour, every `every` minutes, from `track`.
+  function nextTime(ld, after) {
+    if (ld.min == null) return null;
+    const every = ld.every || 60;
+    let t = Math.floor(after / 3600) * 3600 + ld.min * 60 - 3600;
+    while (t < after) t += every * 60;
+    return t;
+  }
   function makeTrain(ld, t0, used, opts = {}) {
-    const t = opts.track || freeTrack(used); used.add(t);
+    const t = opts.track || (ld.track && !opts.newTrack ? ld.track : freeTrack(used)); used.add(t);
     const time = opts.time || t0 + 60 * U.rnd(4, 14);
     return { ld, line: ld.line, type: ld.type, dest: ld.dest, track: t, sec: opts.sec || U.pick(["a", "b"]), time, planTime: time, plan: null };
   }
   // Choose the train on your ticket and where you are going. Cancel/transfer need a real alternative line.
-  function chooseTicket(kind, goalWanted) {
+  function chooseTicket(kind, goalWanted, force) {
+    if (force) {                                   // a journey can say what goes wrong (e.g. IC17 → travel via Utrecht with IC5)
+      const ld = LDS.find((x) => x.line === force.line && serves(x, goalWanted)) || LDS.find((x) => x.line === force.line);
+      const alt = LDS.find((x) => x.line === force.alt && serves(x, force.via));
+      return { ld, goal: goalWanted, alt, via: force.via };
+    }
     for (let n = 0; n < 300; n++) {
       const ld = U.pick(goalWanted ? LDS.filter((x) => serves(x, goalWanted)) : LDS);
       const goal = goalWanted || ld.dest.nl;
@@ -102,17 +125,24 @@
   }
 
   function newRound(G, level, opts = {}) {
+    useStation(opts.station || "utrecht");
     const used = new Set();
     const lead = 60 * (level.id === 1 ? 9 : level.id === 2 ? 8 : 7);
-    const dep = opts.start != null ? U.niceTime(opts.start + lead + 60 * U.rnd(0, 3)) : U.niceTime(60 * U.rnd(7 * 60, 20 * 60));
-    const t0 = dep - lead;
-    let kind = U.pick(level.events);
-    let pick = chooseTicket(kind, opts.dest);
+    let kind = opts.force ? opts.force.kind : U.pick(level.events);
+    let pick = chooseTicket(kind, opts.dest, opts.force);
     if (!pick && kind === "transfer") { kind = "cancel"; pick = chooseTicket(kind, opts.dest); }
     if (!pick) { kind = "change"; pick = chooseTicket(kind, opts.dest); }
+    const from = opts.start != null ? opts.start + lead : 60 * U.rnd(7 * 60, 20 * 60);
+    const dep = nextTime(pick.ld, from) || U.niceTime(from + 60 * U.rnd(0, 3));
+    const t0 = dep - lead;
     const ticket = makeTrain(pick.ld, t0, used, { time: dep });
     ticket.plan = { track: ticket.track, sec: ticket.sec };
-    const R = { t0, time: t0, ticket, target: ticket, goal: pick.goal, trains: [ticket], events: [], kind, ride: opts.ride || 0, player: { x: 500, y: HALL_Y, at: null, path: null } };
+    const R = { forced: !!opts.force, t0, time: t0, ticket, target: ticket, goal: pick.goal, trains: [ticket], events: [], kind, ride: opts.ride || 0, player: { x: 500, y: HALL_Y, at: null, path: null } };
+    // changing trains: you start on the platform where your last train came in
+    if (opts.arriveOn) {
+      const k = U.pick(Object.keys(SPOTS).filter((x) => !used.has(SPOTS[x].track)));
+      Object.assign(R.player, { x: SPOTS[k].x, y: SPOTS[k].y, at: k }); used.add(SPOTS[k].track); R.arrivedOn = k;
+    }
     const say = (at, ann, apply) => R.events.push({ at, ann, apply });
     if (level.board === "blank") say(t0 + 25, () => ANN.plan(ticket));
     if (kind.includes("change")) {
@@ -126,20 +156,22 @@
     }
     if (kind.includes("ready")) say(t0 + Math.round(lead * 0.8), () => ANN.ready(ticket));
     if (kind === "cancel") {
-      const alt = makeTrain(pick.alt, t0, used, { time: U.niceTime(dep + 60 * U.rnd(3, 6)) });
+      const alt = makeTrain(pick.alt, t0, used, { time: nextTime(pick.alt, dep + 120) || U.niceTime(dep + 60 * U.rnd(3, 6)) });
       R.trains.push(alt);
       say(t0 + Math.round(lead * 0.4), () => ANN.cancel(ticket, alt, pick.goal), () => { ticket.cancelled = true; R.target = alt; });
     }
     if (kind === "transfer") {
-      const alt = makeTrain(pick.alt, t0, used, { time: U.niceTime(dep + 60 * U.rnd(2, 5)) });
+      const alt = makeTrain(pick.alt, t0, used, { time: nextTime(pick.alt, dep + 60) || U.niceTime(dep + 60 * U.rnd(2, 5)) });
       R.trains.push(alt); R.transfer = true;
       say(t0 + Math.round(lead * 0.4), () => ANN.transfer(ticket, alt, pick.goal, pick.via), () => { ticket.cancelled = true; R.target = alt; });
     }
     // "vertrekt over twee minuten" for your train (helpful in the first levels)
     if (level.id <= 2) R.events.push({ due: () => R.time >= R.ticket.time - 120 && !R.ticket.cancelled, ann: () => ANN.soon(ticket) });
     const usedLd = new Set(R.trains.map((t) => t.ld));
-    U.shuffle(LDS.filter((x) => !usedLd.has(x) && x.dest !== ticket.dest)).slice(0, 4)
-      .forEach((x) => R.trains.push(makeTrain(x, t0, used, { time: U.niceTime(t0 + 60 * U.rnd(3, 16)) })));
+    // the other trains on the board: their real times in the next 20 minutes
+    LDS.filter((x) => !usedLd.has(x) && x.dest !== ticket.dest).map((x) => ({ x, t: nextTime(x, t0 + 180) || U.niceTime(t0 + 60 * U.rnd(3, 16)) }))
+      .filter((o) => o.t <= t0 + 20 * 60).sort((a, b) => a.t - b.t).slice(0, 6)
+      .forEach((o) => R.trains.push(makeTrain(o.x, t0, used, { time: o.t, track: o.x.track && used.has(o.x.track) ? freeTrack(used) : null })));
     U.shuffle(R.trains.slice(1).filter((t) => t.dest !== ticket.dest)).slice(0, level.distractors).forEach((tr, i) => {
       const at = t0 + Math.round(lead * (0.12 + 0.22 * (i + 1)));
       if (Math.random() < 0.5 && level.id >= 2) {
@@ -177,7 +209,7 @@
         title: ok ? "Gehaald! · You made it!" : "Trein gemist · Missed it",
         text: ok ? `Je zit in de ${label} · You're on the ${tgt.line} to ${tgt.dest.en}.`
           : `Je trein vertrok van spoor ${tgt.track}${tgt.sec} · Your train left from platform ${tgt.track}${tgt.sec}.` + (nearly ? " (Right track, wrong part — a or b!)" : ""),
-        arrive: tgt.time + 60 * (R.ride + (R.transfer ? 25 : 0)),
+        arrive: tgt.time + 60 * (R.ride + (R.transfer && !R.forced ? 25 : 0)),
         retry: tgt.time + 10 * 60,
       });
     }
@@ -190,7 +222,7 @@
     const t = R.ticket;
     const goal = R.goal !== t.dest.nl ? ` You're going to ${(DEST[R.goal] || {}).en || R.goal}.` : "";
     G.setTicket({ label: "Jouw trein · Your train", icon: "train", nl: `${t.line} naar ${t.dest.nl} · ${U.hhmm(t.planTime)}`,
-      en: `${t.type === "intercity" ? "Intercity" : "Sprinter"} ${t.line} to ${t.dest.en}, leaves at ${U.hhmm(t.planTime)}.${goal}` + (level.board === "blank" ? " Listen for the platform!" : ` Planned: platform ${t.plan.track}${t.plan.sec}.`) });
+      en: (R.arrivedOn ? `Your train came in on platform ${R.arrivedOn}. ` : "") + `${t.type === "intercity" ? "Intercity" : "Sprinter"} ${t.line} to ${t.dest.en}, leaves at ${U.hhmm(t.planTime)}.${goal}` + (level.board === "blank" ? " Listen for the platform!" : ` Planned: platform ${t.plan.track}${t.plan.sec}.`) });
     const live = level.board === "live";
     const rows = R.trains.slice().sort((a, b) => a.planTime - b.planTime).map((tr) => {
       const plat = level.board === "blank" ? "—" : live ? `${tr.track}${tr.sec}` : `${tr.plan.track}${tr.plan.sec}`;

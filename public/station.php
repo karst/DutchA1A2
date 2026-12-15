@@ -101,6 +101,7 @@ page_start('Op tijd! · Travel game', [
             <div class="st-screen" hidden>
               <span class="label-medium st-screen__small"></span>
               <b class="st-screen__big" lang="nl"></b>
+              <span class="st-screen__lamp" hidden></span>
             </div>
             <div class="st-linemap" hidden></div>
             <table class="st-board__table body-medium">

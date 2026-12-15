@@ -193,9 +193,13 @@ function station_audio_groups(array $data): array
         foreach ($loc['pieces'] ?? [] as $p) { $add($p['folder'] ?? $f, $p['nl']); }
         foreach ($loc['extras'] ?? [] as $p) { $add($p['folder'] ?? $f, $p['nl']); }
         foreach ($loc['destinations'] ?? [] as $d) { $add($f, $d['nl']); }
-        foreach ($loc['stops'] ?? [] as $d) { $add($f, $d['nl']); }
+        foreach ($loc['stops'] ?? [] as $k => $d) { $add($f, is_string($k) ? $k : $d['nl']); }
+        foreach ($loc['more'] ?? [] as $st) {                        // other stations: their end stations are announced
+            foreach ($st['lines'] as $l) { $add($f, end($l['stops'])); }
+        }
         foreach ($loc['others'] ?? [] as $o) { $add($f, $o['to']); }
         foreach ($loc['termini'] ?? [] as $t) { $add($f, $t); }
+        foreach ($loc['lines'] ?? [] as $l) { foreach ($l['ends'] ?? [] as $t) { $add($f, $t); } }
     }
     for ($n = 0; $n <= 59; $n++) { $add('station', dutch_number($n)); }
     return $out;

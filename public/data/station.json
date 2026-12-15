@@ -6,6 +6,18 @@
    "islands": [
     {
      "tracks": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "tracks": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "tracks": [
       "5",
       "7"
      ]
@@ -94,6 +106,10 @@
      "en": "Amsterdam Central"
     },
     {
+     "nl": "Alkmaar",
+     "en": "Alkmaar"
+    },
+    {
      "nl": "Den Helder",
      "en": "Den Helder"
     },
@@ -138,12 +154,28 @@
      "en": "Baarn"
     },
     {
-     "nl": "Uitgeest",
-     "en": "Uitgeest"
+     "nl": "Houten Castellum",
+     "en": "Houten Castellum"
+    },
+    {
+     "nl": "Bodegraven",
+     "en": "Bodegraven"
     },
     {
      "nl": "Rhenen",
      "en": "Rhenen"
+    },
+    {
+     "nl": "Uitgeest",
+     "en": "Uitgeest"
+    },
+    {
+     "nl": "Veenendaal Centrum",
+     "en": "Veenendaal Centrum"
+    },
+    {
+     "nl": "Utrecht Maliebaan",
+     "en": "Utrecht Maliebaan (east Utrecht)"
     }
    ],
    "pieces": {
@@ -232,6 +264,14 @@
      "nl": "b",
      "en": "b (back part)",
      "say": "bee"
+    },
+    "deSneltrein": {
+     "nl": "De sneltrein naar",
+     "en": "The fast train to"
+    },
+    "deStoptrein": {
+     "nl": "De stoptrein naar",
+     "en": "The local train to"
     }
    },
    "levels": [
@@ -332,7 +372,10 @@
      "stops": [
       "Gouda",
       "Den Haag Centraal"
-     ]
+     ],
+     "min": 43,
+     "every": 60,
+     "track": "8"
     },
     {
      "line": "IC15",
@@ -341,7 +384,10 @@
       "Amersfoort Centraal",
       "Deventer",
       "Enschede"
-     ]
+     ],
+     "min": 37,
+     "every": 30,
+     "track": "11"
     },
     {
      "line": "IC15",
@@ -349,7 +395,10 @@
      "stops": [
       "Gouda",
       "Den Haag Centraal"
-     ]
+     ],
+     "min": 28,
+     "every": 30,
+     "track": "8"
     },
     {
      "line": "IC25",
@@ -357,7 +406,10 @@
      "stops": [
       "Gouda",
       "Rotterdam Centraal"
-     ]
+     ],
+     "min": 3,
+     "every": 30,
+     "track": "11"
     },
     {
      "line": "IC27",
@@ -366,7 +418,21 @@
       "'s-Hertogenbosch",
       "Eindhoven Centraal",
       "Maastricht"
-     ]
+     ],
+     "min": 34,
+     "every": 30,
+     "track": "18"
+    },
+    {
+     "line": "IC27",
+     "type": "intercity",
+     "stops": [
+      "Amsterdam Centraal",
+      "Alkmaar"
+     ],
+     "min": 29,
+     "every": 60,
+     "track": "7"
     },
     {
      "line": "IC27",
@@ -374,7 +440,10 @@
      "stops": [
       "Amsterdam Centraal",
       "Den Helder"
-     ]
+     ],
+     "min": 59,
+     "every": 60,
+     "track": "7"
     },
     {
      "line": "IC28",
@@ -382,7 +451,10 @@
      "stops": [
       "Arnhem Centraal",
       "Nijmegen"
-     ]
+     ],
+     "min": 54,
+     "every": 60,
+     "track": "19"
     },
     {
      "line": "IC28",
@@ -390,7 +462,10 @@
      "stops": [
       "Amsterdam Centraal",
       "Den Helder"
-     ]
+     ],
+     "min": 39,
+     "every": 60,
+     "track": "5"
     },
     {
      "line": "IC29",
@@ -399,7 +474,10 @@
       "'s-Hertogenbosch",
       "Eindhoven Centraal",
       "Heerlen"
-     ]
+     ],
+     "min": 44,
+     "every": 30,
+     "track": "18"
     },
     {
      "line": "IC29",
@@ -407,7 +485,10 @@
      "stops": [
       "Amsterdam Centraal",
       "Enkhuizen"
-     ]
+     ],
+     "min": 49,
+     "every": 30,
+     "track": "7"
     },
     {
      "line": "IC30",
@@ -416,7 +497,10 @@
       "Schiphol Airport",
       "Leiden Centraal",
       "Den Haag Centraal"
-     ]
+     ],
+     "min": 51,
+     "every": 30,
+     "track": "5"
     },
     {
      "line": "IC30",
@@ -424,7 +508,10 @@
      "stops": [
       "Arnhem Centraal",
       "Nijmegen"
-     ]
+     ],
+     "min": 43,
+     "every": 30,
+     "track": "19"
     },
     {
      "line": "IC31",
@@ -434,7 +521,10 @@
       "Leiden Centraal",
       "Rotterdam Centraal",
       "Dordrecht"
-     ]
+     ],
+     "min": 41,
+     "every": 30,
+     "track": "7"
     },
     {
      "line": "IC31",
@@ -443,7 +533,10 @@
       "'s-Hertogenbosch",
       "Eindhoven Centraal",
       "Venlo"
-     ]
+     ],
+     "min": 54,
+     "every": 30,
+     "track": "18"
     },
     {
      "line": "IC32",
@@ -452,14 +545,20 @@
       "Schiphol Airport",
       "Leiden Centraal",
       "Rotterdam Centraal"
-     ]
+     ],
+     "min": 1,
+     "every": 30,
+     "track": "5"
     },
     {
      "line": "IC32",
      "type": "intercity",
      "stops": [
       "Arnhem Centraal"
-     ]
+     ],
+     "min": 34,
+     "every": 30,
+     "track": "19"
     },
     {
      "line": "S44",
@@ -467,21 +566,30 @@
      "stops": [
       "Schiphol Airport",
       "Leiden Centraal"
-     ]
+     ],
+     "min": 41,
+     "every": 30,
+     "track": "1"
     },
     {
      "line": "S45",
      "type": "sprinter",
      "stops": [
       "Almere Centrum"
-     ]
+     ],
+     "min": 25,
+     "every": 30,
+     "track": "1"
     },
     {
      "line": "S55",
      "type": "sprinter",
      "stops": [
       "Baarn"
-     ]
+     ],
+     "min": 37,
+     "every": 30,
+     "track": "3"
     },
     {
      "line": "S56",
@@ -489,37 +597,102 @@
      "stops": [
       "Amersfoort Centraal",
       "Zwolle"
-     ]
+     ],
+     "min": 51,
+     "every": 30,
+     "track": "4"
     },
     {
-     "line": "S73",
+     "line": "S69",
      "type": "sprinter",
      "stops": [
-      "Amsterdam Centraal",
-      "Uitgeest"
-     ]
+      "Houten Castellum"
+     ],
+     "min": 0,
+     "every": 30,
+     "track": "21"
+    },
+    {
+     "line": "S69",
+     "type": "sprinter",
+     "stops": [
+      "Bodegraven"
+     ],
+     "min": 34,
+     "every": 30,
+     "track": "20"
     },
     {
      "line": "S73",
      "type": "sprinter",
      "stops": [
       "Rhenen"
-     ]
+     ],
+     "min": 44,
+     "every": 30,
+     "track": "15"
     },
     {
-     "line": "S77",
+     "line": "S74",
      "type": "sprinter",
      "stops": [
-      "'s-Hertogenbosch"
-     ]
+      "Amsterdam Centraal",
+      "Uitgeest"
+     ],
+     "min": 38,
+     "every": 30,
+     "track": "14"
     },
     {
-     "line": "S77",
+     "line": "S74",
+     "type": "sprinter",
+     "stops": [
+      "Veenendaal Centrum"
+     ],
+     "min": 25,
+     "every": 30,
+     "track": "15"
+    },
+    {
+     "line": "S78",
      "type": "sprinter",
      "stops": [
       "Gouda",
       "Den Haag Centraal"
-     ]
+     ],
+     "min": 44,
+     "every": 30,
+     "track": "20"
+    },
+    {
+     "line": "S79",
+     "type": "sprinter",
+     "stops": [
+      "'s-Hertogenbosch"
+     ],
+     "min": 40,
+     "every": 30,
+     "track": "21"
+    },
+    {
+     "line": "S79",
+     "type": "sprinter",
+     "stops": [
+      "Bodegraven"
+     ],
+     "min": 54,
+     "every": 30,
+     "track": "20"
+    },
+    {
+     "line": "S85",
+     "type": "sprinter",
+     "stops": [
+      "Utrecht Maliebaan"
+     ],
+     "min": 30,
+     "every": 30,
+     "track": "2"
     }
    ],
    "types": {
@@ -536,9 +709,186 @@
      "piece": "deSprinter",
      "piece2": "nemenSprinter",
      "piece3": "metDeSprinter"
+    },
+    "sneltrein": {
+     "nl": "sneltrein",
+     "en": "Arriva fast train (sneltrein)",
+     "piece": "deSneltrein",
+     "piece2": "nemenIntercity",
+     "piece3": "metDeIntercity"
+    },
+    "stoptrein": {
+     "nl": "stoptrein",
+     "en": "Arriva local train (stoptrein)",
+     "piece": "deStoptrein",
+     "piece2": "nemenSprinter",
+     "piece3": "metDeSprinter"
     }
    },
-   "note": "Line numbers and routes: NS line numbers from the 2027 timetable (from 13 December 2026). Only the main stops are listed. Platforms are made up."
+   "note": "Line numbers and routes: NS line numbers from the 2027 timetable (from 13 December 2026). Only the main stops are listed. Platforms are made up.",
+   "more": {
+    "groningen": {
+     "station": "Groningen",
+     "islands": [
+      {
+       "tracks": [
+        "1",
+        "2"
+       ]
+      },
+      {
+       "tracks": [
+        "3",
+        "4"
+       ]
+      },
+      {
+       "tracks": [
+        "5",
+        "6"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "line": "IC5",
+       "type": "intercity",
+       "stops": [
+        "Assen",
+        "Zwolle",
+        "Amersfoort Centraal",
+        "Utrecht Centraal",
+        "Gouda",
+        "Den Haag Centraal"
+       ],
+       "min": 18,
+       "every": 60,
+       "track": "5"
+      },
+      {
+       "line": "ICD7",
+       "type": "intercity",
+       "stops": [
+        "Assen",
+        "Zwolle",
+        "Almere Centrum",
+        "Schiphol Airport",
+        "Rotterdam Centraal"
+       ],
+       "min": 48,
+       "every": 60,
+       "track": "4"
+      },
+      {
+       "line": "S61",
+       "type": "sprinter",
+       "stops": [
+        "Haren",
+        "Assen"
+       ],
+       "min": 22,
+       "every": 30,
+       "track": "6"
+      },
+      {
+       "line": "S61",
+       "type": "sprinter",
+       "stops": [
+        "Haren",
+        "Assen",
+        "Hoogeveen",
+        "Zwolle"
+       ],
+       "min": 2,
+       "every": 30,
+       "track": "6"
+      },
+      {
+       "line": "RE1",
+       "type": "sneltrein",
+       "stops": [
+        "Leeuwarden"
+       ],
+       "min": 9,
+       "every": 30,
+       "track": "3"
+      },
+      {
+       "line": "RE1",
+       "type": "sneltrein",
+       "stops": [
+        "Groningen Europapark"
+       ],
+       "min": 22,
+       "every": 30,
+       "track": "2"
+      },
+      {
+       "line": "RS1",
+       "type": "stoptrein",
+       "stops": [
+        "Leeuwarden"
+       ],
+       "min": 24,
+       "every": 30,
+       "track": "3"
+      },
+      {
+       "line": "RS4",
+       "type": "stoptrein",
+       "stops": [
+        "Eemshaven"
+       ],
+       "min": 17,
+       "every": 30,
+       "track": "1"
+      },
+      {
+       "line": "RS4",
+       "type": "stoptrein",
+       "stops": [
+        "Winschoten",
+        "Bad Nieuweschans"
+       ],
+       "min": 17,
+       "every": 30,
+       "track": "2"
+      },
+      {
+       "line": "RE6",
+       "type": "sneltrein",
+       "stops": [
+        "Winschoten"
+       ],
+       "min": 8,
+       "every": 30,
+       "track": "2"
+      },
+      {
+       "line": "RS5",
+       "type": "stoptrein",
+       "stops": [
+        "Veendam"
+       ],
+       "min": 29,
+       "every": 30,
+       "track": "2"
+      },
+      {
+       "line": "RS5",
+       "type": "stoptrein",
+       "stops": [
+        "Delfzijl"
+       ],
+       "min": 4,
+       "every": 60,
+       "track": "1"
+      }
+     ],
+     "source": "9292, 15 December 2026 (16:38–17:29)"
+    }
+   },
+   "source": "9292, Utrecht Centraal, 15 December 2026 (16:25–17:03)"
   },
   "schiphol": {
    "folder": "schiphol",
@@ -1003,220 +1353,59 @@
      ]
     }
    ],
-   "lines": [
-    {
-     "nr": "1",
-     "q": "groen",
-     "dirs": [
-      {
-       "to": "P+R Reitdiep",
-       "via": [
-        "Station Noord",
-        "Zernike"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "3",
-     "q": "blauw",
-     "dirs": [
-      {
-       "to": "Leek",
-       "via": []
-      },
-      {
-       "to": "Lewenborg",
-       "via": []
-      }
-     ]
-    },
-    {
-     "nr": "4",
-     "q": "blauw",
-     "dirs": [
-      {
-       "to": "Roden",
-       "via": []
-      },
-      {
-       "to": "Beijum",
-       "via": []
-      }
-     ]
-    },
-    {
-     "nr": "5",
-     "q": "paars",
-     "dirs": [
-      {
-       "to": "Annen",
-       "via": [
-        "Haren"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "6",
-     "q": "paars",
-     "dirs": [
-      {
-       "to": "Delfzijl",
-       "via": [
-        "Appingedam"
-       ]
-      },
-      {
-       "to": "P+R Haren",
-       "via": []
-      }
-     ]
-    },
-    {
-     "nr": "9",
-     "dirs": [
-      {
-       "to": "Zernike",
-       "via": []
-      },
-      {
-       "to": "De Punt",
-       "via": [
-        "Eelde"
-       ],
-       "halte": "B5"
-      }
-     ]
-    },
-    {
-     "nr": "10",
-     "dirs": [
-      {
-       "to": "Station Noord",
-       "via": []
-      },
-      {
-       "to": "P+R Hoogkerk",
-       "via": []
-      }
-     ]
-    },
-    {
-     "nr": "15",
-     "q": "oranje",
-     "dirs": [
-      {
-       "to": "Zernike",
-       "via": []
-      }
-     ]
-    },
-    {
-     "nr": "39",
-     "dirs": [
-      {
-       "to": "Surhuisterveen",
-       "via": [
-        "Zuidhorn"
-       ],
-       "halte": "A6"
-      }
-     ]
-    },
-    {
-     "nr": "133",
-     "dirs": [
-      {
-       "to": "Surhuisterveen",
-       "via": [
-        "Leek"
-       ],
-       "halte": "A6"
-      }
-     ]
-    },
-    {
-     "nr": "300",
-     "dirs": [
-      {
-       "to": "Emmen",
-       "via": [
-        "Gieten",
-        "Borger"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "304",
-     "dirs": [
-      {
-       "to": "Drachten",
-       "via": [
-        "Marum"
-       ],
-       "halte": "A1"
-      }
-     ]
-    },
-    {
-     "nr": "309",
-     "dirs": [
-      {
-       "to": "Assen",
-       "via": [],
-       "halte": "A3"
-      }
-     ]
-    },
-    {
-     "nr": "312",
-     "dirs": [
-      {
-       "to": "Stadskanaal",
-       "via": [
-        "Gieten"
-       ]
-      }
-     ]
-    },
-    {
-     "nr": "314",
-     "dirs": [
-      {
-       "to": "Drachten",
-       "via": [],
-       "halte": "A1"
-      }
-     ]
-    }
-   ],
    "places": {
-    "P+R Reitdiep": "P+R Reitdiep (park and ride, north-west)",
-    "Station Noord": "Groningen Noord train station",
-    "Zernike": "the university campus (Zernike)",
-    "Leek": "Leek (town)",
+    "Zernike Campus": "the university campus (Zernike)",
+    "Leek Oostindie": "Leek (town, Oostindie stop)",
+    "Leek - Tolbert": "Leek and Tolbert (towns)",
     "Lewenborg": "Lewenborg (neighborhood)",
     "Roden": "Roden (town in Drenthe)",
     "Beijum": "Beijum (neighborhood)",
-    "Annen": "Annen (village in Drenthe)",
-    "Haren": "Haren (village)",
+    "P+R Kardinge": "P+R Kardinge (park and ride)",
+    "P+R Hoogkerk": "P+R Hoogkerk (park and ride)",
+    "Drachten": "Drachten (town in Friesland)",
+    "Assen": "Assen (city in Drenthe)",
+    "Emmen": "Emmen (city in Drenthe)",
+    "Stadskanaal": "Stadskanaal (town)",
     "Delfzijl": "Delfzijl (port town)",
     "Appingedam": "Appingedam (town)",
+    "UMCG": "the university hospital (UMCG)",
+    "UMCG Noord": "the university hospital, north side",
+    "Martini Ziekenhuis": "Martini hospital",
+    "Martini ZH": "Martini hospital",
     "P+R Haren": "P+R Haren (park and ride)",
-    "De Punt": "De Punt (village in Drenthe)",
+    "Haren": "Haren (village)",
+    "Paddepoel": "Paddepoel (neighborhood)",
+    "Vinkhuizen": "Vinkhuizen (neighborhood)",
+    "P+R Reitdiep": "P+R Reitdiep (park and ride)",
+    "Station Noord": "Groningen Noord train station",
     "Eelde": "Eelde (village, airport)",
-    "P+R Hoogkerk": "P+R Hoogkerk (park and ride)",
+    "Bedum": "Bedum (village)",
+    "Middelstum": "Middelstum (village)",
+    "Hoogezand": "Hoogezand (town)",
+    "Woldendorp": "Woldendorp (village)",
     "Surhuisterveen": "Surhuisterveen (village in Friesland)",
-    "Zuidhorn": "Zuidhorn (town)",
-    "Emmen": "Emmen (city in Drenthe)",
-    "Gieten": "Gieten (village)",
-    "Borger": "Borger (village)",
-    "Drachten": "Drachten (town in Friesland)",
+    "Heerenveen": "Heerenveen (town in Friesland)",
+    "Emmeloord": "Emmeloord (town in Flevoland)",
+    "Lauwersoog": "Lauwersoog (harbor by the Wadden Sea)",
+    "Zuidlaren - Annen": "Zuidlaren and Annen (villages in Drenthe)",
+    "Harkstede": "Harkstede (village)",
+    "Meerstad Tersluis": "Meerstad (new neighborhood)",
+    "Hoogkerk dorp": "Hoogkerk (village)",
+    "Coendersborg": "Coendersborg (neighborhood)",
+    "De Wijert": "De Wijert (neighborhood)",
+    "Korreweg - Selwerd": "Korreweg and Selwerd (neighborhoods)",
+    "Oldehove": "Oldehove (village)",
+    "Hoornsemeer": "Hoornsemeer (neighborhood)",
+    "Grootegast": "Grootegast (village)",
     "Marum": "Marum (village)",
-    "Assen": "Assen (city in Drenthe)",
-    "Stadskanaal": "Stadskanaal (town)"
+    "P+R Marum": "P+R Marum",
+    "Oosterpark": "Oosterpark (neighborhood)",
+    "Busst. Marsdijk": "Marsdijk bus station (Assen)",
+    "Assen Kloosterveen": "Assen, Kloosterveen",
+    "Assen Torenrotonde": "Assen, Torenrotonde",
+    "Drachten Knob.d.plein": "Drachten, Knobbelsdriesplein",
+    "De Punt": "De Punt (village in Drenthe)",
+    "Annen": "Annen (village)"
    },
    "words": [
     {
@@ -1298,20 +1487,601 @@
      "rounds": 3,
      "info": "Buses get cancelled, delayed or move to another stop. The screens say so — in Dutch."
     }
-   ]
+   ],
+   "departures": [
+    {
+     "min": 32,
+     "nr": "4",
+     "to": "Roden",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 37,
+     "nr": "61",
+     "to": "Bedum",
+     "via": [
+      "UMCG",
+      "Oosterpark"
+     ],
+     "halte": "B2"
+    },
+    {
+     "min": 37,
+     "nr": "314",
+     "to": "Drachten",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 37,
+     "nr": "3",
+     "to": "Leek Oostindie",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 38,
+     "nr": "4",
+     "to": "Beijum",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 38,
+     "nr": "309",
+     "to": "Assen Kloosterveen",
+     "via": [
+      "Busst. Marsdijk"
+     ],
+     "halte": "A3"
+    },
+    {
+     "min": 38,
+     "nr": "15",
+     "to": "Zernike Campus",
+     "via": [],
+     "halte": "A5"
+    },
+    {
+     "min": 38,
+     "nr": "300",
+     "to": "Emmen",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 39,
+     "nr": "8",
+     "to": "Coendersborg",
+     "via": [
+      "De Wijert"
+     ],
+     "halte": "B5"
+    },
+    {
+     "min": 41,
+     "nr": "6",
+     "to": "P+R Haren",
+     "via": [],
+     "halte": "B3"
+    },
+    {
+     "min": 42,
+     "nr": "4",
+     "to": "Roden",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 42,
+     "nr": "9",
+     "to": "Paddepoel",
+     "via": [],
+     "halte": "A4"
+    },
+    {
+     "min": 43,
+     "nr": "3",
+     "to": "Lewenborg",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 43,
+     "nr": "304",
+     "to": "Drachten Knob.d.plein",
+     "via": [
+      "P+R Marum"
+     ],
+     "halte": "A1"
+    },
+    {
+     "min": 44,
+     "nr": "10",
+     "to": "Martini Ziekenhuis",
+     "via": [
+      "De Wijert"
+     ],
+     "halte": "B5"
+    },
+    {
+     "min": 45,
+     "nr": "309",
+     "to": "Assen Torenrotonde",
+     "via": [
+      "Busst. Marsdijk"
+     ],
+     "halte": "A3"
+    },
+    {
+     "min": 45,
+     "nr": "15",
+     "to": "Zernike Campus",
+     "via": [],
+     "halte": "A5"
+    },
+    {
+     "min": 46,
+     "nr": "312",
+     "to": "Stadskanaal",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 46,
+     "nr": "6",
+     "to": "Delfzijl",
+     "via": [
+      "UMCG"
+     ],
+     "halte": "A4"
+    },
+    {
+     "min": 46,
+     "nr": "5",
+     "to": "Zuidlaren - Annen",
+     "via": [
+      "P+R Haren"
+     ],
+     "halte": "B3"
+    },
+    {
+     "min": 47,
+     "nr": "3",
+     "to": "Leek Oostindie",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 47,
+     "nr": "315",
+     "to": "Emmeloord",
+     "via": [
+      "Heerenveen"
+     ],
+     "halte": "A3"
+    },
+    {
+     "min": 47,
+     "nr": "7",
+     "to": "Vinkhuizen",
+     "via": [],
+     "halte": "A4"
+    },
+    {
+     "min": 47,
+     "nr": "51",
+     "to": "Assen",
+     "via": [
+      "Haren",
+      "Annen"
+     ],
+     "halte": "B3"
+    },
+    {
+     "min": 47,
+     "nr": "11",
+     "to": "P+R Reitdiep",
+     "via": [],
+     "halte": "A6"
+    },
+    {
+     "min": 48,
+     "nr": "300",
+     "to": "Emmen",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 48,
+     "nr": "4",
+     "to": "Beijum",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 48,
+     "nr": "10",
+     "to": "Korreweg - Selwerd",
+     "via": [
+      "UMCG Noord"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 49,
+     "nr": "9",
+     "to": "Eelde",
+     "via": [
+      "Martini ZH"
+     ],
+     "halte": "B5"
+    },
+    {
+     "min": 50,
+     "nr": "178",
+     "to": "Woldendorp",
+     "via": [],
+     "halte": "B4"
+    },
+    {
+     "min": 51,
+     "nr": "5",
+     "to": "Harkstede",
+     "via": [
+      "UMCG"
+     ],
+     "halte": "A4"
+    },
+    {
+     "min": 52,
+     "nr": "4",
+     "to": "Roden",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 52,
+     "nr": "8",
+     "to": "Hoogkerk dorp",
+     "via": [],
+     "halte": "A2"
+    },
+    {
+     "min": 52,
+     "nr": "61",
+     "to": "Middelstum",
+     "via": [
+      "UMCG",
+      "Oosterpark"
+     ],
+     "halte": "B2"
+    },
+    {
+     "min": 52,
+     "nr": "314",
+     "to": "Drachten",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 53,
+     "nr": "3",
+     "to": "Lewenborg",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 53,
+     "nr": "309",
+     "to": "Assen Kloosterveen",
+     "via": [
+      "Busst. Marsdijk"
+     ],
+     "halte": "A3"
+    },
+    {
+     "min": 53,
+     "nr": "15",
+     "to": "Zernike Campus",
+     "via": [],
+     "halte": "A5"
+    },
+    {
+     "min": 56,
+     "nr": "6",
+     "to": "P+R Haren",
+     "via": [],
+     "halte": "B3"
+    },
+    {
+     "min": 57,
+     "nr": "3",
+     "to": "Leek - Tolbert",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 58,
+     "nr": "300",
+     "to": "Emmen",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 58,
+     "nr": "4",
+     "to": "Beijum",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 58,
+     "nr": "304",
+     "to": "Drachten Knob.d.plein",
+     "via": [
+      "P+R Marum"
+     ],
+     "halte": "A1"
+    },
+    {
+     "min": 59,
+     "nr": "19",
+     "to": "Vinkhuizen",
+     "via": [
+      "Paddepoel"
+     ],
+     "halte": "A4"
+    },
+    {
+     "min": 59,
+     "nr": "10",
+     "to": "Martini Ziekenhuis",
+     "via": [
+      "De Wijert"
+     ],
+     "halte": "B5"
+    },
+    {
+     "min": 60,
+     "nr": "315",
+     "to": "Heerenveen",
+     "via": [],
+     "halte": "A3"
+    },
+    {
+     "min": 60,
+     "nr": "309",
+     "to": "Assen Torenrotonde",
+     "via": [
+      "Busst. Marsdijk"
+     ],
+     "halte": "A3"
+    },
+    {
+     "min": 60,
+     "nr": "15",
+     "to": "Zernike Campus",
+     "via": [],
+     "halte": "A5"
+    },
+    {
+     "min": 61,
+     "nr": "19",
+     "to": "Hoornsemeer",
+     "via": [
+      "Martini ZH"
+     ],
+     "halte": "B5"
+    },
+    {
+     "min": 61,
+     "nr": "312",
+     "to": "Stadskanaal",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 61,
+     "nr": "6",
+     "to": "Appingedam",
+     "via": [
+      "UMCG"
+     ],
+     "halte": "A4"
+    },
+    {
+     "min": 61,
+     "nr": "5",
+     "to": "Zuidlaren - Annen",
+     "via": [
+      "P+R Haren"
+     ],
+     "halte": "B3"
+    },
+    {
+     "min": 62,
+     "nr": "4",
+     "to": "Roden",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 62,
+     "nr": "76",
+     "to": "Hoogezand",
+     "via": [],
+     "halte": "B4"
+    },
+    {
+     "min": 62,
+     "nr": "50",
+     "to": "Assen",
+     "via": [
+      "Haren",
+      "De Punt"
+     ],
+     "halte": "B3"
+    },
+    {
+     "min": 62,
+     "nr": "1",
+     "to": "P+R Reitdiep",
+     "via": [
+      "Station Noord"
+     ],
+     "halte": "A6"
+    },
+    {
+     "min": 63,
+     "nr": "3",
+     "to": "Lewenborg",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 63,
+     "nr": "63",
+     "to": "Lauwersoog",
+     "via": [
+      "UMCG",
+      "Oosterp."
+     ],
+     "halte": "B2"
+    },
+    {
+     "min": 63,
+     "nr": "10",
+     "to": "Korreweg - Selwerd",
+     "via": [
+      "UMCG Noord"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 64,
+     "nr": "139",
+     "to": "Surhuisterveen",
+     "via": [
+      "Grootegast"
+     ],
+     "halte": "A6"
+    },
+    {
+     "min": 65,
+     "nr": "35",
+     "to": "Oldehove",
+     "via": [],
+     "halte": "A6"
+    },
+    {
+     "min": 66,
+     "nr": "5",
+     "to": "Meerstad Tersluis",
+     "via": [
+      "UMCG"
+     ],
+     "halte": "A4"
+    },
+    {
+     "min": 67,
+     "nr": "3",
+     "to": "Leek Oostindie",
+     "via": [
+      "P+R Hoogkerk"
+     ],
+     "halte": "B1"
+    },
+    {
+     "min": 67,
+     "nr": "61",
+     "to": "Bedum",
+     "via": [
+      "UMCG",
+      "Oosterpark"
+     ],
+     "halte": "B2"
+    },
+    {
+     "min": 67,
+     "nr": "314",
+     "to": "Drachten",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 68,
+     "nr": "300",
+     "to": "Emmen",
+     "via": [],
+     "halte": "A1"
+    },
+    {
+     "min": 68,
+     "nr": "4",
+     "to": "Beijum",
+     "via": [
+      "P+R Kardinge"
+     ],
+     "halte": "A2"
+    },
+    {
+     "min": 68,
+     "nr": "309",
+     "to": "Assen Kloosterveen",
+     "via": [
+      "Busst. Marsdijk"
+     ],
+     "halte": "A3"
+    }
+   ],
+   "source": "9292, Groningen Hoofdstation, 15 December 2026, 16:32–17:08",
+   "q": {
+    "1": "groen",
+    "3": "blauw",
+    "4": "blauw",
+    "5": "paars",
+    "6": "paars",
+    "15": "oranje"
+   }
   },
   "metro": {
    "folder": "metro",
    "kind": "metro",
    "name": "Amsterdam",
-   "line": "52",
    "vehicle": {
     "nl": "metro",
     "en": "metro"
    },
-   "stops": [
-    {
-     "nl": "Noord",
+   "stops": {
+    "Noord": {
      "en": "Noord (North)",
      "landmark": {
       "nl": "het winkelcentrum in Noord",
@@ -1319,8 +2089,7 @@
      },
      "train": false
     },
-    {
-     "nl": "Noorderpark",
+    "Noorderpark": {
      "en": "Noorderpark",
      "landmark": {
       "nl": "het Noorderpark",
@@ -1328,8 +2097,7 @@
      },
      "train": false
     },
-    {
-     "nl": "Centraal Station",
+    "Centraal Station": {
      "en": "Central Station",
      "landmark": {
       "nl": "de treinen naar Utrecht",
@@ -1337,8 +2105,7 @@
      },
      "train": true
     },
-    {
-     "nl": "Rokin",
+    "Rokin": {
      "en": "Rokin",
      "landmark": {
       "nl": "de Dam",
@@ -1346,8 +2113,7 @@
      },
      "train": false
     },
-    {
-     "nl": "Vijzelgracht",
+    "Vijzelgracht": {
      "en": "Vijzelgracht",
      "landmark": {
       "nl": "het Rijksmuseum",
@@ -1355,8 +2121,7 @@
      },
      "train": false
     },
-    {
-     "nl": "De Pijp",
+    "De Pijp": {
      "en": "De Pijp",
      "landmark": {
       "nl": "de Albert Cuypmarkt",
@@ -1364,39 +2129,145 @@
      },
      "train": false
     },
-    {
-     "nl": "Europaplein",
+    "Europaplein": {
      "en": "Europaplein",
-     "landmark": {
-      "nl": "de RAI",
-      "en": "the RAI (convention center)"
-     },
+     "landmark": null,
      "train": false
     },
-    {
-     "nl": "Zuid",
+    "Zuid": {
      "en": "Zuid (South)",
      "landmark": {
       "nl": "station Zuid",
       "en": "Zuid train station"
      },
      "train": true
-    }
-   ],
-   "others": [
-    {
-     "nr": "51",
-     "to": "Isolatorweg"
     },
-    {
-     "nr": "53",
-     "to": "Gaasperplas"
+    "Nieuwmarkt": {
+     "en": "Nieuwmarkt",
+     "landmark": null,
+     "train": false
     },
-    {
-     "nr": "54",
-     "to": "Gein"
+    "Waterlooplein": {
+     "en": "Waterlooplein",
+     "landmark": {
+      "nl": "de markt op het Waterlooplein",
+      "en": "the Waterlooplein flea market"
+     },
+     "train": false
+    },
+    "Weesperplein": {
+     "en": "Weesperplein",
+     "landmark": null,
+     "train": false
+    },
+    "Wibautstraat": {
+     "en": "Wibautstraat",
+     "landmark": null,
+     "train": false
+    },
+    "Amstel": {
+     "en": "Amstel",
+     "landmark": null,
+     "train": true
+    },
+    "Spaklerweg": {
+     "en": "Spaklerweg",
+     "landmark": null,
+     "train": false
+    },
+    "Overamstel": {
+     "en": "Overamstel",
+     "landmark": null,
+     "train": false
+    },
+    "RAI": {
+     "en": "RAI",
+     "landmark": {
+      "nl": "de RAI",
+      "en": "the RAI convention center"
+     },
+     "train": true
+    },
+    "Van der Madeweg": {
+     "en": "Van der Madeweg",
+     "landmark": null,
+     "train": false
+    },
+    "Venserpolder": {
+     "en": "Venserpolder",
+     "landmark": null,
+     "train": false
+    },
+    "Diemen Zuid": {
+     "en": "Diemen Zuid",
+     "landmark": null,
+     "train": true
+    },
+    "Verrijn Stuartweg": {
+     "en": "Verrijn Stuartweg",
+     "landmark": null,
+     "train": false
+    },
+    "Ganzenhoef": {
+     "en": "Ganzenhoef",
+     "landmark": null,
+     "train": false
+    },
+    "Kraaiennest": {
+     "en": "Kraaiennest",
+     "landmark": null,
+     "train": false
+    },
+    "Gaasperplas": {
+     "en": "Gaasperplas",
+     "landmark": {
+      "nl": "het Gaasperpark",
+      "en": "Gaasperpark (a big park)"
+     },
+     "train": false
+    },
+    "Duivendrecht": {
+     "en": "Duivendrecht",
+     "landmark": null,
+     "train": true
+    },
+    "Strandvliet": {
+     "en": "Strandvliet",
+     "landmark": null,
+     "train": false
+    },
+    "Bijlmer ArenA": {
+     "en": "Bijlmer ArenA",
+     "landmark": {
+      "nl": "het voetbalstadion",
+      "en": "the football stadium (Johan Cruijff ArenA)"
+     },
+     "train": true
+    },
+    "Bullewijk": {
+     "en": "Bullewijk",
+     "landmark": null,
+     "train": false
+    },
+    "Holendrecht": {
+     "en": "Holendrecht",
+     "landmark": {
+      "nl": "het AMC-ziekenhuis",
+      "en": "the AMC hospital"
+     },
+     "train": true
+    },
+    "Reigersbos": {
+     "en": "Reigersbos",
+     "landmark": null,
+     "train": false
+    },
+    "Gein": {
+     "en": "Gein",
+     "landmark": null,
+     "train": false
     }
-   ],
+   },
    "pieces": {
     "volgendeHalte": {
      "nl": "Volgende halte:",
@@ -1474,20 +2345,110 @@
      "rounds": 3,
      "info": "You know where you want to go, not the stop. Which stop is it? (The help card below lists them.)"
     }
+   ],
+   "lines": [
+    {
+     "nr": "52",
+     "track": "52",
+     "stops": [
+      "Noord",
+      "Noorderpark",
+      "Centraal Station",
+      "Rokin",
+      "Vijzelgracht",
+      "De Pijp",
+      "Europaplein",
+      "Zuid"
+     ],
+     "ends": [
+      "Noord",
+      "Zuid"
+     ]
+    },
+    {
+     "nr": "51",
+     "track": "oost",
+     "stops": [
+      "Centraal Station",
+      "Nieuwmarkt",
+      "Waterlooplein",
+      "Weesperplein",
+      "Wibautstraat",
+      "Amstel",
+      "Spaklerweg",
+      "Overamstel",
+      "RAI",
+      "Zuid"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Isolatorweg"
+     ]
+    },
+    {
+     "nr": "53",
+     "track": "oost",
+     "stops": [
+      "Centraal Station",
+      "Nieuwmarkt",
+      "Waterlooplein",
+      "Weesperplein",
+      "Wibautstraat",
+      "Amstel",
+      "Spaklerweg",
+      "Van der Madeweg",
+      "Venserpolder",
+      "Diemen Zuid",
+      "Verrijn Stuartweg",
+      "Ganzenhoef",
+      "Kraaiennest",
+      "Gaasperplas"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Gaasperplas"
+     ]
+    },
+    {
+     "nr": "54",
+     "track": "oost",
+     "stops": [
+      "Centraal Station",
+      "Nieuwmarkt",
+      "Waterlooplein",
+      "Weesperplein",
+      "Wibautstraat",
+      "Amstel",
+      "Spaklerweg",
+      "Van der Madeweg",
+      "Duivendrecht",
+      "Strandvliet",
+      "Bijlmer ArenA",
+      "Bullewijk",
+      "Holendrecht",
+      "Reigersbos",
+      "Gein"
+     ],
+     "ends": [
+      "Centraal Station",
+      "Gein"
+     ]
+    }
+   ],
+   "termini": [
+    "Isolatorweg"
    ]
   },
   "tram": {
    "folder": "tram",
    "kind": "tram",
    "name": "Utrecht",
-   "line": "22",
    "vehicle": {
     "nl": "tram",
     "en": "tram"
    },
-   "stops": [
-    {
-     "nl": "Centraal Station Centrumzijde",
+   "stops": {
+    "Centraal Station Centrumzijde": {
      "en": "Central Station (city side)",
      "landmark": {
       "nl": "de treinen",
@@ -1495,8 +2456,7 @@
      },
      "train": true
     },
-    {
-     "nl": "Vaartsche Rijn",
+    "Vaartsche Rijn": {
      "en": "Vaartsche Rijn",
      "landmark": {
       "nl": "station Vaartsche Rijn",
@@ -1504,8 +2464,7 @@
      },
      "train": true
     },
-    {
-     "nl": "Stadion Galgenwaard",
+    "Stadion Galgenwaard": {
      "en": "Galgenwaard Stadium",
      "landmark": {
       "nl": "het voetbalstadion",
@@ -1513,20 +2472,17 @@
      },
      "train": false
     },
-    {
-     "nl": "De Kromme Rijn",
+    "De Kromme Rijn": {
      "en": "De Kromme Rijn",
      "landmark": null,
      "train": false
     },
-    {
-     "nl": "Padualaan",
+    "Padualaan": {
      "en": "Padualaan",
      "landmark": null,
      "train": false
     },
-    {
-     "nl": "Heidelberglaan",
+    "Heidelberglaan": {
      "en": "Heidelberglaan",
      "landmark": {
       "nl": "de universiteitsbibliotheek",
@@ -1534,8 +2490,7 @@
      },
      "train": false
     },
-    {
-     "nl": "UMC Utrecht",
+    "UMC Utrecht": {
      "en": "UMC Utrecht",
      "landmark": {
       "nl": "het ziekenhuis",
@@ -1543,8 +2498,7 @@
      },
      "train": false
     },
-    {
-     "nl": "WKZ Máxima",
+    "WKZ Máxima": {
      "en": "WKZ / Máxima",
      "landmark": {
       "nl": "het kinderziekenhuis",
@@ -1552,16 +2506,145 @@
      },
      "train": false
     },
-    {
-     "nl": "P+R Science Park",
+    "P+R Science Park": {
      "en": "P+R Science Park",
      "landmark": {
       "nl": "de parkeerplaats",
       "en": "the park-and-ride car park"
      },
      "train": false
+    },
+    "Jaarbeursplein": {
+     "en": "Jaarbeursplein",
+     "landmark": {
+      "nl": "de Jaarbeurs",
+      "en": "the Jaarbeurs (exhibition center)"
+     },
+     "train": true
+    },
+    "Graadt van Roggenweg": {
+     "en": "Graadt van Roggenweg",
+     "landmark": null,
+     "train": false
+    },
+    "Winkelcentrum Kanaleneiland": {
+     "en": "Winkelcentrum Kanaleneiland",
+     "landmark": {
+      "nl": "het winkelcentrum in Kanaleneiland",
+      "en": "the Kanaleneiland shopping center"
+     },
+     "train": false
+    },
+    "Vasco da Gamalaan": {
+     "en": "Vasco da Gamalaan",
+     "landmark": null,
+     "train": false
+    },
+    "Kanaleneiland-Zuid": {
+     "en": "Kanaleneiland-Zuid",
+     "landmark": null,
+     "train": false
+    },
+    "P+R Westraven": {
+     "en": "P+R Westraven",
+     "landmark": null,
+     "train": false
+    },
+    "Zuilenstein": {
+     "en": "Zuilenstein",
+     "landmark": null,
+     "train": false
+    },
+    "Wijkersloot": {
+     "en": "Wijkersloot",
+     "landmark": null,
+     "train": false
+    },
+    "Nieuwegein City": {
+     "en": "Nieuwegein City",
+     "landmark": {
+      "nl": "het centrum van Nieuwegein",
+      "en": "the center of Nieuwegein"
+     },
+     "train": false
+    },
+    "Merwestein": {
+     "en": "Merwestein",
+     "landmark": null,
+     "train": false
+    },
+    "Fokkesteeg": {
+     "en": "Fokkesteeg",
+     "landmark": null,
+     "train": false
+    },
+    "Wiersdijk": {
+     "en": "Wiersdijk",
+     "landmark": null,
+     "train": false
+    },
+    "Nieuwegein-Zuid": {
+     "en": "Nieuwegein-Zuid",
+     "landmark": null,
+     "train": false
+    },
+    "24 Oktoberplein-Zuid": {
+     "en": "24 Oktoberplein",
+     "landmark": null,
+     "train": false
+    },
+    "Batau-Noord": {
+     "en": "Batau Noord",
+     "landmark": null,
+     "train": false
+    },
+    "St. Antonius Ziekenhuis": {
+     "en": "St. Antonius Ziekenhuis",
+     "landmark": {
+      "nl": "het St. Antonius Ziekenhuis",
+      "en": "St. Antonius hospital"
+     },
+     "train": false
+    },
+    "Doorslag": {
+     "en": "Doorslag",
+     "landmark": null,
+     "train": false
+    },
+    "Hooghe Waerd": {
+     "en": "Hooghe Waerd",
+     "landmark": null,
+     "train": false
+    },
+    "Clinckhoeff": {
+     "en": "Clinckhoeff",
+     "landmark": null,
+     "train": false
+    },
+    "Eiteren": {
+     "en": "Eiteren",
+     "landmark": null,
+     "train": false
+    },
+    "Achterveld": {
+     "en": "Achterveld",
+     "landmark": null,
+     "train": false
+    },
+    "Binnenstad": {
+     "en": "Binnenstad (IJsselstein town center)",
+     "landmark": {
+      "nl": "het centrum van IJsselstein",
+      "en": "the center of IJsselstein"
+     },
+     "train": false
+    },
+    "IJsselstein-Zuid": {
+     "en": "IJsselstein-Zuid",
+     "landmark": null,
+     "train": false
     }
-   ],
+   },
    "pieces": {
     "volgendeHalte": {
      "nl": "Volgende halte:",
@@ -1647,39 +2730,533 @@
      "info": "You know where you want to go, not the stop. Which stop is it? (The help card below lists them.)"
     }
    ],
-   "lines": {
-    "up": [
-     {
-      "nr": "20",
-      "to": "P+R Science Park"
-     },
-     {
-      "nr": "21",
-      "to": "P+R Science Park"
-     },
-     {
-      "nr": "22",
-      "to": "P+R Science Park"
-     }
-    ],
-    "down": [
-     {
-      "nr": "20",
-      "to": "Nieuwegein-Zuid"
-     },
-     {
-      "nr": "21",
-      "to": "IJsselstein-Zuid"
-     },
-     {
-      "nr": "22",
-      "to": "Centraal Station Centrumzijde"
-     }
-    ]
+   "lines": [
+    {
+     "nr": "22",
+     "track": "t",
+     "stops": [
+      "P+R Science Park",
+      "WKZ Máxima",
+      "UMC Utrecht",
+      "Heidelberglaan",
+      "Padualaan",
+      "De Kromme Rijn",
+      "Stadion Galgenwaard",
+      "Vaartsche Rijn",
+      "Centraal Station Centrumzijde"
+     ],
+     "ends": [
+      "P+R Science Park",
+      "Centraal Station Centrumzijde"
+     ],
+     "minutes": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      3
+     ]
+    },
+    {
+     "nr": "20",
+     "track": "t",
+     "stops": [
+      "P+R Science Park",
+      "WKZ Máxima",
+      "UMC Utrecht",
+      "Heidelberglaan",
+      "Padualaan",
+      "De Kromme Rijn",
+      "Stadion Galgenwaard",
+      "Vaartsche Rijn",
+      "Centraal Station Centrumzijde",
+      "Jaarbeursplein",
+      "Graadt van Roggenweg",
+      "24 Oktoberplein-Zuid",
+      "Winkelcentrum Kanaleneiland",
+      "Vasco da Gamalaan",
+      "Kanaleneiland-Zuid",
+      "P+R Westraven",
+      "Zuilenstein",
+      "Batau-Noord",
+      "Wijkersloot",
+      "Nieuwegein City",
+      "Merwestein",
+      "Fokkesteeg",
+      "Wiersdijk",
+      "Nieuwegein-Zuid"
+     ],
+     "ends": [
+      "P+R Science Park",
+      "Nieuwegein-Zuid"
+     ],
+     "minutes": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      3,
+      5,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "nr": "21",
+     "track": "t",
+     "stops": [
+      "P+R Science Park",
+      "WKZ Máxima",
+      "UMC Utrecht",
+      "Heidelberglaan",
+      "Padualaan",
+      "De Kromme Rijn",
+      "Stadion Galgenwaard",
+      "Vaartsche Rijn",
+      "Centraal Station Centrumzijde",
+      "Jaarbeursplein",
+      "Graadt van Roggenweg",
+      "24 Oktoberplein-Zuid",
+      "Winkelcentrum Kanaleneiland",
+      "Vasco da Gamalaan",
+      "Kanaleneiland-Zuid",
+      "P+R Westraven",
+      "Zuilenstein",
+      "Batau-Noord",
+      "Wijkersloot",
+      "Nieuwegein City",
+      "St. Antonius Ziekenhuis",
+      "Doorslag",
+      "Hooghe Waerd",
+      "Clinckhoeff",
+      "Eiteren",
+      "Achterveld",
+      "Binnenstad",
+      "IJsselstein-Zuid"
+     ],
+     "ends": [
+      "P+R Science Park",
+      "IJsselstein-Zuid"
+     ],
+     "minutes": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      3,
+      5,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      1,
+      2,
+      2,
+      2,
+      4
+     ]
+    }
+   ],
+   "termini": [],
+   "perrons": {
+    "Centraal Station Centrumzijde": {
+     "1": "B1",
+     "-1": "B3/B4"
+    },
+    "Jaarbeursplein": {
+     "1": "H2",
+     "-1": "H1"
+    }
+   }
+  },
+  "busrit": {
+   "folder": "bus",
+   "kind": "bus",
+   "name": "Groningen",
+   "vehicle": {
+    "nl": "bus",
+    "en": "bus"
    },
+   "stops": {
+    "Mooiland": {
+     "en": "Mooiland",
+     "landmark": null,
+     "train": false
+    },
+    "Waterland": {
+     "en": "Waterland",
+     "landmark": null,
+     "train": false
+    },
+    "De Boeg": {
+     "en": "De Boeg",
+     "landmark": null,
+     "train": false
+    },
+    "Loefzijde": {
+     "en": "Loefzijde",
+     "landmark": null,
+     "train": false
+    },
+    "Langszij": {
+     "en": "Langszij",
+     "landmark": null,
+     "train": false
+    },
+    "Eenrumermaar": {
+     "en": "Eenrumermaar",
+     "landmark": null,
+     "train": false
+    },
+    "Parkallee": {
+     "en": "Parkallee",
+     "landmark": null,
+     "train": false
+    },
+    "P+R Kardinge": {
+     "en": "P+R Kardinge",
+     "landmark": null,
+     "train": false
+    },
+    "Beneluxweg": {
+     "en": "Beneluxweg",
+     "landmark": null,
+     "train": false
+    },
+    "Pop Dijkemaweg": {
+     "en": "Pop Dijkemaweg",
+     "landmark": null,
+     "train": false
+    },
+    "Oliemuldersbrug": {
+     "en": "Oliemuldersbrug",
+     "landmark": null,
+     "train": false
+    },
+    "Zaagmuldersbrug": {
+     "en": "Zaagmuldersbrug",
+     "landmark": null,
+     "train": false
+    },
+    "Willem van Doeverenplein": {
+     "en": "Willem van Doeverenplein",
+     "landmark": null,
+     "train": false
+    },
+    "UMCG Noord": {
+     "en": "UMCG Noord",
+     "landmark": null,
+     "train": false
+    },
+    "Sint Jansbrug": {
+     "en": "Sint Jansbrug",
+     "landmark": null,
+     "train": false
+    },
+    "Zuiderdiep": {
+     "en": "Zuiderdiep",
+     "landmark": null,
+     "train": false
+    },
+    "Hereplein": {
+     "en": "Hereplein",
+     "landmark": null,
+     "train": false
+    },
+    "Hoofdstation": {
+     "en": "Hoofdstation",
+     "landmark": null,
+     "train": true
+    }
+   },
+   "lines": [
+    {
+     "nr": "3",
+     "track": "3",
+     "stops": [
+      "Mooiland",
+      "Waterland",
+      "De Boeg",
+      "Loefzijde",
+      "Langszij",
+      "Eenrumermaar",
+      "Parkallee",
+      "P+R Kardinge",
+      "Beneluxweg",
+      "Pop Dijkemaweg",
+      "Oliemuldersbrug",
+      "Zaagmuldersbrug",
+      "Willem van Doeverenplein",
+      "UMCG Noord",
+      "Sint Jansbrug",
+      "Zuiderdiep",
+      "Hereplein",
+      "Hoofdstation"
+     ],
+     "ends": [
+      "Ruischerbrug",
+      "Leek"
+     ],
+     "minutes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      3
+     ]
+    }
+   ],
    "termini": [
-    "Nieuwegein-Zuid",
-    "IJsselstein-Zuid"
+    "Ruischerbrug",
+    "Leek"
+   ],
+   "pieces": {
+    "volgendeHalte": {
+     "nl": "Volgende halte:",
+     "en": "Next stop:",
+     "folder": "metro"
+    },
+    "overstappenTrein": {
+     "nl": "Hier kunt u overstappen op de trein.",
+     "en": "You can change to the train here.",
+     "folder": "metro"
+    },
+    "eindhalte": {
+     "nl": "Dit is de eindhalte. Iedereen uitstappen, alstublieft.",
+     "en": "This is the last stop. Everybody out, please.",
+     "folder": "metro"
+    },
+    "dezeMetroNaar": {
+     "nl": "Deze bus gaat naar",
+     "en": "This bus goes to"
+    },
+    "deurenSluiten": {
+     "nl": "De deuren sluiten.",
+     "en": "The doors are closing.",
+     "folder": "metro"
+    }
+   },
+   "extras": [
+    {
+     "nl": "Vergeet niet uit te checken.",
+     "en": "Don't forget to check out.",
+     "folder": "metro"
+    },
+    {
+     "nl": "Wilt u uitstappen? Druk dan op de stopknop.",
+     "en": "Do you want to get off? Then press the stop button."
+    }
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Instappen",
+     "en": "Getting on",
+     "screen": true,
+     "subtitles": true,
+     "task": "stop",
+     "distractors": 0,
+     "speed": 10,
+     "rounds": 3,
+     "info": "Pick the stop on the right side of the street. In the bus: press STOP before your stop, or the bus drives past."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 1,
+     "speed": 11,
+     "rounds": 3,
+     "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
+    },
+    {
+     "id": 3,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 2,
+     "speed": 12,
+     "rounds": 3,
+     "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
+    }
+   ]
+  },
+  "treinrit": {
+   "folder": "station",
+   "kind": "trein",
+   "name": "IC5",
+   "vehicle": {
+    "nl": "trein",
+    "en": "train"
+   },
+   "stops": {
+    "Groningen": {
+     "en": "Groningen",
+     "landmark": null,
+     "train": true
+    },
+    "Assen": {
+     "en": "Assen",
+     "landmark": null,
+     "train": true
+    },
+    "Zwolle": {
+     "en": "Zwolle",
+     "landmark": null,
+     "train": true
+    },
+    "Amersfoort Centraal": {
+     "en": "Amersfoort Centraal",
+     "landmark": null,
+     "train": true
+    },
+    "Utrecht Centraal": {
+     "en": "Utrecht Centraal",
+     "landmark": null,
+     "train": true
+    },
+    "Gouda": {
+     "en": "Gouda",
+     "landmark": null,
+     "train": true
+    },
+    "Den Haag Centraal": {
+     "en": "Den Haag Centraal",
+     "landmark": null,
+     "train": true
+    }
+   },
+   "lines": [
+    {
+     "nr": "IC5",
+     "track": "ic5",
+     "stops": [
+      "Groningen",
+      "Assen",
+      "Zwolle",
+      "Amersfoort Centraal",
+      "Utrecht Centraal",
+      "Gouda",
+      "Den Haag Centraal"
+     ],
+     "ends": [
+      "Groningen",
+      "Den Haag Centraal"
+     ],
+     "minutes": [
+      17,
+      39,
+      35,
+      15,
+      19,
+      21
+     ]
+    }
+   ],
+   "pieces": {
+    "volgendeHalte": {
+     "nl": "Volgende station:",
+     "en": "Next station:"
+    },
+    "eindhalte": {
+     "nl": "Dit is het eindstation. Iedereen uitstappen, alstublieft.",
+     "en": "This is the last station. Everybody out, please."
+    },
+    "dezeMetroNaar": {
+     "nl": "Deze trein gaat naar",
+     "en": "This train goes to"
+    },
+    "deurenSluiten": {
+     "nl": "De deuren sluiten.",
+     "en": "The doors are closing.",
+     "folder": "metro"
+    }
+   },
+   "extras": [],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Instappen",
+     "en": "Getting on",
+     "screen": true,
+     "subtitles": true,
+     "task": "stop",
+     "distractors": 0,
+     "speed": 10,
+     "rounds": 3,
+     "info": "Pick the stop on the right side of the street. In the bus: press STOP before your stop, or the bus drives past."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 1,
+     "speed": 11,
+     "rounds": 3,
+     "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
+    },
+    {
+     "id": 3,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 2,
+     "speed": 12,
+     "rounds": 3,
+     "info": "The screen in the bus is off. Listen for 'Volgende halte' and press STOP in time."
+    }
    ]
   }
  },
@@ -1750,8 +3327,56 @@
     },
     {
      "loc": "bus",
-     "to": "Zernike",
+     "to": "Zernike Campus",
      "walk": 5
+    }
+   ]
+  },
+  {
+   "id": "barcelona",
+   "nl": "Naar Barcelona",
+   "en": "To Barcelona",
+   "icon": "flight",
+   "story": {
+    "nl": "Je woont in Lewenborg in Groningen, bij de halte Mooiland. Vandaag vlieg je naar Barcelona.",
+    "en": "You live in Lewenborg in Groningen, near the Mooiland bus stop. Today you're flying to Barcelona."
+   },
+   "legs": [
+    {
+     "loc": "busrit",
+     "from": "Mooiland",
+     "to": "Hoofdstation"
+    },
+    {
+     "loc": "trein",
+     "station": "groningen",
+     "dest": "Schiphol Airport",
+     "walk": 4,
+     "force": {
+      "kind": "transfer",
+      "line": "ICD7",
+      "alt": "IC5",
+      "via": "Utrecht Centraal"
+     }
+    },
+    {
+     "loc": "treinrit",
+     "from": "Groningen",
+     "to": "Utrecht Centraal",
+     "aboard": true,
+     "walk": 0
+    },
+    {
+     "loc": "trein",
+     "dest": "Schiphol Airport",
+     "arriveOn": true,
+     "ride": 32,
+     "walk": 0
+    },
+    {
+     "loc": "schiphol",
+     "dest": "Barcelona",
+     "walk": 15
     }
    ]
   }

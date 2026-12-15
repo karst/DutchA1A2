@@ -31,7 +31,8 @@ if ($station) {
     $titles = ['station' => 'Op tijd! · Treinstation: train announcements + numbers 0–59 (announcer voice; say a = "aa", b = "bee")',
                'schiphol' => 'Op tijd! · Schiphol: airport announcements (announcer voice)',
                'metro' => 'Op tijd! · Metro (and tram): announcements inside the vehicle',
-               'tram' => 'Op tijd! · Tram: stop names and tram phrases'];
+               'tram' => 'Op tijd! · Tram: stop names and tram phrases',
+               'bus' => 'Op tijd! · Bus 3 (Groningen): stop names and bus phrases'];
     foreach (station_audio_groups($station) as $folder => $needs) {
         $groups[] = ['id' => $folder, 'title' => $titles[$folder] ?? ('Op tijd! · ' . $folder), 'needs' => $needs];
     }

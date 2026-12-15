@@ -22,9 +22,11 @@
     SPOTS[h] = { perron: pl.id, x, y: top ? isl.y + 4 : isl.y + isl.h - 4, side: top ? -1 : 1, busY: top ? isl.y - 50 : isl.y + isl.h + 8, stairX: isl.stairX, cy: isl.y + isl.h / 2 };
   }));
   const HALTES = Object.keys(SPOTS);
-  const LINEDIRS = D.lines.flatMap((l) => l.dirs.map((d, k) => ({ nr: l.nr, to: d.to, via: d.via || [], halte: d.halte || null, q: l.q || null, key: `${l.nr}-${k}`, line: l })));
-  const FIXED = new Set(LINEDIRS.map((x) => x.halte).filter(Boolean));
+  // The real departures (9292, Groningen Hoofdstation, 15 Dec 2026 16:32–17:08): line, direction, via, stop, minute.
+  const DEPS = D.departures.map((x) => ({ ...x, q: D.q[x.nr] || null }));
   const badge = (ld) => (ld.q ? `st-badge--q st-badge--q-${ld.q}` : "");
+  // places a bus serves, as words a learner could look for: "Leek - Tolbert" → Leek, Tolbert; "Leek Oostindie" → Leek Oostindie, Leek
+  const tokens = (x) => { const t = [...x.to.split(" - "), ...x.via]; return [...new Set([...t, ...t.map((w) => w.split(" ")[0]).filter((w) => w.length > 3 && w !== "P+R")])]; };
   const WALK = 5.5;
   let gBuses, gSigns, gPlayer;
 
@@ -53,59 +55,43 @@
   }
 
   /* ---------------- departures ---------------- */
-  const valid = (R, dep) => !dep.cancelled && (R.task.kind === "line" ? dep.ld.nr === R.task.nr && dep.ld.to === R.task.to : dep.ld.to === R.task.goal || dep.ld.via.includes(R.task.goal));
+  const valid = (R, dep) => !dep.cancelled && (R.task.kind === "line" ? dep.ld.nr === R.task.nr && dep.ld.to === R.task.to : tokens(dep.ld).includes(R.task.goal));
   function newRound(G, level, opts = {}) {
-    const t0 = opts.start != null ? U.niceTime(opts.start) - 60 : U.niceTime(60 * U.rnd(7 * 60, 20 * 60)) - 60;
-    // choose the target line-direction and what the task says
-    let ld, goal;
-    if (opts.dest) {
-      ld = U.pick(LINEDIRS.filter((x) => x.to === opts.dest || x.via.includes(opts.dest)));
-      goal = opts.dest;
-    } else {
-      ld = U.pick(LINEDIRS);
-      goal = level.task === "line" ? ld.to : U.pick([ld.to, ...ld.via]);
+    // the real timetable (minutes past the hour as on the real board), repeated every hour
+    const t0 = opts.start != null ? opts.start : U.rnd(7, 19) * 3600 + 60 * U.rnd(30, 38);
+    const hour = Math.floor(t0 / 3600);
+    const R = { t0, time: t0, deps: [], events: [], player: { x: 520, y: TUN_Y, at: null, path: null } };
+    const seen = new Set();
+    [hour - 1, hour, hour + 1].forEach((h) => DEPS.forEach((x) => {
+      const t = h * 3600 + (x.min % 60) * 60, key = `${x.nr}|${x.to}|${t}`;
+      if (t < t0 + 60 || t > t0 + 24 * 60 || seen.has(key)) return;
+      seen.add(key);
+      R.deps.push({ ld: x, time: t, planTime: t, halte: x.halte, plan: x.halte });
+    }));
+    R.deps.sort((a, b) => a.time - b.time);
+    // the bus you need: one you can still reach on foot
+    const reachable = R.deps.filter((d) => d.time >= t0 + 5 * 60 && d.time <= t0 + 14 * 60);
+    let target = opts.dest ? reachable.find((d) => tokens(d.ld).includes(opts.dest)) : U.pick(reachable);
+    if (!target) target = R.deps.find((d) => opts.dest && tokens(d.ld).includes(opts.dest)) || U.pick(reachable);
+    let task;
+    if (level.task === "line") task = { kind: "line", nr: target.ld.nr, to: target.ld.to, goal: target.ld.to };
+    else {
+      const goal = opts.dest || U.pick(tokens(target.ld).filter((w) => D.places[w]).concat(target.ld.to).slice(0, 4));
+      task = { kind: "place", goal };
     }
-    const task = level.task === "line" ? { kind: "line", nr: ld.nr, to: ld.to, goal } : { kind: "place", goal };
-    const R = { t0, time: t0, task, deps: [], events: [], player: { x: 520, y: TUN_Y, at: null, path: null }, changes: [] };
-    // every line-direction gets one stop this round (two may share a stop at different times)
-    const stopOf = new Map();
-    // real stops where we know them (309 → A3, 39/133 → A6, 304/314 → A1, 9 De Punt → B5); the rest are spread over the other stops
-    const order = U.shuffle(HALTES.filter((h) => !FIXED.has(h)));
-    U.shuffle(LINEDIRS).forEach((x, i) => stopOf.set(x.key, x.halte || order[i % order.length]));
-    const busy = {};    // halte → [times]
-    const free = (h, t) => !(busy[h] || []).some((x) => Math.abs(x - t) < 5 * 60);
-    const add = (x, t, h) => {
-      h = h || stopOf.get(x.key);
-      if (x.halte) { while (!free(h, t)) t += 60; }
-      else if (!free(h, t)) h = U.pick(HALTES.filter((k) => free(k, t) && !FIXED.has(k)));
-      (busy[h] = busy[h] || []).push(t);
-      const dep = { ld: x, time: t, planTime: t, halte: h, plan: h };
-      R.deps.push(dep); return dep;
-    };
-    const tt = U.niceTime(t0 + 60 * U.rnd(level.id === 1 ? 7 : 6, 9));
-    const target = add(ld, tt);
-    R.target = target;
-    const isValidLd = (x) => (task.kind === "line" ? x.nr === task.nr && x.to === task.to : x.to === goal || x.via.includes(goal));
-    // decoy: the same line in the other direction, close in time
-    const back = LINEDIRS.find((x) => x.nr === ld.nr && x.to !== ld.to);
-    if (back && !isValidLd(back)) add(back, U.niceTime(tt + 60 * U.pick([-2, -1, 1, 2])));
-    // more buses that do not go to your goal
-    const others = U.shuffle(LINEDIRS.filter((x) => !isValidLd(x) && x !== back));
-    others.slice(0, 8).forEach((x) => add(x, U.niceTime(t0 + 60 * U.rnd(2, 19))));
-    // changes (level 3): a second bus that also goes there, then something happens to the first one
+    R.task = task;
+    R.target = R.deps.find((d) => d.time >= target.time - 600 && valid(R, d) && d.time >= t0 + 5 * 60) || target;
+    // changes (level 3): something happens to your bus — the screens say so in Dutch
     if (level.changes) {
-      const alt = LINEDIRS.find((x) => x !== ld && isValidLd(x)) || ld;
-      const second = add(alt, U.niceTime(tt + 60 * U.rnd(5, 8)));
-      const what = U.pick(["cancel", "halte", "delay"]);
-      const at = t0 + 60 * U.rnd(2, 4);
-      if (what === "cancel") R.events.push({ at, apply: () => { target.cancelled = true; R.target = second; R.changes.push("cancel"); } });
-      if (what === "halte") { const h = U.pick(HALTES.filter((k) => k !== target.halte && free(k, target.time))); (busy[h] = busy[h] || []).push(tt); R.events.push({ at, apply: () => { target.halte = h; target.moved = true; } }); }
-      if (what === "delay") R.events.push({ at, apply: () => { target.time += 5 * 60; target.delay = 5; } });
-      // and one change to a bus that is not yours
-      const noise = U.pick(R.deps.filter((d) => !isValidLd(d.ld)));
+      const later = R.deps.filter((d) => valid(R, d) && d.time > R.target.time);
+      const what = later.length ? U.pick(["cancel", "halte", "delay"]) : U.pick(["halte", "delay"]);
+      const at = t0 + 60 * U.rnd(2, 4), tg = R.target;
+      if (what === "cancel") R.events.push({ at, apply: () => { tg.cancelled = true; R.target = later[0]; } });
+      if (what === "halte") { const h = U.pick(HALTES.filter((k) => !R.deps.some((d) => d.halte === k && Math.abs(d.time - tg.time) < 300))); R.events.push({ at, apply: () => { tg.halte = h; tg.moved = true; } }); }
+      if (what === "delay") R.events.push({ at, apply: () => { tg.time += 5 * 60; tg.delay = 5; } });
+      const noise = U.pick(R.deps.filter((d) => !valid(R, d)));
       if (noise) R.events.push({ at: at + 60 * U.rnd(1, 3), apply: () => { if (Math.random() < 0.5) noise.cancelled = true; else { noise.time += 4 * 60; noise.delay = 4; } } });
     }
-    R.deps.sort((a, b) => a.planTime - b.planTime);
     return R;
   }
 
@@ -199,7 +185,7 @@
       <p class="body-large">${D.words.map((w) => `<b lang="nl">${w.nl}</b> = ${w.en}`).join(" · ")}.</p>
       <p class="body-large">A bus number goes two ways: <span lang="nl">15 Zernike</span> and <span lang="nl">15 Meerstad</span> are the same line in opposite directions,
         from different stops. The front of the bus shows the number and the last stop. Tap the stop you stand at (or <b>Instappen</b>) to get on.
-        The lines are real Qbuzz lines from Groningen Hoofdstation; <b>Q-link</b> lines have a color (groen 1, blauw 3 and 4, paars 5 and 6, oranje 15).
-        Where we could find the real stop it is used (A1 Drachten, A3 Assen, A6 Surhuisterveen, B5 bus 9 to De Punt); the other stops and the timetable are made up.</p>`,
+        The departures are the real ones from 9292 (Groningen Hoofdstation, 15 December 2026, around half past four) — lines, directions, stops (perrons) and minutes.
+        <b>Q-link</b> lines have a color (groen 1, blauw 3 and 4, paars 5 and 6, oranje 15).</p>`,
   };
 })();

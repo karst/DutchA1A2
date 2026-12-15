@@ -217,3 +217,7 @@
 .st-badge--q-blauw { background: #1d5fb8; }
 .st-badge--q-paars { background: #7b3fa0; }
 .st-badge--q-oranje { background: #e3700f; }
+
+.st-screen__lamp { justify-self: start; padding: 2px 10px; border-radius: 6px; background: #d32f2f; color: #fff; font-weight: 800; letter-spacing: .04em; }
+.st-screen__lamp[hidden] { display: none; }
+.st-stop__label--sm { font-size: 22px; }

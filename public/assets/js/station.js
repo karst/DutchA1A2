@@ -85,7 +85,10 @@
     $(".st-board__title").textContent = title;
     const scr = $(".st-screen");
     scr.hidden = !screen;
-    if (screen) { $(".st-screen__small").textContent = screen.small; $(".st-screen__big").textContent = screen.big; }
+    if (screen) {
+      $(".st-screen__small").textContent = screen.small; $(".st-screen__big").textContent = screen.big;
+      const lamp = $(".st-screen__lamp"); lamp.textContent = screen.lamp || ""; lamp.hidden = !screen.lamp;
+    }
     const ln = $(".st-linemap");
     ln.hidden = !line;
     if (line) {
@@ -165,7 +168,7 @@
     if (!R || !R.running) return;
     const dt = lastTs ? Math.min(0.1, (ts - lastTs) / 1000) : 0; lastTs = ts;
     // Faster game speed, but back to normal while an announcement is playing so the clock never runs ahead of what you hear.
-    const dg = dt * R.speed * (R.playing ? 1 : fast);
+    const dg = dt * R.speed * (R.playing ? 1 : fast * (R.boost || 1));   // boost: long rides between stations go quicker
     R.time += dg;
     for (const e of R.events) {
       if (e.fired) continue;
@@ -281,7 +284,9 @@
   /* ---------------- journeys ---------------- */
   const legName = (leg) => {
     const s = SCENES[leg.loc];
-    if (leg.loc === "trein") return `Trein naar ${leg.dest}`;
+    if (leg.loc === "trein") return leg.arriveOn ? `Overstappen: trein naar ${leg.dest}` : `Trein naar ${leg.dest}`;
+    if (leg.loc === "treinrit") return `In de trein naar ${leg.to}`;
+    if (leg.loc === "busrit") return `Bus ${DATA.locations.busrit.lines[0].nr} naar ${leg.to}`;
     if (leg.loc === "schiphol") return "Naar de gate";
     if (leg.loc === "bus") return `Bus naar ${leg.to}`;
     return `${s.nl}${s === SCENES.metro ? " " + DATA.locations.metro.line : ""} naar ${leg.to.replace(" Centrumzijde", "")}`;
@@ -300,7 +305,8 @@
     $(".st-level-info").textContent = level.info;
     setHelp();
     drawStrip();
-    newRound({ start: J.clock, dest: leg.loc === "bus" ? leg.to : leg.dest, from: leg.from, to: leg.to, ride: leg.ride, walk: leg.walk });
+    newRound({ start: J.clock, dest: leg.loc === "bus" ? leg.to : leg.dest, from: leg.from, to: leg.to, ride: leg.ride, walk: leg.walk,
+      station: leg.station, force: leg.force, aboard: leg.aboard, arriveOn: leg.arriveOn });
     $(".st-start span").textContent = J.idx ? "Verder · Continue" : "Start";
   }
   function drawStrip() {

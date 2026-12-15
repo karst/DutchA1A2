@@ -147,6 +147,10 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">The station map is a simplified drawing inspired by the real platform layout. The announcements are our own recordings and the chime is an original sound made for this site — not NS material. Not affiliated with NS or ProRail.</span>
           </li>
           <li class="card">
+            <b class="title-medium"><a href="https://9292.nl/">9292</a></b>
+            <span class="body-medium en">Real departure times, platforms and travel times between stops (Utrecht Centraal and Groningen, 15 December 2026; bus 3 Groningen, trams 20/21/22 Utrecht). Stop orders also from <a href="https://transitapp.com/">Transit</a> and <a href="https://findit.city/">findit.city</a>. The game repeats these times every hour; the changes, delays and cancellations in the game are made up.</span>
+          </li>
+          <li class="card">
             <b class="title-medium"><a href="https://ocp.ns.nl/caas/v1/media/195582/data/1947740bc771f6d9e7c9e97a18053f49/lijnnummers-2027-download.pdf">NS lijnnummers 2027</a></b>
             <span class="body-medium en">The real train line numbers (IC5, S44 …) and routes from the 2027 timetable, in use since 13 December 2026. Only the main stops are shown; the platforms in the game are made up.</span>
           </li>
