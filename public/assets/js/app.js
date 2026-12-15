@@ -396,7 +396,7 @@
       <p class="body-medium en">${n} more points to go. Earn 10 points for every correct answer in the lessons and a bonus for every lesson you finish.</p>
       <div class="ms-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${m.points}" aria-valuenow="${t}"><span data-p="${pct}"></span></div>
       <div class="lock-card__actions">
-        <a class="btn btn--filled state-layer" href="/thema.php?t=1">${iconSvg("school")} Naar de lessen · To the lessons</a>
+        <a class="btn btn--filled state-layer" href="/a1">${iconSvg("school")} Naar de lessen · To the lessons</a>
         <a class="btn btn--text state-layer" href="/#mijlpalen">${iconSvg("emoji_events")} Mijlpalen · Milestones</a>
       </div></div></div>`;
     document.getElementById("main").replaceWith(main);
@@ -459,7 +459,7 @@
     lessonRows.forEach((row) => {
       const done = progress.done(row.dataset.lessonRow);
       const open = progress.open(row.dataset.requires);
-      if (done) n++;
+      if (done && !row.closest("[data-review]")) n++;   // A1 page: the review track isn't part of the A1 count
       row.classList.toggle("is-done", done);
       row.classList.toggle("is-closed", !done && !open);
       const use = row.querySelector(".lesson-row__status use");
@@ -469,8 +469,26 @@
     });
     const count = document.querySelector(".progress-count");
     if (count) count.textContent = n;
+    paintDrawers(false);
   }
-  if (lessonRows.length) paintRows();
+  // A1 page: one drawer per theme with its own count and bar. On load a drawer is open when the
+  // theme is unlocked (its first lesson is open; the review track: its milestone is reached).
+  function paintDrawers(initial) {
+    document.querySelectorAll("[data-a1-theme]").forEach((d) => {
+      const rows = d.querySelectorAll("[data-lesson-row]");
+      let n = 0;
+      rows.forEach((r) => { if (progress.done(r.dataset.lessonRow)) n++; });
+      const c = d.querySelector("[data-theme-count]");
+      if (c) c.textContent = n;
+      const bar = d.querySelector(".a1-theme__bar > span");
+      if (bar) bar.style.setProperty("--p", `${rows.length ? Math.round((n / rows.length) * 100) : 0}%`);
+      const locked = d.hasAttribute("data-review") ? !!d.querySelector("summary.is-locked") : !progress.open(d.dataset.requires);
+      d.classList.toggle("is-closed", locked);
+      d.classList.toggle("is-complete", rows.length > 0 && n === rows.length);
+      if (initial) d.open = !locked;
+    });
+  }
+  if (lessonRows.length) { paintRows(); paintDrawers(true); }
   const resetBtn = document.querySelector(".progress-reset");
   let resetArmed = 0;
   if (resetBtn) resetBtn.addEventListener("click", () => {

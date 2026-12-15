@@ -7,7 +7,7 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 page_start('Bronnen · Sources', [
-    'back'        => '/extra.php',
+    'back'        => '/extra',
     'og_title'    => 'Bronnen · Sources — Leer NL',
     'description' => 'The methods, websites and rules this Dutch learning site was inspired by or checked against.',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/bronnen.css'],
@@ -110,7 +110,7 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium">FreeDict — Dutch–English dictionary</b>
             <span class="body-medium"><a href="https://freedict.org/" rel="noopener">freedict.org</a> · <a href="https://github.com/freedict/fd-dictionaries" rel="noopener">github.com/freedict/fd-dictionaries</a> · GNU GPL 2.0 or later</span>
-            <span class="body-medium en">About 20,000 extra words in the <a href="/woordenboek.php">dictionary</a>, shown after the words from our lessons. The converted word list stays under the GPL.</span>
+            <span class="body-medium en">About 20,000 extra words in the <a href="/woordenboek">dictionary</a>, shown after the words from our lessons. The converted word list stays under the GPL.</span>
           </li>
           <li class="card">
             <b class="title-medium">duome.eu</b>
@@ -130,7 +130,7 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium">LRCLIB</b>
             <span class="body-medium"><a href="https://lrclib.net/" rel="noopener">lrclib.net</a> · free, open lyrics library</span>
-            <span class="body-medium en">The <a href="/liedjes.php">song lyrics</a> load live from LRCLIB in your browser; this site doesn't store them. LRCLIB's lyrics are added by its users. Not affiliated.</span>
+            <span class="body-medium en">The <a href="/liedjes">song lyrics</a> load live from LRCLIB in your browser; this site doesn't store them. LRCLIB's lyrics are added by its users. Not affiliated.</span>
           </li>
           <li class="card">
             <b class="title-medium">YouTube</b>

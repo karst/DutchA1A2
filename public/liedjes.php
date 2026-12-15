@@ -16,7 +16,7 @@ $own    = array_map(fn($e) => ['nl' => $e['nl'], 'en' => $e['en'], 'lesson' => $
 $hasKey = (bool)preg_match('/^AIza[0-9A-Za-z_\-]{35}$/', trim((string)(getenv('YOUTUBE_API_KEY') ?: '')));
 
 page_start('Liedjes · Dutch songs', [
-    'back'        => '/spellen.php',
+    'back'        => '/spellen',
     'og_title'    => 'Liedjes · Learn Dutch with songs',
     'description' => 'Dutch songs with the lyrics running along with the video. Tap any word for its meaning.',
     'og_image'    => 'liedjes',
@@ -136,7 +136,7 @@ page_start('Liedjes · Dutch songs', [
       <p class="ld-word__from body-small en"></p>
       <p class="ld-word__en body-large"></p>
       <div class="ld-word__actions">
-        <a class="btn btn--text btn--sm state-layer ld-word__dict" href="/woordenboek.php"><?= icon('menu_book') ?> Woordenboek</a>
+        <a class="btn btn--text btn--sm state-layer ld-word__dict" href="/woordenboek"><?= icon('menu_book') ?> Woordenboek</a>
         <button type="button" class="btn btn--tonal btn--sm state-layer ld-word__add"><?= icon('star') ?> Mijn woorden · Save</button>
       </div>
     </div>

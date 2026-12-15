@@ -94,7 +94,7 @@
     if (e.kind === "own") {
       const o = e.o;
       meta = `<span class="wb-item__meta">${o.say ? `<span class="wb-item__say">Zeg · Say: <b>${esc(o.say)}</b></span>` : ""}`
-        + `<a class="wb-tag wb-tag--lesson" href="/les.php?id=${encodeURIComponent(o.lesson)}">Les ${esc(o.num)}</a>`
+        + `<a class="wb-tag wb-tag--lesson" href="/les/${encodeURIComponent(o.lesson)}">Les ${esc(o.num)}</a>`
         + `${o.note ? `<span>${esc(o.note)}</span>` : ""}</span>`;
     } else if (e.kind === "mine") {
       meta = `<span class="wb-item__meta"><span class="wb-tag">${e.source === "duolingo" ? "Duolingo" : "Jouw lijst · Your list"}</span></span>`;

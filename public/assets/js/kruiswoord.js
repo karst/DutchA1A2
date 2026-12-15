@@ -248,7 +248,7 @@
     const empty = $(".kw-empty"), game = $(".kw-game");
     if (words.length < 6) {
       empty.hidden = false; game.hidden = true;
-      empty.innerHTML = `You need a few more words first: finish some lessons, or <a href="/voortgang.php#woorden">import your Duolingo words</a>. (${words.length} word${words.length === 1 ? "" : "s"} so far.)`;
+      empty.innerHTML = `You need a few more words first: finish some lessons, or <a href="/voortgang#woorden">import your Duolingo words</a>. (${words.length} word${words.length === 1 ? "" : "s"} so far.)`;
       return;
     }
     empty.hidden = true; game.hidden = false;

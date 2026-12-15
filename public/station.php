@@ -15,7 +15,7 @@ foreach (station_audio_needs($station)['native'] as $slug => $text) {
 }
 
 page_start('Op tijd! · Station game', [
-    'back'        => '/spellen.php',
+    'back'        => '/spellen',
     'og_title'    => 'Op tijd! · Dutch station game',
     'description' => 'Utrecht Centraal: listen to Dutch train announcements and get to the right platform before your train leaves.',
     'og_image'    => 'station',

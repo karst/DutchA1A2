@@ -231,7 +231,7 @@
       const b = make("div", "feedback__body");
       b.append(make("b", "feedback__verdict", "Gelukt!"), make("span", "body-medium", "Your progress is on this device now."));
       const links = make("span", "body-medium vg-links");
-      links.innerHTML = `<a href="/thema.php?t=1">Thema 1</a> · <a href="/spel.php">Zinnenmixer</a> · <a href="/">Home</a>`;
+      links.innerHTML = `<a href="/thema/1">Thema 1</a> · <a href="/spel">Zinnenmixer</a> · <a href="/">Home</a>`;
       b.append(links); ok.append(b); card.append(ok);
       pending = null;
       refreshHere();

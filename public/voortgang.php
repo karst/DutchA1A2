@@ -72,7 +72,7 @@ page_start('Voortgang opslaan · Save progress', [
         <h2 class="headline-small"><span lang="nl">4. Je woordenschat</span> <span class="en title-medium">· Your vocabulary from Duolingo</span></h2>
         <div class="card vg-card ws">
           <p class="body-large en">Already know words from Duolingo? Add them here. They count as <b>unlocked</b> in the Zinnenmixer and the crossword,
-            and show up in the <a href="/woordenboek.php">dictionary</a> as your words. They're kept on this device only (and in your progress file).</p>
+            and show up in the <a href="/woordenboek">dictionary</a> as your words. They're kept on this device only (and in your progress file).</p>
           <ul class="vg-list ws-here"><li class="body-medium">…</li></ul>
           <form class="ws-duome" autocomplete="off">
             <label class="ws-field">
@@ -99,7 +99,7 @@ page_start('Voortgang opslaan · Save progress', [
             </div>
           </details>
           <div class="vg-actions">
-            <a class="btn btn--text state-layer" href="/woordenboek.php"><?= icon('menu_book') ?> Woordenboek · Dictionary</a>
+            <a class="btn btn--text state-layer" href="/woordenboek"><?= icon('menu_book') ?> Woordenboek · Dictionary</a>
             <button type="button" class="btn btn--text state-layer ws-clear" hidden><?= icon('delete') ?> Woorden wissen · Remove imported words</button>
           </div>
         </div>

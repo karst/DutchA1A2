@@ -31,7 +31,7 @@ page_start('Zinnenmixer · Sentence mixer', [
     'og_title'    => 'Zinnenmixer · Dutch sentence game',
     'description' => 'Record Dutch words in your own voice — the game mixes them into new sentences to translate, type or write down.',
     'og_image'    => 'spel',
-    'back'    => '/spellen.php',
+    'back'    => '/spellen',
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
     'scripts' => ['/assets/js/woorden.js', '/assets/js/spel.js'],
     'unlock'  => 'zinnenmixer',
@@ -145,7 +145,7 @@ page_start('Zinnenmixer · Sentence mixer', [
           </header>
           <div class="card spel-overig-empty body-large" hidden>
             <p>No imported words yet — or all of them are already in the game. Import your Duolingo words on the progress page.</p>
-            <a class="btn btn--tonal state-layer" href="/voortgang.php#woorden"><?= icon('save') ?> Importeren · Import</a>
+            <a class="btn btn--tonal state-layer" href="/voortgang#woorden"><?= icon('save') ?> Importeren · Import</a>
           </div>
           <div class="spel-overig"></div>
         </section>

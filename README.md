@@ -85,6 +85,24 @@ docker compose -f compose.dev.yml up --build
 
 Open <http://localhost:3112>. `./public` is mounted into the container, so edits to HTML/CSS/JS/PHP/audio show up on refresh.
 
+Without Docker: `cd public && php -S 127.0.0.1:8099 ../tools/dev-router.php` (the router gives the built-in server the same clean addresses as Apache).
+
+### Clean addresses (rule)
+
+Pages never show `.php` in the address bar. Apache (`docker/apache.conf`) maps:
+
+| Address | File |
+|---|---|
+| `/a1` | `a1.php` — all A1 themes as drawers |
+| `/thema/3`, `/thema/h` | `thema.php?t=…` |
+| `/les/t3-01` | `les.php?id=…` |
+| `/spel`, `/uitspraak`, `/woordenboek`, … | `<name>.php` |
+
+Old `.php` links get a permanent redirect (301) to the clean address, so bookmarks keep working.
+Only the data endpoints keep their name: `/yt.php`, `/duome.php`, `/healthz.php`.
+In code, link to clean addresses only — in PHP with `lesson_url()` / `theme_url()` (layout.php). A new page
+`foo.php` is reachable at `/foo` automatically; keep `tools/dev-router.php` in step with new rewrite rules.
+
 ---
 
 ## Project structure
@@ -97,7 +115,8 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   └── php.ini                           # production PHP overrides
 ├── public/                               # web root (/var/www/html)
 │   ├── index.php / index.html            # landing page
-│   ├── thema.php, les.php                # theme overview + lessons (data/lessons/*.json)
+│   ├── a1.php                            # /a1: every A1 theme as a drawer with its lessons
+│   ├── thema.php, les.php                # /thema/N + /les/<id> (data/lessons/*.json)
 │   ├── uitspraak.php, spel.php           # pronunciation, Zinnenmixer game
 │   ├── spellen.php                       # games landing page (top-bar "Spel"): Zinnenmixer, Op tijd!, Kruiswoordpuzzel
 │   ├── extra.php                         # extras landing page (sidebar "Extra"): dictionary, car theory (beta), sources
@@ -110,7 +129,7 @@ Open <http://localhost:3112>. `./public` is mounted into the container, so edits
 │   ├── duome.php                         # fetches a learner's public word list from duome.eu (nothing stored)
 │   ├── liedjes.php                       # songs: YouTube + lyrics from LRCLIB (data/liedjes.json = handpicked list)
 │   ├── yt.php                            # YouTube search for liedjes.php (needs YOUTUBE_API_KEY, optional)
-│   ├── debug/index.php                   # /debug (not linked): force points/milestones/lessons + recording checklist
+│   ├── debug/index.php                   # /debug/ (not linked): force points/milestones/lessons + recording checklist
 │   ├── opnames.php                       # old address → redirects to /debug
 │   ├── healthz.php                       # health endpoint
 │   ├── assets/
@@ -149,7 +168,7 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
   Duolingo words listed in `public/data/spel-duo.json` (with a category: animal, food, colour, number …) also go into
   sentences from that file's templates. `node tools/test/zinnen.mjs` (also in CI) checks every template against the
   categories — een + count noun, number + plural, "is" + adjective, a/an in English — and `--sample --duo` prints examples.
-- **Duolingo import** (`/voortgang.php#woorden`) — the learner types their Duolingo username; `duome.php` fetches
+- **Duolingo import** (`/voortgang#woorden`) — the learner types their Duolingo username; `duome.php` fetches
   the public duome.eu profile + word list, the browser (`assets/js/woorden.js`) keeps only the words duome marks
   as learned. Fallbacks: paste a word list, or pick a saved duome page. Words stay on the device (and in the
   `.leernl` file). If duome.eu changes its pages, fix `parseWords` in `woorden.js` (the test uses
@@ -162,7 +181,7 @@ Material 3 Expressive, implemented with plain CSS custom properties (`--md-sys-*
 
 ## Songs (Liedjes)
 
-`/liedjes.php` plays a YouTube video with the lyrics running along. Lyrics come live from LRCLIB in the
+`/liedjes` plays a YouTube video with the lyrics running along. Lyrics come live from LRCLIB in the
 browser — the site stores none. `public/data/liedjes.json` is the handpicked list: per song the LRCLIB id,
 the YouTube id (`youtubeAlt` is tried when the first can't be embedded), an `offset` in seconds and
 optional `lines` (own start times per lyric line). The sync tool on the page ("Synchroniseren") produces a
@@ -203,7 +222,7 @@ recording checklist (`/debug/?script=1` downloads the missing lines). Lessons no
 
 ## Progress file (`.leernl`)
 
-`/voortgang.php` saves everything the site keeps in the browser to one file and loads it on another device.
+`/voortgang` saves everything the site keeps in the browser to one file and loads it on another device.
 A `.leernl` file is an ordinary ZIP:
 
 ```
@@ -246,7 +265,7 @@ profile; 12 dB, sensitivity 6, smoothing 0, Reduce), speech level matched to the
 
 All texts, exercises, drawings and recordings in this project are made for it. From the teaching methods
 below we follow the approach (order of topics, way of practising) — not their texts or images. This project
-is not affiliated with or endorsed by any of them. The same list is on the site at `/bronnen.php`.
+is not affiliated with or endorsed by any of them. The same list is on the site at `/bronnen`.
 
 **Rule for contributors:** whenever a new source is used (for content, rules, design or code), add it here
 *and* to `public/bronnen.php` in the same commit.

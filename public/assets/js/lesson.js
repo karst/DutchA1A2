@@ -532,7 +532,7 @@
   const lessonId = root.dataset.id;
   const requires = JSON.parse(root.dataset.requires || "null");
   const next = JSON.parse(root.dataset.next || "null");
-  const lessonUrl = (id) => `/les.php?id=${encodeURIComponent(id)}`;
+  const lessonUrl = (id) => `/les/${encodeURIComponent(id)}`;
 
   function lockScreen() {
     const go = el("a", { class: "btn btn--filled state-layer", href: lessonUrl(requires.id) },

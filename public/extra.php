@@ -25,7 +25,7 @@ page_start('Extra · Extras', [
 
     <div class="container spellen-body">
       <div class="level-grid">
-        <a class="card card--interactive level-card practice-card practice-card--dict" href="/woordenboek.php">
+        <a class="card card--interactive level-card practice-card practice-card--dict" href="/woordenboek">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="flower"/></svg>
             <?= icon('menu_book', 'icon icon--xl practice-card__icon') ?>
@@ -34,7 +34,7 @@ page_start('Extra · Extras', [
           <p class="body-large">Look up any Dutch or English word: the words from the lessons with audio, your Duolingo words, and 20,000 more.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Opzoeken · Look up <?= icon('arrow_forward') ?></span>
         </a>
-        <a class="card card--interactive level-card practice-card practice-card--review" href="/theorie.php">
+        <a class="card card--interactive level-card practice-card practice-card--review" href="/theorie">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg>
             <?= icon('quiz', 'icon icon--xl practice-card__icon') ?>
@@ -43,7 +43,7 @@ page_start('Extra · Extras', [
           <p class="body-large">Practise for the Dutch car theory exam (CBR, licence B): priority at junctions, rules and a mock exam — in Dutch, with English help.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Oefenen · Practise <?= icon('arrow_forward') ?></span>
         </a>
-        <a class="card card--interactive level-card practice-card practice-card--pron" href="/bronnen.php">
+        <a class="card card--interactive level-card practice-card practice-card--pron" href="/bronnen">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg>
             <?= icon('lightbulb', 'icon icon--xl practice-card__icon') ?>

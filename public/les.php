@@ -18,7 +18,7 @@ $lessons = array_values(array_filter($theme['lessons'], fn($l) => !empty($l['rea
 $pos     = array_search($id, array_column($lessons, 'id'), true);
 $prev    = $lessons[$pos - 1] ?? null;
 $next    = $lessons[$pos + 1] ?? null;
-$back    = '/thema.php?t=' . rawurlencode((string) $theme['id']);
+$back    = theme_url($theme['id']);
 $requires = lesson_requires($themes, $id);
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
@@ -39,7 +39,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
         <h1 class="display-small"><span lang="nl"><?= h($lesson['nl']) ?></span></h1>
         <p class="body-large en"><?= h($lesson['en']) ?></p>
 <?php if (!empty($lesson['uitspraak'])): ?>
-        <p><a class="lesson-chip state-layer" href="/uitspraak.php#<?= h($lesson['uitspraak']) ?>"><?= icon('record_voice_over') ?> Alle klanken · All sounds on the pronunciation page</a></p>
+        <p><a class="lesson-chip state-layer" href="/uitspraak#<?= h($lesson['uitspraak']) ?>"><?= icon('record_voice_over') ?> Alle klanken · All sounds on the pronunciation page</a></p>
 <?php endif; ?>
 <?php if (!empty($lesson['goals'])): ?>
         <ul class="goals body-medium">
@@ -60,12 +60,12 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
 
     <nav class="container lesson-nav" aria-label="Lessen · Lessons">
 <?php if ($prev): ?>
-      <a class="btn btn--tonal state-layer" href="/les.php?id=<?= h($prev['id']) ?>"><?= icon('arrow_back') ?> <?= h($prev['number']) ?></a>
+      <a class="btn btn--tonal state-layer" href="<?= h(lesson_url($prev['id'])) ?>"><?= icon('arrow_back') ?> <?= h($prev['number']) ?></a>
 <?php else: ?>
       <a class="btn btn--tonal state-layer" href="<?= h($back) ?>"><?= icon('arrow_back') ?> <?= h(theme_label($theme)) ?></a>
 <?php endif; ?>
 <?php if ($next): ?>
-      <a class="btn btn--filled state-layer" href="/les.php?id=<?= h($next['id']) ?>">Volgende les · <?= h($next['number']) ?> <?= icon('arrow_forward') ?></a>
+      <a class="btn btn--filled state-layer" href="<?= h(lesson_url($next['id'])) ?>">Volgende les · <?= h($next['number']) ?> <?= icon('arrow_forward') ?></a>
 <?php else: ?>
       <a class="btn btn--filled state-layer" href="<?= h($back) ?>">Klaar! · Done <?= icon('check') ?></a>
 <?php endif; ?>

@@ -25,7 +25,7 @@ page_start('Spellen · Games', [
 
     <div class="container spellen-body">
       <div class="level-grid">
-        <a class="card card--interactive level-card practice-card practice-card--game" data-unlock="zinnenmixer" href="/spel.php">
+        <a class="card card--interactive level-card practice-card practice-card--game" data-unlock="zinnenmixer" href="/spel">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="cookie9"/></svg>
             <?= icon('casino', 'icon icon--xl practice-card__icon') ?>
@@ -34,7 +34,7 @@ page_start('Spellen · Games', [
           <p class="body-large">Record words in your own voice — the game mixes them into new sentences to translate, type or write down.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Spelen · Play <?= icon('arrow_forward') ?></span>
         </a>
-        <a class="card card--interactive level-card practice-card practice-card--station" data-unlock="station" href="/station.php">
+        <a class="card card--interactive level-card practice-card practice-card--station" data-unlock="station" href="/station">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="softBurst"/></svg>
             <?= icon('train', 'icon icon--xl practice-card__icon') ?>
@@ -43,7 +43,7 @@ page_start('Spellen · Games', [
           <p class="body-large">Utrecht Centraal: listen to the Dutch announcements and get to the right platform before your train leaves.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Instappen · Board <?= icon('arrow_forward') ?></span>
         </a>
-        <a class="card card--interactive level-card practice-card practice-card--puzzle" data-unlock="kruiswoord" href="/kruiswoord.php">
+        <a class="card card--interactive level-card practice-card practice-card--puzzle" data-unlock="kruiswoord" href="/kruiswoord">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg>
             <?= icon('grid_on', 'icon icon--xl practice-card__icon') ?>
@@ -52,7 +52,7 @@ page_start('Spellen · Games', [
           <p class="body-large">A new crossword every time, made from the words you know: read the English clue, type the Dutch word.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Puzzelen · Solve <?= icon('arrow_forward') ?></span>
         </a>
-        <a class="card card--interactive level-card practice-card practice-card--songs" href="/liedjes.php">
+        <a class="card card--interactive level-card practice-card practice-card--songs" href="/liedjes">
           <div class="level-badge" aria-hidden="true">
             <svg viewBox="0 0 100 100"><path data-shape="sunny"/></svg>
             <?= icon('volume_up', 'icon icon--xl practice-card__icon') ?>

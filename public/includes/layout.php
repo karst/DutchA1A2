@@ -343,7 +343,7 @@ function nav_current(): string
     if ($script === '/index.php' || $script === '/') { return 'home'; }
     $page = basename($script, '.php');
     return match ($page) {
-        'thema', 'les' => 'lessen',
+        'a1', 'thema', 'les' => 'lessen',
         'spellen', 'spel', 'station', 'kruiswoord', 'liedjes' => 'spel',
         'uitspraak' => 'uitspraak',
         'woordenboek' => 'woorden',
@@ -358,12 +358,12 @@ function app_shell(?string $back = null): string
     $cur = nav_current();
     $items = [
         ['home', '/', 'home', 'Home', 'Start page'],
-        ['lessen', '/#levels', 'school', 'Lessen', 'Lessons'],
-        ['spel', '/spellen.php', 'casino', 'Spel', 'Games'],
-        ['uitspraak', '/uitspraak.php', 'record_voice_over', 'Uitspraak', 'Pronunciation'],
-        ['woorden', '/woordenboek.php', 'menu_book', 'Woorden', 'Dictionary'],
-        ['extra', '/extra.php', 'apps', 'Extra', 'Extras'],
-        ['voortgang', '/voortgang.php', 'save', 'Voortgang', 'Save progress'],
+        ['lessen', '/a1', 'school', 'Lessen', 'Lessons'],
+        ['spel', '/spellen', 'casino', 'Spel', 'Games'],
+        ['uitspraak', '/uitspraak', 'record_voice_over', 'Uitspraak', 'Pronunciation'],
+        ['woorden', '/woordenboek', 'menu_book', 'Woorden', 'Dictionary'],
+        ['extra', '/extra', 'apps', 'Extra', 'Extras'],
+        ['voortgang', '/voortgang', 'save', 'Voortgang', 'Save progress'],
     ];
     $o = '  <header class="top-app-bar" id="topbar">' . "\n";
     $o .= '    <button class="icon-btn state-layer nav-toggle" type="button" aria-controls="app-nav" aria-expanded="false" aria-label="Menu">' . icon('menu') . '</button>' . "\n";
@@ -474,7 +474,7 @@ function page_end(): void
         The order of topics is inspired by the approach of <i>TaalCompleet A1</i>, nt2taalmenu.nl and the
         Can't Dutch This A1 course. All texts, exercises and audio are made for this site.
       </p>
-      <p class="body-medium footer__links"><a href="/voortgang.php">Voortgang meenemen · Move progress</a> · <a href="/bronnen.php">Bronnen · Sources</a></p>
+      <p class="body-medium footer__links"><a href="/voortgang">Voortgang meenemen · Move progress</a> · <a href="/bronnen">Bronnen · Sources</a></p>
     </div>
   </footer>
   <div class="snackbar body-medium" id="snackbar" role="status" aria-live="polite"></div>
@@ -501,6 +501,16 @@ function lesson_order(array $themes): array
         }
     }
     return $out;
+}
+
+/** Clean page addresses (Apache rewrites them to the .php files; see docker/apache.conf). */
+function lesson_url(string $id): string
+{
+    return '/les/' . rawurlencode($id);
+}
+function theme_url(int|string $id): string
+{
+    return '/thema/' . rawurlencode((string) $id);
 }
 
 /** "Thema 1" for a normal theme, "Herhaling" for the review track. */

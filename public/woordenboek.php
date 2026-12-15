@@ -49,7 +49,7 @@ page_start('Woordenboek · Dictionary', [
         <h2 class="title-large"><?= icon('menu_book') ?> <span lang="nl">Wat zit erin?</span> <span class="en title-medium">· What's in it?</span></h2>
         <ul class="body-large wb-intro__list">
           <li><b><?= count($own) ?></b> words from the lessons, with a pronunciation hint and (where recorded) audio.</li>
-          <li class="wb-intro__mine">Your own words from Duolingo or a word list — <a href="/voortgang.php#woorden">import them on the progress page</a>.</li>
+          <li class="wb-intro__mine">Your own words from Duolingo or a word list — <a href="/voortgang#woorden">import them on the progress page</a>.</li>
           <li>About 20,000 more words from <a href="https://freedict.org" rel="noopener" target="_blank">FreeDict</a> (Dutch–English, GPL). Short translations, no pronunciation — good for a quick check.</li>
         </ul>
       </section>

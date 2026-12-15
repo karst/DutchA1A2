@@ -333,7 +333,7 @@
     wordRes = r;
     $(".ld-word__from").textContent = [r.how && r.nl && norm(r.nl) !== norm(raw) ? `${r.how} → ${r.nl}` : r.nl && norm(r.nl) !== norm(raw) ? `→ ${r.nl}` : "", r.src || ""].filter(Boolean).join(" · ");
     $(".ld-word__en").textContent = r.en || "Niet gevonden · Not found in the dictionary — try the Woordenboek.";
-    $(".ld-word__dict").href = `/woordenboek.php?q=${encodeURIComponent(r.en ? (W ? W.headword(r.nl) : r.nl) : raw)}`;
+    $(".ld-word__dict").href = `/woordenboek?q=${encodeURIComponent(r.en ? (W ? W.headword(r.nl) : r.nl) : raw)}`;
     $(".ld-word__add").hidden = !(r.en && W);
   }
   function hideWord() { $(".ld-word").hidden = true; if (wordEl) wordEl.classList.remove("is-picked"); wordEl = null; }

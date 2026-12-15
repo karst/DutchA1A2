@@ -18,7 +18,7 @@
       "nl": "Zinnenmixer",
       "en": "Sentence mixer game",
       "desc": "Record words in your own voice and build sentences.",
-      "href": "/spel.php"
+      "href": "/spel"
     },
     {
       "id": "herhaling",
@@ -27,7 +27,7 @@
       "nl": "Herhaling",
       "en": "Review track",
       "desc": "Five review lessons: verbs, de/het, word order, past tenses.",
-      "href": "/thema.php?t=h"
+      "href": "/thema/h"
     },
     {
       "id": "palet-delft",
@@ -55,7 +55,7 @@
       "nl": "Op tijd!",
       "en": "Station game",
       "desc": "Utrecht Centraal: listen to announcements and catch your train (levels 1–2).",
-      "href": "/station.php"
+      "href": "/station"
     },
     {
       "id": "kruiswoord",
@@ -65,7 +65,7 @@
       "nl": "Kruiswoordpuzzel",
       "en": "Crossword",
       "desc": "A new crossword every time, with the words you know: read the English clue, type the Dutch word.",
-      "href": "/kruiswoord.php"
+      "href": "/kruiswoord"
     },
     {
       "id": "palet-tulp",

@@ -28,7 +28,7 @@ $lessonLink = function (string $id) use ($themes): string {
     $l = $meta['lesson'];
     $label = h($l['number']) . ' <span lang="nl">' . h($l['nl']) . '</span>';
     if (!empty($l['ready'])) {
-        return '<a class="lesson-chip state-layer" href="/les.php?id=' . h($id) . '">' . icon('school') . $label . '</a>';
+        return '<a class="lesson-chip state-layer" href="' . h(lesson_url($id)) . '">' . icon('school') . $label . '</a>';
     }
     return '<span class="lesson-chip is-locked" title="Binnenkort · Coming soon">' . icon('lock') . $label . '</span>';
 };

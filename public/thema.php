@@ -21,7 +21,7 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
     'og_title'    => $review ? 'Herhaling · Review' : theme_label($theme) . ' · ' . $theme['nl'],
     'description' => $theme['en'] . ' — ' . $ready . ' Dutch ' . $theme['level'] . ' lessons with audio, for English speakers.',
     'og_image'    => 'thema-' . $theme['id'],
-    'back' => '/', 'styles' => ['/assets/css/lesson.css'],
+    'back' => '/a1', 'styles' => ['/assets/css/lesson.css'],
     'unlock' => $review ? 'herhaling' : null]);
 ?>
   <main id="main">
@@ -39,7 +39,7 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
 <?php foreach ($theme['lessons'] as $i => $lesson): ?>
 <?php if (!empty($lesson['ready'])): $req = lesson_requires($themes, $lesson['id']); ?>
           <li>
-            <a class="lesson-row card card--interactive state-layer" href="/les.php?id=<?= h($lesson['id']) ?>"
+            <a class="lesson-row card card--interactive state-layer" href="<?= h(lesson_url($lesson['id'])) ?>"
                data-lesson-row="<?= h($lesson['id']) ?>" data-requires="<?= h($req['id'] ?? '') ?>">
               <span class="lesson-row__num" aria-hidden="true">
                 <svg viewBox="0 0 100 100"><path data-shape="<?= ['cookie9', 'sunny', 'clover4', 'flower'][$i % 4] ?>"/></svg>
@@ -73,7 +73,7 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
             ? 'Review lessons are always open — do them in any order, as often as you like. Your progress stays only in this browser.'
             : 'Lessons open one by one: finish the exercises of a lesson to open the next one. Your progress stays only in this browser.' ?>
           <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button>
-          <a class="btn btn--text btn--sm state-layer" href="/voortgang.php"><?= icon('devices') ?> Naar een ander apparaat · To another device</a></p>
+          <a class="btn btn--text btn--sm state-layer" href="/voortgang"><?= icon('devices') ?> Naar een ander apparaat · To another device</a></p>
       </div>
     </section>
   </main>
