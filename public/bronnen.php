@@ -77,9 +77,9 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For the optional general US comparison: alcohol limits (0.08, Utah 0.05, under 21), Move Over laws, maximum speed limits, right turn on red (and New York City), school bus stops, and the common parking distances in state codes such as Utah and Washington.</span>
           </li>
           <li class="card">
-            <b class="title-medium">Ontario — MTO Driver's Handbook and Highway Traffic Act</b>
+            <b class="title-medium">Canada — Ontario MTO Driver's Handbook, Highway Traffic Act and others</b>
             <span class="body-medium"><a href="https://www.ontario.ca/document/official-mto-drivers-handbook" rel="noopener">ontario.ca</a></span>
-            <span class="body-medium en">For the optional Ontario comparison: right of way, right turn on red, emergency vehicles, pedestrian crossovers, parking, default speed limits (HTA s.128) and alcohol.</span>
+            <span class="body-medium en">For the optional Canada comparison: Ontario's handbook and Highway Traffic Act (right of way, right turn on red, emergency vehicles, pedestrian crossovers, parking, speed), the Manitoba Driver's Handbook, the House of Commons Justice Committee report on alcohol limits, SAAQ (Quebec) and CCSA.</span>
           </li>
           <li class="card">
             <b class="title-medium">United Kingdom — The Highway Code</b>
@@ -92,9 +92,9 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For the optional Ireland comparison: art. 8 (yielding right of way), art. 10 (overtaking), art. 36 (parking), plus alcohol and speed limits.</span>
           </li>
           <li class="card">
-            <b class="title-medium">New South Wales — Road Rules 2014</b>
-            <span class="body-medium"><a href="https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-758" rel="noopener">legislation.nsw.gov.au</a> · <a href="https://www.nsw.gov.au/driving-boating-and-transport" rel="noopener">nsw.gov.au</a> · <a href="https://www.transport.nsw.gov.au/roadsafety" rel="noopener">transport.nsw.gov.au</a></span>
-            <span class="body-medium en">For the optional NSW comparison: giving way at intersections, overtaking, emergency vehicles (40 km/h rule), parking, speed and alcohol limits.</span>
+            <b class="title-medium">Australia — Australian Road Rules and state rules</b>
+            <span class="body-medium"><a href="https://www.ntc.gov.au/laws-and-regulations/australian-road-rules" rel="noopener">ntc.gov.au</a> · <a href="https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-758" rel="noopener">legislation.nsw.gov.au</a> · <a href="https://mylicence.sa.gov.au/" rel="noopener">mylicence.sa.gov.au</a> · <a href="https://www.nsw.gov.au/driving-boating-and-transport" rel="noopener">nsw.gov.au</a> · <a href="https://www.transport.nsw.gov.au/roadsafety" rel="noopener">transport.nsw.gov.au</a></span>
+            <span class="body-medium en">For the optional Australia comparison: the national model Australian Road Rules, plus NSW and South Australia rules for giving way, overtaking, emergency vehicles (40 and 25 km/h), parking, speed and alcohol limits.</span>
           </li>
           <li class="card">
             <b class="title-medium">New Zealand — Road User Rule 2004 and the Road Code</b>
