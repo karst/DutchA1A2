@@ -47,12 +47,14 @@
 /* ---------- Vocab ---------- */
 .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .vocab-card {
-  grid-template-columns: 1fr auto; align-items: start; gap: 8px; padding: 18px 16px 18px 20px;
+  grid-template-columns: minmax(0, 1fr); align-content: start; gap: 2px; padding: 18px 16px 18px 20px;
   background: var(--md-sys-color-surface-container);
   border-radius: var(--md-sys-shape-corner-large-increased);
 }
 .vocab-card__text { display: grid; gap: 2px; }
-.vocab-card__nl { font-size: 1.375rem; line-height: 1.75rem; }
+.vocab-card__head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 10px; }
+.vocab-card__nl { flex: 1 1 auto; min-width: min-content; padding-top: 6px; font-size: 1.375rem; line-height: 1.75rem; overflow-wrap: break-word; }
+.vocab-card__head .audio-pair { flex: none; margin-left: auto; }
 .say-hint { color: var(--md-sys-color-on-surface-variant); margin-top: 6px; }
 .say-hint b { color: var(--md-sys-color-on-surface); }
 .vocab-card__note { color: var(--md-sys-color-tertiary); margin-top: 4px; }

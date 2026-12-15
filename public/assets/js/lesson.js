@@ -174,12 +174,12 @@
       return el("section", { class: "lesson-section" }, sectionHead(s),
         el("div", { class: "vocab-grid" }, s.items.map((w) =>
           el("article", { class: "card vocab-card" },
+            // word + buttons share a row that wraps: a word too long to sit beside the buttons puts them on the next line
+            el("div", { class: "vocab-card__head" }, nl(w.nl, "vocab-card__nl"), audioPair(w.nl)),
             el("div", { class: "vocab-card__text" },
-              nl(w.nl, "vocab-card__nl"),
               en(w.en),
               w.say ? el("span", { class: "say-hint body-medium" }, "Say: ", el("b", { text: w.say })) : null,
-              w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null),
-            audioPair(w.nl)))));
+              w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null)))));
     },
 
     text(s) {
