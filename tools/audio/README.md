@@ -21,3 +21,9 @@ All clips recorded before lesson 1.15 only had the fan hum removed. On 15 Dec 20
 reduction as browser recordings (Audacity-style: 12 dB, sensitivity 6, smoothing 0), with a noise profile per
 session (folder + voice) from the quiet moments of its clips. Room noise went from about −54.6 to −61.9 dBFS
 (lesson 1.15, cleaned in Audacity: −62.7); speech level and high frequencies unchanged. 1.15 was skipped.
+
+The same day the clips were rebuilt from the original session WAVs (`rebuild_from_sessions.py`): every clip is
+found in its session by cross-correlation (all 670 matched, median score 0.999), the same span is cut after
+de-hum + noise reduction (profile = room tone in the session's pauses), and the clip's own gain, fades and limiter
+are redone with one MP3 encode. Without noise reduction this reproduces the old files (correlation median 0.9995),
+so cuts and loudness are unchanged. Result: room noise −62.4 dBFS, high frequencies exactly as before.
