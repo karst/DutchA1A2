@@ -203,14 +203,27 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
 
       <section class="card dbg-card studio-step" id="studio-rec">
         <h2 class="title-large"><?= icon('record_voice_over') ?> 3 · Opnemen · Record</h2>
-        <div class="studio-row">
-          <label class="studio-field"><span class="label-large">Groep · Group</span> <select class="text-field studio-group"></select></label>
-          <label class="studio-field"><span class="label-large">Stem · Voice</span>
-            <select class="text-field studio-variant">
-              <option value="native">DUTCH · zonder accent (.nl)</option>
-              <option value="accent">ACCENT · met accent</option>
-            </select></label>
-          <label class="studio-check"><input type="checkbox" class="studio-missing" checked> <span class="body-medium">Alleen wat nog ontbreekt · Only missing lines</span></label>
+        <!-- the real controls (state for studio.js) are hidden; the bubbles below set them -->
+        <div hidden>
+          <select class="studio-group"></select>
+          <select class="studio-variant"><option value="native">native</option><option value="accent">accent</option></select>
+          <input type="checkbox" class="studio-missing" checked>
+        </div>
+        <div class="studio-bubbles">
+          <div class="studio-picker">
+            <button type="button" class="studio-pill studio-pill--group state-layer" aria-haspopup="true" aria-expanded="false">
+              <span class="studio-pill__label label-small">Groep · Group</span>
+              <span class="studio-pill__value title-medium"></span>
+              <span class="studio-pill__badge label-medium"></span>
+              <?= icon('expand_more', 'icon studio-pill__chev') ?>
+            </button>
+            <div class="studio-menu card" hidden></div>
+          </div>
+          <div class="studio-seg" role="radiogroup" aria-label="Stem · Voice">
+            <button type="button" class="studio-seg__btn state-layer" role="radio" data-variant="native" aria-checked="true"><?= icon('hearing') ?> DUTCH <span class="label-small">.nl</span></button>
+            <button type="button" class="studio-seg__btn state-layer" role="radio" data-variant="accent" aria-checked="false"><?= icon('record_voice_over') ?> ACCENT</button>
+          </div>
+          <button type="button" class="studio-chip state-layer studio-missing-chip" aria-pressed="true"><?= icon('check') ?> Alleen wat ontbreekt · Only missing</button>
         </div>
         <div class="studio-card">
           <p class="label-large studio-pos"></p>
@@ -221,12 +234,12 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
           <div class="studio-row studio-controls">
             <button type="button" class="icon-btn icon-btn--filled icon-btn--xl audio-btn--record state-layer studio-rec-btn" disabled aria-label="Neem op · Record (spatie · space)"><?= icon('mic') ?><?= icon('stop', 'icon icon--stop') ?></button>
             <button type="button" class="btn btn--tonal state-layer studio-play" disabled><?= icon('face') ?> Terugluisteren · Play back</button>
-            <button type="button" class="btn btn--text state-layer studio-prev"><?= icon('arrow_back') ?> Vorige · Back</button>
-            <button type="button" class="btn btn--filled state-layer studio-next"><?= icon('arrow_forward') ?> Volgende · Next</button>
+            <button type="button" class="btn btn--text state-layer studio-prev"><?= icon('arrow_back') ?> <span class="studio-prev__label">Vorige · Back</span></button>
+            <button type="button" class="btn btn--filled state-layer studio-next"><?= icon('arrow_forward') ?> <span class="studio-next__label">Volgende · Next</span></button>
           </div>
           <div class="studio-meter" aria-hidden="true"><span></span></div>
           <p class="studio-msg body-medium" role="status"></p>
-          <p class="body-small en studio-keys">Tap the line above or below to go there; after a good take the list moves on by itself. Keys: <kbd>space</kbd> record / stop · <kbd>↓</kbd> / <kbd>enter</kbd> next · <kbd>↑</kbd> / <kbd>backspace</kbd> back · <kbd>p</kbd> play back</p>
+          <p class="body-small en studio-keys">Scroll or swipe the list, or tap the line above or below; after a good take it moves on by itself. Past the last line you go on to the next set. Keys: <kbd>space</kbd> record / stop · <kbd>↓</kbd> / <kbd>enter</kbd> next · <kbd>↑</kbd> / <kbd>backspace</kbd> back · <kbd>p</kbd> play back</p>
         </div>
       </section>
 

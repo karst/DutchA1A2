@@ -219,14 +219,88 @@
     return o;
   }));
   const firstTodo = GROUPS.find((g) => g.lines.some((l) => !l[3])); if (firstTodo) groupSel.value = firstTodo.id;
-  function buildList(keepPos = false) {
+  const linesOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && (!missingBox.checked || !l[3]));
+  // start: undefined = first line without a take · "first" · "last"
+  function buildList(start) {
     const g = GROUPS.find((x) => x.id === groupSel.value);
-    const v = variantSel.value;
-    list = g ? g.lines.filter((l) => l[0] === v && (!missingBox.checked || !l[3])).map(([variant, slug, text, exists]) => ({ group: g.id, variant, slug, text, exists: !!exists })) : [];
-    if (!keepPos) { pos = list.findIndex((l) => !takes[keyOf(l.variant, l.group, l.slug)]); if (pos < 0) pos = 0; }
+    list = g ? linesOf(g).map(([variant, slug, text, exists]) => ({ group: g.id, variant, slug, text, exists: !!exists })) : [];
+    if (start === "first") pos = 0;
+    else if (start === "last") pos = Math.max(0, list.length - 1);
+    else { pos = list.findIndex((l) => !takes[keyOf(l.variant, l.group, l.slug)]); if (pos < 0) pos = 0; }
     renderReel();
+    syncBubbles();
     show();
   }
+  // The set before/after the current one (in dropdown order) that has lines with the current voice/filter.
+  function neighbourGroup(dir) {
+    const i = GROUPS.findIndex((x) => x.id === groupSel.value);
+    for (let j = i + dir; j >= 0 && j < GROUPS.length; j += dir) if (linesOf(GROUPS[j]).length) return GROUPS[j];
+    return null;
+  }
+  function goNext() {
+    if (take) return;
+    if (pos < list.length - 1) { pos++; show(); return; }
+    const g = neighbourGroup(1); if (!g) return;
+    groupSel.value = g.id; buildList("first");
+    msg(`Volgende set · Next set: ${g.title}`, "ok");
+  }
+  function goPrev() {
+    if (take) return;
+    if (pos > 0) { pos--; show(); return; }
+    const g = neighbourGroup(-1); if (!g) return;
+    groupSel.value = g.id; buildList("last");
+    msg(`Vorige set · Previous set: ${g.title}`, "ok");
+  }
+
+  /* ---------------- bubbles: group picker, voice segments, "only missing" chip (they drive the hidden controls) ---------------- */
+  const pill = $(".studio-pill--group"), menu = $(".studio-menu");
+  // "Op tijd! · Schiphol: airport …" → "Schiphol" · "1.3 Maan – man" stays · "Uitspraak · Pronunciation page …" → "Uitspraak"
+  const shortTitle = (t) => (t.startsWith("Op tijd! · ") ? t.slice(11) : t).split(" · ")[0].split(":")[0].replace(/ \(.*\)$/, "");
+  const todoOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && !l[3]).length;
+  function syncBubbles() {
+    const g = GROUPS.find((x) => x.id === groupSel.value);
+    if (pill && g) {
+      pill.querySelector(".studio-pill__value").textContent = g.title;
+      const n = todoOf(g), b = pill.querySelector(".studio-pill__badge");
+      b.textContent = n ? `${n} ontbreekt · missing` : "✓ compleet · done"; b.classList.toggle("is-done", !n);
+    }
+    root.querySelectorAll(".studio-seg__btn").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.variant === variantSel.value)));
+    const chip = $(".studio-missing-chip"); if (chip) chip.setAttribute("aria-pressed", String(missingBox.checked));
+  }
+  function openMenu(on) {
+    if (!menu) return;
+    menu.hidden = !on; pill.setAttribute("aria-expanded", String(on));
+    if (!on) return;
+    const section = (id) => /^t(\d+)-/.test(id) ? `Thema ${id.match(/^t(\d+)-/)[1]}` : /^h\d/.test(id) ? "Herhaling · Review"
+      : ["station", "schiphol", "metro", "tram", "bus"].includes(id) ? "Op tijd!" : "Algemeen · General";
+    let last = null;
+    menu.replaceChildren(...GROUPS.flatMap((g) => {
+      const sec = section(g.id), out = [];
+      if (sec !== last) { last = sec; out.push(Object.assign(document.createElement("p"), { className: "studio-menu__head label-large", textContent: sec })); }
+      const b = document.createElement("button"), n = todoOf(g);
+      b.type = "button"; b.className = "studio-bubble state-layer" + (g.id === groupSel.value ? " is-selected" : "") + (n ? "" : " is-done");
+      b.dataset.group = g.id;
+      const t = document.createElement("span"); t.className = "studio-bubble__title"; t.textContent = shortTitle(g.title);
+      const c = document.createElement("span"); c.className = "studio-bubble__count label-small"; c.textContent = n ? String(n) : "✓";
+      b.title = g.title; b.append(t, c); out.push(b); return out;
+    }));
+    const sel = menu.querySelector(".is-selected"); if (sel) { sel.scrollIntoView({ block: "nearest" }); sel.focus(); }
+  }
+  if (pill) {
+    pill.addEventListener("click", (e) => { e.stopPropagation(); openMenu(menu.hidden); });
+    menu.addEventListener("click", (e) => {
+      const b = e.target.closest(".studio-bubble"); if (!b) return;
+      groupSel.value = b.dataset.group; openMenu(false); pill.focus(); buildList();
+    });
+    document.addEventListener("click", (e) => { if (!menu.hidden && !e.target.closest(".studio-picker")) openMenu(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) { openMenu(false); pill.focus(); } }, true);
+  }
+  root.querySelectorAll(".studio-seg__btn").forEach((b) => b.addEventListener("click", () => {
+    if (variantSel.value === b.dataset.variant) return;
+    variantSel.value = b.dataset.variant; buildList();
+  }));
+  const missChip = $(".studio-missing-chip");
+  if (missChip) missChip.addEventListener("click", () => { missingBox.checked = !missingBox.checked; buildList(); });
   /* Carousel: every line of the list in a column; the current one sits in the middle, big. Tap a line above or
      below to go there. It moves on by itself after a good take (see finishTake). */
   const track = $(".studio-reel__track");
@@ -264,6 +338,27 @@
     track.style.setProperty("--y", `${Math.round(view.clientHeight / 2 - (li.offsetTop + li.offsetHeight / 2))}px`);
   }
   new ResizeObserver(centerReel).observe(track.parentElement);   // also when the Studio tab is opened
+  // Scroll (wheel / trackpad) or swipe on the list moves through it instead of scrolling the page.
+  const reel = track.parentElement;
+  let wheelAcc = 0, wheelAt = 0;
+  reel.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const now = performance.now();
+    if (now - wheelAt > 250) wheelAcc = 0;                     // a new gesture
+    wheelAcc += e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY;
+    if (Math.abs(wheelAcc) < 60 || now - wheelAt < 140) return; // one line per notch, trackpads not too fast
+    wheelAt = now; const d = Math.sign(wheelAcc); wheelAcc = 0;
+    d > 0 ? goNext() : goPrev();
+  }, { passive: false });
+  let touchY = null;
+  reel.addEventListener("touchstart", (e) => { touchY = e.touches[0].clientY; }, { passive: true });
+  reel.addEventListener("touchmove", (e) => {
+    if (touchY == null) return;
+    e.preventDefault();
+    const dy = e.touches[0].clientY - touchY;
+    if (Math.abs(dy) > 44) { touchY = e.touches[0].clientY; dy < 0 ? goNext() : goPrev(); }
+  }, { passive: false });
+  reel.addEventListener("touchend", () => { touchY = null; });
   [groupSel, variantSel, missingBox].forEach((el) => el.addEventListener("change", () => buildList()));
   const cur = () => list[pos];
   function show() {
@@ -274,8 +369,14 @@
     const t = l && takes[keyOf(l.variant, l.group, l.slug)];
     $(".studio-play").disabled = !t;
     msg(t ? `Opgenomen · Recorded ${(t.clip.data.length / t.clip.sampleRate).toFixed(1)} s${t.warnings.length ? " — " + t.warnings.join(" · ") : ""}` : "", t && t.warnings.length ? "warn" : t ? "ok" : "");
-    $(".studio-prev").disabled = pos <= 0;
-    $(".studio-next").disabled = pos >= list.length - 1;
+    // at either end the buttons go on to the next / previous set
+    const atEnd = pos >= list.length - 1, atStart = pos <= 0;
+    const nx = atEnd ? neighbourGroup(1) : null, pv = atStart ? neighbourGroup(-1) : null;
+    $(".studio-prev").disabled = atStart && !pv;
+    $(".studio-next").disabled = atEnd && !nx;
+    const nl = $(".studio-next__label"), pl = $(".studio-prev__label");
+    if (nl) nl.textContent = atEnd && nx ? `Volgende set · ${shortTitle(nx.title)}` : "Volgende · Next";
+    if (pl) pl.textContent = atStart && pv ? `Vorige set · ${shortTitle(pv.title)}` : "Vorige · Back";
     updateRecBtn();
   }
   function updateRecBtn() {
@@ -283,8 +384,8 @@
     b.disabled = !(stream && session && cur());
     b.title = !stream ? "Zet eerst de microfoon aan · Turn on the microphone first" : !session ? "Neem eerst 5 s stilte op · Record the silent take first" : "";
   }
-  $(".studio-prev").addEventListener("click", () => { if (pos > 0) { pos--; show(); } });
-  $(".studio-next").addEventListener("click", () => { if (pos < list.length - 1) { pos++; show(); } });
+  $(".studio-prev").addEventListener("click", goPrev);
+  $(".studio-next").addEventListener("click", goNext);
   $(".studio-play").addEventListener("click", () => { const t = cur() && takes[keyOf(cur().variant, cur().group, cur().slug)]; if (t) play(t.clip); });
 
   // Take: starts on tap, stops after QUIET_STOP s of silence once you've spoken (or on a second tap).
@@ -321,7 +422,7 @@
     show(); renderTakes();
     play(res.clip);            // hear yourself right away, like everywhere on the site
     // a good take: the carousel moves on to the next line (a take with a warning stays, so you can redo it)
-    if (!res.warnings.length && cur() === l && pos < list.length - 1) setTimeout(() => { if (!take && cur() === l) { pos++; show(); } }, 450);
+    if (!res.warnings.length && cur() === l) setTimeout(() => { if (!take && cur() === l) goNext(); }, 450);   // after the last line: the next set
   }
   // Keep 100 ms before and after the voice. The edge uses a lower threshold than "voice" so soft endings (-t, -s, -f) stay in.
   function trim(clip) {

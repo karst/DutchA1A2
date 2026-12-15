@@ -258,8 +258,15 @@ line by line — each take stops after ~0.8 s of silence, is trimmed to 100 ms b
 Takes stay in that browser (IndexedDB `leernl-studio`, not part of the `.leernl` file) until **Download zip**:
 `manifest.json`, `stilte/<session>.wav`, `audio/<group>/<slug>.nl.wav` (Dutch) or `<slug>.wav` (accent), raw 16-bit.
 `python3 tools/audio/import_studio.py <zip>` makes the site files: noise reduction like Audacity's (silent take as
-profile; 12 dB, sensitivity 6, smoothing 0, Reduce), speech level matched to the existing files (peak ≤ −1 dBFS),
-44.1 kHz mono MP3 112 kbps, plus a measurement report. Existing files are skipped unless `--force`.
+profile; 12 dB, sensitivity 6, smoothing 0, Reduce), loudness matched per take by the K-weighted (LUFS-style) level
+of the voiced part to the existing files, peaks above −1 dBFS caught by a short limiter, 44.1 kHz mono MP3 112 kbps,
+plus a measurement report. Existing files are skipped unless `--force`. In the studio, scroll or swipe the list of
+lines; past the last line it goes on to the next set (and before the first, to the previous one).
+
+**Rule: check the balance of every audio batch.** Before pushing recordings, run
+`python3 tools/audio/loudness_check.py "public/audio/<folder>/*.mp3" …` for the new folders and the ones they are
+played next to. Every file should sit within about ±1 dB of its neighbours, the batch median within ~1 dB of the site
+(≈ −20.5). Fix outliers (re-process, or ask for a retake) and report the numbers with the push.
 
 ## Credits
 
