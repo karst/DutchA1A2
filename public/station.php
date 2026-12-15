@@ -65,6 +65,11 @@ page_start('Op tijd! · Travel game', [
           <div class="card st-clock" aria-label="Klok · Clock">
             <span class="label-medium"><span lang="nl">Tijd</span> · Time</span>
             <b class="st-clock__time">--:--</b>
+            <div class="st-speed" role="group" aria-label="Snelheid · Game speed">
+              <button type="button" class="st-speed__btn state-layer" data-speed="1" aria-pressed="true" title="Normaal · Normal speed">1×</button>
+              <button type="button" class="st-speed__btn state-layer" data-speed="2" aria-pressed="false" title="Sneller · 2× faster">2×</button>
+              <button type="button" class="st-speed__btn state-layer" data-speed="4" aria-pressed="false" title="Veel sneller · 4× faster">4×</button>
+            </div>
           </div>
           <div class="st-actions">
             <button type="button" class="btn btn--filled state-layer st-start"><?= icon('play_arrow') ?> <span>Start</span></button>

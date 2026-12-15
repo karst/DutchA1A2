@@ -67,6 +67,10 @@
 .st-ticket__en { color: inherit; opacity: .85; }
 .st-clock { background: var(--md-sys-color-inverse-surface); color: var(--md-sys-color-inverse-on-surface); text-align: center; min-width: 120px; }
 .st-clock__time { font-size: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.st-speed { display: flex; gap: 2px; padding: 3px; margin-top: 4px; border-radius: var(--md-sys-shape-corner-full); background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 14%, transparent); }
+.st-speed__btn { flex: 1; min-width: 36px; min-height: 32px; border: 0; border-radius: var(--md-sys-shape-corner-full); font: inherit; font-weight: 700; font-size: .875rem;
+  background: transparent; color: inherit; cursor: pointer; transition: border-radius var(--md-sys-motion-spring-fast-spatial-duration) var(--md-sys-motion-spring-fast-spatial); }
+.st-speed__btn[aria-pressed="true"] { background: var(--md-sys-color-inverse-primary); color: var(--md-sys-color-on-primary-container); border-radius: var(--md-sys-shape-corner-small); }
 .st-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .st-actions .btn[hidden] { display: none; }
 
@@ -197,6 +201,7 @@
   .st-top { grid-template-columns: 1fr; }
   .st-clock { grid-template-columns: auto 1fr; align-items: center; text-align: left; }
   .st-clock__time { font-size: 1.5rem; text-align: right; }
+  .st-speed { grid-column: 1 / -1; }
 }
 .st-left { display: grid; gap: 0; min-width: 0; }
 

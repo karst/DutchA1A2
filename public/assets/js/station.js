@@ -18,6 +18,7 @@
 
   let scene = null, level = null, roundNo = 0, R = null, raf = 0, lastTs = 0, subsOn = false, tab = "trein", J = null;
   let action = null;
+  let fast = 1;   // game-speed buttons (1× 2× 4×), per visit only — nothing is saved
 
   /* ---------------- context handed to the scenes ---------------- */
   const map = $(".st-map");
@@ -163,7 +164,8 @@
   function tick(ts) {
     if (!R || !R.running) return;
     const dt = lastTs ? Math.min(0.1, (ts - lastTs) / 1000) : 0; lastTs = ts;
-    const dg = dt * R.speed;
+    // Faster game speed, but back to normal while an announcement is playing so the clock never runs ahead of what you hear.
+    const dg = dt * R.speed * (R.playing ? 1 : fast);
     R.time += dg;
     for (const e of R.events) {
       if (e.fired) continue;
@@ -438,6 +440,10 @@
   $(".st-start").addEventListener("click", start);
   $(".st-replay").addEventListener("click", replay);
   $(".st-act").addEventListener("click", () => { audio.unlock(); if (action && !action.disabled && action.onClick) action.onClick(); });
+  root.querySelectorAll(".st-speed__btn").forEach((b) => b.addEventListener("click", () => {
+    fast = Number(b.dataset.speed) || 1;
+    root.querySelectorAll(".st-speed__btn").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  }));
   $(".st-subs").addEventListener("click", () => {
     subsOn = !subsOn; $(".st-subs").setAttribute("aria-pressed", String(subsOn));
     if (R && R.lastAnn) showSub(R.lastAnn, false);
