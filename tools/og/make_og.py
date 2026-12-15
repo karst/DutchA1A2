@@ -99,7 +99,7 @@ def main():
     card("spel", "Spel · Game", "Zinnenmixer",
          "Record words in your own voice — the game mixes them into new sentences.", "mix", "softBurst", ("tc", "ontc"))
     card("station", "Spel · Game", "Op tijd!",
-         "Utrecht Centraal: listen to Dutch train announcements and get to the right platform in time.", "7b", "softBurst", ("tc", "ontc"))
+         "Train, plane, bus, metro and tram: listen, read the screens and get there in time.", "7b", "softBurst", ("tc", "ontc"))
     card("voortgang", "Voortgang · Progress", "Voortgang meenemen",
          "Move your lessons, profile and recordings between phone and computer with one small file.", "1:1", "sunny", ("pc", "onpc"))
     card("theorie", "Theorie · CBR · Licence B", "Theorie-examen",

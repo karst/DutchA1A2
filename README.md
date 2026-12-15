@@ -120,7 +120,7 @@ In code, link to clean addresses only — in PHP with `lesson_url()` / `theme_ur
 │   ├── uitspraak.php, spel.php           # pronunciation, Zinnenmixer game
 │   ├── spellen.php                       # games landing page (top-bar "Spel"): Zinnenmixer, Op tijd!, Kruiswoordpuzzel
 │   ├── extra.php                         # extras landing page (sidebar "Extra"): dictionary, car theory (beta), sources
-│   ├── station.php                       # "Op tijd!" station game
+│   ├── station.php                       # "Op tijd!" travel game: train, Schiphol, bus, metro, tram + journeys
 │   ├── theorie.php                       # car theory exam practice (concept)
 │   ├── bronnen.php                       # sources / credits page
 │   ├── voortgang.php                     # export / import progress as a .leernl file + import Duolingo words
@@ -299,6 +299,9 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 
 ### Station game "Op tijd!"
 - Utrecht Centraal — the map is a simplified drawing inspired by the real platform layout. Announcements are our own recordings; the chime is an original synthesized sound. Not affiliated with NS or ProRail.
+- Schiphol — simplified drawing inspired by the real piers (B–H, M; Schengen and non-Schengen areas, as described on [schiphol.nl](https://news.schiphol.com/how-your-gate-number-is-selected/)). Flight numbers, gates and announcements are made up for the game; the chime is original. Not affiliated with Royal Schiphol Group or any airline.
+- Groningen bus station — simplified drawing inspired by the new bus station on the south side of Groningen Hoofdstation, opened 28 June 2026 ([Provincie Groningen](https://www.provinciegroningen.nl/actueel/nieuws/nieuwsartikel/opening-nieuwe-busstation/), [Groningen Spoorzone](https://www.groningenspoorzone.nl/nieuws/nieuw-busstation-opent-deze-zomer-aan-de-zuidzijde-hoofdstation)). Line numbers and stop assignments are made up; place names are real. Not affiliated with Qbuzz or OV-bureau Groningen Drenthe.
+- Amsterdam metro 52 (Noord/Zuidlijn) and Utrecht tram 22 (Uithoflijn) — real stop names in the real order ([Wikipedia: Line 52](https://en.wikipedia.org/wiki/Line_52_(Amsterdam_Metro)), [Utrecht University: tram 22](https://www.uu.nl/en/in-the-media/festive-start-of-tram-22)); station drawings, timings and announcements are our own. Not affiliated with GVB, U-OV or Qbuzz.
 
 ### Design and code
 - [Material 3 Expressive](https://m3.material.io/) — design language, rebuilt in plain CSS

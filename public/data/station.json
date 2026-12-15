@@ -1,68 +1,1368 @@
 {
-  "station": "Utrecht Centraal",
-  "note": "Simplified layout. Announcements are built from separately recorded pieces (audio/station/<slug>.nl.mp3), like real station announcements.",
-  "islands": [
-    { "tracks": ["5", "7"] },
-    { "tracks": ["8", "11"] },
-    { "tracks": ["12", "14"] },
-    { "tracks": ["15", "18"] },
-    { "tracks": ["19", "20"] },
-    { "tracks": ["21"] }
-  ],
-  "types": {
-    "intercity": { "nl": "intercity", "en": "intercity", "piece": "deIntercity", "piece2": "nemenIntercity", "piece3": "metDeIntercity" },
-    "sprinter": { "nl": "sprinter", "en": "local train (sprinter)", "piece": "deSprinter", "piece2": "nemenSprinter", "piece3": "metDeSprinter" }
+ "note": "Op tijd! — simplified places, inspired by the real ones. Announcements are built from separately recorded pieces (audio/<folder>/<slug>.nl.mp3), like real announcements. Line and flight numbers are made up.",
+ "locations": {
+  "trein": {
+   "station": "Utrecht Centraal",
+   "islands": [
+    {
+     "tracks": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "tracks": [
+      "8",
+      "11"
+     ]
+    },
+    {
+     "tracks": [
+      "12",
+      "14"
+     ]
+    },
+    {
+     "tracks": [
+      "15",
+      "18"
+     ]
+    },
+    {
+     "tracks": [
+      "19",
+      "20"
+     ]
+    },
+    {
+     "tracks": [
+      "21"
+     ]
+    }
+   ],
+   "types": {
+    "intercity": {
+     "nl": "intercity",
+     "en": "intercity",
+     "piece": "deIntercity",
+     "piece2": "nemenIntercity",
+     "piece3": "metDeIntercity"
+    },
+    "sprinter": {
+     "nl": "sprinter",
+     "en": "local train (sprinter)",
+     "piece": "deSprinter",
+     "piece2": "nemenSprinter",
+     "piece3": "metDeSprinter"
+    }
+   },
+   "destinations": [
+    {
+     "nl": "Amersfoort Centraal",
+     "en": "Amersfoort Central",
+     "types": [
+      "intercity",
+      "sprinter"
+     ],
+     "via": [
+      "Zwolle",
+      "Deventer",
+      "Groningen"
+     ]
+    },
+    {
+     "nl": "Zwolle",
+     "en": "Zwolle",
+     "types": [
+      "intercity"
+     ],
+     "via": [
+      "Groningen"
+     ]
+    },
+    {
+     "nl": "Deventer",
+     "en": "Deventer",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Groningen",
+     "en": "Groningen",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Amsterdam Centraal",
+     "en": "Amsterdam Central",
+     "types": [
+      "intercity",
+      "sprinter"
+     ]
+    },
+    {
+     "nl": "Schiphol Airport",
+     "en": "Schiphol Airport",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Rotterdam Centraal",
+     "en": "Rotterdam Central",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Den Haag Centraal",
+     "en": "The Hague Central",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Gouda",
+     "en": "Gouda",
+     "types": [
+      "sprinter"
+     ],
+     "via": [
+      "Leiden Centraal"
+     ]
+    },
+    {
+     "nl": "Leiden Centraal",
+     "en": "Leiden Central",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Arnhem Centraal",
+     "en": "Arnhem Central",
+     "types": [
+      "intercity"
+     ],
+     "via": [
+      "Nijmegen"
+     ]
+    },
+    {
+     "nl": "Nijmegen",
+     "en": "Nijmegen",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Eindhoven Centraal",
+     "en": "Eindhoven Central",
+     "types": [
+      "intercity"
+     ]
+    },
+    {
+     "nl": "Den Bosch",
+     "en": "Den Bosch ('s-Hertogenbosch)",
+     "types": [
+      "intercity",
+      "sprinter"
+     ],
+     "via": [
+      "Eindhoven Centraal"
+     ]
+    }
+   ],
+   "pieces": {
+    "letOp": {
+     "nl": "Let op!",
+     "en": "Attention!"
+    },
+    "deIntercity": {
+     "nl": "De intercity naar",
+     "en": "The intercity to"
+    },
+    "deSprinter": {
+     "nl": "De sprinter naar",
+     "en": "The local train to"
+    },
+    "van": {
+     "nl": "van",
+     "en": "of (the train at)"
+    },
+    "vertrektVanSpoor": {
+     "nl": "vertrekt van spoor",
+     "en": "departs from platform"
+    },
+    "inPlaatsVanSpoor": {
+     "nl": "in plaats van spoor",
+     "en": "instead of platform"
+    },
+    "heeftOngeveer": {
+     "nl": "heeft ongeveer",
+     "en": "has about"
+    },
+    "minutenVertraging": {
+     "nl": "minuten vertraging",
+     "en": "minutes delay"
+    },
+    "rijdtVandaagNiet": {
+     "nl": "rijdt vandaag niet.",
+     "en": "is not running today."
+    },
+    "reizigersNaar": {
+     "nl": "Reizigers naar",
+     "en": "Passengers for"
+    },
+    "nemenIntercity": {
+     "nl": "nemen de intercity van",
+     "en": "take the intercity of"
+    },
+    "nemenSprinter": {
+     "nl": "nemen de sprinter van",
+     "en": "take the local train of"
+    },
+    "vanafSpoor": {
+     "nl": "vanaf spoor",
+     "en": "from platform"
+    },
+    "reizenVia": {
+     "nl": "reizen via",
+     "en": "travel via"
+    },
+    "enStappenOver": {
+     "nl": "en stappen daar over.",
+     "en": "and change trains there."
+    },
+    "metDeIntercity": {
+     "nl": "met de intercity van",
+     "en": "with the intercity of"
+    },
+    "metDeSprinter": {
+     "nl": "met de sprinter van",
+     "en": "with the local train of"
+    },
+    "staatKlaarOpSpoor": {
+     "nl": "staat klaar op spoor",
+     "en": "is ready at platform"
+    },
+    "vertrektOverTweeMinuten": {
+     "nl": "vertrekt over twee minuten.",
+     "en": "leaves in two minutes."
+    },
+    "a": {
+     "nl": "a",
+     "en": "a (front part)",
+     "say": "aa"
+    },
+    "b": {
+     "nl": "b",
+     "en": "b (back part)",
+     "say": "bee"
+    }
+   },
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Instappen",
+     "en": "Getting started",
+     "board": "live",
+     "subtitles": true,
+     "speed": 8,
+     "events": [
+      "change"
+     ],
+     "distractors": 0,
+     "rounds": 3,
+     "info": "The board shows every change. Listen along and walk to the right platform."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "board": "planned",
+     "subtitles": false,
+     "speed": 9,
+     "events": [
+      "change",
+      "delay",
+      "change+delay"
+     ],
+     "distractors": 1,
+     "rounds": 3,
+     "info": "The board only shows the original plan. Changes are only in the announcements."
+    },
+    {
+     "id": 3,
+     "nl": "Alleen je oren",
+     "en": "Only your ears",
+     "board": "blank",
+     "subtitles": false,
+     "speed": 10,
+     "events": [
+      "ready",
+      "ready+change",
+      "ready+delay"
+     ],
+     "distractors": 2,
+     "rounds": 3,
+     "info": "No platforms on the board. You'll hear where your train goes."
+    },
+    {
+     "id": 4,
+     "nl": "Spitsuur",
+     "en": "Rush hour",
+     "board": "blank",
+     "subtitles": false,
+     "speed": 11,
+     "events": [
+      "cancel",
+      "transfer",
+      "ready+change+delay"
+     ],
+     "distractors": 3,
+     "rounds": 3,
+     "info": "Busy! Trains get cancelled and you may have to change trains."
+    }
+   ],
+   "folder": "station"
   },
-  "destinations": [
-    { "nl": "Amersfoort Centraal", "en": "Amersfoort Central", "types": ["intercity", "sprinter"], "via": ["Zwolle", "Deventer"] },
-    { "nl": "Zwolle", "en": "Zwolle", "types": ["intercity"] },
-    { "nl": "Deventer", "en": "Deventer", "types": ["intercity"] },
-    { "nl": "Amsterdam Centraal", "en": "Amsterdam Central", "types": ["intercity", "sprinter"] },
-    { "nl": "Schiphol Airport", "en": "Schiphol Airport", "types": ["intercity"] },
-    { "nl": "Rotterdam Centraal", "en": "Rotterdam Central", "types": ["intercity"] },
-    { "nl": "Den Haag Centraal", "en": "The Hague Central", "types": ["intercity"] },
-    { "nl": "Gouda", "en": "Gouda", "types": ["sprinter"], "via": ["Leiden Centraal"] },
-    { "nl": "Leiden Centraal", "en": "Leiden Central", "types": ["intercity"] },
-    { "nl": "Arnhem Centraal", "en": "Arnhem Central", "types": ["intercity"], "via": ["Nijmegen"] },
-    { "nl": "Nijmegen", "en": "Nijmegen", "types": ["intercity"] },
-    { "nl": "Eindhoven Centraal", "en": "Eindhoven Central", "types": ["intercity"] },
-    { "nl": "Den Bosch", "en": "Den Bosch ('s-Hertogenbosch)", "types": ["intercity", "sprinter"], "via": ["Eindhoven Centraal"] }
-  ],
-  "pieces": {
-    "letOp": { "nl": "Let op!", "en": "Attention!" },
-    "deIntercity": { "nl": "De intercity naar", "en": "The intercity to" },
-    "deSprinter": { "nl": "De sprinter naar", "en": "The local train to" },
-    "van": { "nl": "van", "en": "of (the train at)" },
-    "vertrektVanSpoor": { "nl": "vertrekt van spoor", "en": "departs from platform" },
-    "inPlaatsVanSpoor": { "nl": "in plaats van spoor", "en": "instead of platform" },
-    "heeftOngeveer": { "nl": "heeft ongeveer", "en": "has about" },
-    "minutenVertraging": { "nl": "minuten vertraging", "en": "minutes delay" },
-    "rijdtVandaagNiet": { "nl": "rijdt vandaag niet.", "en": "is not running today." },
-    "reizigersNaar": { "nl": "Reizigers naar", "en": "Passengers for" },
-    "nemenIntercity": { "nl": "nemen de intercity van", "en": "take the intercity of" },
-    "nemenSprinter": { "nl": "nemen de sprinter van", "en": "take the local train of" },
-    "vanafSpoor": { "nl": "vanaf spoor", "en": "from platform" },
-    "reizenVia": { "nl": "reizen via", "en": "travel via" },
-    "enStappenOver": { "nl": "en stappen daar over.", "en": "and change trains there." },
-    "metDeIntercity": { "nl": "met de intercity van", "en": "with the intercity of" },
-    "metDeSprinter": { "nl": "met de sprinter van", "en": "with the local train of" },
-    "staatKlaarOpSpoor": { "nl": "staat klaar op spoor", "en": "is ready at platform" },
-    "vertrektOverTweeMinuten": { "nl": "vertrekt over twee minuten.", "en": "leaves in two minutes." },
-    "a": { "nl": "a", "en": "a (front part)", "say": "aa" },
-    "b": { "nl": "b", "en": "b (back part)", "say": "bee" }
+  "schiphol": {
+   "folder": "schiphol",
+   "name": "Schiphol",
+   "piers": [
+    {
+     "id": "M",
+     "schengen": true,
+     "gates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "B",
+     "schengen": true,
+     "gates": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "id": "C",
+     "schengen": true,
+     "gates": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "id": "D",
+     "schengen": true,
+     "gates": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "id": "E",
+     "schengen": false,
+     "gates": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "id": "F",
+     "schengen": false,
+     "gates": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "id": "G",
+     "schengen": false,
+     "gates": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "H",
+     "schengen": false,
+     "gates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "airlines": [
+    "KL",
+    "HV"
+   ],
+   "destinations": [
+    {
+     "nl": "Parijs",
+     "en": "Paris",
+     "schengen": true
+    },
+    {
+     "nl": "Rome",
+     "en": "Rome",
+     "schengen": true
+    },
+    {
+     "nl": "Barcelona",
+     "en": "Barcelona",
+     "schengen": true
+    },
+    {
+     "nl": "Lissabon",
+     "en": "Lisbon",
+     "schengen": true
+    },
+    {
+     "nl": "Kopenhagen",
+     "en": "Copenhagen",
+     "schengen": true
+    },
+    {
+     "nl": "Berlijn",
+     "en": "Berlin",
+     "schengen": true
+    },
+    {
+     "nl": "Wenen",
+     "en": "Vienna",
+     "schengen": true
+    },
+    {
+     "nl": "Praag",
+     "en": "Prague",
+     "schengen": true
+    },
+    {
+     "nl": "Athene",
+     "en": "Athens",
+     "schengen": true
+    },
+    {
+     "nl": "Oslo",
+     "en": "Oslo",
+     "schengen": true
+    },
+    {
+     "nl": "Londen",
+     "en": "London",
+     "schengen": false
+    },
+    {
+     "nl": "Dublin",
+     "en": "Dublin",
+     "schengen": false
+    },
+    {
+     "nl": "New York",
+     "en": "New York",
+     "schengen": false
+    },
+    {
+     "nl": "Toronto",
+     "en": "Toronto",
+     "schengen": false
+    },
+    {
+     "nl": "Istanbul",
+     "en": "Istanbul",
+     "schengen": false
+    },
+    {
+     "nl": "Dubai",
+     "en": "Dubai",
+     "schengen": false
+    }
+   ],
+   "pieces": {
+    "letOp": {
+     "nl": "Let op!",
+     "en": "Attention!",
+     "folder": "station"
+    },
+    "passagiersVanVlucht": {
+     "nl": "Passagiers van vlucht",
+     "en": "Passengers of flight"
+    },
+    "vlucht": {
+     "nl": "Vlucht",
+     "en": "Flight"
+    },
+    "naar": {
+     "nl": "naar",
+     "en": "to"
+    },
+    "boardingBegint": {
+     "nl": "het boarden begint nu bij gate",
+     "en": "boarding starts now at gate"
+    },
+    "gateVoorVlucht": {
+     "nl": "De gate voor vlucht",
+     "en": "The gate for flight"
+    },
+    "isGate": {
+     "nl": "is gate",
+     "en": "is gate"
+    },
+    "vertrektNuVanGate": {
+     "nl": "vertrekt nu van gate",
+     "en": "now departs from gate"
+    },
+    "inPlaatsVanGate": {
+     "nl": "in plaats van gate",
+     "en": "instead of gate"
+    },
+    "heeftVertraging": {
+     "nl": "heeft vertraging.",
+     "en": "is delayed."
+    },
+    "nieuweVertrektijd": {
+     "nl": "De nieuwe vertrektijd is",
+     "en": "The new departure time is"
+    },
+    "laatsteOproep": {
+     "nl": "Dit is de laatste oproep voor passagiers van vlucht",
+     "en": "This is the final call for passengers of flight"
+    },
+    "gaDirectNaarGate": {
+     "nl": "Ga direct naar gate",
+     "en": "Go directly to gate"
+    },
+    "deGateSluitOver": {
+     "nl": "De gate sluit over",
+     "en": "The gate closes in"
+    },
+    "minuten": {
+     "nl": "minuten.",
+     "en": "minutes."
+    }
+   },
+   "extras": [
+    {
+     "nl": "Welkom op Schiphol.",
+     "en": "Welcome to Schiphol."
+    },
+    {
+     "nl": "Laat uw bagage niet onbeheerd achter.",
+     "en": "Do not leave your luggage unattended."
+    },
+    {
+     "nl": "Houd uw paspoort en uw boardingpass bij de hand.",
+     "en": "Keep your passport and boarding pass at hand."
+    },
+    {
+     "nl": "Mevrouw Jansen, kom alstublieft naar de informatiebalie.",
+     "en": "Ms Jansen, please come to the information desk."
+    },
+    {
+     "nl": "Meneer De Boer, kom alstublieft naar uw gate.",
+     "en": "Mr De Boer, please come to your gate."
+    },
+    {
+     "nl": "Er is een zwarte rugzak gevonden bij de informatiebalie.",
+     "en": "A black backpack has been found at the information desk."
+    },
+    {
+     "nl": "Let op: einde van het rolpad.",
+     "en": "Attention: end of the moving walkway."
+    }
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Naar de gate",
+     "en": "To the gate",
+     "board": "live",
+     "subtitles": true,
+     "speed": 10,
+     "events": [
+      "change"
+     ],
+     "distractors": 2,
+     "rounds": 3,
+     "info": "Your gate is on your boarding pass. The screen shows every change. Walk to the gate before boarding ends."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "board": "planned",
+     "subtitles": false,
+     "speed": 11,
+     "events": [
+      "change",
+      "delay",
+      "change+delay"
+     ],
+     "distractors": 4,
+     "rounds": 3,
+     "info": "The screen only shows the plan. Gate changes and delays are only announced — and most announcements are not about your flight."
+    },
+    {
+     "id": 3,
+     "nl": "Laatste oproep",
+     "en": "Final call",
+     "board": "blank",
+     "subtitles": false,
+     "speed": 12,
+     "events": [
+      "known",
+      "known+change",
+      "known+delay"
+     ],
+     "distractors": 6,
+     "rounds": 3,
+     "info": "No gate on your boarding pass yet. Listen for your flight number among all the other announcements."
+    }
+   ]
   },
-  "levels": [
-    { "id": 1, "nl": "Instappen", "en": "Getting started", "board": "live", "subtitles": true, "speed": 8,
-      "events": ["change"], "distractors": 0, "rounds": 3,
-      "info": "The board shows every change. Listen along and walk to the right platform." },
-    { "id": 2, "nl": "Goed luisteren", "en": "Listen carefully", "board": "planned", "subtitles": false, "speed": 9,
-      "events": ["change", "delay", "change+delay"], "distractors": 1, "rounds": 3,
-      "info": "The board only shows the original plan. Changes are only in the announcements." },
-    { "id": 3, "nl": "Alleen je oren", "en": "Only your ears", "board": "blank", "subtitles": false, "speed": 10,
-      "events": ["ready", "ready+change", "ready+delay"], "distractors": 2, "rounds": 3,
-      "info": "No platforms on the board. You'll hear where your train goes." },
-    { "id": 4, "nl": "Spitsuur", "en": "Rush hour", "board": "blank", "subtitles": false, "speed": 11,
-      "events": ["cancel", "transfer", "ready+change+delay"], "distractors": 3, "rounds": 3,
-      "info": "Busy! Trains get cancelled and you may have to change trains." }
-  ]
+  "bus": {
+   "name": "Groningen",
+   "platforms": [
+    {
+     "id": "A",
+     "haltes": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "id": "B",
+     "haltes": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "nr": "2",
+     "dirs": [
+      {
+       "to": "Zernike",
+       "via": [
+        "Paddepoel"
+       ]
+      },
+      {
+       "to": "Kardinge",
+       "via": [
+        "Oosterpark"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "4",
+     "dirs": [
+      {
+       "to": "Vinkhuizen",
+       "via": []
+      },
+      {
+       "to": "Beijum",
+       "via": [
+        "De Hoogte"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "6",
+     "dirs": [
+      {
+       "to": "Hoogkerk",
+       "via": []
+      },
+      {
+       "to": "Lewenborg",
+       "via": [
+        "Oosterpark"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "9",
+     "dirs": [
+      {
+       "to": "UMCG",
+       "via": []
+      },
+      {
+       "to": "Europapark",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "11",
+     "dirs": [
+      {
+       "to": "Haren",
+       "via": [
+        "Helpman"
+       ]
+      },
+      {
+       "to": "Paddepoel",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "15",
+     "dirs": [
+      {
+       "to": "Zernike",
+       "via": [
+        "UMCG"
+       ]
+      },
+      {
+       "to": "Meerstad",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "39",
+     "dirs": [
+      {
+       "to": "Leek",
+       "via": [
+        "Hoogkerk"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "61",
+     "dirs": [
+      {
+       "to": "Winsum",
+       "via": [
+        "Zernike"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "73",
+     "dirs": [
+      {
+       "to": "Hoogezand",
+       "via": [
+        "Meerstad"
+       ]
+      }
+     ]
+    },
+    {
+     "nr": "78",
+     "dirs": [
+      {
+       "to": "Delfzijl",
+       "via": []
+      }
+     ]
+    },
+    {
+     "nr": "309",
+     "dirs": [
+      {
+       "to": "Assen",
+       "via": [
+        "Haren"
+       ]
+      }
+     ]
+    }
+   ],
+   "places": {
+    "Zernike": "the university campus (Zernike)",
+    "Kardinge": "Kardinge (sports park)",
+    "Paddepoel": "Paddepoel (neighborhood)",
+    "Oosterpark": "Oosterpark (neighborhood)",
+    "Vinkhuizen": "Vinkhuizen (neighborhood)",
+    "Beijum": "Beijum (neighborhood)",
+    "De Hoogte": "De Hoogte (neighborhood)",
+    "Hoogkerk": "Hoogkerk (village)",
+    "Lewenborg": "Lewenborg (neighborhood)",
+    "UMCG": "the university hospital (UMCG)",
+    "Europapark": "Europapark (station and stadium)",
+    "Haren": "Haren (village)",
+    "Helpman": "Helpman (neighborhood)",
+    "Meerstad": "Meerstad (new neighborhood)",
+    "Leek": "Leek (town)",
+    "Winsum": "Winsum (village)",
+    "Hoogezand": "Hoogezand (town)",
+    "Delfzijl": "Delfzijl (port town)",
+    "Assen": "Assen (city in Drenthe)"
+   },
+   "words": [
+    {
+     "nl": "vertrek",
+     "en": "departure"
+    },
+    {
+     "nl": "lijn",
+     "en": "(bus) line"
+    },
+    {
+     "nl": "richting",
+     "en": "direction (the last stop)"
+    },
+    {
+     "nl": "via",
+     "en": "via, passing through"
+    },
+    {
+     "nl": "halte",
+     "en": "stop"
+    },
+    {
+     "nl": "perron",
+     "en": "platform"
+    },
+    {
+     "nl": "rijdt niet",
+     "en": "isn't running"
+    },
+    {
+     "nl": "vertraagd",
+     "en": "delayed"
+    },
+    {
+     "nl": "andere halte",
+     "en": "other stop"
+    },
+    {
+     "nl": "instappen",
+     "en": "to get on"
+    },
+    {
+     "nl": "over 5 min.",
+     "en": "in 5 minutes"
+    }
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Volg het nummer",
+     "en": "Follow the number",
+     "task": "line",
+     "english": true,
+     "changes": 0,
+     "speed": 10,
+     "rounds": 3,
+     "info": "Find your bus number on the screen, check the direction (richting) and walk to the stop. Tap 'Instappen' when your bus is there."
+    },
+    {
+     "id": 2,
+     "nl": "Welke bus?",
+     "en": "Which bus?",
+     "task": "place",
+     "english": false,
+     "changes": 0,
+     "speed": 11,
+     "rounds": 3,
+     "info": "You only know where you want to go. Look for it after 'richting' or 'via' on the screen."
+    },
+    {
+     "id": 3,
+     "nl": "Wijzigingen",
+     "en": "Changes",
+     "task": "place",
+     "english": false,
+     "changes": 2,
+     "speed": 12,
+     "rounds": 3,
+     "info": "Buses get cancelled, delayed or move to another stop. The screens say so — in Dutch."
+    }
+   ]
+  },
+  "metro": {
+   "folder": "metro",
+   "kind": "metro",
+   "name": "Amsterdam",
+   "line": "52",
+   "vehicle": {
+    "nl": "metro",
+    "en": "metro"
+   },
+   "stops": [
+    {
+     "nl": "Noord",
+     "en": "Noord (North)",
+     "landmark": {
+      "nl": "het winkelcentrum in Noord",
+      "en": "the shopping center in Noord"
+     },
+     "train": false
+    },
+    {
+     "nl": "Noorderpark",
+     "en": "Noorderpark",
+     "landmark": {
+      "nl": "het Noorderpark",
+      "en": "the Noorderpark (park)"
+     },
+     "train": false
+    },
+    {
+     "nl": "Centraal Station",
+     "en": "Central Station",
+     "landmark": {
+      "nl": "de treinen naar Utrecht",
+      "en": "the trains to Utrecht"
+     },
+     "train": true
+    },
+    {
+     "nl": "Rokin",
+     "en": "Rokin",
+     "landmark": {
+      "nl": "de Dam",
+      "en": "Dam Square"
+     },
+     "train": false
+    },
+    {
+     "nl": "Vijzelgracht",
+     "en": "Vijzelgracht",
+     "landmark": {
+      "nl": "het Rijksmuseum",
+      "en": "the Rijksmuseum"
+     },
+     "train": false
+    },
+    {
+     "nl": "De Pijp",
+     "en": "De Pijp",
+     "landmark": {
+      "nl": "de Albert Cuypmarkt",
+      "en": "the Albert Cuyp market"
+     },
+     "train": false
+    },
+    {
+     "nl": "Europaplein",
+     "en": "Europaplein",
+     "landmark": {
+      "nl": "de RAI",
+      "en": "the RAI (convention center)"
+     },
+     "train": false
+    },
+    {
+     "nl": "Zuid",
+     "en": "Zuid (South)",
+     "landmark": {
+      "nl": "station Zuid",
+      "en": "Zuid train station"
+     },
+     "train": true
+    }
+   ],
+   "others": [
+    {
+     "nr": "51",
+     "to": "Isolatorweg"
+    },
+    {
+     "nr": "53",
+     "to": "Gaasperplas"
+    },
+    {
+     "nr": "54",
+     "to": "Gein"
+    }
+   ],
+   "pieces": {
+    "volgendeHalte": {
+     "nl": "Volgende halte:",
+     "en": "Next stop:"
+    },
+    "overstappenTrein": {
+     "nl": "Hier kunt u overstappen op de trein.",
+     "en": "You can change to the train here."
+    },
+    "eindhalte": {
+     "nl": "Dit is de eindhalte. Iedereen uitstappen, alstublieft.",
+     "en": "This is the last stop. Everybody out, please."
+    },
+    "dezeMetroNaar": {
+     "nl": "Deze metro gaat naar",
+     "en": "This metro goes to"
+    },
+    "deurenSluiten": {
+     "nl": "De deuren sluiten.",
+     "en": "The doors are closing."
+    }
+   },
+   "extras": [
+    {
+     "nl": "Vergeet niet uit te checken.",
+     "en": "Don't forget to check out."
+    },
+    {
+     "nl": "Pas op voor zakkenrollers.",
+     "en": "Watch out for pickpockets."
+    },
+    {
+     "nl": "Geef uw plaats aan wie hem nodig heeft.",
+     "en": "Give your seat to someone who needs it."
+    },
+    {
+     "nl": "Houd de deuren vrij, alstublieft.",
+     "en": "Please keep the doors clear."
+    }
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Instappen",
+     "en": "Getting on",
+     "screen": true,
+     "subtitles": true,
+     "task": "stop",
+     "distractors": 0,
+     "speed": 10,
+     "rounds": 3,
+     "info": "Pick the platform for the right direction (richting). In the metro the screen shows the next stop. Tap 'Uitstappen' at your stop."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 2,
+     "speed": 11,
+     "rounds": 3,
+     "info": "The screen in the metro is off. Listen for 'Volgende halte' and get off at the right stop."
+    },
+    {
+     "id": 3,
+     "nl": "Waar is dat?",
+     "en": "Where is that?",
+     "screen": false,
+     "subtitles": false,
+     "task": "landmark",
+     "distractors": 3,
+     "speed": 12,
+     "rounds": 3,
+     "info": "You know where you want to go, not the stop. Which stop is it? (The help card below lists them.)"
+    }
+   ]
+  },
+  "tram": {
+   "folder": "tram",
+   "kind": "tram",
+   "name": "Utrecht",
+   "line": "22",
+   "vehicle": {
+    "nl": "tram",
+    "en": "tram"
+   },
+   "stops": [
+    {
+     "nl": "Centraal Station Centrumzijde",
+     "en": "Central Station (city side)",
+     "landmark": {
+      "nl": "de treinen",
+      "en": "the trains"
+     },
+     "train": true
+    },
+    {
+     "nl": "Vaartsche Rijn",
+     "en": "Vaartsche Rijn",
+     "landmark": {
+      "nl": "station Vaartsche Rijn",
+      "en": "Vaartsche Rijn train station"
+     },
+     "train": true
+    },
+    {
+     "nl": "Stadion Galgenwaard",
+     "en": "Galgenwaard Stadium",
+     "landmark": {
+      "nl": "het voetbalstadion",
+      "en": "the football stadium"
+     },
+     "train": false
+    },
+    {
+     "nl": "De Kromme Rijn",
+     "en": "De Kromme Rijn",
+     "landmark": null,
+     "train": false
+    },
+    {
+     "nl": "Padualaan",
+     "en": "Padualaan",
+     "landmark": null,
+     "train": false
+    },
+    {
+     "nl": "Heidelberglaan",
+     "en": "Heidelberglaan",
+     "landmark": {
+      "nl": "de universiteitsbibliotheek",
+      "en": "the university library"
+     },
+     "train": false
+    },
+    {
+     "nl": "UMC Utrecht",
+     "en": "UMC Utrecht",
+     "landmark": {
+      "nl": "het ziekenhuis",
+      "en": "the hospital"
+     },
+     "train": false
+    },
+    {
+     "nl": "WKZ Máxima",
+     "en": "WKZ / Máxima",
+     "landmark": {
+      "nl": "het kinderziekenhuis",
+      "en": "the children's hospital"
+     },
+     "train": false
+    },
+    {
+     "nl": "P+R Science Park",
+     "en": "P+R Science Park",
+     "landmark": {
+      "nl": "de parkeerplaats",
+      "en": "the park-and-ride car park"
+     },
+     "train": false
+    }
+   ],
+   "others": [
+    {
+     "nr": "20",
+     "to": "Nieuwegein-Zuid"
+    },
+    {
+     "nr": "21",
+     "to": "IJsselstein-Zuid"
+    }
+   ],
+   "pieces": {
+    "volgendeHalte": {
+     "nl": "Volgende halte:",
+     "en": "Next stop:",
+     "folder": "metro"
+    },
+    "overstappenTrein": {
+     "nl": "Hier kunt u overstappen op de trein.",
+     "en": "You can change to the train here.",
+     "folder": "metro"
+    },
+    "eindhalte": {
+     "nl": "Dit is de eindhalte. Iedereen uitstappen, alstublieft.",
+     "en": "This is the last stop. Everybody out, please.",
+     "folder": "metro"
+    },
+    "dezeMetroNaar": {
+     "nl": "Deze tram gaat naar",
+     "en": "This tram goes to"
+    },
+    "deurenSluiten": {
+     "nl": "De deuren sluiten.",
+     "en": "The doors are closing.",
+     "folder": "metro"
+    }
+   },
+   "extras": [
+    {
+     "nl": "Vergeet niet uit te checken.",
+     "en": "Don't forget to check out.",
+     "folder": "metro"
+    },
+    {
+     "nl": "Geef uw plaats aan wie hem nodig heeft.",
+     "en": "Give your seat to someone who needs it.",
+     "folder": "metro"
+    },
+    {
+     "nl": "Houd de deuren vrij, alstublieft.",
+     "en": "Please keep the doors clear.",
+     "folder": "metro"
+    },
+    {
+     "nl": "Pas op, de tram vertrekt.",
+     "en": "Careful, the tram is leaving."
+    }
+   ],
+   "levels": [
+    {
+     "id": 1,
+     "nl": "Instappen",
+     "en": "Getting on",
+     "screen": true,
+     "subtitles": true,
+     "task": "stop",
+     "distractors": 0,
+     "speed": 10,
+     "rounds": 3,
+     "info": "Pick the right tram (number and direction). In the tram the screen shows the next stop. Tap 'Uitstappen' at your stop."
+    },
+    {
+     "id": 2,
+     "nl": "Goed luisteren",
+     "en": "Listen carefully",
+     "screen": false,
+     "subtitles": false,
+     "task": "stop",
+     "distractors": 2,
+     "speed": 11,
+     "rounds": 3,
+     "info": "The screen in the tram is off. Listen for 'Volgende halte' and get off at the right stop."
+    },
+    {
+     "id": 3,
+     "nl": "Waar is dat?",
+     "en": "Where is that?",
+     "screen": false,
+     "subtitles": false,
+     "task": "landmark",
+     "distractors": 3,
+     "speed": 12,
+     "rounds": 3,
+     "info": "You know where you want to go, not the stop. Which stop is it? (The help card below lists them.)"
+    }
+   ]
+  }
+ },
+ "journeys": [
+  {
+   "id": "vakantie",
+   "nl": "Op vakantie",
+   "en": "Going on holiday",
+   "icon": "luggage",
+   "story": {
+    "nl": "Je woont bij de Padualaan in Utrecht. Je vliegt vandaag vanaf Schiphol.",
+    "en": "You live near Padualaan in Utrecht. You're flying from Schiphol today."
+   },
+   "legs": [
+    {
+     "loc": "tram",
+     "from": "Padualaan",
+     "to": "Centraal Station Centrumzijde"
+    },
+    {
+     "loc": "trein",
+     "dest": "Schiphol Airport",
+     "ride": 32
+    },
+    {
+     "loc": "schiphol",
+     "walk": 15
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "nl": "Een dagje Amsterdam",
+   "en": "A day in Amsterdam",
+   "icon": "subway",
+   "story": {
+    "nl": "Je gaat met een vriend naar de Albert Cuypmarkt in Amsterdam.",
+    "en": "You're meeting a friend at the Albert Cuyp market in Amsterdam."
+   },
+   "legs": [
+    {
+     "loc": "trein",
+     "dest": "Amsterdam Centraal",
+     "ride": 27
+    },
+    {
+     "loc": "metro",
+     "from": "Centraal Station",
+     "to": "De Pijp",
+     "walk": 6
+    }
+   ]
+  },
+  {
+   "id": "groningen",
+   "nl": "Studeren in Groningen",
+   "en": "Studying in Groningen",
+   "icon": "directions_bus",
+   "story": {
+    "nl": "Je hebt vandaag college op Zernike, de campus in Groningen.",
+    "en": "You have a class at Zernike, the university campus in Groningen, today."
+   },
+   "legs": [
+    {
+     "loc": "trein",
+     "dest": "Groningen",
+     "ride": 115
+    },
+    {
+     "loc": "bus",
+     "to": "Zernike",
+     "walk": 5
+    }
+   ]
+  }
+ ]
 }

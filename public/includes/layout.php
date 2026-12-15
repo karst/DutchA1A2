@@ -173,15 +173,36 @@ function dutch_number(int $n): string
     return $units[$u] . (str_ends_with($units[$u], 'e') ? 'ën' : 'en') . $tens[$t];
 }
 
-/** Station game: every announcement piece, destination and number 5–59 (Dutch voice only). */
-function station_audio_needs(array $station): array
+/**
+ * Op tijd! (station game): every recorded piece per audio folder (Dutch voice only).
+ * station/ = train announcements + numbers 0–59 (also used for gates, flight numbers and times),
+ * schiphol/, metro/ (also the shared tram/metro phrases), tram/. Letters (track a/b, gates, airline codes)
+ * reuse the recorded letter names in letters/ (aa, bee, cee …). The bus station has no audio.
+ * Returns [folder => ['native' => [slug => text], 'accent' => []]] in recording order.
+ */
+function station_audio_groups(array $data): array
 {
-    $need = ['native' => [], 'accent' => []];
-    foreach ($station['pieces'] as $p) { $need['native'][audio_slug($p['nl'])] = $p['nl']; }
-    foreach ($station['destinations'] as $d) { $need['native'][audio_slug($d['nl'])] = $d['nl']; }
-    for ($n = 5; $n <= 59; $n++) { $w = dutch_number($n); $need['native'][audio_slug($w)] = $w; }
-    return $need;
+    $out = [];
+    $add = function (string $folder, string $text) use (&$out) {
+        $out[$folder] ??= ['native' => [], 'accent' => []];
+        $out[$folder]['native'][audio_slug($text)] = $text;
+    };
+    foreach ($data['locations'] as $id => $loc) {
+        if (empty($loc['folder'])) { continue; }
+        $f = $loc['folder'];
+        foreach ($loc['pieces'] ?? [] as $p) { $add($p['folder'] ?? $f, $p['nl']); }
+        foreach ($loc['extras'] ?? [] as $p) { $add($p['folder'] ?? $f, $p['nl']); }
+        foreach ($loc['destinations'] ?? [] as $d) { $add($f, $d['nl']); }
+        foreach ($loc['stops'] ?? [] as $d) { $add($f, $d['nl']); }
+        foreach ($loc['others'] ?? [] as $o) { $add($f, $o['to']); }
+    }
+    for ($n = 0; $n <= 59; $n++) { $add('station', dutch_number($n)); }
+    return $out;
 }
+
+/** Letter names used by Op tijd! (they live in letters/, recorded for the pronunciation page). */
+const STATION_LETTERS = ['a' => 'aa', 'b' => 'bee', 'c' => 'cee', 'd' => 'dee', 'e' => 'ee', 'f' => 'ef', 'g' => 'gee',
+    'h' => 'haa', 'k' => 'kaa', 'l' => 'el', 'm' => 'em', 'v' => 'vee'];
 
 function audio_file(string $folder, string $slug, string $variant): string
 {

@@ -9,7 +9,7 @@ require __DIR__ . '/includes/layout.php';
 page_start('Spellen · Games', [
     'back'        => '/',
     'og_title'    => 'Spellen · Dutch games — Leer NL',
-    'description' => 'Play with the Dutch you know: a sentence mixer in your own voice, a train-station listening game and a crossword.',
+    'description' => 'Play with the Dutch you know: a sentence mixer in your own voice, a travel listening game (train, plane, bus, metro, tram) and a crossword.',
     'og_image'    => 'spellen',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/spellen.css'],
 ]);
@@ -39,8 +39,8 @@ page_start('Spellen · Games', [
             <svg viewBox="0 0 100 100"><path data-shape="softBurst"/></svg>
             <?= icon('train', 'icon icon--xl practice-card__icon') ?>
           </div>
-          <h2 class="headline-medium"><span class="nl" lang="nl">Op tijd!</span> <span class="en title-medium">· Station game</span></h2>
-          <p class="body-large">Utrecht Centraal: listen to the Dutch announcements and get to the right platform before your train leaves.</p>
+          <h2 class="headline-medium"><span class="nl" lang="nl">Op tijd!</span> <span class="en title-medium">· Travel game</span></h2>
+          <p class="body-large">Train, plane, bus, metro and tram: listen to Dutch announcements, read the screens and get to the right platform, gate or stop in time.</p>
           <span class="btn btn--filled state-layer practice-card__cta">Instappen · Board <?= icon('arrow_forward') ?></span>
         </a>
         <a class="card card--interactive level-card practice-card practice-card--puzzle" data-unlock="kruiswoord" href="/kruiswoord">

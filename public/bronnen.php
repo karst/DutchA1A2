@@ -140,11 +140,23 @@ page_start('Bronnen · Sources', [
       </section>
 
       <section class="bronnen__group">
-        <h2 class="headline-small"><span lang="nl">Spel "Op tijd!"</span> <span class="en title-medium">· Station game</span></h2>
+        <h2 class="headline-small"><span lang="nl">Spel "Op tijd!"</span> <span class="en title-medium">· Travel game</span></h2>
         <ul class="bronnen__list">
           <li class="card">
             <b class="title-medium">Utrecht Centraal</b>
             <span class="body-medium en">The station map is a simplified drawing inspired by the real platform layout. The announcements are our own recordings and the chime is an original sound made for this site — not NS material. Not affiliated with NS or ProRail.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium"><a href="https://news.schiphol.com/how-your-gate-number-is-selected/">Schiphol</a></b>
+            <span class="body-medium en">A simplified drawing inspired by the real piers and the Schengen / non-Schengen areas. Flight numbers, gates and announcements are made up for the game, and the chime is our own. Not affiliated with Royal Schiphol Group or any airline.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium"><a href="https://www.provinciegroningen.nl/actueel/nieuws/nieuwsartikel/opening-nieuwe-busstation/">Busstation Groningen Hoofdstation</a></b>
+            <span class="body-medium en">Inspired by the new bus station on the south side of Groningen Hoofdstation (opened 28 June 2026, see also <a href="https://www.groningenspoorzone.nl/nieuws/nieuw-busstation-opent-deze-zomer-aan-de-zuidzijde-hoofdstation">Groningen Spoorzone</a>). Line numbers and stops are made up; the place names are real. Not affiliated with Qbuzz or OV-bureau Groningen Drenthe.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Metro 52 Amsterdam · Tram 22 Utrecht</b>
+            <span class="body-medium en">Real stop names in the real order (<a href="https://en.wikipedia.org/wiki/Line_52_(Amsterdam_Metro)">Wikipedia: Line 52</a>, <a href="https://www.uu.nl/en/in-the-media/festive-start-of-tram-22">Utrecht University: tram 22</a>). Drawings, timings and announcements are our own. Not affiliated with GVB, U-OV or Qbuzz.</span>
           </li>
         </ul>
       </section>
