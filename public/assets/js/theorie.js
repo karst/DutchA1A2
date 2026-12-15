@@ -394,7 +394,7 @@
         file: { nl: `Je staat in een file en moet stoppen, ${d} meter vóór een zebrapad. Mag dat?`, en: `You're in a traffic jam and have to stop, ${d} metres before a zebra crossing. Is that allowed?` },
       }[why];
       const W = {
-        uitstappen: { nl: `Iemand laten uitstappen is stilstaan, en stilstaan is verboden op een oversteekplaats en binnen 5 meter ervóór. ${d} meter is ${ok ? "verder dan" : "binnen"} die 5 meter.`, en: `Letting someone out counts as 'stilstaan' (stopping), which is forbidden on a crossing and within 5 metres before it. ${d} metres is ${ok ? "beyond" : "within"} those 5 metres.` },
+        uitstappen: { nl: `Iemand laten uitstappen is stilstaan, en stilstaan is verboden op een oversteekplaats en binnen 5 meter ervan. ${d} meter is ${ok ? "verder dan" : "binnen"} die 5 meter.`, en: `Letting someone out counts as 'stilstaan' (stopping), which is forbidden on a crossing and within 5 metres of it. ${d} metres is ${ok ? "beyond" : "within"} those 5 metres.` },
         voetganger: { nl: "Stoppen omdat het verkeer dat vraagt is geen 'stilstaan'. Een overstekende voetganger op het zebrapad moet je zelfs voor laten gaan.", en: "Stopping because traffic requires it is not 'stilstaan'. You even have to let a pedestrian on the zebra crossing go first." },
         file: { nl: "Stoppen omdat het verkeer dat vraagt (file, rood licht) is geen 'stilstaan' en mag dus. Blokkeer het zebrapad zelf niet: stop ervóór.", en: "Stopping because traffic requires it (a jam, a red light) is not 'stilstaan', so it's allowed. Don't block the zebra crossing itself: stop before it." },
       }[why];

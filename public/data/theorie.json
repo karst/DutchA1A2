@@ -18,8 +18,8 @@
           "en": "Licence B lets you drive a car with a maximum authorised mass of up to 3,500 kg and at most 8 passenger seats besides the driver."
         },
         {
-          "nl": "Haal je je eerste rijbewijs op je 18e of later, dan ben je 5 jaar 'beginnend bestuurder'. Was je eerste rijbewijs van vóór je 18e (bijvoorbeeld AM), dan is dat 7 jaar.",
-          "en": "If you get your first licence at 18 or older, you are a 'novice driver' for 5 years. If your first licence was from before 18 (e.g. moped AM), it's 7 years."
+          "nl": "Haal je je eerste rijbewijs op je 18e of later, dan ben je 5 jaar 'beginnend bestuurder'. Haal je op je 16e of 17e alleen rijbewijs AM (bromfiets) of T, dan ben je 7 jaar beginnend bestuurder. Haal je rijbewijs B op je 17e, dan is het 5 jaar vanaf je B-rijbewijs (ook als je al AM had).",
+          "en": "If you get your first licence at 18 or older, you are a 'novice driver' for 5 years. If you get only an AM (moped) or T licence at 16 or 17, it's 7 years. If you get licence B at 17, it's 5 years from your B licence (even if you already had AM)."
         },
         {
           "nl": "Alcohol: als beginnend bestuurder mag je niet rijden met meer dan 0,2 promille (88 µg/l adem). Daarna is de grens 0,5 promille (220 µg/l). Drugs in het verkeer zijn verboden; samen met alcohol is de grens voor iedereen 0,2 promille.",
@@ -115,8 +115,8 @@
           "en": "Special manoeuvres — such as pulling away, reversing, turning round or leaving an exit/driveway — give way to all other traffic."
         },
         {
-          "nl": "Voetgangers op een zebrapad laat je voorgaan. Een voorrangsvoertuig (blauw zwaailicht én sirene) laat iedereen voorgaan.",
-          "en": "Let pedestrians on a zebra crossing go first. Everyone lets a priority vehicle (blue flashing light AND siren) go first."
+          "nl": "Voetgangers die op een zebrapad lopen of duidelijk willen oversteken laat je voorgaan. Een voorrangsvoertuig (blauw zwaailicht én sirene) laat iedereen voorgaan.",
+          "en": "Let pedestrians go first who are on a zebra crossing or clearly about to step onto it. Everyone lets a priority vehicle (blue flashing light AND siren) go first."
         },
         {
           "nl": "Binnen de bebouwde kom laat je een lijnbus wegrijden van een bushalte als de buschauffeur richting aangeeft.",
@@ -146,8 +146,8 @@
           "en": "Only motor vehicles that can and may go faster than 60 km/h are allowed on motorways and 'autowegen'."
         },
         {
-          "nl": "Stilstaan is verboden op een kruispunt of overweg, op een oversteekplaats en binnen 5 m ervóór, in een tunnel, op of langs een fietsstrook, bij een bushalte (binnen 12 m van het bord als er geen markering is) en langs een gele doorgetrokken streep. Kort in- en uitstappen bij de bushalte mag wel.",
-          "en": "Stopping is forbidden on a junction or level crossing, on a crossing and within 5 m before it, in a tunnel, on or beside a cycle lane, at a bus stop (within 12 m of the sign if there's no marking) and along a solid yellow line. Briefly letting passengers in or out at the bus stop is allowed."
+          "nl": "Stilstaan is verboden op een kruispunt of overweg, op een oversteekplaats en binnen 5 m ervan (ervoor én erna, ook bij een fietsoversteekplaats), in een tunnel, op of langs een fietsstrook, op de rijbaan langs een busstrook, bij een bushalte (binnen 12 m van het bord als er geen markering is) en langs een gele doorgetrokken streep. Kort in- en uitstappen bij de bushalte mag wel.",
+          "en": "Stopping is forbidden on a junction or level crossing, on a crossing and within 5 m of it (before and after, cycle crossings too), in a tunnel, on or beside a cycle lane, on the carriageway beside a bus lane, at a bus stop (within 12 m of the sign if there's no marking) and along a solid yellow line. Briefly letting passengers in or out at the bus stop is allowed."
         },
         {
           "nl": "Parkeren is verboden binnen 5 m van een kruispunt, voor een in- of uitrit, buiten de bebouwde kom op de rijbaan van een voorrangsweg, langs een gele onderbroken streep, op een laad-en-losplek en op een vergunningplek zonder vergunning. Dubbel parkeren is verboden.",
@@ -286,7 +286,7 @@
     }
   },
   "sources": [
-    "Reglement verkeersregels en verkeerstekens 1990 (RVV 1990), geldend vanaf 01-07-2026 — wetten.overheid.nl",
+    "Reglement verkeersregels en verkeerstekens 1990 (RVV 1990), geldend vanaf 01-07-2026, o.a. art. 11, 12, 15, 18, 23, 24 en 49 — wetten.overheid.nl",
     "Rijksoverheid / Openbaar Ministerie — alcohol en beginnende bestuurders",
     "CBR — theorie-examen auto: 50 vragen, 30 minuten, 44 goed",
     "Tennessee Code Annotated, title 55 chapter 8 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160) en § 55-10-401 — law.justia.com, tn.gov",
@@ -740,8 +740,8 @@
             "en": "Parking: in many states not within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. In the Netherlands: 5 m from a junction."
           },
           {
-            "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m vóór een oversteekplaats.",
-            "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m before a crossing."
+            "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m van een oversteekplaats.",
+            "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m of a crossing."
           }
         ]
       }
