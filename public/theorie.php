@@ -31,8 +31,16 @@ page_start('Theorie · CBR car theory', [
           <button type="button" class="spel-mode__btn state-layer th-lang__btn" data-lang="nl" aria-pressed="true">Nederlands</button>
           <button type="button" class="spel-mode__btn state-layer th-lang__btn" data-lang="en" aria-pressed="false">English</button>
         </div>
-<?php if (!empty($theorie['compare']['tn'])): ?>
-        <button type="button" class="th-tn-toggle state-layer label-large" aria-pressed="false"><?= icon('check') ?><span class="th-tn-toggle__txt"><?= h($theorie['compare']['tn']['label']['nl']) ?></span></button>
+<?php if (!empty($theorie['compare']['order'])): ?>
+        <label class="th-cmp">
+          <span class="label-large th-cmp__label">Vergelijk met · Compare with</span>
+          <select class="text-field th-cmp__select">
+            <option value="">— Niet vergelijken · No comparison —</option>
+<?php foreach ($theorie['compare']['order'] as $key): $r = $theorie['compare'][$key] ?? null; if (!$r) { continue; } ?>
+            <option value="<?= h($key) ?>"><?= h($r['name']['nl']) ?><?= $r['name']['nl'] !== $r['name']['en'] ? ' · ' . h($r['name']['en']) : '' ?></option>
+<?php endforeach; ?>
+          </select>
+        </label>
 <?php endif; ?>
       </div>
     </section>

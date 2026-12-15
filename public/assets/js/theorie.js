@@ -21,8 +21,9 @@
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   let lang = "nl";
-  let tn = false;                       // compare with Tennessee (USA), off by default
-  const TN = DATA.compare && DATA.compare.tn;
+  // Compare with another place (Tennessee, Ontario, UK, Ireland, NSW, New Zealand) — off by default
+  let cmp = "";
+  const CMP = () => (cmp && DATA.compare && DATA.compare[cmp]) || null;
   const T = (o) => (o == null ? "" : typeof o === "string" ? o : o[lang]);
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const nlNum = (x) => String(x).replace(".", ",");
@@ -551,16 +552,17 @@
     return (Q._opts || Q.options()).find((o) => o.id === Q.answer).label;
   }
   function tnNotes(Q) {
-    if (!tn || !TN) return [];
-    if (Q.sc) return [...new Set(Q.sc.edges.map((e) => e.why))].map((w) => TN.why[w]).filter(Boolean).map(T);
-    const r = Q.rule && TN.rules[Q.rule];
+    const C = CMP();
+    if (!C) return [];
+    if (Q.sc) return [...new Set(Q.sc.edges.map((e) => e.why))].map((w) => C.why[w]).filter(Boolean).map(T);
+    const r = Q.rule && C.rules[Q.rule];
     return r ? [T(r)] : [];
   }
   function tnBox(Q) {
     const notes = tnNotes(Q);
     if (!notes.length) return null;
     const box = make("div", "th-tn");
-    box.append(make("b", "label-large", T(TN.title)));
+    box.append(make("b", "label-large", T(CMP().title)));
     notes.forEach((n) => box.append(make("span", "body-medium", n)));
     return box;
   }
@@ -595,13 +597,22 @@
     renderTheory(); rerenderPractice(); renderExam();
   }));
 
-  const tnBtn = $(".th-tn-toggle");
-  if (tnBtn && TN) tnBtn.addEventListener("click", () => {
-    tn = !tn; tnBtn.setAttribute("aria-pressed", String(tn));
-    tnBtn.querySelector(".th-tn-toggle__txt").textContent = T(TN.label);
+  const cmpSel = $(".th-cmp__select");
+  if (cmpSel) cmpSel.addEventListener("change", () => {
+    cmp = cmpSel.value;
     renderTheory(); rerenderPractice(); if (exam && exam.done) renderExam();
   });
-  const setTnLabel = () => { if (tnBtn && TN) tnBtn.querySelector(".th-tn-toggle__txt").textContent = T(TN.label); };
+  // option texts follow the page language (Dutch name · English name, or the other way round)
+  const setTnLabel = () => {
+    if (!cmpSel) return;
+    [...cmpSel.options].forEach((o) => {
+      const r = o.value && DATA.compare[o.value];
+      if (!r) { o.textContent = lang === "nl" ? "— Niet vergelijken · No comparison —" : "— No comparison · Niet vergelijken —"; return; }
+      const a = T(r.name), b = lang === "nl" ? r.name.en : r.name.nl;
+      o.textContent = a === b ? a : `${a} · ${b}`;
+    });
+    cmpSel.previousElementSibling.textContent = lang === "nl" ? "Vergelijk met · Compare with" : "Compare with · Vergelijk met";
+  };
 
   // Theory
   function renderTheory() {
@@ -623,12 +634,13 @@
         ul.append(li);
       });
       d.append(ul);
-      if (tn && c.tn) {
+      const C = CMP(), notes = C && C.chapters && C.chapters[c.id];
+      if (notes && notes.length) {
         const box = make("div", "th-tn th-tn--chapter");
-        box.append(make("b", "label-large", T(TN.title)));
+        box.append(make("b", "label-large", T(C.title)));
         const ul2 = make("ul", "th-points");
-        c.tn.forEach((p) => ul2.append(make("li", "body-medium", T(p))));
-        box.append(ul2, make("span", "body-small th-tn__note", T(TN.note)));
+        notes.forEach((p) => ul2.append(make("li", "body-medium", T(p))));
+        box.append(ul2, make("span", "body-small th-tn__note", T(C.note)));
         d.append(box);
       }
       if (c.signs) {

@@ -64,7 +64,9 @@
 .th-lang .spel-mode__btn { min-height: 40px; padding-block: 8px; }
 @media (max-width: 560px) { .th-lang { width: auto; } }
 
-/* Tennessee comparison (optional) */
+/* Compare with another place (optional) */
+.th-cmp { display: grid; gap: 4px; justify-self: start; width: min(100%, 440px); min-width: 0; }
+.th-cmp__select { min-height: 40px; width: 100%; min-width: 0; }
 .th-tn-toggle { display: inline-flex; align-items: center; gap: 8px; justify-self: start; min-height: 40px; padding: 6px 16px 6px 10px; border-radius: var(--md-sys-shape-corner-small);
   border: 1px solid var(--md-sys-color-outline); background: transparent; color: var(--md-sys-color-on-surface-variant); font: inherit; cursor: pointer; }
 .th-tn-toggle .icon { width: 18px; height: 18px; fill: currentColor; opacity: 0; }

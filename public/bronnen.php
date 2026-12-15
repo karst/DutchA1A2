@@ -71,6 +71,31 @@ page_start('Bronnen · Sources', [
             <span class="body-medium"><a href="https://law.justia.com/codes/tennessee/title-55/chapter-8/" rel="noopener">law.justia.com</a> · <a href="https://www.tn.gov/" rel="noopener">tn.gov</a></span>
             <span class="body-medium en">For the optional Tennessee comparison: § 55-8-110 (right on red), -118 (passing on the right), -128/-129/-131 (right of way), -132 (emergency vehicles), -134 (crosswalks), -152 (speed limits), -160 (parking) and § 55-10-401 (DUI).</span>
           </li>
+          <li class="card">
+            <b class="title-medium">Ontario — MTO Driver's Handbook and Highway Traffic Act</b>
+            <span class="body-medium"><a href="https://www.ontario.ca/document/official-mto-drivers-handbook" rel="noopener">ontario.ca</a></span>
+            <span class="body-medium en">For the optional Ontario comparison: right of way, right turn on red, emergency vehicles, pedestrian crossovers, parking, default speed limits (HTA s.128) and alcohol.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">United Kingdom — The Highway Code</b>
+            <span class="body-medium"><a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener">gov.uk/highway-code</a> · <a href="https://www.gov.uk/drink-drive-limit" rel="noopener">drink-drive limit</a> · <a href="https://www.gov.uk/speed-limits" rel="noopener">speed limits</a></span>
+            <span class="body-medium en">For the optional UK comparison: rules 146 (unmarked crossroads), 163 and 268 (overtaking on the left), 219 (emergency vehicles), 243 (parking near junctions) and H2 (pedestrians), plus alcohol and speed limits.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Ireland — Road Traffic (Traffic and Parking) Regulations 1997</b>
+            <span class="body-medium"><a href="https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html" rel="noopener">revisedacts.lawreform.ie</a> · <a href="https://www.gov.ie/" rel="noopener">gov.ie</a> · <a href="https://www.rsa.ie/" rel="noopener">rsa.ie</a></span>
+            <span class="body-medium en">For the optional Ireland comparison: art. 8 (yielding right of way), art. 10 (overtaking), art. 36 (parking), plus alcohol and speed limits.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">New South Wales — Road Rules 2014</b>
+            <span class="body-medium"><a href="https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-758" rel="noopener">legislation.nsw.gov.au</a> · <a href="https://www.nsw.gov.au/driving-boating-and-transport" rel="noopener">nsw.gov.au</a> · <a href="https://www.transport.nsw.gov.au/roadsafety" rel="noopener">transport.nsw.gov.au</a></span>
+            <span class="body-medium en">For the optional NSW comparison: giving way at intersections, overtaking, emergency vehicles (40 km/h rule), parking, speed and alcohol limits.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">New Zealand — Road User Rule 2004 and the Road Code</b>
+            <span class="body-medium"><a href="https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/latest/" rel="noopener">legislation.govt.nz</a> · <a href="https://www.nzta.govt.nz/roadcode/" rel="noopener">nzta.govt.nz/roadcode</a> · <a href="https://www.transport.govt.nz/" rel="noopener">transport.govt.nz</a></span>
+            <span class="body-medium en">For the optional New Zealand comparison: the give way rules, passing on the left, emergency vehicles, parking, speed and alcohol limits.</span>
+          </li>
         </ul>
       </section>
 

@@ -33,12 +33,6 @@
           "nl": "De gordel is verplicht, voor jou en je passagiers. Een mobiel apparaat (telefoon) vasthouden tijdens het rijden is verboden.",
           "en": "Seat belts are compulsory, for you and your passengers. Holding a mobile device (phone) while driving is forbidden."
         }
-      ],
-      "tn": [
-        {
-          "nl": "Alcohol: in Tennessee is de grens 0,08% BAC (= 0,8 promille) vanaf 21 jaar en 0,02% (= 0,2 promille) onder de 21. In Nederland is het 0,5 promille, en 0,2 promille voor beginnende bestuurders — die regel hangt af van hoe lang je je rijbewijs hebt, niet van je leeftijd.",
-          "en": "Alcohol: in Tennessee the limit is 0.08% BAC (= 0.8 per mille) from age 21 and 0.02% (= 0.2 per mille) under 21. In the Netherlands it is 0.5 per mille, and 0.2 for novice drivers — that depends on how long you've had your licence, not on your age."
-        }
       ]
     },
     {
@@ -93,20 +87,6 @@
           "nl": "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is.",
           "en": "You must always be able to stop within the distance you can see to be clear."
         }
-      ],
-      "tn": [
-        {
-          "nl": "Snelheid: Tennessee rekent in mijl per uur. Zonder borden is het maximum 65 mph (± 105 km/u) en 70 mph (± 113 km/u) op interstates en andere snelwegen met vier of meer rijstroken. Steden en county's zetten lagere limieten op borden. In Nederland geldt per soort weg een vaste limiet, ook zonder borden: 50 binnen de kom, 80 buiten de kom, 100 op een autoweg, 130 op de snelweg (overdag vaak 100 via borden).",
-          "en": "Speed: Tennessee uses miles per hour. Without signs the maximum is 65 mph (about 105 km/h), and 70 mph (about 113 km/h) on interstates and other controlled-access highways with four or more lanes. Cities and counties post lower limits. In the Netherlands each type of road has a fixed limit even without signs: 50 in built-up areas, 80 outside, 100 on an autoweg, 130 on a motorway (often 100 in daytime by signs)."
-        },
-        {
-          "nl": "Rechts inhalen: in Tennessee mag dat op wegen met twee of meer rijstroken per richting (als het veilig kan) en bij iemand die linksaf gaat. In Nederland niet: alleen bij iemand die links is voorgesorteerd, een tram, of in een file.",
-          "en": "Passing on the right: in Tennessee it's allowed on roads with two or more lanes in each direction (when safe) and past someone turning left. In the Netherlands it isn't: only past a driver who has moved left to turn left, a tram, or in a traffic jam."
-        },
-        {
-          "nl": "Door rood: in Tennessee mag je na volledig stoppen rechtsaf door rood, tenzij een bord het verbiedt. In Nederland mag je met de auto nooit door rood.",
-          "en": "Red light: in Tennessee you may turn right on red after a full stop unless a sign forbids it. In the Netherlands a car may never go through red."
-        }
       ]
     },
     {
@@ -146,32 +126,6 @@
           "nl": "Volgorde van gezag: aanwijzingen van een verkeersregelaar > verkeerslichten > verkeerstekens (borden, haaientanden) > verkeersregels (zoals 'rechts gaat voor').",
           "en": "Order of authority: instructions from a traffic controller > traffic lights > traffic signs (signs, shark's teeth) > traffic rules (like 'right goes first')."
         }
-      ],
-      "tn": [
-        {
-          "nl": "Gelijkwaardig kruispunt: ook in Tennessee wijkt de bestuurder links voor de bestuurder rechts als ze tegelijk aankomen — maar wie al op het kruispunt is, gaat eerst. In Nederland telt alleen 'rechts gaat voor', niet wie er eerst was.",
-          "en": "Uncontrolled junction: in Tennessee too the driver on the left yields to the driver on the right when they arrive at about the same time — but a vehicle already in the intersection goes first. In the Netherlands only 'right goes first' counts, not who got there first."
-        },
-        {
-          "nl": "Four-way stop (stopbord voor iedereen, wie eerst stopt mag eerst) bestaat in Nederland niet. Een stopbord betekent hier altijd: stoppen én voorrang verlenen aan de andere weg.",
-          "en": "The four-way stop (everyone stops, first to stop goes first) doesn't exist in the Netherlands. A stop sign here always means: stop and give way to the other road."
-        },
-        {
-          "nl": "Linksaf: hetzelfde als in Tennessee — je laat tegemoetkomend verkeer voorgaan. Uitrit of oprit: ook hetzelfde, je laat al het verkeer op de weg voorgaan.",
-          "en": "Turning left: same as Tennessee — you let oncoming traffic go first. Coming out of a driveway: also the same, you give way to all traffic on the road."
-        },
-        {
-          "nl": "Alleen in Nederland: verharde wegen gaan voor onverharde wegen, en iedereen laat de tram voorgaan (ook van links). Fietsers en bromfietsers hebben dezelfde voorrangsregels als auto's, en ze zijn er heel veel.",
-          "en": "Only in the Netherlands: paved roads go before unpaved roads, and everyone lets the tram go first (also from the left). Cyclists and moped riders follow the same priority rules as cars, and there are a lot of them."
-        },
-        {
-          "nl": "Voetgangers: in Tennessee is er op elk kruispunt een oversteekplaats, ook zonder strepen. In Nederland moet je voetgangers voor laten gaan op een zebrapad, en als je afslaat voor voetgangers die de weg oversteken waar je in rijdt.",
-          "en": "Pedestrians: in Tennessee every intersection has a crosswalk, even without markings. In the Netherlands you must let pedestrians go on a zebra crossing, and when turning, pedestrians crossing the road you turn into."
-        },
-        {
-          "nl": "Ambulance, brandweer, politie met zwaailicht en sirene: in Tennessee ga je naar de rechterkant en stop je. In Nederland maak je ruim baan, maar stoppen is niet verplicht.",
-          "en": "Ambulance, fire or police with lights and siren: in Tennessee you pull over to the right and stop. In the Netherlands you make way, but stopping isn't required."
-        }
       ]
     },
     {
@@ -202,12 +156,6 @@
         {
           "nl": "Slepen: de afstand tussen de voertuigen mag niet meer dan 5 meter zijn.",
           "en": "Towing: the gap between the vehicles may not be more than 5 metres."
-        }
-      ],
-      "tn": [
-        {
-          "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m vóór een oversteekplaats.",
-          "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m before a crossing."
         }
       ]
     },
@@ -341,7 +289,12 @@
     "Reglement verkeersregels en verkeerstekens 1990 (RVV 1990), geldend vanaf 01-07-2026 — wetten.overheid.nl",
     "Rijksoverheid / Openbaar Ministerie — alcohol en beginnende bestuurders",
     "CBR — theorie-examen auto: 50 vragen, 30 minuten, 44 goed",
-    "Tennessee Code Annotated, title 55 chapter 8 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160) en § 55-10-401 — law.justia.com, tn.gov"
+    "Tennessee Code Annotated, title 55 chapter 8 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160) en § 55-10-401 — law.justia.com, tn.gov",
+    "Ontario — Official MTO Driver's Handbook, Highway Traffic Act s.128, ontario.ca (impaired driving, emergency vehicles, pedestrian crossovers)",
+    "United Kingdom — The Highway Code (rules 146, 163, 219, 243, 268, H2), gov.uk/drink-drive-limit, gov.uk/speed-limits",
+    "Ireland — Road Traffic (Traffic and Parking) Regulations 1997 (arts. 8, 10, 36), gov.ie, rsa.ie",
+    "New South Wales — Road Rules 2014, nsw.gov.au, transport.nsw.gov.au",
+    "New Zealand — Land Transport (Road User) Rule 2004, NZTA Road Code, transport.govt.nz, police.govt.nz"
   ],
   "compare": {
     "tn": {
@@ -420,7 +373,593 @@
           "nl": "Tennessee: naar rechts en stoppen. Nederland: ruim baan maken, stoppen is niet verplicht.",
           "en": "Tennessee: pull to the right and stop. Netherlands: make way, stopping isn't required."
         }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Alcohol: in Tennessee is de grens 0,08% BAC (= 0,8 promille) vanaf 21 jaar en 0,02% (= 0,2 promille) onder de 21. In Nederland is het 0,5 promille, en 0,2 promille voor beginnende bestuurders — die regel hangt af van hoe lang je je rijbewijs hebt, niet van je leeftijd.",
+            "en": "Alcohol: in Tennessee the limit is 0.08% BAC (= 0.8 per mille) from age 21 and 0.02% (= 0.2 per mille) under 21. In the Netherlands it is 0.5 per mille, and 0.2 for novice drivers — that depends on how long you've had your licence, not on your age."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: Tennessee rekent in mijl per uur. Zonder borden is het maximum 65 mph (± 105 km/u) en 70 mph (± 113 km/u) op interstates en andere snelwegen met vier of meer rijstroken. Steden en county's zetten lagere limieten op borden. In Nederland geldt per soort weg een vaste limiet, ook zonder borden: 50 binnen de kom, 80 buiten de kom, 100 op een autoweg, 130 op de snelweg (overdag vaak 100 via borden).",
+            "en": "Speed: Tennessee uses miles per hour. Without signs the maximum is 65 mph (about 105 km/h), and 70 mph (about 113 km/h) on interstates and other controlled-access highways with four or more lanes. Cities and counties post lower limits. In the Netherlands each type of road has a fixed limit even without signs: 50 in built-up areas, 80 outside, 100 on an autoweg, 130 on a motorway (often 100 in daytime by signs)."
+          },
+          {
+            "nl": "Rechts inhalen: in Tennessee mag dat op wegen met twee of meer rijstroken per richting (als het veilig kan) en bij iemand die linksaf gaat. In Nederland niet: alleen bij iemand die links is voorgesorteerd, een tram, of in een file.",
+            "en": "Passing on the right: in Tennessee it's allowed on roads with two or more lanes in each direction (when safe) and past someone turning left. In the Netherlands it isn't: only past a driver who has moved left to turn left, a tram, or in a traffic jam."
+          },
+          {
+            "nl": "Door rood: in Tennessee mag je na volledig stoppen rechtsaf door rood, tenzij een bord het verbiedt. In Nederland mag je met de auto nooit door rood.",
+            "en": "Red light: in Tennessee you may turn right on red after a full stop unless a sign forbids it. In the Netherlands a car may never go through red."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Gelijkwaardig kruispunt: ook in Tennessee wijkt de bestuurder links voor de bestuurder rechts als ze tegelijk aankomen — maar wie al op het kruispunt is, gaat eerst. In Nederland telt alleen 'rechts gaat voor', niet wie er eerst was.",
+            "en": "Uncontrolled junction: in Tennessee too the driver on the left yields to the driver on the right when they arrive at about the same time — but a vehicle already in the intersection goes first. In the Netherlands only 'right goes first' counts, not who got there first."
+          },
+          {
+            "nl": "Four-way stop (stopbord voor iedereen, wie eerst stopt mag eerst) bestaat in Nederland niet. Een stopbord betekent hier altijd: stoppen én voorrang verlenen aan de andere weg.",
+            "en": "The four-way stop (everyone stops, first to stop goes first) doesn't exist in the Netherlands. A stop sign here always means: stop and give way to the other road."
+          },
+          {
+            "nl": "Linksaf: hetzelfde als in Tennessee — je laat tegemoetkomend verkeer voorgaan. Uitrit of oprit: ook hetzelfde, je laat al het verkeer op de weg voorgaan.",
+            "en": "Turning left: same as Tennessee — you let oncoming traffic go first. Coming out of a driveway: also the same, you give way to all traffic on the road."
+          },
+          {
+            "nl": "Alleen in Nederland: verharde wegen gaan voor onverharde wegen, en iedereen laat de tram voorgaan (ook van links). Fietsers en bromfietsers hebben dezelfde voorrangsregels als auto's, en ze zijn er heel veel.",
+            "en": "Only in the Netherlands: paved roads go before unpaved roads, and everyone lets the tram go first (also from the left). Cyclists and moped riders follow the same priority rules as cars, and there are a lot of them."
+          },
+          {
+            "nl": "Voetgangers: in Tennessee is er op elk kruispunt een oversteekplaats, ook zonder strepen. In Nederland moet je voetgangers voor laten gaan op een zebrapad, en als je afslaat voor voetgangers die de weg oversteken waar je in rijdt.",
+            "en": "Pedestrians: in Tennessee every intersection has a crosswalk, even without markings. In the Netherlands you must let pedestrians go on a zebra crossing, and when turning, pedestrians crossing the road you turn into."
+          },
+          {
+            "nl": "Ambulance, brandweer, politie met zwaailicht en sirene: in Tennessee ga je naar de rechterkant en stop je. In Nederland maak je ruim baan, maar stoppen is niet verplicht.",
+            "en": "Ambulance, fire or police with lights and siren: in Tennessee you pull over to the right and stop. In the Netherlands you make way, but stopping isn't required."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren in Tennessee: niet binnen 20 voet (± 6 m) van een oversteekplaats op een kruispunt, 30 voet (± 9 m) vóór een stopbord of verkeerslicht, 50 voet (± 15 m) van een spoorwegovergang en ± 2–5 m van een brandkraan. In Nederland zijn de afstanden kleiner: 5 m van een kruispunt, en niet stilstaan binnen 5 m vóór een oversteekplaats.",
+            "en": "Parking in Tennessee: not within 20 ft (about 6 m) of a crosswalk at an intersection, 30 ft (about 9 m) before a stop sign or traffic light, 50 ft (about 15 m) of a railroad crossing, and 7½–15 ft of a fire hydrant. Dutch distances are shorter: 5 m from a junction, and no stopping within 5 m before a crossing."
+          }
+        ]
+      },
+      "name": {
+        "nl": "Tennessee (VS)",
+        "en": "Tennessee (USA)"
       }
-    }
+    },
+    "on": {
+      "name": {
+        "nl": "Ontario (Canada)",
+        "en": "Ontario (Canada)"
+      },
+      "title": {
+        "nl": "In Ontario",
+        "en": "In Ontario"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels. De regels verschillen per provincie; dit zijn die van Ontario.",
+        "en": "For comparison only. The CBR exam is only about the Dutch rules. Rules differ per province; these are Ontario's."
+      },
+      "why": {
+        "right": {
+          "nl": "Ontario: komen twee bestuurders tegelijk aan op een kruispunt zonder borden of lichten, dan laat die links de bestuurder rechts voorgaan. Bij een all-way stop gaat wie het eerst stopte het eerst.",
+          "en": "Ontario: when two drivers reach an intersection without signs or lights at the same time, the one on the left lets the one on the right go first. At an all-way stop, the first to stop goes first."
+        },
+        "left": {
+          "nl": "Ontario: hetzelfde — linksaf wacht je op tegemoetkomend verkeer.",
+          "en": "Ontario: the same — turning left, you wait for oncoming traffic."
+        },
+        "haai": {
+          "nl": "Ontario: een yield-bord werkt hetzelfde: laat het verkeer voorgaan en stop als het nodig is.",
+          "en": "Ontario: a yield sign works the same: let traffic go first and stop if needed."
+        },
+        "stop": {
+          "nl": "Ontario: helemaal stoppen en pas rijden als de weg vrij is — hetzelfde. Maar de all-way stop (wie het eerst stopt, gaat eerst) bestaat in Nederland niet.",
+          "en": "Ontario: stop completely and go only when the way is clear — the same. But the all-way stop (first to stop goes first) doesn't exist in the Netherlands."
+        },
+        "unpaved": {
+          "nl": "Ontario kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "Ontario has no rule that paved roads go before unpaved ones."
+        },
+        "tram": {
+          "nl": "Ontario kent geen algemene regel dat de tram altijd voorgaat, zoals hier.",
+          "en": "Ontario has no general rule that the tram always goes first, like here."
+        },
+        "ped": {
+          "nl": "Ontario: bij een pedestrian crossover wacht je tot de voetganger de hele weg is overgestoken, van stoep tot stoep — strenger dan bij een Nederlands zebrapad.",
+          "en": "Ontario: at a pedestrian crossover you wait until the pedestrian has crossed the whole road, curb to curb — stricter than at a Dutch zebra crossing."
+        },
+        "nood": {
+          "nl": "Ontario: afremmen, richting aangeven, naar rechts gaan (niet op een kruispunt) en stoppen. Binnen 150 m achter een brandweerwagen of ambulance rijden is verboden. Nederland: ruim baan maken, stoppen hoeft niet.",
+          "en": "Ontario: slow down, signal, move to the right (clear of any intersection) and stop. Following a fire truck or ambulance within 150 m is illegal. Netherlands: make way, stopping isn't required."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "Ontario: zonder borden 50 km/u in steden en dorpen en 80 km/u daarbuiten; hogere limieten staan op borden.",
+          "en": "Ontario: without signs 50 km/h in cities, towns and villages and 80 km/h elsewhere; higher limits are signed."
+        },
+        "parkJunction": {
+          "nl": "Ontario: niet parkeren binnen 9 m van een kruispunt, of 15 m als er verkeerslichten zijn. Nederland: 5 m.",
+          "en": "Ontario: no parking within 9 m of an intersection, or 15 m if it has traffic lights. Netherlands: 5 m."
+        },
+        "stopCrossing": {
+          "nl": "Ontario: bij een pedestrian crossover stop je en wacht je tot de voetganger helemaal over is; binnen 30 m ervoor mag je niemand inhalen.",
+          "en": "Ontario: at a pedestrian crossover you stop and wait until the pedestrian is all the way across; you may not pass anyone within 30 m before it."
+        },
+        "alcohol": {
+          "nl": "Ontario: strafbaar vanaf 0,08% (0,8 promille); vanaf 0,05% (0,5 promille) ben je je rijbewijs al een paar dagen kwijt. Tot en met 21 jaar en voor alle beginners (G1/G2): nul alcohol.",
+          "en": "Ontario: a crime from 0.08% (0.8 per mille); from 0.05% (0.5 per mille) you already lose your licence for a few days. Age 21 and under, and every novice (G1/G2): zero alcohol."
+        },
+        "overtakeRight": {
+          "nl": "Ontario: rechts inhalen mag op wegen met twee of meer rijstroken in jouw richting, en langs iemand die linksaf gaat.",
+          "en": "Ontario: passing on the right is allowed on roads with two or more lanes in your direction, and past someone turning left."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Alcohol: in Ontario is 0,08% (0,8 promille) strafbaar en geeft 0,05% (0,5 promille) al een schorsing. Wie 21 of jonger is of een beginnersrijbewijs (G1/G2) heeft, mag helemaal niet drinken. In Nederland hangt de lagere grens (0,2 promille) af van hoe lang je je rijbewijs hebt.",
+            "en": "Alcohol: in Ontario 0.08% (0.8 per mille) is a crime and 0.05% (0.5 per mille) already means a suspension. Anyone 21 or under, or with a novice licence (G1/G2), may not drink at all. In the Netherlands the lower limit (0.2 per mille) depends on how long you've had your licence."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: zonder borden 50 km/u in de bebouwde kom en 80 km/u daarbuiten. Nederland heeft per soort weg een vaste limiet.",
+            "en": "Speed: without signs 50 km/h in built-up areas and 80 km/h elsewhere. The Netherlands has a fixed limit per type of road."
+          },
+          {
+            "nl": "Rood licht: in Ontario mag je na een volledige stop rechtsaf door rood, tenzij een bord het verbiedt — en linksaf van een eenrichtingsweg naar een eenrichtingsweg. In Nederland mag een auto nooit door rood.",
+            "en": "Red light: in Ontario you may turn right on red after a full stop unless a sign forbids it — and left from a one-way road onto a one-way road. In the Netherlands a car may never go through red."
+          },
+          {
+            "nl": "Rechts inhalen mag in Ontario op wegen met meerdere rijstroken in jouw richting. In Nederland niet.",
+            "en": "Passing on the right is allowed in Ontario on roads with several lanes in your direction. Not in the Netherlands."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Kruispunt zonder borden: wie links komt, laat rechts voorgaan als je tegelijk aankomt. De all-way stop (iedereen stopt, wie het eerst stopte gaat eerst) bestaat in Nederland niet.",
+            "en": "Intersection without signs: the driver on the left lets the driver on the right go first when you arrive together. The all-way stop (everyone stops, first to stop goes first) doesn't exist in the Netherlands."
+          },
+          {
+            "nl": "Voetgangers: bij een pedestrian crossover wacht je tot ze de hele weg over zijn. Bij een Nederlands zebrapad laat je ze oversteken.",
+            "en": "Pedestrians: at a pedestrian crossover you wait until they've crossed the whole road. At a Dutch zebra crossing you let them cross."
+          },
+          {
+            "nl": "Ambulance, brandweer of politie met zwaailicht en sirene: in Ontario ga je naar rechts en stop je. In Nederland maak je ruim baan, stoppen hoeft niet.",
+            "en": "Ambulance, fire or police with lights and siren: in Ontario you move right and stop. In the Netherlands you make way; stopping isn't required."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren in Ontario: niet binnen 9 m van een kruispunt (15 m bij verkeerslichten) en niet binnen 3 m van een brandkraan. In Nederland: 5 m van een kruispunt.",
+            "en": "Parking in Ontario: not within 9 m of an intersection (15 m with traffic lights) and not within 3 m of a fire hydrant. In the Netherlands: 5 m from a junction."
+          }
+        ]
+      }
+    },
+    "uk": {
+      "name": {
+        "nl": "Verenigd Koninkrijk",
+        "en": "United Kingdom"
+      },
+      "title": {
+        "nl": "In het Verenigd Koninkrijk",
+        "en": "In the United Kingdom"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels. In het VK rijd je links.",
+        "en": "For comparison only. The CBR exam is only about the Dutch rules. In the UK you drive on the left."
+      },
+      "why": {
+        "right": {
+          "nl": "VK: er is geen regel 'rechts gaat voor'. Op een kruispunt zonder borden of strepen heeft niemand voorrang: rustig aan en klaar om te stoppen.",
+          "en": "UK: there is no 'right goes first' rule. At an unmarked crossroads nobody has priority: slow down and be ready to stop."
+        },
+        "left": {
+          "nl": "VK: gespiegeld, want ze rijden links — wie rechtsaf gaat en het tegemoetkomende verkeer kruist, wacht.",
+          "en": "UK: mirrored, because they drive on the left — turning right across oncoming traffic, you wait."
+        },
+        "haai": {
+          "nl": "VK: een Give Way-bord met onderbroken strepen betekent hetzelfde.",
+          "en": "UK: a Give Way sign with broken lines means the same."
+        },
+        "stop": {
+          "nl": "VK: stoppen en voorrang geven — hetzelfde.",
+          "en": "UK: stop and give way — the same."
+        },
+        "unpaved": {
+          "nl": "Het VK kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "The UK has no rule that paved roads go before unpaved ones."
+        },
+        "ped": {
+          "nl": "VK: sinds 2022 geef je voorrang aan voetgangers die de weg waar je in- of uitdraait oversteken of willen oversteken, en op een zebrapad móét je voorrang geven.",
+          "en": "UK: since 2022 you give way to pedestrians crossing or waiting to cross the road you turn into or out of, and you must give way on a zebra crossing."
+        },
+        "nood": {
+          "nl": "VK: help een hulpdienst erlangs, maar overtreed daarvoor de wet niet (dus niet door rood en niet de stoep op). Nederland: ruim baan maken, stoppen hoeft niet.",
+          "en": "UK: help an emergency vehicle get past, but don't break the law to do it (no going through red, no driving onto the pavement). Netherlands: make way, stopping isn't required."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "VK: in mijl per uur. Zonder borden 30 mph (± 48 km/u) in de bebouwde kom (in Wales 20 mph, ± 32 km/u), 60 mph (± 97 km/u) op gewone wegen en 70 mph (± 113 km/u) op vierbaanswegen en snelwegen.",
+          "en": "UK: in miles per hour. Without signs 30 mph (about 48 km/h) in built-up areas (20 mph, about 32 km/h, in Wales), 60 mph (about 97 km/h) on single carriageways and 70 mph (about 113 km/h) on dual carriageways and motorways."
+        },
+        "parkJunction": {
+          "nl": "VK: niet parkeren binnen 10 m van een kruising, behalve in een parkeervak (advies uit de Highway Code). Nederland: 5 m.",
+          "en": "UK: don't park within 10 m of a junction, except in a marked bay (Highway Code advice). Netherlands: 5 m."
+        },
+        "stopCrossing": {
+          "nl": "VK: niet stoppen of parkeren op een voetgangersoversteekplaats of op de zigzagstrepen ervoor en erna; op een zebrapad geef je voetgangers voorrang.",
+          "en": "UK: no stopping or parking on a pedestrian crossing or its zig-zag lines; on a zebra crossing you give way to pedestrians."
+        },
+        "alcohol": {
+          "nl": "Engeland, Wales en Noord-Ierland: 80 mg per 100 ml bloed (0,8 promille). Schotland: 50 mg (0,5 promille). Er is geen aparte, lagere grens voor beginners.",
+          "en": "England, Wales and Northern Ireland: 80 mg per 100 ml of blood (0.8 per mille). Scotland: 50 mg (0.5 per mille). There is no separate, lower limit for new drivers."
+        },
+        "overtakeRight": {
+          "nl": "VK (links rijden, dus gespiegeld): links inhalen alleen als de voorganger rechtsaf aangeeft, of in langzame files als jouw rijstrook sneller gaat.",
+          "en": "UK (driving on the left, so mirrored): overtaking on the left only when the vehicle in front signals right, or in slow queues when your lane moves faster."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Links rijden: in het hele VK rijd je links en haal je rechts in. Alles wat in Nederland 'rechts' is, is daar gespiegeld.",
+            "en": "Driving on the left: in the whole UK you drive on the left and overtake on the right. Everything that is 'right' in the Netherlands is mirrored there."
+          },
+          {
+            "nl": "Alcohol: 0,8 promille in Engeland, Wales en Noord-Ierland, 0,5 in Schotland — voor iedereen, ook voor beginners. Nederland: 0,5, en 0,2 voor beginners.",
+            "en": "Alcohol: 0.8 per mille in England, Wales and Northern Ireland, 0.5 in Scotland — for everyone, new drivers too. Netherlands: 0.5, and 0.2 for new drivers."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid in mph: 30 in de bebouwde kom (20 in Wales), 60 op gewone wegen, 70 op vierbaanswegen en snelwegen.",
+            "en": "Speed in mph: 30 in built-up areas (20 in Wales), 60 on single carriageways, 70 on dual carriageways and motorways."
+          },
+          {
+            "nl": "Links inhalen mag alleen als de voorganger rechtsaf gaat, of in files als jouw rijstrook sneller gaat.",
+            "en": "Overtaking on the left only when the vehicle ahead turns right, or in queues when your lane moves faster."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Kruispunt zonder borden of strepen: niemand heeft voorrang. In Nederland gaat verkeer van rechts voor.",
+            "en": "Crossroads without signs or markings: nobody has priority. In the Netherlands traffic from the right goes first."
+          },
+          {
+            "nl": "Voetgangers: bij het afslaan geef je voorrang aan voetgangers die oversteken of willen oversteken; op een zebrapad altijd.",
+            "en": "Pedestrians: when turning you give way to pedestrians crossing or waiting to cross; on a zebra crossing always."
+          },
+          {
+            "nl": "Hulpdiensten: maak ruimte, maar niet door de wet te overtreden.",
+            "en": "Emergency vehicles: make room, but not by breaking the law."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren: niet binnen 10 m van een kruising (Highway Code), en nooit op de zigzagstrepen bij een oversteekplaats. In Nederland: 5 m.",
+            "en": "Parking: not within 10 m of a junction (Highway Code), and never on the zig-zag lines at a crossing. In the Netherlands: 5 m."
+          }
+        ]
+      }
+    },
+    "ie": {
+      "name": {
+        "nl": "Ierland",
+        "en": "Ireland"
+      },
+      "title": {
+        "nl": "In Ierland",
+        "en": "In Ireland"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels. In Ierland rijd je links.",
+        "en": "For comparison only. The CBR exam is only about the Dutch rules. In Ireland you drive on the left."
+      },
+      "why": {
+        "right": {
+          "nl": "Ierland: op een kruispunt van gelijke wegen gaat verkeer van rechts voor — net als hier, al rijden ze links. Eindigt jouw weg op het kruispunt, dan geef je voorrang aan alle verkeer op de andere weg.",
+          "en": "Ireland: at a junction of equal roads, traffic from the right goes first — like here, even though they drive on the left. If your road ends at the junction, you give way to all traffic on the other road."
+        },
+        "left": {
+          "nl": "Ierland: wie rechtsaf gaat, geeft voorrang aan tegemoetkomend verkeer dat rechtdoor gaat of linksaf slaat (gespiegeld).",
+          "en": "Ireland: turning right, you give way to oncoming traffic going straight on or turning left (mirrored)."
+        },
+        "haai": {
+          "nl": "Ierland: een Yield-bord betekent hetzelfde: voorrang geven, zo nodig stoppen.",
+          "en": "Ireland: a Yield sign means the same: give way, stop if needed."
+        },
+        "stop": {
+          "nl": "Ierland: helemaal stoppen en dan voorrang geven aan de hoofdweg — hetzelfde.",
+          "en": "Ireland: stop completely, then give way to traffic on the major road — the same."
+        },
+        "unpaved": {
+          "nl": "Ierland kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "Ireland has no rule that paved roads go before unpaved ones."
+        },
+        "exit": {
+          "nl": "Ierland: hetzelfde — vanaf een privéterrein geef je voorrang aan verkeer uit beide richtingen.",
+          "en": "Ireland: the same — coming from private property, you give way to traffic in both directions."
+        },
+        "ped": {
+          "nl": "Ierland: op een zebrapad geef je voetgangers voorrang — hetzelfde.",
+          "en": "Ireland: you give way to pedestrians on a zebra crossing — the same."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "Ierland: 120 km/u op snelwegen, 100 op nationale wegen, 80 op regionale wegen, 60 op lokale plattelandswegen (sinds februari 2025) en 50 in de bebouwde kom. Er worden sinds 2025 stap voor stap limieten verlaagd.",
+          "en": "Ireland: 120 km/h on motorways, 100 on national roads, 80 on regional roads, 60 on rural local roads (since February 2025) and 50 in built-up areas. Limits are being lowered step by step since 2025."
+        },
+        "parkJunction": {
+          "nl": "Ierland: niet parkeren binnen 5 m van een kruispunt — precies als in Nederland.",
+          "en": "Ireland: no parking within 5 m of a junction — exactly like the Netherlands."
+        },
+        "stopCrossing": {
+          "nl": "Ierland: niet parkeren 15 m vóór en 5 m na een voetgangersoversteekplaats of verkeerslicht; op een zebrapad voorrang aan voetgangers.",
+          "en": "Ireland: no parking 15 m before and 5 m after a pedestrian crossing or traffic lights; on a zebra crossing, give way to pedestrians."
+        },
+        "alcohol": {
+          "nl": "Ierland: 50 mg per 100 ml (0,5 promille), en 20 mg (0,2 promille) voor leerlingen, beginners en beroepschauffeurs — bijna precies als in Nederland.",
+          "en": "Ireland: 50 mg per 100 ml (0.5 per mille), and 20 mg (0.2 per mille) for learner, novice and professional drivers — almost exactly like the Netherlands."
+        },
+        "overtakeRight": {
+          "nl": "Ierland (links rijden): links inhalen alleen langs iemand die rechtsaf aangeeft, of in langzaam verkeer als de rijstrook rechts van je langzamer gaat.",
+          "en": "Ireland (driving on the left): overtaking on the left only past someone signalling right, or in slow traffic when the lane to your right moves more slowly."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Links rijden: in Ierland rijd je links en haal je rechts in.",
+            "en": "Driving on the left: in Ireland you drive on the left and overtake on the right."
+          },
+          {
+            "nl": "Alcohol: 0,5 promille, en 0,2 voor leerlingen, beginners en beroepschauffeurs — bijna hetzelfde als in Nederland.",
+            "en": "Alcohol: 0.5 per mille, and 0.2 for learners, novices and professional drivers — almost the same as the Netherlands."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: 120 snelweg, 100 nationale weg, 80 regionale weg, 60 lokale plattelandsweg, 50 bebouwde kom — net als hier een vaste limiet per soort weg.",
+            "en": "Speed: 120 motorway, 100 national road, 80 regional road, 60 rural local road, 50 built-up area — like here, a fixed limit per type of road."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Kruispunt van gelijke wegen: verkeer van rechts gaat voor, net als in Nederland. Op een T-splitsing geeft de weg die ophoudt voorrang.",
+            "en": "Junction of equal roads: traffic from the right goes first, like in the Netherlands. At a T-junction the road that ends gives way."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren: niet binnen 5 m van een kruispunt — hetzelfde als hier.",
+            "en": "Parking: not within 5 m of a junction — the same as here."
+          }
+        ]
+      }
+    },
+    "nsw": {
+      "name": {
+        "nl": "New South Wales (Australië)",
+        "en": "New South Wales (Australia)"
+      },
+      "title": {
+        "nl": "In New South Wales",
+        "en": "In New South Wales"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels. In Australië rijd je links; de regels verschillen een beetje per staat.",
+        "en": "For comparison only. The CBR exam is only about the Dutch rules. In Australia you drive on the left; rules differ a little per state."
+      },
+      "why": {
+        "right": {
+          "nl": "NSW: op een kruispunt zonder borden geeft wie afslaat voorrang aan verkeer van rechts (en rechtsaf ook aan tegemoetkomend verkeer). Op een T-kruising geeft de weg die ophoudt voorrang aan de doorgaande weg.",
+          "en": "NSW: at an intersection without signs, a turning driver gives way to vehicles on the right (and turning right, also to oncoming traffic). At a T-intersection the road that ends gives way to the road that continues."
+        },
+        "left": {
+          "nl": "NSW (gespiegeld): wie rechtsaf gaat, geeft voorrang aan tegemoetkomend verkeer dat rechtdoor gaat of linksaf slaat.",
+          "en": "NSW (mirrored): turning right, you give way to oncoming vehicles going straight on or turning left."
+        },
+        "haai": {
+          "nl": "NSW: een Give Way-bord of -streep werkt hetzelfde.",
+          "en": "NSW: a Give Way sign or line works the same."
+        },
+        "stop": {
+          "nl": "NSW: helemaal stoppen en voorrang geven — hetzelfde.",
+          "en": "NSW: stop completely and give way — the same."
+        },
+        "unpaved": {
+          "nl": "NSW kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "NSW has no rule that paved roads go before unpaved ones."
+        },
+        "ped": {
+          "nl": "NSW: bij het afslaan geef je voorrang aan voetgangers die de weg oversteken waar je in gaat — hetzelfde als hier.",
+          "en": "NSW: when turning, you give way to pedestrians crossing the road you turn into — the same as here."
+        },
+        "nood": {
+          "nl": "NSW: ga uit de weg voor een hulpdienst (meestal naar links). Rijd je langs een stilstaande hulpdienst met zwaailichten, dan max. 40 km/u op wegen tot 80 km/u.",
+          "en": "NSW: get out of the way of an emergency vehicle (usually to the left). Passing a stopped one with flashing lights: slow to 40 km/h on roads up to 80 km/h."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "NSW: zonder borden 50 km/u in de bebouwde kom en 100 km/u daarbuiten. Leerlingen en P1-rijders mogen nooit harder dan 90.",
+          "en": "NSW: without signs 50 km/h in built-up areas and 100 km/h elsewhere. Learner and P1 drivers may never go faster than 90."
+        },
+        "parkJunction": {
+          "nl": "NSW: niet parkeren binnen 10 m van een kruispunt zonder verkeerslichten, en 20 m bij verkeerslichten. Nederland: 5 m.",
+          "en": "NSW: no parking within 10 m of an intersection without traffic lights, and 20 m with traffic lights. Netherlands: 5 m."
+        },
+        "stopCrossing": {
+          "nl": "NSW: niet stoppen op een voetgangersoversteekplaats en ook niet 20 m ervoor of 10 m erna.",
+          "en": "NSW: no stopping on a pedestrian crossing, nor 20 m before or 10 m after it."
+        },
+        "alcohol": {
+          "nl": "NSW: onder 0,05 (0,5 promille) voor de meeste bestuurders; nul voor leerlingen en P-rijders (voorlopig rijbewijs).",
+          "en": "NSW: under 0.05 (0.5 per mille) for most drivers; zero for learner and provisional (P) drivers."
+        },
+        "overtakeRight": {
+          "nl": "NSW (links rijden): links inhalen mag op wegen met meerdere rijstroken, en langs een voertuig dat rechtsaf gaat of stilstaat.",
+          "en": "NSW (driving on the left): overtaking on the left is allowed on multi-lane roads, and past a vehicle turning right or stopped."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Links rijden: in heel Australië rijd je links.",
+            "en": "Driving on the left: in all of Australia you drive on the left."
+          },
+          {
+            "nl": "Alcohol: onder 0,5 promille, en nul voor leerlingen en P-rijders. In Nederland: 0,5, en 0,2 voor beginners.",
+            "en": "Alcohol: under 0.5 per mille, and zero for learner and P drivers. In the Netherlands: 0.5, and 0.2 for new drivers."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: zonder borden 50 in de bebouwde kom, 100 daarbuiten.",
+            "en": "Speed: without signs 50 in built-up areas, 100 elsewhere."
+          },
+          {
+            "nl": "Rood licht: linksaf door rood alleen waar een bord 'left turn on red permitted after stopping' staat — eerst stoppen. Verder nooit door rood, net als hier.",
+            "en": "Red light: turning left on red only where a 'left turn on red permitted after stopping' sign is — stop first. Otherwise never through red, like here."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Kruispunt zonder borden: wie afslaat geeft voorrang aan verkeer van rechts; op een T-kruising gaat de doorgaande weg voor. In Nederland gaat al het verkeer van rechts voor, ook op een T-splitsing.",
+            "en": "Intersection without signs: turning drivers give way to the right; at a T-intersection the continuing road goes first. In the Netherlands all traffic from the right goes first, also at a T-junction."
+          },
+          {
+            "nl": "Hulpdiensten: uit de weg gaan; langs een stilstaande met zwaailichten max. 40 km/u (op wegen tot 80).",
+            "en": "Emergency vehicles: get out of the way; past a stopped one with flashing lights max. 40 km/h (on roads up to 80)."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren: niet binnen 10 m van een kruispunt (20 m bij verkeerslichten). In Nederland: 5 m.",
+            "en": "Parking: not within 10 m of an intersection (20 m with traffic lights). In the Netherlands: 5 m."
+          }
+        ]
+      }
+    },
+    "nz": {
+      "name": {
+        "nl": "Nieuw-Zeeland",
+        "en": "New Zealand"
+      },
+      "title": {
+        "nl": "In Nieuw-Zeeland",
+        "en": "In New Zealand"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Het CBR-examen gaat alleen over de Nederlandse regels. In Nieuw-Zeeland rijd je links.",
+        "en": "For comparison only. The CBR exam is only about the Dutch rules. In New Zealand you drive on the left."
+      },
+      "why": {
+        "right": {
+          "nl": "Nieuw-Zeeland: wie afslaat, geeft voorrang aan verkeer dat niet afslaat; op een T-kruising geeft de weg die ophoudt voorrang. Alleen als niets anders beslist: voorrang aan verkeer van rechts.",
+          "en": "New Zealand: if you're turning, give way to traffic that isn't turning; at a T-intersection the road that ends gives way. Only if nothing else decides: give way to traffic from the right."
+        },
+        "left": {
+          "nl": "Nieuw-Zeeland: rechtsaf geef je voorrang aan tegemoetkomend verkeer — ook aan wie linksaf gaat.",
+          "en": "New Zealand: turning right, you give way to oncoming traffic — also to vehicles turning left."
+        },
+        "haai": {
+          "nl": "Nieuw-Zeeland: een Give Way-bord werkt hetzelfde. Wie een stopbord heeft, geeft voorrang aan wie een Give Way-bord heeft.",
+          "en": "New Zealand: a Give Way sign works the same. A driver at a stop sign gives way to one at a give way sign."
+        },
+        "stop": {
+          "nl": "Nieuw-Zeeland: stoppen en voorrang geven — hetzelfde.",
+          "en": "New Zealand: stop and give way — the same."
+        },
+        "unpaved": {
+          "nl": "Nieuw-Zeeland kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "New Zealand has no rule that paved roads go before unpaved ones."
+        },
+        "exit": {
+          "nl": "Nieuw-Zeeland: hetzelfde — wie een uitrit (ook van een supermarkt) verlaat, geeft voorrang aan alle verkeer op de weg.",
+          "en": "New Zealand: the same — leaving a driveway (also a supermarket's), you give way to all traffic on the road."
+        },
+        "nood": {
+          "nl": "Nieuw-Zeeland: ga aan de kant, stop als het nodig is en laat de hulpdienst erlangs.",
+          "en": "New Zealand: pull over, stop if necessary and let the emergency vehicle pass."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "Nieuw-Zeeland: zonder borden 50 km/u in de stad en 100 km/u op de open weg; sommige wegen 110.",
+          "en": "New Zealand: without signs 50 km/h in towns and 100 km/h on the open road; some roads 110."
+        },
+        "parkJunction": {
+          "nl": "Nieuw-Zeeland: niet parkeren dichter dan 6 m bij een kruispunt. Nederland: 5 m.",
+          "en": "New Zealand: no parking closer than 6 m to an intersection. Netherlands: 5 m."
+        },
+        "stopCrossing": {
+          "nl": "Nieuw-Zeeland: niet parkeren dichter dan 6 m vóór een voetgangersoversteekplaats.",
+          "en": "New Zealand: no parking closer than 6 m on the approach side of a pedestrian crossing."
+        },
+        "alcohol": {
+          "nl": "Nieuw-Zeeland: vanaf 20 jaar 250 µg per liter adem of 50 mg per 100 ml bloed (0,5 promille); onder de 20: nul.",
+          "en": "New Zealand: from age 20, 250 µg per litre of breath or 50 mg per 100 ml of blood (0.5 per mille); under 20: zero."
+        },
+        "overtakeRight": {
+          "nl": "Nieuw-Zeeland (links rijden): links passeren mag in een aparte rijstrook, bijvoorbeeld op een kruispunt met meerdere stroken, of langs iemand die rechtsaf gaat.",
+          "en": "New Zealand (driving on the left): passing on the left is allowed in a separate lane, for example at an intersection with several lanes, or past someone turning right."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Links rijden: in Nieuw-Zeeland rijd je links.",
+            "en": "Driving on the left: in New Zealand you drive on the left."
+          },
+          {
+            "nl": "Alcohol: 0,5 promille vanaf 20 jaar, nul daaronder — op leeftijd, niet op rijervaring zoals in Nederland.",
+            "en": "Alcohol: 0.5 per mille from age 20, zero below — by age, not by driving experience as in the Netherlands."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: zonder borden 50 in de stad, 100 op de open weg.",
+            "en": "Speed: without signs 50 in towns, 100 on the open road."
+          },
+          {
+            "nl": "Rood licht betekent altijd stoppen — ook niet linksaf door rood. Net als hier.",
+            "en": "A red light always means stop — no turning left on red either. Like here."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Voorrangsregels: wie afslaat geeft voorrang aan wie niet afslaat, de doorgaande weg van een T-kruising gaat voor, en pas als niets beslist: rechts gaat voor. In Nederland is 'rechts gaat voor' de hoofdregel.",
+            "en": "Give way rules: turning traffic gives way to traffic that isn't turning, the continuing road of a T-intersection goes first, and only if nothing decides: right goes first. In the Netherlands 'right goes first' is the main rule."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren: niet dichter dan 6 m bij een kruispunt. In Nederland: 5 m.",
+            "en": "Parking: not closer than 6 m to an intersection. In the Netherlands: 5 m."
+          }
+        ]
+      }
+    },
+    "order": [
+      "tn",
+      "on",
+      "uk",
+      "ie",
+      "nsw",
+      "nz"
+    ]
   }
 }

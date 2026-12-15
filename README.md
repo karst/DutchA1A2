@@ -254,6 +254,11 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 - CBR — exam format (50 questions, 30 minutes, 44 to pass) — [cbr.nl](https://www.cbr.nl/). No CBR questions or pictures are used.
 - Rijksoverheid / Openbaar Ministerie — alcohol limits and novice drivers.
 - Tennessee Code Annotated, title 55 (§ 55-8-110, -118, -128, -129, -131, -132, -134, -152, -160; § 55-10-401) — [law.justia.com](https://law.justia.com/codes/tennessee/title-55/chapter-8/), [tn.gov](https://www.tn.gov/) — optional comparison.
+- Ontario — [Official MTO Driver's Handbook](https://www.ontario.ca/document/official-mto-drivers-handbook), Highway Traffic Act s.128, ontario.ca pages on impaired driving, emergency vehicles and pedestrian crossovers — optional comparison.
+- United Kingdom — [The Highway Code](https://www.gov.uk/guidance/the-highway-code) (rules 146, 163, 219, 243, 268, H2), [gov.uk/drink-drive-limit](https://www.gov.uk/drink-drive-limit), [gov.uk/speed-limits](https://www.gov.uk/speed-limits) — optional comparison.
+- Ireland — [Road Traffic (Traffic and Parking) Regulations 1997](https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html) (arts. 8, 10, 36), [gov.ie](https://www.gov.ie/), [rsa.ie](https://www.rsa.ie/) — optional comparison.
+- New South Wales — [Road Rules 2014](https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-758), [nsw.gov.au](https://www.nsw.gov.au/driving-boating-and-transport), [transport.nsw.gov.au](https://www.transport.nsw.gov.au/roadsafety) — optional comparison.
+- New Zealand — [Land Transport (Road User) Rule 2004](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/latest/), [NZTA Road Code](https://www.nzta.govt.nz/roadcode/), transport.govt.nz, police.govt.nz — optional comparison.
 
 ### Dictionary, crossword and Duolingo import
 - [FreeDict](https://freedict.org/) Dutch–English dictionary (nld-eng 0.2, from [github.com/freedict/fd-dictionaries](https://github.com/freedict/fd-dictionaries)) — GNU General Public License 2.0 or later. Converted to `public/data/freedict-nl-en.json` by `tools/build_dictionary.py`; that file stays under the GPL. Used as the fallback part of the dictionary after our own lesson words.
