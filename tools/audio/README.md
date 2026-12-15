@@ -15,3 +15,9 @@ python3 process.py <recording.wav> <lines.txt> <public/audio/folder> <native|acc
 Pieces are grouped into lines by `align.py` (cuts at the longest pauses; spoken titles at the start are skipped automatically).
 - **Spelled words** (B-A-K-K-E-R): every letter is its own piece. `--merge 0.6` joins pieces less than 0.6 s apart (after dropping breaths), so a spelled word stays one clip. Pauses between lines should be longer than that.
 - **Manual grouping:** `--groups 13x1,3,4x1,2` = pieces per line in order, for dialogues with long pauses inside a line. List the pieces first (see process.py) and check the durations.
+
+## Noise reduction on existing clips (`denoise_existing.py`)
+All clips recorded before lesson 1.15 only had the fan hum removed. On 15 Dec 2026 they got the same noise
+reduction as browser recordings (Audacity-style: 12 dB, sensitivity 6, smoothing 0), with a noise profile per
+session (folder + voice) from the quiet moments of its clips. Room noise went from about −54.6 to −61.9 dBFS
+(lesson 1.15, cleaned in Audacity: −62.7); speech level and high frequencies unchanged. 1.15 was skipped.
