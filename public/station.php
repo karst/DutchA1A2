@@ -30,7 +30,7 @@ page_start('Op tijd! · Travel game', [
     'og_image'    => 'station',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/station.css'],
     'scripts'     => ['/assets/js/station-core.js', '/assets/js/station-trein.js', '/assets/js/station-schiphol.js',
-                      '/assets/js/station-bus.js', '/assets/js/station-rit.js', '/assets/js/station.js'],
+                      '/assets/js/station-bus.js', '/assets/js/station-rit.js', '/assets/js/station-reizen.js', '/assets/js/station.js'],
     'unlock'      => 'station',
 ]);
 ?>

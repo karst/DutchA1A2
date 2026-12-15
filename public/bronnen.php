@@ -152,7 +152,11 @@ page_start('Bronnen · Sources', [
           </li>
           <li class="card">
             <b class="title-medium"><a href="https://ocp.ns.nl/caas/v1/media/195582/data/1947740bc771f6d9e7c9e97a18053f49/lijnnummers-2027-download.pdf">NS lijnnummers 2027</a></b>
-            <span class="body-medium en">The real train line numbers (IC5, S44 …) and routes from the 2027 timetable, in use since 13 December 2026. Only the main stops are shown; the platforms in the game are made up.</span>
+            <span class="body-medium en">The real train line numbers (IC5, S44 …) and routes from the 2027 timetable, in use since 13 December 2026. The random journeys use the full stop order of the lines they ride; times between stations and platforms outside Utrecht Centraal and Groningen are estimates.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium"><span lang="nl">Pretparken</span> · Amusement parks</b>
+            <span class="body-medium en">How to get there, from the parks' own pages: <a href="https://www.walibi.nl/en/route">Walibi Holland</a> (bus 247, the Walibi Express, from Harderwijk station) and <a href="https://www.efteling.com/nl/adres-route/openbaar-vervoer">Efteling</a> (buses 300, 301, 136 and 800 from 's-Hertogenbosch). Stops from Wikipedia (<a href="https://en.wikipedia.org/wiki/Harderwijk_railway_station">Harderwijk</a>, <a href="https://en.wikipedia.org/wiki/%27s-Hertogenbosch_railway_station">'s-Hertogenbosch</a>) and <a href="https://moovitapp.com/">Moovit</a>. Stop letters and bus times are estimates. Not affiliated with Walibi, Efteling, Arriva or any bus company.</span>
           </li>
           <li class="card">
             <b class="title-medium"><a href="https://news.schiphol.com/how-your-gate-number-is-selected/">Schiphol</a></b>

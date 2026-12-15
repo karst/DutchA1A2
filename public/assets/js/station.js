@@ -281,63 +281,83 @@
     if (!J) { $(".st-start").hidden = false; $(".st-start span").textContent = "Nieuwe rit · New trip"; }
   }
 
-  /* ---------------- journeys ---------------- */
-  const legName = (leg) => {
-    const s = SCENES[leg.loc];
-    if (leg.loc === "trein") return leg.arriveOn ? `Overstappen: trein naar ${leg.dest}` : `Trein naar ${leg.dest}`;
-    if (leg.loc === "treinrit") return `In de trein naar ${leg.to}`;
-    if (leg.loc === "busrit") return `Bus ${DATA.locations.busrit.lines[0].nr} naar ${leg.to}`;
-    if (leg.loc === "schiphol") return "Naar de gate";
-    if (leg.loc === "bus") return `Bus naar ${leg.to}`;
-    return `${s.nl}${s === SCENES.metro ? " " + DATA.locations.metro.line : ""} naar ${leg.to.replace(" Centrumzijde", "")}`;
-  };
+  /* ---------------- journeys (random: station-reizen.js) ---------------- */
+  const JR = OT.journey;
+  const legName = (leg) => JR.legName(leg);
+  const RAIL = (DATA.locations.treinrit || {}).lines || [];
   function startJourney(def, lv) {
-    J = { def, idx: 0, lv, misses: 0, clock: U.niceTime(60 * U.rnd(8 * 60, 15 * 60)), log: [] };
+    if (!def) return;
+    J = { def, idx: 0, lv, misses: 0, clock: def.start, log: [], lastTrain: null };
     J.begin = J.clock;
     $(".st-journeys").hidden = true; root.classList.remove("is-picking");
     runLeg();
   }
   function runLeg() {
-    const leg = J.def.legs[J.idx];
+    const leg = J.def.legs[J.idx], last = J.idx === J.def.legs.length - 1;
     scene = SCENES[leg.loc];
     level = scene.levels.find((l) => l.id === J.lv) || scene.levels[0];
-    $(".st-intro").textContent = `${J.def.story.en} ${scene.intro}`;
+    $(".st-intro").textContent = leg.loc === "trein" ? `${leg.station}. Listen to the announcements and get to the right platform before your train leaves.` : scene.intro;
     $(".st-level-info").textContent = level.info;
     setHelp();
     drawStrip();
-    newRound({ start: J.clock, dest: leg.loc === "bus" ? leg.to : leg.dest, from: leg.from, to: leg.to, ride: leg.ride, walk: leg.walk,
-      station: leg.station, force: leg.force, aboard: leg.aboard, arriveOn: leg.arriveOn });
+    // in the train: the line you actually got on (the station may have given you another one than planned)
+    let line = leg.line;
+    if (leg.loc === "treinrit" && J.lastTrain) {
+      const L = RAIL.find((x) => x.nr === J.lastTrain.line);
+      if (L && L.stops.includes(leg.from) && L.stops.includes(leg.to)) line = L.nr;
+    }
+    newRound({ start: J.clock, dest: leg.dest, from: leg.from, to: leg.to, ride: leg.ride || 0, walk: last ? J.def.endWalk : 0,
+      station: leg.station, force: leg.force, aboard: leg.aboard || leg.loc === "treinrit", arriveOn: leg.arriveOn,
+      prefer: leg.prefer, rail: leg.rail, noTransfer: true, line });
     $(".st-start span").textContent = J.idx ? "Verder · Continue" : "Start";
   }
   function drawStrip() {
     const s = $(".st-jstrip"); s.hidden = !J; s.replaceChildren();
     if (!J) return;
+    const d = J.def;
     const title = U.make("div", "st-jstrip__title");
-    title.append(U.make("b", "title-medium", J.def.nl), U.make("span", "body-medium en", ` · ${J.def.en}`));
+    title.append(U.make("b", "title-medium", d.nl), U.make("span", "body-medium en", ` · ${d.en} · ${U.hhmm(J.begin)}`));
     title.querySelector("b").lang = "nl";
+    const story = U.make("p", "body-medium st-jstrip__story");
+    const snl = U.make("span", "", d.story.nl); snl.lang = "nl";
+    story.append(snl);
+    if (J.lv < 3) story.append(U.make("span", "en", ` ${d.story.en}`));
+    const parts = [title, story];
+    if (d.tip) {
+      const tip = U.make("p", "body-medium st-jstrip__tip");
+      tip.innerHTML = U.ICON("info");
+      const txt = U.make("span", "");
+      const tnl = U.make("span", "", d.tip.nl); tnl.lang = "nl"; txt.append(tnl);
+      if (J.lv < 3) txt.append(U.make("span", "en", ` ${d.tip.en}`));
+      tip.append(txt);
+      parts.push(tip);
+    }
+    // level 1 shows the whole route; from level 2 you only see the legs you have reached
     const ol = U.make("ol", "st-jstrip__legs");
-    J.def.legs.forEach((leg, i) => {
+    d.legs.forEach((leg, i) => {
+      const hidden = J.lv > 1 && i > J.idx;
       const li = U.make("li", i < J.idx ? "is-done" : i === J.idx ? "is-now" : "");
-      li.innerHTML = U.ICON(i < J.idx ? "check" : SCENES[leg.loc].icon);
-      const t = U.make("span", "", legName(leg)); t.lang = "nl"; li.append(t);
+      li.innerHTML = U.ICON(i < J.idx ? "check" : hidden ? "route" : SCENES[leg.loc].icon);
+      const t = U.make("span", "", hidden ? "…" : legName(leg)); t.lang = "nl"; li.append(t);
       ol.append(li);
     });
     const quit = U.make("button", "btn btn--text btn--sm state-layer"); quit.type = "button"; quit.innerHTML = `${U.ICON("close")} <span>Stoppen · Quit</span>`;
     quit.addEventListener("click", () => { stop(); J = null; setTab("reizen"); });
-    s.append(title, ol, quit);
+    s.append(...parts, ol, quit);
   }
   function journeyResult(res, box, btn) {
-    const leg = J.def.legs[J.idx];
     if (!res.ok) {
       btn("Opnieuw · Try again (the next one)", "replay", () => { J.misses++; J.clock = res.retry || R.time + 600; runLeg(); start(); });
       return;
     }
+    if (res.train) J.lastTrain = res.train;
     J.idx++;
     if (J.idx < J.def.legs.length) {
       const next = J.def.legs[J.idx];
-      J.clock = res.arrive + 60 * (next.walk || 4);
-      box.append(U.make("p", "body-medium st-result__next", `Je komt om ${U.hhmm(res.arrive)} aan · You arrive at ${U.hhmm(res.arrive)}. Volgende · Next: ${legName(next)}.`));
-      btn(`Verder · Continue: ${legName(next)}`, "arrow_forward", () => { runLeg(); start(); });
+      J.clock = res.arrive + 60 * (next.walk || 0);
+      const nextName = J.lv > 1 ? "" : ` Volgende · Next: ${legName(next)}.`;
+      box.append(U.make("p", "body-medium st-result__next", `Je komt om ${U.hhmm(res.arrive)} aan · You arrive at ${U.hhmm(res.arrive)}.${nextName}`));
+      btn(J.lv > 1 ? "Verder · Continue" : `Verder · Continue: ${legName(next)}`, "arrow_forward", () => { runLeg(); start(); });
       drawStrip();
       return;
     }
@@ -346,18 +366,20 @@
     card.innerHTML = U.ICON("emoji_events", "icon st-done__icon");
     const t = U.make("div");
     const end = res.fly ? `je vliegt om ${U.hhmm(arrive)} · your plane leaves at ${U.hhmm(arrive)}` : `aangekomen om ${U.hhmm(arrive)} · arrived at ${U.hhmm(arrive)}`;
-    t.append(U.make("b", "title-large", res.fly ? "Goede vlucht! · Have a good flight!" : "Aangekomen! · You made it!"),
+    const head = res.fly ? "Goede vlucht! · Have a good flight!" : J.def.arrive ? `${J.def.arrive.nl} · ${J.def.arrive.en}` : "Aangekomen! · You made it!";
+    t.append(U.make("b", "title-large", head),
       U.make("span", "body-medium", `Vertrokken om ${U.hhmm(J.begin)} · Left at ${U.hhmm(J.begin)}; ${end}. ` +
         (J.misses ? `${J.misses}× gemist · missed ${J.misses}×.` : "Niets gemist! · Nothing missed!")));
     card.append(t); box.append(card);
     J.idx = J.def.legs.length; drawStrip();
-    btn("Nog een reis · Another journey", "route", () => { J = null; setTab("reizen"); });
+    const lv = J.lv;
+    btn("Nog een reis · Another journey", "route", () => { stop(); startJourney(JR.make(lv), lv); });
   }
   function drawJourneys() {
     const box = $(".st-journeys"); box.replaceChildren();
-    box.append(U.make("p", "body-large en", "Travel from door to door: each journey chains places together, and the clock keeps running between them."));
+    box.append(U.make("p", "body-large en", "Travel from door to door. Every journey is new: where you live, where you go and why are picked at random — sometimes you're on your way back home. The route uses the real lines; at the start you get the information you would have in real life."));
     const lvRow = U.make("div", "st-levels st-levels--3"); lvRow.setAttribute("role", "group"); lvRow.setAttribute("aria-label", "Moeilijkheid · Difficulty");
-    const LV = [{ id: 1, nl: "Makkelijk", en: "Easy" }, { id: 2, nl: "Normaal", en: "Normal" }, { id: 3, nl: "Moeilijk", en: "Hard", unlock: "station-3" }];
+    const LV = [{ id: 1, nl: "Makkelijk", en: "Easy: you see the whole route" }, { id: 2, nl: "Normaal", en: "Normal: only the tip, one leg at a time" }, { id: 3, nl: "Moeilijk", en: "Hard: Dutch only", unlock: "station-3" }];
     let chosen = J ? J.lv : 1;
     LV.forEach((l) => {
       const b = levelButton(l, l.unlock);
@@ -366,22 +388,20 @@
       lvRow.append(b);
     });
     box.append(lvRow);
-    const grid = U.make("div", "st-jcards");
-    DATA.journeys.forEach((def) => {
-      const c = U.make("button", "card card--interactive st-jcard state-layer"); c.type = "button";
-      c.innerHTML = `<span class="st-jcard__icon">${U.ICON(def.icon)}</span>`;
-      const body = U.make("span", "st-jcard__body");
-      const h = U.make("b", "title-large", def.nl); h.lang = "nl";
-      const story = U.make("span", "body-medium", def.story.nl); story.lang = "nl";
-      body.append(h, U.make("span", "body-medium en", def.en), story);
-      const legs = U.make("span", "st-jcard__legs");
-      def.legs.forEach((leg, i) => { legs.insertAdjacentHTML("beforeend", (i ? U.ICON("chevron_right", "icon st-jcard__sep") : "") + U.ICON(SCENES[leg.loc].icon)); });
-      body.append(legs);
-      c.append(body);
-      c.addEventListener("click", () => startJourney(def, chosen));
-      grid.append(c);
+    const go = U.make("button", "card card--interactive st-jcard st-jcard--new state-layer"); go.type = "button";
+    go.innerHTML = `<span class="st-jcard__icon">${U.ICON("route")}</span>`;
+    const body = U.make("span", "st-jcard__body");
+    const h = U.make("b", "title-large", "Nieuwe reis"); h.lang = "nl";
+    body.append(h, U.make("span", "body-medium en", "New journey — a surprise"));
+    const kinds = U.make("span", "st-jcard__legs");
+    (DATA.reizen ? DATA.reizen.scenarios : []).forEach((sc) => {
+      const k = U.make("span", "st-jcard__kind"); k.innerHTML = U.ICON(sc.icon);
+      const n = U.make("span", "body-small", sc.nl); n.lang = "nl"; k.append(n); kinds.append(k);
     });
-    box.append(grid);
+    body.append(kinds);
+    go.append(body);
+    go.addEventListener("click", () => startJourney(JR.make(chosen), chosen));
+    box.append(go);
     if (window.LeerNL && window.LeerNL.refreshPoints) window.LeerNL.refreshPoints();
   }
 
@@ -455,7 +475,8 @@
     if (R && R.lastAnn) showSub(R.lastAnn, false);
   });
 
-  window.LeerNLStation = { get round() { return R; }, get scene() { return scene && scene.id; }, get journey() { return J; } };   // read-only peek for tests
+  window.LeerNLStation = { get round() { return R; }, get scene() { return scene && scene.id; }, get journey() { return J; },   // read-only peek for tests
+    journeyWith: (lv, want) => { setTab("reizen"); startJourney(JR.make(lv, want), lv); } };
   const first = location.hash.slice(1);
   setTab([...ORDER, "reizen"].includes(first) ? first : "trein");
 })();

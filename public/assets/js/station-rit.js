@@ -41,11 +41,14 @@
           groups.get(key).lines.push(L);
         }
       }
-      return U.shuffle([...groups.values()]).map((g, k) => {
+      const named = (D.namedAt || []).includes(stop);              // a bus station: every stop (halte) has its letter
+      const list = named ? [...groups.values()].sort((a, b) => (a.lines[0].track < b.lines[0].track ? -1 : 1)) : U.shuffle([...groups.values()]);
+      return list.map((g, k) => {
         const ends = [...new Set(g.lines.map((L) => endOf(L, g.dir)))];
         const nrs = [...new Set(g.lines.map((L) => L.nr))];
         const real = (D.perrons || {})[stop];                       // real platform names where we know them (tram B1/B3/B4, H1/H2)
-        return { ...g, n: k + 1, name: real ? real[String(g.dir)] : String(k + 1), label: `${nrs.join(" · ")}  richting ${ends.join(" / ")}` };
+        const name = real ? real[String(g.dir)] : named ? g.lines[0].track : String(k + 1);
+        return { ...g, n: k + 1, name, label: `${nrs.join(" · ")}  richting ${ends.join(" / ")}` };
       });
     }
     const Y0 = 150, GAP = 108;
@@ -55,10 +58,12 @@
       const map = G.map; map.replaceChildren();
       const h = Math.max(470, Y0 + R.plats.length * GAP + 40);
       map.setAttribute("viewBox", `0 0 1000 ${h}`);
-      const title = KIND === "metro" ? "Metrostation" : "Halte";
-      map.setAttribute("aria-label", `${title} ${R.from}`);
+      const named = (D.namedAt || []).includes(R.from);
+      const title = KIND === "metro" ? "Metrostation" : named ? "Busstation" : "Halte";
+      const where = named ? `${D.name} ${R.from}` : R.from;
+      map.setAttribute("aria-label", `${title} ${where}`);
       U.svgEl("rect", { x: 8, y: 18, width: 984, height: 76, rx: 28, class: "st-hall" }, map);
-      U.svgText(map, 500, 64, `${title} ${R.from}`, "st-hall__label", { "text-anchor": "middle" });
+      U.svgText(map, 500, 64, `${title} ${where}`, "st-hall__label", { "text-anchor": "middle" });
       U.svgEl("line", { x1: 120, y1: 94, x2: 120, y2: platY(R.plats.length - 1), class: "st-tunnel" }, map);
       R.plats.forEach((p, k) => {
         const y = platY(k);
@@ -128,7 +133,7 @@
       R.valid = (L, dir) => dir === R.dir && reaches(L, R.from, R.to, dir);
       R.task = level.task === "landmark" && (ST[trip.to] || {}).landmark ? { kind: "landmark", lm: ST[trip.to].landmark } : { kind: "stop" };
       if (opts.aboard) {                                    // journeys: you are already in the train
-        const L = LINES.find((x) => R.valid(x, R.dir));
+        const L = LINES.find((x) => x.nr === opts.line && R.valid(x, R.dir)) || LINES.find((x) => R.valid(x, R.dir));
         R.plats = []; R.vehs = [];
         R.on = { line: L, dir: R.dir, to: endOf(L, R.dir), mine: true };
         R.aboard = true;
@@ -289,7 +294,9 @@
       const nl = valid.length > 1 ? `${valid.slice(0, -1).join(", ")} of ${valid[valid.length - 1]}` : valid[0];
       const en = valid.join(" or ");
       const at = (ST[R.from] || {}).en || R.from;
-      if (R.task.kind === "landmark") G.setTicket({ label: "Waar ga je heen? · Where to?", icon: meta.icon, nl: `Je wilt naar ${R.task.lm.nl}.`, en: `You want to go to ${R.task.lm.en}. Which stop is that? You are at ${at}.` });
+      if (R.aboard) G.setTicket({ label: `Jouw ${VEH} · Your ${VEH_EN}`, icon: meta.icon, nl: `Je zit in de ${R.on.line.nr} naar ${R.on.to}. Stap uit in ${goal}.`,
+        en: `You're on the ${R.on.line.nr} to ${(ST[R.on.to] || {}).en || R.on.to}. Get off at ${goalEn}.` });
+      else if (R.task.kind === "landmark") G.setTicket({ label: "Waar ga je heen? · Where to?", icon: meta.icon, nl: `Je wilt naar ${R.task.lm.nl}.`, en: `You want to go to ${R.task.lm.en}. Which stop is that? You are at ${at}.` });
       else G.setTicket({ label: `Jouw ${VEH} · Your ${VEH_EN}`, icon: meta.icon, nl: `Neem ${VEH} ${nl} naar ${goal}.`, en: `Take ${VEH_EN} ${en} to ${goalEn}. You are at ${at}.` });
       if (R.phase === "ride") return renderRide(G, R, level);
       if (R.aboard) return;
@@ -371,5 +378,12 @@
     note: "Press <b>STOP</b> (de stopknop) after you hear your stop, or the bus drives past. Sometimes another passenger has pressed it already.",
     intro: "Groningen, bus 3. Stand on the right side of the street, then press STOP before your stop." });
   OT.scenes.treinrit = makeScene("treinrit", L.treinrit, { icon: "train", nl: "Trein", en: "Train", hidden: true,
+    note: "Real NS line numbers and stop order (2027 timetable); the times between stations are estimates.",
     intro: "In the train. Listen for 'Volgende station' and get off at the right station." });
+  if (L.bushdw) OT.scenes.bushdw = makeScene("bushdw", L.bushdw, { icon: "directions_bus", nl: "Bus", en: "Bus", hidden: true,
+    note: "Bus 247, the Walibi Express, runs from Harderwijk station to Walibi Holland (on days the park is open). The stop letters and times in this game are estimates.",
+    intro: "Harderwijk station. Find the right bus stop, get on the right bus and listen for your stop." });
+  if (L.busdbs) OT.scenes.busdbs = makeScene("busdbs", L.busdbs, { icon: "directions_bus", nl: "Bus", en: "Bus", hidden: true,
+    note: "Buses 300, 301, 136 and 800 run from 's-Hertogenbosch Centraal Station to the Efteling; 800 is the Efteling express. The stop letters and times in this game are estimates.",
+    intro: "The bus station at 's-Hertogenbosch. Find the right bus stop, get on the right bus and press STOP in time." });
 })();

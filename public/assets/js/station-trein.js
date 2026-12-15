@@ -11,9 +11,67 @@
   const F = D.folder;
   const P = D.pieces;
   const piece = (k, comma = false) => A.p(P[k], F, comma);
-  // Stations: Utrecht Centraal (the main one) and Groningen (journeys). Each has its own platforms and lines.
+  // Stations: Utrecht Centraal (the main one) and Groningen with their real 9292 boards; every other station a journey
+  // leaves from is generated from the rail network (real lines and stop order, estimated minutes, simplified platforms).
+  const RAIL = ((OT.DATA.locations.treinrit || {}).lines) || [];
+  const RZ = OT.DATA.reizen || {};
   const STATIONS = { utrecht: { station: D.station, islands: D.islands, lines: D.lines }, ...(D.more || {}) };
+  const mod = (a, n) => ((a % n) + n) % n;
+  const cum = (L) => L.minutes.reduce((a, m) => (a.push(a[a.length - 1] + m), a), [0]);
+  const goesOn = (L, k, dir) => (dir > 0 ? k < L.stops.length - 1 || L.ends[1] !== L.stops[L.stops.length - 1] : k > 0 || L.ends[0] !== L.stops[0]);
+  // the stops after station k in direction dir, ending with the real end station
+  function after(L, k, dir) {
+    const s = dir > 0 ? L.stops.slice(k + 1) : L.stops.slice(0, k).reverse();
+    const end = L.ends[dir > 0 ? 1 : 0];
+    if (s[s.length - 1] !== end) s.push(end);
+    return s;
+  }
+  // minute past the hour the line leaves station k (fwd/back give one known departure)
+  function depMin(L, k, dir) {
+    const ref = dir > 0 ? L.fwd : L.back;
+    if (!ref) return null;
+    const c = cum(L), last = c[c.length - 1], r = L.stops.indexOf(ref[0]);
+    if (r < 0) return null;
+    return mod(dir > 0 ? ref[1] + c[k] - c[r] : ref[1] + (last - c[k]) - (last - c[r]), 60);
+  }
+  const MAJOR = new Set(["Utrecht Centraal", "Groningen", "Zwolle", "Amersfoort Centraal", "Schiphol Airport", "Amsterdam Zuid", "Amsterdam Centraal",
+    "'s-Hertogenbosch", "Eindhoven Centraal", "Assen", "Almere Centrum", "Lelystad Centrum", "Amsterdam Bijlmer ArenA"]);
+  const mainOf = (L, s) => (L.type === "sprinter" ? s.slice(0, -1).slice(0, 3) : s.slice(0, -1).filter((x) => MAJOR.has(x)).slice(0, 3));
+  function genStation(name) {
+    const lay = (RZ.stations || {})[name] || [["1", "2"]];
+    const tracks = lay.flat(), lines = [], byNext = new Map();
+    RAIL.forEach((L) => {
+      const k = L.stops.indexOf(name); if (k < 0) return;
+      [1, -1].forEach((dir) => {
+        if (!goesOn(L, k, dir)) return;
+        const s = after(L, k, dir);
+        if (!byNext.has(s[0])) byNext.set(s[0], tracks[byNext.size % tracks.length]);   // trains to the same next station share a platform
+        lines.push({ line: L.nr, type: L.type, stops: s, main: mainOf(L, s), min: depMin(L, k, dir), every: L.every, track: byNext.get(s[0]) });
+      });
+    });
+    return { station: name, islands: lay.map((t) => ({ tracks: t })), lines, simplified: true };
+  }
+  // the real boards list main stops only: add every stop of the same line and direction from the rail network
+  function mergeRail(st) {
+    st.lines.forEach((ld) => {
+      const L = RAIL.find((x) => x.nr === ld.line); if (!L) return;
+      const k = L.stops.indexOf(st.station); if (k < 0) return;
+      const last = ld.stops[ld.stops.length - 1];
+      const dir = L.ends[1] === last ? 1 : L.ends[0] === last ? -1 : after(L, k, 1).includes(ld.stops[0]) ? 1 : -1;
+      if (!goesOn(L, k, dir)) return;
+      ld.main = ld.main || ld.stops.slice(0, -1);
+      const a = after(L, k, dir), cut = a.indexOf(last);              // a train that ends early (S61 to Assen) stops there
+      ld.stops = [...new Set([...(cut >= 0 ? a.slice(0, cut) : a.slice(0, -1)), ...ld.stops])];
+    });
+  }
+  Object.values(STATIONS).forEach(mergeRail);
+  const BYNAME = {};
+  Object.entries(STATIONS).forEach(([k, st]) => { BYNAME[st.station] = k; });
+  Object.keys(RZ.stations || {}).forEach((n) => { if (!BYNAME[n]) { STATIONS[n] = genStation(n); BYNAME[n] = n; } });
+  const stationKey = (x) => (STATIONS[x] ? x : BYNAME[x] || (RAIL.some((L) => L.stops.includes(x)) ? (STATIONS[x] = genStation(x), BYNAME[x] = x) : "utrecht"));
+  OT.stationKey = stationKey;
   const DEST = Object.fromEntries(D.destinations.map((d) => [d.nl, d]));
+  Object.entries((OT.DATA.locations.treinrit || {}).stops || {}).forEach(([n, s]) => { if (!DEST[n]) DEST[n] = { nl: n, en: s.en || n }; });
   Object.values(STATIONS).forEach((st) => st.lines.forEach((l) => l.stops.forEach((n) => { if (!DEST[n]) DEST[n] = { nl: n, en: n }; })));
   const dest = (d, comma = false) => { d = typeof d === "string" ? DEST[d] : d; return A.word(d.nl, d.en, F, comma); };
   // NS line numbers (2027 timetable): every line-direction from Utrecht with its main stops; the last stop is where it goes.
@@ -37,7 +95,7 @@
   const HALL_Y = 60, TOP = 132, MID = 376, BOT = 620;
   let islands = [], SPOTS = {}, ALL_TRACKS = [], ST = null;
   function useStation(key) {
-    ST = STATIONS[key] || STATIONS.utrecht;
+    ST = STATIONS[stationKey(key)] || STATIONS.utrecht;
     const n = ST.islands.length;
     islands = ST.islands.map((isl, i) => ({ ...isl, cx: 500 + (i - (n - 1) / 2) * 158 }));
     SPOTS = {};    // "7b" → { x, y, island, side }
@@ -46,7 +104,7 @@
       ["a", "b"].forEach((sec) => { SPOTS[t + sec] = { track: t, sec, island: i, side, x: isl.cx + side * 17, y: sec === "a" ? (TOP + MID) / 2 : (MID + BOT) / 2, tx: isl.cx + side * 54 }; });
     }));
     ALL_TRACKS = islands.flatMap((i) => i.tracks);
-    LDS = ST.lines.map((l, i) => ({ ...l, i, dest: DEST[l.stops[l.stops.length - 1]] }));
+    LDS = ST.lines.map((l, i) => { const e = l.stops[l.stops.length - 1]; return { ...l, i, dest: DEST[e] || (DEST[e] = { nl: e, en: e }) }; });
   }
   useStation("utrecht");
   const WALK = 11;   // map units per game second
@@ -98,17 +156,22 @@
     return { ld, line: ld.line, type: ld.type, dest: ld.dest, track: t, sec: opts.sec || U.pick(["a", "b"]), time, planTime: time, plan: null };
   }
   // Choose the train on your ticket and where you are going. Cancel/transfer need a real alternative line.
-  function chooseTicket(kind, goalWanted, force) {
+  function chooseTicket(kind, goalWanted, force, prefer, railOk, when) {
     if (force) {                                   // a journey can say what goes wrong (e.g. IC17 → travel via Utrecht with IC5)
       const ld = LDS.find((x) => x.line === force.line && serves(x, goalWanted)) || LDS.find((x) => x.line === force.line);
       const alt = LDS.find((x) => x.line === force.alt && serves(x, force.via));
       return { ld, goal: goalWanted, alt, via: force.via };
     }
     for (let n = 0; n < 300; n++) {
-      const ld = U.pick(goalWanted ? LDS.filter((x) => serves(x, goalWanted)) : LDS);
+      const cands = goalWanted ? LDS.filter((x) => serves(x, goalWanted)) : LDS;
+      const best = prefer && prefer.length ? cands.filter((x) => prefer.includes(x.line)) : [];   // journeys: the fastest line(s) of the plan
+      // in a journey you take the first of the fastest trains
+      const soon = when != null && best.length ? best.slice().sort((a, b) => (nextTime(a, when) ?? 1e9) - (nextTime(b, when) ?? 1e9)) : null;
+      const ld = soon && n < 20 ? soon[0] : U.pick(best.length ? best : cands);
+      if (!ld) return null;
       const goal = goalWanted || ld.dest.nl;
       if (kind === "cancel") {
-        const alts = LDS.filter((x) => x.line !== ld.line && serves(x, goal));
+        const alts = LDS.filter((x) => x.line !== ld.line && serves(x, goal) && (!railOk || railOk.includes(x.line)));
         if (!alts.length) continue;
         return { ld, goal, alt: U.pick(alts) };
       }
@@ -129,9 +192,11 @@
     const used = new Set();
     const lead = 60 * (level.id === 1 ? 9 : level.id === 2 ? 8 : 7);
     let kind = opts.force ? opts.force.kind : U.pick(level.events);
-    let pick = chooseTicket(kind, opts.dest, opts.force);
-    if (!pick && kind === "transfer") { kind = "cancel"; pick = chooseTicket(kind, opts.dest); }
-    if (!pick) { kind = "change"; pick = chooseTicket(kind, opts.dest); }
+    if (opts.noTransfer && kind === "transfer") kind = "cancel";       // random journeys keep to their planned route
+    const when = opts.start != null ? opts.start + lead : null;
+    let pick = chooseTicket(kind, opts.dest, opts.force, opts.prefer, opts.rail, when);
+    if (!pick && kind === "transfer") { kind = "cancel"; pick = chooseTicket(kind, opts.dest, null, opts.prefer, opts.rail, when); }
+    if (!pick) { kind = "change"; pick = chooseTicket(kind, opts.dest, null, opts.prefer, opts.rail, when); }
     const from = opts.start != null ? opts.start + lead : 60 * U.rnd(7 * 60, 20 * 60);
     const dep = nextTime(pick.ld, from) || U.niceTime(from + 60 * U.rnd(0, 3));
     const t0 = dep - lead;
@@ -209,7 +274,7 @@
         title: ok ? "Gehaald! · You made it!" : "Trein gemist · Missed it",
         text: ok ? `Je zit in de ${label} · You're on the ${tgt.line} to ${tgt.dest.en}.`
           : `Je trein vertrok van spoor ${tgt.track}${tgt.sec} · Your train left from platform ${tgt.track}${tgt.sec}.` + (nearly ? " (Right track, wrong part — a or b!)" : ""),
-        arrive: tgt.time + 60 * (R.ride + (R.transfer && !R.forced ? 25 : 0)),
+        arrive: tgt.time + 60 * (R.ride + (R.transfer && !R.forced ? 25 : 0)), train: { line: tgt.line, dest: tgt.dest.nl },
         retry: tgt.time + 10 * 60,
       });
     }
@@ -217,7 +282,12 @@
 
   /* ---------------- rendering ---------------- */
   function trainLabel(tr) { return `${tr.type === "intercity" ? "intercity" : "sprinter"} ${tr.line} naar ${tr.dest.nl}`; }
-  const via = (tr) => tr.ld.stops.slice(0, -1);
+  // "via": the main stops; in a journey also your station when this train stops there
+  const via = (tr, goal) => {
+    const v = (tr.ld.main || tr.ld.stops.slice(0, -1)).slice();
+    if (goal && goal !== tr.dest.nl && serves(tr.ld, goal) && !v.includes(goal)) v.push(goal);
+    return v;
+  };
   function render(G, R, level) {
     const t = R.ticket;
     const goal = R.goal !== t.dest.nl ? ` You're going to ${(DEST[R.goal] || {}).en || R.goal}.` : "";
@@ -229,7 +299,7 @@
       let note = "";
       if (live) note = tr.cancelled ? "Rijdt niet" : [tr.changed ? "Spoorwijziging" : "", tr.delay ? `+${tr.delay} min` : ""].filter(Boolean).join(" · ");
       return { mine: tr === R.ticket, cells: [U.hhmm(tr.planTime), { t: tr.line, badge: true, cls: tr.type === "intercity" ? "st-badge--ic" : "st-badge--spr" },
-        { t: tr.dest.nl, sub: via(tr).length ? `via ${via(tr).join(", ")}` : "", nl: true }, { t: plat, hot: live && tr.changed }, { t: note, nl: true, hot: !!note }] };
+        { t: tr.dest.nl, sub: via(tr, R.goal).length ? `via ${via(tr, R.goal).join(", ")}` : "", nl: true }, { t: plat, hot: live && tr.changed }, { t: note, nl: true, hot: !!note }] };
     });
     G.setBoard({ title: "Vertrek · Departures", head: ["Tijd", "Lijn", "Naar", "Spoor", "Opm."], rows,
       note: { live: "This board updates when something changes.", planned: "This board only shows the plan — changes are announced, not shown.", blank: "No platforms on this board. Listen!" }[level.board] });
