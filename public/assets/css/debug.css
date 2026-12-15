@@ -1,7 +1,27 @@
 /* /debug */
-.dbg { display: grid; gap: 16px; }
-.dbg-nav { display: flex; gap: 6px; flex-wrap: wrap; }
-.dbg-card { display: grid; gap: 12px; padding: clamp(16px, 3vw, 24px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container-low); scroll-margin-top: 80px; }
+.dbg { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+/* tabs: Cheats · Opnamestudio · Opnames (same look as the Zinnenmixer tabs) */
+.dbg-tabs { position: sticky; top: 72px; z-index: 10; display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 8px;
+  background: color-mix(in srgb, var(--md-sys-color-surface) 92%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: inset 0 -1px 0 var(--md-sys-color-outline-variant); }
+.dbg-tab { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 6px 8px;
+  border: 0; background: none; cursor: pointer; font: inherit; font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
+.dbg-tab .icon { width: 22px; height: 22px; fill: currentColor; flex: none; }
+.dbg-tab__en { font-weight: 400; }
+.dbg-tab[aria-selected="true"] { color: var(--md-sys-color-primary); }
+.dbg-tab::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
+  background: var(--md-sys-color-primary); transform: scaleX(0); transition: transform .25s ease; }
+.dbg-tab[aria-selected="true"]::after { transform: scaleX(1); }
+.dbg-tab:focus-visible { outline: 2px solid var(--md-sys-color-primary); outline-offset: -4px; border-radius: var(--md-sys-shape-corner-medium); }
+.dbg-panel[hidden] { display: none; }
+.dbg-panel > .lesson-body:first-child { padding-top: 16px; }
+.dbg-panel__hero { padding-top: 16px; }
+@media (max-width: 600px) {
+  .dbg-tab { flex-direction: column; gap: 2px; font-size: .875rem; line-height: 1.2; text-align: center; }
+  .dbg-tab > span { display: grid; }
+  .dbg-tab__en { font-size: .75rem; }
+}
+.dbg-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: clamp(16px, 3vw, 24px); border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container-low); scroll-margin-top: 80px; }
 .dbg-card h2 { margin: 0; display: flex; align-items: center; gap: 8px; }
 .dbg-card h2 .icon { width: 24px; height: 24px; fill: var(--md-sys-color-primary); }
 .dbg-card p { margin: 0; }
@@ -17,10 +37,13 @@
 #opnames { scroll-margin-top: 72px; }
 
 /* ---------------- Opnamestudio ---------------- */
-.studio { display: grid; gap: 16px; }
+.studio { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.studio .btn { white-space: normal; text-align: left; }
+.studio-field { max-width: 100%; }
 .studio-row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
 .studio-field { display: grid; gap: 4px; min-width: 200px; }
-.studio-field select { max-width: 100%; }
+.studio-field select { max-width: 100%; width: 100%; }
+.studio-card { min-width: 0; }
 .studio-check { display: flex; align-items: center; gap: 8px; }
 .studio-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .studio-checks li::before { content: "• "; }
@@ -36,7 +59,29 @@
 .studio-msg[data-kind="ok"] { color: var(--md-sys-color-primary); }
 .studio-card { display: grid; gap: 10px; padding: 20px; border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container); }
 .studio-card p { margin: 0; }
-.studio-text { min-height: 1.3em; }
+/* carousel: the lines in a column, the current one in the middle */
+.studio-reel { position: relative; height: clamp(240px, 38vh, 340px); overflow: hidden; border-radius: var(--md-sys-shape-corner-large);
+  -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); }
+.studio-reel__track { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; transform: translateY(var(--y, 0px));
+  transition: transform .45s cubic-bezier(.2, 0, 0, 1); }
+.studio-reel__line { width: 100%; display: grid; gap: 2px; justify-items: start; text-align: left; padding: 8px 14px; border: 0; cursor: pointer;
+  border-radius: var(--md-sys-shape-corner-large); background: none; color: var(--md-sys-color-on-surface-variant); font: inherit; opacity: .45;
+  transition: opacity .3s, background-color .3s, color .3s; }
+.studio-reel__text { font-size: 1rem; line-height: 1.35; transition: font-size .3s; }
+.studio-reel__line.is-near { opacity: .8; }
+.studio-reel__line.is-near .studio-reel__text { font-size: 1.125rem; }
+.studio-reel__line:hover { opacity: 1; background: color-mix(in srgb, var(--md-sys-color-on-surface) 6%, transparent); }
+.studio-reel__line.is-current { opacity: 1; cursor: default; padding: 14px 16px; color: var(--md-sys-color-on-surface);
+  background: var(--md-sys-color-surface-container-lowest); box-shadow: inset 4px 0 0 var(--md-sys-color-primary); }
+.studio-reel__line.is-current .studio-reel__text { font-size: clamp(1.5rem, 3.2vw, 2rem); font-weight: 600; line-height: 1.25; }
+.studio-reel__state:empty { display: none; }
+.studio-reel__line.is-taken .studio-reel__state { color: var(--md-sys-color-primary); }
+.studio-reel__line.is-taken .studio-reel__state::before { content: "✓ "; }
+.studio-reel__line.is-warn .studio-reel__state { color: var(--md-sys-color-tertiary); }
+.studio-reel__line.is-warn .studio-reel__state::before { content: ""; }
+.studio-reel__line:focus-visible { outline: 2px solid var(--md-sys-color-primary); outline-offset: -2px; }
+.studio-reel__empty { padding: 24px 16px; }
+@media (prefers-reduced-motion: reduce) { .studio-reel__track, .studio-reel__line, .studio-reel__text { transition: none; } }
 .studio-file code { word-break: break-all; }
 .studio-meter { height: 8px; border-radius: 4px; background: var(--md-sys-color-surface-container-highest); overflow: hidden; }
 .studio-meter span { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(var(--level, 0)); background: var(--md-sys-color-primary); transition: transform 60ms linear; }

@@ -1,3 +1,43 @@
+/* /debug tabs: Cheats · Opnamestudio · Opnames. The URL hash keeps the tab (#cheats, #studio, #opnames);
+   old anchors (#punten, #studio-rec …) open the tab they're in. */
+(() => {
+  "use strict";
+  const tabs = [...document.querySelectorAll(".dbg-tab")];
+  if (!tabs.length) return;
+  const panelOf = (t) => document.getElementById(t.getAttribute("aria-controls"));
+  function select(name, focus = false, push = false) {
+    const tab = tabs.find((t) => t.dataset.tab === name) || tabs[0];
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      panelOf(t).hidden = !on;
+    });
+    if (focus) tab.focus();
+    if (push) history.replaceState(null, "", "#" + tab.dataset.tab);
+  }
+  function fromHash() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (!h) return select("cheats");
+    if (tabs.some((t) => t.dataset.tab === h)) return select(h);
+    const el = document.getElementById(h), panel = el && el.closest(".dbg-panel");
+    const tab = panel && tabs.find((t) => panelOf(t) === panel);
+    select(tab ? tab.dataset.tab : "cheats");
+    if (el) requestAnimationFrame(() => el.scrollIntoView());
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => select(t.dataset.tab, false, true));
+    t.addEventListener("keydown", (e) => {
+      const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      select(tabs[(i + d + tabs.length) % tabs.length].dataset.tab, true, true);
+    });
+  });
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+})();
+
 /* /debug — force points, milestones and lessons (this browser only). Not linked anywhere. */
 (() => {
   "use strict";

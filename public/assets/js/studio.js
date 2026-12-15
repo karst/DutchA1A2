@@ -224,14 +224,52 @@
     const v = variantSel.value;
     list = g ? g.lines.filter((l) => l[0] === v && (!missingBox.checked || !l[3])).map(([variant, slug, text, exists]) => ({ group: g.id, variant, slug, text, exists: !!exists })) : [];
     if (!keepPos) { pos = list.findIndex((l) => !takes[keyOf(l.variant, l.group, l.slug)]); if (pos < 0) pos = 0; }
+    renderReel();
     show();
   }
+  /* Carousel: every line of the list in a column; the current one sits in the middle, big. Tap a line above or
+     below to go there. It moves on by itself after a good take (see finishTake). */
+  const track = $(".studio-reel__track");
+  function renderReel() {
+    track.replaceChildren(...(list.length ? list.map((l, i) => {
+      const li = document.createElement("li"), b = document.createElement("button");
+      b.type = "button"; b.className = "studio-reel__line"; b.dataset.i = i;
+      const t = document.createElement("span"); t.className = "studio-reel__text"; t.lang = "nl"; t.textContent = l.text;
+      const st = document.createElement("span"); st.className = "studio-reel__state label-small";
+      b.append(t, st); li.append(b); return li;
+    }) : [Object.assign(document.createElement("li"), { className: "studio-reel__empty body-large", textContent: "Niets te doen in deze groep · Nothing to record in this group." })]));
+  }
+  track.addEventListener("click", (e) => {
+    const b = e.target.closest(".studio-reel__line"); if (!b || take) return;
+    const i = Number(b.dataset.i); if (i !== pos) { pos = i; show(); }
+  });
+  function paintReel() {
+    track.querySelectorAll(".studio-reel__line").forEach((b, i) => {
+      const l = list[i], t = takes[keyOf(l.variant, l.group, l.slug)];
+      b.classList.toggle("is-current", i === pos);
+      b.classList.toggle("is-near", Math.abs(i - pos) === 1);
+      b.classList.toggle("is-taken", !!t);
+      b.classList.toggle("is-warn", !!(t && t.warnings.length));
+      b.tabIndex = Math.abs(i - pos) <= 1 ? 0 : -1;
+      b.setAttribute("aria-current", i === pos ? "true" : "false");
+      b.querySelector(".studio-reel__state").textContent = t ? (t.warnings.length ? "⚠ opgenomen, controleer · recorded, check it" : "opgenomen · recorded")
+        : l.exists ? "staat al op de site · already on the site" : "";
+    });
+    centerReel();
+  }
+  function centerReel() {
+    const cur = track.querySelector(".studio-reel__line.is-current"), view = track.parentElement;
+    if (!cur) { track.style.setProperty("--y", "0px"); return; }
+    const li = cur.parentElement;
+    track.style.setProperty("--y", `${Math.round(view.clientHeight / 2 - (li.offsetTop + li.offsetHeight / 2))}px`);
+  }
+  new ResizeObserver(centerReel).observe(track.parentElement);   // also when the Studio tab is opened
   [groupSel, variantSel, missingBox].forEach((el) => el.addEventListener("change", () => buildList()));
   const cur = () => list[pos];
   function show() {
     const l = cur();
     $(".studio-pos").textContent = list.length ? `${pos + 1} / ${list.length}` : "";
-    $(".studio-text").textContent = l ? l.text : "Niets te doen in deze groep · Nothing to record in this group.";
+    paintReel();
     $(".studio-file code").textContent = l ? fileOf(l.variant, l.group, l.slug) + (l.exists ? "  (staat al op de site · already on the site)" : "") : "";
     const t = l && takes[keyOf(l.variant, l.group, l.slug)];
     $(".studio-play").disabled = !t;
@@ -281,7 +319,9 @@
     takes[key] = v;
     await put("takes", key, v);
     show(); renderTakes();
-    await play(res.clip);      // hear yourself right away, like everywhere on the site
+    play(res.clip);            // hear yourself right away, like everywhere on the site
+    // a good take: the carousel moves on to the next line (a take with a warning stays, so you can redo it)
+    if (!res.warnings.length && cur() === l && pos < list.length - 1) setTimeout(() => { if (!take && cur() === l) { pos++; show(); } }, 450);
   }
   // Keep 100 ms before and after the voice. The edge uses a lower threshold than "voice" so soft endings (-t, -s, -f) stay in.
   function trim(clip) {
@@ -306,8 +346,8 @@
     if ((e.code === "Space" || e.key === "Enter") && e.target.closest("button, a, summary")) return;   // the focused button handles it
     if (!root.querySelector("#studio-rec").getBoundingClientRect().height) return;
     if (e.code === "Space") { e.preventDefault(); if (!$(".studio-rec-btn").disabled || take) record(); }
-    else if (e.key === "Enter") { e.preventDefault(); $(".studio-next").click(); }
-    else if (e.key === "Backspace") { e.preventDefault(); $(".studio-prev").click(); }
+    else if (e.key === "Enter" || e.key === "ArrowDown") { e.preventDefault(); $(".studio-next").click(); }
+    else if (e.key === "Backspace" || e.key === "ArrowUp") { e.preventDefault(); $(".studio-prev").click(); }
     else if (e.key === "p" || e.key === "P") { $(".studio-play").click(); }
   });
 

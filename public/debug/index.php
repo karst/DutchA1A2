@@ -110,10 +110,18 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <p class="label-large eyebrow"><?= icon('bug_report') ?> Debug · Voor de maker</p>
         <h1 class="display-small">Debug</h1>
         <p class="body-large en">Only for testing. Everything here changes this browser only.</p>
-        <nav class="dbg-nav"><a href="#punten">Punten</a> · <a href="#mijlpalen">Mijlpalen</a> · <a href="#lessen">Lessen</a> · <a href="#studio">Opnamestudio</a> · <a href="#opnames">Opnames</a></nav>
       </div>
     </section>
 
+    <div class="container">
+      <div class="dbg-tabs" role="tablist" aria-label="Debug">
+        <button type="button" class="dbg-tab state-layer" role="tab" id="tab-cheats" data-tab="cheats" aria-controls="panel-cheats" aria-selected="true"><?= icon('lock_open') ?><span><span lang="nl">Cheats</span> <span class="dbg-tab__en">Points · lessons</span></span></button>
+        <button type="button" class="dbg-tab state-layer" role="tab" id="tab-studio" data-tab="studio" aria-controls="panel-studio" aria-selected="false" tabindex="-1"><?= icon('mic') ?><span><span lang="nl">Opnamestudio</span> <span class="dbg-tab__en">Record</span></span></button>
+        <button type="button" class="dbg-tab state-layer" role="tab" id="tab-opnames" data-tab="opnames" aria-controls="panel-opnames" aria-selected="false" tabindex="-1"><?= icon('graphic_eq') ?><span><span lang="nl">Opnames</span> <span class="dbg-tab__en">Checklist · <?= $done ?>/<?= $total ?></span></span></button>
+      </div>
+    </div>
+
+    <div class="dbg-panel" id="panel-cheats" role="tabpanel" aria-labelledby="tab-cheats">
     <div class="container lesson-body dbg">
       <section class="card dbg-card" id="punten">
         <h2 class="title-large"><?= icon('star') ?> Punten · Points</h2>
@@ -151,8 +159,10 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <ul class="dbg-list dbg-lessons"></ul>
       </section>
     </div>
+    </div>
 
-    <section class="lesson-hero" id="studio">
+    <div class="dbg-panel" id="panel-studio" role="tabpanel" aria-labelledby="tab-studio" hidden>
+    <section class="lesson-hero dbg-panel__hero" id="studio">
       <div class="container">
         <h2 class="display-small">Opnamestudio</h2>
         <p class="body-large en">Record the site's audio here, one line at a time — instead of a long session in Audacity.
@@ -198,7 +208,9 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         </div>
         <div class="studio-card">
           <p class="label-large studio-pos"></p>
-          <p class="studio-text headline-medium" lang="nl"></p>
+          <div class="studio-reel" aria-label="Zinnen · Lines (tap one to go there)">
+            <ol class="studio-reel__track" role="list"></ol>
+          </div>
           <p class="body-medium studio-file"><code></code></p>
           <div class="studio-row studio-controls">
             <button type="button" class="icon-btn icon-btn--filled icon-btn--xl audio-btn--record state-layer studio-rec-btn" disabled aria-label="Neem op · Record (spatie · space)"><?= icon('mic') ?><?= icon('stop', 'icon icon--stop') ?></button>
@@ -208,7 +220,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
           </div>
           <div class="studio-meter" aria-hidden="true"><span></span></div>
           <p class="studio-msg body-medium" role="status"></p>
-          <p class="body-small en studio-keys">Keys: <kbd>space</kbd> record / stop · <kbd>enter</kbd> next · <kbd>backspace</kbd> back · <kbd>p</kbd> play back</p>
+          <p class="body-small en studio-keys">Tap the line above or below to go there; after a good take the list moves on by itself. Keys: <kbd>space</kbd> record / stop · <kbd>↓</kbd> / <kbd>enter</kbd> next · <kbd>↑</kbd> / <kbd>backspace</kbd> back · <kbd>p</kbd> play back</p>
         </div>
       </section>
 
@@ -222,8 +234,10 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <ol class="studio-takes body-medium"></ol>
       </section>
     </div>
+    </div>
 
-    <section class="lesson-hero" id="opnames">
+    <div class="dbg-panel" id="panel-opnames" role="tabpanel" aria-labelledby="tab-opnames" hidden>
+    <section class="lesson-hero dbg-panel__hero" id="opnames">
       <div class="container">
         <h2 class="display-small">Opnames</h2>
         <p class="body-large en"><?= $done ?> / <?= $total ?> recordings done.
@@ -263,6 +277,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
 <?php endforeach; ?>
       </section>
 <?php endforeach; ?>
+    </div>
     </div>
   </main>
 <?php
