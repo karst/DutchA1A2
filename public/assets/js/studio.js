@@ -333,7 +333,8 @@
     if (variantSel.value === b.dataset.variant) return;
     variantSel.value = b.dataset.variant; buildList();
   }));
-  window.addEventListener("leernl-review", () => { const was = groupSel.value; refreshRedo(); if (list.length || was === "redo") buildList(was === "redo" ? undefined : "keep"); });
+  window.addEventListener("leernl-review", () => {
+    if (typeof renderTakes === "function" && $(".studio-takes")) renderTakes(); const was = groupSel.value; refreshRedo(); if (list.length || was === "redo") buildList(was === "redo" ? undefined : "keep"); });
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-to-studio]")) return;
     refreshRedo(); if (GROUPS.some((g) => g.id === "redo")) { groupSel.value = "redo"; buildList(); }
@@ -498,7 +499,10 @@
     if (typeof syncBubbles === "function") syncBubbles();
     const keys = Object.keys(takes).sort();
     $(".studio-count").textContent = keys.length ? `${keys.length} opname${keys.length === 1 ? "" : "s"} in deze browser · take${keys.length === 1 ? "" : "s"} in this browser, ready to export.` : "Nog geen opnames · No takes yet.";
-    $(".studio-export-go").disabled = !keys.length;
+    const rev = window.LeerNLReview && window.LeerNLReview.exportText();
+    $(".studio-export-go").disabled = !keys.length && !rev;
+    const rn = $(".studio-export-review");
+    if (rn) { rn.hidden = !rev; rn.textContent = rev ? `+ ${rev.count} beoordeling${rev.count === 1 ? "" : "en"} van Controleren · + ${rev.count} mark${rev.count === 1 ? "" : "s"} from Check` : ""; }
     $(".studio-takes").replaceChildren(...keys.map((k) => {
       const t = takes[k], li = document.createElement("li");
       li.innerHTML = `<span><b lang="nl"></b> <code></code></span>`;
@@ -517,7 +521,8 @@
   $(".studio-export-go").addEventListener("click", async () => {
     const sessions = await all("sessions");
     const keys = Object.keys(takes).sort();
-    if (!keys.length) return;
+    const rev = window.LeerNLReview && window.LeerNLReview.exportText();   // marks from /debug › Controleren
+    if (!keys.length && !rev) return;
     const used = [...new Set(keys.map((k) => takes[k].session))];
     const enc = new TextEncoder(), files = [];
     const manifest = {
@@ -526,7 +531,9 @@
       sessions: used.filter((id) => sessions[id]).map((id) => ({ id, file: `stilte/${id}.wav`, sampleRate: sessions[id].sampleRate, floorDb: Math.round(dB(sessions[id].floor) * 10) / 10, device: sessions[id].device, settings: sessions[id].settings })),
       takes: keys.map((k) => { const t = takes[k]; return { group: t.group, variant: t.variant, slug: t.slug, text: t.text, file: fileOf(t.variant, t.group, t.slug), session: t.session, sampleRate: t.clip.sampleRate, seconds: Math.round(t.clip.data.length / t.clip.sampleRate * 100) / 100, warnings: t.warnings }; }),
     };
+    if (rev) manifest.review = { file: "beoordeling.txt", marks: rev.count };
     files.push({ name: "manifest.json", data: enc.encode(JSON.stringify(manifest, null, 2)) });
+    if (rev) files.push({ name: "beoordeling.txt", data: enc.encode(rev.txt) });
     used.forEach((id) => { if (sessions[id]) files.push({ name: `stilte/${id}.wav`, data: F.toWav(sessions[id].clip) }); });
     keys.forEach((k) => files.push({ name: fileOf(takes[k].variant, takes[k].group, takes[k].slug), data: F.toWav(takes[k].clip) }));
     const d = new Date(), z = (x) => String(x).padStart(2, "0");

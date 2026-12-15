@@ -12,3 +12,4 @@ audio-src/
 docker-compose.yml
 docker-compose.override.yml
 .env
+__pycache__/

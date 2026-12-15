@@ -282,6 +282,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <p class="studio-count body-medium"></p>
         <div class="studio-row">
           <button type="button" class="btn btn--filled state-layer studio-export-go"><?= icon('download') ?> Download zip</button>
+          <span class="studio-export-review body-small" hidden></span>
           <button type="button" class="btn btn--text state-layer studio-clear"><?= icon('delete') ?> Wis alle opnames · Delete all takes</button>
         </div>
         <ol class="studio-takes body-medium"></ol>

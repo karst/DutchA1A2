@@ -113,9 +113,10 @@
   root.querySelectorAll(".review-filter .studio-seg__btn").forEach((b) => b.addEventListener("click", () => { filter = b.dataset.filter; render(); }));
 
   // Export: a plain text file Claude reads with `review.py apply` (one mark per line, tab separated).
-  root.querySelector(".review-export").addEventListener("click", () => {
+  // also put in the studio's zip export (studio.js → beoordeling.txt), so recordings and marks travel together
+  function exportText() {
     const pend = ITEMS.filter(pendingOf);
-    if (!pend.length) return;
+    if (!pend.length) return null;
     const now = new Date(), pad = (n) => String(n).padStart(2, "0");
     const stamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}-${pad(now.getHours())}${pad(now.getMinutes())}`;
     const rows = pend.map((it) => {
@@ -130,6 +131,11 @@
       "",
       ...rows, "",
     ].join("\n");
+    return { txt, count: pend.length, stamp };
+  }
+  root.querySelector(".review-export").addEventListener("click", () => {
+    const ex = exportText(); if (!ex) return;
+    const { txt, stamp } = ex;
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain;charset=utf-8" }));
     a.download = `leernl-beoordeling-${stamp}.txt`;
@@ -140,6 +146,7 @@
 
   // For the studio: every line to re-record (server "redo" + local redo marks on the current file).
   window.LeerNLReview = {
+    exportText,
     redo: () => ITEMS.filter((it) => effective(it) === "redo").map((it) => ({ group: it.group, variant: it.variant, slug: it.slug, text: it.text, path: it.path })),
   };
   render();

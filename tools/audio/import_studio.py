@@ -19,7 +19,7 @@ Per take:
 Then every file is measured (noise floor, speech level, high frequencies, silence before/after) next to the existing set.
 Needs: numpy, ffmpeg.
 """
-import argparse, io, json, os, subprocess, sys, wave, zipfile, glob
+import argparse, io, json, os, re, subprocess, sys, wave, zipfile, glob
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -161,6 +161,22 @@ def main():
     profiles = {}
     for s in m["sessions"]:
         x, sr = read_wav(z.read(s["file"])); profiles[s["id"]] = (noise_profile(x, sr), sr)
+    # Marks from /debug › Controleren travel in the same zip (beoordeling.txt). They're applied to the review list
+    # BEFORE the new audio is written (they're about the files on the site now); lines marked OPNIEUW — in this zip or
+    # earlier (status "redo") — may be overwritten by their new take without --force.
+    review_txt = z.read("beoordeling.txt").decode("utf-8") if "beoordeling.txt" in z.namelist() else ""
+    marks = re.findall(r"^(OK|OPNIEUW)\t(\S+\.mp3)", review_txt, re.M)
+    redo = {p for k, p in marks if k == "OPNIEUW"}
+    rev_json = os.path.join(ROOT, "public", "data", "audio-review.json")
+    if os.path.exists(rev_json):
+        redo |= {p for p, e in json.load(open(rev_json)).get("files", {}).items() if e.get("status") == "redo"}
+    live = os.path.abspath(a.out) == os.path.abspath(AUDIO) and not a.dry_run
+    if marks:
+        print(f"beoordeling.txt: {sum(k == 'OK' for k, _ in marks)} × OK, {sum(k == 'OPNIEUW' for k, _ in marks)} × OPNIEUW" + ("" if live else " (not applied: dry run / --out)"))
+        if live:
+            import review, tempfile
+            with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh: fh.write(review_txt)
+            review.cmd_apply(fh.name); os.unlink(fh.name)
     refs = {}
     print(f"{len(m['takes'])} takes, {len(m['sessions'])} session(s) · noise reduction {red:g} dB, sensitivity {sens:g}, smoothing {bands} bands\n")
     print(f"{'file':52} {'floor raw→nr':>13} {'LUFS*':>7} {'hf8k':>6} {'lead':>5} {'trail':>5}  note")
@@ -177,13 +193,19 @@ def main():
         after = stats(y)
         dest = os.path.join(a.out, t["group"], t["slug"] + (".nl.mp3" if t["variant"] == "native" else ".mp3"))
         note = "; ".join(t.get("warnings") or []) + (f" (limiter {lim:.1f} dB)" if lim < -0.05 else "")
-        if os.path.exists(dest) and not a.force: note = ("exists, skipped (--force) " + note).strip(); skipped += 1
-        elif not a.dry_run: write_mp3(y, dest); written += 1
+        key = f"{t['group']}/{os.path.basename(dest)}"
+        if os.path.exists(dest) and not a.force and key not in redo: note = ("exists, skipped (--force) " + note).strip(); skipped += 1
+        elif not a.dry_run:
+            write_mp3(y, dest); written += 1
+            if key in redo: note = ("redo, replaced " + note).strip()
         rel = os.path.relpath(dest, ROOT) if dest.startswith(ROOT) else dest
         print(f"{rel[-52:]:52} {before['floor']:6.1f}→{after['floor']:6.1f} {after['loud']:7.1f} {after['hf8k']:6.1f} {after['lead']:5.2f} {after['trail']:5.2f}  {note}")
     for v, r in refs.items():
         print(f"\nsite median ({v}): floor {r['floor']:.1f} · loudness {r['loud']:.1f} LUFS* (*voiced part only) · hf8k {r['hf8k']:.1f} · lead {r['lead']:.2f} · trail {r['trail']:.2f}")
     print(f"\n{written} written, {skipped} skipped" + (" (dry run)" if a.dry_run else ""))
+    if live and written:                       # rule: rate every batch (only new/changed files are measured)
+        import review
+        print("\nreview.py rate:"); review.cmd_rate(False)
 
 if __name__ == "__main__":
     main()
