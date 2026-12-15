@@ -11,7 +11,10 @@ Per take:
     (Same method as Audacity: 2048-sample Hann windows, 4 steps per window, per-frequency mean noise power from the
     profile; a frequency is "noise" when the second-greatest power in ~0.05 s around it stays below
     mean × 10^(sensitivity/10); noise is turned down by the reduction amount, with Audacity's attack 0.02 s / release 0.10 s.)
- 2. Loudness: speech level matched to the median of the files already on the site (same voice), peak at most −1 dBFS.
+ 2. Loudness: the voiced part's K-weighted level (ITU-R BS.1770, the "LUFS" weighting — how loud it sounds, not just
+    how much energy it has) matched to the median of the files already on the site (same voice). Every take gets the
+    same target, so pieces that are played one after another (station announcements) sound equally loud. Peaks above
+    −1 dBFS are caught by a short limiter instead of turning the whole take down (that left loud takes too quiet).
  3. 44.1 kHz mono MP3 at 112 kbps — the format of the existing files.
 Then every file is measured (noise floor, speech level, high frequencies, silence before/after) next to the existing set.
 Needs: numpy, ffmpeg.
@@ -94,6 +97,32 @@ def reduce_noise(x, sr, profile, reduction_db=12.0, sensitivity=6.0, smoothing_b
     return y[WIN:WIN + len(x)]
 
 # ---------------------------------------------------------------- measuring
+def k_weight(x, sr=SR_OUT):
+    """ITU-R BS.1770 K-weighting: high shelf (+4 dB above ~1.5 kHz, the head) and high-pass (~38 Hz)."""
+    from scipy.signal import lfilter
+    def shelf(G=3.99984385397, Q=0.7071752369554193, fc=1681.9744509555319):
+        A = 10 ** (G / 40); w0 = 2 * np.pi * fc / sr; al = np.sin(w0) / (2 * Q); c = np.cos(w0)
+        b = [A * ((A + 1) + (A - 1) * c + 2 * np.sqrt(A) * al), -2 * A * ((A - 1) + (A + 1) * c), A * ((A + 1) + (A - 1) * c - 2 * np.sqrt(A) * al)]
+        a = [(A + 1) - (A - 1) * c + 2 * np.sqrt(A) * al, 2 * ((A - 1) - (A + 1) * c), (A + 1) - (A - 1) * c - 2 * np.sqrt(A) * al]
+        return np.array(b) / a[0], np.array(a) / a[0]
+    def highpass(Q=0.5003270373253953, fc=38.13547087613982):
+        w0 = 2 * np.pi * fc / sr; al = np.sin(w0) / (2 * Q); c = np.cos(w0)
+        b = [(1 + c) / 2, -(1 + c), (1 + c) / 2]; a = [1 + al, -2 * c, 1 - al]
+        return np.array(b) / a[0], np.array(a) / a[0]
+    for b, a in (shelf(), highpass()): x = lfilter(b, a, x)
+    return x
+
+def limit(x, sr=SR_OUT, ceiling_db=-1.0, attack=0.003, release=0.08):
+    """Gain only comes down around peaks above the ceiling (look-ahead = attack), then recovers."""
+    thr = 10 ** (ceiling_db / 20); env = np.abs(x)
+    if env.max() <= thr: return x, 0.0
+    need = np.minimum(1.0, thr / np.maximum(env, 1e-9))
+    la = max(1, int(attack * sr))
+    g = np.minimum.reduce([np.roll(need, -k) for k in range(la)])          # look ahead: start before the peak
+    rel = np.exp(-1 / (release * sr)); out = g.copy()
+    for i in range(1, len(out)): out[i] = min(g[i], out[i - 1] + (1 - out[i - 1]) * (1 - rel))
+    return x * out, 20 * np.log10(out.min())
+
 def stats(x, sr=SR_OUT):
     fr = int(sr * 0.02); n = len(x) // fr
     if n < 5: return None
@@ -101,9 +130,11 @@ def stats(x, sr=SR_OUT):
     floor, top = np.percentile(rdb, 10), np.percentile(rdb, 95)
     speech = rdb > top - 20
     sp = 20 * np.log10(max(np.sqrt((f[speech] ** 2).mean()), 1e-9))
+    kf = k_weight(x, sr)[:n * fr].reshape(n, fr)
+    loud = -0.691 + 10 * np.log10(max((kf[speech] ** 2).mean(), 1e-12))     # K-weighted level of the voiced frames
     act = np.where(rdb > floor + 10)[0]
     seg = f[speech].ravel(); spec = np.abs(np.fft.rfft(seg * np.hanning(len(seg)))) ** 2; fq = np.fft.rfftfreq(len(seg), 1 / sr)
-    return dict(speech=sp, floor=floor, peak=20 * np.log10(max(np.abs(x).max(), 1e-9)),
+    return dict(speech=sp, loud=loud, floor=floor, peak=20 * np.log10(max(np.abs(x).max(), 1e-9)),
                 hf8k=10 * np.log10(spec[fq > 8000].sum() / spec.sum() + 1e-12),
                 lead=act[0] * 0.02 if len(act) else 0, trail=(n - 1 - act[-1]) * 0.02 if len(act) else 0, dur=len(x) / sr)
 
@@ -132,7 +163,7 @@ def main():
         x, sr = read_wav(z.read(s["file"])); profiles[s["id"]] = (noise_profile(x, sr), sr)
     refs = {}
     print(f"{len(m['takes'])} takes, {len(m['sessions'])} session(s) · noise reduction {red:g} dB, sensitivity {sens:g}, smoothing {bands} bands\n")
-    print(f"{'file':52} {'floor raw→nr':>13} {'speech':>7} {'hf8k':>6} {'lead':>5} {'trail':>5}  note")
+    print(f"{'file':52} {'floor raw→nr':>13} {'LUFS*':>7} {'hf8k':>6} {'lead':>5} {'trail':>5}  note")
     written = skipped = 0
     for t in m["takes"]:
         x, sr = read_wav(z.read(t["file"]))
@@ -141,19 +172,17 @@ def main():
         before = stats(resample(x, sr, SR_OUT))
         y = resample(reduce_noise(x, sr, prof, red, sens, bands), sr, SR_OUT)
         ref = refs.get(t["variant"]) or refs.setdefault(t["variant"], site_reference(t["variant"]) or {"speech": -19.6})
-        s = stats(y); g = 10 ** ((ref["speech"] - s["speech"]) / 20)
-        peak = np.abs(y).max() * g
-        if peak > 10 ** (-1 / 20): g *= 10 ** (-1 / 20) / peak                 # never above −1 dBFS
-        y = y * g
+        s = stats(y); g = 10 ** ((ref["loud"] - s["loud"]) / 20)
+        y, lim = limit(y * g)                                                    # never above −1 dBFS
         after = stats(y)
         dest = os.path.join(a.out, t["group"], t["slug"] + (".nl.mp3" if t["variant"] == "native" else ".mp3"))
-        note = "; ".join(t.get("warnings") or [])
+        note = "; ".join(t.get("warnings") or []) + (f" (limiter {lim:.1f} dB)" if lim < -0.05 else "")
         if os.path.exists(dest) and not a.force: note = ("exists, skipped (--force) " + note).strip(); skipped += 1
         elif not a.dry_run: write_mp3(y, dest); written += 1
         rel = os.path.relpath(dest, ROOT) if dest.startswith(ROOT) else dest
-        print(f"{rel[-52:]:52} {before['floor']:6.1f}→{after['floor']:6.1f} {after['speech']:7.1f} {after['hf8k']:6.1f} {after['lead']:5.2f} {after['trail']:5.2f}  {note}")
+        print(f"{rel[-52:]:52} {before['floor']:6.1f}→{after['floor']:6.1f} {after['loud']:7.1f} {after['hf8k']:6.1f} {after['lead']:5.2f} {after['trail']:5.2f}  {note}")
     for v, r in refs.items():
-        print(f"\nsite median ({v}): floor {r['floor']:.1f} · speech {r['speech']:.1f} · hf8k {r['hf8k']:.1f} · lead {r['lead']:.2f} · trail {r['trail']:.2f}")
+        print(f"\nsite median ({v}): floor {r['floor']:.1f} · loudness {r['loud']:.1f} LUFS* (*voiced part only) · hf8k {r['hf8k']:.1f} · lead {r['lead']:.2f} · trail {r['trail']:.2f}")
     print(f"\n{written} written, {skipped} skipped" + (" (dry run)" if a.dry_run else ""))
 
 if __name__ == "__main__":
