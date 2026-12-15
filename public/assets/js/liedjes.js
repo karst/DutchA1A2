@@ -81,10 +81,12 @@
       const li = document.createElement("li");
       li.className = "ld-line" + (l.text ? "" : " is-empty");
       li.dataset.i = i;
-      li.innerHTML = (l.t != null && l.text ? `<button type="button" class="ld-line__time" data-seek="${i}" title="Spring hierheen · Jump here">${fmt(l.t)}</button>` : "") + wordsHtml(l.text);
+      li.innerHTML = (l.t != null && l.text ? `<button type="button" class="ld-line__time" data-seek="${i}" title="Spring hierheen · Jump here">${fmt(l.t)}</button>` : "")
+        + `<span class="ld-line__nl">${wordsHtml(l.text)}</span><span class="ld-line__en" lang="en"></span>`;
       ol.append(li);
     });
     updateStatus();
+    if (tr.on) glossAll();
   }
   const timed = () => cur && cur.lines.some((l) => l.t != null);
   function updateStatus() {
@@ -174,9 +176,16 @@
   $(".ld-lines").addEventListener("click", (e) => {
     const seek = e.target.closest("[data-seek]");
     if (seek && cur && player && player.seekTo) { const l = cur.lines[+seek.dataset.seek]; player.seekTo(Math.max(0, l.t + cur.offset - 0.3), true); player.playVideo(); return; }
-    const w = e.target.closest(".ld-w"); if (w) showWord(w);
+    const w = e.target.closest(".ld-w"); if (w) { showWord(w); return; }
+    // tapping an English word opens the sheet for the Dutch word it came from
+    const g = e.target.closest(".ld-g[data-k]");
+    if (g) { const src = g.closest(".ld-line").querySelectorAll(".ld-line__nl .ld-w")[+g.dataset.k]; if (src) showWord(src); }
   });
-  $(".ld-lines").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("ld-w")) { e.preventDefault(); showWord(e.target); } });
+  $(".ld-lines").addEventListener("keydown", (e) => {
+    if (e.target.classList.contains("ld-gap")) { if (e.key === "Enter") { e.preventDefault(); saveGap(e.target); } return; }
+    if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("ld-w")) { e.preventDefault(); showWord(e.target); }
+  });
+  $(".ld-lines").addEventListener("focusout", (e) => { if (e.target.classList.contains("ld-gap") && e.target.value.trim()) saveGap(e.target); });
 
   /* ---------------- sync: tap along ---------------- */
   const sync = { on: false, idx: 0, times: [] };
@@ -289,6 +298,9 @@
     if (!w.endsWith("en") && !w.endsWith("e")) inf(w, "werkwoord · verb");
     return { list: out, notes };
   }
+  // the learner's own words, read once and re-read after they add one
+  let mineCache = null;
+  const mineMap = () => mineCache || (mineCache = W ? new Map(W.imported().map((x) => [norm(x.nl), x])) : new Map());
   async function lookup(raw) {
     let w0 = norm(raw);
     if (!CONTRACT[w0] && CONTRACT[w0.replace(/^'/, "")]) w0 = w0.replace(/^'/, "");   // 'ie → ie → hij
@@ -298,7 +310,7 @@
       return { ...r, nl: full, how: "korte vorm · short form" };
     }
     const w = w0.replace(/^['’]+|['’]+$/g, "");
-    const mine = W ? new Map(W.imported().map((x) => [norm(x.nl), x])) : new Map();
+    const mine = mineMap();
     const [d, x] = await Promise.all([loadDict(), loadExtra()]);
     const { list, notes } = guesses(w);
     const how = (g) => (g === w ? "" : notes[g]);
@@ -334,8 +346,101 @@
     if (W.knownSet(s).has(norm(nl))) { api.toast("Staat er al in · Already in your words"); return; }
     s.manual.push([nl, wordRes.en.split(/[;,]/)[0].trim()]);
     W.store.write(s);
+    mineCache = null;
     api.sfx("correct"); api.toast(`"${nl}" toegevoegd · added to your words`);
   });
+
+  /* ---------------- word-by-word translation (toggle) ----------------
+     Each Dutch line gets an English line next to it, built word by word from the same lookup
+     as the word sheet. Not a real translation: word order and idioms stay Dutch.
+     Unknown words become a blank the learner can fill in → saved to Mijn woorden (leernl-woorden). */
+  const tr = { on: false, view: "nl", gen: 0, memo: new Map() };
+  const WORD_RE = /([\p{L}'’]+(?:-[\p{L}]+)*)/gu;
+  const isWord = (w) => /^\p{L}|^['’]\p{L}/u.test(w);
+  function shortEn(en) {
+    if (!en) return null;
+    let t = String(en).split(";")[0].split(/,(?![^(]*\))/)[0];
+    t = t.replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().replace(/^to\s+/i, "");   // "to walk" → "walk": reads better word by word
+    return t || null;
+  }
+  // small words where FreeDict lists a rare sense first (bij = bee, maar = exclusively …): the usual one in a song
+  const GLOSS = {
+    bij: "at", maar: "but", dan: "then", met: "with", als: "if", om: "around", aan: "on", uit: "out", nog: "still", al: "already",
+    er: "there", zo: "so", toch: "still", wel: "really", nu: "now", hier: "here", daar: "there", door: "through", over: "about",
+    tegen: "against", zonder: "without", tot: "until", want: "because", dus: "so", of: "or", en: "and", die: "that", dat: "that",
+    wie: "who", waar: "where", hoe: "how", waarom: "why", mee: "along", weg: "away", te: "too", geen: "no", niks: "nothing", alles: "everything",
+  };
+  const EN_PRON = /^(I|you|he|she|it|we|they)\s+/i;
+  function glossFor(part, r, next) {
+    const w = norm(part).replace(/^['’]+|['’]+$/g, "");
+    if (w === "het") return next && next.nl && /^het\s/i.test(next.nl) ? "the" : "it";   // het station → the; ik zie het → it
+    if (w === "een") return "a";
+    if (GLOSS[w]) return GLOSS[w];
+    let g = shortEn(r && r.en);
+    if (!g) return null;
+    const nl = String(r.nl || "");
+    if (/^(de|het|een)\s/i.test(nl)) g = g.replace(/^(the|a|an)\s+/i, "");              // de fiets "the bicycle" → bicycle (de already says "the")
+    if (PRON.test(nl) && !PRON.test(w + " ")) g = g.replace(EN_PRON, "");                 // ik loop "I walk" → walk (ik is its own word)
+    return g || null;
+  }
+  const memoLookup =(w) => { const k = norm(w); if (!tr.memo.has(k)) tr.memo.set(k, lookup(w)); return tr.memo.get(k); };
+  async function glossAll() {
+    if (!cur || !tr.on) return;
+    const gen = ++tr.gen;
+    const words = new Set();
+    cur.lines.forEach((l) => (l.text.match(WORD_RE) || []).filter(isWord).forEach((w) => words.add(w)));
+    const res = new Map();
+    await Promise.all([...words].map(async (w) => res.set(w, await memoLookup(w))));
+    if (gen !== tr.gen || !cur) return;                   // song changed or toggled meanwhile
+    root.querySelectorAll(".ld-line").forEach((li) => {
+      const l = cur.lines[+li.dataset.i], out = li.querySelector(".ld-line__en");
+      if (!l || !out || !l.text) return;
+      let k = 0;
+      const parts = l.text.split(WORD_RE);
+      out.innerHTML = parts.map((part, j) => {
+        if (j % 2 === 0) return esc(part);              // spaces and punctuation between words
+        if (!isWord(part)) return esc(part);
+        const r = res.get(part), idx = k++;
+        let g = glossFor(part, r, parts[j + 2] && res.get(parts[j + 2]));
+        if (g) {
+          if (idx === 0 && /^\p{Lu}/u.test(part)) g =g.charAt(0).toUpperCase() + g.slice(1);
+          return `<span class="ld-g" data-k="${idx}" role="button" tabindex="-1">${esc(g)}</span>`;
+        }
+        const nl = (r && r.nl) || norm(part).replace(/^['’]+|['’]+$/g, "");
+        return `<input class="ld-gap" data-k="${idx}" data-nl="${esc(nl)}" size="${Math.max(3, Math.min(7, part.length - 2))}" placeholder="…" autocomplete="off" spellcheck="false" enterkeyhint="done" aria-label="Betekenis van ${esc(part)} · Meaning of ${esc(part)}">`;
+      }).join("");
+    });
+  }
+  function saveGap(input) {
+    const en = input.value.trim(), nl = input.dataset.nl;
+    if (!en || !nl || input.dataset.saving) return;
+    input.dataset.saving = "1";
+    if (W) {
+      const s = W.store.read();
+      if (!W.knownSet(s).has(norm(nl))) { s.manual.push([nl, en]); W.store.write(s); }
+      mineCache = null;
+    }
+    tr.memo.delete(norm(nl));
+    // every spelling of this word in the song that pointed at it: forget and look up again
+    [...tr.memo.keys()].forEach((k) => tr.memo.get(k).then((r) => { if (r && !r.en && norm(r.nl) === norm(nl)) tr.memo.delete(k); }));
+    api.sfx("correct"); api.toast(`"${nl}" = ${en} · saved to Mijn woorden`);
+    setTimeout(glossAll, 0);
+  }
+  function setTr(on) {
+    tr.on = on;
+    root.classList.toggle("ld--tr", on);
+    $(".ld-tr-toggle").setAttribute("aria-pressed", String(on));
+    $(".ld-tr-bar").hidden = !on;
+    if (on) glossAll(); else tr.gen++;
+  }
+  function setView(v) {
+    tr.view = v; root.dataset.view = v;
+    root.querySelectorAll(".ld-tr-view__btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+    const el = root.querySelector(".ld-line.is-now"); if (el) scrollToLine(el);
+  }
+  $(".ld-tr-toggle").addEventListener("click", () => setTr(!tr.on));
+  root.querySelectorAll(".ld-tr-view__btn").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+  setView("nl");
 
   /* ---------------- search any song ---------------- */
   $(".ld-find__form").addEventListener("submit", async (e) => {

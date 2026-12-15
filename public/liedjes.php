@@ -56,7 +56,15 @@ page_start('Liedjes · Dutch songs', [
                 <span class="label-medium ld-offset" title="Verschuiving · Offset">0.0 s</span>
                 <button type="button" class="icon-btn icon-btn--sm state-layer ld-later" title="Tekst later · Lyrics later (+0.5 s)" aria-label="Tekst later · Lyrics later">+</button>
                 <button type="button" class="btn btn--tonal btn--sm state-layer ld-sync-start"><?= icon('graphic_eq') ?> Synchroniseren · Sync</button>
+                <button type="button" class="btn btn--outlined btn--sm state-layer ld-tr-toggle" aria-pressed="false" title="Woord voor woord vertalen · Word-by-word English"><?= icon('translate') ?> Vertaling · Translation</button>
               </span>
+            </div>
+            <div class="ld-tr-bar" hidden>
+              <p class="body-small en ld-tr-note">Word by word from our dictionary, not a real translation. Blank? Type your own meaning and press Enter — it's saved to Mijn woorden.</p>
+              <div class="ld-tr-view" role="group" aria-label="Toon · Show">
+                <button type="button" class="ld-tr-view__btn state-layer" data-view="nl" aria-pressed="true"><span lang="nl">Nederlands</span></button>
+                <button type="button" class="ld-tr-view__btn state-layer" data-view="en" aria-pressed="false">English</button>
+              </div>
             </div>
             <ol class="ld-lines" lang="nl"></ol>
           </div>

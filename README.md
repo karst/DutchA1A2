@@ -170,6 +170,13 @@ small code like `{"song":"zachtjes-zingen","lrclib":3600522,"lines":[12.3,15.8,�
 into the song's entry. Any other song: search LRCLIB on the page and pick a video; the URL
 (`?lrc=<id>&v=<youtube id>`) can be shared. Only this page may load YouTube/LRCLIB (own CSP in `docker/apache.conf`).
 
+**Vertaling · Translation (toggle).** Puts a word-by-word English line next to every Dutch line, built in the
+browser from the same lookup as the word sheet (lesson words → word list → your words → FreeDict), with a few
+fixes for glossing: `GLOSS` in `liedjes.js` picks the usual sense of small words (bij = at, not bee), *het* becomes
+"the" before a het-noun, articles and pronouns aren't doubled. It's not a real translation and nothing is stored.
+Unknown words show a blank; what the learner types is saved to Mijn woorden (`leernl-woorden`, manual list).
+Desktop (> 720 px): two columns, highlighted together. Phone: a Nederlands / English switch.
+
 **YouTube search (optional).** Without a working key — none set, a placeholder, or a key Google rejects — the
 page falls back to pasting a YouTube link (with a button that opens YouTube's own search). With a key the page searches
 YouTube itself (each search uses 100 of the free 10,000 daily units):
