@@ -144,6 +144,11 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <span class="body-medium en">All audio is recorded for this site — in natural Dutch for listening, and in Dutch with an English accent for repeating.</span>
           </li>
+          <li class="card">
+            <b class="title-medium">Audacity — Noise Reduction</b>
+            <span class="body-medium"><a href="https://www.audacityteam.org/" rel="noopener">audacityteam.org</a> · GNU GPL</span>
+            <span class="body-medium en">Recordings made in the browser are cleaned with a method inspired by the approach of Audacity's Noise Reduction effect (a noise profile from a few seconds of silence). Our own implementation; no Audacity code is used.</span>
+          </li>
         </ul>
       </section>
     </div>

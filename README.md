@@ -224,6 +224,16 @@ nothing is uploaded. Import shows a summary first and lets you merge or replace 
 
 See [`public/audio/README.md`](public/audio/README.md) for format, naming and the list of recordings currently needed.
 
+**Recording in the browser (Opnamestudio, `/debug#studio`).** Instead of a long Audacity session: turn on the microphone
+(raw — echo cancellation, noise suppression and auto gain are switched off; the page shows browser/system instructions
+when the browser still reports processing), record a 5-second silent take (noise profile, once per session), then record
+line by line — each take stops after ~0.8 s of silence, is trimmed to 100 ms before/after the voice and plays back.
+Takes stay in that browser (IndexedDB `leernl-studio`, not part of the `.leernl` file) until **Download zip**:
+`manifest.json`, `stilte/<session>.wav`, `audio/<group>/<slug>.nl.wav` (Dutch) or `<slug>.wav` (accent), raw 16-bit.
+`python3 tools/audio/import_studio.py <zip>` makes the site files: noise reduction like Audacity's (silent take as
+profile; 12 dB, sensitivity 6, smoothing 0, Reduce), speech level matched to the existing files (peak ≤ −1 dBFS),
+44.1 kHz mono MP3 112 kbps, plus a measurement report. Existing files are skipped unless `--force`.
+
 ## Credits
 
 All texts, exercises, drawings and recordings in this project are made for it. From the teaching methods
@@ -261,4 +271,5 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 - [Material 3 Expressive](https://m3.material.io/) — design language, rebuilt in plain CSS
 - Fonts: [Roboto Flex](https://github.com/googlefonts/roboto-flex) — SIL Open Font License 1.1
 - Icons: [Material Symbols](https://github.com/google/material-design-icons) — Apache 2.0
-- Tools (not shipped): Pillow, fontTools, pyloudnorm, FFmpeg, Playwright, [wordfreq](https://github.com/rspeer/wordfreq) (filters broken translations when building the dictionary file)
+- Noise reduction in `tools/audio/import_studio.py` is inspired by the approach of [Audacity](https://www.audacityteam.org/)'s Noise Reduction effect (GPL) — our own Python implementation of the method, no Audacity code
+- Tools (not shipped): Pillow, fontTools, pyloudnorm, FFmpeg, Playwright, NumPy, [wordfreq](https://github.com/rspeer/wordfreq) (filters broken translations when building the dictionary file)

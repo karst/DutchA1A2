@@ -46,7 +46,7 @@ foreach ($groups as &$g) {
         $rows = [];
         foreach ($items as $slug => $text) {
             $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
-            $rows[] = ['text' => $text, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
+            $rows[] = ['text' => $text, 'slug' => (string)$slug, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
                        'url' => '/audio/' . audio_file($g['id'], $slug, $variant)];
             $total++;
             $done += $exists ? 1 : 0;
@@ -90,8 +90,19 @@ foreach ($themes['themes'] as $t) {
         if (!empty($l['ready'])) $lessonList[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'theme' => theme_label($t)];
     }
 }
+// Recording studio: every line the site expects, per group and voice (the studio records them one by one)
+$studio = [];
+foreach ($groups as $g) {
+    $lines = [];
+    foreach ($VARIANTS as $variant => $v) {
+        foreach ($g['rows'][$variant] ?? [] as $r) { $lines[] = [$variant, $r['slug'], $r['text'], $r['exists'] ? 1 : 0]; }
+    }
+    if ($lines) { $studio[] = ['id' => $g['id'], 'title' => $g['title'], 'lines' => $lines]; }
+}
+
 page_start('Debug', ['back' => '/', 'noindex' => true,
-    'styles' => ['/assets/css/lesson.css', '/assets/css/debug.css'], 'scripts' => ['/assets/js/debug.js']]);
+    'styles' => ['/assets/css/lesson.css', '/assets/css/debug.css'],
+    'scripts' => ['/assets/js/debug.js', '/assets/js/voortgang-format.js', '/assets/js/studio.js']]);
 ?>
   <main id="main" class="debug" data-lessons="<?= h(json_encode($lessonList, JSON_UNESCAPED_UNICODE)) ?>">
     <section class="lesson-hero">
@@ -99,7 +110,7 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
         <p class="label-large eyebrow"><?= icon('bug_report') ?> Debug · Voor de maker</p>
         <h1 class="display-small">Debug</h1>
         <p class="body-large en">Only for testing. Everything here changes this browser only.</p>
-        <nav class="dbg-nav"><a href="#punten">Punten</a> · <a href="#mijlpalen">Mijlpalen</a> · <a href="#lessen">Lessen</a> · <a href="#opnames">Opnames</a></nav>
+        <nav class="dbg-nav"><a href="#punten">Punten</a> · <a href="#mijlpalen">Mijlpalen</a> · <a href="#lessen">Lessen</a> · <a href="#studio">Opnamestudio</a> · <a href="#opnames">Opnames</a></nav>
       </div>
     </section>
 
@@ -138,6 +149,77 @@ page_start('Debug', ['back' => '/', 'noindex' => true,
           <button type="button" class="btn btn--text btn--sm state-layer" data-lessons-none>Alles wissen · Clear all</button>
         </div>
         <ul class="dbg-list dbg-lessons"></ul>
+      </section>
+    </div>
+
+    <section class="lesson-hero" id="studio">
+      <div class="container">
+        <h2 class="display-small">Opnamestudio</h2>
+        <p class="body-large en">Record the site's audio here, one line at a time — instead of a long session in Audacity.
+          Each take stops by itself after a short silence and plays back right away. Takes stay in this browser until you export them as a zip
+          (raw sound + a silent take for the noise profile); noise reduction and loudness are done when the zip is added to the site.</p>
+      </div>
+    </section>
+    <div class="container lesson-body studio" data-studio="<?= h(json_encode($studio, JSON_UNESCAPED_UNICODE)) ?>">
+      <p class="studio-unsupported card body-large" hidden>Recording needs a secure (https) connection and a browser with microphone support.</p>
+
+      <section class="card dbg-card studio-step" id="studio-mic">
+        <h2 class="title-large"><?= icon('mic') ?> 1 · Microfoon · Microphone</h2>
+        <p class="body-medium en">The studio asks the browser for the <b>raw</b> microphone: no noise suppression, no echo cancellation, no automatic volume.
+          Use the same microphone every session, so all recordings sound alike.</p>
+        <div class="studio-row">
+          <button type="button" class="btn btn--filled state-layer studio-mic-on"><?= icon('mic') ?> Microfoon aan · Turn on microphone</button>
+          <label class="studio-field" hidden><span class="label-large">Microfoon · Microphone</span> <select class="text-field studio-device"></select></label>
+        </div>
+        <ul class="studio-checks body-medium" hidden></ul>
+        <div class="studio-help card" hidden></div>
+      </section>
+
+      <section class="card dbg-card studio-step" id="studio-silence">
+        <h2 class="title-large"><?= icon('graphic_eq') ?> 2 · Stilte · Silent take (noise profile)</h2>
+        <p class="body-medium en">At the start of every session: 5 seconds of the room without talking. This is the noise profile for noise reduction
+          (12 dB, sensitivity 6, frequency smoothing 0) — like Audacity's "Get Noise Profile".</p>
+        <div class="studio-row">
+          <button type="button" class="btn btn--filled state-layer studio-silence-go" disabled><?= icon('graphic_eq') ?> Neem 5 s stilte op · Record 5 s of silence</button>
+          <span class="studio-silence-state label-large"></span>
+        </div>
+      </section>
+
+      <section class="card dbg-card studio-step" id="studio-rec">
+        <h2 class="title-large"><?= icon('record_voice_over') ?> 3 · Opnemen · Record</h2>
+        <div class="studio-row">
+          <label class="studio-field"><span class="label-large">Groep · Group</span> <select class="text-field studio-group"></select></label>
+          <label class="studio-field"><span class="label-large">Stem · Voice</span>
+            <select class="text-field studio-variant">
+              <option value="native">DUTCH · zonder accent (.nl)</option>
+              <option value="accent">ACCENT · met accent</option>
+            </select></label>
+          <label class="studio-check"><input type="checkbox" class="studio-missing" checked> <span class="body-medium">Alleen wat nog ontbreekt · Only missing lines</span></label>
+        </div>
+        <div class="studio-card">
+          <p class="label-large studio-pos"></p>
+          <p class="studio-text headline-medium" lang="nl"></p>
+          <p class="body-medium studio-file"><code></code></p>
+          <div class="studio-row studio-controls">
+            <button type="button" class="icon-btn icon-btn--filled icon-btn--xl audio-btn--record state-layer studio-rec-btn" disabled aria-label="Neem op · Record (spatie · space)"><?= icon('mic') ?><?= icon('stop', 'icon icon--stop') ?></button>
+            <button type="button" class="btn btn--tonal state-layer studio-play" disabled><?= icon('face') ?> Terugluisteren · Play back</button>
+            <button type="button" class="btn btn--text state-layer studio-prev"><?= icon('arrow_back') ?> Vorige · Back</button>
+            <button type="button" class="btn btn--filled state-layer studio-next"><?= icon('arrow_forward') ?> Volgende · Next</button>
+          </div>
+          <div class="studio-meter" aria-hidden="true"><span></span></div>
+          <p class="studio-msg body-medium" role="status"></p>
+          <p class="body-small en studio-keys">Keys: <kbd>space</kbd> record / stop · <kbd>enter</kbd> next · <kbd>backspace</kbd> back · <kbd>p</kbd> play back</p>
+        </div>
+      </section>
+
+      <section class="card dbg-card studio-step" id="studio-export">
+        <h2 class="title-large"><?= icon('download') ?> 4 · Exporteren · Export</h2>
+        <p class="studio-count body-medium"></p>
+        <div class="studio-row">
+          <button type="button" class="btn btn--filled state-layer studio-export-go"><?= icon('download') ?> Download zip</button>
+          <button type="button" class="btn btn--text state-layer studio-clear"><?= icon('delete') ?> Wis alle opnames · Delete all takes</button>
+        </div>
+        <ol class="studio-takes body-medium"></ol>
       </section>
     </div>
 

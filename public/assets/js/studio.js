@@ -1,0 +1,366 @@
+/* ==========================================================================
+   Opnamestudio (/debug#studio) — record the site's audio in the browser, line by line.
+   - Raw microphone: echo cancellation, noise suppression and auto gain OFF (checked with
+     track.getSettings(); if the browser or the system still processes, show how to turn it off).
+   - Every session starts with a 5 s silent take = the noise profile for noise reduction later.
+   - A take stops by itself after ~0.8 s of silence (like the rest of the site) and plays back.
+   - Raw PCM (no lossy MediaRecorder codec), trimmed to 100 ms before/after the voice.
+   - Stored in this browser (IndexedDB "leernl-studio") until exported as a zip:
+       manifest.json · stilte/<session>.wav · audio/<group>/<slug>.nl.wav (Dutch) | <slug>.wav (accent)
+     tools/audio/import_studio.py turns the zip into the site's mp3 files.
+   ========================================================================== */
+(() => {
+  "use strict";
+  const root = document.querySelector(".studio");
+  if (!root) return;
+  const api = window.LeerNL || { toast: (m) => alert(m) };
+  const F = window.LeerNLFormat;
+  const GROUPS = JSON.parse(root.dataset.studio || "[]");
+  const $ = (s) => root.querySelector(s);
+  const PAD = 0.1;              // seconds kept before and after the voice
+  const QUIET_STOP = 0.8;       // seconds of silence that end a take
+  const MAX_TAKE = 15;          // seconds (longest lesson lines)
+  const NO_VOICE = 6;           // seconds without speech → stop, "didn't hear anything"
+  const SILENCE_LEN = 5;        // seconds for the noise profile
+
+  if (!(window.isSecureContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia && F)) {
+    $(".studio-unsupported").hidden = false;
+    root.querySelectorAll("button").forEach((b) => (b.disabled = true));
+    return;
+  }
+
+  /* ---------------- storage (IndexedDB) ---------------- */
+  let dbp = null;
+  const db = () => dbp || (dbp = new Promise((res, rej) => {
+    const r = indexedDB.open("leernl-studio", 1);
+    r.onupgradeneeded = () => { r.result.createObjectStore("takes"); r.result.createObjectStore("sessions"); };
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  }));
+  const tx = async (store, mode, fn) => {
+    const d = await db();
+    return new Promise((res, rej) => { const t = d.transaction(store, mode); const out = fn(t.objectStore(store)); t.oncomplete = () => res(out && out.result); t.onerror = () => rej(t.error); });
+  };
+  const put = (store, key, v) => tx(store, "readwrite", (s) => s.put(v, key));
+  const del = (store, key) => tx(store, "readwrite", (s) => s.delete(key));
+  const clearAll = async () => { await tx("takes", "readwrite", (s) => s.clear()); await tx("sessions", "readwrite", (s) => s.clear()); };
+  async function all(store) {
+    const d = await db();
+    return new Promise((res) => {
+      const out = {}; const c = d.transaction(store).objectStore(store).openCursor();
+      c.onsuccess = () => { const cur = c.result; if (cur) { out[cur.key] = cur.value; cur.continue(); } else res(out); };
+      c.onerror = () => res(out);
+    });
+  }
+
+  /* ---------------- helpers ---------------- */
+  const dB = (x) => (x > 0 ? 20 * Math.log10(x) : -120);
+  const fmtDb = (x) => `${Math.round(dB(x))} dB`;
+  const rmsFrames = (data, sr, ms = 10) => {
+    const n = Math.max(1, Math.round(sr * ms / 1000)), out = [];
+    for (let i = 0; i < data.length; i += n) { let s = 0; const e = Math.min(data.length, i + n); for (let j = i; j < e; j++) s += data[j] * data[j]; out.push(Math.sqrt(s / (e - i))); }
+    return { frames: out, hop: n };
+  };
+  const median = (a) => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)] || 0; };
+  const fileOf = (variant, group, slug) => `audio/${group}/${slug}${variant === "native" ? ".nl" : ""}.wav`;
+  const keyOf = (variant, group, slug) => `${variant}/${group}/${slug}`;
+  const msg = (text, kind = "") => { const m = $(".studio-msg"); m.textContent = text; m.dataset.kind = kind; };
+
+  /* ---------------- playback: <audio> + WAV (works on phones and with the silent switch) ---------------- */
+  const player = new Audio();
+  let lastUrl = null;
+  function play(clip) {
+    if (lastUrl) URL.revokeObjectURL(lastUrl);
+    // only for listening: bring the peak up to -1 dB (the stored take stays raw)
+    let peak = 0; for (const v of clip.data) peak = Math.max(peak, Math.abs(v));
+    const g = peak > 0 ? Math.min(20, 0.89 / peak) : 1;
+    const data = g === 1 ? clip.data : clip.data.map((v) => v * g);
+    lastUrl = URL.createObjectURL(new Blob([F.toWav({ sampleRate: clip.sampleRate, data })], { type: "audio/wav" }));
+    player.src = lastUrl;
+    return player.play().catch(() => {});
+  }
+  const unlockAudio = () => { try { player.muted = true; player.src = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA="; player.play().catch(() => {}).finally(() => { player.muted = false; }); } catch {} };
+
+  /* ---------------- microphone ---------------- */
+  let stream = null, ctx = null, settings = null, deviceLabel = "";
+  const RAW = { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 };
+  async function micOn(deviceId) {
+    if (stream) stream.getTracks().forEach((t) => t.stop());
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: deviceId ? { ...RAW, deviceId: { exact: deviceId } } : RAW });
+    } catch {
+      api.toast("Geen microfoon · No microphone access — allow it in the address bar.");
+      return false;
+    }
+    const track = stream.getAudioTracks()[0];
+    settings = track.getSettings ? track.getSettings() : {};
+    deviceLabel = track.label || "";
+    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    await ctx.resume();
+    await fillDevices(settings.deviceId);
+    showChecks();
+    $(".studio-silence-go").disabled = false;
+    updateRecBtn();
+    return true;
+  }
+  async function fillDevices(current) {
+    const sel = $(".studio-device");
+    const devs = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "audioinput");
+    sel.replaceChildren(...devs.map((d, i) => { const o = document.createElement("option"); o.value = d.deviceId; o.textContent = d.label || `Microfoon ${i + 1}`; o.selected = d.deviceId === current; return o; }));
+    sel.closest(".studio-field").hidden = devs.length < 2;
+  }
+  $(".studio-device").addEventListener("change", (e) => { session = null; silenceState(); micOn(e.target.value); });
+  $(".studio-mic-on").addEventListener("click", () => { unlockAudio(); micOn(); });
+
+  // Which browser / system? Only for showing the right instructions.
+  const UA = navigator.userAgent;
+  const BROWSER = /Edg\//.test(UA) ? "edge" : /Firefox\//.test(UA) ? "firefox" : /Chrome\//.test(UA) ? "chrome" : /Safari\//.test(UA) ? "safari" : "other";
+  const OS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(UA) ? "android" : /Mac OS X|Macintosh/.test(UA) ? "mac" : /Windows/.test(UA) ? "windows" : "linux";
+  const CHECKS = [["noiseSuppression", "Ruisonderdrukking · Noise suppression"], ["echoCancellation", "Echo-onderdrukking · Echo cancellation"], ["autoGainControl", "Automatisch volume · Automatic volume"]];
+  function showChecks() {
+    const ul = $(".studio-checks"); ul.hidden = false; ul.replaceChildren();
+    let problem = false, unknown = false;
+    CHECKS.forEach(([k, label]) => {
+      const v = settings[k], li = document.createElement("li");
+      li.className = v === false ? "is-ok" : v === true ? "is-bad" : "is-unknown";
+      li.textContent = `${label}: ${v === false ? "uit · off ✓" : v === true ? "AAN · still ON" : "onbekend · the browser doesn't say"}`;
+      if (v === true) problem = true; if (v === undefined) unknown = true;
+      ul.append(li);
+    });
+    const info = document.createElement("li"); info.className = "is-info";
+    info.textContent = `${deviceLabel || "Microfoon"} · ${settings.sampleRate || ctx.sampleRate} Hz`;
+    ul.append(info);
+    help(problem, unknown);
+  }
+  // Browser- and system-specific help. The browser part only shows when the browser reports processing (or won't say).
+  function help(problem, unknown) {
+    const box = $(".studio-help");
+    const b = {
+      chrome: "Chrome normally turns processing off when the site asks. If it still shows ON: close other tabs or apps that use the microphone (they can share one processed stream), then turn the microphone off and on again here.",
+      edge: "Edge normally turns processing off when the site asks. If it still shows ON: close other tabs or apps that use the microphone, then turn the microphone off and on again here.",
+      firefox: "In Firefox, type about:config in the address bar, accept the warning, and set these to false: media.getusermedia.noise_enabled, media.getusermedia.aec_enabled and media.getusermedia.agc_enabled. Then reload this page.",
+      safari: "Safari doesn't always let a site switch processing off. For recording sessions, Chrome or Firefox is more reliable.",
+      other: "This browser may not let a site switch processing off. For recording sessions, use Chrome or Firefox.",
+    };
+    const os = {
+      mac: "Mac: while the microphone is on, open Control Centre → Mic Mode and choose Standard (not Voice Isolation or Wide Spectrum).",
+      windows: "Windows: Settings → System → Sound → your microphone → turn Audio enhancements off (and Voice clarity / Studio Effects if you see them). Some laptops also have their own app for this (Realtek, Dolby, MaxxAudio).",
+      ios: "iPhone/iPad: Control Centre → Mic Mode → Standard while recording. Phones still process the microphone a bit — a computer gives cleaner recordings.",
+      android: "Android phones often process the microphone no matter what the browser asks — a computer gives cleaner recordings.",
+      linux: "Linux: check that no noise-cancelling filter (e.g. an EasyEffects or PipeWire noise suppression module) is set on the microphone.",
+    };
+    const parts = [];
+    if (problem || unknown) parts.push(`<p class="body-medium"><b>${problem ? "De browser bewerkt het geluid nog · The browser still processes the sound." : "De browser zegt niet of hij het geluid bewerkt · The browser doesn't say whether it processes the sound."}</b> ${b[BROWSER]}</p>`);
+    parts.push(`<details${problem ? " open" : ""}><summary class="label-large">Ook je systeem kan het geluid bewerken · Your system can process the sound too</summary><p class="body-medium">${os[OS]}</p></details>`);
+    box.innerHTML = parts.join("");
+    box.hidden = false;
+  }
+
+  /* ---------------- raw recorder (ScriptProcessor: plain PCM, no codec) ---------------- */
+  let rec = null;   // { chunks, node, src, onFrame, done }
+  function startRaw(onFrame) {
+    const src = ctx.createMediaStreamSource(stream);
+    const node = (ctx.createScriptProcessor || ctx.createJavaScriptNode).call(ctx, 1024, 1, 1);
+    const chunks = [];
+    const mute = ctx.createGain(); mute.gain.value = 0;     // keep the node running without hearing yourself
+    node.onaudioprocess = (e) => { const d = new Float32Array(e.inputBuffer.getChannelData(0)); chunks.push(d); onFrame && onFrame(d); };
+    src.connect(node); node.connect(mute); mute.connect(ctx.destination);
+    rec = { chunks, node, src, mute };
+    return rec;
+  }
+  function stopRaw() {
+    if (!rec) return null;
+    const { chunks, node, src, mute } = rec; rec = null;
+    try { src.disconnect(); node.disconnect(); mute.disconnect(); } catch {}
+    node.onaudioprocess = null;
+    const n = chunks.reduce((a, c) => a + c.length, 0), data = new Float32Array(n);
+    let o = 0; chunks.forEach((c) => { data.set(c, o); o += c.length; });
+    return { sampleRate: ctx.sampleRate, data };
+  }
+  const frameRms = (d) => { let s = 0; for (const v of d) s += v * v; return Math.sqrt(s / d.length); };
+  const meter = (rms) => { $(".studio-meter span").style.setProperty("--level", String(Math.max(0, Math.min(1, (dB(rms) + 60) / 60)))); };
+
+  /* ---------------- 2 · silent take ---------------- */
+  let session = null;   // { id, floor, sampleRate }
+  function silenceState() {
+    const el = $(".studio-silence-state");
+    el.textContent = session ? `✓ Ruisprofiel · Noise profile: ${fmtDb(session.floor)} (${new Date(session.at).toLocaleTimeString()})` : "Nog niet · Not yet — needed once per session";
+    el.dataset.kind = session ? "ok" : "";
+    updateRecBtn();
+  }
+  $(".studio-silence-go").addEventListener("click", async () => {
+    if (!stream || rec) return;
+    unlockAudio();
+    const btn = $(".studio-silence-go"); btn.disabled = true;
+    const el = $(".studio-silence-state");
+    startRaw((d) => meter(frameRms(d)));
+    for (let s = SILENCE_LEN; s > 0; s--) { el.textContent = `Stil zijn… · Stay quiet… ${s}`; await new Promise((r) => setTimeout(r, 1000)); }
+    const clip = stopRaw(); meter(0); btn.disabled = false;
+    // drop the first 0.3 s (button click), then check that it really was quiet
+    const cut = Math.round(clip.sampleRate * 0.3);
+    const quiet = { sampleRate: clip.sampleRate, data: clip.data.slice(cut) };
+    const { frames } = rmsFrames(quiet.data, quiet.sampleRate, 20);
+    const floor = median(frames), loudest = Math.max(...frames);
+    if (dB(loudest) - dB(floor) > 18) { el.textContent = "Er was geluid te horen · There was a sound (talking, a bump?) — try again."; el.dataset.kind = "bad"; return; }
+    const id = new Date().toISOString().replace(/[:.]/g, "-");
+    session = { id, floor, at: Date.now(), sampleRate: quiet.sampleRate, device: deviceLabel, settings: { ...settings } };
+    await put("sessions", id, { ...session, clip: quiet });
+    silenceState();
+    if (dB(floor) > -45) msg(`Let op: de ruimte is vrij lawaaiig (${fmtDb(floor)}) · The room is fairly noisy — noise reduction will help, but quieter is better.`, "warn");
+  });
+
+  /* ---------------- 3 · recording lines ---------------- */
+  let takes = {};          // key → take (from IndexedDB)
+  let list = [], pos = 0;
+  const groupSel = $(".studio-group"), variantSel = $(".studio-variant"), missingBox = $(".studio-missing");
+  groupSel.replaceChildren(...GROUPS.map((g) => {
+    const o = document.createElement("option"); o.value = g.id;
+    const todo = g.lines.filter((l) => !l[3]).length;
+    o.textContent = `${g.title}${todo ? ` — ${todo} ontbreekt · missing` : " ✓"}`;
+    return o;
+  }));
+  const firstTodo = GROUPS.find((g) => g.lines.some((l) => !l[3])); if (firstTodo) groupSel.value = firstTodo.id;
+  function buildList(keepPos = false) {
+    const g = GROUPS.find((x) => x.id === groupSel.value);
+    const v = variantSel.value;
+    list = g ? g.lines.filter((l) => l[0] === v && (!missingBox.checked || !l[3])).map(([variant, slug, text, exists]) => ({ group: g.id, variant, slug, text, exists: !!exists })) : [];
+    if (!keepPos) { pos = list.findIndex((l) => !takes[keyOf(l.variant, l.group, l.slug)]); if (pos < 0) pos = 0; }
+    show();
+  }
+  [groupSel, variantSel, missingBox].forEach((el) => el.addEventListener("change", () => buildList()));
+  const cur = () => list[pos];
+  function show() {
+    const l = cur();
+    $(".studio-pos").textContent = list.length ? `${pos + 1} / ${list.length}` : "";
+    $(".studio-text").textContent = l ? l.text : "Niets te doen in deze groep · Nothing to record in this group.";
+    $(".studio-file code").textContent = l ? fileOf(l.variant, l.group, l.slug) + (l.exists ? "  (staat al op de site · already on the site)" : "") : "";
+    const t = l && takes[keyOf(l.variant, l.group, l.slug)];
+    $(".studio-play").disabled = !t;
+    msg(t ? `Opgenomen · Recorded ${(t.clip.data.length / t.clip.sampleRate).toFixed(1)} s${t.warnings.length ? " — " + t.warnings.join(" · ") : ""}` : "", t && t.warnings.length ? "warn" : t ? "ok" : "");
+    $(".studio-prev").disabled = pos <= 0;
+    $(".studio-next").disabled = pos >= list.length - 1;
+    updateRecBtn();
+  }
+  function updateRecBtn() {
+    const b = $(".studio-rec-btn");
+    b.disabled = !(stream && session && cur());
+    b.title = !stream ? "Zet eerst de microfoon aan · Turn on the microphone first" : !session ? "Neem eerst 5 s stilte op · Record the silent take first" : "";
+  }
+  $(".studio-prev").addEventListener("click", () => { if (pos > 0) { pos--; show(); } });
+  $(".studio-next").addEventListener("click", () => { if (pos < list.length - 1) { pos++; show(); } });
+  $(".studio-play").addEventListener("click", () => { const t = cur() && takes[keyOf(cur().variant, cur().group, cur().slug)]; if (t) play(t.clip); });
+
+  // Take: starts on tap, stops after QUIET_STOP s of silence once you've spoken (or on a second tap).
+  let take = null;
+  async function record() {
+    if (take) { finishTake(); return; }
+    const l = cur(); if (!l || !stream || !session) return;
+    unlockAudio();
+    const btn = $(".studio-rec-btn"); btn.classList.add("is-recording");
+    const loudAt = Math.max(session.floor * 5, 0.006);         // ~14 dB above the room = voice
+    const t0 = ctx.currentTime;
+    take = { line: l, spoke: false, quietSince: 0, timer: setTimeout(() => finishTake(), MAX_TAKE * 1000) };
+    msg("Spreek maar · Go ahead…", "rec");
+    startRaw((d) => {
+      if (!take) return;
+      const r = frameRms(d), now = ctx.currentTime - t0; meter(r);
+      if (r > loudAt) { take.spoke = true; take.quietSince = 0; }
+      else if (take.spoke) { take.quietSince = take.quietSince || now; if (now - take.quietSince > QUIET_STOP) finishTake(); }
+      else if (now > NO_VOICE) finishTake();
+    });
+  }
+  async function finishTake() {
+    const t = take; if (!t) return; take = null;
+    clearTimeout(t.timer);
+    const raw = stopRaw(); meter(0);
+    $(".studio-rec-btn").classList.remove("is-recording");
+    if (!raw || !t.spoke) { msg("Ik hoorde niets · I didn't hear anything — try again, a bit closer to the microphone.", "bad"); return; }
+    const res = trim(raw);
+    if (!res) { msg("Ik hoorde niets · I didn't hear anything — try again.", "bad"); return; }
+    const l = t.line, key = keyOf(l.variant, l.group, l.slug);
+    const v = { group: l.group, variant: l.variant, slug: l.slug, text: l.text, session: session.id, at: Date.now(), clip: res.clip, warnings: res.warnings };
+    takes[key] = v;
+    await put("takes", key, v);
+    show(); renderTakes();
+    await play(res.clip);      // hear yourself right away, like everywhere on the site
+  }
+  // Keep 100 ms before and after the voice. The edge uses a lower threshold than "voice" so soft endings (-t, -s, -f) stay in.
+  function trim(clip) {
+    const { frames, hop } = rmsFrames(clip.data, clip.sampleRate, 10);
+    const edge = Math.max(session.floor * 2.5, 0.002);
+    let a = frames.findIndex((r) => r > edge), b = frames.length - 1 - [...frames].reverse().findIndex((r) => r > edge);
+    if (a < 0) return null;
+    const warnings = [];
+    if (a * hop < clip.sampleRate * 0.05) warnings.push("begin misschien afgekapt · start may be cut — wait a moment after tapping");
+    const pad = Math.round(clip.sampleRate * PAD);
+    const start = Math.max(0, a * hop - pad), end = Math.min(clip.data.length, (b + 1) * hop + pad);
+    const data = clip.data.slice(start, end);
+    let peak = 0; for (const x of data) peak = Math.max(peak, Math.abs(x));
+    if (peak > 0.98) warnings.push("te hard · too loud (clipped) — a bit further from the microphone");
+    else if (peak < 0.05) warnings.push(`zacht · quiet (${fmtDb(peak)}) — a bit closer to the microphone`);
+    if (a * hop - pad < 0) warnings.push(`minder dan ${PAD * 1000} ms stilte vooraf · less than ${PAD * 1000} ms of silence before`);
+    return { clip: { sampleRate: clip.sampleRate, data }, warnings };
+  }
+  $(".studio-rec-btn").addEventListener("click", record);
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, select, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+    if ((e.code === "Space" || e.key === "Enter") && e.target.closest("button, a, summary")) return;   // the focused button handles it
+    if (!root.querySelector("#studio-rec").getBoundingClientRect().height) return;
+    if (e.code === "Space") { e.preventDefault(); if (!$(".studio-rec-btn").disabled || take) record(); }
+    else if (e.key === "Enter") { e.preventDefault(); $(".studio-next").click(); }
+    else if (e.key === "Backspace") { e.preventDefault(); $(".studio-prev").click(); }
+    else if (e.key === "p" || e.key === "P") { $(".studio-play").click(); }
+  });
+
+  /* ---------------- 4 · export / list ---------------- */
+  function renderTakes() {
+    const keys = Object.keys(takes).sort();
+    $(".studio-count").textContent = keys.length ? `${keys.length} opname${keys.length === 1 ? "" : "s"} in deze browser · take${keys.length === 1 ? "" : "s"} in this browser, ready to export.` : "Nog geen opnames · No takes yet.";
+    $(".studio-export-go").disabled = !keys.length;
+    $(".studio-takes").replaceChildren(...keys.map((k) => {
+      const t = takes[k], li = document.createElement("li");
+      li.innerHTML = `<span><b lang="nl"></b> <code></code></span>`;
+      li.querySelector("b").textContent = t.text;
+      li.querySelector("code").textContent = fileOf(t.variant, t.group, t.slug);
+      if (t.warnings.length) li.append(Object.assign(document.createElement("span"), { className: "studio-warn", textContent: " ⚠ " + t.warnings[0] }));
+      const p = document.createElement("button"); p.type = "button"; p.className = "btn btn--text btn--sm state-layer"; p.textContent = "▶";
+      p.setAttribute("aria-label", `Speel af · Play: ${t.text}`); p.addEventListener("click", () => play(t.clip));
+      const x = document.createElement("button"); x.type = "button"; x.className = "btn btn--text btn--sm state-layer"; x.textContent = "✕";
+      x.setAttribute("aria-label", `Wis · Delete: ${t.text}`);
+      x.addEventListener("click", async () => { delete takes[k]; await del("takes", k); renderTakes(); show(); });
+      li.append(p, x);
+      return li;
+    }));
+  }
+  $(".studio-export-go").addEventListener("click", async () => {
+    const sessions = await all("sessions");
+    const keys = Object.keys(takes).sort();
+    if (!keys.length) return;
+    const used = [...new Set(keys.map((k) => takes[k].session))];
+    const enc = new TextEncoder(), files = [];
+    const manifest = {
+      format: "leernl-opnames", version: 1, created: new Date().toISOString(), site: location.origin,
+      settings: { pad: PAD, quietStop: QUIET_STOP, noiseReduction: { reductionDb: 12, sensitivity: 6, smoothingBands: 0, mode: "reduce" } },
+      sessions: used.filter((id) => sessions[id]).map((id) => ({ id, file: `stilte/${id}.wav`, sampleRate: sessions[id].sampleRate, floorDb: Math.round(dB(sessions[id].floor) * 10) / 10, device: sessions[id].device, settings: sessions[id].settings })),
+      takes: keys.map((k) => { const t = takes[k]; return { group: t.group, variant: t.variant, slug: t.slug, text: t.text, file: fileOf(t.variant, t.group, t.slug), session: t.session, sampleRate: t.clip.sampleRate, seconds: Math.round(t.clip.data.length / t.clip.sampleRate * 100) / 100, warnings: t.warnings }; }),
+    };
+    files.push({ name: "manifest.json", data: enc.encode(JSON.stringify(manifest, null, 2)) });
+    used.forEach((id) => { if (sessions[id]) files.push({ name: `stilte/${id}.wav`, data: F.toWav(sessions[id].clip) }); });
+    keys.forEach((k) => files.push({ name: fileOf(takes[k].variant, takes[k].group, takes[k].slug), data: F.toWav(takes[k].clip) }));
+    const d = new Date(), z = (x) => String(x).padStart(2, "0");
+    const name = `leernl-opnames-${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}.zip`;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([F.zip(files, d)], { type: "application/zip" }));
+    a.download = name; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+    api.toast(`${name} — stuur dit bestand in de chat · send this file in the chat.`);
+  });
+  let armed = 0;
+  $(".studio-clear").addEventListener("click", async (e) => {
+    if (Date.now() - armed > 4000) { armed = Date.now(); e.currentTarget.classList.add("is-armed"); api.toast("Tik nog een keer om alle opnames te wissen · Tap again to delete all takes (export first!)."); return; }
+    armed = 0; e.currentTarget.classList.remove("is-armed");
+    await clearAll(); takes = {}; session = null; silenceState(); renderTakes(); show();
+  });
+
+  /* ---------------- boot ---------------- */
+  all("takes").then((t) => { takes = t; renderTakes(); buildList(); silenceState(); });
+})();

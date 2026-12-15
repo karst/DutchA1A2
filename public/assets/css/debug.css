@@ -15,3 +15,42 @@
 .dbg-state { color: var(--md-sys-color-on-surface-variant); }
 .lesson-hero .eyebrow .icon { width: 18px; height: 18px; fill: currentColor; vertical-align: -3px; }
 #opnames { scroll-margin-top: 72px; }
+
+/* ---------------- Opnamestudio ---------------- */
+.studio { display: grid; gap: 16px; }
+.studio-row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.studio-field { display: grid; gap: 4px; min-width: 200px; }
+.studio-field select { max-width: 100%; }
+.studio-check { display: flex; align-items: center; gap: 8px; }
+.studio-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.studio-checks li::before { content: "• "; }
+.studio-checks .is-ok { color: var(--app-color-on-success-container, inherit); }
+.studio-checks .is-bad { color: var(--md-sys-color-error); font-weight: 600; }
+.studio-checks .is-unknown { color: var(--md-sys-color-on-surface-variant); }
+.studio-checks .is-info { color: var(--md-sys-color-on-surface-variant); }
+.studio-help { display: grid; gap: 8px; padding: 16px; border-radius: var(--md-sys-shape-corner-large); background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.studio-help p { margin: 0; }
+.studio-silence-state[data-kind="ok"] { color: var(--md-sys-color-primary); }
+.studio-silence-state[data-kind="bad"], .studio-msg[data-kind="bad"] { color: var(--md-sys-color-error); }
+.studio-msg[data-kind="warn"], .studio-warn { color: var(--md-sys-color-tertiary); }
+.studio-msg[data-kind="ok"] { color: var(--md-sys-color-primary); }
+.studio-card { display: grid; gap: 10px; padding: 20px; border-radius: var(--md-sys-shape-corner-extra-large); background: var(--md-sys-color-surface-container); }
+.studio-card p { margin: 0; }
+.studio-text { min-height: 1.3em; }
+.studio-file code { word-break: break-all; }
+.studio-meter { height: 8px; border-radius: 4px; background: var(--md-sys-color-surface-container-highest); overflow: hidden; }
+.studio-meter span { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(var(--level, 0)); background: var(--md-sys-color-primary); transition: transform 60ms linear; }
+.studio-takes { margin: 0; padding-left: 1.4em; display: grid; gap: 2px; max-height: 340px; overflow: auto; }
+.studio-takes li > span:first-child code { margin-left: 6px; font-size: .8125rem; color: var(--md-sys-color-on-surface-variant); }
+.studio-clear.is-armed { color: var(--md-sys-color-error); }
+.studio kbd { padding: 0 5px; border-radius: 4px; background: var(--md-sys-color-surface-container-highest); font: inherit; font-size: .8125rem; }
+.studio [hidden] { display: none !important; }
+/* record button: same look as the other recorders on the site */
+.studio-rec-btn { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.studio-rec-btn .icon--stop { display: none; }
+.studio-rec-btn.is-recording { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); border-radius: var(--md-sys-shape-corner-medium); animation: studio-pulse 1s ease-in-out infinite; }
+.studio-rec-btn.is-recording .icon:not(.icon--stop) { display: none; }
+.studio-rec-btn.is-recording .icon--stop { display: block; }
+.studio-rec-btn:disabled, .studio-play:disabled { opacity: .4; cursor: default; }
+@keyframes studio-pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--md-sys-color-error) 25%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .studio-rec-btn.is-recording { animation: none; } }
