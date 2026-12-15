@@ -37,6 +37,9 @@ jobs:
       - name: Test progress file format
         run: node tools/test/progress-file.mjs
 
+      - name: Test Zinnenmixer sentences
+        run: node tools/test/zinnen.mjs
+
       - name: Image name (ghcr requires lowercase)
         id: img
         run: echo "name=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"

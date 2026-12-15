@@ -9,6 +9,7 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $game   = load_json('spel.json') ?? not_found();
+$duo    = load_json('spel-duo.json') ?? ['words' => [], 'templates' => [], 'kinds' => []];   // Duolingo words that fit sentences
 $themes = load_json('themes.json') ?? ['themes' => []];
 
 // Only words from lessons that are finished ("ready").
@@ -40,6 +41,7 @@ page_start('Zinnenmixer · Sentence mixer', [
         data-words="<?= h(json_encode($words, JSON_UNESCAPED_UNICODE)) ?>"
         data-templates="<?= h(json_encode($game['templates'], JSON_UNESCAPED_UNICODE)) ?>"
         data-profile-templates="<?= h(json_encode($game['profile']['templates'] ?? [], JSON_UNESCAPED_UNICODE)) ?>"
+        data-duo="<?= h(json_encode(['words' => $duo['words'], 'templates' => $duo['templates'], 'kinds' => $duo['kinds']], JSON_UNESCAPED_UNICODE)) ?>"
         data-profile-words="<?= h(json_encode($game['profile']['helpers'] ?? [], JSON_UNESCAPED_UNICODE)) ?>">
     <section class="lesson-hero">
       <div class="container">

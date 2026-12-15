@@ -17,6 +17,10 @@
   const BASE_TEMPLATES = JSON.parse(root.dataset.templates);
   const PROFILE_TEMPLATES = JSON.parse(root.dataset.profileTemplates);
   const HELPERS = JSON.parse(root.dataset.profileWords); // extra words profile sentences need (e.g. geboren)
+  // Duolingo words that fit sentences (data/spel-duo.json): categories + glosses by Dutch word, and their templates.
+  // They play once imported + recorded in "Overig" (id "x-…"); game words can get extra categories (twee → num).
+  const DUO = (() => { try { return JSON.parse(root.dataset.duo); } catch { return { words: [], templates: [], kinds: {} }; } })();
+  const DUO_BY = new Map(DUO.words.map((w) => [w.nl.toLowerCase(), w]));
   const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
@@ -357,9 +361,13 @@
     [...BASE_WORDS, ...HELPERS].forEach((w) => { have.add(slug(w.nl)); have.add(slug(WL.headword(w.nl))); });
     const seen = new Set();
     OTHER = WL.imported().map((w) => {
+      const d = DUO_BY.get(w.nl.trim().toLowerCase());
       const en = WL.cleanEn(w.en || "");
       const id = "x-" + slug(w.nl);
-      return { id, nl: w.nl.trim(), en, meanings: en.split(/,\s*/).filter(Boolean), skill: w.skill || "", source: w.source };
+      // curated words: our own English first (then Duolingo's), categories, gloss and note
+      const meanings = [...new Set([...(d ? [d.en] : []), ...en.split(/,\s*/).filter(Boolean)])];
+      return { id, nl: w.nl.trim(), en: d ? d.en : en, gloss: d && d.gloss, note: d && d.note, cats: d ? [...(d.cats || [])] : [],
+        meanings, skill: w.skill || "", source: w.source };
     }).filter((w) => {
       if (!w.meanings.length || w.id === "x-" || seen.has(w.id)) return false;
       seen.add(w.id);
@@ -387,6 +395,8 @@
           <button type="button" class="icon-btn icon-btn--sm icon-btn--tonal state-layer spel-play" disabled>${ICON("face")}</button>`;
         li.querySelector("b").textContent = w.nl;
         li.querySelector(".en").textContent = w.en;
+        const k = (w.cats || []).map((c) => DUO.kinds[c]).find(Boolean);
+        if (k) li.querySelector(".spel-word__text").append(Object.assign(document.createElement("span"), { className: "spel-kind label-small", textContent: `${k.nl} · ${k.en}`, title: "Past in zinnen · Fits into sentences" }));
         li.querySelector(".spel-rec").setAttribute("aria-label", `Neem op · Record: ${w.nl}`);
         li.querySelector(".spel-play").setAttribute("aria-label", `Luister naar jezelf · Play your recording: ${w.nl}`);
         wireWord(li);
@@ -401,14 +411,20 @@
   }
   const otherRecorded = () => OTHER.filter((w) => recs[w.id]);
   function allWords() {
-    const words = BASE_WORDS.filter((w) => !HIDDEN.has(w.id)).map((w) => ({ ...w, cats: [...(w.cats || [])] }));
+    const words = BASE_WORDS.filter((w) => !HIDDEN.has(w.id)).map((w) => {
+      const d = DUO_BY.get(w.nl.toLowerCase());
+      return { ...w, cats: [...new Set([...(w.cats || []), ...(d ? d.cats || [] : [])])] };
+    });
     // the gender word the learner picked also counts as "their" word
     if (profile.ik && GENDER[profile.ik] && GENDER[profile.ik].cat === "me_gender") {
       const g = words.find((w) => w.nl === GENDER[profile.ik].nl);
       if (g) g.cats.push("me_gender");
     }
-    return [...words, ...ME_WORDS];
+    return [...words, ...ME_WORDS, ...OTHER];
   }
+  // A plain word in a template is a game word ("ik") or an imported word recorded in Overig ("x-eet").
+  const litId = (tok) => { const s = slug(tok); return recs[s] || !recs["x-" + s] ? s : "x-" + s; };
+  const litRecorded = (tok) => !!(recs[slug(tok)] || recs["x-" + slug(tok)]);
   function refresh() {
     let n = 0, nOther = 0; const perLesson = {};
     items.forEach((li) => {
@@ -434,7 +450,7 @@
     for (const tok of t.nl.split(" ")) {
       const m = tok.match(SLOT);
       if (m) { (need[m[1]] = need[m[1]] || new Set()).add(m[1] + m[2]); continue; }
-      if (!recs[slug(tok)]) return false;
+      if (!litRecorded(tok.replace(/[.,!?]+$/, ""))) return false;
     }
     return Object.entries(need).every(([cat, keys]) =>
       words.filter((w) => recs[w.id] && (w.cats || []).includes(cat)).length >= keys.size);
@@ -461,14 +477,15 @@
         w = fill[key]; text = w.nl; punct = m[3];
       } else {
         text = tok.replace(/[.,!?]+$/, ""); punct = tok.slice(text.length);
-        w = index[slug(text)] || { id: slug(text), nl: text, en: text };
+        const id = litId(text);
+        w = index[id] || { id, nl: text, en: text };
       }
       nlTokens.push(text + punct); ids.push(w.id);
       parts.push({ nl: text, gloss: (t.gloss && t.gloss[i]) || glossOf(w) });
     });
     const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
     parts[0].nl = cap(parts[0].nl);
-    const fillEn = (x, how = (w) => w.en) => cap(x.replace(slotRe, (_, c, n) => how(fill[c + n])));
+    const fillEn = (x, how = (w) => w.en) => cap(aAn(x.replace(slotRe, (_, c, n) => how(fill[c + n]))));
     const en = fillEn(t.en);
     // Typing mode also accepts a place in Dutch (Nederland) and without "the" (Netherlands).
     const isPlace = (w) => (w.cats || []).includes("place");
@@ -488,6 +505,9 @@
       parts: [{ nl: w.nl, gloss: primary }], personal: false, single: true, alts, sep: [],
       note: w.meanings.length > 1 ? `Ook goed · Also right: ${w.meanings.slice(1).join(", ")}` : "" };
   }
+
+  // English "a" → "an" before a vowel sound (an apple, an owl); not before "you"-sounds (a uniform, a European)
+  const aAn = (x) => x.replace(/\b([Aa]) (?=([a-z]+))/g, (m, a, next) => (/^[aeiou]/.test(next) && !/^(uni|use|usu|eu|one|once)/.test(next) ? `${a}n ` : m));
 
   /* ---------------- typing: forgiving comparison (we're not testing English spelling) ---------------- */
   const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
@@ -583,7 +603,7 @@
   }
   game.querySelectorAll(".spel-mode__btn").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
   let round = null, right = 0, total = 0, lastNl = "";
-  const templates = () => [...BASE_TEMPLATES, ...PROFILE_TEMPLATES.map((t) => ({ ...t, personal: true }))];
+  const templates = () => [...BASE_TEMPLATES, ...DUO.templates, ...PROFILE_TEMPLATES.map((t) => ({ ...t, personal: true }))];
 
   // Which words does a sentence still need? (null = can't be made with this profile at all)
   function missingFor(t, words) {
@@ -598,7 +618,7 @@
       }
       const core = tok.replace(/[.,!?]+$/, "");
       if (HIDDEN.has(slug(core))) return null;          // needs a word that isn't unlocked yet
-      if (!recs[slug(core)]) miss.add(core.toLowerCase());
+      if (!litRecorded(core)) miss.add(core.toLowerCase());
     }
     return [...miss];
   }

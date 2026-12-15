@@ -163,3 +163,4 @@ select.text-field { appearance: none; padding-right: 36px; }
 .spel-overig-empty[hidden], .spel-oprogress[hidden] { display: none; }
 .spel-badge-single { display: inline-flex; align-items: center; gap: 4px; }
 @media (max-width: 600px) { .spel-tab { padding: 6px 2px; } }
+.spel-kind { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: var(--md-sys-shape-corner-full); background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
