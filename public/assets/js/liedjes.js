@@ -15,7 +15,7 @@
   let HAS_YT_KEY = root.dataset.yt === "1";   // turns off for this visit if Google rejects the key
   const $ = (s) => root.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   const LRCLIB = "https://lrclib.net/api";
   const fmt = (t) => (t == null ? "" : `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`);
   const ytId = (s) => { const m = String(s).match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/|^)([A-Za-z0-9_-]{11})(?:[?&#]|$)/); return m ? m[1] : null; };

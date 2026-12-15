@@ -10,7 +10,7 @@
 
   document.documentElement.classList.remove("no-js");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const ICONS = "/assets/icons/icons.svg";
+  const ICONS = window.LEERNL_ICONS || "/assets/icons/icons.svg";
 
   /* ---------------- Shapes ----------------
      Each shape is a radial wave: r(θ) = 1 + amp · cos(lobes · θ).
@@ -320,7 +320,7 @@
   const PALETTES = { "palet-delft": "delft", "palet-tulp": "tulp", "palet-polder": "polder", "palet-heide": "heide", "palet-zee": "zee" };
   // "Thema 2 · halverwege" style label for where in the book a milestone opens
   const whereNl = (m) => m.track === "h" ? "in de herhaling" : m.theme ? `Thema ${m.theme}` : "";
-  const iconSvg = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const iconSvg = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   let lastTotal = null;
   const paintBars = (root) => root.querySelectorAll(".ms-bar > span[data-p]").forEach((b) => b.style.setProperty("--p", `${b.dataset.p}%`));
 

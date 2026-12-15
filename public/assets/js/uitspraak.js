@@ -74,7 +74,7 @@
     const replay = document.createElement("button");
     replay.type = "button";
     replay.className = "btn btn--tonal btn--sm state-layer compare-btn";
-    replay.innerHTML = '<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#face"/></svg> Jij · You → <svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#hearing"/></svg> NL';
+    replay.innerHTML = '<svg class="icon" aria-hidden="true"><use href="' + (window.LEERNL_ICONS || "/assets/icons/icons.svg") + '#face"/></svg> Jij · You → <svg class="icon" aria-hidden="true"><use href="' + (window.LEERNL_ICONS || "/assets/icons/icons.svg") + '#hearing"/></svg> NL';
     replay.addEventListener("click", () => compare(card, btn));
     card.append(replay);
   }
@@ -186,7 +186,7 @@
           total++; if (ok) right++;
           api.sfx && api.sfx(ok ? "correct" : "wrong");
           b.classList.add("is-picked");
-          b.insertAdjacentHTML("afterbegin", `<svg class="icon option__mark" aria-hidden="true"><use href="/assets/icons/icons.svg#${ok ? "check" : "close"}"/></svg>`);
+          b.insertAdjacentHTML("afterbegin", `<svg class="icon option__mark" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${ok ? "check" : "close"}"/></svg>`);
           [...opts.children].forEach((x, k) => {
             x.disabled = true;
             if (k === current.index) x.classList.add("is-correct");
@@ -204,10 +204,10 @@
     nextBtn.addEventListener("click", next);
     // first item waits for a tap (browsers block autoplay before interaction)
     nextBtn.textContent = "";
-    nextBtn.insertAdjacentHTML("beforeend", '<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#play_arrow"/></svg> Start');
+    nextBtn.insertAdjacentHTML("beforeend", '<svg class="icon" aria-hidden="true"><use href="' + (window.LEERNL_ICONS || "/assets/icons/icons.svg") + '#play_arrow"/></svg> Start');
     nextBtn.addEventListener("click", () => {
       nextBtn.replaceChildren();
-      nextBtn.insertAdjacentHTML("beforeend", '<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#skip_next"/></svg> Volgende · Next');
+      nextBtn.insertAdjacentHTML("beforeend", '<svg class="icon" aria-hidden="true"><use href="' + (window.LEERNL_ICONS || "/assets/icons/icons.svg") + '#skip_next"/></svg> Volgende · Next');
     }, { once: true });
     opts.replaceChildren();
     sound.textContent = "";

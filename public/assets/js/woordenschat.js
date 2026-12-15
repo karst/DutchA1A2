@@ -12,7 +12,7 @@
   const api = window.LeerNL || { toast: () => {}, sfx: () => {} };
   const $ = (s) => box.querySelector(s);
   const make = (tag, cls, text) => { const el = document.createElement(tag); if (cls) el.className = cls; if (text != null) el.textContent = text; return el; };
-  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   const changed = () => { paint(); if (window.LeerNLVoortgang && window.LeerNLVoortgang.refreshHere) window.LeerNLVoortgang.refreshHere(); };
 
   function line(icon, nl, en) {

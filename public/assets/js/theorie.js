@@ -19,7 +19,7 @@
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const pick = (a) => a[Math.floor(Math.random() * a.length)];
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   let lang = "nl";
   let tn = false;                       // compare with Tennessee (USA), off by default
   const TN = DATA.compare && DATA.compare.tn;

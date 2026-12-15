@@ -12,7 +12,7 @@
   const OWN = JSON.parse(root.dataset.own || "[]");
   const $ = (s) => root.querySelector(s);
   const input = $(".wb-input"), out = $(".wb-results"), status = $(".wb-status");
-  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const ICON = (n) => `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const fold = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "'");
   let dir = "both";

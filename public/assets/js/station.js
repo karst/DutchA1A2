@@ -14,7 +14,7 @@
   const HAVE = new Set(JSON.parse(root.dataset.have));
   const P = DATA.pieces;
   const $ = (sel) => root.querySelector(sel);
-  const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const ICON = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   const NS = "http://www.w3.org/2000/svg";
   const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   const pick = (a) => a[Math.floor(Math.random() * a.length)];

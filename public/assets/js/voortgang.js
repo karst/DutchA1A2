@@ -66,7 +66,7 @@
   const answersSaved = (p) => Object.values((p && p.awarded) || {}).reduce((a, ex) => a + Object.values(ex || {}).reduce((x, y) => x + (Number(y) || 0), 0), 0);
   function line(icon, nl, en) {
     const li = make("li", "vg-line");
-    li.innerHTML = `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${icon}"/></svg>`;
+    li.innerHTML = `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${icon}"/></svg>`;
     const t = make("span"); t.append(make("span", "body-large", nl), make("span", "body-medium en", en)); li.append(t);
     return li;
   }
@@ -133,7 +133,7 @@
   function fail(nl, en) {
     const box = $(".vg-preview"); box.hidden = false; box.replaceChildren();
     const fb = make("div", "feedback feedback--wrong");
-    fb.innerHTML = `<svg class="icon feedback__icon" aria-hidden="true"><use href="/assets/icons/icons.svg#cancel"/></svg>`;
+    fb.innerHTML = `<svg class="icon feedback__icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#cancel"/></svg>`;
     const b = make("div", "feedback__body"); b.append(make("b", "feedback__verdict", nl), make("span", "body-medium", en)); fb.append(b);
     box.append(fb); pending = null;
   }
@@ -183,7 +183,7 @@
     card.append(mode);
 
     const go = make("button", "btn btn--filled state-layer"); go.type = "button";
-    go.innerHTML = `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#upload"/></svg> Importeren · Import`;
+    go.innerHTML = `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#upload"/></svg> Importeren · Import`;
     go.addEventListener("click", () => doImport(card, go));
     card.append(go);
     box.append(card);
@@ -227,7 +227,7 @@
       if (api.refreshPoints) api.refreshPoints();
       api.sfx("correct");
       const ok = make("div", "feedback feedback--right");
-      ok.innerHTML = `<svg class="icon feedback__icon" aria-hidden="true"><use href="/assets/icons/icons.svg#check_circle"/></svg>`;
+      ok.innerHTML = `<svg class="icon feedback__icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#check_circle"/></svg>`;
       const b = make("div", "feedback__body");
       b.append(make("b", "feedback__verdict", "Gelukt!"), make("span", "body-medium", "Your progress is on this device now."));
       const links = make("span", "body-medium vg-links");

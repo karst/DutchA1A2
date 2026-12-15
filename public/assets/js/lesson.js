@@ -11,7 +11,7 @@
   const root = document.getElementById("lesson");
   if (!root) return;
   const LESSON_ID = root.dataset.id;
-  const ICONS = "/assets/icons/icons.svg";
+  const ICONS = window.LEERNL_ICONS || "/assets/icons/icons.svg";
 
   /* ---------------- helpers ---------------- */
   // Keep in sync with audio_slug() in includes/layout.php

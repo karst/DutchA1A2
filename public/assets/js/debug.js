@@ -6,7 +6,7 @@
   const P = window.LeerNL.points, progress = window.LeerNL.progress;
   const LESSONS = JSON.parse(root.dataset.lessons || "[]");
   const $ = (s) => root.querySelector(s);
-  const icon = (n) => `<svg class="icon" aria-hidden="true"><use href="/assets/icons/icons.svg#${n}"/></svg>`;
+  const icon = (n) => `<svg class="icon" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   const fmt = (n) => Number(n).toLocaleString("nl-NL");
   const save = (fn) => { const s = P.state(); fn(s); P.write(s); window.LeerNL.refreshPoints(); render(); };
 

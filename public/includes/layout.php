@@ -10,6 +10,26 @@ const DATA_DIR  = __DIR__ . '/../data';
 const AUDIO_DIR = __DIR__ . '/../audio';
 const ICONS     = '/assets/icons/icons.svg';
 
+/**
+ * Static file URL with a fingerprint of its contents: /assets/js/app.js?v=1a2b3c4d.
+ * Cloudflare turns our "no-cache" into a 4-hour browser cache for .js/.css/.svg, so after an update browsers
+ * could mix a new page with old scripts. A changed file gets a new URL, so no cache can hand out the old one.
+ */
+function asset(string $path): string
+{
+    static $memo = [];
+    if (!isset($memo[$path])) {
+        $file = __DIR__ . '/..' . $path;
+        $memo[$path] = is_file($file) ? $path . '?v=' . hash_file('crc32b', $file) : $path;
+    }
+    return $memo[$path];
+}
+/** <meta> that tells the scripts the versioned icon sprite URL (read by palette.js → window.LEERNL_ICONS). */
+function icons_meta(): string
+{
+    return '  <meta name="leernl-icons" content="' . h(asset(ICONS)) . '">' . "\n";
+}
+
 function h(?string $s): string
 {
     return htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
@@ -17,7 +37,7 @@ function h(?string $s): string
 
 function icon(string $name, string $class = 'icon'): string
 {
-    return '<svg class="' . h($class) . '" aria-hidden="true"><use href="' . ICONS . '#' . h($name) . '"/></svg>';
+    return '<svg class="' . h($class) . '" aria-hidden="true"><use href="' . asset(ICONS) . '#' . h($name) . '"/></svg>';
 }
 
 function load_json(string $relPath): ?array
@@ -425,16 +445,16 @@ function page_start(string $title, array $opts = []): void
   <meta name="theme-color" content="#1a120e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/app.css">
+<?= icons_meta() ?>  <link rel="stylesheet" href="<?= h(asset('/assets/css/tokens.css')) ?>">
+  <link rel="stylesheet" href="<?= h(asset('/assets/css/app.css')) ?>">
 <?php foreach ($styles as $s): ?>
-  <link rel="stylesheet" href="<?= h($s) ?>">
+  <link rel="stylesheet" href="<?= h(asset($s)) ?>">
 <?php endforeach; ?>
-  <link rel="stylesheet" href="/assets/css/palettes.css">
-  <script src="/assets/js/palette.js"></script>
-  <script src="/assets/js/app.js" defer></script>
+  <link rel="stylesheet" href="<?= h(asset('/assets/css/palettes.css')) ?>">
+  <script src="<?= h(asset('/assets/js/palette.js')) ?>"></script>
+  <script src="<?= h(asset('/assets/js/app.js')) ?>" defer></script>
 <?php foreach ($scripts as $s): ?>
-  <script src="<?= h($s) ?>" defer></script>
+  <script src="<?= h(asset($s)) ?>" defer></script>
 <?php endforeach; ?>
 </head>
 <body<?= $unlock ? ' data-unlock-page="' . h($unlock) . '"' : '' ?>>
