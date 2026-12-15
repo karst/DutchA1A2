@@ -72,6 +72,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For the optional Tennessee comparison: § 55-8-110 (right on red), -118 (passing on the right), -128/-129/-131 (right of way), -132 (emergency vehicles), -134 (crosswalks), -152 (speed limits), -160 (parking) and § 55-10-401 (DUI).</span>
           </li>
           <li class="card">
+            <b class="title-medium">United States (general) — NHTSA, IIHS and state vehicle codes</b>
+            <span class="body-medium"><a href="https://www.nhtsa.gov/" rel="noopener">nhtsa.gov</a> · <a href="https://www.iihs.org/research-areas/speed/speed-limit-laws" rel="noopener">iihs.org</a></span>
+            <span class="body-medium en">For the optional general US comparison: alcohol limits (0.08, Utah 0.05, under 21), Move Over laws, maximum speed limits, right turn on red (and New York City), school bus stops, and the common parking distances in state codes such as Utah and Washington.</span>
+          </li>
+          <li class="card">
             <b class="title-medium">Ontario — MTO Driver's Handbook and Highway Traffic Act</b>
             <span class="body-medium"><a href="https://www.ontario.ca/document/official-mto-drivers-handbook" rel="noopener">ontario.ca</a></span>
             <span class="body-medium en">For the optional Ontario comparison: right of way, right turn on red, emergency vehicles, pedestrian crossovers, parking, default speed limits (HTA s.128) and alcohol.</span>

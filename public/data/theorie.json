@@ -294,7 +294,8 @@
     "United Kingdom — The Highway Code (rules 146, 163, 219, 243, 268, H2), gov.uk/drink-drive-limit, gov.uk/speed-limits",
     "Ireland — Road Traffic (Traffic and Parking) Regulations 1997 (arts. 8, 10, 36), gov.ie, rsa.ie",
     "New South Wales — Road Rules 2014, nsw.gov.au, transport.nsw.gov.au",
-    "New Zealand — Land Transport (Road User) Rule 2004, NZTA Road Code, transport.govt.nz, police.govt.nz"
+    "New Zealand — Land Transport (Road User) Rule 2004, NZTA Road Code, transport.govt.nz, police.govt.nz",
+    "United States (general) — NHTSA (BAC limits, Move Over), IIHS (maximum speed limits), Education Week (school bus laws in all 50 states), state vehicle codes (e.g. Utah 41-6a-901, Washington RCW 46.61.570, Pennsylvania driver's manual)"
   ],
   "compare": {
     "tn": {
@@ -954,12 +955,109 @@
       }
     },
     "order": [
+      "us",
       "tn",
       "on",
       "uk",
       "ie",
       "nsw",
       "nz"
-    ]
+    ],
+    "us": {
+      "name": {
+        "nl": "Verenigde Staten (algemeen)",
+        "en": "United States (general)"
+      },
+      "title": {
+        "nl": "In de Verenigde Staten",
+        "en": "In the United States"
+      },
+      "note": {
+        "nl": "Ter vergelijking, niet voor het examen. Elke staat heeft eigen verkeerswetten; dit is wat in (bijna) alle staten geldt, met de bekendste verschillen erbij.",
+        "en": "For comparison only, not for the exam. Every state has its own traffic laws; this is what applies in (almost) every state, with the best-known differences."
+      },
+      "why": {
+        "right": {
+          "nl": "VS: in de meeste staten laat wie links komt de bestuurder rechts voorgaan als ze tegelijk een kruispunt zonder borden bereiken. Bij een all-way/four-way stop gaat wie het eerst stopte het eerst — dat bestaat in Nederland niet.",
+          "en": "US: in most states the driver on the left yields to the driver on the right when they reach an uncontrolled intersection at about the same time. At an all-way/four-way stop, the first to stop goes first — that doesn't exist in the Netherlands."
+        },
+        "left": {
+          "nl": "VS: hetzelfde — linksaf wacht je op tegemoetkomend verkeer.",
+          "en": "US: the same — turning left, you wait for oncoming traffic."
+        },
+        "haai": {
+          "nl": "VS: een Yield-bord werkt hetzelfde: afremmen en voorrang geven.",
+          "en": "US: a Yield sign works the same: slow down and give way."
+        },
+        "stop": {
+          "nl": "VS: stoppen bij de stopstreep of vóór de oversteekplaats en voorrang geven — hetzelfde. Maar staan er op alle hoeken stopborden, dan gaat wie het eerst stopte het eerst.",
+          "en": "US: stop at the stop line or before the crosswalk and give way — the same. But with stop signs on every corner, the first to stop goes first."
+        },
+        "unpaved": {
+          "nl": "De VS kent geen regel dat verharde wegen voorgaan op onverharde.",
+          "en": "The US has no rule that paved roads go before unpaved ones."
+        },
+        "tram": {
+          "nl": "De VS kent geen algemene regel dat de tram altijd voorgaat, zoals hier.",
+          "en": "The US has no general rule that the tram always goes first, like here."
+        },
+        "nood": {
+          "nl": "VS: in bijna alle staten ga je zo ver mogelijk naar rechts (niet op een kruispunt) en stop je tot de hulpdienst voorbij is. Nederland: ruim baan maken, stoppen hoeft niet.",
+          "en": "US: in almost every state you pull over as far right as you can (not in an intersection) and stop until the emergency vehicle has passed. Netherlands: make way, stopping isn't required."
+        }
+      },
+      "rules": {
+        "speed": {
+          "nl": "VS: in mijl per uur en per staat geregeld. De hoogste limiet is meestal 70 mph (± 113 km/u), in het westen vaak 75–80; het hoogst is 85 mph (± 137 km/u) op één tolweg in Texas, het laagst 55 mph in Washington DC.",
+          "en": "US: in miles per hour, set by each state. The top limit is usually 70 mph (about 113 km/h), often 75–80 in the West; the highest is 85 mph (about 137 km/h) on one toll road in Texas, the lowest 55 mph in Washington DC."
+        },
+        "parkJunction": {
+          "nl": "VS: veel staten volgen hetzelfde model: niet parkeren binnen 20 voet (± 6 m) van een oversteekplaats, 30 voet (± 9 m) vóór een stopbord of verkeerslicht en 15 voet (± 4,5 m) van een brandkraan. Nederland: 5 m van een kruispunt.",
+          "en": "US: many states follow the same model: no parking within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. Netherlands: 5 m from a junction."
+        },
+        "alcohol": {
+          "nl": "VS: 0,08% (0,8 promille) in elke staat behalve Utah, waar het 0,05% is. Onder de 21 geldt overal 0,02% of minder (in sommige staten nul) — op leeftijd, niet op rijervaring.",
+          "en": "US: 0.08% (0.8 per mille) in every state except Utah, where it's 0.05%. Under 21 the limit is 0.02% or lower everywhere (zero in some states) — by age, not by driving experience."
+        }
+      },
+      "chapters": {
+        "wet": [
+          {
+            "nl": "Alcohol: 0,8 promille in elke staat behalve Utah (0,5). Onder de 21 overal 0,2 promille of minder. In Nederland: 0,5, en 0,2 voor beginners — op rijervaring, niet op leeftijd.",
+            "en": "Alcohol: 0.8 per mille in every state except Utah (0.5). Under 21, 0.2 per mille or lower everywhere. In the Netherlands: 0.5, and 0.2 for new drivers — by experience, not age."
+          }
+        ],
+        "weg": [
+          {
+            "nl": "Snelheid: in mph en per staat anders — meestal max. 70, in het westen 75–80, één weg in Texas 85.",
+            "en": "Speed: in mph and different per state — usually max. 70, 75–80 in the West, one road in Texas 85."
+          },
+          {
+            "nl": "Rood licht: rechtsaf door rood mag na een volledige stop in alle 50 staten, tenzij een bord het verbiedt — behalve in New York City, waar het juist alleen mag als een bord het toestaat. Linksaf door rood van eenrichtingsweg naar eenrichtingsweg mag in de meeste staten. In Nederland mag een auto nooit door rood.",
+            "en": "Red light: right on red after a full stop is allowed in all 50 states unless a sign forbids it — except in New York City, where it's only allowed where a sign permits it. Left on red from a one-way onto a one-way street is allowed in most states. In the Netherlands a car may never go through red."
+          }
+        ],
+        "voorrang": [
+          {
+            "nl": "Kruispunt zonder borden: in de meeste staten gaat rechts voor als je tegelijk aankomt. De four-way stop (wie het eerst stopt, gaat eerst) zie je overal in de VS, maar niet in Nederland.",
+            "en": "Uncontrolled intersection: in most states the right goes first when you arrive together. The four-way stop (first to stop goes first) is everywhere in the US, but not in the Netherlands."
+          },
+          {
+            "nl": "Hulpdiensten met zwaailicht en sirene: naar rechts en stoppen. Elke staat heeft ook een 'Move Over'-wet: langs een stilstaande hulpdienst met zwaailichten ga je een rijstrook opzij of rijd je flink langzamer.",
+            "en": "Emergency vehicles with lights and siren: pull right and stop. Every state also has a 'Move Over' law: passing a stopped emergency vehicle with flashing lights, you move over a lane or slow down a lot."
+          },
+          {
+            "nl": "Schoolbus met uitgeklapt stopbord en rode lichten: op een tweebaansweg zonder middenberm moet verkeer uit beide richtingen stoppen — in elke staat. Zoiets kent Nederland niet.",
+            "en": "School bus with its stop arm out and red lights flashing: on a two-lane road without a median, traffic from both directions must stop — in every state. The Netherlands has nothing like it."
+          }
+        ],
+        "bijzonder": [
+          {
+            "nl": "Parkeren: in veel staten niet binnen 20 voet (± 6 m) van een oversteekplaats, 30 voet (± 9 m) vóór een stopbord of verkeerslicht en 15 voet (± 4,5 m) van een brandkraan. In Nederland: 5 m van een kruispunt.",
+            "en": "Parking: in many states not within 20 ft (about 6 m) of a crosswalk, 30 ft (about 9 m) before a stop sign or traffic light, and 15 ft (about 4.5 m) of a fire hydrant. In the Netherlands: 5 m from a junction."
+          }
+        ]
+      }
+    }
   }
 }
