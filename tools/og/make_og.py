@@ -110,6 +110,8 @@ def main():
          "Dutch songs with the words running along with the video. Tap any word for its meaning.", "la la", "sunny", ("tc", "ontc"))
     card("woordenboek", "Woordenboek · Dictionary", "Woordenboek",
          "Look up Dutch and English words — lesson words with pronunciation and audio, plus your Duolingo words.", "a-z", "flower", ("tc", "ontc"))
+    card("extra", "Extra · Extras", "Extra",
+         "Handy extras: the Dutch–English dictionary, Dutch car theory practice (beta) and where everything comes from.", "+", "flower", ("pc", "onpc"))
     card("kruiswoord", "Spel · Game", "Kruiswoordpuzzel",
          "A new Dutch crossword every time, made from the words you know. English clue, Dutch answer.", "IJS", "clover4", ("pc", "onpc"))
     for theme in themes["themes"]:

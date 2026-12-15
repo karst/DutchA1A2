@@ -3,3 +3,5 @@
 .spellen-body { display: grid; gap: 16px; padding-top: 16px; padding-bottom: 48px; }
 .spellen-body .practice-card h2 { margin: 0; }
 .spellen-note { margin: 0; color: var(--md-sys-color-on-surface-variant); }
+/* Extra · Extras page (same layout as Spellen) */
+.extra-beta { display: inline-block; vertical-align: middle; padding: 2px 10px; border-radius: var(--md-sys-shape-corner-full); background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }

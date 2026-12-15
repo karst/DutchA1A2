@@ -10,7 +10,7 @@ require __DIR__ . '/includes/layout.php';
 $theorie = load_json('theorie.json') ?? not_found();
 
 page_start('Theorie · CBR car theory', [
-    'back'        => '/',
+    'back'        => '/extra.php',
     'og_title'    => 'Theorie-examen auto · CBR practice',
     'description' => 'Practise the Dutch car theory exam (CBR, licence B): theory in 8 topics, random priority junctions and a mock exam — in Dutch or English.',
     'og_image'    => 'theorie',

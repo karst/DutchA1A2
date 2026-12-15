@@ -347,6 +347,7 @@ function nav_current(): string
         'spellen', 'spel', 'station', 'kruiswoord', 'liedjes' => 'spel',
         'uitspraak' => 'uitspraak',
         'woordenboek' => 'woorden',
+        'extra', 'theorie', 'bronnen' => 'extra',
         'voortgang' => 'voortgang',
         default => '',
     };
@@ -361,6 +362,7 @@ function app_shell(?string $back = null): string
         ['spel', '/spellen.php', 'casino', 'Spel', 'Games'],
         ['uitspraak', '/uitspraak.php', 'record_voice_over', 'Uitspraak', 'Pronunciation'],
         ['woorden', '/woordenboek.php', 'menu_book', 'Woorden', 'Dictionary'],
+        ['extra', '/extra.php', 'apps', 'Extra', 'Extras'],
         ['voortgang', '/voortgang.php', 'save', 'Voortgang', 'Save progress'],
     ];
     $o = '  <header class="top-app-bar" id="topbar">' . "\n";

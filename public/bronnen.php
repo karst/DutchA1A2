@@ -7,7 +7,7 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 page_start('Bronnen · Sources', [
-    'back'        => '/',
+    'back'        => '/extra.php',
     'og_title'    => 'Bronnen · Sources — Leer NL',
     'description' => 'The methods, websites and rules this Dutch learning site was inspired by or checked against.',
     'styles'      => ['/assets/css/lesson.css', '/assets/css/bronnen.css'],
