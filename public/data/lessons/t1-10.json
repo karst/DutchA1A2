@@ -65,78 +65,43 @@
     },
     {
       "type": "text",
-      "title": "De familie van Daan",
-      "en": "Daan's family",
+      "title": "Foto's van het feest",
+      "en": "Photos from the party",
       "lines": [
         {
           "who": "Daan",
-          "nl": "Ik ben Daan.",
-          "en": "I am Daan."
+          "nl": "Kijk, foto's van het feest van mijn oma!",
+          "en": "Look, photos from my grandma's party!"
         },
         {
           "who": "Daan",
-          "nl": "Mijn moeder heeft een zus: Ilse.",
-          "en": "My mother has a sister: Ilse."
+          "nl": "Die man met de hoed is oom Rob. Hij is de broer van mijn vader.",
+          "en": "The man with the hat is Uncle Rob. He is my father's brother."
         },
         {
           "who": "Daan",
-          "nl": "Ilse is mijn tante.",
-          "en": "Ilse is my aunt."
+          "nl": "Naast hem staat tante Ilse, zijn vrouw.",
+          "en": "Next to him is Aunt Ilse, his wife."
         },
         {
           "who": "Daan",
-          "nl": "Ilse is getrouwd met Rob.",
-          "en": "Ilse is married to Rob."
+          "nl": "Hun kinderen zijn Thijs en Fleur: mijn neef en mijn nicht.",
+          "en": "Their children are Thijs and Fleur: my cousins."
         },
         {
           "who": "Daan",
-          "nl": "Rob is mijn oom.",
-          "en": "Rob is my uncle."
+          "nl": "Mijn broer Joris is er ook, met zijn vrouw Sanne. Sanne is mijn schoonzus.",
+          "en": "My brother Joris is there too, with his wife Sanne. Sanne is my sister-in-law."
         },
         {
           "who": "Daan",
-          "nl": "Ilse en Rob hebben een zoon en een dochter: Thijs en Fleur.",
-          "en": "Ilse and Rob have a son and a daughter: Thijs and Fleur."
+          "nl": "Mijn zus Lotte is getrouwd met Mehmet. Mehmet is mijn zwager.",
+          "en": "My sister Lotte is married to Mehmet. Mehmet is my brother-in-law."
         },
         {
           "who": "Daan",
-          "nl": "Thijs is mijn neef.",
-          "en": "Thijs is my cousin."
-        },
-        {
-          "who": "Daan",
-          "nl": "Fleur is mijn nicht.",
-          "en": "Fleur is my cousin."
-        },
-        {
-          "who": "Daan",
-          "nl": "Mijn broer Joris is getrouwd met Sanne.",
-          "en": "My brother Joris is married to Sanne."
-        },
-        {
-          "who": "Daan",
-          "nl": "Sanne is mijn schoonzus.",
-          "en": "Sanne is my sister-in-law."
-        },
-        {
-          "who": "Daan",
-          "nl": "Mijn zus Lotte is getrouwd met Mehmet.",
-          "en": "My sister Lotte is married to Mehmet."
-        },
-        {
-          "who": "Daan",
-          "nl": "Mehmet is mijn zwager.",
-          "en": "Mehmet is my brother-in-law."
-        },
-        {
-          "who": "Daan",
-          "nl": "Joris en Sanne hebben twee kinderen.",
-          "en": "Joris and Sanne have two children."
-        },
-        {
-          "who": "Daan",
-          "nl": "Mijn ouders hebben vier kleinkinderen.",
-          "en": "My parents have four grandchildren."
+          "nl": "Oma heeft zes kleinkinderen. Wij zijn er allemaal!",
+          "en": "Grandma has six grandchildren. We're all there!"
         }
       ]
     },
@@ -147,57 +112,57 @@
       "en": "True or false?",
       "items": [
         {
-          "q": "Ilse is de tante van Daan.",
+          "q": "Rob is de oom van Daan.",
           "a": true,
-          "en": "Ilse is Daan's aunt.",
+          "en": "Rob is Daan's uncle.",
           "why": {
-            "nl": "Ja, Ilse is de zus van zijn moeder.",
-            "en": "Yes, Ilse is his mother's sister."
+            "nl": "Ja, hij is de broer van de vader van Daan.",
+            "en": "Yes, he's his father's brother."
           }
         },
         {
-          "q": "Rob is de broer van Daan.",
+          "q": "Ilse is de zus van Daan.",
           "a": false,
-          "en": "Rob is Daan's brother.",
+          "en": "Ilse is Daan's sister.",
           "why": {
-            "nl": "Nee, Rob is de oom van Daan. Joris is zijn broer.",
-            "en": "No, Rob is Daan's uncle. Joris is his brother."
+            "nl": "Nee, Ilse is zijn tante.",
+            "en": "No, Ilse is his aunt."
           }
         },
         {
-          "q": "Thijs is de neef van Daan.",
+          "q": "Fleur is de nicht van Daan.",
           "a": true,
-          "en": "Thijs is Daan's cousin.",
+          "en": "Fleur is Daan's cousin.",
           "why": {
-            "nl": "Ja, Thijs is de zoon van zijn tante.",
-            "en": "Yes, Thijs is his aunt's son."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Fleur is de zus van Daan.",
-          "a": false,
-          "en": "Fleur is Daan's sister.",
-          "why": {
-            "nl": "Nee, Fleur is de nicht van Daan. Lotte is zijn zus.",
-            "en": "No, Fleur is Daan's cousin. Lotte is his sister."
-          }
-        },
-        {
-          "q": "Sanne is de schoonzus van Daan.",
+          "q": "Sanne is getrouwd met Joris.",
           "a": true,
-          "en": "Sanne is Daan's sister-in-law.",
+          "en": "Sanne is married to Joris.",
           "why": {
-            "nl": "Ja, Sanne is getrouwd met zijn broer.",
-            "en": "Yes, Sanne is married to his brother."
+            "nl": "Ja, ze is de schoonzus van Daan.",
+            "en": "Yes, she's Daan's sister-in-law."
           }
         },
         {
-          "q": "Mehmet is getrouwd met Fleur.",
+          "q": "Mehmet is de broer van Daan.",
           "a": false,
-          "en": "Mehmet is married to Fleur.",
+          "en": "Mehmet is Daan's brother.",
           "why": {
-            "nl": "Nee, Mehmet is getrouwd met Lotte.",
-            "en": "No, Mehmet is married to Lotte."
+            "nl": "Nee, Mehmet is zijn zwager.",
+            "en": "No, Mehmet is his brother-in-law."
+          }
+        },
+        {
+          "q": "Oma heeft vier kleinkinderen.",
+          "a": false,
+          "en": "Grandma has four grandchildren.",
+          "why": {
+            "nl": "Nee, zes.",
+            "en": "No, six."
           }
         }
       ]
@@ -285,85 +250,65 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "De broer van mijn vader is mijn ___ .",
-          "options": [
-            "oom",
-            "neef",
-            "opa"
-          ],
-          "a": 0,
-          "en": "My father's brother is my uncle.",
-          "why": {
-            "nl": "De broer van je vader of moeder = je oom.",
-            "en": "Your parent's brother = your uncle."
-          }
-        },
-        {
-          "q": "De zus van mijn moeder is mijn ___ .",
+          "q": "De zus van mijn vader is mijn ___ .",
           "options": [
             "tante",
             "nicht",
             "oma"
           ],
           "a": 0,
-          "en": "My mother's sister is my aunt.",
-          "why": {
-            "nl": "De zus van je vader of moeder = je tante.",
-            "en": "Your parent's sister = your aunt."
-          }
+          "en": "My father's sister is my aunt."
         },
         {
-          "q": "De dochter van mijn tante is mijn ___ .",
+          "q": "De zoon van mijn oom is mijn ___ .",
           "options": [
-            "nicht",
-            "zus",
-            "tante"
-          ],
-          "a": 0,
-          "en": "My aunt's daughter is my cousin.",
-          "why": {
-            "nl": "De dochter van je tante = je nicht.",
-            "en": "Your aunt's daughter = your nicht (cousin)."
-          }
-        },
-        {
-          "q": "De man van mijn zus is mijn ___ .",
-          "options": [
-            "zwager",
             "broer",
-            "oom"
+            "neef",
+            "zwager"
           ],
-          "a": 0,
-          "en": "My sister's husband is my brother-in-law.",
-          "why": {
-            "nl": "De man van je zus = je zwager.",
-            "en": "Your sister's husband = your zwager."
-          }
+          "a": 1,
+          "en": "My uncle's son is my cousin."
         },
         {
-          "q": "De kinderen van mijn kinderen zijn mijn ___ .",
+          "q": "De vrouw van mijn broer is mijn ___ .",
+          "options": [
+            "schoonzus",
+            "tante",
+            "nicht"
+          ],
+          "a": 0,
+          "en": "My brother's wife is my sister-in-law."
+        },
+        {
+          "q": "De broer van mijn moeder is mijn ___ .",
+          "options": [
+            "opa",
+            "oom",
+            "neef"
+          ],
+          "a": 1,
+          "en": "My mother's brother is my uncle."
+        },
+        {
+          "q": "Mijn opa heeft tien ___ : wij en onze neven en nichten.",
           "options": [
             "kleinkinderen",
-            "neven",
-            "ouders"
+            "ouders",
+            "zwagers"
           ],
           "a": 0,
-          "en": "My children's children are my grandchildren.",
-          "why": {
-            "nl": "Kinderen van je kinderen = kleinkinderen.",
-            "en": "Your children's children = grandchildren."
-          }
+          "en": "My grandpa has ten grandchildren."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -408,12 +353,12 @@
           "nl": "Mijn oom heet Rob."
         },
         {
-          "prompt": "Say: I have an aunt in England.",
-          "nl": "Ik heb een tante in Engeland."
+          "prompt": "Say: My aunt lives in Spain.",
+          "nl": "Mijn tante woont in Spanje."
         },
         {
-          "prompt": "Say: My parents have four grandchildren.",
-          "nl": "Mijn ouders hebben vier kleinkinderen."
+          "prompt": "Say: My grandma has six grandchildren.",
+          "nl": "Mijn oma heeft zes kleinkinderen."
         }
       ]
     }

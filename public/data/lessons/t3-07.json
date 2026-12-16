@@ -5,8 +5,8 @@
   "en": "Colors",
   "goals": [
     "Name eleven colors",
-    "Ask and answer: Welke kleur is de bank? De bank is blauw.",
-    "See when a color gets an -e: de blauwe bank"
+    "Ask and answer: Welke kleur is je fiets? Mijn fiets is groen.",
+    "See when a color gets an -e: de groene fiets"
   ],
   "sections": [
     {
@@ -125,19 +125,19 @@
     },
     {
       "type": "info",
-      "title": "De bank is blauw — de blauwe bank",
+      "title": "Blauw of blauwe?",
       "en": "When does a color get -e?",
       "paragraphs": [
-        "After is/zijn the color stays the same: De bank is blauw. De stoelen zijn zwart.",
-        "Before a word it usually gets -e: de blauwe bank, een blauwe bank, de zwarte stoelen.",
+        "After is/zijn the color stays the same: Mijn fiets is groen. De kopjes zijn wit.",
+        "Before a word it usually gets -e: de groene fiets, een groene fiets, de witte kopjes.",
         "Not with een + a het-word: een wit bed, een groen huis (but: het witte bed).",
         "Spelling follows the vowel rules: rood → rode, geel → gele (long, one letter), wit → witte (short, double t). Oranje and roze never change.",
         "Oranje is the color of the Dutch royal family and the national teams — on Koningsdag (King's Day, 27 April) the whole country wears orange."
       ],
       "examples": [
         {
-          "nl": "Welke kleur is de bank?",
-          "en": "What color is the couch?"
+          "nl": "Wat is jouw lievelingskleur?",
+          "en": "What's your favorite color?"
         },
         {
           "nl": "Ik heb een rode fiets.",
@@ -277,7 +277,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -467,13 +467,13 @@
           }
         },
         {
-          "q": "De ___ stoelen staan in de keuken.",
+          "q": "De ___ kopjes staan in de kast.",
           "options": [
             "zwart",
             "zwarte"
           ],
           "a": 1,
-          "en": "The black chairs are in the kitchen.",
+          "en": "The black cups are in the cupboard.",
           "why": {
             "nl": "de + kleur + woord: -e.",
             "en": "de + color + word: -e."
@@ -547,8 +547,8 @@
       "en": "Your turn — say it out loud",
       "items": [
         {
-          "prompt": "Ask what color the couch is.",
-          "nl": "Welke kleur is de bank?"
+          "prompt": "Ask what color someone's bike is.",
+          "nl": "Welke kleur is jouw fiets?"
         },
         {
           "prompt": "Say your favorite color is blue.",

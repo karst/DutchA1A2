@@ -25,22 +25,22 @@
         ],
         [
           "ie",
-          "fiets",
+          "vier",
           "'ee' in 'see'"
         ],
         [
           "oe",
-          "boek",
-          "'oo' in 'food' — not the same as uu (muur)!"
+          "voet",
+          "'oo' in 'food' — not the same as uu (vuur)!"
         ],
         [
           "ei",
-          "trein",
+          "klein",
           "between 'ay' in 'day' and 'eye'"
         ],
         [
           "ij",
-          "ijs",
+          "tijd",
           "exactly the same sound as ei"
         ]
       ],
@@ -52,59 +52,59 @@
       "en": "Words",
       "items": [
         {
-          "nl": "de fiets",
-          "en": "the bicycle",
-          "say": "duh FEETS"
+          "nl": "vier",
+          "en": "four",
+          "say": "VEER"
         },
         {
-          "nl": "het boek",
-          "en": "the book",
-          "say": "ut BOOK"
+          "nl": "de brief",
+          "en": "the letter",
+          "say": "duh BREEF"
         },
         {
-          "nl": "de trein",
-          "en": "the train",
-          "say": "duh TREYEN"
+          "nl": "lief",
+          "en": "sweet · kind",
+          "say": "LEEF"
         },
         {
-          "nl": "het ijs",
-          "en": "the ice cream · the ice",
-          "say": "ut EYES"
+          "nl": "de voet",
+          "en": "the foot",
+          "say": "duh VOOT"
         },
         {
-          "nl": "de koe",
-          "en": "the cow",
-          "say": "duh KOO"
+          "nl": "goed",
+          "en": "good",
+          "say": "KHOOT"
         },
         {
-          "nl": "het bier",
-          "en": "the beer",
-          "say": "ut BEER"
+          "nl": "de hoed",
+          "en": "the hat",
+          "say": "duh HOOT"
         },
         {
-          "nl": "tien",
-          "en": "ten",
-          "say": "TEEN"
+          "nl": "klein",
+          "en": "small",
+          "say": "KLEYN"
         },
         {
-          "nl": "fijn",
-          "en": "nice · pleasant",
-          "say": "FEYEN"
+          "nl": "het ei",
+          "en": "the egg",
+          "say": "ut EY"
         },
         {
-          "nl": "hier",
-          "en": "here",
-          "say": "HEER"
+          "nl": "de tijd",
+          "en": "the time",
+          "say": "duh TEYT"
         },
         {
-          "nl": "niet",
-          "en": "not",
-          "say": "NEET"
+          "nl": "de wijn",
+          "en": "the wine",
+          "say": "duh WEYN"
         },
         {
-          "nl": "de dijk",
-          "en": "the dike",
-          "say": "duh DEYEK"
+          "nl": "wij",
+          "en": "we",
+          "say": "WEY"
         }
       ]
     },
@@ -116,76 +116,76 @@
       "instruction": "Tap the speaker, then choose what you hear.",
       "items": [
         {
-          "audio": "tien",
+          "audio": "vier",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 0
         },
         {
-          "audio": "moet",
+          "audio": "voet",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 1
         },
         {
-          "audio": "fijn",
+          "audio": "klein",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 2
         },
         {
-          "audio": "hier",
+          "audio": "brief",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 0
         },
         {
-          "audio": "toen",
+          "audio": "goed",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 1
         },
         {
-          "audio": "geit",
+          "audio": "wijn",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 2
         },
         {
-          "audio": "koe",
+          "audio": "lief",
           "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "roep",
+          "options": [
+            "ie — vier",
+            "oe — voet",
+            "ei/ij — klein"
           ],
           "a": 1
-        },
-        {
-          "audio": "mijn",
-          "options": [
-            "ie — fiets",
-            "oe — boek",
-            "ei/ij — trein"
-          ],
-          "a": 2
         }
       ]
     },
@@ -197,50 +197,34 @@
       "instruction": "Tap the speaker, then choose what you hear.",
       "items": [
         {
-          "audio": "zien",
+          "audio": "zoek",
           "options": [
-            "zien",
-            "zoen"
-          ],
-          "a": 0
-        },
-        {
-          "audio": "boer",
-          "options": [
-            "bier",
-            "boer"
+            "ziek",
+            "zoek"
           ],
           "a": 1
         },
         {
-          "audio": "kijk",
+          "audio": "pijp",
           "options": [
-            "kijk",
-            "koek"
-          ],
-          "a": 0
-        },
-        {
-          "audio": "doek",
-          "options": [
-            "dijk",
-            "doek"
+            "piep",
+            "pijp"
           ],
           "a": 1
         },
         {
-          "audio": "biet",
+          "audio": "riem",
           "options": [
-            "biet",
-            "bijt"
+            "riem",
+            "rijm"
           ],
           "a": 0
         },
         {
-          "audio": "zoet",
+          "audio": "voel",
           "options": [
-            "ziet",
-            "zoet"
+            "viel",
+            "voel"
           ],
           "a": 1
         }
@@ -253,40 +237,40 @@
       "en": "Repeat — listen, then say it",
       "items": [
         {
-          "nl": "koe"
+          "nl": "vier"
         },
         {
-          "nl": "moet"
+          "nl": "lief"
         },
         {
-          "nl": "niet"
+          "nl": "brief"
         },
         {
-          "nl": "tien"
+          "nl": "voet"
         },
         {
-          "nl": "toen"
+          "nl": "goed"
         },
         {
-          "nl": "zoet"
+          "nl": "roep"
         },
         {
-          "nl": "trein"
+          "nl": "klein"
         },
         {
-          "nl": "fijn"
+          "nl": "ei"
         },
         {
-          "nl": "hier"
+          "nl": "wijn"
         },
         {
-          "nl": "hoek"
+          "nl": "tijd"
         },
         {
-          "nl": "bijt"
+          "nl": "wij"
         },
         {
-          "nl": "ijs"
+          "nl": "hoed"
         }
       ]
     },
@@ -298,51 +282,51 @@
       "instruction": "Both sound the same — which one is right?",
       "items": [
         {
-          "q": "de tr__n (train)",
+          "q": "kl__n (small)",
           "options": [
             "ei",
             "ij"
           ],
           "a": 0,
           "why": {
-            "nl": "Goed is: de trein.",
-            "en": "Correct: de trein."
+            "nl": "Goed is: klein.",
+            "en": "Correct: klein."
           }
         },
         {
-          "q": "het __s (ice cream)",
+          "q": "de t__d (time)",
           "options": [
             "ei",
             "ij"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: het ijs.",
-            "en": "Correct: het ijs."
+            "nl": "Goed is: de tijd.",
+            "en": "Correct: de tijd."
           }
         },
         {
-          "q": "f__n (nice)",
-          "options": [
-            "ei",
-            "ij"
-          ],
-          "a": 1,
-          "why": {
-            "nl": "Goed is: fijn.",
-            "en": "Correct: fijn."
-          }
-        },
-        {
-          "q": "de g__t (goat)",
+          "q": "het __ (egg)",
           "options": [
             "ei",
             "ij"
           ],
           "a": 0,
           "why": {
-            "nl": "Goed is: de geit.",
-            "en": "Correct: de geit."
+            "nl": "Goed is: het ei.",
+            "en": "Correct: het ei."
+          }
+        },
+        {
+          "q": "de w__n (wine)",
+          "options": [
+            "ei",
+            "ij"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: de wijn.",
+            "en": "Correct: de wijn."
           }
         }
       ]

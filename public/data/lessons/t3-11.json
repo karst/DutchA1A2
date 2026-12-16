@@ -101,7 +101,7 @@
       "tableNl": true,
       "examples": [
         {
-          "nl": "Ik schrijf met een pen.",
+          "nl": "Ik schrijf een kaart.",
           "en": "I write with a pen."
         },
         {
@@ -222,91 +222,91 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat is de goede vorm?",
+      "title": "Kies de goede vorm",
       "en": "Which form is right?",
       "items": [
         {
           "q": "Ik ___ een kaart aan mijn oma.",
           "options": [
-            "schrijv",
             "schrijf",
-            "schrijft"
+            "schrijft",
+            "schrijven"
           ],
-          "a": 1,
+          "a": 0,
           "en": "I write a card to my grandma.",
           "why": {
-            "nl": "ik → schrijf (v → f)",
-            "en": "ik → schrijf (v → f)"
+            "nl": "ik → schrijf (v wordt f)",
+            "en": "ik → schrijf"
           }
         },
         {
-          "q": "Wij ___ een nieuwe bank.",
+          "q": "Wij ___ in juni naar Delft.",
           "options": [
-            "kies",
-            "kiest",
-            "kiezen"
+            "verhuis",
+            "verhuist",
+            "verhuizen"
           ],
           "a": 2,
-          "en": "We're choosing a new couch.",
+          "en": "We're moving to Delft in June.",
           "why": {
-            "nl": "wij → kiezen",
-            "en": "wij → kiezen"
+            "nl": "wij → verhuizen",
+            "en": "wij → verhuizen"
           }
         },
         {
-          "q": "Femke ___ de grijze stoel.",
+          "q": "Welke film ___ jij?",
           "options": [
             "kies",
             "kiest",
             "kiezen"
           ],
-          "a": 1,
-          "en": "Femke chooses the gray chair.",
+          "a": 0,
+          "en": "Which movie do you pick?",
           "why": {
-            "nl": "Femke = zij → kies + t",
-            "en": "Femke = she → kies + t"
+            "nl": "Vraag: kies jij (zonder t).",
+            "en": "Question: kies jij."
           }
         },
         {
-          "q": "Ik ___ elke dag een beetje Nederlands.",
+          "q": "Ik ___ elke avond in mijn boek.",
           "options": [
             "lees",
-            "leez",
+            "leest",
             "lezen"
           ],
           "a": 0,
-          "en": "I read a little Dutch every day.",
+          "en": "I read in my book every evening.",
           "why": {
-            "nl": "ik → lees (z → s)",
-            "en": "ik → lees (z → s)"
+            "nl": "ik → lees (z wordt s)",
+            "en": "ik → lees"
           }
         },
         {
-          "q": "Mijn buurman ___ mij een koekje.",
+          "q": "Mijn buurman ___ mij tomaten uit zijn tuin.",
           "options": [
             "geef",
             "geeft",
             "geven"
           ],
           "a": 1,
-          "en": "My neighbor gives me a cookie.",
+          "en": "My neighbor gives me tomatoes from his garden.",
           "why": {
-            "nl": "mijn buurman = hij → geef + t",
-            "en": "my neighbor = he → geef + t"
+            "nl": "hij → geeft",
+            "en": "he → geeft"
           }
         },
         {
-          "q": "Mijn ouders ___ een tafel voor de keuken.",
+          "q": "Jullie ___ de muur wit.",
           "options": [
-            "kies",
-            "kiest",
-            "kiezen"
+            "verf",
+            "verft",
+            "verven"
           ],
           "a": 2,
-          "en": "My parents are choosing a table for the kitchen.",
+          "en": "You (all) paint the wall white.",
           "why": {
-            "nl": "mijn ouders = zij → kiezen",
-            "en": "my parents = they → kiezen"
+            "nl": "jullie → verven",
+            "en": "jullie → verven"
           }
         }
       ]

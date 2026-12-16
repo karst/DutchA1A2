@@ -190,7 +190,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -351,7 +351,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

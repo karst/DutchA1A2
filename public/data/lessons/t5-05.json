@@ -234,7 +234,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {

@@ -91,63 +91,63 @@
       ],
       "examples": [
         {
-          "nl": "Het huis heeft een tuin.",
-          "en": "The house has a garden."
+          "nl": "Ons huis heeft een rode deur.",
+          "en": "Our house has a red door."
         },
         {
-          "nl": "De deur is groot.",
-          "en": "The door is big."
+          "nl": "Het raam is open.",
+          "en": "The window is open."
         },
         {
-          "nl": "Ik woon in een flat.",
-          "en": "I live in an apartment building."
+          "nl": "Mijn broer woont in een flat.",
+          "en": "My brother lives in an apartment building."
         }
       ]
     },
     {
       "type": "text",
-      "title": "Waar woon je?",
-      "en": "Where do you live?",
+      "title": "Een videogesprek",
+      "en": "A video call",
       "lines": [
         {
-          "who": "Joris",
-          "nl": "Waar woon jij, Femke?",
-          "en": "Where do you live, Femke?"
+          "who": "Mama",
+          "nl": "Femke! Laat je nieuwe huis eens zien!",
+          "en": "Femke! Show me your new place!"
         },
         {
           "who": "Femke",
-          "nl": "Ik woon in een flat in Utrecht.",
-          "en": "I live in an apartment building in Utrecht."
+          "nl": "Kijk, mama. Dit is mijn flat, op de vierde verdieping.",
+          "en": "Look, Mom. This is my apartment, on the fourth floor (US: fifth)."
         },
         {
-          "who": "Joris",
-          "nl": "Heb je een tuin?",
-          "en": "Do you have a garden?"
-        },
-        {
-          "who": "Femke",
-          "nl": "Nee, ik heb geen tuin. Ik heb een balkon.",
-          "en": "No, I don't have a garden. I have a balcony."
+          "who": "Mama",
+          "nl": "Wat een grote ramen!",
+          "en": "What big windows!"
         },
         {
           "who": "Femke",
-          "nl": "En jij? Woon jij ook in een flat?",
-          "en": "And you? Do you live in an apartment too?"
+          "nl": "Ja, en hier is het balkon. Een tuin heb ik niet.",
+          "en": "Yes, and here's the balcony. I don't have a garden."
         },
         {
-          "who": "Joris",
-          "nl": "Nee, ik woon in een huis in Leiden. Het huis is klein, maar de tuin is groot.",
-          "en": "No, I live in a house in Leiden. The house is small, but the garden is big."
+          "who": "Mama",
+          "nl": "En je fiets? Waar staat die?",
+          "en": "And your bike? Where is it?"
         },
         {
           "who": "Femke",
-          "nl": "Heb je ook een garage?",
-          "en": "Do you have a garage too?"
+          "nl": "Beneden, in de berging. Er is ook een garage, maar die is voor auto's.",
+          "en": "Downstairs, in the storage room. There's also a garage, but that's for cars."
         },
         {
-          "who": "Joris",
-          "nl": "Nee, ik heb geen auto. Mijn fiets staat in de schuur.",
-          "en": "No, I don't have a car. My bike is in the shed."
+          "who": "Mama",
+          "nl": "En het dak? Kun je daar zitten?",
+          "en": "And the roof? Can you sit there?"
+        },
+        {
+          "who": "Femke",
+          "nl": "Nee mama, het dak is niet voor mensen!",
+          "en": "No, Mom, the roof isn't for people!"
         }
       ]
     },
@@ -158,57 +158,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Femke woont in een huis.",
-          "a": false,
-          "en": "Femke lives in a house.",
-          "why": {
-            "nl": "Nee, Femke woont in een flat.",
-            "en": "No, Femke lives in an apartment building."
-          }
-        },
-        {
-          "q": "Femke heeft een balkon.",
+          "q": "Femke woont in een flat.",
           "a": true,
-          "en": "Femke has a balcony.",
+          "en": "Femke lives in an apartment.",
           "why": {
-            "nl": "Ja: 'Ik heb een balkon.'",
-            "en": "Yes: 'I have a balcony.'"
+            "nl": "Ja, op de vierde verdieping.",
+            "en": "Yes, on the fourth floor."
           }
         },
         {
-          "q": "Joris woont in Leiden.",
-          "a": true,
-          "en": "Joris lives in Leiden.",
-          "why": {
-            "nl": "Ja, in een huis in Leiden.",
-            "en": "Yes, in a house in Leiden."
-          }
-        },
-        {
-          "q": "De tuin van Joris is klein.",
+          "q": "De ramen zijn klein.",
           "a": false,
-          "en": "Joris's garden is small.",
+          "en": "The windows are small.",
           "why": {
-            "nl": "Nee, het huis is klein. De tuin is groot.",
-            "en": "No, the house is small; the garden is big."
+            "nl": "Nee, mama zegt: wat een grote ramen!",
+            "en": "No, they're big."
           }
         },
         {
-          "q": "Joris heeft een auto.",
+          "q": "Femke heeft een tuin.",
           "a": false,
-          "en": "Joris has a car.",
+          "en": "Femke has a garden.",
           "why": {
-            "nl": "Nee: 'Ik heb geen auto.'",
-            "en": "No: 'I don't have a car.'"
+            "nl": "Nee, ze heeft een balkon.",
+            "en": "No, she has a balcony."
           }
         },
         {
-          "q": "De fiets van Joris staat in de schuur.",
-          "a": true,
-          "en": "Joris's bike is in the shed.",
+          "q": "De fiets staat op het balkon.",
+          "a": false,
+          "en": "The bike is on the balcony.",
           "why": {
-            "nl": "Ja, in de schuur.",
-            "en": "Yes, in the shed."
+            "nl": "Nee, beneden in de berging.",
+            "en": "No, downstairs in storage."
+          }
+        },
+        {
+          "q": "Femke zit op het dak.",
+          "a": false,
+          "en": "Femke sits on the roof.",
+          "why": {
+            "nl": "Nee, het dak is niet voor mensen.",
+            "en": "No, the roof isn't for people."
           }
         }
       ]
@@ -216,7 +207,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -369,77 +360,77 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat is de goede vorm van hebben?",
+      "title": "Kies de goede vorm van hebben",
       "en": "Which form of hebben?",
       "items": [
         {
-          "q": "Wij ___ geen schuur.",
+          "q": "Mijn buren ___ twee katten.",
           "options": [
             "heb",
             "heeft",
             "hebben"
           ],
           "a": 2,
-          "en": "We don't have a shed.",
+          "en": "My neighbors have two cats.",
           "why": {
-            "nl": "wij → hebben",
-            "en": "wij → hebben"
+            "nl": "zij (meer) → hebben",
+            "en": "they → hebben"
           }
         },
         {
-          "q": "Ik ___ een klein balkon.",
+          "q": "___ jullie een garage?",
           "options": [
-            "heb",
-            "hebt",
-            "heeft"
+            "Heb",
+            "Heeft",
+            "Hebben"
           ],
-          "a": 0,
-          "en": "I have a small balcony.",
+          "a": 2,
+          "en": "Do you (all) have a garage?",
           "why": {
-            "nl": "ik → heb",
-            "en": "ik → heb"
+            "nl": "jullie → hebben",
+            "en": "jullie → hebben"
           }
         },
         {
-          "q": "Jij ___ een grote garage.",
-          "options": [
-            "heb",
-            "hebt",
-            "hebben"
-          ],
-          "a": 1,
-          "en": "You have a big garage.",
-          "why": {
-            "nl": "jij → hebt",
-            "en": "jij → hebt"
-          }
-        },
-        {
-          "q": "Mijn flat ___ twee balkons.",
+          "q": "Femke ___ een balkon.",
           "options": [
             "heb",
             "heeft",
             "hebben"
           ],
           "a": 1,
-          "en": "My apartment has two balconies.",
+          "en": "Femke has a balcony.",
           "why": {
-            "nl": "de flat = hij → heeft",
-            "en": "the flat = it → heeft"
+            "nl": "zij → heeft",
+            "en": "she → heeft"
           }
         },
         {
-          "q": "___ jij een schuur?",
+          "q": "Ik ___ geen tuin.",
           "options": [
-            "Heb",
-            "Hebt",
-            "Heeft"
+            "heb",
+            "hebt",
+            "heeft"
           ],
           "a": 0,
-          "en": "Do you have a shed?",
+          "en": "I don't have a garden.",
           "why": {
-            "nl": "Vraag: heb jij — zonder t.",
-            "en": "Question: heb jij — the t falls off."
+            "nl": "ik → heb",
+            "en": "ik → heb"
+          }
+        },
+        {
+          "q": "Ons huis ___ vijf ramen aan de voorkant.",
+          "options": [
+            "heb",
+            "heeft",
+            "hebben"
+          ],
+          "a": 1,
+          "en": "Our house has five windows at the front.",
+          "why": {
+            "nl": "het huis → heeft",
+            "en": "the house → heeft"
           }
         }
       ]
@@ -451,74 +442,54 @@
       "en": "Choose the right answer",
       "items": [
         {
-          "q": "Je gaat naar binnen door …",
+          "q": "Er komt regen. Doe het ___ dicht!",
           "options": [
-            "de deur",
-            "het dak",
-            "de muur"
+            "raam",
+            "dak",
+            "balkon"
           ],
           "a": 0,
-          "en": "You go inside through …",
-          "why": {
-            "nl": "Door de deur ga je naar binnen.",
-            "en": "You go in through the door."
-          }
+          "en": "Rain is coming. Close the window!"
         },
         {
-          "q": "Je kijkt naar buiten door …",
+          "q": "De kat zit bovenop het huis, op het …",
           "options": [
-            "de schuur",
-            "het raam",
-            "de garage"
-          ],
-          "a": 1,
-          "en": "You look outside through …",
-          "why": {
-            "nl": "Door het raam kijk je naar buiten.",
-            "en": "You look out through the window."
-          }
-        },
-        {
-          "q": "De auto staat in …",
-          "options": [
-            "de garage",
-            "het raam",
-            "het balkon"
+            "dak",
+            "raam",
+            "tuin"
           ],
           "a": 0,
-          "en": "The car is in …",
-          "why": {
-            "nl": "Een auto staat in de garage.",
-            "en": "A car goes in the garage."
-          }
+          "en": "The cat is on top of the house, on the …"
         },
         {
-          "q": "Boven op het huis is …",
+          "q": "De bloemen staan buiten in de …",
           "options": [
-            "de tuin",
-            "het dak",
-            "de deur"
+            "tuin",
+            "muur",
+            "deur"
           ],
-          "a": 1,
-          "en": "On top of the house is …",
-          "why": {
-            "nl": "Boven op het huis: het dak.",
-            "en": "On top of the house: the roof."
-          }
+          "a": 0,
+          "en": "The flowers are outside in the …"
         },
         {
-          "q": "In de flat heb je geen tuin, maar wel een …",
+          "q": "Ik hang een foto aan de …",
           "options": [
-            "schuur",
-            "balkon",
+            "muur",
+            "tuin",
             "garage"
           ],
-          "a": 1,
-          "en": "In the apartment you have no garden, but a …",
-          "why": {
-            "nl": "Een flat heeft vaak een balkon.",
-            "en": "An apartment often has a balcony."
-          }
+          "a": 0,
+          "en": "I hang a photo on the …"
+        },
+        {
+          "q": "Er wordt gebeld. Ik doe de ___ open.",
+          "options": [
+            "deur",
+            "muur",
+            "schuur"
+          ],
+          "a": 0,
+          "en": "The doorbell rings. I open the …"
         }
       ]
     },
@@ -598,7 +569,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

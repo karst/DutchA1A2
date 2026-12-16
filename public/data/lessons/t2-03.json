@@ -83,36 +83,43 @@
     },
     {
       "type": "text",
-      "title": "In de les",
-      "en": "In the lesson",
+      "title": "Een bericht aan mama",
+      "en": "A message to Mom",
       "lines": [
         {
-          "nl": "Wij leren Nederlands.",
-          "en": "We are learning Dutch."
+          "who": "Iris",
+          "nl": "Hoi mam! Ik zit nu in de les.",
+          "en": "Hi Mom! I'm in class now."
         },
         {
-          "nl": "We luisteren naar de docent.",
-          "en": "We listen to the teacher."
+          "who": "Iris",
+          "nl": "Vandaag leer ik woorden over het huis.",
+          "en": "Today I'm learning words about the house."
         },
         {
-          "nl": "De docent schrijft een woord op het bord.",
-          "en": "The teacher writes a word on the board."
+          "who": "Iris",
+          "nl": "Eerst luister ik naar een gesprek op de computer.",
+          "en": "First I listen to a conversation on the computer."
         },
         {
-          "nl": "Wij schrijven het woord met een pen.",
-          "en": "We write the word with a pen."
+          "who": "Iris",
+          "nl": "Dan lees ik een kort verhaal in mijn boek.",
+          "en": "Then I read a short story in my book."
         },
         {
-          "nl": "We lezen een tekst in het boek.",
-          "en": "We read a text in the book."
+          "who": "Iris",
+          "nl": "De docent schrijft moeilijke woorden op het bord. Ik schrijf ze in mijn schrift.",
+          "en": "The teacher writes hard words on the board. I write them in my notebook."
         },
         {
-          "nl": "Dan maken we een opdracht op de computer.",
-          "en": "Then we do an exercise on the computer."
+          "who": "Iris",
+          "nl": "Daarna spreken we in groepjes. Dat vind ik leuk!",
+          "en": "After that we talk in small groups. I like that!"
         },
         {
-          "nl": "We spreken samen Nederlands.",
-          "en": "We speak Dutch together."
+          "who": "Iris",
+          "nl": "Tot vanavond! Liefs, Iris",
+          "en": "See you tonight! Love, Iris"
         }
       ]
     },
@@ -123,12 +130,30 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "De cursisten leren Engels.",
-          "a": false,
-          "en": "The learners are learning English.",
+          "q": "Iris leert woorden over het huis.",
+          "a": true,
+          "en": "Iris is learning words about the house.",
           "why": {
-            "nl": "Nee, ze leren Nederlands.",
-            "en": "No, they are learning Dutch."
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Iris luistert naar de radio.",
+          "a": false,
+          "en": "Iris listens to the radio.",
+          "why": {
+            "nl": "Nee, naar een gesprek op de computer.",
+            "en": "No, to a conversation on the computer."
+          }
+        },
+        {
+          "q": "Iris leest een verhaal in haar boek.",
+          "a": true,
+          "en": "Iris reads a story in her book.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
@@ -136,35 +161,17 @@
           "a": true,
           "en": "The teacher writes on the board.",
           "why": {
-            "nl": "Ja, een woord op het bord.",
-            "en": "Yes, a word on the board."
+            "nl": "Ja, moeilijke woorden.",
+            "en": "Yes, hard words."
           }
         },
         {
-          "q": "De cursisten schrijven met een pen.",
-          "a": true,
-          "en": "The learners write with a pen.",
-          "why": {
-            "nl": "Ja, met een pen.",
-            "en": "Yes, with a pen."
-          }
-        },
-        {
-          "q": "Ze lezen de tekst op de computer.",
+          "q": "Iris vindt spreken in groepjes niet leuk.",
           "a": false,
-          "en": "They read the text on the computer.",
+          "en": "Iris doesn't like talking in groups.",
           "why": {
-            "nl": "Nee, ze lezen de tekst in het boek.",
-            "en": "No, they read the text in the book."
-          }
-        },
-        {
-          "q": "Ze maken een opdracht op de computer.",
-          "a": true,
-          "en": "They do an exercise on the computer.",
-          "why": {
-            "nl": "Ja, op de computer.",
-            "en": "Yes, on the computer."
+            "nl": "Nee, ze vindt het leuk.",
+            "en": "No, she likes it."
           }
         }
       ]
@@ -205,113 +212,75 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Wij ___ een boek.",
+          "q": "'s Avonds ___ ik een boek in bed.",
           "options": [
-            "lezen",
-            "luisteren",
-            "spreken"
+            "lees",
+            "luister",
+            "spreek"
           ],
           "a": 0,
-          "en": "We read a book.",
-          "why": {
-            "nl": "Een boek lees je: lezen.",
-            "en": "You read a book: lezen."
-          }
+          "en": "In the evening I read a book in bed."
         },
         {
-          "q": "Jullie schrijven met een ___.",
+          "q": "Ik ___ naar muziek.",
+          "options": [
+            "schrijf",
+            "luister",
+            "maak"
+          ],
+          "a": 1,
+          "en": "I listen to music."
+        },
+        {
+          "q": "Mijn moeder ___ Arabisch en Nederlands.",
+          "options": [
+            "spreekt",
+            "leest",
+            "luistert"
+          ],
+          "a": 0,
+          "en": "My mother speaks Arabic and Dutch."
+        },
+        {
+          "q": "Ik schrijf mijn naam met een ___ .",
+          "options": [
+            "boek",
+            "pen",
+            "bord"
+          ],
+          "a": 1,
+          "en": "I write my name with a pen."
+        },
+        {
+          "q": "Thuis ___ ik de opdrachten op de computer.",
+          "options": [
+            "maak",
+            "luister",
+            "spreek"
+          ],
+          "a": 0,
+          "en": "At home I do the exercises on the computer."
+        },
+        {
+          "q": "Het woord staat op het ___ voor de klas.",
           "options": [
             "bord",
             "pen",
             "tekst"
           ],
-          "a": 1,
-          "en": "You write with a pen.",
-          "why": {
-            "nl": "Je schrijft met een pen.",
-            "en": "You write with a pen."
-          }
-        },
-        {
-          "q": "De docent schrijft op het ___.",
-          "options": [
-            "bord",
-            "boek",
-            "woord"
-          ],
           "a": 0,
-          "en": "The teacher writes on the board.",
-          "why": {
-            "nl": "Voor de klas: het bord.",
-            "en": "At the front of the class: the board."
-          }
-        },
-        {
-          "q": "De cursisten ___ naar de docent.",
-          "options": [
-            "maken",
-            "luisteren",
-            "lezen"
-          ],
-          "a": 1,
-          "en": "The learners listen to the teacher.",
-          "why": {
-            "nl": "Luisteren naar iemand: listen to someone.",
-            "en": "luisteren naar = to listen to."
-          }
-        },
-        {
-          "q": "Ik maak de ___ op de computer.",
-          "options": [
-            "pen",
-            "opdracht",
-            "bord"
-          ],
-          "a": 1,
-          "en": "I do the exercise on the computer.",
-          "why": {
-            "nl": "Een opdracht maak je.",
-            "en": "You do (maken) an exercise."
-          }
-        },
-        {
-          "q": "Mijn zus en ik ___ samen Nederlands.",
-          "options": [
-            "spreken",
-            "schrijft",
-            "luistert"
-          ],
-          "a": 0,
-          "en": "My sister and I speak Dutch together.",
-          "why": {
-            "nl": "Twee mensen (wij): spreken.",
-            "en": "Two people (we): spreken."
-          }
-        },
-        {
-          "q": "Het ___ 'docent' heeft zes letters.",
-          "options": [
-            "woord",
-            "boek",
-            "bord"
-          ],
-          "a": 0,
-          "en": "The word 'docent' has six letters.",
-          "why": {
-            "nl": "'docent' is een woord.",
-            "en": "'docent' is a word."
-          }
+          "en": "The word is on the board at the front of the class."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [
@@ -353,7 +322,7 @@
         },
         {
           "prompt": "Say: I write with a pen.",
-          "nl": "Ik schrijf met een pen."
+          "nl": "Ik schrijf een woord op."
         }
       ]
     }

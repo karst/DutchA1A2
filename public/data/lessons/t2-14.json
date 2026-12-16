@@ -97,48 +97,43 @@
     },
     {
       "type": "text",
-      "title": "We lezen een tekst",
-      "en": "We read a text",
+      "title": "Welke bladzijde?",
+      "en": "Which page?",
       "lines": [
         {
           "who": "Docent",
-          "nl": "We lezen vandaag een tekst. Welke bladzijde is het, Sofie?",
-          "en": "Today we're reading a text. Which page is it, Sofie?"
+          "nl": "Pak je boek. We gaan verder met het verhaal over de markt.",
+          "en": "Get your book. We're continuing the story about the market."
         },
         {
-          "who": "Sofie",
-          "nl": "Ik weet het niet.",
-          "en": "I don't know."
-        },
-        {
-          "who": "Milan",
-          "nl": "Bladzijde vijfentwintig.",
-          "en": "Page twenty-five."
+          "who": "Ruben",
+          "nl": "Welke bladzijde is dat?",
+          "en": "Which page is that?"
         },
         {
           "who": "Docent",
-          "nl": "Goed, Milan. Wat is de titel van de tekst?",
-          "en": "Right, Milan. What is the title of the text?"
+          "nl": "Bladzijde zeventien. Weet jij het nog, Eva?",
+          "en": "Page seventeen. Do you remember, Eva?"
         },
         {
-          "who": "Sofie",
-          "nl": "De titel is 'Een dag op school'.",
-          "en": "The title is 'A day at school'."
-        },
-        {
-          "who": "Docent",
-          "nl": "Klopt! Begrijp je de tekst, Sofie?",
-          "en": "That's right! Do you understand the text, Sofie?"
-        },
-        {
-          "who": "Sofie",
-          "nl": "Ja, ik begrijp het.",
-          "en": "Yes, I understand it."
+          "who": "Eva",
+          "nl": "Ja, de vrouw met de kaas! Maar het einde begrijp ik niet.",
+          "en": "Yes, the woman with the cheese! But I don't understand the ending."
         },
         {
           "who": "Docent",
-          "nl": "Mooi. Nu maken we de puzzel.",
-          "en": "Good. Now we'll do the puzzle."
+          "nl": "Geen probleem. We lezen het samen.",
+          "en": "No problem. We'll read it together."
+        },
+        {
+          "who": "Ruben",
+          "nl": "Mijn boek is weg! Ik zie het nergens.",
+          "en": "My book is gone! I can't see it anywhere."
+        },
+        {
+          "who": "Eva",
+          "nl": "Kijk, het ligt onder je stoel!",
+          "en": "Look, it's under your chair!"
         }
       ]
     },
@@ -149,48 +144,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Sofie weet de bladzijde.",
+          "q": "Het verhaal gaat over de markt.",
+          "a": true,
+          "en": "The story is about the market.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze lezen op bladzijde zeventig.",
           "a": false,
-          "en": "Sofie knows the page.",
+          "en": "They're reading on page seventy.",
           "why": {
-            "nl": "Nee, ze zegt: 'Ik weet het niet.'",
-            "en": "No, she says: 'I don't know.'"
+            "nl": "Nee, bladzijde zeventien.",
+            "en": "No, page seventeen."
           }
         },
         {
-          "q": "De tekst staat op bladzijde vijfentwintig.",
+          "q": "Eva begrijpt het einde niet.",
           "a": true,
-          "en": "The text is on page 25.",
+          "en": "Eva doesn't understand the ending.",
           "why": {
-            "nl": "Ja, Milan zegt het.",
-            "en": "Yes, Milan says so."
+            "nl": "Ja, dat zegt ze.",
+            "en": "Yes, she says so."
           }
         },
         {
-          "q": "De titel is 'Een dag op school'.",
-          "a": true,
-          "en": "The title is 'A day at school'.",
-          "why": {
-            "nl": "Klopt!",
-            "en": "That's right!"
-          }
-        },
-        {
-          "q": "Sofie begrijpt de tekst niet.",
+          "q": "Ruben heeft zijn boek in zijn hand.",
           "a": false,
-          "en": "Sofie doesn't understand the text.",
+          "en": "Ruben has his book in his hand.",
           "why": {
-            "nl": "Nee, ze zegt: 'Ja, ik begrijp het.'",
-            "en": "No, she says she understands it."
+            "nl": "Nee, zijn boek is weg.",
+            "en": "No, his book is gone."
           }
         },
         {
-          "q": "Na de tekst maken ze een puzzel.",
+          "q": "Het boek ligt onder de stoel.",
           "a": true,
-          "en": "After the text they do a puzzle.",
+          "en": "The book is under the chair.",
           "why": {
-            "nl": "Ja: 'Nu maken we de puzzel.'",
-            "en": "Yes: 'Now we'll do the puzzle.'"
+            "nl": "Ja, Eva ziet het.",
+            "en": "Yes, Eva sees it."
           }
         }
       ]
@@ -271,92 +266,68 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "De tekst staat op ___ twaalf.",
+          "q": "Lees de tekst op ___ 30.",
           "options": [
             "bladzijde",
             "titel",
-            "les"
+            "puzzel"
           ],
           "a": 0,
-          "en": "The text is on page twelve.",
-          "why": {
-            "nl": "Een getal bij een boek: bladzijde.",
-            "en": "A number in a book: page."
-          }
+          "en": "Read the text on page 30."
         },
         {
-          "q": "Het antwoord is niet goed. Het is ___.",
+          "q": "Drie plus drie is zeven? Nee, dat is ___ .",
           "options": [
             "fout",
-            "weg",
-            "titel"
+            "goed",
+            "weg"
           ],
           "a": 0,
-          "en": "The answer isn't right. It's wrong.",
-          "why": {
-            "nl": "Niet goed = fout.",
-            "en": "Not right = fout."
-          }
+          "en": "Three plus three is seven? No, that's wrong."
         },
         {
-          "q": "Mijn pen is ___. Ik zie hem niet.",
+          "q": "Mijn sleutels zijn ___ ! Heb jij ze gezien?",
           "options": [
             "weg",
             "fout",
             "goed"
           ],
           "a": 0,
-          "en": "My pen is gone. I can't see it.",
-          "why": {
-            "nl": "Weg = gone, missing.",
-            "en": "weg = gone, missing."
-          }
+          "en": "My keys are gone! Have you seen them?"
         },
         {
-          "q": "De ___ begint om negen uur.",
+          "q": "Op zondag doe ik een ___ in de krant.",
           "options": [
-            "les",
+            "puzzel",
             "titel",
-            "puzzel"
+            "les"
           ],
           "a": 0,
-          "en": "The lesson starts at nine.",
-          "why": {
-            "nl": "De les begint.",
-            "en": "The lesson begins."
-          }
+          "en": "On Sunday I do a puzzle in the newspaper."
         },
         {
-          "q": "___ bladzijde is het?",
+          "q": "___ trein gaat naar Utrecht?",
           "options": [
             "Welke",
             "Welk",
-            "Wie"
+            "Wat"
           ],
           "a": 0,
-          "en": "Which page is it?",
-          "why": {
-            "nl": "de bladzijde → welke.",
-            "en": "de-word → welke."
-          }
+          "en": "Which train goes to Utrecht?"
         },
         {
-          "q": "De cursisten ___ naar het bord.",
+          "q": "De ___ van het boek is 'Ons huis'.",
           "options": [
-            "kijken",
-            "kijkt",
-            "kijk"
+            "titel",
+            "bladzijde",
+            "les"
           ],
           "a": 0,
-          "en": "The learners look at the board.",
-          "why": {
-            "nl": "Meer mensen → kijken.",
-            "en": "More people → kijken."
-          }
+          "en": "The title of the book is 'Ons huis'."
         }
       ]
     },

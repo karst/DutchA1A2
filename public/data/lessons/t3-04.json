@@ -95,68 +95,58 @@
     },
     {
       "type": "text",
-      "title": "De nieuwe buurman",
-      "en": "The new neighbor",
+      "title": "Een pakketje voor de buren",
+      "en": "A package for the neighbors",
       "lines": [
         {
           "who": "Sven",
-          "nl": "Goedemiddag! Ik wil me graag voorstellen. Ik ben Sven, uw nieuwe buurman.",
-          "en": "Good afternoon! I'd like to introduce myself. I'm Sven, your new neighbor."
+          "nl": "Goedemiddag! Ik ben Sven, van nummer 14. Ik woon hier sinds maandag.",
+          "en": "Good afternoon! I'm Sven, from number 14. I've lived here since Monday."
         },
         {
           "who": "Ilse",
-          "nl": "O, welkom in de straat! Ik ben Ilse. Zeg maar je. Kom binnen!",
-          "en": "Oh, welcome to the street! I'm Ilse. Just say je. Come in!"
+          "nl": "O, de nieuwe buurman! Welkom in de straat. Ik ben Ilse.",
+          "en": "Oh, the new neighbor! Welcome to the street. I'm Ilse."
         },
         {
           "who": "Sven",
-          "nl": "Dank je!",
-          "en": "Thanks!"
+          "nl": "Dit pakketje is voor u. Het lag bij mij.",
+          "en": "This package is for you. It was at my place."
         },
         {
           "who": "Ilse",
-          "nl": "Wil je een kopje thee?",
-          "en": "Would you like a cup of tea?"
+          "nl": "Dank je! Zeg maar je, hoor. Heb je even tijd? Kom binnen.",
+          "en": "Thanks! Please, call me je. Do you have a minute? Come in."
         },
         {
           "who": "Sven",
-          "nl": "Ja, graag.",
-          "en": "Yes, please."
+          "nl": "Graag. Wat een gezellig huis!",
+          "en": "Gladly. What a cozy house!"
         },
         {
           "who": "Ilse",
-          "nl": "Met suiker?",
-          "en": "With sugar?"
+          "nl": "Een kopje koffie? En een koekje erbij?",
+          "en": "A cup of coffee? And a cookie with it?"
         },
         {
           "who": "Sven",
-          "nl": "Een beetje, graag.",
-          "en": "A little, please."
+          "nl": "Ja, lekker. Een beetje melk, graag.",
+          "en": "Yes, lovely. A little milk, please."
         },
         {
           "who": "Ilse",
-          "nl": "Wil je ook een koekje?",
-          "en": "Would you like a cookie too?"
+          "nl": "Woon je alleen?",
+          "en": "Do you live alone?"
         },
         {
           "who": "Sven",
-          "nl": "Ja, lekker! Woon jij hier alleen?",
-          "en": "Yes, lovely! Do you live here alone?"
+          "nl": "Nee, met mijn vriend Kofi. Hij is nu op zijn werk.",
+          "en": "No, with my boyfriend Kofi. He's at work now."
         },
         {
           "who": "Ilse",
-          "nl": "Ja. En jij?",
-          "en": "Yes. And you?"
-        },
-        {
-          "who": "Sven",
-          "nl": "Ik woon samen met mijn vriend Kofi. Hij is nu niet thuis.",
-          "en": "I live together with my boyfriend Kofi. He's not home right now."
-        },
-        {
-          "who": "Ilse",
-          "nl": "Gezellig! Kom samen een keer koffie drinken.",
-          "en": "How nice! Come over for coffee together some time."
+          "nl": "Leuk! Kom zaterdag samen langs.",
+          "en": "Nice! Come by together on Saturday."
         }
       ]
     },
@@ -176,12 +166,12 @@
           "en": "Come in!"
         },
         {
-          "nl": "Een kopje koffie, graag.",
-          "en": "A cup of coffee, please."
+          "nl": "Wat een gezellig huis!",
+          "en": "What a cozy house!"
         },
         {
-          "nl": "Het is gezellig.",
-          "en": "It's nice and cozy."
+          "nl": "Woon je alleen?",
+          "en": "Do you live alone?"
         }
       ]
     },
@@ -192,39 +182,39 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Sven is de nieuwe buurman van Ilse.",
+          "q": "Sven woont op nummer 14.",
           "a": true,
-          "en": "Sven is Ilse's new neighbor.",
+          "en": "Sven lives at number 14.",
           "why": {
-            "nl": "Ja: 'Ik ben Sven, uw nieuwe buurman.'",
-            "en": "Yes, he says so."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Sven drinkt koffie.",
+          "q": "Sven brengt een pakketje.",
+          "a": true,
+          "en": "Sven brings a package.",
+          "why": {
+            "nl": "Ja, voor Ilse.",
+            "en": "Yes, for Ilse."
+          }
+        },
+        {
+          "q": "Sven drinkt thee.",
           "a": false,
-          "en": "Sven drinks coffee.",
+          "en": "Sven drinks tea.",
           "why": {
-            "nl": "Nee, hij drinkt thee.",
-            "en": "No, he drinks tea."
+            "nl": "Nee, koffie met een beetje melk.",
+            "en": "No, coffee with a little milk."
           }
         },
         {
-          "q": "Sven wil een beetje suiker.",
-          "a": true,
-          "en": "Sven wants a little sugar.",
+          "q": "Sven woont alleen.",
+          "a": false,
+          "en": "Sven lives alone.",
           "why": {
-            "nl": "Ja: 'Een beetje, graag.'",
-            "en": "Yes: 'A little, please.'"
-          }
-        },
-        {
-          "q": "Ilse woont alleen.",
-          "a": true,
-          "en": "Ilse lives alone.",
-          "why": {
-            "nl": "Ja, Ilse woont alleen.",
-            "en": "Yes, Ilse lives alone."
+            "nl": "Nee, met zijn vriend Kofi.",
+            "en": "No, with his boyfriend Kofi."
           }
         },
         {
@@ -232,17 +222,17 @@
           "a": false,
           "en": "Kofi is at home.",
           "why": {
-            "nl": "Nee: 'Hij is nu niet thuis.'",
-            "en": "No: 'He's not home right now.'"
+            "nl": "Nee, hij is op zijn werk.",
+            "en": "No, he's at work."
           }
         },
         {
-          "q": "Ilse zegt 'u' tegen Sven.",
-          "a": false,
-          "en": "Ilse says 'u' to Sven.",
+          "q": "Ilse zegt 'je' tegen Sven.",
+          "a": true,
+          "en": "Ilse says 'je' to Sven.",
           "why": {
-            "nl": "Nee, Ilse zegt 'Zeg maar je.'",
-            "en": "No, she says 'just call me je'."
+            "nl": "Ja: Zeg maar je.",
+            "en": "Yes: 'Zeg maar je'."
           }
         }
       ]
@@ -250,106 +240,78 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ilse is de ___ van Sven.",
+          "q": "Sven woont naast Ilse. Hij is haar ___ .",
           "options": [
-            "buurvrouw",
             "buurman",
+            "straat",
+            "kopje"
+          ],
+          "a": 0,
+          "en": "Sven lives next to Ilse. He's her neighbor."
+        },
+        {
+          "q": "Er rijden hier weinig auto's. Het is een rustige ___ .",
+          "options": [
+            "straat",
+            "buurman",
+            "koekje"
+          ],
+          "a": 0,
+          "en": "Few cars drive here. It's a quiet street."
+        },
+        {
+          "q": "Bij de thee eet ik een ___ .",
+          "options": [
+            "koekje",
+            "kopje",
             "straat"
           ],
           "a": 0,
-          "en": "Ilse is Sven's neighbor.",
-          "why": {
-            "nl": "Ilse is een vrouw: de buurvrouw.",
-            "en": "Ilse is a woman: buurvrouw."
-          }
+          "en": "With tea I eat a cookie."
         },
         {
-          "q": "Ik woon in de Dorpsstraat. Het is een kleine ___.",
-          "options": [
-            "straat",
-            "koekje",
-            "alleen"
-          ],
-          "a": 0,
-          "en": "I live on Dorpsstraat. It's a small street.",
-          "why": {
-            "nl": "De Dorpsstraat is een straat.",
-            "en": "Dorpsstraat is a street."
-          }
-        },
-        {
-          "q": "Wil je een ___ koffie?",
-          "options": [
-            "kopje",
-            "beetje",
-            "buurman"
-          ],
-          "a": 0,
-          "en": "Would you like a cup of coffee?",
-          "why": {
-            "nl": "Een kopje koffie = a cup of coffee.",
-            "en": "a cup = een kopje."
-          }
-        },
-        {
-          "q": "Ik wil me graag ___. Ik ben Noa.",
+          "q": "Hallo! Ik ben Ravi. Ik wil me even ___ .",
           "options": [
             "voorstellen",
-            "nieuw",
-            "thuis"
+            "alleen",
+            "nieuw"
           ],
           "a": 0,
-          "en": "I'd like to introduce myself. I'm Noa.",
-          "why": {
-            "nl": "Ik wil me graag voorstellen.",
-            "en": "I'd like to introduce myself."
-          }
+          "en": "Hello! I'm Ravi. I'd like to introduce myself."
         },
         {
-          "q": "Mijn zus is niet ___. Ze is op school.",
+          "q": "Mijn huisgenoten zijn weg. Ik ben ___ thuis.",
           "options": [
-            "thuis",
-            "kopje",
+            "alleen",
+            "beetje",
             "gezellig"
           ],
           "a": 0,
-          "en": "My sister isn't home. She's at school.",
-          "why": {
-            "nl": "Niet thuis = not at home.",
-            "en": "not at home = niet thuis."
-          }
+          "en": "My roommates are out. I'm home alone."
         },
         {
-          "q": "Met suiker? — Ja, een ___, graag.",
+          "q": "Wil je melk? — Ja, een ___ , graag.",
           "options": [
             "beetje",
             "koekje",
-            "nieuwe"
-          ],
-          "a": 0,
-          "en": "With sugar? — Yes, a little, please.",
-          "why": {
-            "nl": "Een beetje = a little.",
-            "en": "a little = een beetje."
-          }
-        },
-        {
-          "q": "Wij drinken thee en eten een ___.",
-          "options": [
-            "koekje",
-            "straat",
             "buurman"
           ],
           "a": 0,
-          "en": "We drink tea and eat a cookie.",
-          "why": {
-            "nl": "Bij de thee: een koekje.",
-            "en": "With tea: a cookie."
-          }
+          "en": "Want milk? — Yes, a little, please."
+        },
+        {
+          "q": "Kaarsjes, muziek en vrienden: het is heel ___ !",
+          "options": [
+            "gezellig",
+            "alleen",
+            "nieuw"
+          ],
+          "a": 0,
+          "en": "Candles, music and friends: it's really cozy!"
         }
       ]
     },

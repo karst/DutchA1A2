@@ -246,81 +246,81 @@
       "en": "Fill in: o or oo?",
       "items": [
         {
-          "q": "Femke w_nt in een flat.",
+          "q": "Ik l_p naar de winkel.",
           "options": [
             "o",
             "oo"
           ],
           "a": 1,
-          "en": "Femke lives in an apartment.",
+          "en": "I walk to the store.",
           "why": {
-            "nl": "woont: na de oo komt nt → oo.",
-            "en": "woont: a consonant follows → oo."
+            "nl": "loop (lange o in een gesloten lettergreep: oo).",
+            "en": "loop."
           }
         },
         {
-          "q": "Ik w_n in Leiden.",
-          "options": [
-            "o",
-            "oo"
-          ],
-          "a": 1,
-          "en": "I live in Leiden.",
-          "why": {
-            "nl": "ik woon → oo.",
-            "en": "ik woon → oo."
-          }
-        },
-        {
-          "q": "Wij w_nen in een klein huis.",
+          "q": "Wij l_pen naar school.",
           "options": [
             "o",
             "oo"
           ],
           "a": 0,
-          "en": "We live in a small house.",
+          "en": "We walk to school.",
           "why": {
-            "nl": "wo-nen: o aan het eind van een klankgroep.",
-            "en": "wo-nen: one o at the end of a syllable."
+            "nl": "lopen (open lettergreep: één o).",
+            "en": "lopen."
           }
         },
         {
-          "q": "Mijn zus w_nt in Spanje.",
+          "q": "H_r je de bel?",
           "options": [
             "o",
             "oo"
           ],
           "a": 1,
-          "en": "My sister lives in Spain.",
+          "en": "Do you hear the doorbell?",
           "why": {
-            "nl": "woont → oo.",
-            "en": "woont → oo."
+            "nl": "hoor.",
+            "en": "hoor."
           }
         },
         {
-          "q": "Jullie w_nen in Delft.",
+          "q": "Mijn ouders w_nen in Assen.",
           "options": [
             "o",
             "oo"
           ],
           "a": 0,
-          "en": "You live in Delft.",
+          "en": "My parents live in Assen.",
           "why": {
-            "nl": "wo-nen → o.",
-            "en": "wo-nen → o."
+            "nl": "wonen.",
+            "en": "wonen."
           }
         },
         {
-          "q": "Ik h_r je niet.",
+          "q": "Ik w_n hier al lang.",
           "options": [
             "o",
             "oo"
           ],
           "a": 1,
-          "en": "I can't hear you.",
+          "en": "I've lived here a long time.",
           "why": {
-            "nl": "ik hoor → oo.",
-            "en": "ik hoor → oo."
+            "nl": "woon.",
+            "en": "woon."
+          }
+        },
+        {
+          "q": "Jullie h_ren de trein.",
+          "options": [
+            "o",
+            "oo"
+          ],
+          "a": 0,
+          "en": "You (all) hear the train.",
+          "why": {
+            "nl": "horen.",
+            "en": "horen."
           }
         }
       ]

@@ -15,21 +15,61 @@
       "title": "Lange en korte klanken",
       "en": "Long and short sounds",
       "paragraphs": [
-        "Dutch has long and short vowels. The difference changes the meaning: maan (moon) is not man (man)!",
+        "Dutch has long and short vowels. The difference changes the meaning: taak (task) is not tak (branch)!",
         "Spelling rule for now: a double letter is long (aa, ee, oo, uu). A single letter before a consonant is short (a, e, o, u, i).",
-        "Careful with uu: the 'oo' in English 'true' or 'food' is a different Dutch sound, spelled oe (boek). You'll learn it in lesson 1.7."
+        "Careful with uu: the 'oo' in English 'true' or 'food' is a different Dutch sound, spelled oe (voet). You'll learn it in lesson 1.7."
       ],
       "table": [
-        ["Klank · Sound", "Woord · Word", "Sounds a bit like …"],
-        ["/aa/ — lang", "maan", "the middle 'a' in 'banana' (ba-NAAH-na), or 'spa' — open and long"],
-        ["/a/ — kort", "man", "short and dark, like 'a' in 'father' cut short"],
-        ["/ee/ — lang", "been", "'ay' in 'day', without sliding to 'ee'"],
-        ["/e/ — kort", "pen", "'e' in 'bed'"],
-        ["/oo/ — lang", "boom", "'o' in 'go', without sliding to 'oo'"],
-        ["/o/ — kort", "sok", "'o' in British 'hot'"],
-        ["/uu/ — lang", "muur", "no exact English sound. Closest: 'ew' in 'few' without the y. Say 'ee', keep your tongue there and round your lips"],
-        ["/u/ — kort", "bus", "'u' in 'hurt', but short"],
-        ["/i/ — kort", "ik", "'i' in 'bit'"]
+        [
+          "Klank · Sound",
+          "Woord · Word",
+          "Sounds a bit like …"
+        ],
+        [
+          "/aa/ — lang",
+          "naam",
+          "the middle 'a' in 'banana' (ba-NAAH-na), or 'spa' — open and long"
+        ],
+        [
+          "/a/ — kort",
+          "kat",
+          "short and dark, like 'a' in 'father' cut short"
+        ],
+        [
+          "/ee/ — lang",
+          "week",
+          "'ay' in 'day', without sliding to 'ee'"
+        ],
+        [
+          "/e/ — kort",
+          "bed",
+          "'e' in 'bed'"
+        ],
+        [
+          "/oo/ — lang",
+          "brood",
+          "'o' in 'go', without sliding to 'oo'"
+        ],
+        [
+          "/o/ — kort",
+          "klok",
+          "'o' in British 'hot'"
+        ],
+        [
+          "/uu/ — lang",
+          "vuur",
+          "no exact English sound. Closest: 'ew' in 'few' without the y. Say 'ee', keep your tongue there and round your lips"
+        ],
+        [
+          "/u/ — kort",
+          "brug",
+          "'u' in 'hurt', but short"
+        ],
+        [
+          "/i/ — kort",
+          "vis",
+          "'i' in 'bit'"
+        ]
       ]
     },
     {
@@ -37,15 +77,60 @@
       "title": "Woorden",
       "en": "Words — long (lang) and short (kort)",
       "items": [
-        { "nl": "de maan", "en": "the moon", "say": "duh MAAHN", "note": "long /aa/" },
-        { "nl": "de man", "en": "the man", "say": "duh MAHN", "note": "short /a/" },
-        { "nl": "het been", "en": "the leg", "say": "ut BAYN", "note": "long /ee/" },
-        { "nl": "de pen", "en": "the pen", "say": "duh PEN", "note": "short /e/" },
-        { "nl": "de boom", "en": "the tree", "say": "duh BOHM", "note": "long /oo/" },
-        { "nl": "de sok", "en": "the sock", "say": "duh SOK", "note": "short /o/" },
-        { "nl": "de muur", "en": "the wall", "say": "duh MEWR", "note": "long /uu/" },
-        { "nl": "de bus", "en": "the bus", "say": "duh BUHS", "note": "short /u/" },
-        { "nl": "ik", "en": "I", "say": "IK", "note": "short /i/" }
+        {
+          "nl": "de naam",
+          "en": "the name",
+          "say": "duh NAAHM",
+          "note": "long /aa/"
+        },
+        {
+          "nl": "de kat",
+          "en": "the cat",
+          "say": "duh KAHT",
+          "note": "short /a/"
+        },
+        {
+          "nl": "de week",
+          "en": "the week",
+          "say": "duh WAYK",
+          "note": "long /ee/"
+        },
+        {
+          "nl": "het bed",
+          "en": "the bed",
+          "say": "ut BET",
+          "note": "short /e/"
+        },
+        {
+          "nl": "het brood",
+          "en": "the bread",
+          "say": "ut BROHT",
+          "note": "long /oo/"
+        },
+        {
+          "nl": "de klok",
+          "en": "the clock",
+          "say": "duh KLOK",
+          "note": "short /o/"
+        },
+        {
+          "nl": "het vuur",
+          "en": "the fire",
+          "say": "ut VUUR",
+          "note": "long /uu/"
+        },
+        {
+          "nl": "de brug",
+          "en": "the bridge",
+          "say": "duh BRUHKH",
+          "note": "short /u/"
+        },
+        {
+          "nl": "de vis",
+          "en": "the fish",
+          "say": "duh VIS",
+          "note": "short /i/"
+        }
       ]
     },
     {
@@ -55,12 +140,46 @@
       "en": "What do you hear? Long or short a",
       "instruction": "Listen and choose the word you hear.",
       "items": [
-        { "audio": "man", "options": ["maan", "man"], "a": 1 },
-        { "audio": "zaak", "options": ["zaak", "zak"], "a": 0 },
-        { "audio": "bal", "options": ["baal", "bal"], "a": 1 },
-        { "audio": "kaas", "options": ["kaas", "kas"], "a": 0 },
-        { "audio": "ram", "options": ["raam", "ram"], "a": 1 },
-        { "audio": "laat", "options": ["laat", "lat"], "a": 0 }
+        {
+          "audio": "mat",
+          "options": [
+            "maat",
+            "mat"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "taak",
+          "options": [
+            "taak",
+            "tak"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "plat",
+          "options": [
+            "plaat",
+            "plat"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "slaap",
+          "options": [
+            "slaap",
+            "slap"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "gaat",
+          "options": [
+            "gaat",
+            "gat"
+          ],
+          "a": 0
+        }
       ]
     },
     {
@@ -69,12 +188,38 @@
       "title": "Wat hoor je? /ee/ of /e/",
       "en": "What do you hear? Long or short e",
       "items": [
-        { "audio": "ben", "options": ["been", "ben"], "a": 1 },
-        { "audio": "peen", "options": ["peen", "pen"], "a": 0 },
-        { "audio": "leg", "options": ["leeg", "leg"], "a": 1 },
-        { "audio": "heet", "options": ["heet", "het"], "a": 0 },
-        { "audio": "mes", "options": ["mees", "mes"], "a": 1 },
-        { "audio": "beek", "options": ["beek", "bek"], "a": 0 }
+        {
+          "audio": "vel",
+          "options": [
+            "veel",
+            "vel"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "weet",
+          "options": [
+            "weet",
+            "wet"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "stel",
+          "options": [
+            "steel",
+            "stel"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "lees",
+          "options": [
+            "lees",
+            "les"
+          ],
+          "a": 0
+        }
       ]
     },
     {
@@ -83,12 +228,46 @@
       "title": "Wat hoor je? /oo/ of /o/",
       "en": "What do you hear? Long or short o",
       "items": [
-        { "audio": "boom", "options": ["boom", "bom"], "a": 0 },
-        { "audio": "rok", "options": ["rook", "rok"], "a": 1 },
-        { "audio": "pot", "options": ["poot", "pot"], "a": 1 },
-        { "audio": "zoon", "options": ["zoon", "zon"], "a": 0 },
-        { "audio": "kop", "options": ["koop", "kop"], "a": 1 },
-        { "audio": "groot", "options": ["groot", "grot"], "a": 0 }
+        {
+          "audio": "rot",
+          "options": [
+            "rood",
+            "rot"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "hoop",
+          "options": [
+            "hoop",
+            "hop"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "sloot",
+          "options": [
+            "sloot",
+            "slot"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "kok",
+          "options": [
+            "kook",
+            "kok"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bom",
+          "options": [
+            "boom",
+            "bom"
+          ],
+          "a": 1
+        }
       ]
     },
     {
@@ -97,12 +276,46 @@
       "title": "Wat hoor je? /uu/ of /u/",
       "en": "What do you hear? Long uu or short u",
       "items": [
-        { "audio": "uur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
-        { "audio": "zus", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 },
-        { "audio": "zuur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
-        { "audio": "dun", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 },
-        { "audio": "duur", "options": ["/uu/ — muur", "/u/ — bus"], "a": 0 },
-        { "audio": "bus", "options": ["/uu/ — muur", "/u/ — bus"], "a": 1 }
+        {
+          "audio": "huur",
+          "options": [
+            "huur",
+            "hut"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "stuk",
+          "options": [
+            "stuur",
+            "stuk"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vul",
+          "options": [
+            "vuur",
+            "vul"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "dus",
+          "options": [
+            "duur",
+            "dus"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "puur",
+          "options": [
+            "puur",
+            "put"
+          ],
+          "a": 0
+        }
       ]
     },
     {
@@ -111,10 +324,54 @@
       "title": "Zeg na",
       "en": "Repeat — listen, then say it",
       "items": [
-        { "nl": "maak" }, { "nl": "map" }, { "nl": "pan" }, { "nl": "staan" },
-        { "nl": "geen" }, { "nl": "pet" }, { "nl": "reep" }, { "nl": "dek" },
-        { "nl": "rook" }, { "nl": "zon" }, { "nl": "grot" }, { "nl": "poot" },
-        { "nl": "muur" }, { "nl": "buur" }, { "nl": "dun" }, { "nl": "zus" }
+        {
+          "nl": "taak"
+        },
+        {
+          "nl": "tak"
+        },
+        {
+          "nl": "slaap"
+        },
+        {
+          "nl": "mat"
+        },
+        {
+          "nl": "week"
+        },
+        {
+          "nl": "bed"
+        },
+        {
+          "nl": "lees"
+        },
+        {
+          "nl": "stel"
+        },
+        {
+          "nl": "brood"
+        },
+        {
+          "nl": "klok"
+        },
+        {
+          "nl": "sloot"
+        },
+        {
+          "nl": "kok"
+        },
+        {
+          "nl": "vuur"
+        },
+        {
+          "nl": "brug"
+        },
+        {
+          "nl": "huur"
+        },
+        {
+          "nl": "stuk"
+        }
       ]
     }
   ]

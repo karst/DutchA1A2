@@ -14,7 +14,7 @@
       "title": "Vraagwoorden",
       "en": "Question words",
       "paragraphs": [
-        "After the question word comes the verb, then the person: Wanneer ga jij naar school? (When go you to school?)"
+        "After the question word comes the verb, then the person: Wanneer begint jouw les? (When begins your class?)"
       ],
       "table": [
         [
@@ -45,7 +45,7 @@
         [
           "wanneer?",
           "a day or time · when",
-          "Wanneer ga je naar school? — Op maandag."
+          "Wanneer begint de les? — Om negen uur."
         ]
       ],
       "tableNl": true
@@ -81,9 +81,9 @@
           "say": "hoo-VAYL KIN-dur-uh HEP yuh"
         },
         {
-          "nl": "Wanneer ga je naar school?",
-          "en": "When do you go to school?",
-          "say": "vahn-NAYR KHAA yuh naahr SKHOHL"
+          "nl": "Wanneer begint de les?",
+          "en": "When does class start?",
+          "say": "vahn-NAYR buh-KHINT duh LES"
         }
       ]
     },
@@ -94,112 +94,104 @@
       "en": "Which question word?",
       "items": [
         {
-          "q": "___ kinderen heb jij? — Ik heb drie kinderen.",
+          "q": "___ broers heb jij? — Twee.",
           "options": [
             "Hoeveel",
             "Wanneer",
-            "Waar"
+            "Wie"
           ],
           "a": 0,
-          "en": "How many children do you have?",
           "why": {
-            "nl": "Het antwoord is een getal: hoeveel.",
-            "en": "The answer is a number: hoeveel."
+            "nl": "Een aantal: hoeveel.",
+            "en": "A number: hoeveel."
           }
         },
         {
-          "q": "___ ga je naar oma? — Op zaterdag.",
-          "options": [
-            "Wie",
-            "Wanneer",
-            "Hoeveel"
-          ],
-          "a": 1,
-          "en": "When are you going to grandma's?",
-          "why": {
-            "nl": "Het antwoord is een dag: wanneer.",
-            "en": "The answer is a day: wanneer."
-          }
-        },
-        {
-          "q": "___ woont de docent? — In Amersfoort.",
+          "q": "___ begint de les? — Om negen uur.",
           "options": [
             "Waar",
-            "Wat",
-            "Wanneer"
+            "Wanneer",
+            "Wat"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een tijd: wanneer.",
+            "en": "A time: wanneer."
+          }
+        },
+        {
+          "q": "___ werkt je zus? — In Rotterdam.",
+          "options": [
+            "Waar",
+            "Wie",
+            "Hoeveel"
           ],
           "a": 0,
-          "en": "Where does the teacher live?",
           "why": {
             "nl": "Een plaats: waar.",
             "en": "A place: waar."
           }
         },
         {
-          "q": "___ is de docent? — Mevrouw Bos.",
+          "q": "___ is die man? — Mijn buurman.",
           "options": [
             "Wat",
             "Wie",
-            "Hoeveel"
+            "Wanneer"
           ],
           "a": 1,
-          "en": "Who is the teacher?",
           "why": {
             "nl": "Een persoon: wie.",
             "en": "A person: wie."
           }
         },
         {
-          "q": "___ lees je? — Een tekst.",
+          "q": "___ eet je? — Een appel.",
           "options": [
             "Wat",
             "Waar",
             "Wie"
           ],
           "a": 0,
-          "en": "What are you reading?",
           "why": {
             "nl": "Een ding: wat.",
             "en": "A thing: wat."
           }
         },
         {
-          "q": "___ dagen heeft een week? — Zeven.",
+          "q": "___ kinderen zijn er in de klas? — Achttien.",
           "options": [
-            "Wanneer",
             "Hoeveel",
-            "Wie"
+            "Wie",
+            "Waar"
           ],
-          "a": 1,
-          "en": "How many days does a week have?",
+          "a": 0,
           "why": {
-            "nl": "Een getal: hoeveel.",
+            "nl": "Een aantal: hoeveel.",
             "en": "A number: hoeveel."
           }
         },
         {
-          "q": "___ is het weekend? — Op zaterdag en zondag.",
+          "q": "___ ga je naar de dokter? — Morgen.",
           "options": [
             "Wanneer",
-            "Waar",
-            "Wat"
+            "Wat",
+            "Waar"
           ],
           "a": 0,
-          "en": "When is the weekend?",
           "why": {
-            "nl": "Dagen: wanneer.",
-            "en": "Days: wanneer."
+            "nl": "Een tijd: wanneer.",
+            "en": "A time: wanneer."
           }
         },
         {
-          "q": "___ ben je? — Op school.",
+          "q": "___ is mijn telefoon? — Op de tafel.",
           "options": [
             "Wie",
             "Waar",
-            "Hoeveel"
+            "Wat"
           ],
           "a": 1,
-          "en": "Where are you?",
           "why": {
             "nl": "Een plaats: waar.",
             "en": "A place: waar."
@@ -214,87 +206,81 @@
       "en": "What is a good answer?",
       "items": [
         {
-          "q": "Wanneer ga je naar school?",
+          "q": "Wanneer zwem je?",
           "options": [
-            "Op dinsdag en donderdag.",
-            "In Haarlem.",
-            "Twee."
+            "Op donderdag.",
+            "Twee keer.",
+            "Met Sem."
           ],
           "a": 0,
-          "en": "When do you go to school?",
           "why": {
-            "nl": "Wanneer → een dag.",
-            "en": "When → a day."
+            "nl": "Wanneer → een dag of tijd.",
+            "en": "Wanneer → a day or time."
           }
         },
         {
-          "q": "Hoeveel broers heb jij?",
+          "q": "Hoeveel zussen heb jij?",
           "options": [
-            "Op maandag.",
-            "Eén.",
-            "Mijn broer."
+            "In Breda.",
+            "Drie.",
+            "Mijn moeder."
           ],
           "a": 1,
-          "en": "How many brothers do you have?",
           "why": {
             "nl": "Hoeveel → een getal.",
-            "en": "How many → a number."
+            "en": "Hoeveel → a number."
           }
         },
         {
-          "q": "Waar is de docent?",
+          "q": "Waar woont je oma?",
           "options": [
-            "Binnen.",
-            "Vandaag.",
-            "Vijf."
+            "In Arnhem.",
+            "Op zondag.",
+            "Negentig."
           ],
           "a": 0,
-          "en": "Where is the teacher?",
           "why": {
-            "nl": "Waar → een plaats: binnen.",
-            "en": "Where → a place: inside."
+            "nl": "Waar → een plaats.",
+            "en": "Waar → a place."
           }
         },
         {
-          "q": "Wie is dat?",
+          "q": "Wie is jouw docent?",
           "options": [
             "Morgen.",
-            "Een pen.",
-            "Mijn zus."
-          ],
-          "a": 2,
-          "en": "Who is that?",
-          "why": {
-            "nl": "Wie → een persoon.",
-            "en": "Who → a person."
-          }
-        },
-        {
-          "q": "Wat schrijf je?",
-          "options": [
-            "Een woord.",
-            "Op vrijdag.",
-            "Twaalf."
-          ],
-          "a": 0,
-          "en": "What are you writing?",
-          "why": {
-            "nl": "Wat → een ding: een woord.",
-            "en": "What → a thing: a word."
-          }
-        },
-        {
-          "q": "Hoeveel dagen ga je naar school?",
-          "options": [
-            "Op school.",
-            "Drie dagen.",
-            "Ja."
+            "Daan.",
+            "Een boek."
           ],
           "a": 1,
-          "en": "How many days do you go to school?",
           "why": {
-            "nl": "Hoeveel → een getal: drie.",
-            "en": "How many → a number: three."
+            "nl": "Wie → een persoon.",
+            "en": "Wie → a person."
+          }
+        },
+        {
+          "q": "Wat drink je?",
+          "options": [
+            "Thee.",
+            "Op school.",
+            "Zes."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Wat → een ding.",
+            "en": "Wat → a thing."
+          }
+        },
+        {
+          "q": "Hoeveel dagen werk je?",
+          "options": [
+            "Om negen uur.",
+            "Drie dagen.",
+            "Bij een bakker."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Hoeveel → een aantal.",
+            "en": "→ an amount."
           }
         }
       ]
@@ -309,51 +295,50 @@
         {
           "words": [
             "wanneer",
-            "ga",
-            "je",
-            "naar",
-            "school"
+            "begint",
+            "de",
+            "les"
           ],
           "a": [
-            "Wanneer ga je naar school?"
+            "Wanneer begint de les?"
           ],
-          "en": "When do you go to school?"
+          "en": "When does class start?"
         },
         {
           "words": [
             "hoeveel",
-            "kinderen",
+            "broers",
             "heb",
             "je"
           ],
           "a": [
-            "Hoeveel kinderen heb je?"
+            "Hoeveel broers heb je?"
           ],
-          "en": "How many children do you have?"
+          "en": "How many brothers do you have?"
         },
         {
           "words": [
             "waar",
-            "woont",
-            "de",
-            "docent"
+            "werkt",
+            "je",
+            "zus"
           ],
           "a": [
-            "Waar woont de docent?"
+            "Waar werkt je zus?"
           ],
-          "en": "Where does the teacher live?"
+          "en": "Where does your sister work?"
         },
         {
           "words": [
             "wie",
             "is",
-            "de",
-            "docent"
+            "die",
+            "man"
           ],
           "a": [
-            "Wie is de docent?"
+            "Wie is die man?"
           ],
-          "en": "Who is the teacher?"
+          "en": "Who is that man?"
         }
       ]
     },
@@ -365,7 +350,7 @@
       "items": [
         {
           "prompt": "Ask: When do you go to school?",
-          "nl": "Wanneer ga je naar school?"
+          "nl": "Wanneer begint de les?"
         },
         {
           "prompt": "Ask: How many sisters do you have?",
@@ -373,7 +358,7 @@
         },
         {
           "prompt": "Answer: When do you go to school? (on Monday)",
-          "nl": "Op maandag."
+          "nl": "Om negen uur."
         }
       ]
     }

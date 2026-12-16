@@ -234,58 +234,78 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
-      "en": "Which word is missing?",
+      "title": "Wat zeg je terug?",
+      "en": "What do you say back?",
       "items": [
         {
-          "q": "A: Hoi Lisa!\nB: ___ Tom!",
+          "q": "Je buurjongen zegt: 'Hoi!' Jij zegt: …",
           "options": [
-            "Tot ziens",
-            "Hoi",
-            "Nederlands"
-          ],
-          "a": 1,
-          "en": "A: Hi Lisa! B: Hi Tom!"
-        },
-        {
-          "q": "A: Goedemorgen, meneer Smit.\nB: Goedemorgen, ___ Jansen.",
-          "options": [
-            "mevrouw",
-            "doei",
-            "groeten"
+            "Hoi!",
+            "Goedenavond, meneer.",
+            "Tot ziens, mevrouw."
           ],
           "a": 0,
-          "en": "A: Good morning, Mr Smit. B: Good morning, Mrs Jansen."
+          "en": "Your neighbor's son says 'Hi!'",
+          "why": {
+            "nl": "Tegen een kind zeg je hoi.",
+            "en": "To a child you say hoi."
+          }
         },
         {
-          "q": "A: Doei Sam!\nB: ___ Lotte!",
+          "q": "Een oudere vrouw in de winkel zegt: 'Goedemorgen.' Jij zegt: …",
           "options": [
-            "Meneer",
-            "Doei",
-            "Goedemorgen"
+            "Doei!",
+            "Goedemorgen, mevrouw.",
+            "Hoi!"
           ],
           "a": 1,
-          "en": "A: Bye Sam! B: Bye Lotte!"
+          "en": "An older woman in a shop says 'Good morning.'",
+          "why": {
+            "nl": "Netjes: goedemorgen, mevrouw.",
+            "en": "Polite: goedemorgen, mevrouw."
+          }
         },
         {
-          "q": "A: Dag, mevrouw.\nB: Dag, ___ .",
+          "q": "Je vriendin gaat naar huis. Zij zegt: 'Doei!' Jij zegt: …",
           "options": [
-            "meneer",
-            "Nederland",
-            "tot ziens"
+            "Doei!",
+            "Goedemiddag!",
+            "Hallo!"
           ],
           "a": 0,
-          "en": "A: Bye, madam. B: Bye, sir."
+          "en": "Your friend goes home and says 'Bye!'",
+          "why": {
+            "nl": "Doei is informeel: goed voor vrienden.",
+            "en": "Doei is informal: fine with friends."
+          }
         },
         {
-          "q": "A: Tot ziens, meneer.\nB: ___ , mevrouw.",
+          "q": "Je gaat weg bij de dokter. Je zegt: …",
           "options": [
-            "Hoi",
-            "Tot ziens",
-            "Goedemorgen"
+            "Doei!",
+            "Hoi!",
+            "Tot ziens!"
+          ],
+          "a": 2,
+          "en": "You leave the doctor's office.",
+          "why": {
+            "nl": "Tot ziens is netjes.",
+            "en": "Tot ziens is polite."
+          }
+        },
+        {
+          "q": "Je belt een kantoor om 14:00. Je zegt: …",
+          "options": [
+            "Goedemorgen!",
+            "Goedemiddag!",
+            "Goedenavond!"
           ],
           "a": 1,
-          "en": "A: Goodbye, sir. B: Goodbye, madam."
+          "en": "You call an office at 14:00.",
+          "why": {
+            "nl": "14:00 is de middag.",
+            "en": "14:00 (2 p.m.) is afternoon."
+          }
         }
       ]
     },
@@ -357,60 +377,60 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord past niet?",
-      "en": "Which word doesn't belong?",
+      "title": "Wat hoort er niet bij?",
+      "en": "Which one is the odd one out?",
       "items": [
         {
           "options": [
-            "de man",
-            "de vrouw",
-            "de naam"
+            "hoi",
+            "doei",
+            "de vrouw"
           ],
           "a": 2,
-          "en": "'de naam' is not a person."
-        },
-        {
-          "options": [
-            "goedemorgen",
-            "goedemiddag",
-            "de meneer"
-          ],
-          "a": 2,
-          "en": "'de meneer' is not a greeting."
-        },
-        {
-          "options": [
-            "de meneer",
-            "hallo",
-            "hoi"
-          ],
-          "a": 0,
-          "en": "'hallo' and 'hoi' are greetings."
+          "en": "'de vrouw' is a person, not a greeting."
         },
         {
           "options": [
             "goedenavond",
-            "goedemiddag",
-            "Nederlands"
+            "de naam",
+            "goedemorgen"
           ],
-          "a": 2,
-          "en": "'Nederlands' is a language."
+          "a": 1,
+          "en": "'de naam' is not a greeting."
         },
         {
           "options": [
-            "groeten",
-            "de meneer",
-            "de mevrouw"
+            "meneer",
+            "mevrouw",
+            "tot ziens"
           ],
-          "a": 0,
-          "en": "'groeten' is not a person."
+          "a": 2,
+          "en": "'tot ziens' is not a way to address someone."
+        },
+        {
+          "options": [
+            "Engeland",
+            "Nederland",
+            "hallo"
+          ],
+          "a": 2,
+          "en": "'hallo' is not a country."
+        },
+        {
+          "options": [
+            "de man",
+            "het kind",
+            "dag"
+          ],
+          "a": 2,
+          "en": "'dag' is a greeting, not a person."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "items": [
         {

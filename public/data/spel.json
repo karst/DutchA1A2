@@ -2480,10 +2480,10 @@
       ]
     },
     {
-      "nl": "De docent schrijft op het bord.",
-      "en": "The teacher writes on the board.",
+      "nl": "De docent schrijft een zin op het bord.",
+      "en": "The teacher writes a sentence on the board.",
       "alt": [
-        "The teacher is writing on the board."
+        "The teacher is writing a sentence on the board."
       ]
     },
     {
@@ -2713,11 +2713,11 @@
       ]
     },
     {
-      "nl": "Ik ben mijn sleutel vergeten.",
-      "en": "I forgot my key.",
+      "nl": "Ik ben mijn tas vergeten.",
+      "en": "I forgot my bag.",
       "alt": [
-        "I have forgotten my key.",
-        "I've forgotten my key."
+        "I have forgotten my bag.",
+        "I've forgotten my bag."
       ],
       "note": "Literally: I am my key forgotten."
     },

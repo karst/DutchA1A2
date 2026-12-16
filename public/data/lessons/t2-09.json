@@ -92,7 +92,7 @@
       "en": "Instructions in Dutch",
       "paragraphs": [
         "Course books and tests (also the inburgering exam) use these instructions — worth knowing by heart.",
-        "moeten = must / have to: Je moet een rondje zetten = You have to draw a circle."
+        "moeten = must / have to: Je moet het goede antwoord kiezen = You have to choose the right answer."
       ],
       "table": [
         [
@@ -249,7 +249,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -290,92 +290,68 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Je ___ het goede antwoord kiezen.",
+          "q": "Lees de vraag. Daarna ___ je het goede antwoord.",
           "options": [
+            "kies",
             "moet",
-            "moeten",
-            "kies"
+            "streep"
           ],
           "a": 0,
-          "en": "You have to choose the right answer.",
-          "why": {
-            "nl": "Je moet: jij → moet.",
-            "en": "jij/je → moet."
-          }
+          "en": "Read the question. Then choose the right answer."
         },
         {
-          "q": "Wij ___ veel opdrachten maken.",
+          "q": "Je ___ alle vragen maken. Dat is verplicht.",
           "options": [
             "moet",
-            "moeten",
-            "maakt"
+            "kiest",
+            "typ"
           ],
-          "a": 1,
-          "en": "We have to do a lot of exercises.",
-          "why": {
-            "nl": "Wij moeten.",
-            "en": "wij → moeten."
-          }
+          "a": 0,
+          "en": "You have to do all the questions. It's required."
         },
         {
-          "q": "Zet een ___ om het goede antwoord.",
+          "q": "Teken een ___ om het woord. (◯)",
           "options": [
             "rondje",
-            "lijn",
-            "plaatje"
+            "streep",
+            "lijn"
           ],
           "a": 0,
-          "en": "Put a circle around the right answer.",
-          "why": {
-            "nl": "Een rondje om iets heen.",
-            "en": "A circle goes around something."
-          }
+          "en": "Draw a circle around the word."
         },
         {
-          "q": "Het antwoord is niet goed. Het is ___.",
+          "q": "Twee plus twee is vijf? Dat antwoord is ___ .",
           "options": [
             "fout",
-            "makkelijk",
-            "klein"
+            "goed",
+            "rondje"
           ],
           "a": 0,
-          "en": "The answer is not right. It's wrong.",
-          "why": {
-            "nl": "Niet goed = fout.",
-            "en": "Not right = fout."
-          }
+          "en": "Two plus two is five? That answer is wrong."
         },
         {
-          "q": "Ik ___ de zin op de computer.",
+          "q": "Ik ___ mijn naam in het vakje op de computer.",
           "options": [
             "typ",
             "trek",
-            "kies"
+            "zet"
           ],
           "a": 0,
-          "en": "I type the sentence on the computer.",
-          "why": {
-            "nl": "Op de computer typ je.",
-            "en": "On a computer you type."
-          }
+          "en": "I type my name in the box on the computer."
         },
         {
-          "q": "Trek een ___ van het woord naar het plaatje.",
+          "q": "Kijk naar het ___ en kies het woord.",
           "options": [
-            "lijn",
-            "rondje",
-            "kruisje"
+            "plaatje",
+            "kruisje",
+            "antwoord"
           ],
           "a": 0,
-          "en": "Draw a line from the word to the picture.",
-          "why": {
-            "nl": "Van A naar B: een lijn.",
-            "en": "From A to B: a line."
-          }
+          "en": "Look at the picture and choose the word."
         }
       ]
     },

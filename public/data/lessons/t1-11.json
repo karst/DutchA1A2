@@ -25,17 +25,17 @@
         ],
         [
           "ui",
-          "huis",
+          "muis",
           "no English sound: start with the 'u' of 'hut', round your lips and glide toward uu"
         ],
         [
           "eu",
-          "neus",
+          "deur",
           "no English sound: say 'ay' and round your lips tightly"
         ],
         [
           "au / ou",
-          "auto, touw",
+          "pauze, goud",
           "'ow' in 'how', with rounder lips — au and ou sound the same"
         ]
       ],
@@ -47,54 +47,54 @@
       "en": "Words",
       "items": [
         {
-          "nl": "het huis",
-          "en": "the house",
-          "say": "ut HOWS",
+          "nl": "de muis",
+          "en": "the mouse",
+          "say": "duh MOWS",
           "note": "ui: see the tip above"
         },
         {
-          "nl": "de neus",
-          "en": "the nose",
-          "say": "duh NURS"
+          "nl": "de duim",
+          "en": "the thumb",
+          "say": "duh DOWM"
         },
         {
-          "nl": "het touw",
-          "en": "the rope",
-          "say": "ut TOW"
+          "nl": "de ui",
+          "en": "the onion",
+          "say": "duh OW"
         },
         {
-          "nl": "de auto",
-          "en": "the car",
-          "say": "duh OW-toh"
+          "nl": "de deur",
+          "en": "the door",
+          "say": "duh DUR"
         },
         {
-          "nl": "de tuin",
-          "en": "the garden",
-          "say": "duh TOWN"
+          "nl": "de kleur",
+          "en": "the color",
+          "say": "duh KLUR"
         },
         {
-          "nl": "de keuken",
-          "en": "the kitchen",
-          "say": "duh KUR-kuh"
+          "nl": "de reus",
+          "en": "the giant",
+          "say": "duh RURS"
         },
         {
-          "nl": "leuk",
-          "en": "nice · fun",
-          "say": "LURK"
+          "nl": "de pauze",
+          "en": "the break",
+          "say": "duh POW-zuh"
         },
         {
-          "nl": "blauw",
-          "en": "blue",
-          "say": "BLOW"
+          "nl": "de vrouw",
+          "en": "the woman",
+          "say": "duh VROW"
         },
         {
-          "nl": "koud",
-          "en": "cold",
-          "say": "KOWT"
+          "nl": "goud",
+          "en": "gold",
+          "say": "KHOWT"
         },
         {
-          "nl": "uit",
-          "en": "out · from",
+          "nl": "oud",
+          "en": "old",
           "say": "OWT"
         }
       ]
@@ -107,76 +107,76 @@
       "instruction": "Tap the speaker, then choose what you hear.",
       "items": [
         {
-          "audio": "huis",
+          "audio": "muis",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 0
         },
         {
-          "audio": "leuk",
+          "audio": "kleur",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 1
         },
         {
-          "audio": "koud",
+          "audio": "vrouw",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 2
         },
         {
-          "audio": "tuin",
+          "audio": "duim",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 0
         },
         {
           "audio": "deur",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 1
         },
         {
-          "audio": "blauw",
+          "audio": "pauze",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 2
         },
         {
-          "audio": "uit",
+          "audio": "ui",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
           "a": 0
         },
         {
-          "audio": "keuken",
+          "audio": "oud",
           "options": [
-            "ui — huis",
-            "eu — neus",
-            "au/ou — touw"
+            "ui — muis",
+            "eu — deur",
+            "au/ou — goud"
           ],
-          "a": 1
+          "a": 2
         }
       ]
     },
@@ -188,50 +188,34 @@
       "instruction": "Tap the speaker, then choose what you hear.",
       "items": [
         {
-          "audio": "luik",
+          "audio": "beuk",
           "options": [
-            "luik",
-            "leuk"
-          ],
-          "a": 0
-        },
-        {
-          "audio": "deuk",
-          "options": [
-            "duik",
-            "deuk"
+            "buik",
+            "beuk"
           ],
           "a": 1
         },
         {
-          "audio": "huid",
+          "audio": "ruik",
+          "options": [
+            "ruik",
+            "reuk"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "houd",
           "options": [
             "huid",
-            "hout"
-          ],
-          "a": 0
-        },
-        {
-          "audio": "saus",
-          "options": [
-            "suis",
-            "saus"
+            "houd"
           ],
           "a": 1
         },
         {
-          "audio": "kuit",
+          "audio": "zuid",
           "options": [
-            "kuit",
-            "koud"
-          ],
-          "a": 0
-        },
-        {
-          "audio": "neus",
-          "options": [
-            "nuis",
-            "neus"
+            "zout",
+            "zuid"
           ],
           "a": 1
         }
@@ -244,40 +228,40 @@
       "en": "Repeat — listen, then say it",
       "items": [
         {
-          "nl": "huis"
+          "nl": "muis"
         },
         {
-          "nl": "neus"
+          "nl": "duim"
         },
         {
-          "nl": "touw"
+          "nl": "ui"
         },
         {
-          "nl": "auto"
+          "nl": "trui"
         },
         {
-          "nl": "tuin"
+          "nl": "deur"
         },
         {
-          "nl": "keuken"
+          "nl": "kleur"
         },
         {
-          "nl": "blauw"
+          "nl": "reus"
         },
         {
-          "nl": "koud"
+          "nl": "pauze"
         },
         {
-          "nl": "leuk"
+          "nl": "vrouw"
         },
         {
-          "nl": "uit"
+          "nl": "goud"
         },
         {
-          "nl": "bruin"
+          "nl": "oud"
         },
         {
-          "nl": "jouw"
+          "nl": "zout"
         }
       ]
     },
@@ -289,51 +273,51 @@
       "instruction": "Both sound the same — which one is right?",
       "items": [
         {
-          "q": "de __to (car)",
+          "q": "de p__ze (break)",
           "options": [
             "au",
             "ou"
           ],
           "a": 0,
           "why": {
-            "nl": "Goed is: de auto.",
-            "en": "Correct: de auto."
+            "nl": "Goed is: de pauze.",
+            "en": "Correct: de pauze."
           }
         },
         {
-          "q": "k__d (cold)",
+          "q": "g__d (gold)",
           "options": [
             "au",
             "ou"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: koud.",
-            "en": "Correct: koud."
+            "nl": "Goed is: goud.",
+            "en": "Correct: goud."
           }
         },
         {
-          "q": "bl__w (blue)",
-          "options": [
-            "au",
-            "ou"
-          ],
-          "a": 0,
-          "why": {
-            "nl": "Goed is: blauw.",
-            "en": "Correct: blauw."
-          }
-        },
-        {
-          "q": "het t__w (rope)",
+          "q": "de vr__w (woman)",
           "options": [
             "au",
             "ou"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: het touw.",
-            "en": "Correct: het touw."
+            "nl": "Goed is: de vrouw.",
+            "en": "Correct: de vrouw."
+          }
+        },
+        {
+          "q": "z__t (salt)",
+          "options": [
+            "au",
+            "ou"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: zout.",
+            "en": "Correct: zout."
           }
         }
       ]

@@ -99,44 +99,36 @@
     },
     {
       "type": "text",
-      "title": "De eerste dag",
-      "en": "The first day",
+      "title": "Te laat!",
+      "en": "Late!",
       "lines": [
         {
-          "nl": "Noor gaat naar school.",
-          "en": "Noor goes to school."
+          "nl": "Het is maandag. Noor fietst snel naar school.",
+          "en": "It's Monday. Noor bikes to school fast."
         },
         {
-          "nl": "De school is klein.",
-          "en": "The school is small."
+          "nl": "De school is groot. Waar is de klas?",
+          "en": "The school is big. Where is the classroom?"
         },
         {
-          "nl": "Noor gaat naar binnen.",
-          "en": "Noor goes inside."
+          "nl": "Een man zegt: 'Goedemorgen! Ben jij nieuw? Ik ben Daan, de docent.'",
+          "en": "A man says: 'Good morning! Are you new? I'm Daan, the teacher.'"
         },
         {
-          "nl": "De docent zegt: 'Goedemorgen! Welkom! Ik ben Daan.'",
-          "en": "The teacher says: 'Good morning! Welcome! I am Daan.'"
+          "nl": "'Ja, ik ben Noor. Sorry, ik ben te laat!'",
+          "en": "'Yes, I'm Noor. Sorry, I'm late!'"
         },
         {
-          "nl": "'Hallo, ik heet Noor,' zegt Noor.",
-          "en": "'Hello, my name is Noor,' says Noor."
+          "nl": "'Geen probleem. Welkom! Kom binnen.'",
+          "en": "'No problem. Welcome! Come in.'"
         },
         {
-          "nl": "'Hallo Noor!' zeggen de cursisten.",
-          "en": "'Hello Noor!' say the learners."
+          "nl": "Om elf uur is het pauze.",
+          "en": "At eleven it's break time."
         },
         {
-          "nl": "Dan is het pauze.",
-          "en": "Then it is break time."
-        },
-        {
-          "nl": "De cursisten lopen naar buiten.",
-          "en": "The learners walk outside."
-        },
-        {
-          "nl": "Ze praten samen.",
-          "en": "They talk together."
+          "nl": "Noor gaat met twee cursisten naar buiten. Ze lopen samen naar de koffie.",
+          "en": "Noor goes outside with two classmates. They walk to the coffee together."
         }
       ]
     },
@@ -148,57 +140,57 @@
       "instruction": "About Noor's first day.",
       "items": [
         {
-          "q": "De school is groot.",
-          "a": false,
-          "en": "The school is big.",
-          "why": {
-            "nl": "Nee, de school is klein.",
-            "en": "No, the school is small."
-          }
-        },
-        {
-          "q": "De docent heet Daan.",
+          "q": "Noor fietst naar school.",
           "a": true,
-          "en": "The teacher is called Daan.",
+          "en": "Noor bikes to school.",
           "why": {
-            "nl": "Ja, hij zegt: 'Ik ben Daan.'",
-            "en": "Yes, he says: 'I am Daan.'"
+            "nl": "Ja, ze fietst snel.",
+            "en": "Yes, she bikes fast."
           }
         },
         {
-          "q": "Noor zegt: 'Welkom!'",
+          "q": "De school is klein.",
           "a": false,
-          "en": "Noor says: 'Welcome!'",
+          "en": "The school is small.",
           "why": {
-            "nl": "Nee, de docent zegt 'Welkom!'",
-            "en": "No, the teacher says 'Welcome!'"
+            "nl": "Nee, de school is groot.",
+            "en": "No, the school is big."
           }
         },
         {
-          "q": "De cursisten zeggen: 'Hallo Noor!'",
-          "a": true,
-          "en": "The learners say: 'Hello Noor!'",
-          "why": {
-            "nl": "Ja, dat zeggen de cursisten.",
-            "en": "Yes, that's what the learners say."
-          }
-        },
-        {
-          "q": "In de pauze lopen de cursisten naar binnen.",
+          "q": "Daan is een cursist.",
           "a": false,
-          "en": "In the break the learners walk inside.",
+          "en": "Daan is a learner.",
           "why": {
-            "nl": "Nee, ze lopen naar buiten.",
-            "en": "No, they walk outside."
+            "nl": "Nee, Daan is de docent.",
+            "en": "No, Daan is the teacher."
           }
         },
         {
-          "q": "De cursisten praten samen.",
+          "q": "Noor is te laat.",
           "a": true,
-          "en": "The learners talk together.",
+          "en": "Noor is late.",
           "why": {
-            "nl": "Ja, ze praten samen.",
-            "en": "Yes, they talk together."
+            "nl": "Ja, ze zegt sorry.",
+            "en": "Yes, she says sorry."
+          }
+        },
+        {
+          "q": "Om tien uur is het pauze.",
+          "a": false,
+          "en": "It's break time at ten.",
+          "why": {
+            "nl": "Nee, om elf uur.",
+            "en": "No, at eleven."
+          }
+        },
+        {
+          "q": "In de pauze gaat Noor naar buiten.",
+          "a": true,
+          "en": "At break Noor goes outside.",
+          "why": {
+            "nl": "Ja, met twee cursisten.",
+            "en": "Yes, with two classmates."
           }
         }
       ]
@@ -206,7 +198,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -247,169 +239,145 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Sem ___ naar school.",
+          "q": "Lina ___ elke dag naar school.",
           "options": [
             "gaat",
-            "groot",
-            "buiten"
+            "zegt",
+            "groot"
           ],
           "a": 0,
-          "en": "Sem goes to school.",
-          "why": {
-            "nl": "Sem gaat: hij gaat.",
-            "en": "Sem goes: hij gaat."
-          }
+          "en": "Lina goes to school every day."
         },
         {
-          "q": "De docent ___: 'Goedemiddag!'",
+          "q": "Het regent. We blijven ___ .",
           "options": [
-            "naar",
-            "zegt",
+            "binnen",
+            "buiten",
             "samen"
           ],
-          "a": 1,
-          "en": "The teacher says: 'Good afternoon!'",
-          "why": {
-            "nl": "De docent zegt iets.",
-            "en": "The teacher says something: zegt."
-          }
-        },
-        {
-          "q": "Het is pauze. We gaan naar ___.",
-          "options": [
-            "buiten",
-            "welkom",
-            "docent"
-          ],
           "a": 0,
-          "en": "It's break time. We go outside.",
-          "why": {
-            "nl": "In de pauze gaan we naar buiten.",
-            "en": "In the break we go outside: naar buiten."
-          }
+          "en": "It's raining. We stay inside."
         },
         {
-          "q": "De cursisten praten ___.",
+          "q": "De zon schijnt! We gaan naar ___ .",
           "options": [
-            "samen",
-            "gaat",
-            "klein"
-          ],
-          "a": 0,
-          "en": "The learners talk together.",
-          "why": {
-            "nl": "Ze praten samen: together.",
-            "en": "They talk together: samen."
-          }
-        },
-        {
-          "q": "De school is niet klein. De school is ___.",
-          "options": [
-            "groot",
             "binnen",
+            "buiten",
+            "welkom"
+          ],
+          "a": 1,
+          "en": "The sun is shining! We're going outside."
+        },
+        {
+          "q": "Na de les ___ de cursisten naar huis.",
+          "options": [
+            "lopen",
+            "zegt",
             "pauze"
           ],
           "a": 0,
-          "en": "The school is not small. The school is big.",
-          "why": {
-            "nl": "Niet klein = groot.",
-            "en": "Not small = big: groot."
-          }
+          "en": "After class the learners walk home."
         },
         {
-          "q": "'___!' zegt de docent. 'Kom binnen.'",
+          "q": "'___ in Nederland!' zegt mijn buurvrouw.",
           "options": [
             "Welkom",
             "Samen",
-            "Buiten"
+            "Naar"
           ],
           "a": 0,
-          "en": "'Welcome!' says the teacher. 'Come in.'",
-          "why": {
-            "nl": "Je zegt 'Welkom!' tegen nieuwe mensen.",
-            "en": "You say 'Welkom!' to new people."
-          }
+          "en": "'Welcome to the Netherlands!' says my neighbor."
+        },
+        {
+          "q": "Wij drinken ___ koffie in de pauze.",
+          "options": [
+            "samen",
+            "binnen",
+            "groot"
+          ],
+          "a": 0,
+          "en": "We drink coffee together at break."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat is de goede vorm van zijn?",
+      "title": "Kies de goede vorm van zijn",
       "en": "Which form of zijn?",
       "items": [
         {
-          "q": "Ik ___ cursist.",
+          "q": "Ik ___ nieuw hier.",
           "options": [
             "ben",
             "bent",
             "is"
           ],
           "a": 0,
-          "en": "I am a learner.",
+          "en": "I'm new here.",
           "why": {
             "nl": "ik → ben",
             "en": "ik → ben"
           }
         },
         {
-          "q": "Jij ___ de docent.",
-          "options": [
-            "ben",
-            "bent",
-            "zijn"
-          ],
-          "a": 1,
-          "en": "You are the teacher.",
-          "why": {
-            "nl": "jij → bent",
-            "en": "jij → bent"
-          }
-        },
-        {
-          "q": "Het ___ pauze.",
+          "q": "Daan ___ de docent.",
           "options": [
             "ben",
             "is",
             "zijn"
           ],
           "a": 1,
-          "en": "It is break time.",
+          "en": "Daan is the teacher.",
           "why": {
-            "nl": "het → is",
-            "en": "het → is"
+            "nl": "hij → is",
+            "en": "he → is"
           }
         },
         {
-          "q": "Wij ___ cursisten.",
+          "q": "Jullie ___ te laat!",
           "options": [
             "is",
             "bent",
             "zijn"
           ],
           "a": 2,
-          "en": "We are learners.",
+          "en": "You (all) are late!",
           "why": {
-            "nl": "wij → zijn",
-            "en": "wij → zijn"
+            "nl": "jullie → zijn",
+            "en": "jullie → zijn"
           }
         },
         {
-          "q": "De school ___ groot.",
+          "q": "___ jij Noor?",
+          "options": [
+            "Ben",
+            "Bent",
+            "Is"
+          ],
+          "a": 0,
+          "en": "Are you Noor?",
+          "why": {
+            "nl": "Vraag: ben jij",
+            "en": "Question: ben jij"
+          }
+        },
+        {
+          "q": "De klas ___ op de eerste verdieping.",
           "options": [
             "is",
             "zijn",
             "ben"
           ],
           "a": 0,
-          "en": "The school is big.",
+          "en": "The classroom is on the second floor (US).",
           "why": {
-            "nl": "De school = het (één ding) → is",
-            "en": "The school = one thing → is"
+            "nl": "de klas = één ding → is",
+            "en": "one thing → is"
           }
         }
       ]
@@ -417,7 +385,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

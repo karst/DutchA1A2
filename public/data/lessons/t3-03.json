@@ -88,63 +88,63 @@
       ],
       "examples": [
         {
-          "nl": "De keuken is beneden.",
-          "en": "The kitchen is downstairs."
+          "nl": "De woonkamer is boven.",
+          "en": "The living room is upstairs."
         },
         {
-          "nl": "De slaapkamers zijn boven.",
-          "en": "The bedrooms are upstairs."
+          "nl": "Mijn slaapkamer is beneden.",
+          "en": "My bedroom is downstairs."
         },
         {
-          "nl": "Waar is de wc?",
-          "en": "Where is the toilet?"
+          "nl": "Is de wc boven of beneden?",
+          "en": "Is the bathroom upstairs or downstairs?"
         }
       ]
     },
     {
       "type": "text",
-      "title": "Bij Mila thuis",
-      "en": "At Mila's place",
+      "title": "Een gek huis",
+      "en": "A funny house",
       "lines": [
         {
           "who": "Omar",
-          "nl": "Leuk huis, Mila! Hoeveel kamers heeft het?",
-          "en": "Nice house, Mila! How many rooms does it have?"
+          "nl": "Mila, jouw huis is anders! Waar is de woonkamer?",
+          "en": "Mila, your house is different! Where's the living room?"
         },
         {
           "who": "Mila",
-          "nl": "Vijf. Beneden zijn de woonkamer en de keuken.",
-          "en": "Five. Downstairs are the living room and the kitchen."
+          "nl": "Boven! Daar is veel licht. De keuken is ook boven.",
+          "en": "Upstairs! There's lots of light there. The kitchen is upstairs too."
         },
         {
           "who": "Omar",
-          "nl": "En waar is de wc?",
-          "en": "And where is the toilet?"
+          "nl": "En de slaapkamers?",
+          "en": "And the bedrooms?"
         },
         {
           "who": "Mila",
-          "nl": "De wc is ook beneden, in de gang.",
-          "en": "The toilet is downstairs too, in the hall."
+          "nl": "Die zijn beneden. Ik heb er drie.",
+          "en": "They're downstairs. I have three."
         },
         {
           "who": "Omar",
-          "nl": "Zijn de slaapkamers boven?",
-          "en": "Are the bedrooms upstairs?"
+          "nl": "Waar is de badkamer?",
+          "en": "Where's the bathroom?"
         },
         {
           "who": "Mila",
-          "nl": "Ja. Boven zijn twee slaapkamers en de badkamer.",
-          "en": "Yes. Upstairs are two bedrooms and the bathroom."
+          "nl": "Ook beneden, naast mijn slaapkamer. Er is een wc boven en een wc beneden.",
+          "en": "Downstairs too, next to my bedroom. There's a toilet upstairs and one downstairs."
         },
         {
           "who": "Omar",
-          "nl": "Heb je ook een zolder?",
-          "en": "Do you have an attic too?"
+          "nl": "En een zolder?",
+          "en": "And an attic?"
         },
         {
           "who": "Mila",
-          "nl": "Ja, maar de zolder is klein.",
-          "en": "Yes, but the attic is small."
+          "nl": "Nee, geen zolder. Maar ik heb een grote gang met een kast.",
+          "en": "No, no attic. But I have a big hall with a closet."
         }
       ]
     },
@@ -155,48 +155,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "De keuken is boven.",
+          "q": "De woonkamer is beneden.",
           "a": false,
+          "en": "The living room is downstairs.",
+          "why": {
+            "nl": "Nee, de woonkamer is boven.",
+            "en": "No, upstairs."
+          }
+        },
+        {
+          "q": "De keuken is boven.",
+          "a": true,
           "en": "The kitchen is upstairs.",
           "why": {
-            "nl": "Nee, de keuken is beneden.",
-            "en": "No, the kitchen is downstairs."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "De wc is in de gang.",
+          "q": "Mila heeft drie slaapkamers.",
           "a": true,
-          "en": "The toilet is in the hall.",
+          "en": "Mila has three bedrooms.",
           "why": {
-            "nl": "Ja, beneden in de gang.",
-            "en": "Yes, downstairs in the hall."
+            "nl": "Ja, beneden.",
+            "en": "Yes, downstairs."
           }
         },
         {
-          "q": "Het huis heeft drie slaapkamers.",
-          "a": false,
-          "en": "The house has three bedrooms.",
-          "why": {
-            "nl": "Nee, twee slaapkamers.",
-            "en": "No, two bedrooms."
-          }
-        },
-        {
-          "q": "De badkamer is boven.",
+          "q": "Het huis heeft twee wc's.",
           "a": true,
-          "en": "The bathroom is upstairs.",
+          "en": "The house has two toilets.",
           "why": {
-            "nl": "Ja, boven zijn de slaapkamers en de badkamer.",
-            "en": "Yes, upstairs with the bedrooms."
+            "nl": "Ja, boven en beneden.",
+            "en": "Yes, upstairs and downstairs."
           }
         },
         {
-          "q": "Mila heeft geen zolder.",
+          "q": "Mila heeft een zolder.",
           "a": false,
-          "en": "Mila has no attic.",
+          "en": "Mila has an attic.",
           "why": {
-            "nl": "Nee, ze heeft een zolder, maar hij is klein.",
-            "en": "No, she has one, but it's small."
+            "nl": "Nee, geen zolder.",
+            "en": "No attic."
           }
         }
       ]
@@ -290,7 +290,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat is de goede vorm van hebben of zijn?",
+      "title": "Kies de goede vorm van hebben of zijn",
       "en": "Which form of hebben or zijn?",
       "items": [
         {
@@ -368,7 +368,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [

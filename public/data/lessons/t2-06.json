@@ -241,87 +241,81 @@
       "en": "How much is it?",
       "items": [
         {
-          "q": "Hoeveel is 20 + 30?",
+          "q": "Hoeveel is 30 + 15?",
+          "options": [
+            "vijfenveertig",
+            "vijftig",
+            "vijfendertig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "30 + 15 = 45",
+            "en": "45"
+          }
+        },
+        {
+          "q": "Hoeveel is 60 + 6?",
+          "options": [
+            "zesenzestig",
+            "zestien",
+            "zesenzeventig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "60 + 6 = 66",
+            "en": "66"
+          }
+        },
+        {
+          "q": "Hoeveel is 25 + 25?",
           "options": [
             "veertig",
             "vijftig",
             "zestig"
           ],
           "a": 1,
-          "en": "How much is 20 + 30?",
           "why": {
-            "nl": "20 + 30 = 50 = vijftig.",
-            "en": "20 + 30 = 50 = vijftig."
+            "nl": "25 + 25 = 50",
+            "en": "50"
           }
         },
         {
-          "q": "Hoeveel is 40 + 40?",
+          "q": "Hoeveel is 90 + 9?",
           "options": [
-            "tachtig",
-            "achttien",
-            "zeventig"
-          ],
-          "a": 0,
-          "en": "How much is 40 + 40?",
-          "why": {
-            "nl": "80 = tachtig (niet achttien!).",
-            "en": "80 = tachtig (not achttien = 18!)."
-          }
-        },
-        {
-          "q": "Hoeveel is 15 + 15?",
-          "options": [
-            "dertien",
-            "dertig",
-            "twintig"
-          ],
-          "a": 1,
-          "en": "How much is 15 + 15?",
-          "why": {
-            "nl": "30 = dertig. Dertien is 13.",
-            "en": "30 = dertig. dertien is 13."
-          }
-        },
-        {
-          "q": "Hoeveel is 50 + 50?",
-          "options": [
-            "honderd",
+            "negenennegentig",
             "negentig",
-            "vijftig"
+            "negenentachtig"
           ],
           "a": 0,
-          "en": "How much is 50 + 50?",
           "why": {
-            "nl": "100 = honderd.",
-            "en": "100 = honderd."
+            "nl": "90 + 9 = 99",
+            "en": "99"
           }
         },
         {
-          "q": "Hoeveel is 20 + 5?",
+          "q": "Hoeveel is 11 + 11?",
           "options": [
-            "vijfentwintig",
-            "twintigvijf",
-            "vijftwintig"
-          ],
-          "a": 0,
-          "en": "How much is 20 + 5?",
-          "why": {
-            "nl": "Eerst vijf, dan en, dan twintig: vijfentwintig.",
-            "en": "First five, then 'en', then twenty."
-          }
-        },
-        {
-          "q": "Hoeveel is 60 + 7?",
-          "options": [
-            "zestigzeven",
-            "zevenenzestig",
-            "zesenzeventig"
+            "twaalf",
+            "tweeëntwintig",
+            "eenentwintig"
           ],
           "a": 1,
-          "en": "How much is 60 + 7?",
           "why": {
-            "nl": "67 = zeven-en-zestig.",
-            "en": "67 = seven-and-sixty."
+            "nl": "11 + 11 = 22",
+            "en": "22"
+          }
+        },
+        {
+          "q": "Hoeveel is 70 + 8?",
+          "options": [
+            "achtenzeventig",
+            "zevenentachtig",
+            "achttien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "70 + 8 = 78",
+            "en": "78"
           }
         }
       ]
@@ -397,7 +391,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

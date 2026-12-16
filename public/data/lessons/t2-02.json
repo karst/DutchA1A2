@@ -95,16 +95,16 @@
       "tableNl": true,
       "examples": [
         {
-          "nl": "Wij hebben drie kinderen.",
-          "en": "We have three children."
+          "nl": "Mijn oma heeft negen kleinkinderen.",
+          "en": "My grandma has nine grandchildren."
         },
         {
-          "nl": "Hij heeft twee broers.",
-          "en": "He has two brothers."
+          "nl": "De bus komt over vijf minuten.",
+          "en": "The bus comes in five minutes."
         },
         {
-          "nl": "In de klas zijn twaalf cursisten.",
-          "en": "There are twelve learners in the class."
+          "nl": "In mijn straat staan twaalf huizen.",
+          "en": "There are twelve houses on my street."
         }
       ]
     },
@@ -517,24 +517,24 @@
     },
     {
       "type": "text",
-      "title": "Hoeveel?",
-      "en": "How many?",
+      "title": "Tellen in de straat",
+      "en": "Counting on the street",
       "lines": [
         {
-          "nl": "Amira heeft vier kinderen.",
-          "en": "Amira has four children."
+          "nl": "In de Lindestraat staan zestien huizen.",
+          "en": "There are sixteen houses on Lindestraat."
         },
         {
-          "nl": "Lucas heeft één zus en twee broers.",
-          "en": "Lucas has one sister and two brothers."
+          "nl": "Op nummer 7 woont een gezin met drie katten.",
+          "en": "At number 7 lives a family with three cats."
         },
         {
-          "nl": "In de klas zijn vijftien cursisten.",
-          "en": "There are fifteen learners in the class."
+          "nl": "Bij nummer 12 staan vier fietsen voor de deur.",
+          "en": "At number 12 there are four bikes in front of the door."
         },
         {
-          "nl": "Het woord 'school' heeft zes letters.",
-          "en": "The word 'school' has six letters."
+          "nl": "Meneer Bos op nummer 1 is negentien … nee, negentig jaar!",
+          "en": "Mr Bos at number 1 is nineteen … no, ninety!"
         }
       ]
     },
@@ -545,59 +545,59 @@
       "en": "How many?",
       "items": [
         {
-          "q": "Hoeveel kinderen heeft Amira?",
+          "q": "Hoeveel huizen staan in de Lindestraat?",
+          "options": [
+            "zes",
+            "zestien",
+            "zestig"
+          ],
+          "a": 1,
+          "en": "How many houses are on Lindestraat?",
+          "why": {
+            "nl": "Zestien huizen.",
+            "en": "Sixteen houses."
+          }
+        },
+        {
+          "q": "Hoeveel katten heeft het gezin op nummer 7?",
+          "options": [
+            "drie",
+            "vier",
+            "zeven"
+          ],
+          "a": 0,
+          "en": "How many cats does the family at number 7 have?",
+          "why": {
+            "nl": "Drie katten.",
+            "en": "Three cats."
+          }
+        },
+        {
+          "q": "Hoeveel fietsen staan bij nummer 12?",
           "options": [
             "twee",
             "vier",
-            "zes"
+            "twaalf"
           ],
           "a": 1,
-          "en": "How many children does Amira have?",
+          "en": "How many bikes are at number 12?",
           "why": {
-            "nl": "Amira heeft vier kinderen.",
-            "en": "Amira has four children."
+            "nl": "Vier fietsen.",
+            "en": "Four bikes."
           }
         },
         {
-          "q": "Hoeveel broers heeft Lucas?",
-          "options": [
-            "één",
-            "twee",
-            "drie"
-          ],
-          "a": 1,
-          "en": "How many brothers does Lucas have?",
-          "why": {
-            "nl": "Lucas heeft twee broers.",
-            "en": "Lucas has two brothers."
-          }
-        },
-        {
-          "q": "Hoeveel letters heeft het woord 'pauze'?",
-          "options": [
-            "vier",
-            "vijf",
-            "zes"
-          ],
-          "a": 1,
-          "en": "How many letters does 'pauze' have?",
-          "why": {
-            "nl": "p-a-u-z-e: vijf letters.",
-            "en": "p-a-u-z-e: five letters."
-          }
-        },
-        {
-          "q": "Hoeveel letters heeft het woord 'docent'?",
+          "q": "Hoeveel letters heeft het woord 'straat'?",
           "options": [
             "vijf",
             "zes",
             "zeven"
           ],
           "a": 1,
-          "en": "How many letters does 'docent' have?",
+          "en": "How many letters does 'straat' have?",
           "why": {
-            "nl": "d-o-c-e-n-t: zes letters.",
-            "en": "d-o-c-e-n-t: six letters."
+            "nl": "s-t-r-a-a-t: zes letters.",
+            "en": "six letters."
           }
         }
       ]
@@ -605,7 +605,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

@@ -232,81 +232,81 @@
       "id": "klinkers",
       "nl": "Klinkers: lang en kort",
       "en": "Vowels: long and short",
-      "intro": "A double letter is long (aa, ee, oo, uu). A single letter before a consonant is short. The difference changes the meaning: maan (moon) is not man (man).",
+      "intro": "A double letter is long (aa, ee, oo, uu). A single letter before a consonant is short. The difference changes the meaning: taak (task) is not tak (branch).",
       "lessons": [
         "t1-03"
       ],
       "items": [
         {
           "show": "aa",
-          "nl": "aa — maan",
-          "word": "maan",
-          "en": "moon",
+          "nl": "aa — naam",
+          "word": "naam",
+          "en": "name",
           "say": "aah",
           "tip": "the middle 'a' in 'banana' (ba-NAAH-na), or 'spa' — open and long"
         },
         {
           "show": "a",
-          "nl": "a — man",
-          "word": "man",
-          "en": "man",
+          "nl": "a — kat",
+          "word": "kat",
+          "en": "cat",
           "say": "ah",
           "tip": "short and dark, like 'a' in 'father' cut short"
         },
         {
           "show": "ee",
-          "nl": "ee — been",
-          "word": "been",
-          "en": "leg",
+          "nl": "ee — week",
+          "word": "week",
+          "en": "week",
           "say": "ay",
           "tip": "'ay' in 'day', without sliding to 'ee'"
         },
         {
           "show": "e",
-          "nl": "e — pen",
-          "word": "pen",
-          "en": "pen",
+          "nl": "e — bed",
+          "word": "bed",
+          "en": "bed",
           "say": "eh",
           "tip": "'e' in 'bed'"
         },
         {
           "show": "oo",
-          "nl": "oo — boom",
-          "word": "boom",
-          "en": "tree",
+          "nl": "oo — brood",
+          "word": "brood",
+          "en": "bread",
           "say": "oh",
           "tip": "'o' in 'go', without sliding to 'oo'"
         },
         {
           "show": "o",
-          "nl": "o — sok",
-          "word": "sok",
-          "en": "sock",
+          "nl": "o — klok",
+          "word": "klok",
+          "en": "clock",
           "say": "o",
           "tip": "'o' in British 'hot'"
         },
         {
           "show": "uu",
-          "nl": "uu — muur",
-          "word": "muur",
-          "en": "wall",
+          "nl": "uu — vuur",
+          "word": "vuur",
+          "en": "fire",
           "say": "ew",
           "tip": "no exact English sound. Closest: 'ew' in 'few' without the y. Say 'ee', keep your tongue there and round your lips",
           "mouth": "uu"
         },
         {
           "show": "u",
-          "nl": "u — bus",
-          "word": "bus",
-          "en": "bus",
+          "nl": "u — brug",
+          "word": "brug",
+          "en": "bridge",
           "say": "uh",
           "tip": "'u' in 'hurt', but short"
         },
         {
           "show": "i",
-          "nl": "i — ik",
-          "word": "ik",
-          "en": "I",
+          "nl": "i — vis",
+          "word": "vis",
+          "en": "fish",
           "say": "i",
           "tip": "'i' in 'bit'"
         }
@@ -324,45 +324,45 @@
       "items": [
         {
           "show": "ie",
-          "nl": "ie — fiets",
-          "word": "fiets",
-          "en": "bicycle",
+          "nl": "ie — vier",
+          "word": "vier",
+          "en": "four",
           "say": "ee",
           "tip": "'ee' in 'see'",
           "lesson": "t1-07"
         },
         {
           "show": "oe",
-          "nl": "oe — boek",
-          "word": "boek",
-          "en": "book",
+          "nl": "oe — voet",
+          "word": "voet",
+          "en": "foot",
           "say": "oo",
           "tip": "'oo' in 'food' or 'true' — not the same as uu!",
           "lesson": "t1-07"
         },
         {
           "show": "ei",
-          "nl": "ei — trein",
-          "word": "trein",
-          "en": "train",
+          "nl": "ei — klein",
+          "word": "klein",
+          "en": "small",
           "say": "eye/ay",
           "tip": "between 'ay' in 'day' and 'eye' — same sound as ij",
           "lesson": "t1-07"
         },
         {
           "show": "ij",
-          "nl": "ij — ijs",
-          "word": "ijs",
-          "en": "ice cream",
+          "nl": "ij — tijd",
+          "word": "tijd",
+          "en": "time",
           "say": "eye/ay",
           "tip": "same sound as ei; called 'lange ij' (long ij)",
           "lesson": "t1-07"
         },
         {
           "show": "eu",
-          "nl": "eu — neus",
-          "word": "neus",
-          "en": "nose",
+          "nl": "eu — deur",
+          "word": "deur",
+          "en": "door",
           "say": "ur",
           "tip": "no English sound: say 'ay' and round your lips tightly",
           "lesson": "t1-11",
@@ -370,9 +370,9 @@
         },
         {
           "show": "ui",
-          "nl": "ui — huis",
-          "word": "huis",
-          "en": "house",
+          "nl": "ui — muis",
+          "word": "muis",
+          "en": "mouse",
           "say": "ow-ew",
           "tip": "no English sound: start with the 'u' of 'hut', round your lips and glide toward uu",
           "lesson": "t1-11",
@@ -380,18 +380,18 @@
         },
         {
           "show": "au",
-          "nl": "au — auto",
-          "word": "auto",
-          "en": "car",
+          "nl": "au — pauze",
+          "word": "pauze",
+          "en": "break",
           "say": "ow",
           "tip": "'ow' in 'how', with rounder lips — same sound as ou",
           "lesson": "t1-11"
         },
         {
           "show": "ou",
-          "nl": "ou — touw",
-          "word": "touw",
-          "en": "rope",
+          "nl": "ou — goud",
+          "word": "goud",
+          "en": "gold",
           "say": "ow",
           "tip": "same sound as au",
           "lesson": "t1-11"
@@ -465,17 +465,17 @@
         },
         {
           "show": "ch",
-          "nl": "ch — acht",
-          "word": "acht",
-          "en": "eight",
+          "nl": "ch — zacht",
+          "word": "zacht",
+          "en": "soft",
           "say": "kh",
           "tip": "same sound as g"
         },
         {
           "show": "sch",
-          "nl": "sch — school",
-          "word": "school",
-          "en": "school",
+          "nl": "sch — schaar",
+          "word": "schaar",
+          "en": "scissors",
           "say": "s-kh",
           "tip": "s + kh — not 'sk' and not 'sh'"
         },
@@ -574,57 +574,48 @@
   "drill": {
     "pairs": [
       {
-        "a": "maan",
-        "b": "man",
+        "a": "maat",
+        "b": "mat",
         "sound": "aa – a",
         "en": [
-          "moon",
-          "man"
+          "size",
+          "mat"
         ]
       },
       {
-        "a": "kaas",
-        "b": "kas",
+        "a": "taak",
+        "b": "tak",
         "sound": "aa – a",
         "en": [
-          "cheese",
-          "greenhouse"
+          "task",
+          "branch"
         ]
       },
       {
-        "a": "been",
-        "b": "ben",
+        "a": "veel",
+        "b": "vel",
         "sound": "ee – e",
         "en": [
-          "leg",
-          "am"
+          "a lot",
+          "skin · sheet"
         ]
       },
       {
-        "a": "boom",
-        "b": "bom",
+        "a": "rood",
+        "b": "rot",
         "sound": "oo – o",
         "en": [
-          "tree",
-          "bomb"
+          "red",
+          "rotten"
         ]
       },
       {
-        "a": "zoon",
-        "b": "zon",
+        "a": "sloot",
+        "b": "slot",
         "sound": "oo – o",
         "en": [
-          "son",
-          "sun"
-        ]
-      },
-      {
-        "a": "muur",
-        "b": "moer",
-        "sound": "uu – oe",
-        "en": [
-          "wall",
-          "nut (bolt)"
+          "ditch",
+          "lock"
         ]
       },
       {
@@ -637,6 +628,15 @@
         ]
       },
       {
+        "a": "stuur",
+        "b": "stoer",
+        "sound": "uu – oe",
+        "en": [
+          "steering wheel",
+          "tough"
+        ]
+      },
+      {
         "a": "deur",
         "b": "duur",
         "sound": "eu – uu",
@@ -646,21 +646,21 @@
         ]
       },
       {
-        "a": "luik",
-        "b": "leuk",
+        "a": "buik",
+        "b": "beuk",
         "sound": "ui – eu",
         "en": [
-          "hatch",
-          "fun"
+          "belly",
+          "beech"
         ]
       },
       {
-        "a": "duik",
-        "b": "deuk",
+        "a": "ruik",
+        "b": "reuk",
         "sound": "ui – eu",
         "en": [
-          "dive",
-          "dent"
+          "(I) smell",
+          "sense of smell"
         ]
       },
       {

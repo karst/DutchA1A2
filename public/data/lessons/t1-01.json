@@ -79,29 +79,29 @@
     },
     {
       "type": "text",
-      "title": "Lees en luister",
-      "en": "Read and listen",
+      "title": "Een bericht aan de klas",
+      "en": "A message to the class",
       "instruction": "Tap a speaker to hear a sentence. Turn on the translation if you need it.",
       "lines": [
         {
           "who": "Sofie",
-          "nl": "Hallo, mijn naam is Sofie de Boer.",
-          "en": "Hello, my name is Sofie de Boer."
+          "nl": "Hoi allemaal! Ik ben nieuw in de klas.",
+          "en": "Hi everyone! I'm new in the class."
         },
         {
           "who": "Sofie",
-          "nl": "Ik ben een vrouw.",
-          "en": "I am a woman."
+          "nl": "Mijn naam is Sofie de Boer.",
+          "en": "My name is Sofie de Boer."
         },
         {
           "who": "Sofie",
-          "nl": "Ik ben 34 jaar.",
-          "en": "I am 34 (years old)."
+          "nl": "Ik kom uit Engeland, uit Bristol.",
+          "en": "I come from England, from Bristol."
         },
         {
           "who": "Sofie",
-          "nl": "Ik kom uit Engeland.",
-          "en": "I come from England."
+          "nl": "Nu woon ik in Leiden.",
+          "en": "Now I live in Leiden."
         },
         {
           "who": "Sofie",
@@ -110,28 +110,23 @@
         },
         {
           "who": "Sofie",
-          "nl": "Ik woon in Leiden.",
-          "en": "I live in Leiden."
+          "nl": "Ik ben 34 jaar en ik ben getrouwd.",
+          "en": "I'm 34 and I'm married."
         },
         {
           "who": "Sofie",
-          "nl": "Ik ben getrouwd.",
-          "en": "I am married."
+          "nl": "Mijn man heet Mark. Hij is Nederlands.",
+          "en": "My husband is called Mark. He is Dutch."
         },
         {
           "who": "Sofie",
-          "nl": "Dit is Mark.",
-          "en": "This is Mark."
+          "nl": "Wij hebben één kind: Lily. Zij is 2 jaar.",
+          "en": "We have one child: Lily. She is 2."
         },
         {
           "who": "Sofie",
-          "nl": "Mark is mijn man.",
-          "en": "Mark is my husband."
-        },
-        {
-          "who": "Sofie",
-          "nl": "Wij hebben één kind.",
-          "en": "We have one child."
+          "nl": "Tot ziens in de les!",
+          "en": "See you in class!"
         }
       ]
     },
@@ -180,60 +175,60 @@
       "kind": "truefalse",
       "title": "Waar of niet waar?",
       "en": "True or false?",
-      "instruction": "Read Sofie's text again. Is it true (waar) or not true (niet waar)?",
+      "instruction": "Read Sofie's message again. Is it true (waar) or not true (niet waar)?",
       "items": [
         {
-          "q": "Sofie is een man.",
-          "a": false,
-          "en": "Sofie is a man.",
-          "why": {
-            "nl": "Nee, Sofie is een vrouw.",
-            "en": "No, Sofie is a woman."
-          }
-        },
-        {
-          "q": "Sofie komt uit Engeland.",
+          "q": "Sofie is nieuw in de klas.",
           "a": true,
-          "en": "Sofie comes from England.",
+          "en": "Sofie is new in the class.",
           "why": {
-            "nl": "Ja, Sofie komt uit Engeland.",
-            "en": "Yes, Sofie comes from England."
+            "nl": "Ja, ze is nieuw.",
+            "en": "Yes, she's new."
           }
         },
         {
-          "q": "Sofie woont 5 jaar in Nederland.",
-          "a": false,
-          "en": "Sofie has lived in the Netherlands for 5 years.",
-          "why": {
-            "nl": "Nee, Sofie woont 3 jaar in Nederland.",
-            "en": "No, Sofie has lived in the Netherlands for 3 years."
-          }
-        },
-        {
-          "q": "Mark is een vrouw.",
-          "a": false,
-          "en": "Mark is a woman.",
-          "why": {
-            "nl": "Nee, Mark is een man. Mark is de man van Sofie.",
-            "en": "No, Mark is a man. Mark is Sofie's husband."
-          }
-        },
-        {
-          "q": "Sofie is getrouwd met Mark.",
+          "q": "Sofie komt uit Bristol.",
           "a": true,
-          "en": "Sofie is married to Mark.",
+          "en": "Sofie comes from Bristol.",
           "why": {
-            "nl": "Ja, Mark is haar man.",
-            "en": "Yes, Mark is her husband."
+            "nl": "Ja, Bristol in Engeland.",
+            "en": "Yes, Bristol in England."
           }
         },
         {
-          "q": "Sofie en Mark hebben 2 kinderen.",
+          "q": "Sofie woont in Bristol.",
           "a": false,
-          "en": "Sofie and Mark have 2 children.",
+          "en": "Sofie lives in Bristol.",
           "why": {
-            "nl": "Nee, Sofie en Mark hebben één kind.",
-            "en": "No, Sofie and Mark have one child."
+            "nl": "Nee, ze woont nu in Leiden.",
+            "en": "No, she lives in Leiden now."
+          }
+        },
+        {
+          "q": "Mark is Engels.",
+          "a": false,
+          "en": "Mark is English.",
+          "why": {
+            "nl": "Nee, Mark is Nederlands.",
+            "en": "No, Mark is Dutch."
+          }
+        },
+        {
+          "q": "Sofie en Mark hebben twee kinderen.",
+          "a": false,
+          "en": "Sofie and Mark have two children.",
+          "why": {
+            "nl": "Nee, ze hebben één kind.",
+            "en": "No, they have one child."
+          }
+        },
+        {
+          "q": "Lily is 2 jaar.",
+          "a": true,
+          "en": "Lily is 2.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
           }
         }
       ]
@@ -241,75 +236,75 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik ben een ___ .",
+          "q": "Ik ben 41 ___ .",
           "options": [
             "jaar",
-            "vrouw",
-            "naam"
+            "naam",
+            "kind"
           ],
-          "a": 1,
-          "en": "I am a woman."
+          "a": 0,
+          "en": "I'm 41."
         },
         {
-          "q": "Hallo, mijn ___ is Tom.",
+          "q": "Mijn ___ is Ravi.",
           "options": [
-            "man",
+            "vrouw",
             "naam",
             "jaar"
           ],
           "a": 1,
-          "en": "Hello, my name is Tom."
+          "en": "My name is Ravi."
         },
         {
-          "q": "Ik woon 2 ___ in Nederland.",
+          "q": "Ik ___ uit India.",
           "options": [
-            "getrouwd",
-            "jaar",
-            "vrouw"
-          ],
-          "a": 1,
-          "en": "I have lived in the Netherlands for 2 years."
-        },
-        {
-          "q": "Ik ___ uit Ierland.",
-          "options": [
-            "kinderen",
+            "woon",
             "kom",
-            "Nederland"
+            "ben"
           ],
           "a": 1,
-          "en": "I come from Ireland."
+          "en": "I come from India."
         },
         {
-          "q": "Ik ___ in Amsterdam.",
+          "q": "Ik ___ in Den Haag.",
           "options": [
-            "hallo",
-            "kinderen",
-            "woon"
+            "kom",
+            "woon",
+            "heet"
           ],
-          "a": 2,
-          "en": "I live in Amsterdam."
+          "a": 1,
+          "en": "I live in The Hague."
         },
         {
-          "q": "Peter is mijn ___ .",
+          "q": "Zij is mijn ___ . Wij zijn getrouwd.",
           "options": [
-            "man",
-            "hallo",
-            "getrouwd"
+            "kind",
+            "vrouw",
+            "naam"
+          ],
+          "a": 1,
+          "en": "She is my wife. We are married."
+        },
+        {
+          "q": "Wij hebben twee ___ : een jongen en een meisje.",
+          "options": [
+            "kinderen",
+            "jaar",
+            "namen"
           ],
           "a": 0,
-          "en": "Peter is my husband."
+          "en": "We have two children: a boy and a girl."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -350,7 +345,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [
@@ -400,8 +395,8 @@
           "nl": "Ik kom uit Engeland."
         },
         {
-          "prompt": "Say where you live.",
-          "nl": "Ik woon in Leiden."
+          "prompt": "Say where you live now.",
+          "nl": "Nu woon ik in Leiden."
         },
         {
           "prompt": "Say how long you've lived in the Netherlands.",

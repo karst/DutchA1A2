@@ -14,7 +14,7 @@
       "title": "zijn — to be",
       "en": "The verb zijn",
       "paragraphs": [
-        "In a question the verb comes first, and jij loses the t: Jij bent Kees → Ben jij Kees?"
+        "In a question the verb comes first, and jij loses the t: Jij bent Ravi → Ben jij Ravi?"
       ],
       "table": [
         [
@@ -53,20 +53,20 @@
       "tableNl": true,
       "examples": [
         {
-          "nl": "Ik ben Noor.",
-          "en": "I am Noor."
+          "nl": "Ik ben Ravi.",
+          "en": "I am Ravi."
         },
         {
-          "nl": "Ben jij Sam?",
-          "en": "Are you Sam?"
+          "nl": "Ben jij de nieuwe buurvrouw?",
+          "en": "Are you the new neighbor?"
         },
         {
-          "nl": "Hij is mijn broer.",
-          "en": "He is my brother."
+          "nl": "Zij is mijn tante.",
+          "en": "She is my aunt."
         },
         {
-          "nl": "Wij zijn getrouwd.",
-          "en": "We are married."
+          "nl": "Wij zijn niet getrouwd.",
+          "en": "We are not married."
         }
       ]
     },
@@ -120,133 +120,133 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik ___ Karin.",
+          "q": "Ik ___ de vader van Mila.",
           "options": [
             "ben",
             "bent",
             "is"
           ],
           "a": 0,
-          "en": "I am Karin.",
+          "en": "I am Mila's father.",
           "why": {
-            "nl": "ik → ben",
-            "en": "ik → ben"
+            "nl": "ik ben",
+            "en": "ik ben"
           }
         },
         {
-          "q": "Hij ___ mijn broer.",
+          "q": "Zij ___ heel aardig.",
           "options": [
             "ben",
             "is",
             "zijn"
           ],
           "a": 1,
-          "en": "He is my brother.",
+          "en": "She is very nice.",
           "why": {
-            "nl": "hij → is",
-            "en": "hij → is"
+            "nl": "zij (één) is",
+            "en": "zij (one) is"
           }
         },
         {
-          "q": "Jij ___ Fatima.",
+          "q": "Jij ___ mijn beste vriend.",
           "options": [
             "ben",
             "bent",
             "zijn"
           ],
           "a": 1,
-          "en": "You are Fatima.",
+          "en": "You are my best friend.",
           "why": {
-            "nl": "jij → bent",
-            "en": "jij → bent"
+            "nl": "jij bent",
+            "en": "jij bent"
           }
         },
         {
-          "q": "Wij ___ op school.",
+          "q": "Wij ___ in de klas.",
           "options": [
-            "ben",
             "is",
-            "zijn"
-          ],
-          "a": 2,
-          "en": "We are at school.",
-          "why": {
-            "nl": "wij → zijn",
-            "en": "wij → zijn"
-          }
-        },
-        {
-          "q": "U ___ mijn oma.",
-          "options": [
-            "ben",
-            "bent",
-            "zijn"
-          ],
-          "a": 1,
-          "en": "You are my grandma.",
-          "why": {
-            "nl": "u → bent",
-            "en": "u → bent"
-          }
-        },
-        {
-          "q": "Jullie ___ broer en zus.",
-          "options": [
-            "ben",
             "bent",
             "zijn"
           ],
           "a": 2,
-          "en": "You are brother and sister.",
+          "en": "We are in class.",
           "why": {
-            "nl": "jullie → zijn",
-            "en": "jullie → zijn"
+            "nl": "wij zijn",
+            "en": "wij zijn"
           }
         },
         {
-          "q": "Zij ___ een vrouw.",
+          "q": "U ___ de dokter, toch?",
           "options": [
+            "bent",
             "ben",
-            "is",
             "zijn"
+          ],
+          "a": 0,
+          "en": "You're the doctor, right?",
+          "why": {
+            "nl": "u bent",
+            "en": "u bent"
+          }
+        },
+        {
+          "q": "Jullie ___ welkom!",
+          "options": [
+            "is",
+            "zijn",
+            "ben"
           ],
           "a": 1,
-          "en": "She is a woman.",
+          "en": "You're (all) welcome!",
           "why": {
-            "nl": "Eén vrouw: zij is.",
-            "en": "One woman (she): zij is."
+            "nl": "jullie zijn",
+            "en": "jullie zijn"
           }
         },
         {
-          "q": "Zij ___ Tim en Lisa.",
+          "q": "Het ___ koud vandaag.",
           "options": [
-            "ben",
             "is",
-            "zijn"
+            "zijn",
+            "bent"
           ],
-          "a": 2,
-          "en": "They are Tim and Lisa.",
+          "a": 0,
+          "en": "It's cold today.",
           "why": {
-            "nl": "Twee mensen: zij zijn.",
-            "en": "Two people (they): zij zijn."
+            "nl": "het is",
+            "en": "het is"
           }
         },
         {
-          "q": "___ jij Kees?",
+          "q": "Ravi en Lina ___ buren.",
+          "options": [
+            "is",
+            "zijn",
+            "bent"
+          ],
+          "a": 1,
+          "en": "Ravi and Lina are neighbors.",
+          "why": {
+            "nl": "zij (meer) zijn",
+            "en": "zij (more) zijn"
+          }
+        },
+        {
+          "q": "___ jij moe?",
           "options": [
             "Ben",
             "Bent",
             "Is"
           ],
           "a": 0,
-          "en": "Are you Kees?",
+          "en": "Are you tired?",
           "why": {
-            "nl": "Een vraag: ben jij? (zonder t)",
-            "en": "A question: ben jij? (no t)"
+            "nl": "Vraag: ben jij (zonder t).",
+            "en": "Question: ben jij (no t)."
           }
         }
       ]
@@ -258,87 +258,87 @@
       "en": "Is the sentence right or wrong?",
       "items": [
         {
-          "q": "Ik zijn Lamar.",
+          "q": "Ik is moe.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Ik ben Lamar.",
-            "en": "Correct: Ik ben Lamar."
+            "nl": "Goed is: Ik ben moe.",
+            "en": "Correct: Ik ben moe."
           }
         },
         {
-          "q": "Jullie is mijn ouders.",
-          "options": [
-            "goed",
-            "fout"
-          ],
-          "a": 1,
-          "why": {
-            "nl": "Goed is: Jullie zijn mijn ouders.",
-            "en": "Correct: Jullie zijn mijn ouders."
-          }
-        },
-        {
-          "q": "Wij zijn Jet en Jan.",
+          "q": "Wij zijn buren.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Ja, wij → zijn.",
-            "en": "Yes, wij → zijn."
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         },
         {
-          "q": "Jij bent mijn zus.",
-          "options": [
-            "goed",
-            "fout"
-          ],
-          "a": 0,
-          "why": {
-            "nl": "Ja, jij → bent.",
-            "en": "Yes, jij → bent."
-          }
-        },
-        {
-          "q": "Zij bent mijn oma.",
+          "q": "Jullie bent mijn vrienden.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Zij is mijn oma.",
-            "en": "Correct: Zij is mijn oma."
+            "nl": "Goed is: Jullie zijn mijn vrienden.",
+            "en": "Correct: Jullie zijn mijn vrienden."
           }
         },
         {
-          "q": "Bent jij getrouwd?",
-          "options": [
-            "goed",
-            "fout"
-          ],
-          "a": 1,
-          "why": {
-            "nl": "Goed is: Ben jij getrouwd? (vraag: zonder t)",
-            "en": "Correct: Ben jij getrouwd? (question: no t)"
-          }
-        },
-        {
-          "q": "U bent meneer Salmani.",
+          "q": "Hij is de broer van Sam.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Ja, u → bent.",
-            "en": "Yes, u → bent."
+            "nl": "Goed!",
+            "en": "Correct!"
+          }
+        },
+        {
+          "q": "Zij ben getrouwd.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Zij is getrouwd.",
+            "en": "Correct: Zij is getrouwd."
+          }
+        },
+        {
+          "q": "Bent jij Ravi?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Goed is: Ben jij Ravi? (vraag: zonder t)",
+            "en": "Correct: Ben jij Ravi? (question: no t)"
+          }
+        },
+        {
+          "q": "U bent de nieuwe docent.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         }
       ]

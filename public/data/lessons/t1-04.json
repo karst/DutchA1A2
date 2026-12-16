@@ -78,56 +78,48 @@
     },
     {
       "type": "text",
-      "title": "De familie Jansen",
-      "en": "The Jansen family",
+      "title": "Mijn familie",
+      "en": "My family",
       "lines": [
         {
-          "nl": "Dit is de familie Jansen.",
-          "en": "This is the Jansen family."
+          "who": "Eva",
+          "nl": "Hoi! Ik ben Eva en ik ben 9 jaar.",
+          "en": "Hi! I'm Eva and I'm 9."
         },
         {
-          "nl": "Peter en Anna hebben twee kinderen.",
-          "en": "Peter and Anna have two children."
+          "who": "Eva",
+          "nl": "Mijn moeder heet Anna. Mijn vader heet Peter.",
+          "en": "My mother is called Anna. My father is called Peter."
         },
         {
-          "nl": "Ze hebben een zoon en een dochter.",
-          "en": "They have a son and a daughter."
+          "who": "Eva",
+          "nl": "Mijn ouders hebben twee kinderen: mij en Lucas.",
+          "en": "My parents have two children: me and Lucas."
         },
         {
-          "nl": "De zoon heet Lucas.",
-          "en": "The son is called Lucas."
+          "who": "Eva",
+          "nl": "Lucas is mijn broer. Hij is 12.",
+          "en": "Lucas is my brother. He is 12."
         },
         {
-          "nl": "De dochter heet Eva.",
-          "en": "The daughter is called Eva."
+          "who": "Eva",
+          "nl": "Ik ben de dochter en Lucas is de zoon.",
+          "en": "I'm the daughter and Lucas is the son."
         },
         {
-          "nl": "Lucas is de broer van Eva.",
-          "en": "Lucas is Eva's brother."
+          "who": "Eva",
+          "nl": "Mijn oma heet Mia. Zij woont in Gouda.",
+          "en": "My grandma is called Mia. She lives in Gouda."
         },
         {
-          "nl": "Eva is de zus van Lucas.",
-          "en": "Eva is Lucas's sister."
+          "who": "Eva",
+          "nl": "Opa Henk woont ook in Gouda. Hij is de vader van mijn moeder.",
+          "en": "Grandpa Henk lives in Gouda too. He is my mother's father."
         },
         {
-          "nl": "Peter en Anna zijn de ouders van Lucas en Eva.",
-          "en": "Peter and Anna are Lucas and Eva's parents."
-        },
-        {
-          "nl": "Anna is de moeder.",
-          "en": "Anna is the mother."
-        },
-        {
-          "nl": "Peter is de vader.",
-          "en": "Peter is the father."
-        },
-        {
-          "nl": "Mia is de oma van Lucas en Eva.",
-          "en": "Mia is Lucas and Eva's grandmother."
-        },
-        {
-          "nl": "Henk is de opa van Lucas en Eva.",
-          "en": "Henk is Lucas and Eva's grandfather."
+          "who": "Eva",
+          "nl": "Ik heb geen zus. Jammer!",
+          "en": "I don't have a sister. Too bad!"
         }
       ]
     },
@@ -141,16 +133,16 @@
       ],
       "examples": [
         {
-          "nl": "Hoe heet jij?",
-          "en": "What's your name? (lit. How are you called?)"
+          "nl": "Hoe heet jouw broer?",
+          "en": "What's your brother's name?"
         },
         {
-          "nl": "Ik heet Anna.",
-          "en": "My name is Anna."
+          "nl": "Mijn oma heet Mia.",
+          "en": "My grandma is called Mia."
         },
         {
-          "nl": "Mijn broer heet Tom.",
-          "en": "My brother is called Tom."
+          "nl": "Hij is de vader van mijn moeder.",
+          "en": "He is my mother's father."
         }
       ]
     },
@@ -161,57 +153,57 @@
       "en": "True or false?",
       "items": [
         {
-          "q": "Peter en Anna hebben een zoon.",
-          "a": true,
-          "en": "Peter and Anna have a son.",
-          "why": {
-            "nl": "Ja, hun zoon heet Lucas.",
-            "en": "Yes, their son is called Lucas."
-          }
-        },
-        {
-          "q": "De dochter heet Mia.",
+          "q": "Eva is 12 jaar.",
           "a": false,
-          "en": "The daughter is called Mia.",
+          "en": "Eva is 12.",
           "why": {
-            "nl": "Nee, de dochter heet Eva. Mia is de oma.",
-            "en": "No, the daughter is called Eva. Mia is the grandma."
+            "nl": "Nee, Eva is 9. Lucas is 12.",
+            "en": "No, Eva is 9; Lucas is 12."
           }
         },
         {
-          "q": "Lucas en Eva zijn broer en zus.",
+          "q": "De moeder van Eva heet Anna.",
           "a": true,
-          "en": "Lucas and Eva are brother and sister.",
+          "en": "Eva's mother is called Anna.",
           "why": {
-            "nl": "Ja, Lucas is de broer van Eva.",
-            "en": "Yes, Lucas is Eva's brother."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Peter is de moeder.",
-          "a": false,
-          "en": "Peter is the mother.",
-          "why": {
-            "nl": "Nee, Peter is de vader. Anna is de moeder.",
-            "en": "No, Peter is the father. Anna is the mother."
-          }
-        },
-        {
-          "q": "De oma heet Mia.",
+          "q": "Lucas is de broer van Eva.",
           "a": true,
-          "en": "The grandmother is called Mia.",
+          "en": "Lucas is Eva's brother.",
           "why": {
-            "nl": "Ja, Mia is de oma van Lucas en Eva.",
-            "en": "Yes, Mia is Lucas and Eva's grandma."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Henk is de vader van Lucas.",
+          "q": "Eva heeft een zus.",
           "a": false,
-          "en": "Henk is Lucas's father.",
+          "en": "Eva has a sister.",
           "why": {
-            "nl": "Nee, Henk is de opa van Lucas. Peter is de vader.",
-            "en": "No, Henk is Lucas's grandpa. Peter is the father."
+            "nl": "Nee, ze heeft geen zus.",
+            "en": "No, she has no sister."
+          }
+        },
+        {
+          "q": "Oma Mia woont in Gouda.",
+          "a": true,
+          "en": "Grandma Mia lives in Gouda.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Opa Henk is de vader van Peter.",
+          "a": false,
+          "en": "Grandpa Henk is Peter's father.",
+          "why": {
+            "nl": "Nee, hij is de vader van Anna.",
+            "en": "No, he is Anna's father."
           }
         }
       ]
@@ -323,65 +315,65 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik heb een broer ___ een zus.",
+          "q": "Mijn vader ___ Jamal.",
           "options": [
             "heet",
             "en",
-            "zus"
+            "broer"
+          ],
+          "a": 0,
+          "en": "My father is called Jamal."
+        },
+        {
+          "q": "Ik heb twee zussen ___ een broer.",
+          "options": [
+            "heet",
+            "en",
+            "oma"
           ],
           "a": 1,
-          "en": "I have a brother and a sister."
+          "en": "I have two sisters and a brother."
         },
         {
-          "q": "Mijn dochter ___ Sara.",
+          "q": "De moeder van mijn vader is mijn ___ .",
           "options": [
-            "de moeder",
-            "de broer",
-            "heet"
-          ],
-          "a": 2,
-          "en": "My daughter is called Sara."
-        },
-        {
-          "q": "Wij hebben een zoon ___ een dochter.",
-          "options": [
-            "en",
-            "familie",
-            "ouders"
-          ],
-          "a": 0,
-          "en": "We have a son and a daughter."
-        },
-        {
-          "q": "Ik ben 8 jaar. Mijn ___ is 70 jaar.",
-          "options": [
-            "opa",
+            "oma",
             "zus",
-            "zoon"
+            "dochter"
           ],
           "a": 0,
-          "en": "I am 8. My grandfather is 70."
+          "en": "My father's mother is my grandma."
         },
         {
-          "q": "Mijn vader en mijn moeder zijn mijn ___ .",
+          "q": "Lucas is een jongen. Hij is de ___ van Peter en Anna.",
           "options": [
-            "ouders",
+            "dochter",
+            "zoon",
+            "moeder"
+          ],
+          "a": 1,
+          "en": "Lucas is a boy. He is Peter and Anna's son."
+        },
+        {
+          "q": "Mijn moeder en mijn vader samen zijn mijn ___ .",
+          "options": [
             "kinderen",
+            "ouders",
             "opa"
           ],
-          "a": 0,
-          "en": "My father and my mother are my parents."
+          "a": 1,
+          "en": "My mother and father together are my parents."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "pairs": [
         [
@@ -421,7 +413,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "items": [
         {
@@ -457,16 +449,16 @@
       "en": "Your family — say it out loud",
       "items": [
         {
-          "prompt": "Say: I have a brother and a sister.",
-          "nl": "Ik heb een broer en een zus."
+          "prompt": "Say: I have two sisters.",
+          "nl": "Ik heb twee zussen."
         },
         {
-          "prompt": "Say: My mother is called Anna.",
-          "nl": "Mijn moeder heet Anna."
+          "prompt": "Say: My father is called Peter.",
+          "nl": "Mijn vader heet Peter."
         },
         {
-          "prompt": "Say: We have two children.",
-          "nl": "Wij hebben twee kinderen."
+          "prompt": "Say: My grandma lives in Gouda.",
+          "nl": "Mijn oma woont in Gouda."
         },
         {
           "prompt": "Ask someone their name.",

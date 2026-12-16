@@ -136,8 +136,8 @@
         },
         {
           "who": "Eva",
-          "nl": "Ja hoor. Kijk, je moet een rondje zetten.",
-          "en": "Sure. Look, you have to draw a circle."
+          "nl": "Ja hoor. Kijk, je moet een woord kiezen.",
+          "en": "Sure. Look, you have to choose a word."
         },
         {
           "who": "Ruben",
@@ -189,7 +189,7 @@
           "a": true,
           "en": "Eva helps Ruben.",
           "why": {
-            "nl": "Ja: 'Kijk, je moet een rondje zetten.'",
+            "nl": "Ja: 'Kijk, je moet een woord kiezen.'",
             "en": "Yes, she explains it."
           }
         },
@@ -306,7 +306,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {

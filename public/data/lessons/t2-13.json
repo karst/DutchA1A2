@@ -15,77 +15,77 @@
       "en": "Regular verbs",
       "paragraphs": [
         "zijn and hebben are irregular. Most verbs are regular and follow one pattern.",
-        "ik-vorm (the stem) = the whole verb minus -en: drink(en) → drink.",
-        "jij, u, hij, zij, het: stem + t → drinkt. wij, jullie, zij (they): the whole verb → drinken.",
-        "In a question with jij the verb comes first and loses the t: Drink jij koffie?"
+        "ik-vorm (the stem) = the whole verb minus -en: werk(en) → werk.",
+        "jij, u, hij, zij, het: stem + t → werkt. wij, jullie, zij (they): the whole verb → werken.",
+        "In a question with jij the verb comes first and loses the t: Werk jij vandaag?"
       ],
       "table": [
         [
           "",
-          "drinken",
           "werken",
+          "kijken",
           "luisteren"
         ],
         [
           "ik",
-          "drink",
           "werk",
+          "kijk",
           "luister"
         ],
         [
           "jij / je",
-          "drinkt (drink jij?)",
-          "werkt",
+          "werkt (werk jij?)",
+          "kijkt",
           "luistert"
         ],
         [
           "u",
-          "drinkt",
           "werkt",
+          "kijkt",
           "luistert"
         ],
         [
           "hij / zij / het",
-          "drinkt",
           "werkt",
+          "kijkt",
           "luistert"
         ],
         [
           "wij / we",
-          "drinken",
           "werken",
+          "kijken",
           "luisteren"
         ],
         [
           "jullie",
-          "drinken",
           "werken",
+          "kijken",
           "luisteren"
         ],
         [
           "zij / ze",
-          "drinken",
           "werken",
+          "kijken",
           "luisteren"
         ]
       ],
       "tableNl": true,
       "examples": [
         {
-          "nl": "Ik drink koffie.",
-          "en": "I drink coffee."
+          "nl": "Ik werk in een winkel.",
+          "en": "I work in a shop."
         },
         {
-          "nl": "Hij werkt vandaag.",
-          "en": "He works today."
+          "nl": "Zij kijkt naar de film.",
+          "en": "She is watching the movie."
         },
         {
-          "nl": "Wij luisteren naar de docent.",
-          "en": "We listen to the teacher."
+          "nl": "Wij luisteren naar muziek.",
+          "en": "We listen to music."
         },
         {
-          "nl": "Drink jij thee?",
-          "en": "Do you drink tea?"
+          "nl": "Werk jij morgen?",
+          "en": "Are you working tomorrow?"
         }
       ]
     },
@@ -277,75 +277,75 @@
       "en": "Right or wrong?",
       "items": [
         {
-          "q": "Ik drinkt koffie.",
+          "q": "Ik werkt in een winkel.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Fout. Ik drink koffie (geen t).",
-            "en": "Wrong. ik → drink (no t)."
+            "nl": "Goed is: Ik werk in een winkel.",
+            "en": "Correct: Ik werk."
           }
         },
         {
-          "q": "Zij werkt vandaag.",
+          "q": "Zij kijkt naar de tv.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Goed: zij (she) → werkt.",
-            "en": "Right: she → werkt."
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         },
         {
-          "q": "Wij luistert naar de docent.",
+          "q": "Wij luistert naar muziek.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Fout. Wij luisteren.",
-            "en": "Wrong. wij → luisteren."
+            "nl": "Goed is: Wij luisteren.",
+            "en": "Correct: Wij luisteren."
           }
         },
         {
-          "q": "Drinkt jij thee?",
+          "q": "Werkt jij morgen?",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Fout. In een vraag: Drink jij thee?",
-            "en": "Wrong. In a question: Drink jij?"
+            "nl": "Goed is: Werk jij morgen? (vraag: zonder t)",
+            "en": "Correct: Werk jij morgen?"
           }
         },
         {
-          "q": "Jullie begrijpen het.",
+          "q": "Jullie begrijpen de opdracht.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Goed: jullie → begrijpen.",
-            "en": "Right: jullie → begrijpen."
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         },
         {
-          "q": "Hij help de vrouw.",
+          "q": "Mijn vader help de buurman.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Fout. Hij helpt (ik-vorm + t).",
-            "en": "Wrong. hij → helpt."
+            "nl": "Goed is: Mijn vader helpt de buurman.",
+            "en": "Correct: helpt."
           }
         }
       ]
@@ -353,88 +353,88 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik ___ de zin niet.",
+          "q": "Ik ___ elke avond naar het nieuws.",
+          "options": [
+            "kijk",
+            "kijkt",
+            "kijken"
+          ],
+          "a": 0,
+          "en": "I watch the news every evening.",
+          "why": {
+            "nl": "ik → kijk",
+            "en": "ik → kijk"
+          }
+        },
+        {
+          "q": "Mijn zus ___ in een ziekenhuis.",
+          "options": [
+            "werk",
+            "werkt",
+            "werken"
+          ],
+          "a": 1,
+          "en": "My sister works in a hospital.",
+          "why": {
+            "nl": "zij → werkt",
+            "en": "she → werkt"
+          }
+        },
+        {
+          "q": "U ___ goed Nederlands!",
           "options": [
             "begrijp",
             "begrijpt",
             "begrijpen"
           ],
-          "a": 0,
-          "en": "I don't understand the sentence.",
+          "a": 1,
+          "en": "You understand Dutch well!",
           "why": {
-            "nl": "ik → begrijp",
-            "en": "ik → begrijp"
+            "nl": "u → begrijpt",
+            "en": "u → begrijpt"
           }
         },
         {
-          "q": "Jij ___ het niet goed.",
+          "q": "Sem en Lotte ___ naar de radio.",
           "options": [
             "luister",
             "luistert",
             "luisteren"
           ],
-          "a": 1,
-          "en": "You aren't listening well.",
-          "why": {
-            "nl": "jij → luistert",
-            "en": "jij → luistert"
-          }
-        },
-        {
-          "q": "U ___ het woord goed.",
-          "options": [
-            "typ",
-            "typt",
-            "typen"
-          ],
-          "a": 1,
-          "en": "You type the word correctly.",
-          "why": {
-            "nl": "u → typt",
-            "en": "u → typt"
-          }
-        },
-        {
-          "q": "Eva en Ruben ___ veel koffie.",
-          "options": [
-            "drink",
-            "drinkt",
-            "drinken"
-          ],
           "a": 2,
-          "en": "Eva and Ruben drink a lot of coffee.",
+          "en": "Sem and Lotte listen to the radio.",
           "why": {
-            "nl": "Twee mensen (zij) → drinken.",
-            "en": "Two people (they) → drinken."
+            "nl": "zij (meer) → luisteren",
+            "en": "they → luisteren"
           }
         },
         {
-          "q": "___ jij naar de docent?",
+          "q": "___ jij thee of koffie?",
           "options": [
-            "Kijk",
-            "Kijkt",
-            "Kijken"
+            "Drink",
+            "Drinkt",
+            "Drinken"
           ],
           "a": 0,
-          "en": "Are you looking at the teacher?",
+          "en": "Do you drink tea or coffee?",
           "why": {
-            "nl": "Vraag met jij: kijk jij (zonder t).",
-            "en": "Question with jij: no t."
+            "nl": "Vraag: drink jij (zonder t).",
+            "en": "Question: drink jij."
           }
         },
         {
-          "q": "Wij ___ de docent.",
+          "q": "Wij ___ de buren met de verhuizing.",
           "options": [
             "help",
             "helpt",
             "helpen"
           ],
           "a": 2,
-          "en": "We help the teacher.",
+          "en": "We help the neighbors with the move.",
           "why": {
             "nl": "wij → helpen",
             "en": "wij → helpen"

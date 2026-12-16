@@ -183,65 +183,77 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "A: Hoe ___ het?\nB: Goed!",
+          "q": "Je ziet je vriend Bas. Je vraagt: …",
           "options": [
-            "gaat",
-            "met",
-            "ook"
+            "Hoe gaat het?",
+            "Waar woont u?",
+            "Beterschap!"
           ],
           "a": 0,
-          "en": "A: How are you? B: Good!"
-        },
-        {
-          "q": "A: Hoe gaat het?\nB: Goed. En met ___?",
-          "options": [
-            "jou",
-            "ik",
-            "wij"
-          ],
-          "a": 0,
-          "en": "A: How are you? B: Good. And you?"
-        },
-        {
-          "q": "A: Het gaat goed.\nB: Met mij ___.",
-          "options": [
-            "ook",
-            "niet",
-            "hoe"
-          ],
-          "a": 0,
-          "en": "A: I'm fine. B: Me too."
-        },
-        {
-          "q": "A: Hoe gaat het?\nB: Het gaat ___ goed. Ik ben ziek.",
-          "options": [
-            "niet",
-            "ook",
-            "wel"
-          ],
-          "a": 0,
-          "en": "A: How are you? B: Not well. I'm ill.",
+          "en": "You see your friend Bas.",
           "why": {
-            "nl": "Ik ben ziek, dus: het gaat niet goed.",
-            "en": "I'm ill, so: het gaat niet goed (not well)."
+            "nl": "Hoe gaat het? = how are you?",
+            "en": "Hoe gaat het? = how are you?"
           }
         },
         {
-          "q": "A: Hoe gaat het met ___, meneer?\nB: Goed, dank u.",
+          "q": "Bas zegt: 'Goed! En met jou?' Het gaat goed met jou. Jij zegt: …",
           "options": [
-            "u",
-            "jij",
-            "ik"
+            "Het gaat niet goed.",
+            "Met mij ook goed.",
+            "Beterschap!"
+          ],
+          "a": 1,
+          "en": "Bas says 'Good! And you?' You're fine too.",
+          "why": {
+            "nl": "Met mij ook goed = I'm fine too.",
+            "en": "I'm fine too."
+          }
+        },
+        {
+          "q": "Je bent moe. Iemand vraagt: 'Hoe is het?' Jij zegt: …",
+          "options": [
+            "Het gaat wel.",
+            "Hoe gaat het?",
+            "Dag!"
           ],
           "a": 0,
-          "en": "A: How are you, sir? B: Good, thank you.",
+          "en": "You're tired. Someone asks how you are.",
           "why": {
-            "nl": "Tegen een meneer zeg je u.",
-            "en": "To a man you don't know you say u (formal)."
+            "nl": "Het gaat wel = it's okay.",
+            "en": "It's okay."
+          }
+        },
+        {
+          "q": "Je collega is ziek. Jij zegt: …",
+          "options": [
+            "Met mij ook.",
+            "Beterschap!",
+            "Goedemorgen!"
+          ],
+          "a": 1,
+          "en": "Your coworker is sick.",
+          "why": {
+            "nl": "Beterschap = get well soon.",
+            "en": "Get well soon."
+          }
+        },
+        {
+          "q": "Je vraagt het aan een oudere meneer: 'Hoe gaat het met ___ ?'",
+          "options": [
+            "jou",
+            "u",
+            "mij"
+          ],
+          "a": 1,
+          "en": "You ask an older man how he is.",
+          "why": {
+            "nl": "Netjes: met u.",
+            "en": "Polite: met u."
           }
         }
       ]
@@ -249,7 +261,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [

@@ -107,47 +107,50 @@
     },
     {
       "type": "text",
-      "title": "Wie is wie?",
-      "en": "Who is who?",
+      "title": "De klassenfoto",
+      "en": "The class photo",
       "lines": [
         {
-          "nl": "Ik ben Noor.",
-          "en": "I am Noor."
+          "who": "Noor",
+          "nl": "Kijk, dit is onze klas. Ik sta links.",
+          "en": "Look, this is our class. I'm standing on the left."
         },
         {
-          "nl": "Jij bent Sam.",
-          "en": "You are Sam."
+          "who": "Noor",
+          "nl": "Naast mij staat Sam. Hij komt uit Ierland.",
+          "en": "Next to me is Sam. He comes from Ireland."
         },
         {
-          "nl": "U bent mevrouw De Vries.",
-          "en": "You are Mrs De Vries. (formal)"
+          "who": "Noor",
+          "nl": "Dat is Lina. Zij komt uit Syrië.",
+          "en": "That's Lina. She comes from Syria."
         },
         {
-          "nl": "Hij komt uit Ierland.",
-          "en": "He comes from Ireland."
+          "who": "Noor",
+          "nl": "Kim en Rob zijn getrouwd. Zij wonen in Delft.",
+          "en": "Kim and Rob are married. They live in Delft."
         },
         {
-          "nl": "Zij is een vrouw.",
-          "en": "She is a woman."
+          "who": "Noor",
+          "nl": "En dat is mevrouw De Vries. U kent haar: zij is de docent!",
+          "en": "And that's Mrs De Vries. You know her: she's the teacher!"
         },
         {
-          "nl": "Wij wonen in Utrecht.",
-          "en": "We live in Utrecht."
+          "who": "Noor",
+          "nl": "Wij leren samen Nederlands.",
+          "en": "We learn Dutch together."
         },
         {
-          "nl": "Jullie spreken Nederlands.",
-          "en": "You (all) speak Dutch."
-        },
-        {
-          "nl": "Zij hebben twee kinderen.",
-          "en": "They have two children."
+          "who": "Noor",
+          "nl": "En jullie? Leren jullie ook Nederlands?",
+          "en": "And you all? Are you learning Dutch too?"
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -188,91 +191,91 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Peter komt uit Engeland. ___ woont in Leiden.",
+          "q": "Sam komt uit Ierland. ___ woont nu in Delft.",
           "options": [
             "Hij",
             "Zij",
             "Wij"
           ],
           "a": 0,
-          "en": "Peter comes from England. He lives in Leiden.",
+          "en": "Sam is from Ireland. He lives in Delft now.",
           "why": {
-            "nl": "Peter is een man: hij.",
-            "en": "Peter is a man: hij (he)."
+            "nl": "Sam is een man: hij.",
+            "en": "Sam is a man: hij."
           }
         },
         {
-          "q": "Mijn dochter heet Sara. ___ is 10 jaar.",
+          "q": "Lina is mijn buurvrouw. ___ is heel aardig.",
           "options": [
             "Hij",
             "Zij",
             "Jullie"
           ],
           "a": 1,
-          "en": "My daughter is called Sara. She is 10.",
+          "en": "Lina is my neighbor. She is very nice.",
           "why": {
-            "nl": "Sara is een meisje: zij.",
-            "en": "Sara is a girl: zij (she)."
+            "nl": "Lina is een vrouw: zij.",
+            "en": "Lina is a woman: zij."
           }
         },
         {
-          "q": "Anna en ik zijn getrouwd. ___ hebben een zoon.",
+          "q": "Kim en Rob hebben een kat. ___ hebben ook een hond.",
+          "options": [
+            "Hij",
+            "Wij",
+            "Zij"
+          ],
+          "a": 2,
+          "en": "Kim and Rob have a cat. They also have a dog.",
+          "why": {
+            "nl": "Twee personen: zij.",
+            "en": "Two people: zij."
+          }
+        },
+        {
+          "q": "Mijn man en ik zijn getrouwd. ___ wonen in Delft.",
           "options": [
             "Wij",
             "Jullie",
-            "Hij"
+            "Zij"
           ],
           "a": 0,
-          "en": "Anna and I are married. We have a son.",
+          "en": "My husband and I are married. We live in Delft.",
           "why": {
-            "nl": "Anna en ik = wij.",
-            "en": "Anna and I = wij (we)."
+            "nl": "Ik + mijn man = wij.",
+            "en": "I + my husband = we."
           }
         },
         {
-          "q": "Goedemorgen, meneer. Hoe heet ___ ?",
-          "options": [
-            "u",
-            "ik",
-            "hij"
-          ],
-          "a": 0,
-          "en": "Good morning, sir. What is your name?",
-          "why": {
-            "nl": "Tegen een meneer zeg je u.",
-            "en": "To a man you don't know you say u (formal you)."
-          }
-        },
-        {
-          "q": "Tom en Lisa, ___ spreken goed Nederlands!",
+          "q": "Sam en Noor, ___ spreken al goed Nederlands!",
           "options": [
             "wij",
             "jullie",
-            "ik"
+            "zij"
           ],
           "a": 1,
-          "en": "Tom and Lisa, you speak Dutch well!",
+          "en": "Sam and Noor, you (both) already speak good Dutch!",
           "why": {
-            "nl": "Je praat tegen Tom en Lisa: jullie.",
-            "en": "You're talking to Tom and Lisa: jullie (you, plural)."
+            "nl": "Je praat tegen twee mensen: jullie.",
+            "en": "Talking to two people: jullie."
           }
         },
         {
-          "q": "Mijn ouders wonen in Spanje. ___ komen uit Madrid.",
+          "q": "Dag mevrouw. Waar woont ___ ?",
           "options": [
-            "Zij",
-            "Wij",
-            "Jij"
+            "jij",
+            "u",
+            "hij"
           ],
-          "a": 0,
-          "en": "My parents live in Spain. They come from Madrid.",
+          "a": 1,
+          "en": "Hello madam. Where do you live?",
           "why": {
-            "nl": "Mijn ouders = zij.",
-            "en": "My parents = zij (they)."
+            "nl": "Netjes: u.",
+            "en": "Polite: u."
           }
         }
       ]

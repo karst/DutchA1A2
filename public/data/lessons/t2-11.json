@@ -83,28 +83,28 @@
     },
     {
       "type": "text",
-      "title": "Koffie of thee?",
-      "en": "Coffee or tea?",
+      "title": "Bij de koffieautomaat",
+      "en": "At the coffee machine",
       "lines": [
         {
           "who": "Lotte",
-          "nl": "Hoi Tariq! Het is pauze. Wil je wat drinken?",
-          "en": "Hi Tariq! It's break time. Would you like something to drink?"
+          "nl": "Tariq, ik trakteer! Wat wil je?",
+          "en": "Tariq, my treat! What would you like?"
         },
         {
           "who": "Tariq",
-          "nl": "Ja, graag.",
-          "en": "Yes, please."
+          "nl": "O, leuk! Is er ook chocolademelk?",
+          "en": "Oh, nice! Is there hot chocolate too?"
         },
         {
           "who": "Lotte",
-          "nl": "Koffie of thee?",
-          "en": "Coffee or tea?"
+          "nl": "Nee, alleen koffie en thee.",
+          "en": "No, just coffee and tea."
         },
         {
           "who": "Tariq",
-          "nl": "Thee, graag.",
-          "en": "Tea, please."
+          "nl": "Dan graag thee.",
+          "en": "Then tea, please."
         },
         {
           "who": "Lotte",
@@ -113,18 +113,28 @@
         },
         {
           "who": "Tariq",
-          "nl": "Nee, dank je. Wel met melk.",
-          "en": "No, thanks. With milk, though."
+          "nl": "Ja, graag. Twee suikerklontjes.",
+          "en": "Yes, please. Two sugar cubes."
         },
         {
           "who": "Lotte",
-          "nl": "Alsjeblieft, thee met melk.",
-          "en": "Here you are, tea with milk."
+          "nl": "Melk ook?",
+          "en": "Milk too?"
         },
         {
           "who": "Tariq",
-          "nl": "Dank je wel!",
-          "en": "Thank you!"
+          "nl": "Nee, dank je.",
+          "en": "No, thanks."
+        },
+        {
+          "who": "Lotte",
+          "nl": "Alsjeblieft, je thee.",
+          "en": "Here you go, your tea."
+        },
+        {
+          "who": "Tariq",
+          "nl": "Dank je wel! Morgen trakteer ik.",
+          "en": "Thank you! Tomorrow it's my treat."
         }
       ]
     },
@@ -145,48 +155,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Het is pauze.",
+          "q": "Lotte betaalt de drankjes.",
           "a": true,
-          "en": "It's break time.",
+          "en": "Lotte pays for the drinks.",
           "why": {
-            "nl": "Ja, Lotte zegt: 'Het is pauze.'",
-            "en": "Yes, Lotte says so."
+            "nl": "Ja, ze trakteert.",
+            "en": "Yes, it's her treat."
           }
         },
         {
-          "q": "Tariq wil koffie.",
+          "q": "Er is chocolademelk.",
           "a": false,
-          "en": "Tariq wants coffee.",
+          "en": "There is hot chocolate.",
           "why": {
-            "nl": "Nee, Tariq wil thee.",
-            "en": "No, Tariq wants tea."
+            "nl": "Nee, alleen koffie en thee.",
+            "en": "No, just coffee and tea."
           }
         },
         {
           "q": "Tariq wil suiker.",
-          "a": false,
+          "a": true,
           "en": "Tariq wants sugar.",
           "why": {
-            "nl": "Nee, dank je: geen suiker.",
-            "en": "No thanks: no sugar."
+            "nl": "Ja, twee klontjes.",
+            "en": "Yes, two cubes."
           }
         },
         {
-          "q": "Tariq wil melk.",
-          "a": true,
-          "en": "Tariq wants milk.",
+          "q": "Tariq wil melk in zijn thee.",
+          "a": false,
+          "en": "Tariq wants milk in his tea.",
           "why": {
-            "nl": "Ja: wel met melk.",
-            "en": "Yes: with milk."
+            "nl": "Nee, dank je.",
+            "en": "No, thanks."
           }
         },
         {
-          "q": "Tariq zegt: 'Dank je wel!'",
+          "q": "Morgen trakteert Tariq.",
           "a": true,
-          "en": "Tariq says: 'Thank you!'",
+          "en": "Tomorrow Tariq treats.",
           "why": {
-            "nl": "Ja, hij krijgt thee en zegt dank je wel.",
-            "en": "Yes, he gets tea and says thank you."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         }
       ]
@@ -337,25 +347,26 @@
           "words": [
             "wil",
             "je",
-            "wat",
-            "drinken"
+            "thee",
+            "of",
+            "koffie"
           ],
           "a": [
-            "Wil je wat drinken?"
+            "Wil je thee of koffie?"
           ],
-          "en": "Would you like something to drink?"
+          "en": "Would you like tea or coffee?"
         },
         {
           "words": [
-            "koffie",
+            "thee",
             "met",
-            "melk",
+            "suiker",
             "graag"
           ],
           "a": [
-            "Koffie met melk, graag."
+            "Thee met suiker, graag."
           ],
-          "en": "Coffee with milk, please."
+          "en": "Tea with sugar, please."
         },
         {
           "words": [
@@ -366,7 +377,7 @@
           "a": [
             "Nee, dank je."
           ],
-          "en": "No, thank you."
+          "en": "No, thanks."
         }
       ]
     },

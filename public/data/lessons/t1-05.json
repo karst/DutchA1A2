@@ -353,7 +353,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [
@@ -390,8 +390,8 @@
           "nl": "Hoe spel je dat?"
         },
         {
-          "prompt": "Spell the name Julia.",
-          "nl": "J-U-L-I-A."
+          "prompt": "Spell the name Ravi.",
+          "nl": "R-A-V-I."
         },
         {
           "prompt": "Spell the name Bakker.",

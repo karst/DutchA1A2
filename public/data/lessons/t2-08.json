@@ -92,36 +92,34 @@
       "en": "What do you see in the classroom?",
       "lines": [
         {
-          "nl": "Ik zit in de klas.",
-          "en": "I'm sitting in the classroom."
+          "who": "Milan",
+          "nl": "Er zijn tien tafels en twintig stoelen in onze klas.",
+          "en": "There are ten tables and twenty chairs in our classroom."
         },
         {
-          "nl": "De docent staat voor de klas.",
-          "en": "The teacher stands in front of the class."
+          "who": "Milan",
+          "nl": "Ik zit bij het raam, naast Lotte.",
+          "en": "I sit by the window, next to Lotte."
         },
         {
-          "nl": "Ik zie een tafel, een stoel en een deur.",
-          "en": "I see a table, a chair and a door."
+          "who": "Milan",
+          "nl": "Op mijn tafel liggen een potlood, een gum en mijn telefoon.",
+          "en": "On my table there's a pencil, an eraser and my phone."
         },
         {
-          "nl": "Op de tafel zie ik papier, een potlood en een gum.",
-          "en": "On the table I see paper, a pencil and an eraser."
+          "who": "Milan",
+          "nl": "De docent zit niet. Ze staat altijd bij het bord.",
+          "en": "The teacher doesn't sit. She always stands by the board."
         },
         {
-          "nl": "De les begint.",
-          "en": "The lesson begins."
+          "who": "Milan",
+          "nl": "Lotte vraagt: 'Hoe spel je gum?' Ik zeg: 'G-U-M.'",
+          "en": "Lotte asks: 'How do you spell gum?' I say: 'G-U-M.'"
         },
         {
-          "nl": "'Hoe spel je potlood?' vraagt Milan.",
-          "en": "'How do you spell potlood?' asks Milan."
-        },
-        {
-          "nl": "'P-O-T-L-O-O-D,' zegt de docent.",
-          "en": "'P-O-T-L-O-O-D,' says the teacher."
-        },
-        {
-          "nl": "De opdracht is makkelijk.",
-          "en": "The exercise is easy."
+          "who": "Milan",
+          "nl": "Vandaag is de les makkelijk. Gelukkig!",
+          "en": "Today class is easy. Luckily!"
         }
       ]
     },
@@ -132,48 +130,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "De docent zit.",
-          "a": false,
-          "en": "The teacher is sitting.",
-          "why": {
-            "nl": "Nee, de docent staat voor de klas.",
-            "en": "No, the teacher stands in front of the class."
-          }
-        },
-        {
-          "q": "Op de tafel is een gum.",
+          "q": "Er zijn twintig stoelen in de klas.",
           "a": true,
-          "en": "There's an eraser on the table.",
+          "en": "There are twenty chairs in the class.",
           "why": {
-            "nl": "Ja: papier, een potlood en een gum.",
-            "en": "Yes: paper, a pencil and an eraser."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Milan spelt 'potlood'.",
+          "q": "Milan zit bij de deur.",
           "a": false,
-          "en": "Milan spells 'potlood'.",
+          "en": "Milan sits by the door.",
           "why": {
-            "nl": "Nee, Milan vraagt het. De docent spelt het.",
-            "en": "No, Milan asks. The teacher spells it."
+            "nl": "Nee, bij het raam.",
+            "en": "No, by the window."
           }
         },
         {
-          "q": "De opdracht is moeilijk.",
-          "a": false,
-          "en": "The exercise is difficult.",
-          "why": {
-            "nl": "Nee, de opdracht is makkelijk.",
-            "en": "No, the exercise is easy."
-          }
-        },
-        {
-          "q": "Ik zie een deur.",
+          "q": "Op de tafel van Milan ligt een gum.",
           "a": true,
-          "en": "I see a door.",
+          "en": "There's an eraser on Milan's table.",
           "why": {
-            "nl": "Ja: een tafel, een stoel en een deur.",
-            "en": "Yes: a table, a chair and a door."
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De docent zit bij het bord.",
+          "a": false,
+          "en": "The teacher sits by the board.",
+          "why": {
+            "nl": "Nee, ze staat bij het bord.",
+            "en": "No, she stands by the board."
+          }
+        },
+        {
+          "q": "Lotte spelt 'gum'.",
+          "a": false,
+          "en": "Lotte spells 'gum'.",
+          "why": {
+            "nl": "Nee, Milan spelt het.",
+            "en": "No, Milan spells it."
           }
         }
       ]
@@ -181,7 +179,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -222,92 +220,68 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Wij ___ in de klas.",
+          "q": "Ik ben moe. Ik ga even ___ .",
           "options": [
             "zitten",
-            "staat",
-            "zie"
+            "staan",
+            "zien"
           ],
           "a": 0,
-          "en": "We sit in the classroom.",
-          "why": {
-            "nl": "Wij zitten.",
-            "en": "wij → zitten."
-          }
+          "en": "I'm tired. I'm going to sit down for a bit."
         },
         {
-          "q": "De docent ___ voor de klas.",
+          "q": "In de bus is geen plek. Ik moet ___ .",
           "options": [
             "zitten",
-            "staat",
-            "begin"
+            "staan",
+            "beginnen"
           ],
           "a": 1,
-          "en": "The teacher stands in front of the class.",
-          "why": {
-            "nl": "Hij staat.",
-            "en": "hij → staat."
-          }
+          "en": "There are no seats on the bus. I have to stand."
         },
         {
-          "q": "Ik schrijf met een ___.",
-          "options": [
-            "potlood",
-            "stoel",
-            "deur"
-          ],
-          "a": 0,
-          "en": "I write with a pencil.",
-          "why": {
-            "nl": "Schrijven met een potlood.",
-            "en": "You write with a pencil."
-          }
-        },
-        {
-          "q": "Ik ___ de docent.",
+          "q": "Ik ___ mijn sleutel niet. Waar is hij?",
           "options": [
             "zie",
-            "zitten",
-            "makkelijk"
+            "sta",
+            "zit"
           ],
           "a": 0,
-          "en": "I see the teacher.",
-          "why": {
-            "nl": "Ik zie = I see.",
-            "en": "ik zie = I see."
-          }
+          "en": "I don't see my key. Where is it?"
         },
         {
-          "q": "De opdracht is niet moeilijk. De opdracht is ___.",
+          "q": "Ik maak een fout. Ik pak mijn ___ .",
+          "options": [
+            "gum",
+            "papier",
+            "stoel"
+          ],
+          "a": 0,
+          "en": "I make a mistake. I grab my eraser."
+        },
+        {
+          "q": "Twee plus twee: dat is ___ !",
           "options": [
             "makkelijk",
-            "papier",
-            "klein"
+            "moeilijk",
+            "papier"
           ],
           "a": 0,
-          "en": "The exercise is not difficult. It's easy.",
-          "why": {
-            "nl": "Niet moeilijk = makkelijk.",
-            "en": "Not difficult = easy: makkelijk."
-          }
+          "en": "Two plus two: that's easy!"
         },
         {
-          "q": "Om negen uur ___ de les.",
+          "q": "De film ___ om acht uur.",
           "options": [
             "begint",
-            "zitten",
-            "staan"
+            "staat",
+            "ziet"
           ],
           "a": 0,
-          "en": "At nine o'clock the lesson begins.",
-          "why": {
-            "nl": "De les begint.",
-            "en": "The lesson begins: begint."
-          }
+          "en": "The movie starts at eight."
         }
       ]
     },
@@ -359,7 +333,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

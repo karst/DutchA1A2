@@ -15,8 +15,8 @@
       "title": "ch en sch",
       "en": "ch and sch",
       "paragraphs": [
-        "ch never sounds like English 'ch' (church) in Dutch words: acht sounds like 'ahkht'.",
-        "school is not 'skool' and not 'shool': say s, then the throaty ch: s-khool.",
+        "ch never sounds like English 'ch' (church) in Dutch words: zacht sounds like 'zahkht'.",
+        "schaar is not 'skaar' and not 'shaar': say s, then the throaty ch: s-khaar.",
         "At the very end of a word, -isch sounds like 'ies': praktisch = prak-ties. You'll see that later."
       ],
       "table": [
@@ -28,12 +28,12 @@
         [
           "ch",
           "the throaty g sound (like Scottish 'loch')",
-          "acht · lachen · licht · nacht · dochter · opdracht"
+          "zacht · slecht · de gracht · de vlucht · de tocht"
         ],
         [
           "sch",
           "s + ch: s-ch",
-          "school · schrijven · schoen · schip · schaap"
+          "de schaar · de schuur · schaatsen · de schotel · het scherm"
         ]
       ],
       "tableNl": true
@@ -44,59 +44,54 @@
       "en": "Words",
       "items": [
         {
-          "nl": "acht",
-          "en": "eight",
-          "say": "AHKHT"
+          "nl": "zacht",
+          "en": "soft",
+          "say": "ZAHKHT"
         },
         {
-          "nl": "lachen",
-          "en": "to laugh",
-          "say": "LAH-khuh"
+          "nl": "slecht",
+          "en": "bad",
+          "say": "SLEKHT"
         },
         {
-          "nl": "het licht",
-          "en": "the light",
-          "say": "ut LIKHT"
+          "nl": "de gracht",
+          "en": "the canal",
+          "say": "duh KHRAHKHT"
         },
         {
-          "nl": "de nacht",
-          "en": "the night",
-          "say": "duh NAHKHT"
+          "nl": "de vlucht",
+          "en": "the flight",
+          "say": "duh VLUHKHT"
         },
         {
-          "nl": "de opdracht",
-          "en": "the exercise",
-          "say": "duh OP-drahkht"
+          "nl": "de tocht",
+          "en": "the trip · the draft",
+          "say": "duh TOKHT"
         },
         {
-          "nl": "de school",
-          "en": "the school",
-          "say": "duh SKHOHL"
+          "nl": "de schaar",
+          "en": "the scissors",
+          "say": "duh SKHAAHR"
         },
         {
-          "nl": "schrijven",
-          "en": "to write",
-          "say": "SKHREY-vuh"
+          "nl": "de schuur",
+          "en": "the shed",
+          "say": "duh SKHUUR"
         },
         {
-          "nl": "de schoen",
-          "en": "the shoe",
-          "say": "duh SKHOON"
+          "nl": "schaatsen",
+          "en": "to ice-skate",
+          "say": "SKHAAHT-suh"
         },
         {
-          "nl": "het schip",
-          "en": "the ship",
-          "say": "ut SKHIP"
+          "nl": "de schotel",
+          "en": "the dish · the saucer",
+          "say": "duh SKHOH-tul"
         },
         {
-          "nl": "het schaap",
-          "en": "the sheep",
-          "say": "ut SKHAAHP"
-        },
-        {
-          "nl": "schoon",
-          "en": "clean",
-          "say": "SKHOHN"
+          "nl": "het scherm",
+          "en": "the screen",
+          "say": "ut SKHERM"
         }
       ]
     },
@@ -107,36 +102,28 @@
       "en": "Repeat — listen, then say it",
       "items": [
         {
-          "nl": "acht",
-          "en": "eight"
+          "nl": "zacht"
         },
         {
-          "nl": "lachen",
-          "en": "to laugh"
+          "nl": "slecht"
         },
         {
-          "nl": "de nacht",
-          "en": "the night"
+          "nl": "de gracht"
         },
         {
-          "nl": "de school",
-          "en": "the school"
+          "nl": "de vlucht"
         },
         {
-          "nl": "schrijven",
-          "en": "to write"
+          "nl": "de schaar"
         },
         {
-          "nl": "de schoen",
-          "en": "the shoe"
+          "nl": "de schuur"
         },
         {
-          "nl": "het schaap",
-          "en": "the sheep"
+          "nl": "schaatsen"
         },
         {
-          "nl": "schoon",
-          "en": "clean"
+          "nl": "het scherm"
         }
       ]
     },
@@ -148,34 +135,34 @@
       "instruction": "Listen: do you hear ch or sch?",
       "items": [
         {
-          "audio": "schoen",
+          "audio": "schaar",
           "options": [
-            "schoen",
-            "zoen"
+            "schaar",
+            "zaar"
           ],
           "a": 0
         },
         {
-          "audio": "schaap",
+          "audio": "schuur",
           "options": [
-            "schaap",
-            "slaap"
+            "schuur",
+            "zuur"
           ],
           "a": 0
         },
         {
-          "audio": "lachen",
+          "audio": "zacht",
           "options": [
-            "lachen",
-            "laken"
+            "zacht",
+            "zat"
           ],
           "a": 0
         },
         {
-          "audio": "nacht",
+          "audio": "slecht",
           "options": [
-            "nacht",
-            "nat"
+            "slecht",
+            "slet"
           ],
           "a": 0
         }
@@ -188,18 +175,18 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "In 'school' hoor je s en ch.",
+          "q": "In 'schaar' hoor je s en ch.",
           "a": true,
-          "en": "In 'school' you hear s and ch.",
+          "en": "In 'schaar' you hear s and ch.",
           "why": {
-            "nl": "Ja: s-ch-ool.",
-            "en": "Yes: s-ch-ool."
+            "nl": "Ja: s-ch-aar.",
+            "en": "Yes: s-ch-aar."
           }
         },
         {
-          "q": "Je zegt 'school' als het Engelse 'shoe'.",
+          "q": "Je zegt 'scherm' als het Engelse 'shirt'.",
           "a": false,
-          "en": "You say 'school' like English 'shoe'.",
+          "en": "You say 'scherm' like English 'shirt'.",
           "why": {
             "nl": "Nee, geen sh: s + ch.",
             "en": "No, no 'sh': s + ch."
@@ -215,20 +202,20 @@
           }
         },
         {
-          "q": "In 'acht' hoor je een k.",
+          "q": "In 'zacht' hoor je een k.",
           "a": false,
-          "en": "In 'acht' you hear a k.",
+          "en": "In 'zacht' you hear a k.",
           "why": {
-            "nl": "Nee, je hoort ch: ahkht.",
-            "en": "No, you hear ch: ahkht."
+            "nl": "Nee, je hoort ch: zahkht.",
+            "en": "No, you hear ch: zahkht."
           }
         },
         {
-          "q": "In 'schrijven' zeg je 'sk'.",
+          "q": "In 'schaatsen' zeg je 'sk'.",
           "a": false,
-          "en": "In 'schrijven' you say 'sk'.",
+          "en": "In 'schaatsen' you say 'sk'.",
           "why": {
-            "nl": "Nee: s + ch, s-chrijven.",
+            "nl": "Nee: s + ch, s-chaatsen.",
             "en": "No: s + ch."
           }
         }
@@ -241,75 +228,75 @@
       "en": "ch or sch?",
       "items": [
         {
-          "q": "de ___oen (shoe)",
+          "q": "de ___uur (shed)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 1,
           "why": {
-            "nl": "schoen",
-            "en": "schoen"
+            "nl": "schuur",
+            "en": "schuur"
           }
         },
         {
-          "q": "a___t (8)",
+          "q": "za___t (soft)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 0,
           "why": {
-            "nl": "acht",
-            "en": "acht"
+            "nl": "zacht",
+            "en": "zacht"
           }
         },
         {
-          "q": "___ool (school)",
+          "q": "___aatsen (to skate)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 1,
           "why": {
-            "nl": "school",
-            "en": "school"
+            "nl": "schaatsen",
+            "en": "schaatsen"
           }
         },
         {
-          "q": "do___ter (daughter)",
+          "q": "de gra___t (canal)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 0,
           "why": {
-            "nl": "dochter",
-            "en": "dochter"
+            "nl": "gracht",
+            "en": "gracht"
           }
         },
         {
-          "q": "___rijven (to write)",
+          "q": "het ___erm (screen)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 1,
           "why": {
-            "nl": "schrijven",
-            "en": "schrijven"
+            "nl": "scherm",
+            "en": "scherm"
           }
         },
         {
-          "q": "li___t (light)",
+          "q": "sle___t (bad)",
           "options": [
             "ch",
             "sch"
           ],
           "a": 0,
           "why": {
-            "nl": "licht",
-            "en": "licht"
+            "nl": "slecht",
+            "en": "slecht"
           }
         }
       ]
@@ -317,29 +304,29 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [
         {
-          "a": "acht",
-          "hint": "eight"
+          "a": "zacht",
+          "hint": "soft"
         },
         {
-          "a": "school",
-          "hint": "school"
+          "a": "schaar",
+          "hint": "scissors"
         },
         {
-          "a": "nacht",
-          "hint": "night"
+          "a": "gracht",
+          "hint": "canal"
         },
         {
-          "a": "schoen",
-          "hint": "shoe"
+          "a": "schuur",
+          "hint": "shed"
         },
         {
-          "a": "schrijven",
-          "hint": "to write"
+          "a": "schaatsen",
+          "hint": "to ice-skate"
         }
       ]
     },

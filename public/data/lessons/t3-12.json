@@ -65,52 +65,40 @@
           "say": "duh TAHS"
         },
         {
-          "nl": "Ik ben mijn sleutel vergeten.",
-          "en": "I forgot my key.",
-          "say": "ik ben mein SLUR-tul vur-KHAY-tuh"
+          "nl": "Ik ben mijn tas vergeten.",
+          "en": "I forgot my bag.",
+          "say": "ik ben mein TAHS vur-KHAY-tuh"
         }
       ]
     },
     {
       "type": "text",
-      "title": "De deur is op slot",
-      "en": "The door is locked",
+      "title": "Waar is de sleutel?",
+      "en": "Where's the key?",
       "lines": [
         {
-          "nl": "Bram komt thuis.",
-          "en": "Bram comes home."
+          "nl": "Het is zaterdag. Bram wil naar de markt fietsen.",
+          "en": "It's Saturday. Bram wants to bike to the market."
         },
         {
-          "nl": "Hij zoekt zijn sleutel in zijn tas.",
-          "en": "He looks for his key in his bag."
+          "nl": "Maar zijn fiets staat op slot en de sleutel is weg!",
+          "en": "But his bike is locked and the key is gone!"
         },
         {
-          "nl": "Hij kan de sleutel niet vinden.",
-          "en": "He can't find the key."
+          "nl": "Hij zoekt in zijn jas. Hij zoekt in de keuken. Hij kan hem niet vinden.",
+          "en": "He looks in his coat. He looks in the kitchen. He can't find it."
         },
         {
-          "nl": "De deur is op slot.",
-          "en": "The door is locked."
+          "nl": "Zijn dochter Mila lacht: 'Papa, de sleutel ligt in de koelkast!'",
+          "en": "His daughter Mila laughs: 'Dad, the key is in the fridge!'"
         },
         {
-          "nl": "Zijn sleutel ligt binnen, op de tafel in de keuken.",
-          "en": "His key is inside, on the table in the kitchen."
+          "nl": "Bram is verbaasd. 'In de koelkast? Ik vergeet ook alles!'",
+          "en": "Bram is surprised. 'In the fridge? I forget everything!'"
         },
         {
-          "nl": "Bram belt zijn zus Mila. Zij heeft ook een sleutel van zijn huis.",
-          "en": "Bram calls his sister Mila. She has a key to his house too."
-        },
-        {
-          "nl": "Mila komt en lacht: 'Je vergeet je sleutel vaak, Bram!'",
-          "en": "Mila comes and laughs: 'You often forget your key, Bram!'"
-        },
-        {
-          "nl": "Ze pakt haar sleutel. De deur is open.",
-          "en": "She takes out her key. The door is open."
-        },
-        {
-          "nl": "'Dank je wel, Mila!'",
-          "en": "'Thank you, Mila!'"
+          "nl": "Hij pakt de sleutel en gaat naar de markt. Te laat: de kaas is op.",
+          "en": "He takes the key and goes to the market. Too late: the cheese is sold out."
         }
       ]
     },
@@ -126,16 +114,16 @@
       ],
       "examples": [
         {
-          "nl": "Ik kan mijn sleutel niet vinden.",
-          "en": "I can't find my key."
+          "nl": "Ik kan mijn bril niet vinden.",
+          "en": "I can't find my glasses."
         },
         {
-          "nl": "De sleutel ligt in de tas.",
-          "en": "The key is in the bag."
+          "nl": "De telefoon ligt op de bank.",
+          "en": "The phone is on the couch."
         },
         {
-          "nl": "Dat is de fiets van Mila.",
-          "en": "That's Mila's bike."
+          "nl": "Dat is de jas van Bram.",
+          "en": "That's Bram's coat."
         }
       ]
     },
@@ -146,48 +134,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "De deur van Bram is op slot.",
+          "q": "Bram wil naar de markt.",
           "a": true,
-          "en": "Bram's door is locked.",
+          "en": "Bram wants to go to the market.",
           "why": {
-            "nl": "Ja: 'De deur is op slot.'",
-            "en": "Yes, it's locked."
+            "nl": "Ja, op zaterdag.",
+            "en": "Yes, on Saturday."
           }
         },
         {
-          "q": "De sleutel zit in zijn tas.",
+          "q": "De fiets staat niet op slot.",
           "a": false,
-          "en": "The key is in his bag.",
+          "en": "The bike isn't locked.",
           "why": {
-            "nl": "Nee, de sleutel ligt binnen op de tafel.",
-            "en": "No, it's inside on the table."
+            "nl": "Nee, de fiets staat op slot.",
+            "en": "No, it's locked."
           }
         },
         {
-          "q": "Bram belt zijn buurman.",
+          "q": "De sleutel zit in zijn jas.",
           "a": false,
-          "en": "Bram calls his neighbor.",
+          "en": "The key is in his coat.",
           "why": {
-            "nl": "Nee, hij belt zijn zus Mila.",
-            "en": "No, he calls his sister Mila."
+            "nl": "Nee, in de koelkast.",
+            "en": "No, in the fridge."
           }
         },
         {
-          "q": "Mila heeft een sleutel van het huis van Bram.",
+          "q": "Mila vindt de sleutel.",
           "a": true,
-          "en": "Mila has a key to Bram's house.",
+          "en": "Mila finds the key.",
           "why": {
-            "nl": "Ja, zij heeft ook een sleutel.",
-            "en": "Yes, she has one too."
+            "nl": "Ja, ze lacht.",
+            "en": "Yes, she laughs."
           }
         },
         {
-          "q": "Bram vergeet zijn sleutel vaak.",
-          "a": true,
-          "en": "Bram often forgets his key.",
+          "q": "Bram koopt kaas op de markt.",
+          "a": false,
+          "en": "Bram buys cheese at the market.",
           "why": {
-            "nl": "Ja, dat zegt Mila — en ze lacht.",
-            "en": "Yes, Mila says so — and laughs."
+            "nl": "Nee, de kaas is op.",
+            "en": "No, the cheese is sold out."
           }
         }
       ]
@@ -195,105 +183,105 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik ___ mijn pen niet vinden.",
+          "q": "Ik ___ de bus niet zien. Waar is hij?",
           "options": [
             "kan",
             "pak",
-            "lacht"
+            "lach"
           ],
           "a": 0,
-          "en": "I can't find my pen.",
+          "en": "I can't see the bus. Where is it?",
           "why": {
-            "nl": "kan + vinden aan het eind.",
-            "en": "can = kan, with vinden at the end."
+            "nl": "kan + zien aan het eind.",
+            "en": "kan, with zien at the end."
           }
         },
         {
-          "q": "De sleutel ___ op de tafel.",
+          "q": "Mijn tas ___ op de grond.",
           "options": [
             "ligt",
             "lacht",
             "vaak"
           ],
           "a": 0,
-          "en": "The key is on the table.",
+          "en": "My bag is on the floor.",
           "why": {
-            "nl": "Een sleutel ligt (plat).",
-            "en": "A key lies flat: ligt."
+            "nl": "Een tas ligt.",
+            "en": "A bag lies: ligt."
           }
         },
         {
-          "q": "Ik kom ___ te laat. Sorry!",
+          "q": "Ik ga ___ naar de bibliotheek: twee keer per week.",
           "options": [
             "vaak",
             "slot",
             "van"
           ],
           "a": 0,
-          "en": "I'm often late. Sorry!",
+          "en": "I often go to the library: twice a week.",
           "why": {
             "nl": "vaak = often.",
-            "en": "often = vaak."
+            "en": "often."
           }
         },
         {
-          "q": "Het is de fiets ___ mijn zus.",
+          "q": "Dit is de auto ___ mijn buurman.",
           "options": [
             "van",
             "kan",
             "op"
           ],
           "a": 0,
-          "en": "It's my sister's bike.",
+          "en": "This is my neighbor's car.",
           "why": {
-            "nl": "de fiets van mijn zus = my sister's bike.",
+            "nl": "de auto van … = …'s car.",
             "en": "of = van."
           }
         },
         {
-          "q": "Ik ga naar binnen. De deur is niet op ___.",
+          "q": "Doe de deur op ___ als je weggaat.",
           "options": [
             "slot",
             "vaak",
-            "tas"
+            "jas"
           ],
           "a": 0,
-          "en": "I go inside. The door isn't locked.",
+          "en": "Lock the door when you leave.",
           "why": {
             "nl": "op slot = locked.",
-            "en": "locked = op slot."
+            "en": "locked."
           }
         },
         {
-          "q": "Hij vertelt een grap. Iedereen ___.",
+          "q": "De clown is grappig. De kinderen ___ .",
           "options": [
-            "lacht",
-            "ligt",
-            "pakt"
+            "lachen",
+            "liggen",
+            "pakken"
           ],
           "a": 0,
-          "en": "He tells a joke. Everyone laughs.",
+          "en": "The clown is funny. The children laugh.",
           "why": {
-            "nl": "Een grap → lachen.",
-            "en": "A joke → laughing."
+            "nl": "lachen = laugh.",
+            "en": "laugh."
           }
         },
         {
-          "q": "Ik ___ mijn tas en ga naar school.",
+          "q": "Ik ___ een appel uit de schaal.",
           "options": [
             "pak",
             "lig",
             "vergeet"
           ],
           "a": 0,
-          "en": "I grab my bag and go to school.",
+          "en": "I take an apple from the bowl.",
           "why": {
-            "nl": "pakken = to grab, to take.",
-            "en": "to grab = pakken."
+            "nl": "pakken = take.",
+            "en": "take."
           }
         }
       ]
@@ -460,7 +448,7 @@
       "items": [
         {
           "prompt": "Say: I forgot my key.",
-          "nl": "Ik ben mijn sleutel vergeten."
+          "nl": "Ik ben mijn tas vergeten."
         },
         {
           "prompt": "Say: The door is locked.",

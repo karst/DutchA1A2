@@ -84,58 +84,53 @@
     },
     {
       "type": "text",
-      "title": "Waar kom je vandaan?",
-      "en": "Where are you from?",
+      "title": "In de speeltuin",
+      "en": "At the playground",
       "lines": [
         {
           "who": "Noa",
-          "nl": "Hoi, ik ben Noa. Hoe heet jij?",
-          "en": "Hi, I'm Noa. What's your name?"
+          "nl": "Hoi! Is dat jouw dochter?",
+          "en": "Hi! Is that your daughter?"
         },
         {
           "who": "Amir",
-          "nl": "Ik heet Amir.",
-          "en": "My name is Amir."
+          "nl": "Ja, dat is Yasmin. Ze is vier. En dat is mijn zoon Adam.",
+          "en": "Yes, that's Yasmin. She's four. And that's my son Adam."
         },
         {
           "who": "Noa",
-          "nl": "Waar kom je vandaan, Amir?",
-          "en": "Where are you from, Amir?"
+          "nl": "Leuk! Mijn zoon is ook vier. Ik ben Noa.",
+          "en": "Nice! My son is four too. I'm Noa."
         },
         {
           "who": "Amir",
-          "nl": "Ik kom uit Syrië. En jij?",
-          "en": "I'm from Syria. And you?"
+          "nl": "Ik ben Amir. Woon jij hier in Zwolle?",
+          "en": "I'm Amir. Do you live here in Zwolle?"
         },
         {
           "who": "Noa",
-          "nl": "Ik kom uit Nederland. Ik woon hier in Zwolle.",
-          "en": "I'm from the Netherlands. I live here in Zwolle."
+          "nl": "Ja. Ik kom uit Groningen, maar ik woon hier al tien jaar. En jij?",
+          "en": "Yes. I'm from Groningen, but I've lived here for ten years. And you?"
         },
         {
           "who": "Amir",
-          "nl": "Leuk! Heb je kinderen?",
-          "en": "Nice! Do you have children?"
+          "nl": "Ik kom uit Syrië. Mijn vrouw en ik wonen hier twee jaar.",
+          "en": "I'm from Syria. My wife and I have lived here for two years."
         },
         {
           "who": "Noa",
-          "nl": "Ja, ik heb twee kinderen: een jongen en een meisje.",
-          "en": "Yes, I have two children: a boy and a girl."
+          "nl": "Heb je nog meer kinderen?",
+          "en": "Do you have more children?"
         },
         {
           "who": "Amir",
-          "nl": "Ik heb een groot gezin: vier kinderen!",
-          "en": "I have a big family: four children!"
+          "nl": "Ja, een baby. Wij hebben een groot gezin: vijf mensen!",
+          "en": "Yes, a baby. We have a big family: five people!"
         },
         {
           "who": "Noa",
-          "nl": "Heb je familie in Nederland?",
-          "en": "Do you have family in the Netherlands?"
-        },
-        {
-          "who": "Amir",
-          "nl": "Nee, ik heb hier geen familie.",
-          "en": "No, I don't have any family here."
+          "nl": "Wauw! Mijn gezin is klein: mijn zoon en ik.",
+          "en": "Wow! My family is small: my son and me."
         }
       ]
     },
@@ -146,48 +141,48 @@
       "en": "True or false?",
       "items": [
         {
-          "q": "Amir komt uit Syrië.",
+          "q": "Yasmin is de dochter van Amir.",
           "a": true,
-          "en": "Amir is from Syria.",
+          "en": "Yasmin is Amir's daughter.",
           "why": {
-            "nl": "Ja, Amir komt uit Syrië.",
-            "en": "Yes, Amir is from Syria."
+            "nl": "Ja, ze is vier.",
+            "en": "Yes, she's four."
           }
         },
         {
-          "q": "Noa woont in Zwolle.",
+          "q": "Noa komt uit Zwolle.",
+          "a": false,
+          "en": "Noa comes from Zwolle.",
+          "why": {
+            "nl": "Nee, uit Groningen. Ze woont in Zwolle.",
+            "en": "No, from Groningen; she lives in Zwolle."
+          }
+        },
+        {
+          "q": "Amir woont tien jaar in Zwolle.",
+          "a": false,
+          "en": "Amir has lived in Zwolle for ten years.",
+          "why": {
+            "nl": "Nee, twee jaar. Noa woont er tien jaar.",
+            "en": "No, two years; Noa has, ten."
+          }
+        },
+        {
+          "q": "Amir heeft drie kinderen.",
           "a": true,
-          "en": "Noa lives in Zwolle.",
+          "en": "Amir has three children.",
           "why": {
-            "nl": "Ja, Noa woont in Zwolle.",
-            "en": "Yes, Noa lives in Zwolle."
+            "nl": "Ja: Yasmin, Adam en een baby.",
+            "en": "Yes: Yasmin, Adam and a baby."
           }
         },
         {
-          "q": "Noa heeft drie kinderen.",
+          "q": "Noa heeft een groot gezin.",
           "a": false,
-          "en": "Noa has three children.",
+          "en": "Noa has a big family.",
           "why": {
-            "nl": "Nee, Noa heeft twee kinderen: een jongen en een meisje.",
-            "en": "No, Noa has two children: a boy and a girl."
-          }
-        },
-        {
-          "q": "Amir heeft een klein gezin.",
-          "a": false,
-          "en": "Amir has a small family.",
-          "why": {
-            "nl": "Nee, Amir heeft een groot gezin: vier kinderen.",
-            "en": "No, Amir has a big family: four children."
-          }
-        },
-        {
-          "q": "Amir heeft familie in Nederland.",
-          "a": false,
-          "en": "Amir has family in the Netherlands.",
-          "why": {
-            "nl": "Nee, Amir heeft hier geen familie.",
-            "en": "No, Amir has no family here."
+            "nl": "Nee, haar gezin is klein.",
+            "en": "No, her family is small."
           }
         }
       ]
@@ -195,77 +190,75 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Waar kom je ___? Ik kom uit Soedan.",
+          "q": "Ik kom uit Marokko. Waar kom jij ___ ?",
           "options": [
             "vandaan",
-            "klein",
-            "praten"
-          ],
-          "a": 0,
-          "en": "Where are you from? I'm from Sudan."
-        },
-        {
-          "q": "Heb je kinderen? Nee, ik heb ___ kinderen.",
-          "options": [
             "geen",
-            "ja",
             "hier"
           ],
           "a": 0,
-          "en": "Do you have children? No, I don't have children.",
-          "why": {
-            "nl": "Nee … geen: Ik heb geen kinderen.",
-            "en": "No … geen: I have no children."
-          }
+          "en": "I'm from Morocco. Where are you from?"
         },
         {
-          "q": "Heb je familie in Nederland? ___, mijn broer woont in Den Haag.",
-          "options": [
-            "Ja",
-            "Nee",
-            "Geen"
-          ],
-          "a": 0,
-          "en": "Do you have family in the Netherlands? Yes, my brother lives in The Hague.",
-          "why": {
-            "nl": "Mijn broer woont hier, dus: ja.",
-            "en": "My brother lives here, so: yes."
-          }
-        },
-        {
-          "q": "Een baby is niet groot. Een baby is ___ .",
-          "options": [
-            "klein",
-            "leuk",
-            "hier"
-          ],
-          "a": 0,
-          "en": "A baby isn't big. A baby is small.",
-          "why": {
-            "nl": "Niet groot = klein.",
-            "en": "Not big = small."
-          }
-        },
-        {
-          "q": "Een jongen en een meisje zijn twee ___ .",
+          "q": "Een jongen en een meisje zijn ___ .",
           "options": [
             "kinderen",
-            "ouders",
-            "opa's"
+            "baby's",
+            "ouders"
           ],
           "a": 0,
-          "en": "A boy and a girl are two children."
+          "en": "A boy and a girl are children."
+        },
+        {
+          "q": "Mijn zoon is nog geen jaar. Hij is een ___ .",
+          "options": [
+            "jongen",
+            "baby",
+            "meisje"
+          ],
+          "a": 1,
+          "en": "My son isn't one yet. He is a baby."
+        },
+        {
+          "q": "Wij zijn met acht mensen thuis. Ons gezin is ___ .",
+          "options": [
+            "klein",
+            "groot",
+            "leuk"
+          ],
+          "a": 1,
+          "en": "There are eight of us at home. Our family is big."
+        },
+        {
+          "q": "Heb je een auto? — Nee, ik heb ___ auto.",
+          "options": [
+            "geen",
+            "niet",
+            "klein"
+          ],
+          "a": 0,
+          "en": "Do you have a car? — No, I don't have a car."
+        },
+        {
+          "q": "Woont je familie ook ___ in Nederland?",
+          "options": [
+            "hier",
+            "vandaan",
+            "groot"
+          ],
+          "a": 0,
+          "en": "Does your family live here in the Netherlands too?"
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -314,12 +307,12 @@
           "nl": "Waar kom je vandaan?"
         },
         {
-          "prompt": "Say: I don't have children.",
-          "nl": "Ik heb geen kinderen."
+          "prompt": "Say: I don't have a car.",
+          "nl": "Ik heb geen auto."
         },
         {
-          "prompt": "Say: I have a big family.",
-          "nl": "Ik heb een groot gezin."
+          "prompt": "Say: We have a small family.",
+          "nl": "Wij hebben een klein gezin."
         }
       ]
     }

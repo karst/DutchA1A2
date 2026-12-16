@@ -54,20 +54,20 @@
       "tableNl": true,
       "examples": [
         {
-          "nl": "Ik heb een auto.",
-          "en": "I have a car."
+          "nl": "Ik heb een hond.",
+          "en": "I have a dog."
         },
         {
-          "nl": "Heb jij een fiets?",
-          "en": "Do you have a bike?"
+          "nl": "Heb jij een pen?",
+          "en": "Do you have a pen?"
         },
         {
-          "nl": "Zij heeft een broer.",
-          "en": "She has a brother."
+          "nl": "Mijn buurman heeft een tuin.",
+          "en": "My neighbor has a garden."
         },
         {
-          "nl": "Wij hebben twee kinderen.",
-          "en": "We have two children."
+          "nl": "Wij hebben geen auto.",
+          "en": "We don't have a car."
         }
       ]
     },
@@ -121,105 +121,105 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Ik ___ een auto.",
+          "q": "Ik ___ twee zussen.",
           "options": [
             "heb",
             "hebt",
             "heeft"
           ],
           "a": 0,
-          "en": "I have a car.",
+          "en": "I have two sisters.",
           "why": {
-            "nl": "ik → heb",
-            "en": "ik → heb"
+            "nl": "ik heb",
+            "en": "ik heb"
           }
         },
         {
-          "q": "Zij ___ een broer.",
+          "q": "Mijn tante ___ een kat.",
           "options": [
             "heb",
             "heeft",
             "hebben"
           ],
           "a": 1,
-          "en": "She has a brother.",
+          "en": "My aunt has a cat.",
           "why": {
-            "nl": "Eén persoon (zij): heeft.",
-            "en": "One person (she): heeft."
+            "nl": "zij heeft",
+            "en": "she → heeft"
           }
         },
         {
-          "q": "Wij ___ vier kleinkinderen.",
+          "q": "Wij ___ een kleine tuin.",
           "options": [
             "heeft",
             "hebt",
             "hebben"
           ],
           "a": 2,
-          "en": "We have four grandchildren.",
+          "en": "We have a small garden.",
           "why": {
-            "nl": "wij → hebben",
-            "en": "wij → hebben"
+            "nl": "wij hebben",
+            "en": "wij hebben"
           }
         },
         {
-          "q": "___ jij een fiets?",
+          "q": "___ jij een pen voor mij?",
           "options": [
             "Heb",
             "Hebt",
             "Heeft"
           ],
           "a": 0,
-          "en": "Do you have a bike?",
+          "en": "Do you have a pen for me?",
           "why": {
-            "nl": "Een vraag: heb jij? (zonder t)",
-            "en": "A question: heb jij? (no t)"
+            "nl": "Vraag: heb jij (zonder t).",
+            "en": "Question: heb jij (no t)."
           }
         },
         {
-          "q": "Jullie ___ een zoon.",
-          "options": [
-            "hebben",
-            "heeft",
-            "heb"
-          ],
-          "a": 0,
-          "en": "You have a son.",
-          "why": {
-            "nl": "jullie → hebben",
-            "en": "jullie → hebben"
-          }
-        },
-        {
-          "q": "Fadi ___ een fiets.",
+          "q": "Jullie ___ een leuke docent.",
           "options": [
             "heb",
             "heeft",
             "hebben"
           ],
-          "a": 1,
-          "en": "Fadi has a bike.",
+          "a": 2,
+          "en": "You (all) have a nice teacher.",
           "why": {
-            "nl": "Fadi = hij → heeft",
-            "en": "Fadi = he → heeft"
+            "nl": "jullie hebben",
+            "en": "jullie hebben"
           }
         },
         {
-          "q": "U ___ een mooi huis.",
+          "q": "Sem ___ geen fiets.",
+          "options": [
+            "heeft",
+            "hebben",
+            "heb"
+          ],
+          "a": 0,
+          "en": "Sem doesn't have a bike.",
+          "why": {
+            "nl": "hij heeft",
+            "en": "he → heeft"
+          }
+        },
+        {
+          "q": "U ___ een mooie hond, meneer.",
           "options": [
             "hebt",
             "heb",
             "hebben"
           ],
           "a": 0,
-          "en": "You have a beautiful house.",
+          "en": "You have a beautiful dog, sir.",
           "why": {
-            "nl": "u → hebt (of heeft)",
-            "en": "u → hebt (or heeft)"
+            "nl": "u hebt (of heeft)",
+            "en": "u hebt (or heeft)"
           }
         }
       ]
@@ -231,94 +231,81 @@
       "en": "To have or to be?",
       "items": [
         {
-          "q": "Ik ___ een leuk huis.",
+          "q": "Ik ___ moe.",
           "options": [
-            "heb",
-            "ben"
+            "ben",
+            "heb"
           ],
           "a": 0,
-          "en": "I have a nice house.",
+          "en": "I am tired.",
           "why": {
-            "nl": "Een huis hebben: ik heb.",
-            "en": "To have a house: ik heb."
+            "nl": "moe zijn",
+            "en": "to be tired"
           }
         },
         {
-          "q": "Zij ___ een vrouw.",
+          "q": "Zij ___ een nieuwe telefoon.",
           "options": [
-            "heeft",
-            "is"
+            "is",
+            "heeft"
           ],
           "a": 1,
-          "en": "She is a woman.",
+          "en": "She has a new phone.",
           "why": {
-            "nl": "Zij is een vrouw (to be).",
-            "en": "Zij is een vrouw: she IS a woman."
+            "nl": "hebben = to have",
+            "en": "to have"
           }
         },
         {
-          "q": "Hij ___ een vrouw.",
+          "q": "Wij ___ buren.",
           "options": [
-            "heeft",
-            "is"
+            "zijn",
+            "hebben"
           ],
           "a": 0,
-          "en": "He has a wife.",
+          "en": "We are neighbors.",
           "why": {
-            "nl": "Hij heeft een vrouw: he has a wife.",
-            "en": "Hij heeft een vrouw: he HAS a wife."
+            "nl": "zijn = to be",
+            "en": "to be"
           }
         },
         {
-          "q": "Wij ___ Els en Niels.",
+          "q": "Mijn opa ___ 80 jaar.",
           "options": [
-            "hebben",
-            "zijn"
-          ],
-          "a": 1,
-          "en": "We are Els and Niels.",
-          "why": {
-            "nl": "Wij zijn Els en Niels (to be).",
-            "en": "We ARE Els and Niels."
-          }
-        },
-        {
-          "q": "Mijn moeder ___ klein.",
-          "options": [
-            "heeft",
-            "is"
-          ],
-          "a": 1,
-          "en": "My mother is small.",
-          "why": {
-            "nl": "Klein zijn: mijn moeder is klein.",
-            "en": "To be small: is."
-          }
-        },
-        {
-          "q": "Mijn kinderen ___ groot.",
-          "options": [
-            "hebben",
-            "zijn"
-          ],
-          "a": 1,
-          "en": "My children are big.",
-          "why": {
-            "nl": "Groot zijn: mijn kinderen zijn groot.",
-            "en": "To be big: zijn."
-          }
-        },
-        {
-          "q": "___ jullie een fiets?",
-          "options": [
-            "Hebben",
-            "Zijn"
+            "is",
+            "heeft"
           ],
           "a": 0,
-          "en": "Do you have a bike?",
+          "en": "My grandpa is 80.",
           "why": {
-            "nl": "Een fiets hebben: hebben jullie?",
-            "en": "To have a bike: hebben."
+            "nl": "Leeftijd: zijn. (Niet: heeft 80 jaar!)",
+            "en": "Age uses zijn."
+          }
+        },
+        {
+          "q": "Jullie ___ een grote tuin.",
+          "options": [
+            "zijn",
+            "hebben"
+          ],
+          "a": 1,
+          "en": "You (all) have a big garden.",
+          "why": {
+            "nl": "hebben = to have",
+            "en": "to have"
+          }
+        },
+        {
+          "q": "___ jij getrouwd?",
+          "options": [
+            "Ben",
+            "Heb"
+          ],
+          "a": 0,
+          "en": "Are you married?",
+          "why": {
+            "nl": "getrouwd zijn",
+            "en": "to be married"
           }
         }
       ]
@@ -330,75 +317,75 @@
       "en": "Is the sentence right or wrong?",
       "items": [
         {
-          "q": "Ik heeft een zus.",
+          "q": "Ik heeft een hond.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Ik heb een zus.",
-            "en": "Correct: Ik heb een zus."
+            "nl": "Goed is: Ik heb een hond.",
+            "en": "Correct: Ik heb een hond."
           }
         },
         {
-          "q": "Jij hebt twee kinderen.",
+          "q": "Zij heeft drie kinderen.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Ja, jij → hebt.",
-            "en": "Yes, jij → hebt."
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         },
         {
-          "q": "Wij heeft een auto.",
+          "q": "Wij heeft geen tuin.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Wij hebben een auto.",
-            "en": "Correct: Wij hebben een auto."
+            "nl": "Goed is: Wij hebben geen tuin.",
+            "en": "Correct: Wij hebben geen tuin."
           }
         },
         {
-          "q": "U heeft zes kleinkinderen.",
+          "q": "Heb jij een fiets?",
           "options": [
             "goed",
             "fout"
           ],
           "a": 0,
           "why": {
-            "nl": "Ja, u heeft of u hebt: allebei goed.",
-            "en": "Yes — u heeft and u hebt are both fine."
+            "nl": "Goed!",
+            "en": "Correct!"
           }
         },
         {
-          "q": "Jullie heb een pen.",
+          "q": "Jullie heb een mooi huis.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Jullie hebben een pen.",
-            "en": "Correct: Jullie hebben een pen."
+            "nl": "Goed is: Jullie hebben een mooi huis.",
+            "en": "Correct: Jullie hebben een mooi huis."
           }
         },
         {
-          "q": "Ik hebben een dochter.",
+          "q": "Mijn broer hebben een auto.",
           "options": [
             "goed",
             "fout"
           ],
           "a": 1,
           "why": {
-            "nl": "Goed is: Ik heb een dochter.",
-            "en": "Correct: Ik heb een dochter."
+            "nl": "Goed is: Mijn broer heeft een auto.",
+            "en": "Correct: Mijn broer heeft een auto."
           }
         }
       ]

@@ -96,7 +96,7 @@
       "title": "Nederlands is moeilijk!",
       "en": "Dutch is difficult!",
       "paragraphs": [
-        "You have to learn a lot of words, and many people talk fast. That's normal — use these phrases.",
+        "Everyone struggles at first: Dutch people talk fast and swallow sounds. These phrases help you keep the conversation going.",
         "Wat zeg je? / Wat zegt u? = 'Pardon?'. Use u with people you don't know.",
         "ik begrijp het niet = I don't understand (literally: I understand it not). Niet goes after het."
       ]
@@ -227,92 +227,68 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Nederlands leren is ___.",
+          "q": "De kassière praat heel ___ . Ik begrijp haar niet.",
           "options": [
+            "snel",
             "moeilijk",
-            "mensen",
-            "sorry"
+            "veel"
           ],
           "a": 0,
-          "en": "Learning Dutch is difficult.",
-          "why": {
-            "nl": "Moeilijk = difficult.",
-            "en": "moeilijk = difficult."
-          }
+          "en": "The cashier talks very fast. I don't understand her."
         },
         {
-          "q": "___, ik begrijp het niet.",
+          "q": "___ , wat zegt u?",
           "options": [
             "Sorry",
-            "Snel",
-            "Veel"
+            "Veel",
+            "Snel"
           ],
           "a": 0,
-          "en": "Sorry, I don't understand.",
-          "why": {
-            "nl": "Sorry, ik begrijp het niet.",
-            "en": "Sorry, I don't understand."
-          }
+          "en": "Sorry, pardon?"
         },
         {
-          "q": "Veel ___ praten snel.",
+          "q": "Op het station zijn heel ___ mensen.",
           "options": [
-            "mensen",
-            "moeilijk",
-            "betekent"
-          ],
-          "a": 0,
-          "en": "Many people talk fast.",
-          "why": {
-            "nl": "Mensen = people.",
-            "en": "mensen = people."
-          }
-        },
-        {
-          "q": "Wat ___ 'samen'?",
-          "options": [
-            "betekent",
-            "begrijp",
+            "veel",
+            "sorry",
             "snel"
           ],
           "a": 0,
-          "en": "What does 'samen' mean?",
-          "why": {
-            "nl": "Wat betekent …?",
-            "en": "Wat betekent …? = What does … mean?"
-          }
+          "en": "There are lots of people at the station."
         },
         {
-          "q": "Je moet ___ woorden leren.",
+          "q": "Wat ___ 'gezellig'?",
           "options": [
-            "veel",
-            "snel",
-            "sorry"
+            "betekent",
+            "begrijp",
+            "zegt"
           ],
           "a": 0,
-          "en": "You have to learn a lot of words.",
-          "why": {
-            "nl": "Veel woorden = a lot of words.",
-            "en": "veel = a lot of."
-          }
+          "en": "What does 'gezellig' mean?"
         },
         {
-          "q": "Hij praat te ___. Ik begrijp het niet.",
+          "q": "Deze opdracht is ___ . Kun je me helpen?",
           "options": [
-            "snel",
-            "veel",
-            "moeilijk"
+            "moeilijk",
+            "sorry",
+            "mensen"
           ],
           "a": 0,
-          "en": "He talks too fast. I don't understand.",
-          "why": {
-            "nl": "Te snel praten.",
-            "en": "Talking too fast: te snel."
-          }
+          "en": "This exercise is hard. Can you help me?"
+        },
+        {
+          "q": "Ik ___ het niet. Kunt u het nog een keer zeggen?",
+          "options": [
+            "begrijp",
+            "betekent",
+            "snel"
+          ],
+          "a": 0,
+          "en": "I don't understand. Could you say it again?"
         }
       ]
     },

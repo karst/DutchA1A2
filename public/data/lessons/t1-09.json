@@ -53,8 +53,8 @@
       ],
       "examples": [
         {
-          "nl": "Ik woon in Nederland.",
-          "en": "I live in the Netherlands."
+          "nl": "Mijn tante woont in Breda.",
+          "en": "My aunt lives in Breda."
         }
       ]
     },
@@ -65,7 +65,7 @@
       "en": "Letter, word or sentence?",
       "items": [
         {
-          "q": "K",
+          "q": "R",
           "options": [
             "letter",
             "woord",
@@ -73,12 +73,12 @@
           ],
           "a": 0,
           "why": {
-            "nl": "K is een letter.",
-            "en": "K is a letter."
+            "nl": "R is een letter.",
+            "en": "R is a letter."
           }
         },
         {
-          "q": "man",
+          "q": "vrouw",
           "options": [
             "letter",
             "woord",
@@ -86,12 +86,12 @@
           ],
           "a": 1,
           "why": {
-            "nl": "man is een woord.",
-            "en": "man is a word."
+            "nl": "vrouw is een woord.",
+            "en": "vrouw is a word."
           }
         },
         {
-          "q": "Ik heb drie kinderen.",
+          "q": "Wij hebben een hond.",
           "options": [
             "letter",
             "woord",
@@ -104,7 +104,7 @@
           }
         },
         {
-          "q": "p",
+          "q": "t",
           "options": [
             "letter",
             "woord",
@@ -112,12 +112,12 @@
           ],
           "a": 0,
           "why": {
-            "nl": "p is een letter.",
-            "en": "p is a letter."
+            "nl": "t is een letter.",
+            "en": "t is a letter."
           }
         },
         {
-          "q": "kinderen",
+          "q": "ouders",
           "options": [
             "letter",
             "woord",
@@ -125,12 +125,12 @@
           ],
           "a": 1,
           "why": {
-            "nl": "kinderen is een woord.",
-            "en": "kinderen is a word."
+            "nl": "ouders is een woord.",
+            "en": "ouders is a word."
           }
         },
         {
-          "q": "Hij heet Mark.",
+          "q": "Zij komt uit Polen.",
           "options": [
             "letter",
             "woord",
@@ -138,12 +138,12 @@
           ],
           "a": 2,
           "why": {
-            "nl": "Dit is een zin.",
-            "en": "This is a sentence."
+            "nl": "Een hele zin.",
+            "en": "A whole sentence."
           }
         },
         {
-          "q": "wij",
+          "q": "jullie",
           "options": [
             "letter",
             "woord",
@@ -151,8 +151,8 @@
           ],
           "a": 1,
           "why": {
-            "nl": "wij is een woord.",
-            "en": "wij is a word."
+            "nl": "jullie is een woord.",
+            "en": "jullie is a word."
           }
         }
       ]
@@ -165,50 +165,50 @@
       "items": [
         {
           "options": [
-            "ik woon in utrecht.",
-            "Ik woon in Utrecht.",
-            "Ik woon in utrecht"
+            "ik kom uit spanje.",
+            "Ik kom uit Spanje.",
+            "Ik kom uit spanje"
           ],
           "a": 1,
           "why": {
-            "nl": "Hoofdletter aan het begin, Utrecht is een naam, en een punt aan het eind.",
-            "en": "Capital at the start, Utrecht is a name, and a full stop at the end."
+            "nl": "Hoofdletter aan het begin, Spanje is een naam, en een punt aan het eind.",
+            "en": "Capital at the start, Spanje is a name, and a full stop at the end."
           }
         },
         {
           "options": [
-            "Mijn broer heet mano.",
-            "mijn broer heet Mano.",
-            "Mijn broer heet Mano."
+            "Mijn zus heet anouk.",
+            "mijn zus heet Anouk.",
+            "Mijn zus heet Anouk."
           ],
           "a": 2,
           "why": {
-            "nl": "Mano is een naam: hoofdletter.",
-            "en": "Mano is a name: capital letter."
+            "nl": "Anouk is een naam: hoofdletter.",
+            "en": "Anouk is a name: capital letter."
           }
         },
         {
           "options": [
-            "Wij komen uit Portugal.",
-            "wij komen uit portugal.",
-            "Wij komen uit Portugal"
+            "Wij wonen in Zwolle.",
+            "wij wonen in zwolle.",
+            "Wij wonen in zwolle"
           ],
           "a": 0,
           "why": {
-            "nl": "Hoofdletter, Portugal met hoofdletter, en een punt.",
-            "en": "Capital, Portugal with a capital, and a full stop."
+            "nl": "Hoofdletters bij Wij en Zwolle, punt aan het eind.",
+            "en": "Capitals for Wij and Zwolle, full stop at the end."
           }
         },
         {
           "options": [
-            "Sam komt uit engeland.",
-            "Sam komt uit Engeland.",
-            "sam komt uit Engeland."
+            "De les is op Maandag.",
+            "De les is op maandag.",
+            "de les is op maandag."
           ],
           "a": 1,
           "why": {
-            "nl": "Sam en Engeland zijn namen: hoofdletters.",
-            "en": "Sam and Engeland are names: capitals."
+            "nl": "Dagen krijgen geen hoofdletter.",
+            "en": "Days don't get a capital letter."
           }
         }
       ]
@@ -220,7 +220,7 @@
       "en": "How many words?",
       "items": [
         {
-          "q": "Ik ben getrouwd met Sam.",
+          "q": "Mijn broer woont in Canada.",
           "options": [
             "4",
             "5",
@@ -228,21 +228,34 @@
           ],
           "a": 1,
           "why": {
-            "nl": "Ik – ben – getrouwd – met – Sam: 5 woorden.",
+            "nl": "Mijn – broer – woont – in – Canada: 5 woorden.",
             "en": "5 words."
           }
         },
         {
-          "q": "Wij wonen in Almere.",
+          "q": "Ik heet Ravi.",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik – heet – Ravi: 3 woorden.",
+            "en": "3 words."
+          }
+        },
+        {
+          "q": "Wij hebben drie kleine kinderen.",
           "options": [
             "4",
             "5",
             "6"
           ],
-          "a": 0,
+          "a": 1,
           "why": {
-            "nl": "Wij – wonen – in – Almere: 4 woorden.",
-            "en": "4 words."
+            "nl": "Wij – hebben – drie – kleine – kinderen: 5 woorden.",
+            "en": "5 words."
           }
         }
       ]

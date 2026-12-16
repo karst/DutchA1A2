@@ -111,30 +111,30 @@
       "title": "Datums",
       "en": "Dates",
       "paragraphs": [
-        "Een jaar heeft twaalf maanden. Months have no capital letter: maart, not Maart.",
+        "There are twelve months (maanden). Months have no capital letter: maart, not Maart.",
         "Dutch dates go day – month – year: 4-7-2026 is 4 July 2026, not April 7! (In the US you'd write 7/4/2026.)",
         "Say a date as a normal number + month: 1 mei = één mei, 25 december = vijfentwintig december.",
-        "Wat is de datum? — Het is vandaag 3 maart. (What's the date? — Today is 3 March.)"
+        "Wat is de datum? — Het is vandaag 21 juni. (What's the date? — Today is June 21.)"
       ],
       "examples": [
         {
-          "nl": "Januari is de eerste maand.",
-          "en": "January is the first month."
+          "nl": "Mijn verjaardag is op 9 oktober.",
+          "en": "My birthday is on October 9."
         },
         {
-          "nl": "December is de laatste maand.",
-          "en": "December is the last month."
+          "nl": "Februari is een korte maand.",
+          "en": "February is a short month."
         },
         {
-          "nl": "Mijn verjaardag is in juli.",
-          "en": "My birthday is in July."
+          "nl": "In augustus ga ik op vakantie.",
+          "en": "In August I'm going on vacation."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -321,48 +321,48 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Een jaar heeft twaalf maanden.",
+          "q": "Juni komt na mei.",
           "a": true,
-          "en": "A year has twelve months.",
+          "en": "June comes after May.",
           "why": {
-            "nl": "Ja, twaalf.",
-            "en": "Yes, twelve."
+            "nl": "Ja: mei, juni, juli.",
+            "en": "Yes: May, June, July."
           }
         },
         {
-          "q": "Januari is de laatste maand.",
-          "a": false,
-          "en": "January is the last month.",
-          "why": {
-            "nl": "Nee, januari is de eerste maand.",
-            "en": "No, January is the first month."
-          }
-        },
-        {
-          "q": "December is de laatste maand.",
+          "q": "Oktober is de tiende maand.",
           "a": true,
-          "en": "December is the last month.",
+          "en": "October is the tenth month.",
           "why": {
             "nl": "Ja.",
             "en": "Yes."
           }
         },
         {
-          "q": "Februari heeft dertig dagen.",
+          "q": "Kerst is in november.",
           "a": false,
-          "en": "February has thirty days.",
+          "en": "Christmas is in November.",
           "why": {
-            "nl": "Nee, 28 (of 29) dagen.",
-            "en": "No, 28 (or 29) days."
+            "nl": "Nee, Kerst is in december.",
+            "en": "No, Christmas is in December."
           }
         },
         {
-          "q": "Maandag is een maand.",
+          "q": "Februari is een lange maand.",
           "a": false,
-          "en": "Monday is a month.",
+          "en": "February is a long month.",
           "why": {
-            "nl": "Nee, maandag is een dag.",
-            "en": "No, Monday is a day."
+            "nl": "Nee, februari heeft maar 28 of 29 dagen.",
+            "en": "No, it has only 28 or 29 days."
+          }
+        },
+        {
+          "q": "Op 5-3 is het 5 maart.",
+          "a": true,
+          "en": "5-3 means March 5.",
+          "why": {
+            "nl": "Ja: eerst de dag, dan de maand.",
+            "en": "Yes: day first, then month."
           }
         }
       ]
@@ -411,7 +411,7 @@
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [

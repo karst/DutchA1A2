@@ -83,7 +83,7 @@
     },
     {
       "type": "info",
-      "title": "Een week heeft zeven dagen",
+      "title": "De zeven dagen",
       "en": "A week has seven days",
       "paragraphs": [
         "Days of the week have no capital letter in Dutch: maandag, not Maandag (unlike English Monday).",
@@ -92,50 +92,50 @@
       ],
       "examples": [
         {
-          "nl": "Het is vandaag dinsdag.",
-          "en": "Today is Tuesday."
+          "nl": "Vandaag is het vrijdag.",
+          "en": "Today is Friday."
         },
         {
-          "nl": "Morgen is het woensdag.",
-          "en": "Tomorrow is Wednesday."
+          "nl": "Morgen is het weekend!",
+          "en": "Tomorrow is the weekend!"
         }
       ]
     },
     {
       "type": "text",
-      "title": "De agenda van Lucas",
-      "en": "Lucas's diary",
+      "title": "De week van Yara",
+      "en": "Yara's week",
       "lines": [
         {
-          "nl": "Maandag: naar school.",
-          "en": "Monday: to school."
+          "nl": "maandag: werken in de bakkerij",
+          "en": "Monday: work at the bakery"
         },
         {
-          "nl": "Dinsdag: werken.",
-          "en": "Tuesday: work."
+          "nl": "dinsdag: Nederlandse les",
+          "en": "Tuesday: Dutch class"
         },
         {
-          "nl": "Woensdag: naar school.",
-          "en": "Wednesday: to school."
+          "nl": "woensdag: werken in de bakkerij",
+          "en": "Wednesday: work at the bakery"
         },
         {
-          "nl": "Donderdag: naar oma.",
-          "en": "Thursday: to grandma's."
+          "nl": "donderdag: Nederlandse les + zwemmen",
+          "en": "Thursday: Dutch class + swimming"
         },
         {
-          "nl": "Vrijdag: naar school.",
-          "en": "Friday: to school."
+          "nl": "vrijdag: vrij!",
+          "en": "Friday: day off!"
         },
         {
-          "nl": "Zaterdag: naar Utrecht.",
-          "en": "Saturday: to Utrecht."
+          "nl": "zaterdag: verjaardag van Sem",
+          "en": "Saturday: Sem's birthday"
         },
         {
-          "nl": "Zondag: thuis.",
-          "en": "Sunday: at home."
+          "nl": "zondag: naar mijn ouders in Arnhem",
+          "en": "Sunday: to my parents in Arnhem"
         }
       ],
-      "instruction": "Read Lucas's week."
+      "instruction": "Read Yara's week."
     },
     {
       "type": "exercise",
@@ -144,57 +144,57 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Lucas gaat maandag naar school.",
+          "q": "Yara heeft twee dagen les.",
           "a": true,
-          "en": "Lucas goes to school on Monday.",
+          "en": "Yara has class two days a week.",
           "why": {
-            "nl": "Ja, maandag: naar school.",
-            "en": "Yes, Monday: to school."
+            "nl": "Ja: dinsdag en donderdag.",
+            "en": "Yes: Tuesday and Thursday."
           }
         },
         {
-          "q": "Lucas gaat vier dagen naar school.",
+          "q": "Op woensdag heeft Yara les.",
           "a": false,
-          "en": "Lucas goes to school four days a week.",
+          "en": "Yara has class on Wednesday.",
           "why": {
-            "nl": "Nee, drie dagen: maandag, woensdag en vrijdag.",
-            "en": "No, three days: Monday, Wednesday and Friday."
+            "nl": "Nee, dan werkt ze.",
+            "en": "No, she works then."
           }
         },
         {
-          "q": "Dinsdag werkt Lucas.",
+          "q": "Op donderdag zwemt Yara.",
           "a": true,
-          "en": "On Tuesday Lucas works.",
+          "en": "Yara swims on Thursday.",
           "why": {
-            "nl": "Ja, dinsdag: werken.",
-            "en": "Yes, Tuesday: work."
+            "nl": "Ja.",
+            "en": "Yes."
           }
         },
         {
-          "q": "Lucas gaat zondag naar oma.",
+          "q": "Op vrijdag werkt Yara.",
           "a": false,
-          "en": "Lucas goes to grandma's on Sunday.",
+          "en": "Yara works on Friday.",
           "why": {
-            "nl": "Nee, donderdag. Zondag is hij thuis.",
-            "en": "No, Thursday. On Sunday he's at home."
+            "nl": "Nee, vrijdag is ze vrij.",
+            "en": "No, Friday is her day off."
           }
         },
         {
-          "q": "Een week heeft zeven dagen.",
+          "q": "De verjaardag van Sem is in het weekend.",
           "a": true,
-          "en": "A week has seven days.",
+          "en": "Sem's birthday is on the weekend.",
           "why": {
-            "nl": "Ja, maandag tot en met zondag.",
-            "en": "Yes, Monday through Sunday."
+            "nl": "Ja, op zaterdag.",
+            "en": "Yes, on Saturday."
           }
         },
         {
-          "q": "Het weekend is vrijdag en zaterdag.",
-          "a": false,
-          "en": "The weekend is Friday and Saturday.",
+          "q": "Op zondag gaat Yara naar Arnhem.",
+          "a": true,
+          "en": "On Sunday Yara goes to Arnhem.",
           "why": {
-            "nl": "Nee, het weekend is zaterdag en zondag.",
-            "en": "No, the weekend is Saturday and Sunday."
+            "nl": "Ja, naar haar ouders.",
+            "en": "Yes, to her parents."
           }
         }
       ]
@@ -202,7 +202,7 @@
     {
       "type": "exercise",
       "kind": "match",
-      "title": "Zoek bij elkaar",
+      "title": "Wat hoort bij elkaar?",
       "en": "Find the pairs",
       "instruction": "Tap a Dutch word, then its English meaning.",
       "pairs": [
@@ -317,85 +317,65 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welk woord is weg?",
+      "title": "Vul het woord in",
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Een ___ heeft zeven dagen.",
-          "options": [
-            "week",
-            "weekend",
-            "agenda"
-          ],
-          "a": 0,
-          "en": "A week has seven days.",
-          "why": {
-            "nl": "Een week = zeven dagen.",
-            "en": "A week = seven days."
-          }
-        },
-        {
-          "q": "Het ___ is zaterdag en zondag.",
+          "q": "Zaterdag en zondag samen zijn het ___ .",
           "options": [
             "weekend",
-            "morgen",
-            "vandaag"
+            "agenda",
+            "morgen"
           ],
           "a": 0,
-          "en": "The weekend is Saturday and Sunday.",
-          "why": {
-            "nl": "Zaterdag en zondag = het weekend.",
-            "en": "Saturday and Sunday = the weekend."
-          }
+          "en": "Saturday and Sunday together are the weekend."
         },
         {
-          "q": "Ik schrijf het in mijn ___.",
+          "q": "Vandaag is het maandag. ___ is het dinsdag.",
+          "options": [
+            "Morgen",
+            "Vandaag",
+            "Weekend"
+          ],
+          "a": 0,
+          "en": "Today is Monday. Tomorrow is Tuesday."
+        },
+        {
+          "q": "Mijn afspraken staan in mijn ___ .",
           "options": [
             "agenda",
             "dag",
             "week"
           ],
           "a": 0,
-          "en": "I write it in my diary.",
-          "why": {
-            "nl": "Je schrijft afspraken in je agenda.",
-            "en": "You write plans in your diary: agenda."
-          }
+          "en": "My appointments are in my planner."
         },
         {
-          "q": "Het is ___ dinsdag. Morgen is het woensdag.",
+          "q": "Ik werk drie ___ per week.",
+          "options": [
+            "dagen",
+            "weekend",
+            "agenda"
+          ],
+          "a": 0,
+          "en": "I work three days a week."
+        },
+        {
+          "q": "Wat is het ___ ? — Woensdag.",
           "options": [
             "vandaag",
             "morgen",
             "week"
           ],
           "a": 0,
-          "en": "Today is Tuesday. Tomorrow is Wednesday.",
-          "why": {
-            "nl": "Vandaag = today.",
-            "en": "vandaag = today."
-          }
-        },
-        {
-          "q": "Ik ga drie ___ naar school.",
-          "options": [
-            "dagen",
-            "dag",
-            "agenda"
-          ],
-          "a": 0,
-          "en": "I go to school three days a week.",
-          "why": {
-            "nl": "Drie = meer dan één: dagen.",
-            "en": "Three = more than one: dagen."
-          }
+          "en": "What day is it today? — Wednesday."
         }
       ]
     },
     {
       "type": "exercise",
       "kind": "spell",
-      "title": "Maak goede woorden",
+      "title": "Zet de letters goed",
       "en": "Make the right words",
       "instruction": "Tap the letters in the right order.",
       "items": [
