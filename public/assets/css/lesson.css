@@ -349,16 +349,3 @@
 .order-actions { margin-top: 10px; }
 .order-pool[hidden], .order-actions[hidden], .conj-row .btn[hidden] { display: none; }
 
-/* ---------------- grades 1–10 (SO / toets / examen; cijferlijst) ----------------
-   ≤4,0 dark red · 4,1–5,4 red · 5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green */
-.grade--darkred   { --grade-bg: #7a1610; --grade-fg: #ffffff; }
-.grade--red       { --grade-bg: #c62828; --grade-fg: #ffffff; }
-.grade--orange    { --grade-bg: #ef7d0b; --grade-fg: #2b1700; }
-.grade--yellow    { --grade-bg: #f6c915; --grade-fg: #2b2300; }
-.grade--green     { --grade-bg: #3f9b45; --grade-fg: #ffffff; }
-.grade--darkgreen { --grade-bg: #1b5e20; --grade-fg: #ffffff; }
-.grade-chip {
-  display: inline-grid; place-items: center; min-width: 3.2em; padding: 4px 10px; border-radius: var(--md-sys-shape-corner-full);
-  background: var(--grade-bg, var(--md-sys-color-surface-container-highest)); color: var(--grade-fg, inherit);
-  font-weight: 700; font-variant-numeric: tabular-nums;
-}

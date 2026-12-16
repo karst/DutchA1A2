@@ -452,7 +452,35 @@
     // ≤4,0 dark red · 4,1–5,4 red · 5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green
     cls(g) { return g <= 4 ? "grade--darkred" : g < 5.5 ? "grade--red" : g < 6 ? "grade--orange" : g < 8 ? "grade--yellow" : g < 10 ? "grade--green" : "grade--darkgreen"; },
     best(id) { const a = (points.state().awarded || {})[id]; return a && 0 in a ? Number(a[0]) || 0 : null; },   // null = never tried
+    // weighted average of one level (SO 1×, toets 3×, examen 5×) → { avg, count } (avg null without grades)
+    average(level) {
+      let sum = 0, w = 0, count = 0;
+      ((PDATA && PDATA.tests) || []).filter((t) => t.level === level).forEach((t) => {
+        const b = grades.best(t.id);
+        if (b === null) return;
+        sum += grades.grade(b, t.n, t.pass) * t.w; w += t.w; count++;
+      });
+      return { avg: w ? Math.round((sum / w) * 10) / 10 : null, count };
+    },
+    // A class is passed when its examen has a grade and the level average is 5,5 or higher (opens the next class)
+    classPassed(level) {
+      const exam = ((PDATA && PDATA.tests) || []).find((t) => t.level === level && t.kind === "examen");
+      const a = grades.average(level);
+      return !!exam && grades.best(exam.id) !== null && a.avg !== null && a.avg >= 5.5;
+    },
   };
+  // Home page: tiny average under each class card ([data-level-avg="A1"])
+  function paintLevelAverages() {
+    document.querySelectorAll("[data-level-avg]").forEach((el) => {
+      const { avg, count } = grades.average(el.dataset.levelAvg);
+      el.hidden = avg === null;
+      if (avg === null) return;
+      const chip = el.querySelector(".grade-chip");
+      chip.className = `grade-chip label-medium ${grades.cls(avg)}`;
+      chip.textContent = grades.fmt(avg);
+      el.querySelector("[data-level-avg-n]").textContent = `${count} ${count === 1 ? "cijfer · grade" : "cijfers · grades"}`;
+    });
+  }
 
   window.LeerNL = {
     grades,
@@ -467,7 +495,8 @@
   };
 
   refresh();
-  window.addEventListener("storage", (e) => { if (e.key === POINTS_KEY || e.key === PROGRESS_KEY) refresh(); });
+  paintLevelAverages();
+  window.addEventListener("storage", (e) => { if (e.key === POINTS_KEY || e.key === PROGRESS_KEY) { refresh(); paintLevelAverages(); } });
 
   // Theme page: show which lessons are done, open or still locked.
   const lessonRows = document.querySelectorAll("[data-lesson-row]");

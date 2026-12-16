@@ -363,7 +363,16 @@ function points_meta(): string
         $ms[] = $o;
     }
     usort($ms, fn ($a, $b) => isset($a['track']) <=> isset($b['track']) ?: $a['points'] <=> $b['points']);
-    $data = ['per' => $per, 'bonus' => $bonus, 'lessons' => $lessons, 'milestones' => $ms];
+    // SO / toets / examen per level, for grade averages (cijferlijst, home page) and the A2 lock
+    $tests = [];
+    foreach ($themes['themes'] as $t) {
+        foreach ($t['lessons'] as $l) {
+            if (is_test($l) && !empty($l['ready'])) {
+                $tests[] = ['id' => $l['id'], 'kind' => $l['kind'], 'n' => (int) $l['questions'], 'pass' => (float) $l['pass'], 'w' => test_weight($l['kind']), 'level' => $t['level'] ?? 'A1'];
+            }
+        }
+    }
+    $data = ['per' => $per, 'bonus' => $bonus, 'lessons' => $lessons, 'milestones' => $ms, 'tests' => $tests];
     return $out = '  <meta name="leernl-punten" content="' . h(json_encode($data, JSON_UNESCAPED_UNICODE)) . "\">\n";
 }
 
