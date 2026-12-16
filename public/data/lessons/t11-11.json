@@ -1,0 +1,380 @@
+{
+  "id": "t11-11",
+  "number": "11.11",
+  "nl": "Wat heb je gisteren gedaan?",
+  "en": "The past (1): ik heb gewerkt",
+  "goals": [
+    "Talk about yesterday with hebben + ge-…-t/-d",
+    "Make the past participle of regular verbs: werken → gewerkt, wonen → gewoond",
+    "Put the participle at the END"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "gisteren",
+          "en": "yesterday",
+          "say": "KHIS-tuh-ruh"
+        },
+        {
+          "nl": "vorige week",
+          "en": "last week",
+          "say": "VOH-ruh-khuh VAYK"
+        },
+        {
+          "nl": "vanochtend",
+          "en": "this morning",
+          "say": "fahn-OKH-tunt"
+        },
+        {
+          "nl": "gewerkt",
+          "en": "worked",
+          "say": "khuh-VERKT"
+        },
+        {
+          "nl": "gekookt",
+          "en": "cooked",
+          "say": "khuh-KOHKT"
+        },
+        {
+          "nl": "gefietst",
+          "en": "cycled",
+          "say": "khuh-FEETST"
+        },
+        {
+          "nl": "gewoond",
+          "en": "lived",
+          "say": "khuh-VOHNT"
+        },
+        {
+          "nl": "gespeeld",
+          "en": "played",
+          "say": "khuh-SPAYLT"
+        },
+        {
+          "nl": "gehoord",
+          "en": "heard",
+          "say": "khuh-HOHRT"
+        },
+        {
+          "nl": "gemaakt",
+          "en": "made",
+          "say": "khuh-MAAHKT"
+        },
+        {
+          "nl": "geleerd",
+          "en": "learned",
+          "say": "khuh-LAYRT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik heb gewerkt",
+      "en": "The perfect tense with hebben",
+      "paragraphs": [
+        "For things that are done (yesterday, last week) Dutch mostly uses hebben + a past participle: Ik heb gisteren gewerkt. Wij hebben pizza gegeten.",
+        "hebben is in place 2, the participle goes to the END — just like the second verb with willen/moeten.",
+        "Regular participle: ge + stem + t or d. The stem is the ik-form (werk, kook, woon).",
+        "t or d? If the stem ends in one of the letters of 'soft ketchup' (s, f, t, k, ch, p), you add t: gewerkt, gekookt, gefietst. Otherwise d: gewoond, gespeeld, gehoord.",
+        "A stem that already ends in t or d gets nothing extra: wachten → gewacht, branden → gebrand.",
+        "Some very common verbs are irregular — learn them as words for now: doen → gedaan (Wat heb je gedaan?). More irregular ones (gegeten, gedronken) come in A2 Thema 4."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb gisteren gewerkt.",
+          "en": "I worked yesterday."
+        },
+        {
+          "nl": "Wij hebben samen gekookt.",
+          "en": "We cooked together."
+        },
+        {
+          "nl": "Heb je al gekookt?",
+          "en": "Have you cooked yet?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een berichtje op maandag",
+      "en": "A Monday message",
+      "lines": [
+        {
+          "who": "Ravi",
+          "nl": "Hoi Lina! Wat heb je in het weekend gedaan?",
+          "en": "Hi Lina! What did you do on the weekend?"
+        },
+        {
+          "who": "Lina",
+          "nl": "Zaterdag heb ik gewerkt. Zondag hebben we gefietst naar Zeist.",
+          "en": "On Saturday I worked. On Sunday we cycled to Zeist."
+        },
+        {
+          "who": "Ravi",
+          "nl": "Leuk! Ik heb niet veel gedaan. Ik heb een taart gemaakt en ik heb Nederlands geleerd.",
+          "en": "Nice! I didn't do much. I made a cake and I studied Dutch."
+        },
+        {
+          "who": "Lina",
+          "nl": "Goed bezig! Heb je de nieuwe podcast gehoord?",
+          "en": "Good for you! Have you heard the new podcast?"
+        },
+        {
+          "who": "Ravi",
+          "nl": "Nee, nog niet.",
+          "en": "No, not yet."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lina heeft zaterdag gewerkt.",
+          "a": true,
+          "en": "Lina worked on Saturday.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Lina heeft zondag gewandeld.",
+          "a": false,
+          "en": "Lina walked on Sunday.",
+          "why": {
+            "nl": "Nee, ze hebben gefietst naar Zeist.",
+            "en": "No, they cycled."
+          }
+        },
+        {
+          "q": "Ravi heeft een taart gemaakt.",
+          "a": true,
+          "en": "Ravi made a cake.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ravi heeft de podcast al gehoord.",
+          "a": false,
+          "en": "Ravi has already heard the podcast.",
+          "why": {
+            "nl": "Nee: 'Nee, nog niet.'",
+            "en": "No, not yet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "t of d?",
+      "en": "t or d?",
+      "items": [
+        {
+          "q": "werken → ge…",
+          "options": [
+            "gewerkt",
+            "gewerkd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stam werk eindigt op k (soft ketchup) → t.",
+            "en": "werk ends in k → t."
+          }
+        },
+        {
+          "q": "wonen → ge…",
+          "options": [
+            "gewoont",
+            "gewoond"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "stam woon eindigt op n → d.",
+            "en": "woon ends in n → d."
+          }
+        },
+        {
+          "q": "fietsen → ge…",
+          "options": [
+            "gefietst",
+            "gefietsd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stam fiets eindigt op s → t.",
+            "en": "fiets ends in s → t."
+          }
+        },
+        {
+          "q": "spelen → ge…",
+          "options": [
+            "gespeelt",
+            "gespeeld"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "stam speel eindigt op l → d.",
+            "en": "speel ends in l → d."
+          }
+        },
+        {
+          "q": "koken → ge…",
+          "options": [
+            "gekookt",
+            "gekookd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stam kook eindigt op k → t.",
+            "en": "kook ends in k → t."
+          }
+        },
+        {
+          "q": "horen → ge…",
+          "options": [
+            "gehoort",
+            "gehoord"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "stam hoor eindigt op r → d.",
+            "en": "hoor ends in r → d."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik heb gisteren ___.",
+          "verb": "werken",
+          "a": [
+            "gewerkt"
+          ],
+          "en": "I worked yesterday.",
+          "why": {
+            "nl": "ge + werk + t (k is soft ketchup)",
+            "en": "ge + werk + t"
+          }
+        },
+        {
+          "q": "Wij hebben in Leiden ___.",
+          "verb": "wonen",
+          "a": [
+            "gewoond"
+          ],
+          "en": "We lived in Leiden.",
+          "why": {
+            "nl": "ge + woon + d",
+            "en": "ge + woon + d"
+          }
+        },
+        {
+          "q": "Heb jij vanochtend ___?",
+          "verb": "koken",
+          "a": [
+            "gekookt"
+          ],
+          "en": "Did you cook this morning?",
+          "why": {
+            "nl": "ge + kook + t",
+            "en": "ge + kook + t"
+          }
+        },
+        {
+          "q": "Mijn zus heeft piano ___.",
+          "verb": "spelen",
+          "a": [
+            "gespeeld"
+          ],
+          "en": "My sister played piano.",
+          "why": {
+            "nl": "ge + speel + d",
+            "en": "ge + speel + d"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "gisteren",
+            "gewerkt"
+          ],
+          "a": [
+            "Ik heb gisteren gewerkt."
+          ],
+          "en": "I worked yesterday."
+        },
+        {
+          "words": [
+            "wij",
+            "hebben",
+            "samen",
+            "gekookt"
+          ],
+          "a": [
+            "Wij hebben samen gekookt."
+          ],
+          "en": "We cooked together."
+        },
+        {
+          "words": [
+            "wat",
+            "heb",
+            "je",
+            "gedaan"
+          ],
+          "a": [
+            "Wat heb je gedaan?"
+          ],
+          "en": "What did you do?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you did yesterday.",
+          "nl": "Gisteren heb ik gewerkt."
+        },
+        {
+          "prompt": "Ask a friend what they did on the weekend.",
+          "nl": "Wat heb je in het weekend gedaan?"
+        },
+        {
+          "prompt": "Say you cooked last night.",
+          "nl": "Gisteravond heb ik gekookt."
+        }
+      ]
+    }
+  ]
+}

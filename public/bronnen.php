@@ -42,6 +42,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2). Nothing is copied from it.</span>
           </li>
           <li class="card">
+            <b class="title-medium">Eindtermen KNM inburgeringsexamen (2024)</b>
+            <span class="body-medium"><i>Staatscourant</i> 2024, 15802 · <a href="https://zoek.officielebekendmakingen.nl/stcrt-2024-15802.pdf" rel="noopener">officielebekendmakingen.nl</a></span>
+            <span class="body-medium en">The eight KNM themes (work, social conduct, housing, health, history and geography, agencies, the state, education) that the A2 themes follow. A2 is not based on a textbook; together with nt2taalmenu.nl's A2 grammar list it sets the order of topics. All A2 texts and exercises are written for this site.</span>
+          </li>
+          <li class="card">
             <b class="title-medium">inburgering.org</b>
             <span class="body-medium"><a href="https://inburgering.org/nl/inburgering-a2" rel="noopener">inburgering.org</a> · exam-practice site, not official</span>
             <span class="body-medium en">The pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the pass mark of our toetsen at 72%. DUO sets the real cut-off for each exam version.</span>

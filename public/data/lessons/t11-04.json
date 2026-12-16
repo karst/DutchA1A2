@@ -1,0 +1,397 @@
+{
+  "id": "t11-04",
+  "number": "11.4",
+  "nl": "Een afspraak maken",
+  "en": "Making, moving and canceling an appointment",
+  "goals": [
+    "Make an appointment on the phone: Kan ik een afspraak maken?",
+    "Say when you can and can't: Dinsdag kan ik niet. Woensdag past goed.",
+    "Move or cancel it: verzetten, afzeggen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de afspraak · de afspraken",
+          "en": "the appointment",
+          "say": "duh AHF-spraahk · duh AHF-spraah-kuh"
+        },
+        {
+          "nl": "een afspraak maken",
+          "en": "to make an appointment",
+          "say": "un AHF-spraahk MAAH-kuh"
+        },
+        {
+          "nl": "Schikt het …?",
+          "en": "Does … suit you?",
+          "say": "SKHIKT ut"
+        },
+        {
+          "nl": "Dat past goed.",
+          "en": "That works well.",
+          "say": "DAHT PAHST KHOOT"
+        },
+        {
+          "nl": "Dat komt niet goed uit.",
+          "en": "That's not a good time.",
+          "say": "daht KOMT neet KHOOT OWT"
+        },
+        {
+          "nl": "verzetten · ik verzet",
+          "en": "to reschedule",
+          "say": "vur-ZET-tuh · ik vur-ZET"
+        },
+        {
+          "nl": "afzeggen · ik zeg af",
+          "en": "to cancel",
+          "say": "AHF-zekh-khuh · ik ZEKH … AHF"
+        },
+        {
+          "nl": "de agenda",
+          "en": "the calendar · the planner",
+          "say": "duh ah-KHEN-dah"
+        },
+        {
+          "nl": "vrij",
+          "en": "free · off",
+          "say": "VREY"
+        },
+        {
+          "nl": "de ochtend · de middag",
+          "en": "the morning · the afternoon",
+          "say": "duh OKH-tunt · duh MID-dahkh"
+        },
+        {
+          "nl": "kwart over · half · kwart voor",
+          "en": "quarter past · half (to) · quarter to",
+          "say": "KVAHRT OH-vur · HAHLF · KVAHRT VOHR"
+        },
+        {
+          "nl": "op tijd",
+          "en": "on time",
+          "say": "op TEYT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Tijden zeggen",
+      "en": "Saying times",
+      "paragraphs": [
+        "Dutch half points to the NEXT hour: half drie = 14:30 — half past TWO (halfway to three), not half past three! This trips up almost every English speaker.",
+        "kwart over twee = 14:15 · kwart voor drie = 14:45 · tien over twee = 14:10 · vijf voor half drie = 14:25.",
+        "Appointments and timetables use the 24-hour clock (14:30); in speech people usually just say half drie — morning or afternoon is clear from the situation.",
+        "Being on time (op tijd) matters a lot in the Netherlands — call if you're late or can't come."
+      ],
+      "examples": [
+        {
+          "nl": "De afspraak is om half drie.",
+          "en": "The appointment is at two thirty."
+        },
+        {
+          "nl": "Kan ik de afspraak verzetten?",
+          "en": "Can I reschedule the appointment?"
+        },
+        {
+          "nl": "Ik moet helaas afzeggen.",
+          "en": "Unfortunately I have to cancel."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bellen met de kapper",
+      "en": "Calling the hair salon",
+      "lines": [
+        {
+          "who": "kapper",
+          "nl": "Kapsalon Knip, goedemorgen.",
+          "en": "Hair salon Knip, good morning."
+        },
+        {
+          "who": "Yusuf",
+          "nl": "Goedemorgen, u spreekt met Yusuf. Kan ik een afspraak maken?",
+          "en": "Good morning, this is Yusuf. Can I make an appointment?"
+        },
+        {
+          "who": "kapper",
+          "nl": "Natuurlijk. Schikt dinsdagmiddag?",
+          "en": "Of course. Does Tuesday afternoon suit you?"
+        },
+        {
+          "who": "Yusuf",
+          "nl": "Dinsdag komt niet goed uit, dan werk ik. Kan het woensdag?",
+          "en": "Tuesday isn't a good time, I work then. Is Wednesday possible?"
+        },
+        {
+          "who": "kapper",
+          "nl": "Woensdag om kwart over vier?",
+          "en": "Wednesday at a quarter past four?"
+        },
+        {
+          "who": "Yusuf",
+          "nl": "Dat past goed.",
+          "en": "That works well."
+        },
+        {
+          "who": "kapper",
+          "nl": "Prima. Kunt u niet komen? Zeg dan een dag van tevoren af.",
+          "en": "Fine. If you can't come, please cancel a day in advance."
+        },
+        {
+          "who": "Yusuf",
+          "nl": "Doe ik. Dank u wel, tot woensdag!",
+          "en": "Will do. Thank you, see you Wednesday!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Yusuf belt de kapper.",
+          "a": true,
+          "en": "Yusuf calls the hair salon.",
+          "why": {
+            "nl": "Ja, Kapsalon Knip.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Dinsdag past goed voor Yusuf.",
+          "a": false,
+          "en": "Tuesday works for Yusuf.",
+          "why": {
+            "nl": "Nee, dinsdag werkt hij.",
+            "en": "No, he works on Tuesday."
+          }
+        },
+        {
+          "q": "De afspraak is woensdag om 16:15.",
+          "a": true,
+          "en": "The appointment is Wednesday at 4:15 PM.",
+          "why": {
+            "nl": "Ja, kwart over vier = 16:15.",
+            "en": "Yes, a quarter past four."
+          }
+        },
+        {
+          "q": "Afzeggen kan tot een uur van tevoren.",
+          "a": false,
+          "en": "You can cancel up to an hour in advance.",
+          "why": {
+            "nl": "Nee, een dag van tevoren.",
+            "en": "No, a day in advance."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe laat is het?",
+      "en": "What time is it?",
+      "items": [
+        {
+          "q": "half vier",
+          "options": [
+            "15:30",
+            "16:30",
+            "14:30"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Half vier = halverwege naar vier = 15:30 (3:30 PM).",
+            "en": "Half vier = half way to four = 3:30."
+          }
+        },
+        {
+          "q": "kwart over negen",
+          "options": [
+            "09:15",
+            "08:45",
+            "09:45"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kwart over negen = 09:15.",
+            "en": "9:15 AM."
+          }
+        },
+        {
+          "q": "kwart voor twaalf",
+          "options": [
+            "11:45",
+            "12:15",
+            "12:45"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kwart voor twaalf = 11:45.",
+            "en": "11:45."
+          }
+        },
+        {
+          "q": "tien over half acht",
+          "options": [
+            "07:40",
+            "08:40",
+            "07:20"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "half acht = 7:30, tien over = 7:40.",
+            "en": "7:30 + 10 min = 7:40."
+          }
+        },
+        {
+          "q": "vijf voor half elf",
+          "options": [
+            "10:25",
+            "11:25",
+            "10:35"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "half elf = 10:30, vijf voor = 10:25.",
+            "en": "10:30 − 5 min = 10:25."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "You want to see the doctor.",
+          "options": [
+            "Kan ik een afspraak maken?",
+            "Kan ik de afspraak afzeggen?",
+            "Dat past goed."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een afspraak maken.",
+            "en": "Making an appointment."
+          }
+        },
+        {
+          "q": "The time they offer is fine.",
+          "options": [
+            "Dat past goed.",
+            "Dat komt niet goed uit.",
+            "Ik zeg af."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dat past goed = that works.",
+            "en": "That works."
+          }
+        },
+        {
+          "q": "You need a different day.",
+          "options": [
+            "Kan ik de afspraak verzetten?",
+            "Kan ik een afspraak maken?",
+            "Schikt het?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "verzetten = to reschedule.",
+            "en": "reschedule = verzetten."
+          }
+        },
+        {
+          "q": "You can't come at all.",
+          "options": [
+            "Ik moet helaas afzeggen.",
+            "Ik kom op tijd.",
+            "Dat past goed."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "afzeggen = to cancel.",
+            "en": "cancel = afzeggen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "kan",
+            "ik",
+            "een",
+            "afspraak",
+            "maken"
+          ],
+          "a": [
+            "Kan ik een afspraak maken?"
+          ],
+          "en": "Can I make an appointment?"
+        },
+        {
+          "words": [
+            "dinsdag",
+            "komt",
+            "niet",
+            "goed",
+            "uit"
+          ],
+          "a": [
+            "Dinsdag komt niet goed uit."
+          ],
+          "en": "Tuesday isn't a good time."
+        },
+        {
+          "words": [
+            "ik",
+            "zeg",
+            "de",
+            "afspraak",
+            "af"
+          ],
+          "a": [
+            "Ik zeg de afspraak af."
+          ],
+          "en": "I'm canceling the appointment."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Call and ask for an appointment.",
+          "nl": "Goedemorgen, kan ik een afspraak maken?"
+        },
+        {
+          "prompt": "Say Thursday morning works well.",
+          "nl": "Donderdagochtend past goed."
+        },
+        {
+          "prompt": "Say you have to cancel, unfortunately.",
+          "nl": "Ik moet helaas afzeggen."
+        }
+      ]
+    }
+  ]
+}

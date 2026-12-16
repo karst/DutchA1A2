@@ -1,0 +1,303 @@
+{
+  "id": "t11-07",
+  "number": "11.7",
+  "nl": "Mijn week",
+  "en": "My week: routines and how often",
+  "goals": [
+    "Describe your routine: 's ochtends, na het werk, op maandag",
+    "Say how often: altijd, meestal, vaak, soms, bijna nooit, nooit, elke dag, twee keer per week",
+    "Place these words right after the verb"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "elke dag",
+          "en": "every day",
+          "say": "EL-kuh DAHKH"
+        },
+        {
+          "nl": "twee keer per week",
+          "en": "twice a week",
+          "say": "TVAY KAYR pur VAYK"
+        },
+        {
+          "nl": "bijna nooit",
+          "en": "almost never",
+          "say": "BEY-nah NOHYT"
+        },
+        {
+          "nl": "de boodschappen doen",
+          "en": "to do the groceries",
+          "say": "duh BOHT-skhahp-puh DOON"
+        },
+        {
+          "nl": "sporten",
+          "en": "to work out · to play sports",
+          "say": "SPOR-tuh"
+        },
+        {
+          "nl": "de sportschool",
+          "en": "the gym",
+          "say": "duh SPORT-skhohl"
+        },
+        {
+          "nl": "na het werk",
+          "en": "after work",
+          "say": "nah ut VERK"
+        },
+        {
+          "nl": "op maandag · op maandagen",
+          "en": "on Monday · on Mondays",
+          "say": "op MAAHN-dahkh"
+        },
+        {
+          "nl": "de wasmachine",
+          "en": "the washing machine",
+          "say": "duh VAHS-mah-shee-nuh"
+        },
+        {
+          "nl": "douchen",
+          "en": "to shower",
+          "say": "DOO-shuh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De week van Pim",
+      "en": "Pim's week",
+      "lines": [
+        {
+          "nl": "Pim staat elke dag om half zeven op.",
+          "en": "Pim gets up at six thirty every day."
+        },
+        {
+          "nl": "Hij doucht en drinkt altijd eerst een kop koffie.",
+          "en": "He showers and always has a cup of coffee first."
+        },
+        {
+          "nl": "Op maandag en woensdag werkt hij thuis.",
+          "en": "On Mondays and Wednesdays he works from home."
+        },
+        {
+          "nl": "Twee keer per week gaat hij na het werk naar de sportschool.",
+          "en": "Twice a week he goes to the gym after work."
+        },
+        {
+          "nl": "Boodschappen doet hij meestal op zaterdag.",
+          "en": "He usually does the groceries on Saturday."
+        },
+        {
+          "nl": "Hij kookt vaak, maar soms haalt hij pizza.",
+          "en": "He cooks often, but sometimes he gets pizza."
+        },
+        {
+          "nl": "Op zondag doet hij bijna nooit iets: dan rust hij.",
+          "en": "On Sundays he almost never does anything: then he rests."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe vaak?",
+      "en": "How often?",
+      "paragraphs": [
+        "From most to least: altijd · meestal · vaak · soms · bijna nooit · nooit.",
+        "These words go right after the verb: Hij kookt vaak. When the sentence starts with time, still after the verb + subject: Op zaterdag doet hij meestal boodschappen.",
+        "keer = time(s): één keer, twee keer per week, drie keer per dag.",
+        "op maandag = on Monday (one day) or every Monday; 's maandags also means every Monday."
+      ],
+      "examples": [
+        {
+          "nl": "Ik sport twee keer per week.",
+          "en": "I work out twice a week."
+        },
+        {
+          "nl": "Op vrijdag eten we meestal vis.",
+          "en": "On Fridays we usually eat fish."
+        },
+        {
+          "nl": "Hij komt bijna nooit te laat.",
+          "en": "He's almost never late."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Pim staat elke dag om 06:30 op.",
+          "a": true,
+          "en": "Pim gets up at 6:30 AM every day.",
+          "why": {
+            "nl": "Ja, half zeven.",
+            "en": "Yes, six thirty."
+          }
+        },
+        {
+          "q": "Pim werkt op dinsdag thuis.",
+          "a": false,
+          "en": "Pim works from home on Tuesday.",
+          "why": {
+            "nl": "Nee, op maandag en woensdag.",
+            "en": "No, Monday and Wednesday."
+          }
+        },
+        {
+          "q": "Pim sport drie keer per week.",
+          "a": false,
+          "en": "Pim works out three times a week.",
+          "why": {
+            "nl": "Nee, twee keer per week.",
+            "en": "No, twice."
+          }
+        },
+        {
+          "q": "Pim doet meestal op zaterdag boodschappen.",
+          "a": true,
+          "en": "Pim usually shops on Saturday.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Pim kookt nooit.",
+          "a": false,
+          "en": "Pim never cooks.",
+          "why": {
+            "nl": "Nee, hij kookt vaak.",
+            "en": "No, he cooks often."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat het woord?",
+      "en": "Where does the word go?",
+      "items": [
+        {
+          "options": [
+            "Ik drink altijd thee.",
+            "Ik altijd drink thee."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "altijd na het werkwoord.",
+            "en": "altijd after the verb."
+          }
+        },
+        {
+          "options": [
+            "Op zondag slaap ik vaak lang.",
+            "Op zondag ik slaap vaak lang."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werkwoord 2, dan ik, dan vaak.",
+            "en": "verb, subject, then vaak."
+          }
+        },
+        {
+          "options": [
+            "Wij gaan soms naar de film.",
+            "Wij soms gaan naar de film."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "soms na het werkwoord.",
+            "en": "soms after the verb."
+          }
+        },
+        {
+          "options": [
+            "Hij komt bijna nooit te laat.",
+            "Hij bijna nooit komt te laat."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bijna nooit na het werkwoord.",
+            "en": "after the verb."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "sport",
+            "twee",
+            "keer",
+            "per",
+            "week"
+          ],
+          "a": [
+            "Ik sport twee keer per week."
+          ],
+          "en": "I work out twice a week."
+        },
+        {
+          "words": [
+            "op",
+            "zaterdag",
+            "doe",
+            "ik",
+            "meestal",
+            "boodschappen"
+          ],
+          "a": [
+            "Op zaterdag doe ik meestal boodschappen."
+          ],
+          "en": "On Saturday I usually do the groceries."
+        },
+        {
+          "words": [
+            "hij",
+            "kookt",
+            "vaak"
+          ],
+          "a": [
+            "Hij kookt vaak."
+          ],
+          "en": "He cooks often."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you do every day.",
+          "nl": "Elke dag drink ik koffie."
+        },
+        {
+          "prompt": "Say how often you work out.",
+          "nl": "Ik sport twee keer per week."
+        },
+        {
+          "prompt": "Say what you usually do on Sunday.",
+          "nl": "Op zondag rust ik meestal."
+        }
+      ]
+    }
+  ]
+}

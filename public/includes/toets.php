@@ -30,6 +30,7 @@ page_start($test['nl'], [
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/toets.css'],
     'scripts' => ['/assets/js/toets.js'],
+    'unlock'  => class_unlock($theme),
 ]);
 ?>
   <main id="main">

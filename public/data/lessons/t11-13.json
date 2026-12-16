@@ -1,0 +1,264 @@
+{
+  "id": "t11-13",
+  "number": "11.13",
+  "nl": "Luisteren: een voicemail",
+  "en": "Listening: understanding a voicemail",
+  "goals": [
+    "Understand who calls, why, and what you have to do",
+    "Catch names, times and numbers in a message",
+    "Leave a short voicemail yourself"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de voicemail",
+          "en": "the voicemail",
+          "say": "duh VOYS-mayl"
+        },
+        {
+          "nl": "inspreken",
+          "en": "to leave a (voice) message",
+          "say": "IN-spray-kuh"
+        },
+        {
+          "nl": "terugbellen",
+          "en": "to call back",
+          "say": "tuh-RUHKH-bel-luh"
+        },
+        {
+          "nl": "het nummer",
+          "en": "the number",
+          "say": "ut NUM-mur"
+        },
+        {
+          "nl": "bereikbaar",
+          "en": "reachable · available",
+          "say": "buh-REYK-baahr"
+        },
+        {
+          "nl": "Met …",
+          "en": "This is … (on the phone)",
+          "say": "MET"
+        },
+        {
+          "nl": "Ik bel over …",
+          "en": "I'm calling about …",
+          "say": "ik BEL OH-vur"
+        },
+        {
+          "nl": "Wilt u mij terugbellen?",
+          "en": "Would you call me back?",
+          "say": "VILT ew mey tuh-RUHKH-bel-luh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wat hoor je in een voicemail?",
+      "en": "What's in a voicemail?",
+      "paragraphs": [
+        "Most voicemails go: greeting + Met [name] (+ company) + Ik bel over … + what they want + phone number + bye.",
+        "Listen for: WHO (Met …), WHY (Ik bel over …), WHAT TO DO (Wilt u terugbellen? / U hoeft niets te doen), WHEN and the NUMBER.",
+        "Dutch phone numbers are said in pairs or one by one: 06 12 34 56 78 = nul zes, twaalf, vierendertig, zesenvijftig, achtenzeventig (or digit by digit).",
+        "The site's listening clips use the Dutch voice; replay them as often as you like."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Drie voicemails",
+      "en": "Three voicemails",
+      "lines": [
+        {
+          "nl": "Goedemiddag, met Maaike van de tandartspraktijk. Ik bel over uw afspraak van donderdag. De tandarts is ziek. Wilt u ons terugbellen voor een nieuwe afspraak? Dank u wel.",
+          "en": "Good afternoon, this is Maaike from the dentist's office. I'm calling about your appointment on Thursday. The dentist is sick. Would you call us back for a new appointment? Thank you."
+        },
+        {
+          "nl": "Hoi, met Bart. Ik kom vanavond iets later, om acht uur. Ik neem de taart mee! Tot straks.",
+          "en": "Hi, it's Bart. I'm coming a bit later tonight, at eight. I'll bring the cake! See you later."
+        },
+        {
+          "nl": "Goedemorgen, met de garage. Uw auto is klaar. U kunt hem vanaf vier uur ophalen. U hoeft niet terug te bellen.",
+          "en": "Good morning, this is the garage. Your car is ready. You can pick it up from four o'clock. You don't have to call back."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De tandarts is ziek.",
+          "a": true,
+          "en": "The dentist is sick.",
+          "why": {
+            "nl": "Ja, daarom moet de afspraak verzet worden.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je moet de tandartspraktijk terugbellen.",
+          "a": true,
+          "en": "You have to call the dentist's office back.",
+          "why": {
+            "nl": "Ja: 'Wilt u ons terugbellen?'",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Bart komt vanavond om zeven uur.",
+          "a": false,
+          "en": "Bart comes at seven tonight.",
+          "why": {
+            "nl": "Nee, om acht uur — iets later.",
+            "en": "No, at eight."
+          }
+        },
+        {
+          "q": "Bart neemt de taart mee.",
+          "a": true,
+          "en": "Bart brings the cake.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je moet de garage terugbellen.",
+          "a": false,
+          "en": "You have to call the garage back.",
+          "why": {
+            "nl": "Nee: 'U hoeft niet terug te bellen.'",
+            "en": "No, you don't have to."
+          }
+        },
+        {
+          "q": "De auto kun je vanaf vier uur ophalen.",
+          "a": true,
+          "en": "You can pick up the car from four.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Ik bel over uw afspraak.",
+          "options": [
+            "Ik bel over uw afspraak.",
+            "Ik bel over uw auto.",
+            "Ik bel u terug."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Wilt u mij terugbellen?",
+          "options": [
+            "Wilt u mij terugbellen?",
+            "Wilt u mij helpen?",
+            "Wilt u een afspraak?"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "nul zes, twaalf, vierendertig, zesenvijftig, achtenzeventig",
+          "options": [
+            "06 12 34 56 78",
+            "06 21 43 65 87",
+            "06 12 43 56 87"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "U hoeft niet terug te bellen.",
+          "options": [
+            "U moet terugbellen.",
+            "U hoeft niet terug te bellen.",
+            "U kunt niet bellen."
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat moet je doen?",
+      "en": "What do you have to do?",
+      "items": [
+        {
+          "q": "'Wilt u ons terugbellen?'",
+          "options": [
+            "Call them back",
+            "Nothing",
+            "Go there now"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "terugbellen = call back.",
+            "en": "Call back."
+          }
+        },
+        {
+          "q": "'U hoeft niets te doen.'",
+          "options": [
+            "Nothing",
+            "Call back",
+            "Send an e-mail"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niets hoeven te doen = nothing to do.",
+            "en": "Nothing."
+          }
+        },
+        {
+          "q": "'U kunt uw fiets vanaf drie uur ophalen.'",
+          "options": [
+            "Pick up the bike from 3 o'clock",
+            "Bring the bike at 3",
+            "Call at 3"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ophalen = pick up.",
+            "en": "pick up = ophalen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Leave a voicemail: say who you are and that you're calling about the appointment.",
+          "nl": "Hallo, met Sam. Ik bel over de afspraak van morgen."
+        },
+        {
+          "prompt": "Ask them to call you back.",
+          "nl": "Wilt u mij terugbellen?"
+        },
+        {
+          "prompt": "End the voicemail politely.",
+          "nl": "Dank u wel, tot ziens."
+        }
+      ]
+    }
+  ]
+}

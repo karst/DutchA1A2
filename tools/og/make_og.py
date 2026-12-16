@@ -116,6 +116,8 @@ def main():
          "A new Dutch crossword every time, made from the words you know. English clue, Dutch answer.", "IJS", "clover4", ("pc", "onpc"))
     card("cijfers", "Cijfers · Grades", "Cijferlijst",
          "Your grades for every quiz (SO), test (toets) and exam, from 1 to 10 — with the weighted average.", "7,5", "clover4", ("tc", "ontc"))
+    card("a2", "A2 · Basis · Elementary", "A2 — alle thema's",
+         "Work, home, health, agencies, school and everyday life — the next step after A1.", "A2", "sunny", ("tc", "ontc"))
     card("a1", "A1 · Beginner · Starter", "Alle thema's",
          "Every A1 theme in one place — open a theme and pick up where you left off.", "A1", "cookie9")
     for theme in themes["themes"]:

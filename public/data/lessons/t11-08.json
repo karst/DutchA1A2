@@ -1,0 +1,255 @@
+{
+  "id": "t11-08",
+  "number": "11.8",
+  "nl": "Ui, eu, ij en de klemtoon",
+  "en": "Sounds review and stress in long words",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Hear and say ui, eu and ij/ei clearly",
+    "Find the stressed syllable in longer words",
+    "Know that compounds stress the first part: SPORTschool"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Drie lastige klanken",
+      "en": "Three tricky sounds",
+      "paragraphs": [
+        "ui (huis, uit, buiten): start like the 'u' in 'up' with rounded lips, glide to 'ee'. Not 'ow' and not 'oi'.",
+        "eu (neus, deur, leuk): like the vowel in French 'deux' — say 'ay' with round lips. No r-sound in it.",
+        "ij and ei sound the same (wijn, trein): close to English 'ay' in 'day', a bit more open.",
+        "Stress (klemtoon): most Dutch words stress the first syllable (WINkel, KOken). Words starting with be-, ge-, ver- stress the next part: beTAlen, geZELlig, verHUIzen.",
+        "Compounds stress the first word: SPORTschool, BOODschappen, KAPsalon."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "huis",
+          "en": "house"
+        },
+        {
+          "nl": "buiten",
+          "en": "outside"
+        },
+        {
+          "nl": "neus",
+          "en": "nose"
+        },
+        {
+          "nl": "deur",
+          "en": "door"
+        },
+        {
+          "nl": "leuk",
+          "en": "fun"
+        },
+        {
+          "nl": "trein",
+          "en": "train"
+        },
+        {
+          "nl": "wijn",
+          "en": "wine"
+        },
+        {
+          "nl": "betalen",
+          "en": "to pay"
+        },
+        {
+          "nl": "verhuizen",
+          "en": "to move house"
+        },
+        {
+          "nl": "sportschool",
+          "en": "gym"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke klank hoor je?",
+      "en": "Which sound do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "huis",
+          "options": [
+            "ui",
+            "eu",
+            "ij"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "deur",
+          "options": [
+            "ui",
+            "eu",
+            "ij"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "wijn",
+          "options": [
+            "ui",
+            "eu",
+            "ij"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "buiten",
+          "options": [
+            "ui",
+            "eu",
+            "ij"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "leuk",
+          "options": [
+            "ui",
+            "eu",
+            "ij"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "trein",
+          "options": [
+            "ui",
+            "eu",
+            "ei/ij"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar is de klemtoon?",
+      "en": "Where's the stress?",
+      "items": [
+        {
+          "q": "betalen",
+          "options": [
+            "BEtalen",
+            "beTAlen",
+            "betaLEN"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "be- krijgt geen klemtoon: beTAlen.",
+            "en": "be- is unstressed."
+          }
+        },
+        {
+          "q": "winkel",
+          "options": [
+            "WINkel",
+            "winKEL"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meestal de eerste lettergreep.",
+            "en": "Usually the first syllable."
+          }
+        },
+        {
+          "q": "sportschool",
+          "options": [
+            "SPORTschool",
+            "sportSCHOOL"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Samenstelling: het eerste deel.",
+            "en": "Compound: first part."
+          }
+        },
+        {
+          "q": "vergeten",
+          "options": [
+            "VERgeten",
+            "verGEten"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ver- krijgt geen klemtoon.",
+            "en": "ver- is unstressed."
+          }
+        },
+        {
+          "q": "afspraak",
+          "options": [
+            "AFspraak",
+            "afSPRAAK"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "af- krijgt de klemtoon (net als bij afspreken).",
+            "en": "af- is stressed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "huis",
+          "hint": "house"
+        },
+        {
+          "a": "deur",
+          "hint": "door"
+        },
+        {
+          "a": "wijn",
+          "hint": "wine"
+        },
+        {
+          "a": "buiten",
+          "hint": "outside"
+        },
+        {
+          "a": "leuk",
+          "hint": "fun"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: the door of the house.",
+          "nl": "de deur van het huis"
+        },
+        {
+          "prompt": "Say: a glass of wine on the train.",
+          "nl": "een glas wijn in de trein"
+        },
+        {
+          "prompt": "Say: I'm moving next week.",
+          "nl": "Ik verhuis volgende week."
+        }
+      ]
+    }
+  ]
+}

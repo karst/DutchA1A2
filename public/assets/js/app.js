@@ -259,6 +259,40 @@
      existed counts as fully correct. Everything is derived, so merging/importing can't double-count. */
   const POINTS_KEY = "leernl-punten";
   const PDATA = (() => { try { return JSON.parse(document.querySelector('meta[name="leernl-punten"]').content); } catch { return null; } })();
+  /* ---------------- Grades (SO / toets / examen) ----------------
+     Dutch 1,0–10,0: linear from 1 to 5,5 below the pass mark, from 5,5 to 10 above it; a fail never shows 5,5.
+     The grade of a test = its best number right (points slot 0 of the test id), so redoing can only raise it. */
+  const grades = {
+    grade(right, n, pass) {
+      const p = n ? right / n : 0;
+      let g = p < pass ? 1 + 4.5 * (p / pass) : 5.5 + 4.5 * ((p - pass) / (1 - pass));
+      g = Math.round(g * 10) / 10;
+      return p < pass ? Math.min(g, 5.4) : g;
+    },
+    fmt: (g) => g.toFixed(1).replace(".", ","),
+    // ≤4,0 dark red · 4,1–5,4 red · 5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green
+    cls(g) { return g <= 4 ? "grade--darkred" : g < 5.5 ? "grade--red" : g < 6 ? "grade--orange" : g < 8 ? "grade--yellow" : g < 10 ? "grade--green" : "grade--darkgreen"; },
+    best(id) {   // null = never tried (reads the points storage directly: also used while `points` itself starts up)
+      let st = {}; try { st = JSON.parse(localStorage.getItem(POINTS_KEY)) || {}; } catch {}
+      const a = (st.awarded || {})[id]; return a && 0 in a ? Number(a[0]) || 0 : null;
+    },
+    // weighted average of one level (SO 1×, toets 3×, examen 5×) → { avg, count } (avg null without grades)
+    average(level) {
+      let sum = 0, w = 0, count = 0;
+      ((PDATA && PDATA.tests) || []).filter((t) => t.level === level).forEach((t) => {
+        const b = grades.best(t.id);
+        if (b === null) return;
+        sum += grades.grade(b, t.n, t.pass) * t.w; w += t.w; count++;
+      });
+      return { avg: w ? Math.round((sum / w) * 10) / 10 : null, count };
+    },
+    // A class is passed when its examen has a grade and the level average is 5,5 or higher (opens the next class)
+    classPassed(level) {
+      const exam = ((PDATA && PDATA.tests) || []).find((t) => t.level === level && t.kind === "examen");
+      const a = grades.average(level);
+      return !!exam && grades.best(exam.id) !== null && a.avg !== null && a.avg >= 5.5;
+    },
+  };
   const points = (() => {
     const read = () => { try { return JSON.parse(localStorage.getItem(POINTS_KEY)) || {}; } catch { return {}; } };
     const write = (s) => { try { localStorage.setItem(POINTS_KEY, JSON.stringify(s)); } catch {} };
@@ -287,7 +321,8 @@
     const byId = (id) => MS.find((m) => m.id === id);
     const have = (m, s, t) => (m.track ? sum(s, m.track) : t);
     // reached by points right now (without forcing / having been reached before)
-    const reached = (m, s = state(), t = total(s)) => (m.test ? progress.done(m.test) : have(m, s, t) >= m.points);   // test badges: passed
+    // test badges: passed · class milestones (e.g. A2): the previous class passed · others: points
+    const reached = (m, s = state(), t = total(s)) => (m.test ? progress.done(m.test) : m.class ? grades.classPassed(m.class) : have(m, s, t) >= m.points);
     // open = forced, reached before (stays open when thresholds move), or reached now
     const unlocked = (id, s = state(), t = total(s)) => {
       const m = byId(id);
@@ -357,18 +392,20 @@
       let badge = el.querySelector(":scope > .lock-badge");
       if (!open) {
         const n = points.need(id, t);
+        const isClass = !!(m && m.class);
         if (el.tagName === "A" && el.hasAttribute("href")) { el.dataset.href = el.getAttribute("href"); el.removeAttribute("href"); }
         if (el.tagName === "BUTTON") el.disabled = true;
         el.setAttribute("aria-disabled", "true");
-        el.title = `Op slot — nog ${n} punten · Locked — ${n} more points`;
+        el.title = isClass ? `Op slot — rond ${m.class} af met gemiddeld 5,5 · Locked — finish ${m.class} with an average of 5.5` : `Op slot — nog ${n} punten · Locked — ${n} more points`;
         if (!badge) { badge = document.createElement("span"); badge.className = "lock-badge label-medium"; el.append(badge); }
-        badge.innerHTML = `${iconSvg("lock")}<span>${n.toLocaleString("nl-NL")}</span>`;
+        badge.innerHTML = isClass ? `${iconSvg("lock")}<span>${m.class} ≥ 5,5</span>` : `${iconSvg("lock")}<span>${n.toLocaleString("nl-NL")}</span>`;
         if (!el.dataset.lockBound) {
           el.dataset.lockBound = "1";
           el.addEventListener("click", (e) => {
             if (!el.classList.contains("is-locked")) return;
             e.preventDefault(); e.stopImmediatePropagation();
-            toast(`${m ? m.nl : "Dit"} opent bij ${m ? m.points : "?"} punten — nog ${points.need(id)} te gaan · Opens at ${m ? m.points : "?"} points.`);
+            if (m && m.class) toast(`${m.nl} opent als je ${m.class} afrondt met gemiddeld 5,5 of hoger · Opens when you finish ${m.class} with an average of 5.5+.`);
+            else toast(`${m ? m.nl : "Dit"} opent bij ${m ? m.points : "?"} punten — nog ${points.need(id)} te gaan · Opens at ${m ? m.points : "?"} points.`);
           }, true);
         }
       } else {
@@ -386,6 +423,22 @@
     const id = document.body.dataset.unlockPage;
     if (!id || !PDATA || points.unlocked(id)) return;
     const m = points.byId(id), t = points.total(), n = points.need(id, t);
+    if (m && m.class) {   // a class (A2) opens when the previous class is passed: examen taken + average ≥ 5,5
+      const a = grades.average(m.class);
+      const main = document.createElement("main");
+      main.id = "main"; main.className = "locked-page";
+      main.innerHTML = `<div class="container"><div class="card lock-card locked-page__card">
+        <div class="lock-card__icon" aria-hidden="true">${iconSvg("lock")}</div>
+        <h1 class="headline-small"><span lang="nl">${m.nl} is nog op slot</span> <span class="en title-medium">· ${m.en} is still locked</span></h1>
+        <p class="body-large" lang="nl">Rond eerst ${m.class} af: maak het examen ${m.class} en haal gemiddeld een 5,5 of hoger.${a.avg !== null ? ` Je gemiddelde nu: <b>${grades.fmt(a.avg)}</b>.` : ""}</p>
+        <p class="body-medium en">Finish ${m.class} first: take the ${m.class} exam and get an average of 5.5 or higher in your cijferlijst. Redo any SO or toets to raise it.</p>
+        <div class="lock-card__actions">
+          <a class="btn btn--filled state-layer" href="/cijfers">${iconSvg("grading")} Cijferlijst · Grades</a>
+          <a class="btn btn--text state-layer" href="/a1">${iconSvg("school")} Naar ${m.class} · To ${m.class}</a>
+        </div></div></div>`;
+      document.getElementById("main").replaceWith(main);
+      return;
+    }
     const pct = m ? Math.min(100, Math.round((t / m.points) * 100)) : 0;
     const main = document.createElement("main");
     main.id = "main"; main.className = "locked-page";
@@ -408,7 +461,7 @@
     const box = document.querySelector("[data-milestones]");
     if (!box) return;
     const ms = points.milestones;
-    const main = ms.filter((m) => !m.track && !m.test);
+    const main = ms.filter((m) => !m.track && !m.test && !m.class);
     const next = main.find((m) => !points.unlocked(m.id, s, t));
     const prevPts = next ? Math.max(0, ...main.filter((m) => m.points < next.points).map((m) => m.points)) : 0;
     const pct = next ? Math.round(((t - prevPts) / Math.max(1, next.points - prevPts)) * 100) : 100;
@@ -425,7 +478,7 @@
       return `<li class="ms-item ms-item--${m.kind}${open ? " is-open" : ""}">
         <span class="ms-item__icon">${iconSvg(open ? KIND_ICON[m.kind] || "star" : "lock")}</span>
         <span class="ms-item__text"><b class="title-small" lang="nl">${m.nl}</b><span class="body-small en">${m.en} — ${m.desc || ""}</span></span>
-        <span class="ms-item__pts label-large">${open ? iconSvg("check") : m.test ? `${iconSvg("school")}<small>${whereNl(m)}</small>` : `${m.estimated ? "≈ " : ""}${fmt(m.points)}${m.track ? `<small>${whereNl(m)}</small>` : m.theme ? `<small>${whereNl(m)}</small>` : ""}`}</span>${go}</li>`;
+        <span class="ms-item__pts label-large">${open ? iconSvg("check") : m.test ? `${iconSvg("school")}<small>${whereNl(m)}</small>` : m.class ? `${iconSvg("grading")}<small>${m.class} ≥ 5,5</small>` : `${m.estimated ? "≈ " : ""}${fmt(m.points)}${m.track ? `<small>${whereNl(m)}</small>` : m.theme ? `<small>${whereNl(m)}</small>` : ""}`}</span>${go}</li>`;
     }).join("");
     const pals = [["standaard", "Standaard", "Standard"], ...Object.entries(PALETTES).filter(([id]) => points.unlocked(id, s, t)).map(([id, v]) => [v, points.byId(id).nl.replace("Kleur: ", ""), points.byId(id).en.replace("Colour theme: ", "")])];
     const picker = `<div class="card ms-palette"><p class="label-large">${iconSvg("palette")} Kleuren · Colours</p>
@@ -438,37 +491,6 @@
     }));
   }
 
-  /* ---------------- Grades (SO / toets / examen) ----------------
-     Dutch 1,0–10,0: linear from 1 to 5,5 below the pass mark, from 5,5 to 10 above it; a fail never shows 5,5.
-     The grade of a test = its best number right (points slot 0 of the test id), so redoing can only raise it. */
-  const grades = {
-    grade(right, n, pass) {
-      const p = n ? right / n : 0;
-      let g = p < pass ? 1 + 4.5 * (p / pass) : 5.5 + 4.5 * ((p - pass) / (1 - pass));
-      g = Math.round(g * 10) / 10;
-      return p < pass ? Math.min(g, 5.4) : g;
-    },
-    fmt: (g) => g.toFixed(1).replace(".", ","),
-    // ≤4,0 dark red · 4,1–5,4 red · 5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green
-    cls(g) { return g <= 4 ? "grade--darkred" : g < 5.5 ? "grade--red" : g < 6 ? "grade--orange" : g < 8 ? "grade--yellow" : g < 10 ? "grade--green" : "grade--darkgreen"; },
-    best(id) { const a = (points.state().awarded || {})[id]; return a && 0 in a ? Number(a[0]) || 0 : null; },   // null = never tried
-    // weighted average of one level (SO 1×, toets 3×, examen 5×) → { avg, count } (avg null without grades)
-    average(level) {
-      let sum = 0, w = 0, count = 0;
-      ((PDATA && PDATA.tests) || []).filter((t) => t.level === level).forEach((t) => {
-        const b = grades.best(t.id);
-        if (b === null) return;
-        sum += grades.grade(b, t.n, t.pass) * t.w; w += t.w; count++;
-      });
-      return { avg: w ? Math.round((sum / w) * 10) / 10 : null, count };
-    },
-    // A class is passed when its examen has a grade and the level average is 5,5 or higher (opens the next class)
-    classPassed(level) {
-      const exam = ((PDATA && PDATA.tests) || []).find((t) => t.level === level && t.kind === "examen");
-      const a = grades.average(level);
-      return !!exam && grades.best(exam.id) !== null && a.avg !== null && a.avg >= 5.5;
-    },
-  };
   // Home page: tiny average under each class card ([data-level-avg="A1"])
   function paintLevelAverages() {
     document.querySelectorAll("[data-level-avg]").forEach((el) => {

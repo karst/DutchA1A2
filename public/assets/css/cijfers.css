@@ -28,3 +28,7 @@
   .cijfers-row__text { grid-column: 1; grid-row: 1; }
   .cijfers-row__grade { grid-row: 1; }
 }
+.cijfers-level { display: grid; gap: 20px; }
+.cijfers-level + .cijfers-level { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--md-sys-color-outline-variant); }
+.cijfers-level.is-locked { opacity: .65; }
+.cijfers-level > .lock-badge { justify-self: start; }

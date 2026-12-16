@@ -1,5 +1,5 @@
 {
-  "_readme": "Points: 10 per correct answer (best round per exercise counts) + `lessonBonus` per finished lesson; lessons finished before points existed count as fully correct. A milestone opens at fixed `points`, or at a share of a theme in the A1 path (`theme` + `share`: all earlier themes plus that share of this theme, computed in layout.php from the real lessons, estimated for themes that aren't built yet via data/boek.json), or at a share of a side track's own points (`track` + `share`, e.g. the review track), or when a SO/toets is passed (`test`: its id in themes.json; shown at the end of that theme). Once a milestone has been reached it stays open, even if thresholds move. `kind`: game | mode | review | palette | badge. Never remove or rename an id (devices store them); add new ones.",
+  "_readme": "Points: 10 per correct answer (best round per exercise counts) + `lessonBonus` per finished lesson; lessons finished before points existed count as fully correct. A milestone opens at fixed `points`, or at a share of a theme in the A1 path (`theme` + `share`: all earlier themes plus that share of this theme, computed in layout.php from the real lessons, estimated for themes that aren't built yet via data/boek.json), or at a share of a side track's own points (`track` + `share`, e.g. the review track), or when a SO/toets is passed (`test`: its id in themes.json; shown at the end of that theme). Once a milestone has been reached it stays open, even if thresholds move. `kind`: game | mode | review | palette | badge. Never remove or rename an id (devices store them); add new ones. `class`: a whole class (A2) that opens when the previous class is passed — its examen taken and the weighted average 5,5 or higher (app.js grades.classPassed).",
   "pointsPerAnswer": 10,
   "lessonBonus": 50,
   "milestones": [
@@ -200,6 +200,15 @@
       "nl": "Toets A1 · 1 gehaald",
       "en": "A1 test 1 passed",
       "desc": "A 5.5 or higher on the test about Thema 1 to 3."
+    },
+    {
+      "id": "a2",
+      "class": "A1",
+      "kind": "mode",
+      "nl": "A2 · Basis",
+      "en": "Level A2",
+      "desc": "Finish A1: take the A1 exam and get an average of 5.5 or higher.",
+      "href": "/a2"
     }
   ]
 }

@@ -8,14 +8,18 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $themes = load_json('themes.json') ?? ['themes' => []];
-$boek   = load_json('boek.json') ?? ['themes' => []];
 $built  = [];
 foreach ($themes['themes'] as $t) { $built[(string) $t['id']] = $t; }
 
-// Planned tests per level: a SO after every theme, a toets after a third and two thirds, an exam at the end.
-$plan = ['toets' => [3 => 'Toets A1 · 1', 5 => 'Toets A1 · 2'], 'examen' => [8 => 'Examen A1']];
+// Per class: its outline and the planned tests — a SO after every theme, a toets after a third and two thirds, an exam at the end.
+$levels = [
+    'A1' => ['boek' => load_json('boek.json') ?? ['themes' => []], 'plan' => ['toets' => [3 => 'Toets A1 · 1', 5 => 'Toets A1 · 2'], 'examen' => [8 => 'Examen A1']]],
+    'A2' => ['boek' => load_json('boek-a2.json') ?? ['themes' => []], 'plan' => ['toets' => [13 => 'Toets A2 · 1', 15 => 'Toets A2 · 2'], 'examen' => [18 => 'Examen A2']]],
+];
 $rows = [];   // theme id => list of rows
-foreach ($boek['themes'] as $bt) {
+foreach ($levels as $lv => $L) {
+$plan = $L['plan'];
+foreach ($L['boek']['themes'] as $bt) {
     $tid = (string) $bt['id'];
     $have = [];
     foreach (($built[$tid]['lessons'] ?? []) as $l) {
@@ -29,9 +33,10 @@ foreach ($boek['themes'] as $bt) {
     }
     foreach (['toets', 'examen'] as $k) {
         if (isset($plan[$k][(int) $tid]) && empty($have[$k])) {
-            $rows[$tid][] = ['kind' => $k, 'nl' => $plan[$k][(int) $tid], 'en' => $k === 'examen' ? 'Final exam of A1 — all eight themes' : 'Test — everything up to Thema ' . $tid, 'soon' => true];
+            $rows[$tid][] = ['kind' => $k, 'nl' => $plan[$k][(int) $tid], 'en' => $k === 'examen' ? "Final exam of $lv — all eight themes" : 'Test — everything up to Thema ' . $tid, 'soon' => true];
         }
     }
+}
 }
 $kindLabel = ['so' => 'SO', 'toets' => 'Toets', 'examen' => 'Examen'];
 
@@ -54,14 +59,6 @@ page_start('Cijferlijst · Grades', [
     </section>
 
     <div class="container lesson-body cijfers" id="cijfers">
-      <section class="card cijfers-avg" aria-live="polite">
-        <div class="cijfers-avg__grade grade-chip" data-avg>—</div>
-        <div class="cijfers-avg__body">
-          <p class="label-large eyebrow">A1 · Gemiddelde · Average</p>
-          <p class="headline-small" lang="nl" data-avg-nl>Nog geen cijfers</p>
-          <p class="body-medium en" data-avg-en>Do a SO or toets — your grade shows up here.</p>
-        </div>
-      </section>
 
       <section class="card cijfers-how">
         <h2 class="title-large"><span lang="nl">Hoe werkt het?</span> <span class="en title-medium">· How it works</span></h2>
@@ -76,9 +73,19 @@ page_start('Cijferlijst · Grades', [
         </p>
       </section>
 
-<?php foreach ($boek['themes'] as $bt): $tid = (string) $bt['id']; ?>
+<?php foreach ($levels as $lv => $L): ?>
+      <div class="cijfers-level" data-level="<?= h($lv) ?>"<?= $lv === 'A2' ? ' data-unlock="a2"' : '' ?>>
+      <section class="card cijfers-avg" aria-live="polite">
+        <div class="cijfers-avg__grade grade-chip" data-avg>—</div>
+        <div class="cijfers-avg__body">
+          <p class="label-large eyebrow"><?= h($lv) ?> · Gemiddelde · Average</p>
+          <p class="headline-small" lang="nl" data-avg-nl><?= $lv === 'A2' ? 'Opent na A1' : 'Nog geen cijfers' ?></p>
+          <p class="body-medium en" data-avg-en><?= $lv === 'A2' ? 'A2 opens when you finish A1 with an average of 5.5 or higher.' : 'Do a SO or toets — your grade shows up here.' ?></p>
+        </div>
+      </section>
+<?php foreach ($L['boek']['themes'] as $bt): $tid = (string) $bt['id']; ?>
       <section class="cijfers-theme">
-        <h2 class="title-large"><span class="label-large eyebrow">Thema <?= h($tid) ?></span> <span lang="nl"><?= h($bt['nl']) ?></span></h2>
+        <h2 class="title-large"><span class="label-large eyebrow"><?= h($lv) ?> · Thema <?= h($tid) ?></span> <span lang="nl"><?= h($bt['nl']) ?></span></h2>
         <ul class="cijfers-list" role="list">
 <?php foreach ($rows[$tid] ?? [] as $r): $w = test_weight($r['kind']); ?>
 <?php if (!empty($r['soon'])): ?>
@@ -99,6 +106,8 @@ page_start('Cijferlijst · Grades', [
 <?php endforeach; ?>
         </ul>
       </section>
+<?php endforeach; ?>
+      </div>
 <?php endforeach; ?>
       <p class="lesson-list__foot body-medium">Your grades stay only in this browser — they travel with your points in the progress file.
         <a class="btn btn--text btn--sm state-layer" href="/voortgang"><?= icon('devices') ?> Naar een ander apparaat · To another device</a></p>

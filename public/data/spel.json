@@ -1537,6 +1537,60 @@
       "nl": "geld",
       "en": "money",
       "lesson": "t4-15"
+    },
+    {
+      "nl": "al",
+      "en": "already",
+      "lesson": "t11-01"
+    },
+    {
+      "nl": "sta",
+      "en": "stand",
+      "lesson": "t11-03",
+      "gloss": "stand (get)"
+    },
+    {
+      "nl": "om",
+      "en": "at",
+      "lesson": "t11-03"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven",
+      "lesson": "t11-03"
+    },
+    {
+      "nl": "uur",
+      "en": "o'clock",
+      "lesson": "t11-03",
+      "gloss": "hour"
+    },
+    {
+      "nl": "neem",
+      "en": "take",
+      "lesson": "t11-03"
+    },
+    {
+      "nl": "mee",
+      "en": "along",
+      "lesson": "t11-03"
+    },
+    {
+      "nl": "moet",
+      "en": "must",
+      "lesson": "t11-05",
+      "gloss": "have to"
+    },
+    {
+      "nl": "parkeren",
+      "en": "park",
+      "lesson": "t11-05"
+    },
+    {
+      "nl": "zin",
+      "en": "desire",
+      "lesson": "t11-12",
+      "gloss": "feeling like"
     }
   ],
   "templates": [
@@ -2407,6 +2461,119 @@
         "I pay by card because I don't have any money."
       ],
       "note": "want = because; after want the word order stays normal."
+    },
+    {
+      "nl": "Ik bel je morgen op.",
+      "en": "I will call you tomorrow.",
+      "alt": [
+        "I'll call you tomorrow.",
+        "I call you tomorrow."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "opbellen",
+          "to call (on the phone)"
+        ]
+      ],
+      "note": "opbellen is a separable verb: bel … op."
+    },
+    {
+      "nl": "Morgen ga ik naar {place}.",
+      "en": "Tomorrow I am going to {place}.",
+      "alt": [
+        "Tomorrow I'm going to {place}.",
+        "Tomorrow I go to {place}.",
+        "I am going to {place} tomorrow.",
+        "I'm going to {place} tomorrow."
+      ],
+      "note": "Morgen first, then the verb (ga), then ik — the verb stays in place 2."
+    },
+    {
+      "nl": "Ik sta om zeven uur op.",
+      "en": "I get up at seven o'clock.",
+      "alt": [
+        "I get up at seven.",
+        "I get up at 7 o'clock.",
+        "I get up at 7."
+      ],
+      "sep": [
+        [
+          1,
+          5,
+          "opstaan",
+          "to get up"
+        ]
+      ],
+      "note": "opstaan is a separable verb: sta … op."
+    },
+    {
+      "nl": "Neem je een {thing} mee?",
+      "en": "Are you bringing a {thing}?",
+      "alt": [
+        "Do you bring a {thing}?",
+        "Will you bring a {thing}?",
+        "Are you taking a {thing}?"
+      ],
+      "sep": [
+        [
+          0,
+          4,
+          "meenemen",
+          "to bring along"
+        ]
+      ],
+      "note": "meenemen is a separable verb: neem … mee."
+    },
+    {
+      "nl": "Ik moet morgen werken.",
+      "en": "I have to work tomorrow.",
+      "alt": [
+        "I must work tomorrow.",
+        "Tomorrow I have to work."
+      ],
+      "note": "moeten + a second verb at the end."
+    },
+    {
+      "nl": "Hier mag je niet parkeren.",
+      "en": "You can't park here.",
+      "alt": [
+        "You cannot park here.",
+        "You may not park here.",
+        "You are not allowed to park here.",
+        "You're not allowed to park here."
+      ],
+      "note": "Literally: here may you not park."
+    },
+    {
+      "nl": "Ik heb gisteren gewerkt.",
+      "en": "I worked yesterday.",
+      "alt": [
+        "Yesterday I worked.",
+        "I have worked yesterday."
+      ],
+      "note": "hebben + ge…t: the participle goes to the end."
+    },
+    {
+      "nl": "Ik woon al twee jaar in {place}.",
+      "en": "I have lived in {place} for two years.",
+      "alt": [
+        "I've lived in {place} for two years.",
+        "I have been living in {place} for two years.",
+        "I've been living in {place} for two years."
+      ],
+      "note": "Dutch uses the present tense with al: literally 'I live already two years in …'."
+    },
+    {
+      "nl": "Heb je zin in koffie?",
+      "en": "Do you feel like coffee?",
+      "alt": [
+        "Do you feel like some coffee?",
+        "Do you fancy a coffee?",
+        "Would you like some coffee?"
+      ],
+      "note": "zin hebben in = to feel like (something)."
     }
   ],
   "profile": {

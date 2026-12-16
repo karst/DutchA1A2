@@ -1,0 +1,289 @@
+{
+  "id": "t11-10",
+  "number": "11.10",
+  "nl": "Een berichtje schrijven",
+  "en": "Writing a short message: informal and formal",
+  "goals": [
+    "Write a short app message to a friend",
+    "Write a short formal e-mail with Beste … / Met vriendelijke groet",
+    "Choose je or u"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het bericht · het berichtje",
+          "en": "the message · the text",
+          "say": "ut buh-RIKHT"
+        },
+        {
+          "nl": "Beste …",
+          "en": "Dear … (e-mail)",
+          "say": "BES-tuh"
+        },
+        {
+          "nl": "Geachte …",
+          "en": "Dear … (very formal)",
+          "say": "khuh-AHKH-tuh"
+        },
+        {
+          "nl": "Met vriendelijke groet",
+          "en": "Kind regards",
+          "say": "met VREEN-duh-luh-kuh KHROOT"
+        },
+        {
+          "nl": "Groetjes",
+          "en": "Cheers · Love (informal)",
+          "say": "KHROOT-yus"
+        },
+        {
+          "nl": "Liefs",
+          "en": "Love (close friends, family)",
+          "say": "LEEFS"
+        },
+        {
+          "nl": "helaas",
+          "en": "unfortunately",
+          "say": "hay-LAAHS"
+        },
+        {
+          "nl": "graag",
+          "en": "gladly · please",
+          "say": "KHRAAHKH"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "the attachment",
+          "say": "duh BEY-laah-khuh"
+        },
+        {
+          "nl": "Laat maar weten!",
+          "en": "Let me know!",
+          "say": "laaht maahr VAY-tuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Je of u in een bericht",
+      "en": "Je or u in a message",
+      "paragraphs": [
+        "Friends, family, colleagues you know: je and a casual opening — Hoi Saar! … Groetjes, Pim. Close friends and family often end with Liefs.",
+        "Companies, the gemeente, a landlord or someone you don't know: u — Beste mevrouw De Vries, … Met vriendelijke groet, Pim Jansen.",
+        "Geachte is very formal (official letters). Beste is normal in e-mails and fine for most situations.",
+        "Many Dutch workplaces use je with everyone. If someone writes je to you, you can write je back."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Twee berichten",
+      "en": "Two messages",
+      "lines": [
+        {
+          "nl": "Hoi Fenna! Heb je zin om zaterdag te lunchen? Laat maar weten! Groetjes, Pim",
+          "en": "Hi Fenna! Do you feel like having lunch on Saturday? Let me know! Cheers, Pim"
+        },
+        {
+          "nl": "Beste meneer Bakker,",
+          "en": "Dear Mr. Bakker,"
+        },
+        {
+          "nl": "Helaas kan ik dinsdag niet naar de afspraak komen. Ik ben ziek.",
+          "en": "Unfortunately I can't come to the appointment on Tuesday. I'm sick."
+        },
+        {
+          "nl": "Kunnen we de afspraak verzetten naar volgende week?",
+          "en": "Could we reschedule the appointment to next week?"
+        },
+        {
+          "nl": "Met vriendelijke groet, Pim de Wit",
+          "en": "Kind regards, Pim de Wit"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Pim wil zaterdag met Fenna lunchen.",
+          "a": true,
+          "en": "Pim wants to have lunch with Fenna on Saturday.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het bericht aan meneer Bakker is informeel.",
+          "a": false,
+          "en": "The message to Mr. Bakker is informal.",
+          "why": {
+            "nl": "Nee, het is formeel: Beste meneer … Met vriendelijke groet.",
+            "en": "No, formal."
+          }
+        },
+        {
+          "q": "Pim kan dinsdag niet komen.",
+          "a": true,
+          "en": "Pim can't come on Tuesday.",
+          "why": {
+            "nl": "Ja, hij is ziek.",
+            "en": "Yes, he's sick."
+          }
+        },
+        {
+          "q": "Pim zegt de afspraak helemaal af.",
+          "a": false,
+          "en": "Pim cancels the appointment completely.",
+          "why": {
+            "nl": "Nee, hij wil hem verzetten naar volgende week.",
+            "en": "No, he wants to reschedule."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Formeel of informeel?",
+      "en": "Formal or informal?",
+      "items": [
+        {
+          "q": "To your friend:",
+          "options": [
+            "Hoi Saar!",
+            "Geachte mevrouw,"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een vriendin: Hoi …!",
+            "en": "A friend: Hoi …!"
+          }
+        },
+        {
+          "q": "To the gemeente:",
+          "options": [
+            "Groetjes!",
+            "Met vriendelijke groet,"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "De gemeente: formeel.",
+            "en": "The gemeente: formal."
+          }
+        },
+        {
+          "q": "To your mother:",
+          "options": [
+            "Liefs,",
+            "Met vriendelijke groet,"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Familie: Liefs.",
+            "en": "Family: Liefs."
+          }
+        },
+        {
+          "q": "To your landlord you've never met:",
+          "options": [
+            "Beste meneer De Graaf,",
+            "Hoi De Graaf!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Iemand die je niet kent: Beste meneer …",
+            "en": "Someone you don't know: Beste …"
+          }
+        },
+        {
+          "q": "At the end of a formal e-mail:",
+          "options": [
+            "Met vriendelijke groet,",
+            "Doei!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Formeel einde.",
+            "en": "Formal ending."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "helaas",
+            "kan",
+            "ik",
+            "niet",
+            "komen"
+          ],
+          "a": [
+            "Helaas kan ik niet komen."
+          ],
+          "en": "Unfortunately I can't come."
+        },
+        {
+          "words": [
+            "kunnen",
+            "we",
+            "de",
+            "afspraak",
+            "verzetten"
+          ],
+          "a": [
+            "Kunnen we de afspraak verzetten?"
+          ],
+          "en": "Can we reschedule the appointment?"
+        },
+        {
+          "words": [
+            "heb",
+            "je",
+            "zin",
+            "om",
+            "te",
+            "lunchen"
+          ],
+          "a": [
+            "Heb je zin om te lunchen?"
+          ],
+          "en": "Do you feel like having lunch?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Start an e-mail to Mrs. Visser.",
+          "nl": "Beste mevrouw Visser,"
+        },
+        {
+          "prompt": "End a formal e-mail.",
+          "nl": "Met vriendelijke groet,"
+        },
+        {
+          "prompt": "Text a friend: do you feel like coffee?",
+          "nl": "Heb je zin in koffie?"
+        }
+      ]
+    }
+  ]
+}

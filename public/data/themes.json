@@ -506,6 +506,118 @@
       ]
     },
     {
+      "id": 11,
+      "level": "A2",
+      "nl": "Mijn nieuwe leven",
+      "en": "My new life — more about yourself, word order, separable and modal verbs, appointments, messages, the past",
+      "lessons": [
+        {
+          "id": "t11-01",
+          "number": "11.1",
+          "nl": "Even voorstellen",
+          "en": "Introducing yourself — the longer version",
+          "ready": true
+        },
+        {
+          "id": "t11-02",
+          "number": "11.2",
+          "nl": "Morgen ga ik …",
+          "en": "Word order: time first, then the verb",
+          "ready": true
+        },
+        {
+          "id": "t11-03",
+          "number": "11.3",
+          "nl": "Ik bel je op",
+          "en": "Separable verbs: opbellen, opstaan, meenemen",
+          "ready": true
+        },
+        {
+          "id": "t11-04",
+          "number": "11.4",
+          "nl": "Een afspraak maken",
+          "en": "Making, moving and canceling an appointment",
+          "ready": true
+        },
+        {
+          "id": "t11-05",
+          "number": "11.5",
+          "nl": "Ik wil, ik kan, ik mag, ik moet",
+          "en": "Modal verbs: want, can, may, must",
+          "ready": true
+        },
+        {
+          "id": "t11-06",
+          "number": "11.6",
+          "nl": "Doe de deur dicht!",
+          "en": "Telling and asking: the imperative and polite requests",
+          "ready": true
+        },
+        {
+          "id": "t11-07",
+          "number": "11.7",
+          "nl": "Mijn week",
+          "en": "My week: routines and how often",
+          "ready": true
+        },
+        {
+          "id": "t11-08",
+          "number": "11.8",
+          "nl": "Ui, eu, ij en de klemtoon",
+          "en": "Sounds review and stress in long words",
+          "ready": true
+        },
+        {
+          "id": "t11-09",
+          "number": "11.9",
+          "nl": "Deze, die, dit, dat",
+          "en": "This and that: demonstratives",
+          "ready": true
+        },
+        {
+          "id": "t11-10",
+          "number": "11.10",
+          "nl": "Een berichtje schrijven",
+          "en": "Writing a short message: informal and formal",
+          "ready": true
+        },
+        {
+          "id": "t11-11",
+          "number": "11.11",
+          "nl": "Wat heb je gisteren gedaan?",
+          "en": "The past (1): ik heb gewerkt",
+          "ready": true
+        },
+        {
+          "id": "t11-12",
+          "number": "11.12",
+          "nl": "Zin in een terrasje?",
+          "en": "Making plans: inviting, accepting, saying no",
+          "ready": true
+        },
+        {
+          "id": "t11-13",
+          "number": "11.13",
+          "nl": "Luisteren: een voicemail",
+          "en": "Listening: understanding a voicemail",
+          "ready": true
+        },
+        {
+          "id": "so-11",
+          "number": "SO",
+          "nl": "SO Thema 11",
+          "en": "Quiz — everything from A2 Thema 11 (My new life)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            11
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

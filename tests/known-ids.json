@@ -67,7 +67,21 @@
   "so-2",
   "toets-a1-1",
   "so-3",
-  "so-4"
+  "so-4",
+  "t11-01",
+  "t11-02",
+  "t11-03",
+  "t11-04",
+  "t11-05",
+  "t11-06",
+  "t11-07",
+  "t11-08",
+  "t11-09",
+  "t11-10",
+  "t11-11",
+  "t11-12",
+  "t11-13",
+  "so-11"
  ],
  "words": [
   "ik",
@@ -313,7 +327,17 @@
   "pinnen",
   "pin",
   "want",
-  "geld"
+  "geld",
+  "al",
+  "sta",
+  "om",
+  "zeven",
+  "uur",
+  "neem",
+  "mee",
+  "moet",
+  "parkeren",
+  "zin"
  ],
  "milestones": [
   "badge-start",
@@ -337,6 +361,7 @@
   "badge-thema5",
   "badge-a1",
   "kruiswoord",
-  "badge-toets-a1-1"
+  "badge-toets-a1-1",
+  "a2"
  ]
 }

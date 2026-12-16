@@ -1,0 +1,423 @@
+{
+  "id": "t11-01",
+  "number": "11.1",
+  "nl": "Even voorstellen",
+  "en": "Introducing yourself — the longer version",
+  "goals": [
+    "Tell more about yourself: where you're from, how long you've lived here, your work and family",
+    "Use sinds (since) and al (already): Ik woon hier al twee jaar",
+    "Ask follow-up questions to keep a conversation going"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "even",
+          "en": "just · for a moment",
+          "say": "AY-vuh",
+          "note": "Mag ik me even voorstellen? = May I just introduce myself?"
+        },
+        {
+          "nl": "sinds",
+          "en": "since",
+          "say": "SINTS"
+        },
+        {
+          "nl": "al",
+          "en": "already",
+          "say": "AHL"
+        },
+        {
+          "nl": "geleden",
+          "en": "ago",
+          "say": "khuh-LAY-duh"
+        },
+        {
+          "nl": "verhuizen naar",
+          "en": "to move to",
+          "say": "vur-HOW-zuh naahr"
+        },
+        {
+          "nl": "de partner",
+          "en": "the partner",
+          "say": "duh PAHRT-nur"
+        },
+        {
+          "nl": "het beroep",
+          "en": "the profession · the job",
+          "say": "ut buh-ROOP"
+        },
+        {
+          "nl": "werken als",
+          "en": "to work as",
+          "say": "VER-kuh AHLS"
+        },
+        {
+          "nl": "de hobby · de hobby's",
+          "en": "the hobby · the hobbies",
+          "say": "duh HOB-bee · duh HOB-bees"
+        },
+        {
+          "nl": "eigenlijk",
+          "en": "actually",
+          "say": "EY-khun-luk"
+        },
+        {
+          "nl": "het Amerikaans",
+          "en": "American English (the language)",
+          "say": "ut ah-may-ree-KAAHNS"
+        },
+        {
+          "nl": "Hoe lang …?",
+          "en": "How long …?",
+          "say": "hoo LAHNG"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op de taalcursus",
+      "en": "At the language course",
+      "lines": [
+        {
+          "who": "docent",
+          "nl": "Welkom! Wie wil zich even voorstellen?",
+          "en": "Welcome! Who would like to introduce themselves?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik! Ik ben Taylor. Ik kom uit Ohio, in Amerika.",
+          "en": "Me! I'm Taylor. I'm from Ohio, in America."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik woon sinds maart in Utrecht. Mijn partner is Nederlands.",
+          "en": "I've lived in Utrecht since March. My partner is Dutch."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik werk als grafisch ontwerper. Ik werk vanuit huis.",
+          "en": "I work as a graphic designer. I work from home."
+        },
+        {
+          "who": "docent",
+          "nl": "Hoe lang leer je al Nederlands?",
+          "en": "How long have you been learning Dutch?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Een jaar. Ik begon een jaar geleden met een app.",
+          "en": "A year. I started a year ago with an app."
+        },
+        {
+          "who": "docent",
+          "nl": "En wat zijn je hobby's?",
+          "en": "And what are your hobbies?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik fiets graag en ik kook graag. Eigenlijk eet ik nog liever!",
+          "en": "I like cycling and cooking. Actually, I like eating even more!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Sinds, al en geleden",
+      "en": "Since, already and ago",
+      "paragraphs": [
+        "Dutch uses the PRESENT tense for something that started in the past and is still going on: Ik woon hier al twee jaar = I have lived here for two years (and still do). English uses 'have lived'; Dutch just says 'woon'.",
+        "sinds + a moment: sinds maart, sinds 2024. al + a period: al twee jaar, al een week.",
+        "geleden = ago, after the period: twee jaar geleden, een week geleden.",
+        "Ik werk als … = I work as a … (no 'een'!): Ik werk als docent. Ik ben docent."
+      ],
+      "examples": [
+        {
+          "nl": "Ik woon al drie jaar in Nederland.",
+          "en": "I've been living in the Netherlands for three years."
+        },
+        {
+          "nl": "Ik leer sinds januari Nederlands.",
+          "en": "I've been learning Dutch since January."
+        },
+        {
+          "nl": "Ik ben twee jaar geleden verhuisd.",
+          "en": "I moved two years ago."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor komt uit Canada.",
+          "a": false,
+          "en": "Taylor is from Canada.",
+          "why": {
+            "nl": "Nee, Taylor komt uit Ohio, in Amerika.",
+            "en": "No, from Ohio, in America."
+          }
+        },
+        {
+          "q": "Taylor woont sinds maart in Utrecht.",
+          "a": true,
+          "en": "Taylor has lived in Utrecht since March.",
+          "why": {
+            "nl": "Ja, sinds maart.",
+            "en": "Yes, since March."
+          }
+        },
+        {
+          "q": "De partner van Taylor is Amerikaans.",
+          "a": false,
+          "en": "Taylor's partner is American.",
+          "why": {
+            "nl": "Nee, de partner is Nederlands.",
+            "en": "No, the partner is Dutch."
+          }
+        },
+        {
+          "q": "Taylor werkt op een kantoor.",
+          "a": false,
+          "en": "Taylor works in an office.",
+          "why": {
+            "nl": "Nee, Taylor werkt vanuit huis.",
+            "en": "No, from home."
+          }
+        },
+        {
+          "q": "Taylor leert al een jaar Nederlands.",
+          "a": true,
+          "en": "Taylor has been learning Dutch for a year.",
+          "why": {
+            "nl": "Ja, een jaar, eerst met een app.",
+            "en": "Yes, a year, first with an app."
+          }
+        },
+        {
+          "q": "Taylor kookt graag.",
+          "a": true,
+          "en": "Taylor likes cooking.",
+          "why": {
+            "nl": "Ja: 'Ik fiets graag en ik kook graag.'",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Sinds, al of geleden?",
+      "en": "Since, already or ago?",
+      "items": [
+        {
+          "q": "Ik woon hier ___ vijf jaar.",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "en": "I've lived here for five years.",
+          "why": {
+            "nl": "al + een periode: al vijf jaar.",
+            "en": "al + a period."
+          }
+        },
+        {
+          "q": "Ik werk hier ___ 2023.",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 1,
+          "en": "I've worked here since 2023.",
+          "why": {
+            "nl": "sinds + een moment: sinds 2023.",
+            "en": "sinds + a moment."
+          }
+        },
+        {
+          "q": "Ik kwam drie maanden ___ naar Nederland.",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 2,
+          "en": "I came to the Netherlands three months ago.",
+          "why": {
+            "nl": "geleden staat achter de periode.",
+            "en": "geleden comes after the period."
+          }
+        },
+        {
+          "q": "Wij zijn ___ zondag in Utrecht.",
+          "options": [
+            "sinds",
+            "geleden",
+            "al"
+          ],
+          "a": 0,
+          "en": "We've been in Utrecht since Sunday.",
+          "why": {
+            "nl": "sinds + een dag.",
+            "en": "sinds + a day."
+          }
+        },
+        {
+          "q": "Hoe lang leer je ___ Nederlands?",
+          "options": [
+            "al",
+            "geleden",
+            "sinds"
+          ],
+          "a": 0,
+          "en": "How long have you been learning Dutch?",
+          "why": {
+            "nl": "Hoe lang … al …?",
+            "en": "Hoe lang … al …?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vraag past?",
+      "en": "Which question fits?",
+      "items": [
+        {
+          "q": "— Uit Ohio.",
+          "options": [
+            "Waar kom je vandaan?",
+            "Hoe lang woon je hier?",
+            "Wat is je beroep?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een plaats → Waar kom je vandaan?",
+            "en": "A place → where from."
+          }
+        },
+        {
+          "q": "— Al twee jaar.",
+          "options": [
+            "Hoe lang woon je hier al?",
+            "Waar woon je?",
+            "Wat doe je graag?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een periode → Hoe lang …?",
+            "en": "A period → how long."
+          }
+        },
+        {
+          "q": "— Ik werk als verpleegkundige.",
+          "options": [
+            "Wat voor werk doe je?",
+            "Wanneer werk je?",
+            "Waar woon je?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werk → Wat voor werk doe je?",
+            "en": "Work → what kind of work."
+          }
+        },
+        {
+          "q": "— Ik wandel graag.",
+          "options": [
+            "Wat zijn je hobby's?",
+            "Hoe oud ben je?",
+            "Ben je getrouwd?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Hobby's → Wat zijn je hobby's?",
+            "en": "Hobbies."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "woon",
+            "al",
+            "twee",
+            "jaar",
+            "in",
+            "Nederland"
+          ],
+          "a": [
+            "Ik woon al twee jaar in Nederland."
+          ],
+          "en": "I've lived in the Netherlands for two years."
+        },
+        {
+          "words": [
+            "ik",
+            "werk",
+            "als",
+            "docent"
+          ],
+          "a": [
+            "Ik werk als docent."
+          ],
+          "en": "I work as a teacher."
+        },
+        {
+          "words": [
+            "hoe",
+            "lang",
+            "leer",
+            "je",
+            "al",
+            "Nederlands"
+          ],
+          "a": [
+            "Hoe lang leer je al Nederlands?"
+          ],
+          "en": "How long have you been learning Dutch?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how long you've lived in the Netherlands.",
+          "nl": "Ik woon al … jaar in Nederland."
+        },
+        {
+          "prompt": "Say what work you do.",
+          "nl": "Ik werk als …"
+        },
+        {
+          "prompt": "Ask someone how long they've been learning Dutch.",
+          "nl": "Hoe lang leer je al Nederlands?"
+        }
+      ]
+    }
+  ]
+}

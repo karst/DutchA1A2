@@ -1,0 +1,279 @@
+{
+  "id": "t11-12",
+  "number": "11.12",
+  "nl": "Zin in een terrasje?",
+  "en": "Making plans: inviting, accepting, saying no",
+  "goals": [
+    "Invite someone: Heb je zin om …? Zullen we …?",
+    "Say yes or no politely: Leuk! / Helaas, ik kan niet.",
+    "Suggest something else: Kan het ook …?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "Heb je zin om … te …?",
+          "en": "Do you feel like …?",
+          "say": "hep yuh ZIN om … tuh"
+        },
+        {
+          "nl": "Zullen we …?",
+          "en": "Shall we …?",
+          "say": "ZUL-luh vuh"
+        },
+        {
+          "nl": "het terras · het terrasje",
+          "en": "the (café) terrace",
+          "say": "ut tuh-RAHS · ut tuh-RAHS-yuh"
+        },
+        {
+          "nl": "Leuk!",
+          "en": "Fun! · Sounds good!",
+          "say": "LURK"
+        },
+        {
+          "nl": "Gezellig!",
+          "en": "How nice!",
+          "say": "khuh-ZEL-lukh"
+        },
+        {
+          "nl": "Ik kan helaas niet.",
+          "en": "Unfortunately I can't.",
+          "say": "ik KAHN hay-LAAHS NEET"
+        },
+        {
+          "nl": "Kan het ook …?",
+          "en": "Could we also …? · How about …?",
+          "say": "KAHN ut OHK"
+        },
+        {
+          "nl": "een andere keer",
+          "en": "another time",
+          "say": "un AHN-duh-ruh KAYR"
+        },
+        {
+          "nl": "de film",
+          "en": "the movie",
+          "say": "duh FILM"
+        },
+        {
+          "nl": "afspreken",
+          "en": "to arrange to meet",
+          "say": "AHF-spray-kuh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een terrasje",
+      "en": "A drink on the terrace",
+      "lines": [
+        {
+          "who": "Tess",
+          "nl": "Het is mooi weer! Heb je zin om vanmiddag op een terrasje te zitten?",
+          "en": "The weather is nice! Do you feel like sitting on a terrace this afternoon?"
+        },
+        {
+          "who": "Sem",
+          "nl": "Leuk, maar vanmiddag kan ik helaas niet. Ik moet werken.",
+          "en": "Sounds good, but unfortunately I can't this afternoon. I have to work."
+        },
+        {
+          "who": "Tess",
+          "nl": "Jammer. Kan het ook vanavond?",
+          "en": "Too bad. How about tonight?"
+        },
+        {
+          "who": "Sem",
+          "nl": "Ja, vanavond kan ik wel. Zullen we om zeven uur afspreken?",
+          "en": "Yes, tonight works. Shall we meet at seven?"
+        },
+        {
+          "who": "Tess",
+          "nl": "Prima. Bij het café op de Oudegracht?",
+          "en": "Great. At the café on the Oudegracht?"
+        },
+        {
+          "who": "Sem",
+          "nl": "Gezellig! Tot vanavond.",
+          "en": "How nice! See you tonight."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Uitnodigen en antwoorden",
+      "en": "Inviting and answering",
+      "paragraphs": [
+        "Heb je zin om … te + verb? (te + infinitive at the end): Heb je zin om te fietsen? Or with a noun: Heb je zin in koffie?",
+        "Zullen we …? = Shall we …? with the verb at the end: Zullen we naar de film gaan?",
+        "Saying no politely: start positive (Leuk!), then helaas + reason, then offer something else: Kan het ook zaterdag? / Een andere keer graag!",
+        "Dutch people plan ahead and use their agenda a lot — even with friends. 'Spontaneous tonight?' happens, but next week is more common."
+      ],
+      "examples": [
+        {
+          "nl": "Heb je zin om te fietsen?",
+          "en": "Do you feel like going for a bike ride?"
+        },
+        {
+          "nl": "Zullen we naar de film gaan?",
+          "en": "Shall we go to the movies?"
+        },
+        {
+          "nl": "Leuk, maar ik kan helaas niet.",
+          "en": "Sounds fun, but unfortunately I can't."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Tess wil op een terrasje zitten.",
+          "a": true,
+          "en": "Tess wants to sit on a terrace.",
+          "why": {
+            "nl": "Ja, het is mooi weer.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Sem kan vanmiddag.",
+          "a": false,
+          "en": "Sem can make it this afternoon.",
+          "why": {
+            "nl": "Nee, hij moet werken.",
+            "en": "No, he has to work."
+          }
+        },
+        {
+          "q": "Ze spreken om zeven uur af.",
+          "a": true,
+          "en": "They meet at seven.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze gaan naar de film.",
+          "a": false,
+          "en": "They go to the movies.",
+          "why": {
+            "nl": "Nee, naar een café op de Oudegracht.",
+            "en": "No, to a café."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk antwoord is beleefd?",
+      "en": "Which answer is polite?",
+      "items": [
+        {
+          "q": "Heb je zin om zaterdag te komen eten? (you can't)",
+          "options": [
+            "Leuk! Helaas kan ik zaterdag niet. Kan het ook zondag?",
+            "Nee.",
+            "Ik wil niet."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Positief + helaas + iets anders voorstellen.",
+            "en": "Positive + helaas + an alternative."
+          }
+        },
+        {
+          "q": "Zullen we koffie drinken? (you'd like to)",
+          "options": [
+            "Gezellig! Wanneer?",
+            "Misschien niet.",
+            "Waarom?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja zeggen: Gezellig!",
+            "en": "Saying yes: Gezellig!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "heb",
+            "je",
+            "zin",
+            "om",
+            "te",
+            "fietsen"
+          ],
+          "a": [
+            "Heb je zin om te fietsen?"
+          ],
+          "en": "Do you feel like a bike ride?"
+        },
+        {
+          "words": [
+            "zullen",
+            "we",
+            "naar",
+            "de",
+            "film",
+            "gaan"
+          ],
+          "a": [
+            "Zullen we naar de film gaan?"
+          ],
+          "en": "Shall we go to the movies?"
+        },
+        {
+          "words": [
+            "kan",
+            "het",
+            "ook",
+            "zaterdag"
+          ],
+          "a": [
+            "Kan het ook zaterdag?"
+          ],
+          "en": "How about Saturday?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Invite a friend for coffee.",
+          "nl": "Heb je zin in koffie?"
+        },
+        {
+          "prompt": "Say no politely and suggest Sunday.",
+          "nl": "Leuk, maar ik kan helaas niet. Kan het ook zondag?"
+        },
+        {
+          "prompt": "Suggest going for a walk.",
+          "nl": "Zullen we wandelen?"
+        }
+      ]
+    }
+  ]
+}

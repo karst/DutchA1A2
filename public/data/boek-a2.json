@@ -1,0 +1,53 @@
+{
+  "_readme": "Outline of the A2 path (themes 11–18, lessons per theme). Built from public sources (KNM eindtermen 2024, nt2taalmenu.nl A2 grammar) — see Bronnen; not from a textbook. Used for the A2 overview page and the cijferlijst.",
+  "themes": [
+    {
+      "id": 11,
+      "nl": "Mijn nieuwe leven",
+      "en": "My new life",
+      "lessons": 13
+    },
+    {
+      "id": 12,
+      "nl": "Wonen en de buurt",
+      "en": "Home and the neighborhood",
+      "lessons": 13
+    },
+    {
+      "id": 13,
+      "nl": "Gezondheid",
+      "en": "Health",
+      "lessons": 13
+    },
+    {
+      "id": 14,
+      "nl": "Werk",
+      "en": "Work",
+      "lessons": 13
+    },
+    {
+      "id": 15,
+      "nl": "Instanties en geld",
+      "en": "Agencies and money",
+      "lessons": 13
+    },
+    {
+      "id": 16,
+      "nl": "School en opvoeding",
+      "en": "School and parenting",
+      "lessons": 13
+    },
+    {
+      "id": 17,
+      "nl": "Op pad in Nederland",
+      "en": "Getting around the Netherlands",
+      "lessons": 13
+    },
+    {
+      "id": 18,
+      "nl": "Samenleven",
+      "en": "Living together",
+      "lessons": 13
+    }
+  ]
+}

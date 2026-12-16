@@ -33,7 +33,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
     'scripts' => ['/assets/js/lesson.js'],
-    'unlock'  => ($theme['kind'] ?? '') === 'review' ? 'herhaling' : null,
+    'unlock'  => ($theme['kind'] ?? '') === 'review' ? 'herhaling' : class_unlock($theme),
 ]);
 ?>
   <main id="main">

@@ -1,0 +1,347 @@
+{
+  "id": "t11-09",
+  "number": "11.9",
+  "nl": "Deze, die, dit, dat",
+  "en": "This and that: demonstratives",
+  "goals": [
+    "Point at things: deze/die for de-words, dit/dat for het-words",
+    "Use near (deze, dit) and far (die, dat)",
+    "Use dit is / dat zijn for introducing"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "deze",
+          "en": "this (de-word) · these",
+          "say": "DAY-zuh"
+        },
+        {
+          "nl": "die",
+          "en": "that (de-word) · those",
+          "say": "DEE"
+        },
+        {
+          "nl": "dit",
+          "en": "this (het-word)",
+          "say": "DIT"
+        },
+        {
+          "nl": "dat",
+          "en": "that (het-word)",
+          "say": "DAHT"
+        },
+        {
+          "nl": "hier",
+          "en": "here",
+          "say": "HEER"
+        },
+        {
+          "nl": "daar",
+          "en": "there",
+          "say": "DAAHR"
+        },
+        {
+          "nl": "de trui",
+          "en": "the sweater",
+          "say": "duh TROW"
+        },
+        {
+          "nl": "het overhemd",
+          "en": "the dress shirt",
+          "say": "ut OH-vur-hemt"
+        },
+        {
+          "nl": "passen",
+          "en": "to fit · to try on",
+          "say": "PAHS-suh"
+        },
+        {
+          "nl": "Welke wil je?",
+          "en": "Which one do you want?",
+          "say": "VEL-kuh VIL yuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Dichtbij of ver weg",
+      "en": "Near or far",
+      "paragraphs": [
+        "de-words get deze/die, het-words get dit/dat. More than one is always deze/die (because plurals are de-words).",
+        "To introduce or point without a noun: Dit is mijn zus. Dat is mijn huis. Also for plurals: Dit zijn mijn kinderen.",
+        "die/dat also mean 'that one': Welke trui? — Die. / Dat vind ik mooi."
+      ],
+      "table": [
+        [
+          "",
+          "dichtbij · near",
+          "ver weg · far"
+        ],
+        [
+          "de-woord (de trui)",
+          "deze trui",
+          "die trui"
+        ],
+        [
+          "het-woord (het overhemd)",
+          "dit overhemd",
+          "dat overhemd"
+        ],
+        [
+          "meer · plural (de truien)",
+          "deze truien",
+          "die truien"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Deze trui is te klein.",
+          "en": "This sweater is too small."
+        },
+        {
+          "nl": "Dat huis is mooi.",
+          "en": "That house is beautiful."
+        },
+        {
+          "nl": "Dit zijn mijn ouders.",
+          "en": "These are my parents."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de winkel",
+      "en": "In the store",
+      "lines": [
+        {
+          "who": "Quinn",
+          "nl": "Welke trui vind je mooi?",
+          "en": "Which sweater do you like?"
+        },
+        {
+          "who": "Saar",
+          "nl": "Deze groene. En jij?",
+          "en": "This green one. And you?"
+        },
+        {
+          "who": "Quinn",
+          "nl": "Ik vind die blauwe daar mooi.",
+          "en": "I like that blue one over there."
+        },
+        {
+          "who": "Saar",
+          "nl": "Wil je hem passen?",
+          "en": "Do you want to try it on?"
+        },
+        {
+          "who": "Quinn",
+          "nl": "Ja. En dit overhemd ook.",
+          "en": "Yes. And this shirt too."
+        },
+        {
+          "who": "Saar",
+          "nl": "Dat is heel duur!",
+          "en": "That's very expensive!"
+        },
+        {
+          "who": "Quinn",
+          "nl": "Klopt. Dan koop ik alleen deze trui.",
+          "en": "True. Then I'll only buy this sweater."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Saar vindt de groene trui mooi.",
+          "a": true,
+          "en": "Saar likes the green sweater.",
+          "why": {
+            "nl": "Ja: 'Deze groene.'",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Quinn vindt de rode trui mooi.",
+          "a": false,
+          "en": "Quinn likes the red sweater.",
+          "why": {
+            "nl": "Nee, de blauwe.",
+            "en": "No, the blue one."
+          }
+        },
+        {
+          "q": "Het overhemd is goedkoop.",
+          "a": false,
+          "en": "The shirt is cheap.",
+          "why": {
+            "nl": "Nee: 'Dat is heel duur!'",
+            "en": "No, it's expensive."
+          }
+        },
+        {
+          "q": "Quinn koopt alleen een trui.",
+          "a": true,
+          "en": "Quinn only buys a sweater.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Deze, die, dit of dat?",
+      "en": "This or that?",
+      "items": [
+        {
+          "q": "___ boek hier is van mij. (near)",
+          "options": [
+            "Dit",
+            "Deze",
+            "Die"
+          ],
+          "a": 0,
+          "en": "This book here is mine.",
+          "why": {
+            "nl": "het boek, dichtbij → dit.",
+            "en": "het-word, near → dit."
+          }
+        },
+        {
+          "q": "___ fiets daar is van Pim. (far)",
+          "options": [
+            "Die",
+            "Dat",
+            "Deze"
+          ],
+          "a": 0,
+          "en": "That bike over there is Pim's.",
+          "why": {
+            "nl": "de fiets, ver → die.",
+            "en": "de-word, far → die."
+          }
+        },
+        {
+          "q": "___ schoenen hier zijn nieuw. (near)",
+          "options": [
+            "Deze",
+            "Dit",
+            "Dat"
+          ],
+          "a": 0,
+          "en": "These shoes here are new.",
+          "why": {
+            "nl": "meer schoenen, dichtbij → deze.",
+            "en": "plural, near → deze."
+          }
+        },
+        {
+          "q": "___ huis daar is te koop. (far)",
+          "options": [
+            "Dat",
+            "Die",
+            "Dit"
+          ],
+          "a": 0,
+          "en": "That house over there is for sale.",
+          "why": {
+            "nl": "het huis, ver → dat.",
+            "en": "het-word, far → dat."
+          }
+        },
+        {
+          "q": "___ is mijn broer.",
+          "options": [
+            "Dit",
+            "Deze",
+            "Die"
+          ],
+          "a": 0,
+          "en": "This is my brother.",
+          "why": {
+            "nl": "Voorstellen: Dit is …",
+            "en": "Introducing: Dit is …"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "deze",
+            "trui",
+            "is",
+            "te",
+            "klein"
+          ],
+          "a": [
+            "Deze trui is te klein."
+          ],
+          "en": "This sweater is too small."
+        },
+        {
+          "words": [
+            "dat",
+            "huis",
+            "is",
+            "mooi"
+          ],
+          "a": [
+            "Dat huis is mooi."
+          ],
+          "en": "That house is beautiful."
+        },
+        {
+          "words": [
+            "dit",
+            "zijn",
+            "mijn",
+            "kinderen"
+          ],
+          "a": [
+            "Dit zijn mijn kinderen."
+          ],
+          "en": "These are my children."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce your partner: This is my partner.",
+          "nl": "Dit is mijn partner."
+        },
+        {
+          "prompt": "Say you like that bike over there.",
+          "nl": "Ik vind die fiets mooi."
+        },
+        {
+          "prompt": "Say this coffee is delicious.",
+          "nl": "Deze koffie is lekker."
+        }
+      ]
+    }
+  ]
+}

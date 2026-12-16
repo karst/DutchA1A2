@@ -1,0 +1,418 @@
+{
+  "id": "t11-02",
+  "number": "11.2",
+  "nl": "Morgen ga ik …",
+  "en": "Word order: time first, then the verb",
+  "goals": [
+    "Start a sentence with a time or place word",
+    "Keep the verb in second place and put the subject after it: Morgen ga ik",
+    "Avoid the English order 'Tomorrow I go'"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "morgen",
+          "en": "tomorrow",
+          "say": "MOR-khuh"
+        },
+        {
+          "nl": "overmorgen",
+          "en": "the day after tomorrow",
+          "say": "OH-vur-mor-khuh"
+        },
+        {
+          "nl": "straks",
+          "en": "in a bit · later",
+          "say": "STRAHKS"
+        },
+        {
+          "nl": "vanmiddag",
+          "en": "this afternoon",
+          "say": "fahn-MID-dahkh"
+        },
+        {
+          "nl": "volgende week",
+          "en": "next week",
+          "say": "VOL-khun-duh VAYK"
+        },
+        {
+          "nl": "eerst",
+          "en": "first",
+          "say": "AYRST"
+        },
+        {
+          "nl": "daarna",
+          "en": "after that",
+          "say": "DAAHR-nah"
+        },
+        {
+          "nl": "dan",
+          "en": "then",
+          "say": "DAHN"
+        },
+        {
+          "nl": "soms",
+          "en": "sometimes",
+          "say": "SOMS"
+        },
+        {
+          "nl": "in het weekend",
+          "en": "on the weekend",
+          "say": "in ut VEEK-ent"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het werkwoord blijft op plaats 2",
+      "en": "The verb stays in place 2",
+      "paragraphs": [
+        "In 3.13 you learned: the verb is always in place 2. That stays true when you start with something else, like a time or a place.",
+        "Then the subject (ik, Lina, wij) moves BEHIND the verb: Morgen ga ik. English says 'Tomorrow I go' — in Dutch that's wrong: Morgen ik ga ✗.",
+        "Place 1 can be several words: In het weekend, Volgende week, Na de les.",
+        "With jij/je behind the verb, the t falls off, just like in questions: Jij werkt morgen → Morgen werk je."
+      ],
+      "table": [
+        [
+          "1",
+          "2 · werkwoord",
+          "3 · wie",
+          "rest"
+        ],
+        [
+          "Ik",
+          "ga",
+          "",
+          "morgen naar Amsterdam."
+        ],
+        [
+          "Morgen",
+          "ga",
+          "ik",
+          "naar Amsterdam."
+        ],
+        [
+          "Vanmiddag",
+          "werkt",
+          "Lina",
+          "thuis."
+        ],
+        [
+          "In het weekend",
+          "fietsen",
+          "wij",
+          "vaak."
+        ],
+        [
+          "Daarna",
+          "drink",
+          "je",
+          "koffie."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Morgen ga ik naar de markt.",
+          "en": "Tomorrow I'm going to the market."
+        },
+        {
+          "nl": "Volgende week werkt Ravi thuis.",
+          "en": "Next week Ravi works from home."
+        },
+        {
+          "nl": "Daarna eten we samen.",
+          "en": "After that we eat together."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De planning van Lina",
+      "en": "Lina's plans",
+      "lines": [
+        {
+          "nl": "Vanmiddag werk ik nog thuis.",
+          "en": "This afternoon I'm still working from home."
+        },
+        {
+          "nl": "Straks haal ik de kinderen van school.",
+          "en": "In a bit I'll pick up the kids from school."
+        },
+        {
+          "nl": "Morgen heb ik een afspraak bij de tandarts.",
+          "en": "Tomorrow I have a dentist appointment."
+        },
+        {
+          "nl": "Overmorgen komt mijn zus.",
+          "en": "The day after tomorrow my sister is coming."
+        },
+        {
+          "nl": "In het weekend gaan we naar het strand.",
+          "en": "On the weekend we're going to the beach."
+        },
+        {
+          "nl": "Eerst nemen we de trein, daarna lopen we.",
+          "en": "First we take the train, then we walk."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lina werkt vanmiddag op kantoor.",
+          "a": false,
+          "en": "Lina works at the office this afternoon.",
+          "why": {
+            "nl": "Nee, ze werkt thuis.",
+            "en": "No, at home."
+          }
+        },
+        {
+          "q": "Morgen gaat Lina naar de tandarts.",
+          "a": true,
+          "en": "Tomorrow Lina goes to the dentist.",
+          "why": {
+            "nl": "Ja, ze heeft een afspraak.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Haar broer komt overmorgen.",
+          "a": false,
+          "en": "Her brother is coming the day after tomorrow.",
+          "why": {
+            "nl": "Nee, haar zus komt.",
+            "en": "No, her sister."
+          }
+        },
+        {
+          "q": "In het weekend gaan ze naar het strand.",
+          "a": true,
+          "en": "On the weekend they go to the beach.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze gaan met de auto.",
+          "a": false,
+          "en": "They go by car.",
+          "why": {
+            "nl": "Nee, eerst met de trein, daarna lopen ze.",
+            "en": "No, train and then on foot."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Morgen ik ga naar school.",
+            "Morgen ga ik naar school."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Het werkwoord op plaats 2: Morgen ga ik.",
+            "en": "Verb second: Morgen ga ik."
+          }
+        },
+        {
+          "options": [
+            "Vanavond kookt mijn vader.",
+            "Vanavond mijn vader kookt."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kookt op plaats 2, dan mijn vader.",
+            "en": "kookt second, then the subject."
+          }
+        },
+        {
+          "options": [
+            "In het weekend wij slapen lang.",
+            "In het weekend slapen wij lang."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "In het weekend = plaats 1, slapen = plaats 2.",
+            "en": "In het weekend is place 1."
+          }
+        },
+        {
+          "options": [
+            "Straks bel je mij.",
+            "Straks belt je mij."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je achter het werkwoord: geen t.",
+            "en": "je after the verb: no t."
+          }
+        },
+        {
+          "options": [
+            "Daarna drinken we koffie.",
+            "Daarna we drinken koffie."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "drinken op plaats 2.",
+            "en": "drinken second."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "morgen",
+            "ga",
+            "ik",
+            "naar",
+            "de",
+            "markt"
+          ],
+          "a": [
+            "Morgen ga ik naar de markt."
+          ],
+          "en": "Tomorrow I'm going to the market."
+        },
+        {
+          "words": [
+            "vanavond",
+            "kookt",
+            "Ravi"
+          ],
+          "a": [
+            "Vanavond kookt Ravi."
+          ],
+          "en": "Tonight Ravi is cooking."
+        },
+        {
+          "words": [
+            "in",
+            "het",
+            "weekend",
+            "fietsen",
+            "we",
+            "vaak"
+          ],
+          "a": [
+            "In het weekend fietsen we vaak."
+          ],
+          "en": "On the weekend we often cycle."
+        },
+        {
+          "words": [
+            "daarna",
+            "eten",
+            "we",
+            "samen"
+          ],
+          "a": [
+            "Daarna eten we samen."
+          ],
+          "en": "After that we eat together."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Morgen ___ ik naar Rotterdam.",
+          "verb": "gaan",
+          "a": [
+            "ga"
+          ],
+          "en": "Tomorrow I'm going to Rotterdam.",
+          "why": {
+            "nl": "Morgen ga ik — ik → ga",
+            "en": "ik → ga"
+          }
+        },
+        {
+          "q": "Vanmiddag ___ je thuis.",
+          "verb": "werken",
+          "a": [
+            "werk"
+          ],
+          "en": "This afternoon you work at home.",
+          "why": {
+            "nl": "Je achter het werkwoord: werk je (geen t).",
+            "en": "je after the verb: no t."
+          }
+        },
+        {
+          "q": "Straks ___ Lina de kinderen.",
+          "verb": "halen",
+          "a": [
+            "haalt"
+          ],
+          "en": "In a bit Lina picks up the kids.",
+          "why": {
+            "nl": "Lina = zij → haalt",
+            "en": "Lina = she → haalt"
+          }
+        },
+        {
+          "q": "Volgende week ___ wij op vakantie.",
+          "verb": "gaan",
+          "a": [
+            "gaan"
+          ],
+          "en": "Next week we go on vacation.",
+          "why": {
+            "nl": "wij → gaan",
+            "en": "wij → gaan"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're doing tomorrow, starting with 'Morgen'.",
+          "nl": "Morgen ga ik werken."
+        },
+        {
+          "prompt": "Say what you do on the weekend, starting with 'In het weekend'.",
+          "nl": "In het weekend fiets ik."
+        },
+        {
+          "prompt": "Say: First I drink coffee, then I go to work.",
+          "nl": "Eerst drink ik koffie, daarna ga ik naar mijn werk."
+        }
+      ]
+    }
+  ]
+}

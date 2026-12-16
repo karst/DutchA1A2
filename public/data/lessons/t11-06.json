@@ -1,0 +1,392 @@
+{
+  "id": "t11-06",
+  "number": "11.6",
+  "nl": "Doe de deur dicht!",
+  "en": "Telling and asking: the imperative and polite requests",
+  "goals": [
+    "Give an instruction: Doe de deur dicht! Kom binnen!",
+    "Ask politely: Wil je …? Kunt u …? Zou u … willen?",
+    "Understand signs and instructions"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "dichtdoen · doe dicht",
+          "en": "to close",
+          "say": "DIKHT-doon · DOO … DIKHT"
+        },
+        {
+          "nl": "opendoen · doe open",
+          "en": "to open",
+          "say": "OH-pun-doon · DOO … OH-pun"
+        },
+        {
+          "nl": "aandoen · doe aan",
+          "en": "to turn on",
+          "say": "AAHN-doon"
+        },
+        {
+          "nl": "uitdoen · doe uit",
+          "en": "to turn off",
+          "say": "OWT-doon"
+        },
+        {
+          "nl": "wachten",
+          "en": "to wait",
+          "say": "VAHKH-tuh"
+        },
+        {
+          "nl": "Let op!",
+          "en": "Watch out! · Pay attention!",
+          "say": "let OP"
+        },
+        {
+          "nl": "Zou u … willen?",
+          "en": "Would you …? (very polite)",
+          "say": "ZOW ew … VIL-luh"
+        },
+        {
+          "nl": "Even wachten, alstublieft.",
+          "en": "Please wait a moment.",
+          "say": "AY-vuh VAHKH-tuh ahl-stew-BLEEFT"
+        },
+        {
+          "nl": "Niet storen",
+          "en": "Do not disturb",
+          "say": "neet STOH-ruh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Gebiedende wijs",
+      "en": "The imperative",
+      "paragraphs": [
+        "An instruction is just the ik-form at the start: Kom binnen! Wacht even. Doe de deur dicht. Separable verbs split as usual: Doe het licht uit!",
+        "On its own this can sound bossy. Add even, maar or alsjeblieft to soften it: Wacht even. Kom maar binnen. Doe de deur dicht, alsjeblieft.",
+        "Politer, as a question: Wil je de deur dichtdoen? Kunt u even wachten? Very polite: Zou u de deur dicht willen doen?",
+        "Signs often use the infinitive: Niet roken. Niet storen. Afstand houden."
+      ],
+      "examples": [
+        {
+          "nl": "Kom maar binnen!",
+          "en": "Come on in!"
+        },
+        {
+          "nl": "Wil je het raam opendoen?",
+          "en": "Would you open the window?"
+        },
+        {
+          "nl": "Zou u even willen wachten?",
+          "en": "Would you mind waiting a moment?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Eerste dag op het werk",
+      "en": "First day at work",
+      "lines": [
+        {
+          "who": "Ilias",
+          "nl": "Welkom, Fenna! Kom binnen.",
+          "en": "Welcome, Fenna! Come in."
+        },
+        {
+          "who": "Ilias",
+          "nl": "Hang je jas maar aan de kapstok.",
+          "en": "Just hang your coat on the coat rack."
+        },
+        {
+          "who": "Ilias",
+          "nl": "Dit is je bureau. Doe de computer maar aan.",
+          "en": "This is your desk. Go ahead and turn the computer on."
+        },
+        {
+          "who": "Ilias",
+          "nl": "Let op: de deur van het archief moet altijd dicht.",
+          "en": "Pay attention: the archive door must always be closed."
+        },
+        {
+          "who": "Ilias",
+          "nl": "Wil je om tien uur naar het overleg komen?",
+          "en": "Would you come to the meeting at ten?"
+        },
+        {
+          "who": "Fenna",
+          "nl": "Natuurlijk. Waar is de koffie?",
+          "en": "Of course. Where's the coffee?"
+        },
+        {
+          "who": "Ilias",
+          "nl": "Loop maar mee, ik laat het zien.",
+          "en": "Come along, I'll show you."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fenna hangt haar jas aan de kapstok.",
+          "a": true,
+          "en": "Fenna hangs her coat on the coat rack.",
+          "why": {
+            "nl": "Ja, dat zegt Ilias.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De deur van het archief mag open.",
+          "a": false,
+          "en": "The archive door can stay open.",
+          "why": {
+            "nl": "Nee, hij moet altijd dicht.",
+            "en": "No, it must always be closed."
+          }
+        },
+        {
+          "q": "Het overleg is om tien uur.",
+          "a": true,
+          "en": "The meeting is at ten.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Fenna weet waar de koffie is.",
+          "a": false,
+          "en": "Fenna knows where the coffee is.",
+          "why": {
+            "nl": "Nee, ze vraagt het. Ilias laat het zien.",
+            "en": "No, she asks; Ilias shows her."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het meest beleefd?",
+      "en": "What's the most polite?",
+      "items": [
+        {
+          "options": [
+            "Wacht!",
+            "Wacht even.",
+            "Zou u even willen wachten?"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Zou u … willen? is heel beleefd.",
+            "en": "Zou u … willen? is very polite."
+          }
+        },
+        {
+          "options": [
+            "Kunt u het raam dichtdoen?",
+            "Raam dicht!",
+            "Doe het raam dicht."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een vraag met kunt u is beleefd.",
+            "en": "A question with kunt u is polite."
+          }
+        },
+        {
+          "options": [
+            "Help me!",
+            "Wil je me even helpen?",
+            "Help."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Wil je … even …? is vriendelijk.",
+            "en": "Wil je … even …? is friendly."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het bord?",
+      "en": "What does the sign mean?",
+      "items": [
+        {
+          "q": "Niet storen",
+          "options": [
+            "Do not disturb",
+            "Do not smoke",
+            "Do not park"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "storen = to disturb.",
+            "en": "storen = disturb."
+          }
+        },
+        {
+          "q": "Let op! Glad",
+          "options": [
+            "Watch out! Slippery",
+            "Wait here",
+            "Closed"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Let op = watch out, glad = slippery.",
+            "en": "Watch out, slippery."
+          }
+        },
+        {
+          "q": "Deur dichthouden",
+          "options": [
+            "Keep the door closed",
+            "Open the door",
+            "Exit only"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dichthouden = keep closed.",
+            "en": "Keep closed."
+          }
+        },
+        {
+          "q": "Hier wachten",
+          "options": [
+            "Wait here",
+            "No waiting",
+            "Pay here"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wachten = to wait.",
+            "en": "wait = wachten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "___ maar binnen!",
+          "verb": "komen",
+          "a": [
+            "Kom"
+          ],
+          "en": "Come on in!",
+          "why": {
+            "nl": "Gebiedende wijs = ik-vorm: kom.",
+            "en": "Imperative = ik-form."
+          }
+        },
+        {
+          "q": "___ het licht ___, alsjeblieft.",
+          "verb": "uitdoen",
+          "a": [
+            "Doe",
+            "uit"
+          ],
+          "en": "Turn off the light, please.",
+          "why": {
+            "nl": "doe … uit",
+            "en": "doe … uit"
+          }
+        },
+        {
+          "q": "___ even, ik kom zo.",
+          "verb": "wachten",
+          "a": [
+            "Wacht"
+          ],
+          "en": "Wait a moment, I'm coming.",
+          "why": {
+            "nl": "ik-vorm: wacht.",
+            "en": "ik-form: wacht."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "doe",
+            "de",
+            "deur",
+            "dicht"
+          ],
+          "a": [
+            "Doe de deur dicht."
+          ],
+          "en": "Close the door."
+        },
+        {
+          "words": [
+            "wil",
+            "je",
+            "het",
+            "raam",
+            "opendoen"
+          ],
+          "a": [
+            "Wil je het raam opendoen?"
+          ],
+          "en": "Would you open the window?"
+        },
+        {
+          "words": [
+            "kunt",
+            "u",
+            "even",
+            "wachten"
+          ],
+          "a": [
+            "Kunt u even wachten?"
+          ],
+          "en": "Could you wait a moment?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Invite someone in, friendly.",
+          "nl": "Kom maar binnen!"
+        },
+        {
+          "prompt": "Ask politely if someone can close the window.",
+          "nl": "Kunt u het raam dichtdoen?"
+        },
+        {
+          "prompt": "Ask a colleague to wait a moment.",
+          "nl": "Wil je even wachten?"
+        }
+      ]
+    }
+  ]
+}

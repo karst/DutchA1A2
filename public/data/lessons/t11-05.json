@@ -1,0 +1,422 @@
+{
+  "id": "t11-05",
+  "number": "11.5",
+  "nl": "Ik wil, ik kan, ik mag, ik moet",
+  "en": "Modal verbs: want, can, may, must",
+  "goals": [
+    "Use willen, kunnen, mogen and moeten",
+    "Put the second verb at the END: Ik wil morgen fietsen",
+    "Know the difference between mogen (allowed) and moeten (have to)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "willen · ik wil",
+          "en": "to want",
+          "say": "VIL-luh · ik VIL"
+        },
+        {
+          "nl": "kunnen · ik kan",
+          "en": "can · to be able to",
+          "say": "KUN-nuh · ik KAHN"
+        },
+        {
+          "nl": "mogen · ik mag",
+          "en": "may · to be allowed to",
+          "say": "MOH-khuh · ik MAHKH"
+        },
+        {
+          "nl": "moeten · ik moet",
+          "en": "must · to have to",
+          "say": "MOO-tuh · ik MOOT"
+        },
+        {
+          "nl": "hoeven · ik hoef niet",
+          "en": "don't have to",
+          "say": "HOO-vuh · ik HOOF neet",
+          "note": "Je hoeft niet te komen = You don't have to come"
+        },
+        {
+          "nl": "parkeren",
+          "en": "to park",
+          "say": "pahr-KAY-ruh"
+        },
+        {
+          "nl": "roken",
+          "en": "to smoke",
+          "say": "ROH-kuh"
+        },
+        {
+          "nl": "het rijbewijs",
+          "en": "the driver's license",
+          "say": "ut REY-buh-veys"
+        },
+        {
+          "nl": "verboden",
+          "en": "forbidden",
+          "say": "vur-BOH-duh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Twee werkwoorden in een zin",
+      "en": "Two verbs in one sentence",
+      "paragraphs": [
+        "These four verbs usually come with a second verb. The modal verb is in place 2, the second verb goes to the END in its full form: Ik wil morgen fietsen. Wij moeten om negen uur beginnen.",
+        "ik wil, ik kan, ik mag, ik moet — no t with ik, and with hij also no t for wil, kan, mag (hij wil, hij kan, hij mag) but hij moet.",
+        "mogen = be allowed: Hier mag je parkeren. moeten = have to: Je moet een kaartje kopen. 'Must not' is niet mogen: Hier mag je niet roken.",
+        "Not having to: niet hoeven … te: Je hoeft niet te betalen (you don't have to pay)."
+      ],
+      "table": [
+        [
+          "",
+          "willen",
+          "kunnen",
+          "mogen",
+          "moeten"
+        ],
+        [
+          "ik",
+          "wil",
+          "kan",
+          "mag",
+          "moet"
+        ],
+        [
+          "jij · je",
+          "wilt",
+          "kunt · kan",
+          "mag",
+          "moet"
+        ],
+        [
+          "vraag",
+          "wil jij?",
+          "kun jij?",
+          "mag jij?",
+          "moet jij?"
+        ],
+        [
+          "u · hij · zij",
+          "wil",
+          "kan",
+          "mag",
+          "moet"
+        ],
+        [
+          "wij · jullie · zij",
+          "willen",
+          "kunnen",
+          "mogen",
+          "moeten"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik wil een kopje koffie.",
+          "en": "I'd like a cup of coffee."
+        },
+        {
+          "nl": "Kun je me helpen?",
+          "en": "Can you help me?"
+        },
+        {
+          "nl": "Hier mag je niet parkeren.",
+          "en": "You can't park here."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Regels in het park",
+      "en": "Rules in the park",
+      "lines": [
+        {
+          "nl": "In het park mag je fietsen, maar je mag niet hard rijden.",
+          "en": "In the park you may cycle, but you may not ride fast."
+        },
+        {
+          "nl": "Je hond moet aan de lijn.",
+          "en": "Your dog has to be on a leash."
+        },
+        {
+          "nl": "Je mag niet barbecueën, behalve op de grote wei.",
+          "en": "You may not barbecue, except on the big lawn."
+        },
+        {
+          "nl": "Wil je zwemmen? Dat kan in de zomer, bij het strandje.",
+          "en": "Want to swim? You can in the summer, at the little beach."
+        },
+        {
+          "nl": "Je hoeft niet te betalen: het park is gratis.",
+          "en": "You don't have to pay: the park is free."
+        },
+        {
+          "nl": "Je moet je afval meenemen of in de prullenbak gooien.",
+          "en": "You have to take your trash with you or throw it in the bin."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Je mag fietsen in het park.",
+          "a": true,
+          "en": "You may cycle in the park.",
+          "why": {
+            "nl": "Ja, maar niet hard.",
+            "en": "Yes, but not fast."
+          }
+        },
+        {
+          "q": "Je hond mag los lopen.",
+          "a": false,
+          "en": "Your dog can run loose.",
+          "why": {
+            "nl": "Nee, hij moet aan de lijn.",
+            "en": "No, it must be on a leash."
+          }
+        },
+        {
+          "q": "Barbecueën mag overal.",
+          "a": false,
+          "en": "Barbecuing is allowed everywhere.",
+          "why": {
+            "nl": "Nee, alleen op de grote wei.",
+            "en": "No, only on the big lawn."
+          }
+        },
+        {
+          "q": "Je moet betalen voor het park.",
+          "a": false,
+          "en": "You have to pay for the park.",
+          "why": {
+            "nl": "Nee, het park is gratis.",
+            "en": "No, it's free."
+          }
+        },
+        {
+          "q": "Je afval moet je meenemen of in de prullenbak gooien.",
+          "a": true,
+          "en": "You must take your trash or bin it.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Willen, kunnen, mogen of moeten?",
+      "en": "Want, can, may or must?",
+      "items": [
+        {
+          "q": "Je ___ hier niet roken. Het is verboden.",
+          "options": [
+            "mag",
+            "wil",
+            "kan"
+          ],
+          "a": 0,
+          "en": "You may not smoke here. It's forbidden.",
+          "why": {
+            "nl": "Verboden → niet mogen.",
+            "en": "Forbidden → niet mogen."
+          }
+        },
+        {
+          "q": "Ik ___ een nieuw rijbewijs halen. Mijn oude is verlopen.",
+          "options": [
+            "moet",
+            "mag",
+            "wil"
+          ],
+          "a": 0,
+          "en": "I have to get a new driver's license. My old one has expired.",
+          "why": {
+            "nl": "Verlopen → je moet.",
+            "en": "Expired → you must."
+          }
+        },
+        {
+          "q": "___ jij goed zwemmen?",
+          "options": [
+            "Kun",
+            "Moet",
+            "Mag"
+          ],
+          "a": 0,
+          "en": "Can you swim well?",
+          "why": {
+            "nl": "Een vaardigheid → kunnen.",
+            "en": "An ability → kunnen."
+          }
+        },
+        {
+          "q": "Ik ___ graag naar Parijs. Dat lijkt me leuk!",
+          "options": [
+            "wil",
+            "moet",
+            "mag"
+          ],
+          "a": 0,
+          "en": "I'd love to go to Paris. That seems fun!",
+          "why": {
+            "nl": "Een wens → willen.",
+            "en": "A wish → willen."
+          }
+        },
+        {
+          "q": "Je ___ niet te komen. Het is niet nodig.",
+          "options": [
+            "hoeft",
+            "moet",
+            "mag"
+          ],
+          "a": 0,
+          "en": "You don't have to come. It's not necessary.",
+          "why": {
+            "nl": "Niet nodig → niet hoeven … te.",
+            "en": "Not necessary → niet hoeven te."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ morgen vroeg beginnen.",
+          "verb": "moeten",
+          "a": [
+            "moet"
+          ],
+          "en": "I have to start early tomorrow.",
+          "why": {
+            "nl": "ik → moet",
+            "en": "ik → moet"
+          }
+        },
+        {
+          "q": "___ jij mij helpen?",
+          "verb": "kunnen",
+          "a": [
+            "Kun"
+          ],
+          "en": "Can you help me?",
+          "why": {
+            "nl": "Vraag: kun jij (of: kan jij).",
+            "en": "Question: kun jij."
+          }
+        },
+        {
+          "q": "Kinderen ___ hier gratis naar binnen.",
+          "verb": "mogen",
+          "a": [
+            "mogen"
+          ],
+          "en": "Children may go in here for free.",
+          "why": {
+            "nl": "kinderen = zij → mogen",
+            "en": "children = they → mogen"
+          }
+        },
+        {
+          "q": "Mijn buurman ___ een hond.",
+          "verb": "willen",
+          "a": [
+            "wil"
+          ],
+          "en": "My neighbor wants a dog.",
+          "why": {
+            "nl": "hij → wil (geen t!)",
+            "en": "he → wil (no t!)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "morgen",
+            "fietsen"
+          ],
+          "a": [
+            "Ik wil morgen fietsen."
+          ],
+          "en": "I want to cycle tomorrow."
+        },
+        {
+          "words": [
+            "hier",
+            "mag",
+            "je",
+            "niet",
+            "parkeren"
+          ],
+          "a": [
+            "Hier mag je niet parkeren."
+          ],
+          "en": "You can't park here."
+        },
+        {
+          "words": [
+            "je",
+            "moet",
+            "een",
+            "kaartje",
+            "kopen"
+          ],
+          "a": [
+            "Je moet een kaartje kopen."
+          ],
+          "en": "You have to buy a ticket."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you want to do this weekend.",
+          "nl": "Ik wil dit weekend wandelen."
+        },
+        {
+          "prompt": "Ask: Can you help me?",
+          "nl": "Kun je me helpen?"
+        },
+        {
+          "prompt": "Say you have to work tomorrow.",
+          "nl": "Ik moet morgen werken."
+        }
+      ]
+    }
+  ]
+}

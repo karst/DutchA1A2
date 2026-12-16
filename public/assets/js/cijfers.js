@@ -8,9 +8,10 @@
   const CLS = ["grade--darkred", "grade--red", "grade--orange", "grade--yellow", "grade--green", "grade--darkgreen"];
   const paintChip = (chip, g) => { chip.classList.remove(...CLS); if (g !== null) chip.classList.add(G.cls(g)); chip.textContent = g === null ? "—" : G.fmt(g); };
 
-  function paint() {
+  function paint() { root.querySelectorAll("[data-level]").forEach(paintLevel); }
+  function paintLevel(box) {
     let sum = 0, weights = 0, count = 0, low = 0;
-    root.querySelectorAll("[data-test-id]").forEach((row) => {
+    box.querySelectorAll("[data-test-id]").forEach((row) => {
       const best = G.best(row.dataset.testId);
       const g = best === null ? null : G.grade(best, Number(row.dataset.n), Number(row.dataset.pass));
       paintChip(row.querySelector(".cijfers-row__grade"), g);
@@ -19,7 +20,7 @@
       if (st) st.textContent = g === null ? "· nog niet gemaakt · not taken yet" : g < 5.5 ? "· onvoldoende — opnieuw? · below 5.5 — redo it?" : "";
       if (g !== null) { const w = Number(row.dataset.weight) || 1; sum += g * w; weights += w; count++; if (g < 5.5) low++; }
     });
-    const avgEl = root.querySelector("[data-avg]"), nl = root.querySelector("[data-avg-nl]"), en = root.querySelector("[data-avg-en]");
+    const avgEl = box.querySelector("[data-avg]"), nl = box.querySelector("[data-avg-nl]"), en = box.querySelector("[data-avg-en]");
     if (!weights) { paintChip(avgEl, null); return; }
     const avg = Math.round((sum / weights) * 10) / 10;
     paintChip(avgEl, avg);

@@ -1,0 +1,399 @@
+{
+  "id": "t11-03",
+  "number": "11.3",
+  "nl": "Ik bel je op",
+  "en": "Separable verbs: opbellen, opstaan, meenemen",
+  "goals": [
+    "Recognize separable verbs: op + bellen = opbellen",
+    "Put the little part at the END of the sentence: Ik bel je morgen op",
+    "Use opstaan, meenemen, afspreken, aankomen, opruimen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "opbellen · ik bel op",
+          "en": "to call (on the phone)",
+          "say": "OP-bel-luh · ik BEL … OP"
+        },
+        {
+          "nl": "opstaan · ik sta op",
+          "en": "to get up",
+          "say": "OP-staahn · ik STAAH … OP"
+        },
+        {
+          "nl": "meenemen · ik neem mee",
+          "en": "to bring · to take along",
+          "say": "MAY-nay-muh · ik NAYM … MAY"
+        },
+        {
+          "nl": "afspreken · ik spreek af",
+          "en": "to arrange · to agree to meet",
+          "say": "AHF-spray-kuh · ik SPRAYK … AHF"
+        },
+        {
+          "nl": "aankomen · ik kom aan",
+          "en": "to arrive",
+          "say": "AAHN-koh-muh · ik KOM … AAHN"
+        },
+        {
+          "nl": "opruimen · ik ruim op",
+          "en": "to tidy up",
+          "say": "OP-row-muh · ik ROWM … OP"
+        },
+        {
+          "nl": "uitgaan · ik ga uit",
+          "en": "to go out (at night)",
+          "say": "OWT-khaahn · ik KHAAH … OWT"
+        },
+        {
+          "nl": "terugkomen · ik kom terug",
+          "en": "to come back",
+          "say": "tuh-RUHKH-koh-muh · ik KOM … tuh-RUHKH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het werkwoord in twee stukken",
+      "en": "The verb in two pieces",
+      "paragraphs": [
+        "Some verbs have a little front part: op-bellen, mee-nemen, af-spreken. In the dictionary they're one word.",
+        "In a normal sentence the verb splits: the main part stays in place 2, the little part goes to the very END. Ik bel je morgen op. Ik neem een taart mee.",
+        "The stress is on the little part: OPbellen, MEEnemen, AFspreken.",
+        "Not every op- or af- word splits — the dictionary marks separable verbs. You'll meet more of them all through A2."
+      ],
+      "table": [
+        [
+          "",
+          "opbellen",
+          "opstaan",
+          "meenemen"
+        ],
+        [
+          "ik",
+          "bel … op",
+          "sta … op",
+          "neem … mee"
+        ],
+        [
+          "jij · je",
+          "belt … op",
+          "staat … op",
+          "neemt … mee"
+        ],
+        [
+          "hij · zij",
+          "belt … op",
+          "staat … op",
+          "neemt … mee"
+        ],
+        [
+          "wij · jullie · zij",
+          "bellen … op",
+          "staan … op",
+          "nemen … mee"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik sta om zeven uur op.",
+          "en": "I get up at seven."
+        },
+        {
+          "nl": "Neem je een jas mee?",
+          "en": "Are you bringing a coat?"
+        },
+        {
+          "nl": "We spreken morgen af.",
+          "en": "We're meeting up tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een afspraak met Bart",
+      "en": "Plans with Bart",
+      "lines": [
+        {
+          "who": "Saar",
+          "nl": "Hoi Bart, met Saar. Zullen we zaterdag afspreken?",
+          "en": "Hi Bart, it's Saar. Shall we meet up on Saturday?"
+        },
+        {
+          "who": "Bart",
+          "nl": "Leuk! Maar ik sta zaterdag laat op, ik ga vrijdag uit.",
+          "en": "Fun! But I'm getting up late on Saturday, I'm going out on Friday."
+        },
+        {
+          "who": "Saar",
+          "nl": "Geen probleem. Kom je om twee uur? Ik ruim 's ochtends eerst op.",
+          "en": "No problem. Will you come at two? I'm tidying up first in the morning."
+        },
+        {
+          "who": "Bart",
+          "nl": "Goed. Ik neem taart mee.",
+          "en": "Good. I'll bring cake."
+        },
+        {
+          "who": "Saar",
+          "nl": "Lekker! Bel me op als je aankomt bij het station.",
+          "en": "Yum! Call me when you arrive at the station."
+        },
+        {
+          "who": "Bart",
+          "nl": "Doe ik. Tot zaterdag!",
+          "en": "Will do. See you Saturday!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Saar en Bart spreken zaterdag af.",
+          "a": true,
+          "en": "Saar and Bart are meeting on Saturday.",
+          "why": {
+            "nl": "Ja, zaterdag om twee uur.",
+            "en": "Yes, Saturday at two."
+          }
+        },
+        {
+          "q": "Bart staat zaterdag vroeg op.",
+          "a": false,
+          "en": "Bart gets up early on Saturday.",
+          "why": {
+            "nl": "Nee, hij staat laat op: hij gaat vrijdag uit.",
+            "en": "No, late — he goes out on Friday."
+          }
+        },
+        {
+          "q": "Saar ruimt 's ochtends op.",
+          "a": true,
+          "en": "Saar tidies up in the morning.",
+          "why": {
+            "nl": "Ja: 'Ik ruim 's ochtends eerst op.'",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Saar neemt taart mee.",
+          "a": false,
+          "en": "Saar brings cake.",
+          "why": {
+            "nl": "Nee, Bart neemt taart mee.",
+            "en": "No, Bart does."
+          }
+        },
+        {
+          "q": "Bart belt op als hij bij het station aankomt.",
+          "a": true,
+          "en": "Bart calls when he arrives at the station.",
+          "why": {
+            "nl": "Ja, dat vraagt Saar.",
+            "en": "Yes, Saar asks him to."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat het stukje?",
+      "en": "Where does the little part go?",
+      "items": [
+        {
+          "options": [
+            "Ik op bel mijn moeder.",
+            "Ik bel mijn moeder op."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "op gaat naar het eind: Ik bel mijn moeder op.",
+            "en": "op goes to the end."
+          }
+        },
+        {
+          "options": [
+            "Wij nemen een cadeau mee.",
+            "Wij meenemen een cadeau."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nemen op plaats 2, mee aan het eind.",
+            "en": "nemen second, mee at the end."
+          }
+        },
+        {
+          "options": [
+            "Hij staat om zes uur op.",
+            "Hij opstaat om zes uur."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "staat … op.",
+            "en": "staat … op."
+          }
+        },
+        {
+          "options": [
+            "Morgen ruim ik mijn kamer op.",
+            "Morgen ik ruim op mijn kamer."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Morgen ruim ik … op: werkwoord 2, op aan het eind.",
+            "en": "Verb second, op at the end."
+          }
+        },
+        {
+          "options": [
+            "De trein komt om drie uur aan.",
+            "De trein aankomt om drie uur."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "komt … aan.",
+            "en": "komt … aan."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ je morgen ___.",
+          "verb": "opbellen",
+          "a": [
+            "bel",
+            "op"
+          ],
+          "en": "I'll call you tomorrow.",
+          "why": {
+            "nl": "ik bel … op",
+            "en": "ik bel … op"
+          }
+        },
+        {
+          "q": "Hoe laat ___ jij ___?",
+          "verb": "opstaan",
+          "a": [
+            "sta",
+            "op"
+          ],
+          "en": "What time do you get up?",
+          "why": {
+            "nl": "Vraag: sta jij … op (geen t).",
+            "en": "Question: sta jij … op."
+          }
+        },
+        {
+          "q": "Wij ___ een fles wijn ___.",
+          "verb": "meenemen",
+          "a": [
+            "nemen",
+            "mee"
+          ],
+          "en": "We're bringing a bottle of wine.",
+          "why": {
+            "nl": "wij nemen … mee",
+            "en": "wij nemen … mee"
+          }
+        },
+        {
+          "q": "Saar ___ haar kamer ___.",
+          "verb": "opruimen",
+          "a": [
+            "ruimt",
+            "op"
+          ],
+          "en": "Saar tidies her room.",
+          "why": {
+            "nl": "Saar ruimt … op",
+            "en": "Saar ruimt … op"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "bel",
+            "je",
+            "morgen",
+            "op"
+          ],
+          "a": [
+            "Ik bel je morgen op."
+          ],
+          "en": "I'll call you tomorrow."
+        },
+        {
+          "words": [
+            "neem",
+            "je",
+            "een",
+            "jas",
+            "mee"
+          ],
+          "a": [
+            "Neem je een jas mee?"
+          ],
+          "en": "Are you bringing a coat?"
+        },
+        {
+          "words": [
+            "we",
+            "spreken",
+            "zaterdag",
+            "af"
+          ],
+          "a": [
+            "We spreken zaterdag af."
+          ],
+          "en": "We're meeting up on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what time you get up.",
+          "nl": "Ik sta om zeven uur op."
+        },
+        {
+          "prompt": "Say you'll call your friend tomorrow.",
+          "nl": "Ik bel je morgen op."
+        },
+        {
+          "prompt": "Say you'll bring a cake.",
+          "nl": "Ik neem een taart mee."
+        }
+      ]
+    }
+  ]
+}

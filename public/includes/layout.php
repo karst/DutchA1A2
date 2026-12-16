@@ -339,7 +339,10 @@ function points_meta(): string
     $ms = [];
     foreach ($m['milestones'] as $x) {
         $o = array_intersect_key($x, array_flip(['id', 'kind', 'nl', 'en', 'desc', 'href']));
-        if (isset($x['test'])) {        // badge for passing a SO/toets: sorted at the end of the test's theme
+        if (isset($x['class'])) {       // a class (A2) that opens when the previous class is passed (app.js: grades.classPassed)
+            $o['class'] = (string) $x['class'];
+            $o['points'] = (int) (round($run) / 50) * 50;   // sorted after the whole A1 path
+        } elseif (isset($x['test'])) {        // badge for passing a SO/toets: sorted at the end of the test's theme
             $o['test'] = (string) $x['test'];
             $o['points'] = 0;
             foreach ($themes['themes'] as $t) {
@@ -393,7 +396,7 @@ function nav_current(): string
     if ($script === '/index.php' || $script === '/') { return 'home'; }
     $page = basename($script, '.php');
     return match ($page) {
-        'a1', 'thema', 'les' => 'lessen',
+        'a1', 'a2', 'thema', 'les' => 'lessen',
         'spellen', 'spel', 'station', 'kruiswoord', 'liedjes' => 'spel',
         'uitspraak' => 'uitspraak',
         'woordenboek' => 'woorden',
@@ -548,7 +551,7 @@ function lesson_order(array $themes): array
         }
         foreach ($theme['lessons'] as $l) {
             if (!empty($l['ready'])) {
-                $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en']] + (is_test($l) ? ['kind' => $l['kind']] : []);
+                $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en'], 'level' => $theme['level'] ?? 'A1'] + (is_test($l) ? ['kind' => $l['kind']] : []);
             }
         }
     }
@@ -563,6 +566,12 @@ function lesson_url(string $id): string
 function theme_url(int|string $id): string
 {
     return '/thema/' . rawurlencode((string) $id);
+}
+
+/** The milestone that unlocks a class (null for A1). */
+function class_unlock(array $theme): ?string
+{
+    return ($theme['level'] ?? 'A1') === 'A2' && ($theme['kind'] ?? '') !== 'review' ? 'a2' : null;
 }
 
 /** "Thema 1" for a normal theme, "Herhaling" for the review track. */
@@ -582,6 +591,7 @@ function lesson_requires(array $themes, string $id): ?array
     foreach ($order as $i => $l) {
         if ($l['id'] === $id) {
             for ($j = $i - 1; $j >= 0; $j--) {
+                if ($order[$j]['level'] !== $l['level']) return null;   // a new class starts open (the class itself is locked by its milestone)
                 if (!isset($order[$j]['kind'])) return $order[$j];
             }
             return null;
