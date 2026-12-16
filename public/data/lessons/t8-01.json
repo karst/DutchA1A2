@@ -1,0 +1,391 @@
+{
+  "id": "t8-01",
+  "number": "8.1",
+  "nl": "De boerderij",
+  "en": "Animals and the farm",
+  "goals": [
+    "Name animals: de hond, de kat, de koe, het paard, het schaap, het varken",
+    "Talk about pets: Heb jij een huisdier?",
+    "Use kwijt, overal and leven"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het dier · de dieren",
+          "en": "the animal · the animals",
+          "say": "ut DEER · duh DEE-ruh"
+        },
+        {
+          "nl": "het huisdier",
+          "en": "the pet",
+          "say": "ut HOWS-deer"
+        },
+        {
+          "nl": "de hond",
+          "en": "the dog",
+          "say": "duh HONT"
+        },
+        {
+          "nl": "de kat",
+          "en": "the cat",
+          "say": "duh KAHT"
+        },
+        {
+          "nl": "de boerderij",
+          "en": "the farm",
+          "say": "duh boor-duh-REY"
+        },
+        {
+          "nl": "de boer",
+          "en": "the farmer",
+          "say": "duh BOOR"
+        },
+        {
+          "nl": "de koe · de koeien",
+          "en": "the cow · the cows",
+          "say": "duh KOO · duh KOO-yuh"
+        },
+        {
+          "nl": "het paard",
+          "en": "the horse",
+          "say": "ut PAAHRT"
+        },
+        {
+          "nl": "het schaap · de schapen",
+          "en": "the sheep (one · more)",
+          "say": "ut SKHAAHP · duh SKHAAH-puh"
+        },
+        {
+          "nl": "het varken",
+          "en": "the pig",
+          "say": "ut VAHR-kun"
+        },
+        {
+          "nl": "de kip",
+          "en": "the chicken",
+          "say": "duh KIP"
+        },
+        {
+          "nl": "leven",
+          "en": "to live (be alive)",
+          "say": "LAY-vuh"
+        },
+        {
+          "nl": "kwijt",
+          "en": "lost · gone",
+          "say": "KVEYT"
+        },
+        {
+          "nl": "overal",
+          "en": "everywhere",
+          "say": "oh-vur-AHL"
+        },
+        {
+          "nl": "dik",
+          "en": "fat · thick",
+          "say": "DIK"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar is Bobbie?",
+      "en": "Where is Bobbie?",
+      "lines": [
+        {
+          "nl": "Esmee woont in de stad. Ze heeft een kat en een kleine hond, Bobbie.",
+          "en": "Esmee lives in the city. She has a cat and a small dog, Bobbie."
+        },
+        {
+          "nl": "Op zaterdag gaat ze met Bobbie naar de boerderij van haar oom Joost.",
+          "en": "On Saturday she takes Bobbie to her uncle Joost's farm."
+        },
+        {
+          "nl": "Joost heeft honderd koeien, twaalf schapen, kippen en één oud paard.",
+          "en": "Joost has a hundred cows, twelve sheep, chickens and one old horse."
+        },
+        {
+          "nl": "Esmee helpt in de stal. Maar dan … Bobbie is kwijt!",
+          "en": "Esmee helps in the barn. But then … Bobbie is gone!"
+        },
+        {
+          "nl": "Ze zoekt overal: bij de koeien, bij de kippen, achter de trekker.",
+          "en": "She looks everywhere: by the cows, by the chickens, behind the tractor."
+        },
+        {
+          "nl": "Joost lacht. 'Kijk daar!' Bobbie ligt in het stro, naast het dikke varken. Ze slapen allebei.",
+          "en": "Joost laughs. 'Look there!' Bobbie is lying in the straw, next to the fat pig. They're both asleep."
+        }
+      ],
+      "instruction": "de stal = the barn. de trekker = the tractor. het stro = the straw."
+    },
+    {
+      "type": "info",
+      "title": "Dieren",
+      "en": "Animals",
+      "paragraphs": [
+        "het schaap → de schapen (one a goes, 5.6). de koe → de koeien (with an extra i). het paard → de paarden.",
+        "Most animals are de-words, but het paard, het schaap, het varken and het dier are het-words.",
+        "kwijt = lost, gone: Mijn sleutels zijn kwijt. Ik ben mijn tas kwijt. (I've lost my bag.)",
+        "The Netherlands has many dairy farms — you'll see black-and-white cows everywhere outside the cities."
+      ],
+      "examples": [
+        {
+          "nl": "Heb jij een huisdier? — Ja, een kat.",
+          "en": "Do you have a pet? — Yes, a cat."
+        },
+        {
+          "nl": "Ik ben mijn telefoon kwijt.",
+          "en": "I've lost my phone."
+        },
+        {
+          "nl": "Ik zoek overal.",
+          "en": "I'm looking everywhere."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Esmee woont op een boerderij.",
+          "a": false,
+          "en": "Esmee lives on a farm.",
+          "why": {
+            "nl": "Nee, in de stad.",
+            "en": "No, in the city."
+          }
+        },
+        {
+          "q": "Oom Joost heeft honderd koeien.",
+          "a": true,
+          "en": "Uncle Joost has a hundred cows.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Joost heeft veel paarden.",
+          "a": false,
+          "en": "Joost has many horses.",
+          "why": {
+            "nl": "Nee, één oud paard.",
+            "en": "No, one old horse."
+          }
+        },
+        {
+          "q": "Bobbie is kwijt.",
+          "a": true,
+          "en": "Bobbie is lost.",
+          "why": {
+            "nl": "Ja, Esmee zoekt overal.",
+            "en": "Yes, Esmee looks everywhere."
+          }
+        },
+        {
+          "q": "Bobbie slaapt naast de kat.",
+          "a": false,
+          "en": "Bobbie sleeps next to the cat.",
+          "why": {
+            "nl": "Nee, naast het varken.",
+            "en": "No, next to the pig."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de hond",
+          "the dog"
+        ],
+        [
+          "de kat",
+          "the cat"
+        ],
+        [
+          "de koe",
+          "the cow"
+        ],
+        [
+          "het paard",
+          "the horse"
+        ],
+        [
+          "het schaap",
+          "the sheep"
+        ],
+        [
+          "het varken",
+          "the pig"
+        ],
+        [
+          "de kip",
+          "the chicken"
+        ],
+        [
+          "de boerderij",
+          "the farm"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Een koe geeft …",
+          "options": [
+            "melk",
+            "eieren",
+            "wol"
+          ],
+          "a": 0,
+          "en": "A cow gives …",
+          "why": {
+            "nl": "melk.",
+            "en": "milk."
+          }
+        },
+        {
+          "q": "Een kip geeft …",
+          "options": [
+            "eieren",
+            "melk",
+            "brood"
+          ],
+          "a": 0,
+          "en": "A chicken gives …",
+          "why": {
+            "nl": "eieren.",
+            "en": "eggs."
+          }
+        },
+        {
+          "q": "Ik kan mijn bril niet vinden. Hij is …",
+          "options": [
+            "kwijt",
+            "dik",
+            "overal"
+          ],
+          "a": 0,
+          "en": "I can't find my glasses. They're lost.",
+          "why": {
+            "nl": "kwijt = lost.",
+            "en": "lost."
+          }
+        },
+        {
+          "q": "In de lente zie je ___ bloemen.",
+          "options": [
+            "overal",
+            "kwijt",
+            "dik"
+          ],
+          "a": 0,
+          "en": "In spring you see flowers everywhere.",
+          "why": {
+            "nl": "overal = everywhere.",
+            "en": "everywhere."
+          }
+        },
+        {
+          "q": "Een kat en een hond zijn …",
+          "options": [
+            "huisdieren",
+            "boerderijen",
+            "varkens"
+          ],
+          "a": 0,
+          "en": "A cat and a dog are pets.",
+          "why": {
+            "nl": "huisdieren = pets.",
+            "en": "pets."
+          }
+        },
+        {
+          "q": "Mijn opa is 95. Hij ___ nog!",
+          "options": [
+            "leeft",
+            "woont",
+            "kwijt"
+          ],
+          "a": 0,
+          "en": "My grandpa is 95. He's still alive!",
+          "why": {
+            "nl": "leven = to be alive.",
+            "en": "alive."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "hond",
+          "hint": "dog"
+        },
+        {
+          "a": "koe",
+          "hint": "cow"
+        },
+        {
+          "a": "paard",
+          "hint": "horse"
+        },
+        {
+          "a": "schapen",
+          "hint": "sheep (more)"
+        },
+        {
+          "a": "varken",
+          "hint": "pig"
+        },
+        {
+          "a": "boerderij",
+          "hint": "farm"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say if you have a pet.",
+          "nl": "Ik heb een kat."
+        },
+        {
+          "prompt": "Say you've lost your keys.",
+          "nl": "Ik ben mijn sleutels kwijt."
+        },
+        {
+          "prompt": "Ask a friend if they have a pet.",
+          "nl": "Heb jij een huisdier?"
+        }
+      ]
+    }
+  ]
+}

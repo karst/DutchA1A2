@@ -1,0 +1,329 @@
+{
+  "id": "t7-09",
+  "number": "7.9",
+  "nl": "Woorden opzoeken",
+  "en": "Looking up words",
+  "goals": [
+    "Find the dictionary form: werkt → werken, bussen → bus",
+    "Use the alphabet to look things up",
+    "Choose the right meaning: één woord, meer betekenissen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "opzoeken",
+          "en": "to look up",
+          "say": "OP-zoo-kuh"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "the dictionary",
+          "say": "ut VOHR-duh-book"
+        },
+        {
+          "nl": "het alfabet",
+          "en": "the alphabet",
+          "say": "ut AHL-fah-bet"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "the meaning",
+          "say": "duh buh-TAY-kuh-nis"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "the verb",
+          "say": "ut VERK-vohrt"
+        },
+        {
+          "nl": "de vorm",
+          "en": "the form",
+          "say": "duh VORM"
+        },
+        {
+          "nl": "kort · kortste",
+          "en": "short · shortest",
+          "say": "KORT · KORT-stuh"
+        },
+        {
+          "nl": "heel · hele",
+          "en": "whole · entire",
+          "say": "HAYL · HAY-luh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe zoek je een woord op?",
+      "en": "How to look up a word",
+      "paragraphs": [
+        "Don't know a word? Look it up (opzoeken) in a dictionary or online. Words are in alphabetical order (het alfabet, Thema 1).",
+        "Verbs are listed as the whole verb (the infinitive, with -en): Zij fietst → look up fietsen. Ik ga → gaan. Hij heeft → hebben.",
+        "Other words are listed in their shortest form: the singular, without -e or -je: de treinen → trein, een rode jas → rood, het kopje → kop.",
+        "Many words have more than one meaning. Read the whole sentence and pick the meaning that fits.",
+        "Our own Woordenboek (in the menu) works the same way — and you can listen to every word."
+      ],
+      "table": [
+        [
+          "je leest · you read",
+          "je zoekt · you look up"
+        ],
+        [
+          "Hij fietst naar huis.",
+          "fietsen"
+        ],
+        [
+          "Wij kochten brood.",
+          "kopen"
+        ],
+        [
+          "De bussen zijn vol.",
+          "bus"
+        ],
+        [
+          "Ik heb rode schoenen.",
+          "rood · schoen"
+        ],
+        [
+          "Mag ik een glaasje water?",
+          "glas"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord zoek je op?",
+      "en": "Which word do you look up?",
+      "items": [
+        {
+          "q": "Sven leest de krant.",
+          "options": [
+            "lezen",
+            "leest",
+            "lees"
+          ],
+          "a": 0,
+          "en": "Sven reads the paper.",
+          "why": {
+            "nl": "Werkwoord: het hele werkwoord, lezen.",
+            "en": "Verb: the infinitive."
+          }
+        },
+        {
+          "q": "De treinen zijn te laat.",
+          "options": [
+            "trein",
+            "treinen",
+            "treintje"
+          ],
+          "a": 0,
+          "en": "The trains are late.",
+          "why": {
+            "nl": "Kortste vorm: trein.",
+            "en": "Shortest form."
+          }
+        },
+        {
+          "q": "Ik heb een groene fiets.",
+          "options": [
+            "groen",
+            "groene",
+            "groener"
+          ],
+          "a": 0,
+          "en": "I have a green bike.",
+          "why": {
+            "nl": "Zonder -e: groen.",
+            "en": "Without -e."
+          }
+        },
+        {
+          "q": "Wij wonen in een huisje.",
+          "options": [
+            "huis",
+            "huisje",
+            "huizen"
+          ],
+          "a": 0,
+          "en": "We live in a little house.",
+          "why": {
+            "nl": "Zonder -je: huis.",
+            "en": "Without -je."
+          }
+        },
+        {
+          "q": "Hij neemt de bus.",
+          "options": [
+            "nemen",
+            "neemt",
+            "neem"
+          ],
+          "a": 0,
+          "en": "He takes the bus.",
+          "why": {
+            "nl": "Werkwoord: nemen.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "De kinderen spelen buiten.",
+          "options": [
+            "kind",
+            "kinderen",
+            "kindje"
+          ],
+          "a": 0,
+          "en": "The children play outside.",
+          "why": {
+            "nl": "Enkelvoud: kind.",
+            "en": "Singular."
+          }
+        },
+        {
+          "q": "Zij draagt mooie laarzen.",
+          "options": [
+            "laars",
+            "laarzen",
+            "laarsje"
+          ],
+          "a": 0,
+          "en": "She's wearing nice boots.",
+          "why": {
+            "nl": "Enkelvoud: laars (z wordt s).",
+            "en": "Singular: laars."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke betekenis past?",
+      "en": "Which meaning fits?",
+      "items": [
+        {
+          "q": "Ik zit op de bank en kijk tv.",
+          "options": [
+            "couch",
+            "bank (money)"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Thuis, tv kijken: de bank = couch.",
+            "en": "At home: couch."
+          }
+        },
+        {
+          "q": "Ik haal geld bij de bank.",
+          "options": [
+            "couch",
+            "bank (money)"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Geld: de bank.",
+            "en": "Money: bank."
+          }
+        },
+        {
+          "q": "Ik zet het bord op tafel.",
+          "options": [
+            "plate",
+            "sign"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Op tafel: een bord om van te eten.",
+            "en": "On the table: a plate."
+          }
+        },
+        {
+          "q": "Op het bord staat: 50.",
+          "options": [
+            "plate",
+            "sign"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een verkeersbord.",
+            "en": "A traffic sign."
+          }
+        },
+        {
+          "q": "Hij draagt een zwart pak.",
+          "options": [
+            "suit",
+            "carton"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kleding: een pak.",
+            "en": "Clothing: suit."
+          }
+        },
+        {
+          "q": "Ik koop een pak melk.",
+          "options": [
+            "suit",
+            "carton"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Melk: een pak = carton.",
+            "en": "Milk: carton."
+          }
+        },
+        {
+          "q": "De film duurt lang.",
+          "options": [
+            "long (time)",
+            "tall"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tijd: lang = a long time.",
+            "en": "Time."
+          }
+        },
+        {
+          "q": "Mijn broer is lang: 1,95 meter.",
+          "options": [
+            "long (time)",
+            "tall"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een mens: lang = tall.",
+            "en": "A person: tall."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what a word means.",
+          "nl": "Wat betekent dit woord?"
+        },
+        {
+          "prompt": "Say you'll look it up.",
+          "nl": "Ik zoek het op."
+        },
+        {
+          "prompt": "Ask how you write it.",
+          "nl": "Hoe schrijf je dat?"
+        }
+      ]
+    }
+  ]
+}

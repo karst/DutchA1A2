@@ -34,7 +34,7 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium"><i>TaalCompleet A1 — Nederlands voor anderstaligen</i></b>
             <span class="body-medium">KleurRijker B.V., 2016 · ISBN 978-94-90807-22-1 · <a href="https://www.taalcompleet.nl/" rel="noopener">taalcompleet.nl</a></span>
-            <span class="body-medium en">The order of themes and topics in Thema 1–6, the general approach (from level 0 to A1), and the outline of eight themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
+            <span class="body-medium en">The order of themes and topics in Thema 1–8, the general approach (from level 0 to A1), and the outline of eight themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
           </li>
           <li class="card">
             <b class="title-medium">nt2taalmenu.nl</b>

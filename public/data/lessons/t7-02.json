@@ -1,0 +1,354 @@
+{
+  "id": "t7-02",
+  "number": "7.2",
+  "nl": "Hoe?",
+  "en": "Questions with hoe: hoe laat, hoelang, hoe vaak …",
+  "goals": [
+    "Ask with hoe: Hoe ga je naar huis?",
+    "Use hoe laat, hoelang, hoe vaak, hoe oud, hoe duur",
+    "Know: hoelang (time) vs hoe lang (length)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "hoe",
+          "en": "how",
+          "say": "HOO"
+        },
+        {
+          "nl": "hoe laat",
+          "en": "what time",
+          "say": "hoo LAAHT"
+        },
+        {
+          "nl": "hoelang",
+          "en": "how long (time)",
+          "say": "hoo-LAHNG"
+        },
+        {
+          "nl": "hoe vaak",
+          "en": "how often",
+          "say": "hoo VAAHK"
+        },
+        {
+          "nl": "hoe oud",
+          "en": "how old",
+          "say": "hoo OWT"
+        },
+        {
+          "nl": "hoe duur",
+          "en": "how expensive",
+          "say": "hoo DEWR"
+        },
+        {
+          "nl": "de lengte",
+          "en": "the length · height (of a person)",
+          "say": "duh LENG-tuh"
+        },
+        {
+          "nl": "vertrekken · het vertrekt",
+          "en": "to leave · it leaves",
+          "say": "vur-TREK-kuh · ut vur-TREKT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vragen met hoe",
+      "en": "Questions with hoe",
+      "paragraphs": [
+        "You know wie, wat, waar, hoeveel, wanneer, waarom and welk(e). hoe = how: Hoe ga je naar je werk? — Met de bus.",
+        "hoe + another word makes a new question: hoe laat (what time), hoe vaak (how often), hoe oud (how old), hoe duur (how expensive), hoe warm (how warm).",
+        "Watch the spelling: hoelang (one word) asks about TIME: Hoelang duurt de reis? — Twee uur. hoe lang (two words) asks about LENGTH: Hoe lang ben jij? — 1,75 meter.",
+        "Height: Dutch people are among the tallest in the world, and say it in meters: 1,75 m ≈ 5 ft 9."
+      ],
+      "table": [
+        [
+          "vraag · question",
+          "antwoord · answer"
+        ],
+        [
+          "Hoe ga je naar de les?",
+          "Met de tram."
+        ],
+        [
+          "Hoe laat vertrekt de bus?",
+          "Om 8:20."
+        ],
+        [
+          "Hoelang duurt de film?",
+          "Twee uur."
+        ],
+        [
+          "Hoe vaak sport je?",
+          "Twee keer per week."
+        ],
+        [
+          "Hoe oud is je dochter?",
+          "Zes jaar."
+        ],
+        [
+          "Hoe duur is het kaartje?",
+          "Vier euro."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is een goed antwoord?",
+      "en": "Which answer fits?",
+      "items": [
+        {
+          "q": "Hoe ga je naar het strand?",
+          "options": [
+            "met de fiets",
+            "om drie uur",
+            "elke week"
+          ],
+          "a": 0,
+          "en": "How are you going to the beach?",
+          "why": {
+            "nl": "Hoe = op welke manier.",
+            "en": "How = in what way."
+          }
+        },
+        {
+          "q": "Hoe laat begint de les?",
+          "options": [
+            "om 19:30",
+            "met de bus",
+            "twee keer"
+          ],
+          "a": 0,
+          "en": "What time does class start?",
+          "why": {
+            "nl": "hoe laat → een tijd.",
+            "en": "a time."
+          }
+        },
+        {
+          "q": "Hoelang duurt de reis naar Parijs?",
+          "options": [
+            "ongeveer drie uur",
+            "om negen uur",
+            "€ 80"
+          ],
+          "a": 0,
+          "en": "How long is the trip to Paris?",
+          "why": {
+            "nl": "hoelang → hoeveel tijd.",
+            "en": "how much time."
+          }
+        },
+        {
+          "q": "Hoe vaak ga je naar de sportschool?",
+          "options": [
+            "drie keer per week",
+            "met de auto",
+            "in de stad"
+          ],
+          "a": 0,
+          "en": "How often do you go to the gym?",
+          "why": {
+            "nl": "hoe vaak → hoeveel keer.",
+            "en": "how many times."
+          }
+        },
+        {
+          "q": "Hoe oud is je opa?",
+          "options": [
+            "82 jaar",
+            "1,80 meter",
+            "twee uur"
+          ],
+          "a": 0,
+          "en": "How old is your grandpa?",
+          "why": {
+            "nl": "hoe oud → jaren.",
+            "en": "years."
+          }
+        },
+        {
+          "q": "Hoe duur is de jas?",
+          "options": [
+            "€ 120",
+            "twee weken",
+            "op zaterdag"
+          ],
+          "a": 0,
+          "en": "How expensive is the coat?",
+          "why": {
+            "nl": "hoe duur → een prijs.",
+            "en": "a price."
+          }
+        },
+        {
+          "q": "Hoe lang is je zoon?",
+          "options": [
+            "1,40 meter",
+            "acht jaar",
+            "elke dag"
+          ],
+          "a": 0,
+          "en": "How tall is your son?",
+          "why": {
+            "nl": "hoe lang → een lengte.",
+            "en": "a length."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk vraagwoord?",
+      "en": "Which question word?",
+      "items": [
+        {
+          "q": "___ vertrekt de trein? — Om 10:14.",
+          "options": [
+            "Hoe laat",
+            "Hoe vaak",
+            "Hoe oud"
+          ],
+          "a": 0,
+          "en": "What time does the train leave?",
+          "why": {
+            "nl": "Een tijd: hoe laat.",
+            "en": "A time."
+          }
+        },
+        {
+          "q": "___ kinderen heb je? — Twee.",
+          "options": [
+            "Hoeveel",
+            "Hoe",
+            "Hoelang"
+          ],
+          "a": 0,
+          "en": "How many children do you have?",
+          "why": {
+            "nl": "Een aantal: hoeveel.",
+            "en": "A number."
+          }
+        },
+        {
+          "q": "___ woon je al in Nederland? — Drie jaar.",
+          "options": [
+            "Hoelang",
+            "Hoe laat",
+            "Hoe duur"
+          ],
+          "a": 0,
+          "en": "How long have you lived in the Netherlands?",
+          "why": {
+            "nl": "Tijd: hoelang.",
+            "en": "Time: hoelang."
+          }
+        },
+        {
+          "q": "___ ga je naar je werk? — Met de trein.",
+          "options": [
+            "Hoe",
+            "Waar",
+            "Wie"
+          ],
+          "a": 0,
+          "en": "How do you get to work?",
+          "why": {
+            "nl": "hoe.",
+            "en": "hoe."
+          }
+        },
+        {
+          "q": "___ bel je je moeder? — Elke zondag.",
+          "options": [
+            "Hoe vaak",
+            "Hoe laat",
+            "Hoe lang"
+          ],
+          "a": 0,
+          "en": "How often do you call your mother?",
+          "why": {
+            "nl": "hoe vaak.",
+            "en": "hoe vaak."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "hoe",
+            "laat",
+            "vertrekt",
+            "de",
+            "bus"
+          ],
+          "a": [
+            "Hoe laat vertrekt de bus?"
+          ],
+          "en": "What time does the bus leave?"
+        },
+        {
+          "words": [
+            "hoelang",
+            "duurt",
+            "de",
+            "reis"
+          ],
+          "a": [
+            "Hoelang duurt de reis?"
+          ],
+          "en": "How long does the trip take?"
+        },
+        {
+          "words": [
+            "hoe",
+            "vaak",
+            "neem",
+            "jij",
+            "de",
+            "trein"
+          ],
+          "a": [
+            "Hoe vaak neem jij de trein?"
+          ],
+          "en": "How often do you take the train?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what time the train leaves.",
+          "nl": "Hoe laat vertrekt de trein?"
+        },
+        {
+          "prompt": "Ask how long the trip takes.",
+          "nl": "Hoelang duurt de reis?"
+        },
+        {
+          "prompt": "Ask how someone goes home.",
+          "nl": "Hoe ga je naar huis?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "id": "t7-07",
+  "number": "7.7",
+  "nl": "In de file",
+  "en": "Stuck in traffic",
+  "goals": [
+    "Say you're late: Ik sta in de file. Ik ben te laat.",
+    "Ask someone to pass a message on: Wil je het doorgeven?",
+    "Use dus, alvast and tot straks"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de file",
+          "en": "the traffic jam",
+          "say": "duh FEE-luh"
+        },
+        {
+          "nl": "onderweg",
+          "en": "on the way",
+          "say": "on-dur-VEKH"
+        },
+        {
+          "nl": "de collega",
+          "en": "the colleague · coworker",
+          "say": "duh kol-LAY-khah"
+        },
+        {
+          "nl": "te laat",
+          "en": "late (too late)",
+          "say": "tuh LAAHT"
+        },
+        {
+          "nl": "de plek",
+          "en": "the spot · the place",
+          "say": "duh PLEK"
+        },
+        {
+          "nl": "doorgeven",
+          "en": "to pass on (a message)",
+          "say": "DOHR-khay-vuh"
+        },
+        {
+          "nl": "alvast",
+          "en": "already · in the meantime",
+          "say": "ahl-VAHST"
+        },
+        {
+          "nl": "dus",
+          "en": "so (therefore)",
+          "say": "DUHS"
+        },
+        {
+          "nl": "snappen · ik snap",
+          "en": "to get it · to understand",
+          "say": "SNAHP-puh · ik SNAHP"
+        },
+        {
+          "nl": "denken · ik denk",
+          "en": "to think · I think",
+          "say": "DEN-kuh · ik DENK"
+        },
+        {
+          "nl": "Tot straks!",
+          "en": "See you later (today)!",
+          "say": "tot STRAHKS"
+        },
+        {
+          "nl": "prima",
+          "en": "fine · great",
+          "say": "PREE-mah"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Olivia komt later",
+      "en": "Olivia will be late",
+      "lines": [
+        {
+          "nl": "Het is vrijdagavond. Olivia rijdt naar het verjaardagsfeest van haar collega Gijs. Maar ze staat in de file bij Utrecht.",
+          "en": "It's Friday evening. Olivia is driving to her coworker Gijs's birthday party. But she's stuck in traffic near Utrecht."
+        },
+        {
+          "who": "Olivia",
+          "nl": "Hoi Gijs! Ik ben onderweg, maar ik sta stil. Er is een ongeluk op de snelweg.",
+          "en": "Hi Gijs! I'm on the way, but I'm not moving. There's been an accident on the highway."
+        },
+        {
+          "who": "Gijs",
+          "nl": "Vervelend! Hoe laat ben je er, denk je?",
+          "en": "How annoying! What time will you be here, do you think?"
+        },
+        {
+          "who": "Olivia",
+          "nl": "Ik denk om half negen. Dus een uur later. Begin maar alvast met eten!",
+          "en": "Around half past eight, I think. So an hour later. Go ahead and start eating!"
+        },
+        {
+          "who": "Gijs",
+          "nl": "Prima, ik geef het door aan de anderen. Er is genoeg taart. Rij voorzichtig!",
+          "en": "Fine, I'll pass it on to the others. There's plenty of cake. Drive carefully!"
+        },
+        {
+          "who": "Olivia",
+          "nl": "Doe ik. Tot straks!",
+          "en": "Will do. See you later!"
+        }
+      ],
+      "instruction": "stilstaan = to stand still. het ongeluk = the accident. voorzichtig = careful."
+    },
+    {
+      "type": "info",
+      "title": "Ik sta in de file",
+      "en": "Being late",
+      "paragraphs": [
+        "In traffic you 'stand': Ik sta in de file (I'm stuck in traffic). Dutch highways have numbers like A2, A12.",
+        "te laat = late: Ik ben te laat. Op tijd = on time. Being on time matters a lot in the Netherlands — call or text if you'll be late.",
+        "doorgeven splits: Ik geef het door. Wil je het doorgeven?",
+        "dus = so: Ik ben ziek, dus ik kom niet. alvast = already, ahead of time: Begin maar alvast! (Go ahead and start!)",
+        "Tot straks = see you later (the same day). Tot morgen = see you tomorrow. Snap je het? = Do you get it?"
+      ],
+      "examples": [
+        {
+          "nl": "Sorry, ik ben te laat. Ik stond in de file.",
+          "en": "Sorry I'm late. I was stuck in traffic."
+        },
+        {
+          "nl": "Begin maar alvast.",
+          "en": "Go ahead and start."
+        },
+        {
+          "nl": "Ik snap het niet.",
+          "en": "I don't get it."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Olivia gaat naar haar werk.",
+          "a": false,
+          "en": "Olivia is going to work.",
+          "why": {
+            "nl": "Nee, naar een verjaardagsfeest.",
+            "en": "No, to a birthday party."
+          }
+        },
+        {
+          "q": "Er is een ongeluk op de snelweg.",
+          "a": true,
+          "en": "There's an accident on the highway.",
+          "why": {
+            "nl": "Ja, daarom staat ze stil.",
+            "en": "Yes, that's why she's stuck."
+          }
+        },
+        {
+          "q": "Olivia is een half uur te laat.",
+          "a": false,
+          "en": "Olivia is half an hour late.",
+          "why": {
+            "nl": "Nee, een uur.",
+            "en": "No, an hour."
+          }
+        },
+        {
+          "q": "Gijs geeft het door aan de anderen.",
+          "a": true,
+          "en": "Gijs passes it on to the others.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De anderen moeten wachten met eten.",
+          "a": false,
+          "en": "The others have to wait to eat.",
+          "why": {
+            "nl": "Nee, ze mogen alvast beginnen.",
+            "en": "No, they may start."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik bel je als ik ___ ben. Ik ben dan in de trein.",
+          "options": [
+            "onderweg",
+            "alvast",
+            "prima"
+          ],
+          "a": 0,
+          "en": "I'll call you when I'm on the way.",
+          "why": {
+            "nl": "onderweg = on the way.",
+            "en": "on the way."
+          }
+        },
+        {
+          "q": "Er zijn veel auto's op de snelweg. Er is een …",
+          "options": [
+            "file",
+            "plek",
+            "collega"
+          ],
+          "a": 0,
+          "en": "There are lots of cars on the highway. There's a traffic jam.",
+          "why": {
+            "nl": "de file.",
+            "en": "traffic jam."
+          }
+        },
+        {
+          "q": "Het regent, ___ ik neem een paraplu mee.",
+          "options": [
+            "dus",
+            "alvast",
+            "prima"
+          ],
+          "a": 0,
+          "en": "It's raining, so I'm taking an umbrella.",
+          "why": {
+            "nl": "dus = so.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "De les begint om 9:00. Het is 9:20. Ik ben …",
+          "options": [
+            "te laat",
+            "prima",
+            "onderweg"
+          ],
+          "a": 0,
+          "en": "Class starts at 9:00. It's 9:20. I'm late.",
+          "why": {
+            "nl": "te laat.",
+            "en": "late."
+          }
+        },
+        {
+          "q": "Ik werk in een team met vijf …",
+          "options": [
+            "collega's",
+            "files",
+            "plekken"
+          ],
+          "a": 0,
+          "en": "I work in a team with five coworkers.",
+          "why": {
+            "nl": "collega's.",
+            "en": "coworkers."
+          }
+        },
+        {
+          "q": "Is deze ___ vrij? — Ja, ga zitten.",
+          "options": [
+            "plek",
+            "file",
+            "collega"
+          ],
+          "a": 0,
+          "en": "Is this seat free?",
+          "why": {
+            "nl": "de plek = the spot.",
+            "en": "spot."
+          }
+        },
+        {
+          "q": "Zullen we om acht uur eten? — …!",
+          "options": [
+            "Prima",
+            "Dus",
+            "Alvast"
+          ],
+          "a": 0,
+          "en": "Shall we eat at eight? — Fine!",
+          "why": {
+            "nl": "prima = fine.",
+            "en": "fine."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "sta",
+            "in",
+            "de",
+            "file"
+          ],
+          "a": [
+            "Ik sta in de file."
+          ],
+          "en": "I'm stuck in traffic."
+        },
+        {
+          "words": [
+            "wil",
+            "je",
+            "het",
+            "doorgeven"
+          ],
+          "a": [
+            "Wil je het doorgeven?"
+          ],
+          "en": "Could you pass it on?"
+        },
+        {
+          "words": [
+            "ik",
+            "ben",
+            "ziek",
+            "dus",
+            "ik",
+            "kom",
+            "niet"
+          ],
+          "a": [
+            "Ik ben ziek, dus ik kom niet."
+          ],
+          "en": "I'm sick, so I'm not coming."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're stuck in traffic.",
+          "nl": "Ik sta in de file."
+        },
+        {
+          "prompt": "Say you're half an hour late.",
+          "nl": "Ik ben een half uur te laat."
+        },
+        {
+          "prompt": "Say see you later.",
+          "nl": "Tot straks!"
+        }
+      ]
+    }
+  ]
+}

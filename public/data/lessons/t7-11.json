@@ -1,0 +1,419 @@
+{
+  "id": "t7-11",
+  "number": "7.11",
+  "nl": "Op het station",
+  "en": "At the train station",
+  "goals": [
+    "Read a departure board: vertrektijd, naar, via, spoor",
+    "Understand vertrekken, aankomen, missen, halen",
+    "Use wachten, rennen and gelukkig"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het bord",
+          "en": "the board · the sign",
+          "say": "ut BORT"
+        },
+        {
+          "nl": "de vertrektijd",
+          "en": "the departure time",
+          "say": "duh vur-TREK-teyt"
+        },
+        {
+          "nl": "vertrekken · de trein vertrekt",
+          "en": "to leave · the train leaves",
+          "say": "vur-TREK-kuh"
+        },
+        {
+          "nl": "aankomen · de trein komt aan",
+          "en": "to arrive · the train arrives",
+          "say": "AAHN-koh-muh"
+        },
+        {
+          "nl": "het spoor",
+          "en": "the track · the platform",
+          "say": "ut SPOHR"
+        },
+        {
+          "nl": "via",
+          "en": "via · through",
+          "say": "VEE-yah"
+        },
+        {
+          "nl": "de kant",
+          "en": "the side",
+          "say": "duh KAHNT"
+        },
+        {
+          "nl": "wachten",
+          "en": "to wait",
+          "say": "VAHKH-tuh"
+        },
+        {
+          "nl": "rennen",
+          "en": "to run",
+          "say": "REN-nuh"
+        },
+        {
+          "nl": "missen · ik mis",
+          "en": "to miss · I miss",
+          "say": "MIS-suh · ik MIS"
+        },
+        {
+          "nl": "halen",
+          "en": "to catch (a train) · to make it",
+          "say": "HAAH-luh"
+        },
+        {
+          "nl": "gelukkig",
+          "en": "luckily · happy",
+          "say": "khuh-LUHK-kukh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een ander spoor",
+      "en": "A different track",
+      "lines": [
+        {
+          "nl": "Bram staat op station Utrecht Centraal. Het is 9:00. Hij moet naar Zwolle en kijkt op het bord.",
+          "en": "Bram is at Utrecht Centraal. It's 9:00. He has to go to Zwolle and looks at the board."
+        },
+        {
+          "nl": "9:04 · Zwolle · via Amersfoort · spoor 19.",
+          "en": "9:04 · Zwolle · via Amersfoort · track 19."
+        },
+        {
+          "nl": "Hij wacht bij spoor 19 en drinkt een kopje koffie. Dan hoort hij: 'De trein naar Zwolle vertrekt van spoor 5.'",
+          "en": "He waits at track 19 with a cup of coffee. Then he hears: 'The train to Zwolle leaves from track 5.'"
+        },
+        {
+          "nl": "Spoor 5 is aan de andere kant van het station! Bram rent de trap af.",
+          "en": "Track 5 is on the other side of the station! Bram runs down the stairs."
+        },
+        {
+          "nl": "Gelukkig: de deuren zijn nog open. Hij haalt de trein net!",
+          "en": "Luckily the doors are still open. He just catches the train!"
+        },
+        {
+          "nl": "Zijn vriendin Femke heeft minder geluk. Zij mist haar trein naar Groningen en moet een half uur wachten.",
+          "en": "His friend Femke is less lucky. She misses her train to Groningen and has to wait half an hour."
+        },
+        {
+          "nl": "De trein van Bram komt om 10:00 aan in Zwolle. Precies op tijd.",
+          "en": "Bram's train arrives in Zwolle at 10:00. Right on time."
+        }
+      ],
+      "instruction": "These times and tracks are made up for this story — check real times in the NS app or on 9292.nl. de trap = the stairs."
+    },
+    {
+      "type": "info",
+      "title": "Het bord op het station",
+      "en": "Reading the departure board",
+      "paragraphs": [
+        "A board shows: de vertrektijd (departure time) · naar (destination: the last station) · via (stations on the way) · spoor (track) — sometimes with a and b: spoor 5a and 5b are two ends of one platform.",
+        "vertrekken = to leave; aankomen = to arrive (splits: De trein komt om 10:30 aan).",
+        "de trein halen = to catch the train (in time). de trein missen = to miss it.",
+        "Dutch stations are big: track 19 can be on the other side (de andere kant) of the station. Leave a few minutes early!",
+        "Want to practise this? Play Op tijd! (in the menu) — a game at a Dutch station."
+      ],
+      "examples": [
+        {
+          "nl": "De trein vertrekt van spoor 7.",
+          "en": "The train leaves from track 7."
+        },
+        {
+          "nl": "Ik mis de trein!",
+          "en": "I'm missing the train!"
+        },
+        {
+          "nl": "Gelukkig is de bus er nog.",
+          "en": "Luckily the bus is still there."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Bram gaat naar Amersfoort.",
+          "a": false,
+          "en": "Bram is going to Amersfoort.",
+          "why": {
+            "nl": "Nee, naar Zwolle (via Amersfoort).",
+            "en": "No, to Zwolle via Amersfoort."
+          }
+        },
+        {
+          "q": "De trein vertrekt toch van spoor 5.",
+          "a": true,
+          "en": "The train leaves from track 5 after all.",
+          "why": {
+            "nl": "Ja, niet van spoor 19.",
+            "en": "Yes, not track 19."
+          }
+        },
+        {
+          "q": "Bram mist de trein.",
+          "a": false,
+          "en": "Bram misses the train.",
+          "why": {
+            "nl": "Nee, hij haalt hem net.",
+            "en": "No, he just catches it."
+          }
+        },
+        {
+          "q": "Femke moet een half uur wachten.",
+          "a": true,
+          "en": "Femke has to wait half an hour.",
+          "why": {
+            "nl": "Ja, ze mist haar trein.",
+            "en": "Yes, she misses her train."
+          }
+        },
+        {
+          "q": "Bram komt om 10:00 aan in Zwolle.",
+          "a": true,
+          "en": "Bram arrives in Zwolle at 10:00.",
+          "why": {
+            "nl": "Ja, precies op tijd.",
+            "en": "Yes, right on time."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "vertrekken",
+          "to leave"
+        ],
+        [
+          "aankomen",
+          "to arrive"
+        ],
+        [
+          "missen",
+          "to miss"
+        ],
+        [
+          "halen",
+          "to catch"
+        ],
+        [
+          "wachten",
+          "to wait"
+        ],
+        [
+          "rennen",
+          "to run"
+        ],
+        [
+          "het spoor",
+          "the track"
+        ],
+        [
+          "gelukkig",
+          "luckily"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Hoe laat komt de trein …?",
+          "options": [
+            "aan",
+            "via",
+            "mist"
+          ],
+          "a": 0,
+          "en": "What time does the train arrive?",
+          "why": {
+            "nl": "aankomen: komt … aan.",
+            "en": "arrive."
+          }
+        },
+        {
+          "q": "De bus stopt aan de andere ___ van de straat.",
+          "options": [
+            "kant",
+            "bord",
+            "spoor"
+          ],
+          "a": 0,
+          "en": "The bus stops on the other side of the street.",
+          "why": {
+            "nl": "de kant = side.",
+            "en": "side."
+          }
+        },
+        {
+          "q": "Ik ben te laat. Ik ___ de bus.",
+          "options": [
+            "mis",
+            "haal",
+            "wacht"
+          ],
+          "a": 0,
+          "en": "I'm late. I miss the bus.",
+          "why": {
+            "nl": "missen.",
+            "en": "miss."
+          }
+        },
+        {
+          "q": "Ik reis van Utrecht ___ Amersfoort naar Zwolle.",
+          "options": [
+            "via",
+            "kant",
+            "aan"
+          ],
+          "a": 0,
+          "en": "I travel from Utrecht via Amersfoort to Zwolle.",
+          "why": {
+            "nl": "via.",
+            "en": "via."
+          }
+        },
+        {
+          "q": "De trein gaat over twee minuten! ___!",
+          "options": [
+            "Ren",
+            "Wacht",
+            "Mis"
+          ],
+          "a": 0,
+          "en": "The train leaves in two minutes! Run!",
+          "why": {
+            "nl": "rennen.",
+            "en": "run."
+          }
+        },
+        {
+          "q": "Ik was ziek, maar ___ ben ik weer beter.",
+          "options": [
+            "gelukkig",
+            "via",
+            "kant"
+          ],
+          "a": 0,
+          "en": "I was sick, but luckily I'm better again.",
+          "why": {
+            "nl": "gelukkig = luckily.",
+            "en": "luckily."
+          }
+        },
+        {
+          "q": "De vertrektijden staan op het …",
+          "options": [
+            "bord",
+            "spoor",
+            "kant"
+          ],
+          "a": 0,
+          "en": "The departure times are on the board.",
+          "why": {
+            "nl": "het bord.",
+            "en": "board."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "De trein ___ om 9:04.",
+          "verb": "vertrekken",
+          "a": [
+            "vertrekt"
+          ],
+          "en": "The train leaves at 9:04.",
+          "why": {
+            "nl": "hij → vertrek + t",
+            "en": "it → vertrekt"
+          }
+        },
+        {
+          "q": "Wij ___ op de bus.",
+          "verb": "wachten",
+          "a": [
+            "wachten"
+          ],
+          "en": "We're waiting for the bus.",
+          "why": {
+            "nl": "wij → wachten",
+            "en": "wij → wachten"
+          }
+        },
+        {
+          "q": "Ik ___ de trein net niet.",
+          "verb": "halen",
+          "a": [
+            "haal"
+          ],
+          "en": "I just don't catch the train.",
+          "why": {
+            "nl": "ik → haal",
+            "en": "ik → haal"
+          }
+        },
+        {
+          "q": "De trein ___ om 10:30 ___.",
+          "verb": "aankomen",
+          "a": [
+            "komt aan"
+          ],
+          "en": "The train arrives at 10:30.",
+          "why": {
+            "nl": "komt … aan",
+            "en": "komt … aan"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask which track the train leaves from.",
+          "nl": "Van welk spoor vertrekt de trein?"
+        },
+        {
+          "prompt": "Say you missed the train.",
+          "nl": "Ik mis de trein."
+        },
+        {
+          "prompt": "Ask what time the train arrives.",
+          "nl": "Hoe laat komt de trein aan?"
+        }
+      ]
+    }
+  ]
+}

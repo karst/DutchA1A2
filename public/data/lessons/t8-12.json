@@ -1,0 +1,261 @@
+{
+  "id": "t8-12",
+  "number": "8.12",
+  "nl": "Dit, dat, deze, die",
+  "en": "this, that, these, those",
+  "goals": [
+    "Use deze/die with de-words and plurals",
+    "Use dit/dat with het-words",
+    "Use dit and dat on their own: Dit is mijn broer"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "dit",
+          "en": "this (het-word)",
+          "say": "DIT"
+        },
+        {
+          "nl": "dat",
+          "en": "that (het-word)",
+          "say": "DAHT"
+        },
+        {
+          "nl": "deze",
+          "en": "this · these (de-word, plural)",
+          "say": "DAY-zuh"
+        },
+        {
+          "nl": "die",
+          "en": "that · those (de-word, plural)",
+          "say": "DEE"
+        },
+        {
+          "nl": "hier",
+          "en": "here",
+          "say": "HEER"
+        },
+        {
+          "nl": "daar",
+          "en": "there",
+          "say": "DAAHR"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Dichtbij of ver weg?",
+      "en": "Near or far?",
+      "paragraphs": [
+        "Near (hier): deze / dit. Far (daar): die / dat.",
+        "de-words and all plurals: deze / die → deze hond, die hond, deze schoenen, die schoenen.",
+        "het-words (singular): dit / dat → dit paard, dat paard. But plural: deze paarden, die paarden.",
+        "On its own, to point at something or someone: Dit is mijn zus. Dat is mijn auto. Dit zijn mijn kinderen. (Always dit/dat here, even with plural or de-words!)"
+      ],
+      "table": [
+        [
+          "",
+          "hier (dichtbij)",
+          "daar (ver)"
+        ],
+        [
+          "de-woord",
+          "deze tas",
+          "die tas"
+        ],
+        [
+          "het-woord",
+          "dit huis",
+          "dat huis"
+        ],
+        [
+          "meervoud",
+          "deze tassen · deze huizen",
+          "die tassen · die huizen"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede woord",
+      "en": "Choose the right word",
+      "items": [
+        {
+          "q": "___ fiets hier is van mij. (de fiets)",
+          "options": [
+            "Deze",
+            "Dit"
+          ],
+          "a": 0,
+          "en": "This bike here is mine.",
+          "why": {
+            "nl": "de fiets → deze.",
+            "en": "de-word → deze."
+          }
+        },
+        {
+          "q": "___ huis daar is heel oud. (het huis)",
+          "options": [
+            "Dat",
+            "Die"
+          ],
+          "a": 0,
+          "en": "That house there is very old.",
+          "why": {
+            "nl": "het huis, daar → dat.",
+            "en": "het, far → dat."
+          }
+        },
+        {
+          "q": "Wat kosten ___ schoenen hier?",
+          "options": [
+            "deze",
+            "dit"
+          ],
+          "a": 0,
+          "en": "What do these shoes here cost?",
+          "why": {
+            "nl": "Meervoud → deze.",
+            "en": "Plural → deze."
+          }
+        },
+        {
+          "q": "Ik vind ___ boek hier heel leuk. (het boek)",
+          "options": [
+            "dit",
+            "deze"
+          ],
+          "a": 0,
+          "en": "I really like this book here.",
+          "why": {
+            "nl": "het boek → dit.",
+            "en": "het → dit."
+          }
+        },
+        {
+          "q": "Zie je ___ man daar? (de man)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "en": "Do you see that man there?",
+          "why": {
+            "nl": "de man, daar → die.",
+            "en": "de, far → die."
+          }
+        },
+        {
+          "q": "___ paarden daar zijn van mijn oom.",
+          "options": [
+            "Die",
+            "Dat"
+          ],
+          "a": 0,
+          "en": "Those horses there are my uncle's.",
+          "why": {
+            "nl": "Meervoud → die.",
+            "en": "Plural → die."
+          }
+        },
+        {
+          "q": "___ is mijn vriendin Fay.",
+          "options": [
+            "Dit",
+            "Deze"
+          ],
+          "a": 0,
+          "en": "This is my friend Fay.",
+          "why": {
+            "nl": "Alleen: dit is …",
+            "en": "On its own: dit is …"
+          }
+        },
+        {
+          "q": "___ zijn mijn ouders.",
+          "options": [
+            "Dit",
+            "Deze"
+          ],
+          "a": 0,
+          "en": "These are my parents.",
+          "why": {
+            "nl": "Alleen: dit zijn …",
+            "en": "On its own: dit zijn …"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik wil graag ___ broek hier passen.",
+          "verb": "deze/dit",
+          "a": [
+            "deze"
+          ],
+          "en": "I'd like to try on these pants here.",
+          "why": {
+            "nl": "de broek → deze",
+            "en": "de → deze"
+          }
+        },
+        {
+          "q": "Is ___ kopje daar van jou?",
+          "verb": "die/dat",
+          "a": [
+            "dat"
+          ],
+          "en": "Is that cup there yours?",
+          "why": {
+            "nl": "het kopje → dat",
+            "en": "het → dat"
+          }
+        },
+        {
+          "q": "___ appels hier zijn lekker.",
+          "verb": "deze/die",
+          "a": [
+            "Deze"
+          ],
+          "en": "These apples here are tasty.",
+          "why": {
+            "nl": "Meervoud, hier → deze",
+            "en": "plural, here → deze"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce a friend: This is …",
+          "nl": "Dit is mijn vriend Ahmet."
+        },
+        {
+          "prompt": "Ask the price of these shoes.",
+          "nl": "Wat kosten deze schoenen?"
+        },
+        {
+          "prompt": "Say that house there is pretty.",
+          "nl": "Dat huis is mooi."
+        }
+      ]
+    }
+  ]
+}

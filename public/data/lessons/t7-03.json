@@ -1,0 +1,389 @@
+{
+  "id": "t7-03",
+  "number": "7.3",
+  "nl": "Regels in het verkeer",
+  "en": "Traffic rules",
+  "goals": [
+    "Understand traffic words: het verkeer, de weg, het fietspad, het stoplicht",
+    "Read speed signs: 50 in town, 80 outside, 100–130 on the highway",
+    "Use moeten and mogen with rules"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het verkeer",
+          "en": "the traffic",
+          "say": "ut vur-KAYR"
+        },
+        {
+          "nl": "de regel · de regels",
+          "en": "the rule · the rules",
+          "say": "duh RAY-khul · duh RAY-khuls"
+        },
+        {
+          "nl": "het bord · de borden",
+          "en": "the sign · the signs",
+          "say": "ut BORT · duh BOR-duh",
+          "note": "also: the plate"
+        },
+        {
+          "nl": "de weg",
+          "en": "the road · the way",
+          "say": "duh VEKH"
+        },
+        {
+          "nl": "de snelweg",
+          "en": "the highway · the freeway",
+          "say": "duh SNEL-vekh"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "the bike path",
+          "say": "ut FEETS-paht"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "the traffic light",
+          "say": "ut STOP-likht"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "the crosswalk",
+          "say": "ut ZAY-brah-paht"
+        },
+        {
+          "nl": "rijden · ik rijd",
+          "en": "to drive · to ride · I drive",
+          "say": "REY-duh · ik REYT"
+        },
+        {
+          "nl": "stoppen",
+          "en": "to stop",
+          "say": "STOP-puh"
+        },
+        {
+          "nl": "de kilometer",
+          "en": "the kilometer",
+          "say": "duh kee-loh-MAY-tur"
+        },
+        {
+          "nl": "Let op!",
+          "en": "Watch out!",
+          "say": "let OP"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op de weg",
+      "en": "On the road",
+      "lines": [
+        {
+          "nl": "Victor woont pas een maand in Nederland. Hij leert de regels in het verkeer.",
+          "en": "Victor has only lived in the Netherlands for a month. He's learning the traffic rules."
+        },
+        {
+          "nl": "In de stad mag je met de auto 50 kilometer per uur rijden.",
+          "en": "In town you may drive 50 kilometers an hour."
+        },
+        {
+          "nl": "Buiten de stad is het meestal 80. Op de snelweg overdag vaak 100, 's avonds soms 130.",
+          "en": "Outside town it's usually 80. On the highway often 100 during the day, sometimes 130 in the evening."
+        },
+        {
+          "nl": "Het stoplicht is rood? Dan moet je stoppen. Ook op de fiets!",
+          "en": "The light is red? Then you have to stop. On a bike too!"
+        },
+        {
+          "nl": "Fietsers rijden op het fietspad. Auto's mogen daar niet rijden.",
+          "en": "Cyclists ride on the bike path. Cars may not drive there."
+        },
+        {
+          "nl": "Bij een zebrapad: let op! Mensen die oversteken gaan voor.",
+          "en": "At a crosswalk: watch out! People crossing go first."
+        }
+      ],
+      "instruction": "oversteken = to cross (the street). voorgaan = to go first."
+    },
+    {
+      "type": "info",
+      "title": "Hoe snel mag je rijden?",
+      "en": "Speed limits for cars",
+      "paragraphs": [
+        "Without other signs: in town (de bebouwde kom, the area after the town-name sign) 50 km/h · outside town 80 km/h · on the highway (de autosnelweg) 130 km/h. Signs can set other limits — on many highways it's 100 km/h during the day (6:00–19:00).",
+        "km/h, not mph: 50 km/h ≈ 31 mph, 80 ≈ 50 mph, 100 ≈ 62 mph, 130 ≈ 81 mph.",
+        "No right turn on red in the Netherlands (unlike most of the US): red means stop, also for bikes.",
+        "Want to know more? The theory page (Theorie-examen) has all the rules."
+      ],
+      "examples": [
+        {
+          "nl": "Je mag hier 50 kilometer per uur rijden.",
+          "en": "You may drive 50 km/h here."
+        },
+        {
+          "nl": "Het stoplicht is rood. Je moet stoppen.",
+          "en": "The light is red. You have to stop."
+        },
+        {
+          "nl": "Let op! Een fietser!",
+          "en": "Watch out! A cyclist!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "In de stad mag je met de auto 80 rijden.",
+          "a": false,
+          "en": "In town you may drive 80.",
+          "why": {
+            "nl": "Nee, 50 kilometer per uur.",
+            "en": "No, 50."
+          }
+        },
+        {
+          "q": "Op de snelweg is het overdag vaak 100.",
+          "a": true,
+          "en": "On the highway it's often 100 during the day.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Bij rood mag een fiets doorrijden.",
+          "a": false,
+          "en": "At red a bike may keep going.",
+          "why": {
+            "nl": "Nee, ook fietsers moeten stoppen.",
+            "en": "No, cyclists must stop too."
+          }
+        },
+        {
+          "q": "Auto's mogen op het fietspad rijden.",
+          "a": false,
+          "en": "Cars may drive on the bike path.",
+          "why": {
+            "nl": "Nee.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Bij een zebrapad gaan voetgangers voor.",
+          "a": true,
+          "en": "At a crosswalk pedestrians go first.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het verkeer",
+          "the traffic"
+        ],
+        [
+          "de snelweg",
+          "the highway"
+        ],
+        [
+          "het fietspad",
+          "the bike path"
+        ],
+        [
+          "het stoplicht",
+          "the traffic light"
+        ],
+        [
+          "het zebrapad",
+          "the crosswalk"
+        ],
+        [
+          "het bord",
+          "the sign"
+        ],
+        [
+          "rijden",
+          "to drive"
+        ],
+        [
+          "Let op!",
+          "Watch out!"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Om 8:00 is het druk in het …",
+          "options": [
+            "verkeer",
+            "zebrapad",
+            "bord"
+          ],
+          "a": 0,
+          "en": "At 8:00 traffic is busy.",
+          "why": {
+            "nl": "druk in het verkeer.",
+            "en": "busy traffic."
+          }
+        },
+        {
+          "q": "Op dat ___ staat: 30.",
+          "options": [
+            "bord",
+            "fietspad",
+            "stoplicht"
+          ],
+          "a": 0,
+          "en": "That sign says 30.",
+          "why": {
+            "nl": "Een bord met een getal.",
+            "en": "A sign."
+          }
+        },
+        {
+          "q": "Het licht is oranje. Je moet …",
+          "options": [
+            "stoppen",
+            "rijden",
+            "letten"
+          ],
+          "a": 0,
+          "en": "The light is yellow. You have to stop.",
+          "why": {
+            "nl": "Oranje = stoppen als het kan.",
+            "en": "Yellow: stop if you can."
+          }
+        },
+        {
+          "q": "Amsterdam – Utrecht is ongeveer 40 …",
+          "options": [
+            "kilometer",
+            "regels",
+            "borden"
+          ],
+          "a": 0,
+          "en": "Amsterdam–Utrecht is about 40 kilometers.",
+          "why": {
+            "nl": "kilometer.",
+            "en": "kilometers."
+          }
+        },
+        {
+          "q": "In Nederland ___ je rechts.",
+          "options": [
+            "rijdt",
+            "stopt",
+            "let"
+          ],
+          "a": 0,
+          "en": "In the Netherlands you drive on the right.",
+          "why": {
+            "nl": "rijden.",
+            "en": "drive."
+          }
+        },
+        {
+          "q": "Een school! ___ kinderen.",
+          "options": [
+            "Let op:",
+            "Stop:",
+            "Rijd:"
+          ],
+          "a": 0,
+          "en": "A school! Watch out: children.",
+          "why": {
+            "nl": "Let op = watch out.",
+            "en": "Watch out."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ elke dag naar Rotterdam.",
+          "verb": "rijden",
+          "a": [
+            "rijd"
+          ],
+          "en": "I drive to Rotterdam every day.",
+          "why": {
+            "nl": "ik → rijd (met d!)",
+            "en": "ik → rijd (with d!)"
+          }
+        },
+        {
+          "q": "De tram ___ naar het centrum.",
+          "verb": "rijden",
+          "a": [
+            "rijdt"
+          ],
+          "en": "The tram goes to the center.",
+          "why": {
+            "nl": "hij → rijd + t = rijdt",
+            "en": "it → rijdt"
+          }
+        },
+        {
+          "q": "Bij rood ___ wij.",
+          "verb": "stoppen",
+          "a": [
+            "stoppen"
+          ],
+          "en": "At red we stop.",
+          "why": {
+            "nl": "wij → stoppen",
+            "en": "wij → stoppen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Warn someone: watch out!",
+          "nl": "Let op!"
+        },
+        {
+          "prompt": "Say you have to stop at red.",
+          "nl": "Bij rood moet je stoppen."
+        },
+        {
+          "prompt": "Say you may drive 50 here.",
+          "nl": "Je mag hier vijftig kilometer per uur rijden."
+        }
+      ]
+    }
+  ]
+}

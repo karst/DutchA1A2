@@ -1,0 +1,366 @@
+{
+  "id": "t7-06",
+  "number": "7.6",
+  "nl": "Op de doos, achter de doos, in de doos",
+  "en": "Prepositions of place",
+  "goals": [
+    "Say where something is: op, onder, in, naast, voor, achter, tussen",
+    "Use boven, aan, over, uit and tegenover",
+    "Answer: Waar is de kat?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "op",
+          "en": "on",
+          "say": "OP"
+        },
+        {
+          "nl": "onder",
+          "en": "under",
+          "say": "ON-dur"
+        },
+        {
+          "nl": "in",
+          "en": "in",
+          "say": "IN"
+        },
+        {
+          "nl": "naast",
+          "en": "next to",
+          "say": "NAAHST"
+        },
+        {
+          "nl": "voor",
+          "en": "in front of",
+          "say": "VOHR"
+        },
+        {
+          "nl": "achter",
+          "en": "behind",
+          "say": "AKH-tur"
+        },
+        {
+          "nl": "tussen",
+          "en": "between",
+          "say": "TUHS-suh"
+        },
+        {
+          "nl": "boven",
+          "en": "above",
+          "say": "BOH-vuh"
+        },
+        {
+          "nl": "aan",
+          "en": "on (hanging) · at",
+          "say": "AAHN"
+        },
+        {
+          "nl": "over",
+          "en": "over · across",
+          "say": "OH-vur"
+        },
+        {
+          "nl": "uit",
+          "en": "out of",
+          "say": "OWT"
+        },
+        {
+          "nl": "tegenover",
+          "en": "across from · opposite",
+          "say": "TAY-khun-oh-vur"
+        },
+        {
+          "nl": "de plaats",
+          "en": "the place",
+          "say": "duh PLAAHTS"
+        },
+        {
+          "nl": "springen",
+          "en": "to jump",
+          "say": "SPRING-uh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar is Poes?",
+      "en": "Where is Poes?",
+      "lines": [
+        {
+          "nl": "Hidde zoekt zijn kat Poes. 'Poes! Waar ben je?'",
+          "en": "Hidde is looking for his cat Poes. 'Poes! Where are you?'"
+        },
+        {
+          "nl": "Hij kijkt onder het bed. Niets. Achter de bank. Ook niets.",
+          "en": "He looks under the bed. Nothing. Behind the couch. Nothing either."
+        },
+        {
+          "nl": "Op de kast staan alleen boeken. In de keuken zit Poes ook niet.",
+          "en": "On the shelf there are only books. Poes isn't in the kitchen either."
+        },
+        {
+          "nl": "Dan hoort hij iets. In de doos tussen de stoel en de tafel!",
+          "en": "Then he hears something. In the box between the chair and the table!"
+        },
+        {
+          "nl": "Poes springt uit de doos, over de stoel en gaat naast Hidde zitten.",
+          "en": "Poes jumps out of the box, over the chair and sits down next to Hidde."
+        },
+        {
+          "nl": "Boven de tafel hangt de lamp. Aan de muur hangt een foto van … Poes.",
+          "en": "Above the table hangs the lamp. On the wall hangs a photo of … Poes."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar is het?",
+      "en": "Where is it?",
+      "paragraphs": [
+        "op = on top of · onder = under · in = in · naast = next to · voor = in front of · achter = behind · tussen = between (two things).",
+        "boven = above (not touching): De lamp hangt boven de tafel. aan = hanging on: De foto hangt aan de muur.",
+        "over = across, over (moving): De kat springt over de stoel. uit = out of: De kat springt uit de doos.",
+        "tegenover = across from: De bakker is tegenover de bank.",
+        "Dutch often uses staan, liggen, zitten or hangen instead of 'is' (3.12): Het boek ligt op tafel. De lamp hangt boven de tafel."
+      ],
+      "examples": [
+        {
+          "nl": "De kat zit onder de tafel.",
+          "en": "The cat is under the table."
+        },
+        {
+          "nl": "De bank is tegenover het station.",
+          "en": "The bank is across from the station."
+        },
+        {
+          "nl": "De klok hangt aan de muur.",
+          "en": "The clock is on the wall."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Mijn telefoon ligt ___ tafel. Ik zie hem bovenop.",
+          "options": [
+            "op",
+            "onder",
+            "uit"
+          ],
+          "a": 0,
+          "en": "My phone is on the table.",
+          "why": {
+            "nl": "op = bovenop.",
+            "en": "on top."
+          }
+        },
+        {
+          "q": "De schoenen staan ___ het bed. Je ziet ze niet goed.",
+          "options": [
+            "onder",
+            "boven",
+            "over"
+          ],
+          "a": 0,
+          "en": "The shoes are under the bed.",
+          "why": {
+            "nl": "onder.",
+            "en": "under."
+          }
+        },
+        {
+          "q": "Ik zit ___ mijn twee zussen.",
+          "options": [
+            "tussen",
+            "naast",
+            "uit"
+          ],
+          "a": 0,
+          "en": "I'm sitting between my two sisters.",
+          "why": {
+            "nl": "tussen = between twee mensen.",
+            "en": "between."
+          }
+        },
+        {
+          "q": "De lamp hangt ___ de bank.",
+          "options": [
+            "boven",
+            "onder",
+            "in"
+          ],
+          "a": 0,
+          "en": "The lamp hangs above the couch.",
+          "why": {
+            "nl": "boven = above.",
+            "en": "above."
+          }
+        },
+        {
+          "q": "De apotheek is ___ de supermarkt: aan de andere kant van de straat.",
+          "options": [
+            "tegenover",
+            "in",
+            "onder"
+          ],
+          "a": 0,
+          "en": "The pharmacy is across from the supermarket.",
+          "why": {
+            "nl": "tegenover = across from.",
+            "en": "across."
+          }
+        },
+        {
+          "q": "De hond springt ___ het water.",
+          "options": [
+            "uit",
+            "onder",
+            "tussen"
+          ],
+          "a": 0,
+          "en": "The dog jumps out of the water.",
+          "why": {
+            "nl": "uit = out of.",
+            "en": "out of."
+          }
+        },
+        {
+          "q": "De kalender hangt ___ de muur.",
+          "options": [
+            "aan",
+            "op",
+            "tussen"
+          ],
+          "a": 0,
+          "en": "The calendar hangs on the wall.",
+          "why": {
+            "nl": "hangen aan de muur.",
+            "en": "aan."
+          }
+        },
+        {
+          "q": "Het vliegtuig vliegt ___ de stad.",
+          "options": [
+            "over",
+            "in",
+            "aan"
+          ],
+          "a": 0,
+          "en": "The plane flies over the city.",
+          "why": {
+            "nl": "over = across, over.",
+            "en": "over."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Het tegenovergestelde",
+      "en": "Opposites",
+      "instruction": "Tap a word, then its opposite.",
+      "pairs": [
+        [
+          "op",
+          "onder"
+        ],
+        [
+          "voor",
+          "achter"
+        ],
+        [
+          "in",
+          "uit"
+        ],
+        [
+          "boven",
+          "onder"
+        ],
+        [
+          "dichtbij",
+          "ver"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "kat",
+            "zit",
+            "onder",
+            "de",
+            "tafel"
+          ],
+          "a": [
+            "De kat zit onder de tafel."
+          ],
+          "en": "The cat is under the table."
+        },
+        {
+          "words": [
+            "de",
+            "foto",
+            "hangt",
+            "aan",
+            "de",
+            "muur"
+          ],
+          "a": [
+            "De foto hangt aan de muur."
+          ],
+          "en": "The photo is on the wall."
+        },
+        {
+          "words": [
+            "ik",
+            "woon",
+            "naast",
+            "de",
+            "bakker"
+          ],
+          "a": [
+            "Ik woon naast de bakker."
+          ],
+          "en": "I live next to the bakery."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your phone is on the table.",
+          "nl": "Mijn telefoon ligt op tafel."
+        },
+        {
+          "prompt": "Ask where the cat is.",
+          "nl": "Waar is de kat?"
+        },
+        {
+          "prompt": "Say you live across from a park.",
+          "nl": "Ik woon tegenover een park."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "t7-04",
+  "number": "7.4",
+  "nl": "Ik kan, wij kunnen – ik mag, wij mogen",
+  "en": "kunnen (can) and mogen (may)",
+  "goals": [
+    "Use every form of kunnen: ik kan, jij kan/kunt, wij kunnen",
+    "Use every form of mogen: ik mag, wij mogen",
+    "Know the difference: kunnen = able, mogen = allowed"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "kunnen · ik kan",
+          "en": "can · to be able to · I can",
+          "say": "KUHN-nuh · ik KAHN"
+        },
+        {
+          "nl": "mogen · ik mag",
+          "en": "may · to be allowed to · I may",
+          "say": "MOH-khuh · ik MAHKH"
+        },
+        {
+          "nl": "fietsen",
+          "en": "to cycle · to ride a bike",
+          "say": "FEET-suh"
+        },
+        {
+          "nl": "zwemmen",
+          "en": "to swim",
+          "say": "ZVEM-muh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "kunnen en mogen",
+      "en": "The verbs kunnen and mogen",
+      "paragraphs": [
+        "You know zijn, hebben, komen, gaan and willen. kunnen and mogen are irregular too.",
+        "kunnen = can, to be able to: Ik kan zwemmen. Kun jij fietsen?",
+        "mogen = may, to be allowed to: Je mag hier niet parkeren. Mag ik iets vragen?",
+        "hij kan, hij mag: no t! jij: kan and kunt are both correct; in a question Kun jij …? or Kan jij …?",
+        "A second verb goes to the end: Ik kan morgen niet komen. Wij mogen hier niet fietsen."
+      ],
+      "table": [
+        [
+          "",
+          "kunnen",
+          "mogen"
+        ],
+        [
+          "ik",
+          "kan",
+          "mag"
+        ],
+        [
+          "jij · je",
+          "kan / kunt",
+          "mag"
+        ],
+        [
+          "vraag",
+          "kun jij? / kan jij?",
+          "mag jij?"
+        ],
+        [
+          "u",
+          "kunt (kan)",
+          "mag"
+        ],
+        [
+          "hij · zij · het",
+          "kan",
+          "mag"
+        ],
+        [
+          "wij · jullie · zij",
+          "kunnen",
+          "mogen"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik kan goed koken.",
+          "en": "I can cook well."
+        },
+        {
+          "nl": "Mag ik hier zitten?",
+          "en": "May I sit here?"
+        },
+        {
+          "nl": "Kinderen mogen niet autorijden.",
+          "en": "Children aren't allowed to drive."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kunnen of mogen?",
+      "en": "Able or allowed?",
+      "items": [
+        {
+          "q": "Mijn dochter is twee. Ze ___ nog niet lezen.",
+          "options": [
+            "kan",
+            "mag"
+          ],
+          "a": 0,
+          "en": "My daughter is two. She can't read yet.",
+          "why": {
+            "nl": "Ze is niet in staat: kunnen.",
+            "en": "Not able: kunnen."
+          }
+        },
+        {
+          "q": "Hier staat een bord: je ___ hier niet parkeren.",
+          "options": [
+            "kan",
+            "mag"
+          ],
+          "a": 1,
+          "en": "There's a sign: you may not park here.",
+          "why": {
+            "nl": "Een regel: mogen.",
+            "en": "A rule: mogen."
+          }
+        },
+        {
+          "q": "___ ik het raam open doen? Het is warm.",
+          "options": [
+            "Kan",
+            "Mag"
+          ],
+          "a": 1,
+          "en": "May I open the window? It's warm.",
+          "why": {
+            "nl": "Toestemming vragen: mag ik.",
+            "en": "Asking permission: mag."
+          }
+        },
+        {
+          "q": "Hij ___ heel goed zwemmen.",
+          "options": [
+            "kan",
+            "mag"
+          ],
+          "a": 0,
+          "en": "He can swim very well.",
+          "why": {
+            "nl": "Een vaardigheid: kunnen.",
+            "en": "A skill: kunnen."
+          }
+        },
+        {
+          "q": "In de bibliotheek ___ je niet hard praten.",
+          "options": [
+            "kunt",
+            "mag"
+          ],
+          "a": 1,
+          "en": "In the library you may not talk loudly.",
+          "why": {
+            "nl": "Een regel: mogen.",
+            "en": "A rule."
+          }
+        },
+        {
+          "q": "Ik heb mijn bril niet. Ik ___ het bord niet lezen.",
+          "options": [
+            "kan",
+            "mag"
+          ],
+          "a": 0,
+          "en": "I don't have my glasses. I can't read the sign.",
+          "why": {
+            "nl": "Niet in staat: kunnen.",
+            "en": "Not able."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de zin goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Hij kunt goed zingen.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "He can sing well.",
+          "why": {
+            "nl": "Fout: hij kan.",
+            "en": "Wrong: hij kan."
+          }
+        },
+        {
+          "q": "Wij mogen vandaag eerder weg.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "We may leave earlier today.",
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Mag jij morgen komen?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "Are you allowed to come tomorrow?",
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Jullie kan hier wachten.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "You can wait here.",
+          "why": {
+            "nl": "Fout: jullie kunnen.",
+            "en": "Wrong: jullie kunnen."
+          }
+        },
+        {
+          "q": "U kunt hier betalen.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "You can pay here.",
+          "why": {
+            "nl": "Goed: u kunt.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Zij magt niet roken.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "She may not smoke.",
+          "why": {
+            "nl": "Fout: zij mag.",
+            "en": "Wrong: zij mag."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "___ jij al fietsen?",
+          "verb": "kunnen",
+          "a": [
+            "Kun"
+          ],
+          "en": "Can you ride a bike yet?",
+          "why": {
+            "nl": "Vraag: kun jij (of kan jij).",
+            "en": "kun jij?"
+          }
+        },
+        {
+          "q": "Ik ___ morgen niet komen.",
+          "verb": "kunnen",
+          "a": [
+            "kan"
+          ],
+          "en": "I can't come tomorrow.",
+          "why": {
+            "nl": "ik → kan",
+            "en": "ik → kan"
+          }
+        },
+        {
+          "q": "De kinderen ___ buiten spelen.",
+          "verb": "mogen",
+          "a": [
+            "mogen"
+          ],
+          "en": "The children may play outside.",
+          "why": {
+            "nl": "zij → mogen",
+            "en": "they → mogen"
+          }
+        },
+        {
+          "q": "___ ik even je pen gebruiken?",
+          "verb": "mogen",
+          "a": [
+            "Mag"
+          ],
+          "en": "May I use your pen?",
+          "why": {
+            "nl": "ik → mag",
+            "en": "ik → mag"
+          }
+        },
+        {
+          "q": "Mijn broer ___ goed koken.",
+          "verb": "kunnen",
+          "a": [
+            "kan"
+          ],
+          "en": "My brother can cook well.",
+          "why": {
+            "nl": "hij → kan (geen t)",
+            "en": "he → kan (no t)"
+          }
+        },
+        {
+          "q": "Wij ___ hier niet fietsen.",
+          "verb": "mogen",
+          "a": [
+            "mogen"
+          ],
+          "en": "We may not cycle here.",
+          "why": {
+            "nl": "wij → mogen",
+            "en": "wij → mogen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "kan",
+            "goed",
+            "zwemmen"
+          ],
+          "a": [
+            "Ik kan goed zwemmen."
+          ],
+          "en": "I can swim well."
+        },
+        {
+          "words": [
+            "mag",
+            "ik",
+            "hier",
+            "zitten"
+          ],
+          "a": [
+            "Mag ik hier zitten?"
+          ],
+          "en": "May I sit here?"
+        },
+        {
+          "words": [
+            "je",
+            "mag",
+            "hier",
+            "niet",
+            "parkeren"
+          ],
+          "a": [
+            "Je mag hier niet parkeren."
+          ],
+          "en": "You may not park here."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you may sit here.",
+          "nl": "Mag ik hier zitten?"
+        },
+        {
+          "prompt": "Say what you can do well.",
+          "nl": "Ik kan goed koken."
+        },
+        {
+          "prompt": "Ask a friend if they can ride a bike.",
+          "nl": "Kun jij fietsen?"
+        }
+      ]
+    }
+  ]
+}

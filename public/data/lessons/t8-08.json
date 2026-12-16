@@ -1,0 +1,335 @@
+{
+  "id": "t8-08",
+  "number": "8.8",
+  "nl": "Wat doe jij in het weekend?",
+  "en": "The weekend",
+  "goals": [
+    "Talk about the weekend: op bezoek, uit eten, een dagje weg",
+    "Name places: het museum, het strand, de zee, het restaurant",
+    "Use als (when/if)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het weekend",
+          "en": "the weekend",
+          "say": "ut VEE-kent"
+        },
+        {
+          "nl": "op bezoek gaan",
+          "en": "to go visit",
+          "say": "op buh-ZOOK khaahn"
+        },
+        {
+          "nl": "uit eten gaan",
+          "en": "to eat out",
+          "say": "owt AY-tuh khaahn"
+        },
+        {
+          "nl": "het restaurant",
+          "en": "the restaurant",
+          "say": "ut res-toh-RAHNT"
+        },
+        {
+          "nl": "zingen",
+          "en": "to sing",
+          "say": "ZING-uh"
+        },
+        {
+          "nl": "het liedje",
+          "en": "the song",
+          "say": "ut LEET-yuh"
+        },
+        {
+          "nl": "de radio",
+          "en": "the radio",
+          "say": "duh RAAH-dee-yoh"
+        },
+        {
+          "nl": "het concert",
+          "en": "the concert",
+          "say": "ut kon-SERT"
+        },
+        {
+          "nl": "het museum",
+          "en": "the museum",
+          "say": "ut mew-ZAY-yum"
+        },
+        {
+          "nl": "de zee",
+          "en": "the sea",
+          "say": "duh ZAY"
+        },
+        {
+          "nl": "het strand",
+          "en": "the beach",
+          "say": "ut STRAHNT"
+        },
+        {
+          "nl": "een dagje weg",
+          "en": "a day out",
+          "say": "un DAHKH-yuh VEKH"
+        },
+        {
+          "nl": "als",
+          "en": "if · when",
+          "say": "AHLS"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat doe jij in het weekend?",
+      "en": "What do you do on the weekend?",
+      "lines": [
+        {
+          "nl": "Fay (24): 'Op zaterdag ga ik op bezoek bij mijn ouders in Zwolle. Mijn vader kookt altijd. Gezellig!'",
+          "en": "Fay (24): 'On Saturday I visit my parents in Zwolle. My dad always cooks. Cozy!'"
+        },
+        {
+          "nl": "Ricardo (35): 'Ik zing in een koor. Op zondag zingen we in de kerk. En ik luister veel naar de radio.'",
+          "en": "Ricardo (35): 'I sing in a choir. On Sunday we sing in church. And I listen to the radio a lot.'"
+        },
+        {
+          "nl": "Ilse (58): 'Als het mooi weer is, ga ik een dagje weg. Naar de zee, of naar een museum in Amsterdam.'",
+          "en": "Ilse (58): 'When the weather is nice, I have a day out. To the sea, or to a museum in Amsterdam.'"
+        },
+        {
+          "nl": "Joost (42): 'In het weekend werk ik op de boerderij. De koeien hebben geen weekend!'",
+          "en": "Joost (42): 'On weekends I work on the farm. The cows don't get a weekend!'"
+        }
+      ],
+      "instruction": "het koor = the choir. gezellig = cozy, nice, fun (a very Dutch word)."
+    },
+    {
+      "type": "info",
+      "title": "Als het mooi weer is …",
+      "en": "als = if / when",
+      "paragraphs": [
+        "op bezoek gaan bij = to visit someone: Ik ga op bezoek bij mijn oma. uit eten gaan = to eat out: We gaan uit eten in een restaurant.",
+        "een dagje weg = a day trip: naar het strand, naar de zee, naar een museum.",
+        "als = if/when: Als het regent, blijf ik thuis. In the als-part the verb goes to the end (regent). You'll practice this more in A2.",
+        "The Netherlands is a small country: the coast is never very far away."
+      ],
+      "examples": [
+        {
+          "nl": "In het weekend ga ik op bezoek bij mijn zus.",
+          "en": "On the weekend I visit my sister."
+        },
+        {
+          "nl": "We gaan uit eten.",
+          "en": "We're eating out."
+        },
+        {
+          "nl": "Als ik tijd heb, ga ik naar een museum.",
+          "en": "If I have time, I go to a museum."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fay gaat op bezoek bij haar ouders.",
+          "a": true,
+          "en": "Fay visits her parents.",
+          "why": {
+            "nl": "Ja, in Zwolle.",
+            "en": "Yes, in Zwolle."
+          }
+        },
+        {
+          "q": "Ricardo zingt in een koor.",
+          "a": true,
+          "en": "Ricardo sings in a choir.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ilse gaat altijd naar het strand.",
+          "a": false,
+          "en": "Ilse always goes to the beach.",
+          "why": {
+            "nl": "Nee, als het mooi weer is: naar de zee of een museum.",
+            "en": "Only when the weather is nice."
+          }
+        },
+        {
+          "q": "Joost is in het weekend vrij.",
+          "a": false,
+          "en": "Joost is off on weekends.",
+          "why": {
+            "nl": "Nee, hij werkt op de boerderij.",
+            "en": "No, he works on the farm."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wij koken niet. Wij gaan uit …",
+          "options": [
+            "eten",
+            "zingen",
+            "bezoek"
+          ],
+          "a": 0,
+          "en": "We're not cooking. We're eating out.",
+          "why": {
+            "nl": "uit eten.",
+            "en": "eat out."
+          }
+        },
+        {
+          "q": "Mijn tante is ziek. Ik ga op ___ bij haar.",
+          "options": [
+            "bezoek",
+            "strand",
+            "museum"
+          ],
+          "a": 0,
+          "en": "My aunt is sick. I'm going to visit her.",
+          "why": {
+            "nl": "op bezoek.",
+            "en": "visit."
+          }
+        },
+        {
+          "q": "In het ___ zie je oude schilderijen.",
+          "options": [
+            "museum",
+            "strand",
+            "concert"
+          ],
+          "a": 0,
+          "en": "In the museum you see old paintings.",
+          "why": {
+            "nl": "museum.",
+            "en": "museum."
+          }
+        },
+        {
+          "q": "___ het regent, neem ik de bus.",
+          "options": [
+            "Als",
+            "Op",
+            "Weg"
+          ],
+          "a": 0,
+          "en": "If it rains, I take the bus.",
+          "why": {
+            "nl": "als = if.",
+            "en": "if."
+          }
+        },
+        {
+          "q": "Ik luister naar een mooi …",
+          "options": [
+            "liedje",
+            "strand",
+            "bezoek"
+          ],
+          "a": 0,
+          "en": "I'm listening to a nice song.",
+          "why": {
+            "nl": "liedje.",
+            "en": "song."
+          }
+        },
+        {
+          "q": "Het is warm! We gaan zwemmen in de …",
+          "options": [
+            "zee",
+            "radio",
+            "museum"
+          ],
+          "a": 0,
+          "en": "It's hot! We're going swimming in the sea.",
+          "why": {
+            "nl": "zee.",
+            "en": "sea."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ op bezoek bij mijn oma.",
+          "verb": "gaan",
+          "a": [
+            "ga"
+          ],
+          "en": "I'm visiting my grandma.",
+          "why": {
+            "nl": "ik → ga",
+            "en": "ik → ga"
+          }
+        },
+        {
+          "q": "Mijn dochter ___ de hele dag.",
+          "verb": "zingen",
+          "a": [
+            "zingt"
+          ],
+          "en": "My daughter sings all day.",
+          "why": {
+            "nl": "zij → zing + t",
+            "en": "she → zingt"
+          }
+        },
+        {
+          "q": "___ jullie zondag naar het strand?",
+          "verb": "gaan",
+          "a": [
+            "Gaan"
+          ],
+          "en": "Are you (all) going to the beach on Sunday?",
+          "why": {
+            "nl": "jullie → gaan",
+            "en": "jullie → gaan"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you do on the weekend.",
+          "nl": "In het weekend ga ik op bezoek bij vrienden."
+        },
+        {
+          "prompt": "Ask a friend about their weekend.",
+          "nl": "Wat doe jij in het weekend?"
+        },
+        {
+          "prompt": "Say: if it's nice out, I go to the beach.",
+          "nl": "Als het mooi weer is, ga ik naar het strand."
+        }
+      ]
+    }
+  ]
+}

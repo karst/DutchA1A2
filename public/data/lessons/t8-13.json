@@ -1,0 +1,315 @@
+{
+  "id": "t8-13",
+  "number": "8.13",
+  "nl": "Vrienden",
+  "en": "Friends",
+  "goals": [
+    "Talk about friends and what you do together",
+    "Use samen, kennen, elkaar and lachen",
+    "Review: A1 is almost done!"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de vriend · de vriendin",
+          "en": "the friend (m · f)",
+          "say": "duh VREENT · duh vreen-DIN"
+        },
+        {
+          "nl": "kennen",
+          "en": "to know (a person)",
+          "say": "KEN-nuh"
+        },
+        {
+          "nl": "elkaar",
+          "en": "each other",
+          "say": "el-KAAHR"
+        },
+        {
+          "nl": "samen",
+          "en": "together",
+          "say": "SAAH-muh"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh",
+          "say": "LAH-khuh"
+        },
+        {
+          "nl": "praten",
+          "en": "to talk",
+          "say": "PRAAH-tuh"
+        },
+        {
+          "nl": "eenzaam",
+          "en": "lonely",
+          "say": "AYN-zaahm"
+        },
+        {
+          "nl": "de buurvrouw · de buurman",
+          "en": "the neighbor (f · m)",
+          "say": "duh BUUR-vrow · duh BUUR-mahn"
+        },
+        {
+          "nl": "leuk",
+          "en": "nice · fun",
+          "say": "LUHK"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn beste vriendin",
+      "en": "My best friend",
+      "lines": [
+        {
+          "nl": "Kim komt uit Ohio en woont nu twee jaar in Nederland. In het begin was ze soms eenzaam. Ze kende niemand.",
+          "en": "Kim is from Ohio and has lived in the Netherlands for two years. At first she was sometimes lonely. She didn't know anyone."
+        },
+        {
+          "nl": "Nu heeft ze een beste vriendin: Rosa, haar buurvrouw. Ze kennen elkaar van de hardloopclub.",
+          "en": "Now she has a best friend: Rosa, her neighbor. They know each other from the running club."
+        },
+        {
+          "nl": "Op donderdag lopen ze samen hard. Daarna drinken ze koffie en praten ze over alles.",
+          "en": "On Thursday they run together. Afterwards they have coffee and talk about everything."
+        },
+        {
+          "nl": "Rosa leert Kim Nederlandse woorden. Kim leert Rosa Amerikaanse recepten. Ze lachen veel.",
+          "en": "Rosa teaches Kim Dutch words. Kim teaches Rosa American recipes. They laugh a lot."
+        },
+        {
+          "nl": "'Een goede vriendin is belangrijk', zegt Kim. 'Zeker in een nieuw land.'",
+          "en": "'A good friend is important,' says Kim. 'Especially in a new country.'"
+        }
+      ],
+      "instruction": "was = was; kende = knew (past tense comes in A2). niemand = nobody."
+    },
+    {
+      "type": "info",
+      "title": "Vrienden maken",
+      "en": "Making friends",
+      "paragraphs": [
+        "kennen = to know a person or place: Ken jij Rosa? Ik ken Utrecht goed. (To know a fact is weten: Ik weet het niet.)",
+        "elkaar = each other: Wij zien elkaar op zaterdag. samen = together: We koken samen.",
+        "Dutch people often make friends through a club, school, work or the neighbors. A coffee date is usually planned ahead in the agenda!",
+        "You've reached the end of A1 lessons — time for the SO and the final Examen A1."
+      ],
+      "examples": [
+        {
+          "nl": "Hoe ken jij Rosa?",
+          "en": "How do you know Rosa?"
+        },
+        {
+          "nl": "We kennen elkaar van school.",
+          "en": "We know each other from school."
+        },
+        {
+          "nl": "Zullen we samen koffie drinken?",
+          "en": "Shall we have coffee together?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kim woont al tien jaar in Nederland.",
+          "a": false,
+          "en": "Kim has lived in the Netherlands for ten years.",
+          "why": {
+            "nl": "Nee, twee jaar.",
+            "en": "No, two years."
+          }
+        },
+        {
+          "q": "Rosa is de buurvrouw van Kim.",
+          "a": true,
+          "en": "Rosa is Kim's neighbor.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze lopen op zaterdag samen hard.",
+          "a": false,
+          "en": "They run together on Saturday.",
+          "why": {
+            "nl": "Nee, op donderdag.",
+            "en": "No, on Thursday."
+          }
+        },
+        {
+          "q": "Kim leert Rosa Amerikaanse recepten.",
+          "a": true,
+          "en": "Kim teaches Rosa American recipes.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Kim vindt een goede vriendin niet belangrijk.",
+          "a": false,
+          "en": "Kim doesn't think a good friend is important.",
+          "why": {
+            "nl": "Nee, ze vindt het heel belangrijk.",
+            "en": "No, she thinks it's very important."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kennen of weten?",
+      "en": "kennen or weten?",
+      "items": [
+        {
+          "q": "___ jij mijn broer?",
+          "options": [
+            "Ken",
+            "Weet"
+          ],
+          "a": 0,
+          "en": "Do you know my brother?",
+          "why": {
+            "nl": "Een persoon → kennen.",
+            "en": "A person → kennen."
+          }
+        },
+        {
+          "q": "Ik ___ niet hoe laat het is.",
+          "options": [
+            "weet",
+            "ken"
+          ],
+          "a": 0,
+          "en": "I don't know what time it is.",
+          "why": {
+            "nl": "Een feit → weten.",
+            "en": "A fact → weten."
+          }
+        },
+        {
+          "q": "Wij ___ elkaar van het werk.",
+          "options": [
+            "kennen",
+            "weten"
+          ],
+          "a": 0,
+          "en": "We know each other from work.",
+          "why": {
+            "nl": "elkaar kennen.",
+            "en": "kennen."
+          }
+        },
+        {
+          "q": "___ u waar het station is?",
+          "options": [
+            "Weet",
+            "Kent"
+          ],
+          "a": 0,
+          "en": "Do you know where the station is?",
+          "why": {
+            "nl": "Een feit/vraag → weten.",
+            "en": "weten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "We gaan ___ naar de film. Gezellig!",
+          "options": [
+            "samen",
+            "eenzaam",
+            "elkaar"
+          ],
+          "a": 0,
+          "en": "We're going to the movie together.",
+          "why": {
+            "nl": "samen.",
+            "en": "together."
+          }
+        },
+        {
+          "q": "Hij woont alleen en heeft geen vrienden. Hij is …",
+          "options": [
+            "eenzaam",
+            "samen",
+            "leuk"
+          ],
+          "a": 0,
+          "en": "He lives alone and has no friends. He's lonely.",
+          "why": {
+            "nl": "eenzaam.",
+            "en": "lonely."
+          }
+        },
+        {
+          "q": "De film is grappig. We ___ veel.",
+          "options": [
+            "lachen",
+            "praten",
+            "kennen"
+          ],
+          "a": 0,
+          "en": "The movie is funny. We laugh a lot.",
+          "why": {
+            "nl": "lachen.",
+            "en": "laugh."
+          }
+        },
+        {
+          "q": "We zien ___ elke week.",
+          "options": [
+            "elkaar",
+            "samen",
+            "niet"
+          ],
+          "a": 0,
+          "en": "We see each other every week.",
+          "why": {
+            "nl": "elkaar.",
+            "en": "each other."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how someone knows a friend.",
+          "nl": "Hoe ken jij haar?"
+        },
+        {
+          "prompt": "Say you know each other from the club.",
+          "nl": "We kennen elkaar van de club."
+        },
+        {
+          "prompt": "Invite a friend for coffee together.",
+          "nl": "Zullen we samen koffie drinken?"
+        }
+      ]
+    }
+  ]
+}

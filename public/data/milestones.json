@@ -210,6 +210,14 @@
       "desc": "A 5.5 or higher on the test about Thema 1 to 5."
     },
     {
+      "id": "badge-examen-a1",
+      "test": "examen-a1",
+      "kind": "badge",
+      "nl": "Examen A1 gehaald",
+      "en": "A1 final exam passed",
+      "desc": "A 5.5 or higher on the final exam about all eight A1 themes."
+    },
+    {
       "id": "a2",
       "class": "A1",
       "kind": "mode",

@@ -1,0 +1,433 @@
+{
+  "id": "t7-01",
+  "number": "7.1",
+  "nl": "Ik ga op reis",
+  "en": "Ways to travel",
+  "goals": [
+    "Name ways to travel: de fiets, de bus, de tram, de trein …",
+    "Say how you go: Ik ga met de fiets",
+    "Use reizen and nemen: Ik neem de trein"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "reizen · ik reis",
+          "en": "to travel · I travel",
+          "say": "REY-zuh · ik REYS"
+        },
+        {
+          "nl": "de fiets",
+          "en": "the bike",
+          "say": "duh FEETS"
+        },
+        {
+          "nl": "de bus",
+          "en": "the bus",
+          "say": "duh BUHS"
+        },
+        {
+          "nl": "de tram",
+          "en": "the streetcar · the tram",
+          "say": "duh TREM"
+        },
+        {
+          "nl": "de metro",
+          "en": "the subway · the metro",
+          "say": "duh MAY-troh"
+        },
+        {
+          "nl": "de auto",
+          "en": "the car",
+          "say": "duh OW-toh"
+        },
+        {
+          "nl": "de trein",
+          "en": "the train",
+          "say": "duh TREYN"
+        },
+        {
+          "nl": "het station",
+          "en": "the (train) station",
+          "say": "ut stah-SHON"
+        },
+        {
+          "nl": "de boot",
+          "en": "the boat",
+          "say": "duh BOHT"
+        },
+        {
+          "nl": "het vliegtuig",
+          "en": "the airplane",
+          "say": "ut VLEEKH-towkh"
+        },
+        {
+          "nl": "nemen · ik neem",
+          "en": "to take · I take",
+          "say": "NAY-muh · ik NAYM"
+        },
+        {
+          "nl": "laat",
+          "en": "late",
+          "say": "LAAHT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hoe gaan zij naar hun werk?",
+      "en": "How do they get to work?",
+      "lines": [
+        {
+          "nl": "Maartje woont in Utrecht. Ze gaat elke dag met de fiets naar haar werk. Tien minuten. Lekker!",
+          "en": "Maartje lives in Utrecht. She bikes to work every day. Ten minutes. Lovely!"
+        },
+        {
+          "nl": "Ilias woont in Almere en werkt in Amsterdam. Hij neemt de trein en daarna de metro.",
+          "en": "Ilias lives in Almere and works in Amsterdam. He takes the train and then the subway."
+        },
+        {
+          "nl": "Wessel heeft een auto. Maar hij staat vaak in de file. Dan komt hij te laat.",
+          "en": "Wessel has a car. But he's often stuck in traffic. Then he's late."
+        },
+        {
+          "nl": "Rosa woont op Texel. Ze neemt elke week de boot naar Den Helder.",
+          "en": "Rosa lives on Texel. Every week she takes the ferry to Den Helder."
+        },
+        {
+          "nl": "En in de zomer? Dan reizen ze allemaal met het vliegtuig naar Spanje!",
+          "en": "And in the summer? Then they all fly to Spain!"
+        }
+      ],
+      "instruction": "de file = the traffic jam (more in 7.7). te laat = late (too late)."
+    },
+    {
+      "type": "info",
+      "title": "Met de fiets",
+      "en": "How you travel",
+      "paragraphs": [
+        "Dutch says met (with): met de fiets, met de bus, met de trein, met het vliegtuig. English says 'by bike', 'by bus'.",
+        "nemen = to take: Ik neem de bus. Neem jij de trein? It's irregular: ik neem, hij neemt, wij nemen (one e — ne-men).",
+        "Lopen = walking: Ik ga lopend or Ik loop.",
+        "The Netherlands has more bikes than people. Bike paths (fietspaden) are everywhere — more in 7.3.",
+        "de metro: Amsterdam and Rotterdam have one. The tram runs in Amsterdam, Rotterdam, Den Haag and Utrecht."
+      ],
+      "examples": [
+        {
+          "nl": "Ik ga met de fiets naar de les.",
+          "en": "I bike to class."
+        },
+        {
+          "nl": "Hij neemt de tram.",
+          "en": "He takes the tram."
+        },
+        {
+          "nl": "Wij reizen met de trein.",
+          "en": "We travel by train."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Maartje fietst naar haar werk.",
+          "a": true,
+          "en": "Maartje bikes to work.",
+          "why": {
+            "nl": "Ja, tien minuten.",
+            "en": "Yes, ten minutes."
+          }
+        },
+        {
+          "q": "Ilias neemt de bus.",
+          "a": false,
+          "en": "Ilias takes the bus.",
+          "why": {
+            "nl": "Nee, de trein en de metro.",
+            "en": "No, train and subway."
+          }
+        },
+        {
+          "q": "Wessel komt soms te laat.",
+          "a": true,
+          "en": "Wessel is sometimes late.",
+          "why": {
+            "nl": "Ja, door de file.",
+            "en": "Yes, because of traffic."
+          }
+        },
+        {
+          "q": "Rosa neemt de boot.",
+          "a": true,
+          "en": "Rosa takes the boat.",
+          "why": {
+            "nl": "Ja, naar Den Helder.",
+            "en": "Yes, to Den Helder."
+          }
+        },
+        {
+          "q": "In de zomer gaan ze met de auto naar Spanje.",
+          "a": false,
+          "en": "In summer they drive to Spain.",
+          "why": {
+            "nl": "Nee, met het vliegtuig.",
+            "en": "No, they fly."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de fiets",
+          "the bike"
+        ],
+        [
+          "de trein",
+          "the train"
+        ],
+        [
+          "de tram",
+          "the streetcar"
+        ],
+        [
+          "de metro",
+          "the subway"
+        ],
+        [
+          "de boot",
+          "the boat"
+        ],
+        [
+          "het vliegtuig",
+          "the airplane"
+        ],
+        [
+          "de auto",
+          "the car"
+        ],
+        [
+          "het station",
+          "the station"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De trein vertrekt van het …",
+          "options": [
+            "station",
+            "vliegtuig",
+            "fiets"
+          ],
+          "a": 0,
+          "en": "The train leaves from the …",
+          "why": {
+            "nl": "Treinen: op het station.",
+            "en": "Trains: the station."
+          }
+        },
+        {
+          "q": "Naar New York ga je met het …",
+          "options": [
+            "vliegtuig",
+            "tram",
+            "fiets"
+          ],
+          "a": 0,
+          "en": "You go to New York by …",
+          "why": {
+            "nl": "Over de oceaan: het vliegtuig.",
+            "en": "Over the ocean: by plane."
+          }
+        },
+        {
+          "q": "Wij ___ de bus naar de stad.",
+          "options": [
+            "nemen",
+            "reizen",
+            "laat"
+          ],
+          "a": 0,
+          "en": "We take the bus downtown.",
+          "why": {
+            "nl": "nemen = take.",
+            "en": "take."
+          }
+        },
+        {
+          "q": "Ik heb geen auto. Ik ga ___ de fiets.",
+          "options": [
+            "met",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "en": "I don't have a car. I go by bike.",
+          "why": {
+            "nl": "met de fiets.",
+            "en": "met = by."
+          }
+        },
+        {
+          "q": "De bus komt niet op tijd. Hij is te …",
+          "options": [
+            "laat",
+            "station",
+            "reis"
+          ],
+          "a": 0,
+          "en": "The bus isn't on time. It's late.",
+          "why": {
+            "nl": "te laat = late.",
+            "en": "late."
+          }
+        },
+        {
+          "q": "Een ___ heeft twee wielen en geen motor.",
+          "options": [
+            "fiets",
+            "auto",
+            "boot"
+          ],
+          "a": 0,
+          "en": "A … has two wheels and no engine.",
+          "why": {
+            "nl": "De fiets.",
+            "en": "The bike."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ elke dag de trein.",
+          "verb": "nemen",
+          "a": [
+            "neem"
+          ],
+          "en": "I take the train every day.",
+          "why": {
+            "nl": "ik → neem",
+            "en": "ik → neem"
+          }
+        },
+        {
+          "q": "Zij ___ de metro.",
+          "verb": "nemen",
+          "a": [
+            "neemt"
+          ],
+          "en": "She takes the subway.",
+          "why": {
+            "nl": "zij → neem + t",
+            "en": "she → neemt"
+          }
+        },
+        {
+          "q": "Wij ___ met de boot.",
+          "verb": "reizen",
+          "a": [
+            "reizen"
+          ],
+          "en": "We travel by boat.",
+          "why": {
+            "nl": "wij → reizen",
+            "en": "wij → reizen"
+          }
+        },
+        {
+          "q": "Hij ___ veel voor zijn werk.",
+          "verb": "reizen",
+          "a": [
+            "reist"
+          ],
+          "en": "He travels a lot for his job.",
+          "why": {
+            "nl": "hij → reis + t (s blijft s)",
+            "en": "he → reist"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ga",
+            "met",
+            "de",
+            "fiets",
+            "naar",
+            "school"
+          ],
+          "a": [
+            "Ik ga met de fiets naar school."
+          ],
+          "en": "I bike to school."
+        },
+        {
+          "words": [
+            "neem",
+            "jij",
+            "de",
+            "tram"
+          ],
+          "a": [
+            "Neem jij de tram?"
+          ],
+          "en": "Are you taking the tram?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how you go to work or class.",
+          "nl": "Ik ga met de bus naar mijn werk."
+        },
+        {
+          "prompt": "Say you take the train.",
+          "nl": "Ik neem de trein."
+        },
+        {
+          "prompt": "Ask a friend how they travel.",
+          "nl": "Hoe reis jij?"
+        }
+      ]
+    }
+  ]
+}

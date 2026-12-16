@@ -1,0 +1,405 @@
+{
+  "id": "t7-08",
+  "number": "7.8",
+  "nl": "Waar is het station?",
+  "en": "Asking the way",
+  "goals": [
+    "Ask the way: Weet u de weg naar het station?",
+    "Understand directions: rechtdoor, linksaf, rechtsaf, oversteken",
+    "Say if it's far: Het is dichtbij / ver"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de weg",
+          "en": "the way · the road",
+          "say": "duh VEKH"
+        },
+        {
+          "nl": "rechtdoor",
+          "en": "straight ahead",
+          "say": "rekht-DOHR"
+        },
+        {
+          "nl": "linksaf",
+          "en": "(turn) left",
+          "say": "links-AHF"
+        },
+        {
+          "nl": "rechtsaf",
+          "en": "(turn) right",
+          "say": "rekhts-AHF"
+        },
+        {
+          "nl": "links · rechts",
+          "en": "left · right",
+          "say": "LINKS · REKHTS"
+        },
+        {
+          "nl": "oversteken",
+          "en": "to cross (the street)",
+          "say": "OH-vur-stay-kuh"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "the intersection",
+          "say": "ut KROWS-puhnt"
+        },
+        {
+          "nl": "eerst",
+          "en": "first",
+          "say": "AYRST"
+        },
+        {
+          "nl": "bij",
+          "en": "at · by · near",
+          "say": "BEY"
+        },
+        {
+          "nl": "ver",
+          "en": "far",
+          "say": "VER"
+        },
+        {
+          "nl": "dichtbij",
+          "en": "close by · near",
+          "say": "dikht-BEY"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wessel zoekt het museum",
+      "en": "Wessel looks for the museum",
+      "lines": [
+        {
+          "nl": "Wessel is in Leiden. Hij zoekt het museum. Hij vraagt de weg aan een vrouw.",
+          "en": "Wessel is in Leiden. He's looking for the museum. He asks a woman for directions."
+        },
+        {
+          "who": "Wessel",
+          "nl": "Pardon, weet u de weg naar het museum?",
+          "en": "Excuse me, do you know the way to the museum?"
+        },
+        {
+          "who": "de vrouw",
+          "nl": "Ja hoor. U gaat hier rechtdoor tot de brug. Daar gaat u linksaf.",
+          "en": "Sure. Go straight ahead here to the bridge. There you turn left."
+        },
+        {
+          "who": "de vrouw",
+          "nl": "Bij het tweede kruispunt moet u oversteken. Het museum is aan de rechterkant.",
+          "en": "At the second intersection you need to cross. The museum is on the right-hand side."
+        },
+        {
+          "who": "Wessel",
+          "nl": "Is het ver?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "de vrouw",
+          "nl": "Nee, het is dichtbij. Vijf minuten lopen.",
+          "en": "No, it's close. Five minutes' walk."
+        },
+        {
+          "who": "Wessel",
+          "nl": "Dank u wel!",
+          "en": "Thank you!"
+        },
+        {
+          "who": "de vrouw",
+          "nl": "Graag gedaan. Veel plezier!",
+          "en": "You're welcome. Have fun!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Rechtdoor, linksaf, rechtsaf",
+      "en": "Giving directions",
+      "paragraphs": [
+        "rechtdoor = straight ahead. linksaf = turn left. rechtsaf = turn right. links / rechts = on the left / right: De bakker is links.",
+        "eerst … daarna … = first … then …: Eerst rechtdoor, daarna rechtsaf.",
+        "Asking politely: Pardon, weet u de weg naar …? or Waar is …, alstublieft?",
+        "oversteken splits: U steekt de straat over. Bij het kruispunt = at the intersection. de eerste / tweede / derde straat (3.9).",
+        "dichtbij = close; ver = far. Distances are in meters and kilometers: 500 meter ≈ a third of a mile."
+      ],
+      "examples": [
+        {
+          "nl": "Weet u de weg naar het station?",
+          "en": "Do you know the way to the station?"
+        },
+        {
+          "nl": "Ga hier rechtsaf.",
+          "en": "Turn right here."
+        },
+        {
+          "nl": "Het is niet ver.",
+          "en": "It isn't far."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Wessel vraagt de weg aan een man.",
+          "a": false,
+          "en": "Wessel asks a man for directions.",
+          "why": {
+            "nl": "Nee, aan een vrouw.",
+            "en": "No, a woman."
+          }
+        },
+        {
+          "q": "Eerst moet hij rechtdoor gaan.",
+          "a": true,
+          "en": "First he has to go straight ahead.",
+          "why": {
+            "nl": "Ja, tot de brug.",
+            "en": "Yes, to the bridge."
+          }
+        },
+        {
+          "q": "Bij de brug gaat hij rechtsaf.",
+          "a": false,
+          "en": "At the bridge he turns right.",
+          "why": {
+            "nl": "Nee, linksaf.",
+            "en": "No, left."
+          }
+        },
+        {
+          "q": "Het museum is aan de linkerkant.",
+          "a": false,
+          "en": "The museum is on the left.",
+          "why": {
+            "nl": "Nee, aan de rechterkant.",
+            "en": "No, on the right."
+          }
+        },
+        {
+          "q": "Het museum is dichtbij.",
+          "a": true,
+          "en": "The museum is close by.",
+          "why": {
+            "nl": "Ja, vijf minuten lopen.",
+            "en": "Yes, five minutes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De straat is druk. Kijk goed voor je …",
+          "options": [
+            "oversteekt",
+            "linksaf",
+            "dichtbij"
+          ],
+          "a": 0,
+          "en": "The street is busy. Look carefully before you cross.",
+          "why": {
+            "nl": "oversteken.",
+            "en": "cross."
+          }
+        },
+        {
+          "q": "Bij het ___ staan vier stoplichten.",
+          "options": [
+            "kruispunt",
+            "rechtdoor",
+            "eerst"
+          ],
+          "a": 0,
+          "en": "There are four traffic lights at the intersection.",
+          "why": {
+            "nl": "het kruispunt.",
+            "en": "intersection."
+          }
+        },
+        {
+          "q": "Amerika is heel ___ van Nederland.",
+          "options": [
+            "ver",
+            "dichtbij",
+            "rechtdoor"
+          ],
+          "a": 0,
+          "en": "America is very far from the Netherlands.",
+          "why": {
+            "nl": "ver = far.",
+            "en": "far."
+          }
+        },
+        {
+          "q": "De supermarkt is ___, op de hoek van mijn straat.",
+          "options": [
+            "dichtbij",
+            "ver",
+            "linksaf"
+          ],
+          "a": 0,
+          "en": "The supermarket is close, on my street corner.",
+          "why": {
+            "nl": "dichtbij = close.",
+            "en": "close."
+          }
+        },
+        {
+          "q": "___ ga ik boodschappen doen, daarna koken.",
+          "options": [
+            "Eerst",
+            "Bij",
+            "Ver"
+          ],
+          "a": 0,
+          "en": "First I go grocery shopping, then cook.",
+          "why": {
+            "nl": "eerst = first.",
+            "en": "first."
+          }
+        },
+        {
+          "q": "Ik woon ___ het park.",
+          "options": [
+            "bij",
+            "eerst",
+            "rechtsaf"
+          ],
+          "a": 0,
+          "en": "I live near the park.",
+          "why": {
+            "nl": "bij = near.",
+            "en": "near."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Waar moet je heen?",
+      "en": "Which way?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Ga hier linksaf.",
+          "options": [
+            "left",
+            "right",
+            "straight ahead"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "U gaat rechtdoor.",
+          "options": [
+            "left",
+            "right",
+            "straight ahead"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "Neem de tweede straat rechtsaf.",
+          "options": [
+            "left",
+            "right",
+            "straight ahead"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Bij het stoplicht gaat u linksaf.",
+          "options": [
+            "left",
+            "right",
+            "straight ahead"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "weet",
+            "u",
+            "de",
+            "weg",
+            "naar",
+            "het",
+            "station"
+          ],
+          "a": [
+            "Weet u de weg naar het station?"
+          ],
+          "en": "Do you know the way to the station?"
+        },
+        {
+          "words": [
+            "ga",
+            "bij",
+            "het",
+            "kruispunt",
+            "rechtsaf"
+          ],
+          "a": [
+            "Ga bij het kruispunt rechtsaf."
+          ],
+          "en": "Turn right at the intersection."
+        },
+        {
+          "words": [
+            "is",
+            "het",
+            "ver"
+          ],
+          "a": [
+            "Is het ver?"
+          ],
+          "en": "Is it far?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask the way to the station politely.",
+          "nl": "Pardon, weet u de weg naar het station?"
+        },
+        {
+          "prompt": "Say: go straight ahead and then left.",
+          "nl": "Ga rechtdoor en dan linksaf."
+        },
+        {
+          "prompt": "Ask if it's far.",
+          "nl": "Is het ver?"
+        }
+      ]
+    }
+  ]
+}

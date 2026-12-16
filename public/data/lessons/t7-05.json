@@ -1,0 +1,453 @@
+{
+  "id": "t7-05",
+  "number": "7.5",
+  "nl": "De kaart van Nederland",
+  "en": "The map of the Netherlands",
+  "goals": [
+    "Name the directions: het noorden, het oosten, het zuiden, het westen, het midden",
+    "Know the twelve provinces and some capitals",
+    "Say where a place is: Groningen ligt in het noorden"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de kaart",
+          "en": "the map",
+          "say": "duh KAAHRT"
+        },
+        {
+          "nl": "het land",
+          "en": "the country",
+          "say": "ut LAHNT"
+        },
+        {
+          "nl": "de provincie · de provincies",
+          "en": "the province · the provinces",
+          "say": "duh proh-VIN-see · duh proh-VIN-sees"
+        },
+        {
+          "nl": "de hoofdstad",
+          "en": "the capital",
+          "say": "duh HOHFT-staht"
+        },
+        {
+          "nl": "het noorden",
+          "en": "the north",
+          "say": "ut NOHR-duh"
+        },
+        {
+          "nl": "het oosten",
+          "en": "the east",
+          "say": "ut OHS-tuh"
+        },
+        {
+          "nl": "het zuiden",
+          "en": "the south",
+          "say": "ut ZOW-duh"
+        },
+        {
+          "nl": "het westen",
+          "en": "the west",
+          "say": "ut VES-tuh"
+        },
+        {
+          "nl": "het midden",
+          "en": "the middle · the center",
+          "say": "ut MID-duh"
+        },
+        {
+          "nl": "het eiland · de eilanden",
+          "en": "the island · the islands",
+          "say": "ut EY-lahnt · duh EY-lahn-duh"
+        },
+        {
+          "nl": "liggen · het ligt",
+          "en": "to lie · to be located · it is",
+          "say": "LIKH-khuh · ut LIKHT"
+        },
+        {
+          "nl": "belangrijk",
+          "en": "important",
+          "say": "buh-LAHNG-reyk"
+        },
+        {
+          "nl": "naartoe",
+          "en": "to (there)",
+          "say": "naahr-TOO"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Rosa laat de kaart zien",
+      "en": "Rosa shows the map",
+      "lines": [
+        {
+          "nl": "Rosa's vriendin Kim komt uit Ohio. Ze is twee weken in Nederland. Rosa pakt een kaart.",
+          "en": "Rosa's friend Kim is from Ohio. She's in the Netherlands for two weeks. Rosa gets a map."
+        },
+        {
+          "who": "Rosa",
+          "nl": "Kijk, Kim. Ik woon hier, op Texel. Dat is een eiland in het noorden.",
+          "en": "Look, Kim. I live here, on Texel. That's an island in the north."
+        },
+        {
+          "who": "Kim",
+          "nl": "En waar is Amsterdam? Dat is toch de hoofdstad?",
+          "en": "And where's Amsterdam? That's the capital, right?"
+        },
+        {
+          "who": "Rosa",
+          "nl": "Ja. Amsterdam ligt in Noord-Holland, in het westen. Maar de regering zit in Den Haag.",
+          "en": "Yes. Amsterdam is in North Holland, in the west. But the government is in The Hague."
+        },
+        {
+          "who": "Kim",
+          "nl": "Is Nederland groot?",
+          "en": "Is the Netherlands big?"
+        },
+        {
+          "who": "Rosa",
+          "nl": "Nee hoor! Met de trein ben je in drie uur van Groningen in Maastricht. Dat is helemaal in het zuiden.",
+          "en": "Not at all! By train you get from Groningen to Maastricht in three hours. That's all the way in the south."
+        },
+        {
+          "who": "Kim",
+          "nl": "En dit stuk in het midden, Flevoland?",
+          "en": "And this part in the middle, Flevoland?"
+        },
+        {
+          "who": "Rosa",
+          "nl": "Dat was vroeger water! Nu wonen daar mensen. Het is de jongste provincie.",
+          "en": "That used to be water! Now people live there. It's the youngest province."
+        }
+      ],
+      "instruction": "toch = right? (asking to confirm). De jongste = the youngest."
+    },
+    {
+      "type": "info",
+      "title": "De twaalf provincies",
+      "en": "The twelve provinces and their capitals",
+      "paragraphs": [
+        "A province is a bit like a US state, but much smaller and with less power. The whole country is about the size of Maryland and Delaware together.",
+        "in het noorden = in the north. Groningen ligt in het noorden. Cities and countries 'lie': liggen.",
+        "Five Wadden Islands have villages: Texel, Vlieland, Terschelling, Ameland and Schiermonnikoog. Texel is the biggest.",
+        "'s-Hertogenbosch is usually called Den Bosch."
+      ],
+      "table": [
+        [
+          "provincie",
+          "hoofdstad",
+          "waar?"
+        ],
+        [
+          "Groningen",
+          "Groningen",
+          "noorden"
+        ],
+        [
+          "Friesland",
+          "Leeuwarden",
+          "noorden"
+        ],
+        [
+          "Drenthe",
+          "Assen",
+          "noorden"
+        ],
+        [
+          "Overijssel",
+          "Zwolle",
+          "oosten"
+        ],
+        [
+          "Gelderland",
+          "Arnhem",
+          "oosten"
+        ],
+        [
+          "Flevoland",
+          "Lelystad",
+          "midden"
+        ],
+        [
+          "Utrecht",
+          "Utrecht",
+          "midden"
+        ],
+        [
+          "Noord-Holland",
+          "Haarlem",
+          "westen"
+        ],
+        [
+          "Zuid-Holland",
+          "Den Haag",
+          "westen"
+        ],
+        [
+          "Zeeland",
+          "Middelburg",
+          "zuiden"
+        ],
+        [
+          "Noord-Brabant",
+          "'s-Hertogenbosch",
+          "zuiden"
+        ],
+        [
+          "Limburg",
+          "Maastricht",
+          "zuiden"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kim komt uit Amerika.",
+          "a": true,
+          "en": "Kim is from America.",
+          "why": {
+            "nl": "Ja, uit Ohio.",
+            "en": "Yes, from Ohio."
+          }
+        },
+        {
+          "q": "Texel ligt in het zuiden.",
+          "a": false,
+          "en": "Texel is in the south.",
+          "why": {
+            "nl": "Nee, in het noorden.",
+            "en": "No, in the north."
+          }
+        },
+        {
+          "q": "Amsterdam ligt in Noord-Holland.",
+          "a": true,
+          "en": "Amsterdam is in North Holland.",
+          "why": {
+            "nl": "Ja, in het westen.",
+            "en": "Yes, in the west."
+          }
+        },
+        {
+          "q": "Van Groningen naar Maastricht is tien uur met de trein.",
+          "a": false,
+          "en": "Groningen to Maastricht is ten hours by train.",
+          "why": {
+            "nl": "Nee, ongeveer drie uur.",
+            "en": "No, about three."
+          }
+        },
+        {
+          "q": "Flevoland was vroeger water.",
+          "a": true,
+          "en": "Flevoland used to be water.",
+          "why": {
+            "nl": "Ja, het is de jongste provincie.",
+            "en": "Yes, the youngest province."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede antwoord",
+      "en": "Choose the right answer",
+      "items": [
+        {
+          "q": "Wat is Texel?",
+          "options": [
+            "een eiland",
+            "een provincie",
+            "een hoofdstad"
+          ],
+          "a": 0,
+          "en": "What is Texel?",
+          "why": {
+            "nl": "Texel is een Waddeneiland.",
+            "en": "An island."
+          }
+        },
+        {
+          "q": "Wat is Limburg?",
+          "options": [
+            "een provincie",
+            "een eiland",
+            "een land"
+          ],
+          "a": 0,
+          "en": "What is Limburg?",
+          "why": {
+            "nl": "Limburg is een provincie.",
+            "en": "A province."
+          }
+        },
+        {
+          "q": "Wat is de hoofdstad van Friesland?",
+          "options": [
+            "Leeuwarden",
+            "Assen",
+            "Zwolle"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Leeuwarden.",
+            "en": "Leeuwarden."
+          }
+        },
+        {
+          "q": "Waar ligt Zeeland?",
+          "options": [
+            "in het zuiden",
+            "in het noorden",
+            "in het oosten"
+          ],
+          "a": 0,
+          "en": "Where is Zeeland?",
+          "why": {
+            "nl": "In het zuidwesten, aan de zee.",
+            "en": "In the southwest."
+          }
+        },
+        {
+          "q": "Wat is België?",
+          "options": [
+            "een land",
+            "een provincie",
+            "een eiland"
+          ],
+          "a": 0,
+          "en": "What is Belgium?",
+          "why": {
+            "nl": "België is een land.",
+            "en": "A country."
+          }
+        },
+        {
+          "q": "Waar ligt Gelderland?",
+          "options": [
+            "in het oosten",
+            "in het westen",
+            "op een eiland"
+          ],
+          "a": 0,
+          "en": "Where is Gelderland?",
+          "why": {
+            "nl": "In het oosten.",
+            "en": "In the east."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik weet de weg niet. Ik kijk op de …",
+          "options": [
+            "kaart",
+            "provincie",
+            "hoofdstad"
+          ],
+          "a": 0,
+          "en": "I don't know the way. I look at the map.",
+          "why": {
+            "nl": "de kaart = the map.",
+            "en": "map."
+          }
+        },
+        {
+          "q": "Je hebt een afspraak? Dan is op tijd komen …",
+          "options": [
+            "belangrijk",
+            "eiland",
+            "midden"
+          ],
+          "a": 0,
+          "en": "You have an appointment? Then being on time is important.",
+          "why": {
+            "nl": "belangrijk = important.",
+            "en": "important."
+          }
+        },
+        {
+          "q": "Ga je naar Texel? Hoe ga je …? — Met de boot.",
+          "options": [
+            "naartoe",
+            "midden",
+            "land"
+          ],
+          "a": 0,
+          "en": "Are you going to Texel? How are you getting there?",
+          "why": {
+            "nl": "Hoe ga je naartoe = how do you get there.",
+            "en": "how do you get there."
+          }
+        },
+        {
+          "q": "De zon komt op in het …",
+          "options": [
+            "oosten",
+            "westen",
+            "midden"
+          ],
+          "a": 0,
+          "en": "The sun rises in the …",
+          "why": {
+            "nl": "oosten = east.",
+            "en": "east."
+          }
+        },
+        {
+          "q": "Utrecht ligt in het ___ van Nederland.",
+          "options": [
+            "midden",
+            "eiland",
+            "land"
+          ],
+          "a": 0,
+          "en": "Utrecht is in the middle of the Netherlands.",
+          "why": {
+            "nl": "het midden.",
+            "en": "the middle."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you live in the Netherlands.",
+          "nl": "Ik woon in het midden van Nederland."
+        },
+        {
+          "prompt": "Say the capital is Amsterdam.",
+          "nl": "De hoofdstad is Amsterdam."
+        },
+        {
+          "prompt": "Say Groningen is in the north.",
+          "nl": "Groningen ligt in het noorden."
+        }
+      ]
+    }
+  ]
+}

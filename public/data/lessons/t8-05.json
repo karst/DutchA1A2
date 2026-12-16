@@ -1,0 +1,320 @@
+{
+  "id": "t8-05",
+  "number": "8.5",
+  "nl": "Wat is je hobby?",
+  "en": "Hobbies",
+  "goals": [
+    "Talk about hobbies: tekenen, zwemmen, dansen, muziek",
+    "Use houden van: Ik houd van muziek",
+    "Use weer (again) and gezond"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de hobby",
+          "en": "the hobby",
+          "say": "duh HOB-bee"
+        },
+        {
+          "nl": "houden van",
+          "en": "to love · to like a lot",
+          "say": "HOW-duh vahn"
+        },
+        {
+          "nl": "vertellen",
+          "en": "to tell",
+          "say": "vur-TEL-luh"
+        },
+        {
+          "nl": "tekenen",
+          "en": "to draw",
+          "say": "TAY-kuh-nuh"
+        },
+        {
+          "nl": "zwemmen",
+          "en": "to swim",
+          "say": "ZVEM-muh"
+        },
+        {
+          "nl": "dansen",
+          "en": "to dance",
+          "say": "DAHN-suh"
+        },
+        {
+          "nl": "de muziek",
+          "en": "the music",
+          "say": "duh mew-ZEEK"
+        },
+        {
+          "nl": "de bal",
+          "en": "the ball",
+          "say": "duh BAHL"
+        },
+        {
+          "nl": "de vriend · de vrienden",
+          "en": "the friend · the friends",
+          "say": "duh VREENT · duh VREEN-duh"
+        },
+        {
+          "nl": "weer",
+          "en": "again",
+          "say": "VAYR",
+          "note": "also: the weather"
+        },
+        {
+          "nl": "bewegen",
+          "en": "to move · to exercise",
+          "say": "buh-VAY-khuh"
+        },
+        {
+          "nl": "gezond",
+          "en": "healthy",
+          "say": "khuh-ZONT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn hobby",
+      "en": "My hobby",
+      "lines": [
+        {
+          "nl": "Ahmet (28): 'Ik houd van koken! Elke zondag kook ik voor mijn vrienden. Vandaag maak ik weer soep.'",
+          "en": "Ahmet (28): 'I love cooking! Every Sunday I cook for my friends. Today I'm making soup again.'"
+        },
+        {
+          "nl": "Ruth (61): 'Ik zwem drie keer per week. Bewegen is gezond, en in het water heb ik geen pijn in mijn knieën.'",
+          "en": "Ruth (61): 'I swim three times a week. Exercise is healthy, and in the water my knees don't hurt.'"
+        },
+        {
+          "nl": "Noud (12): 'Mijn hobby is tekenen. Ik teken dieren: honden, paarden, alles!'",
+          "en": "Noud (12): 'My hobby is drawing. I draw animals: dogs, horses, everything!'"
+        },
+        {
+          "nl": "Karin (40): 'Ik dans op dinsdag in een groep. En thuis luister ik de hele dag naar muziek.'",
+          "en": "Karin (40): 'I dance in a group on Tuesdays. And at home I listen to music all day.'"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik houd van …",
+      "en": "I love …",
+      "paragraphs": [
+        "houden van = to love, to like a lot: Ik houd van muziek. Hij houdt van voetbal. In speech often 'Ik hou van …' (without d).",
+        "With a verb: Ik houd van koken / van zwemmen.",
+        "weer = again: Vandaag regent het weer. (Careful: het weer = the weather!)",
+        "bewegen = to move, exercise: Bewegen is gezond. gezond = healthy.",
+        "vertellen = to tell: Vertel eens over je hobby! (Tell me about your hobby!)"
+      ],
+      "examples": [
+        {
+          "nl": "Wat is je hobby?",
+          "en": "What's your hobby?"
+        },
+        {
+          "nl": "Ik houd van dansen.",
+          "en": "I love dancing."
+        },
+        {
+          "nl": "Fruit is gezond.",
+          "en": "Fruit is healthy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ahmet kookt elke zondag.",
+          "a": true,
+          "en": "Ahmet cooks every Sunday.",
+          "why": {
+            "nl": "Ja, voor zijn vrienden.",
+            "en": "Yes, for his friends."
+          }
+        },
+        {
+          "q": "Ruth zwemt één keer per week.",
+          "a": false,
+          "en": "Ruth swims once a week.",
+          "why": {
+            "nl": "Nee, drie keer.",
+            "en": "No, three times."
+          }
+        },
+        {
+          "q": "Ruth vindt bewegen gezond.",
+          "a": true,
+          "en": "Ruth thinks exercise is healthy.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Noud tekent auto's.",
+          "a": false,
+          "en": "Noud draws cars.",
+          "why": {
+            "nl": "Nee, dieren.",
+            "en": "No, animals."
+          }
+        },
+        {
+          "q": "Karin danst op dinsdag.",
+          "a": true,
+          "en": "Karin dances on Tuesday.",
+          "why": {
+            "nl": "Ja, in een groep.",
+            "en": "Yes, in a group."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin betekent bijna hetzelfde?",
+      "en": "Which sentence means almost the same?",
+      "items": [
+        {
+          "q": "Esmee houdt van katten.",
+          "options": [
+            "Esmee vindt katten heel leuk.",
+            "Esmee heeft een kat.",
+            "Esmee vindt katten vervelend."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "houden van = heel leuk vinden.",
+            "en": "love = like a lot."
+          }
+        },
+        {
+          "q": "Hardlopen is mijn hobby.",
+          "options": [
+            "Ik loop graag hard.",
+            "Ik loop nooit hard.",
+            "Hardlopen is mijn werk."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een hobby doe je graag.",
+            "en": "A hobby is something you enjoy."
+          }
+        },
+        {
+          "q": "Groente is gezond.",
+          "options": [
+            "Groente is goed voor je lichaam.",
+            "Groente is lekker.",
+            "Groente is duur."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gezond = goed voor je lichaam.",
+            "en": "good for your body."
+          }
+        },
+        {
+          "q": "De bus is weer te laat.",
+          "options": [
+            "De bus is nog een keer te laat.",
+            "De bus is nooit te laat.",
+            "De bus is op tijd."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "weer = nog een keer.",
+            "en": "again."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ van muziek.",
+          "verb": "houden",
+          "a": [
+            "houd"
+          ],
+          "en": "I love music.",
+          "why": {
+            "nl": "ik → houd (of hou)",
+            "en": "ik → houd"
+          }
+        },
+        {
+          "q": "Mijn zus ___ heel mooi.",
+          "verb": "tekenen",
+          "a": [
+            "tekent"
+          ],
+          "en": "My sister draws really well.",
+          "why": {
+            "nl": "zij → teken + t",
+            "en": "she → tekent"
+          }
+        },
+        {
+          "q": "Wij ___ op zaterdag.",
+          "verb": "dansen",
+          "a": [
+            "dansen"
+          ],
+          "en": "We dance on Saturday.",
+          "why": {
+            "nl": "wij → dansen",
+            "en": "wij → dansen"
+          }
+        },
+        {
+          "q": "Hij ___ over zijn reis.",
+          "verb": "vertellen",
+          "a": [
+            "vertelt"
+          ],
+          "en": "He tells about his trip.",
+          "why": {
+            "nl": "hij → vertel + t",
+            "en": "he → vertelt"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what your hobby is.",
+          "nl": "Mijn hobby is lezen."
+        },
+        {
+          "prompt": "Say you love music.",
+          "nl": "Ik houd van muziek."
+        },
+        {
+          "prompt": "Ask someone about their hobby.",
+          "nl": "Wat is jouw hobby?"
+        }
+      ]
+    }
+  ]
+}

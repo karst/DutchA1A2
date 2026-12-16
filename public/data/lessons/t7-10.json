@@ -1,0 +1,395 @@
+{
+  "id": "t7-10",
+  "number": "7.10",
+  "nl": "Voor het eten, op donderdag, om negen uur",
+  "en": "Prepositions of time",
+  "goals": [
+    "Use om with clock times and op with days and dates",
+    "Use in with months and years, van … tot for a period",
+    "Use voor, na, over, tijdens and sinds"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "om",
+          "en": "at (a clock time)",
+          "say": "OM"
+        },
+        {
+          "nl": "op",
+          "en": "on (a day or date)",
+          "say": "OP"
+        },
+        {
+          "nl": "in",
+          "en": "in (a month or year)",
+          "say": "IN"
+        },
+        {
+          "nl": "van … tot",
+          "en": "from … to",
+          "say": "vahn … TOT"
+        },
+        {
+          "nl": "voor",
+          "en": "before",
+          "say": "VOHR"
+        },
+        {
+          "nl": "na",
+          "en": "after",
+          "say": "NAAH"
+        },
+        {
+          "nl": "over",
+          "en": "in (time from now)",
+          "say": "OH-vur"
+        },
+        {
+          "nl": "tijdens",
+          "en": "during",
+          "say": "TEY-duns"
+        },
+        {
+          "nl": "sinds",
+          "en": "since · for",
+          "say": "SINTS"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Om, op, in",
+      "en": "Which word with which time?",
+      "paragraphs": [
+        "om + clock time: om negen uur, om 14:30.",
+        "op + day or date: op maandag, op 3 mei, op Koningsdag.",
+        "in + month, year or season: in juni, in 2025, in de zomer.",
+        "van … tot = from … to: Ik werk van 9:00 tot 17:00.",
+        "voor = before, na = after: Ik was mijn handen voor het eten. Ik drink koffie na het eten.",
+        "over = in (from now): De trein komt over tien minuten. tijdens = during: Ik lees tijdens de reis. sinds = since: Ik woon hier sinds 2024."
+      ],
+      "examples": [
+        {
+          "nl": "De les begint om 19:00.",
+          "en": "Class starts at 7 PM."
+        },
+        {
+          "nl": "Op zaterdag ben ik vrij.",
+          "en": "On Saturday I'm off."
+        },
+        {
+          "nl": "Ik ben jarig in april.",
+          "en": "My birthday is in April."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De week van Teuntje",
+      "en": "Teuntje's week",
+      "lines": [
+        {
+          "nl": "Teuntje werkt in een bakkerij. Ze begint elke dag om zes uur. Vroeg!",
+          "en": "Teuntje works in a bakery. She starts at six every day. Early!"
+        },
+        {
+          "nl": "Op maandag en dinsdag werkt ze van 6:00 tot 14:00.",
+          "en": "On Monday and Tuesday she works from 6 a.m. to 2 p.m. (14:00)."
+        },
+        {
+          "nl": "Op woensdag heeft ze Nederlandse les. Tijdens de pauze drinkt ze thee met de andere cursisten.",
+          "en": "On Wednesday she has Dutch class. During the break she drinks tea with the other students."
+        },
+        {
+          "nl": "Na de les gaat ze naar de sportschool.",
+          "en": "After class she goes to the gym."
+        },
+        {
+          "nl": "Ze woont sinds 2023 in Nederland. In augustus gaat ze op vakantie naar haar familie.",
+          "en": "She's lived in the Netherlands since 2023. In August she's going to visit her family."
+        },
+        {
+          "nl": "Nog maar acht maanden! Over acht maanden ziet ze haar moeder weer.",
+          "en": "Only eight more months! In eight months she'll see her mother again."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De film begint ___ acht uur.",
+          "options": [
+            "om",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "en": "The movie starts at eight.",
+          "why": {
+            "nl": "Klokkijd: om.",
+            "en": "Clock time: om."
+          }
+        },
+        {
+          "q": "Mijn verjaardag is ___ 12 juli.",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "en": "My birthday is on July 12.",
+          "why": {
+            "nl": "Datum: op.",
+            "en": "Date: op."
+          }
+        },
+        {
+          "q": "We gaan ___ de zomer naar Italië.",
+          "options": [
+            "in",
+            "op",
+            "om"
+          ],
+          "a": 0,
+          "en": "We're going to Italy in the summer.",
+          "why": {
+            "nl": "Seizoen: in.",
+            "en": "Season: in."
+          }
+        },
+        {
+          "q": "De winkel is open ___ 9:00 tot 18:00.",
+          "options": [
+            "van",
+            "om",
+            "sinds"
+          ],
+          "a": 0,
+          "en": "The shop is open from 9 to 6.",
+          "why": {
+            "nl": "van … tot.",
+            "en": "from … to."
+          }
+        },
+        {
+          "q": "Ik poets mijn tanden ___ het ontbijt.",
+          "options": [
+            "na",
+            "om",
+            "op"
+          ],
+          "a": 0,
+          "en": "I brush my teeth after breakfast.",
+          "why": {
+            "nl": "na = after.",
+            "en": "after."
+          }
+        },
+        {
+          "q": "Je mag niet bellen ___ het autorijden.",
+          "options": [
+            "tijdens",
+            "sinds",
+            "op"
+          ],
+          "a": 0,
+          "en": "You may not make calls while driving.",
+          "why": {
+            "nl": "tijdens = during.",
+            "en": "during."
+          }
+        },
+        {
+          "q": "De bus komt ___ vijf minuten.",
+          "options": [
+            "over",
+            "na",
+            "sinds"
+          ],
+          "a": 0,
+          "en": "The bus comes in five minutes.",
+          "why": {
+            "nl": "over = in (from now).",
+            "en": "in."
+          }
+        },
+        {
+          "q": "Ik heb ___ gisteren hoofdpijn.",
+          "options": [
+            "sinds",
+            "over",
+            "om"
+          ],
+          "a": 0,
+          "en": "I've had a headache since yesterday.",
+          "why": {
+            "nl": "sinds = since.",
+            "en": "since."
+          }
+        },
+        {
+          "q": "Ik heb les ___ dinsdag.",
+          "options": [
+            "op",
+            "in",
+            "om"
+          ],
+          "a": 0,
+          "en": "I have class on Tuesday.",
+          "why": {
+            "nl": "Dag: op.",
+            "en": "Day: op."
+          }
+        },
+        {
+          "q": "Ze is geboren ___ 1998.",
+          "options": [
+            "in",
+            "op",
+            "om"
+          ],
+          "a": 0,
+          "en": "She was born in 1998.",
+          "why": {
+            "nl": "Jaar: in.",
+            "en": "Year: in."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Teuntje begint elke dag om zes uur.",
+          "a": true,
+          "en": "Teuntje starts at six every day.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Op woensdag werkt ze in de bakkerij.",
+          "a": false,
+          "en": "On Wednesday she works at the bakery.",
+          "why": {
+            "nl": "Nee, dan heeft ze les.",
+            "en": "No, she has class."
+          }
+        },
+        {
+          "q": "Tijdens de pauze drinkt ze koffie.",
+          "a": false,
+          "en": "During the break she drinks coffee.",
+          "why": {
+            "nl": "Nee, thee.",
+            "en": "No, tea."
+          }
+        },
+        {
+          "q": "Ze woont sinds 2023 in Nederland.",
+          "a": true,
+          "en": "She's lived here since 2023.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze ziet haar moeder over acht maanden.",
+          "a": true,
+          "en": "She'll see her mother in eight months.",
+          "why": {
+            "nl": "Ja, in augustus.",
+            "en": "Yes, in August."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "les",
+            "begint",
+            "om",
+            "negen",
+            "uur"
+          ],
+          "a": [
+            "De les begint om negen uur."
+          ],
+          "en": "Class starts at nine."
+        },
+        {
+          "words": [
+            "ik",
+            "werk",
+            "van",
+            "maandag",
+            "tot",
+            "vrijdag"
+          ],
+          "a": [
+            "Ik werk van maandag tot vrijdag."
+          ],
+          "en": "I work from Monday to Friday."
+        },
+        {
+          "words": [
+            "de",
+            "trein",
+            "komt",
+            "over",
+            "tien",
+            "minuten"
+          ],
+          "a": [
+            "De trein komt over tien minuten."
+          ],
+          "en": "The train comes in ten minutes."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your class starts at seven.",
+          "nl": "Mijn les begint om zeven uur."
+        },
+        {
+          "prompt": "Say when your birthday is.",
+          "nl": "Ik ben jarig op 12 juli."
+        },
+        {
+          "prompt": "Say how long you've lived here.",
+          "nl": "Ik woon hier sinds 2025."
+        }
+      ]
+    }
+  ]
+}

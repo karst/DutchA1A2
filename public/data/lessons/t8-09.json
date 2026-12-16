@@ -1,0 +1,358 @@
+{
+  "id": "t8-09",
+  "number": "8.9",
+  "nl": "Geen of niet",
+  "en": "Saying no: geen or niet",
+  "goals": [
+    "Use geen instead of een, and with plurals or uncountable words without de",
+    "Use niet in all other cases",
+    "Answer questions with a full no-sentence"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "geen",
+          "en": "no · not a · not any",
+          "say": "KHAYN"
+        },
+        {
+          "nl": "niet",
+          "en": "not",
+          "say": "NEET"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Geen of niet?",
+      "en": "geen or niet?",
+      "paragraphs": [
+        "geen replaces een: Heb je een auto? — Nee, ik heb geen auto.",
+        "geen also goes with plurals and uncountable words that have no de/het: Heb je kinderen? — Nee, ik heb geen kinderen. Drink je melk? — Nee, ik drink geen melk.",
+        "niet in all other cases: with verbs, adjectives, de/het-words, names and places: Ik werk niet. Het is niet duur. Ik zie de bus niet. Ik woon niet in Utrecht.",
+        "Where does niet go? Usually at the end, or before an adjective, a place (in, naar …) or the second verb: Ik kom morgen niet. Hij is niet ziek. Ik ga niet naar huis. Ik kan niet zwemmen."
+      ],
+      "table": [
+        [
+          "vraag",
+          "geen",
+          "niet"
+        ],
+        [
+          "Heb je een fiets?",
+          "Nee, ik heb geen fiets.",
+          ""
+        ],
+        [
+          "Eet je vlees?",
+          "Nee, ik eet geen vlees.",
+          ""
+        ],
+        [
+          "Fiets je?",
+          "",
+          "Nee, ik fiets niet."
+        ],
+        [
+          "Is het koud?",
+          "",
+          "Nee, het is niet koud."
+        ],
+        [
+          "Zie je de kat?",
+          "",
+          "Nee, ik zie de kat niet."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Geen of niet?",
+      "en": "geen or niet?",
+      "items": [
+        {
+          "q": "Ik heb ___ broer.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "en": "I don't have a brother.",
+          "why": {
+            "nl": "een broer → geen broer.",
+            "en": "een → geen."
+          }
+        },
+        {
+          "q": "Het eten is ___ lekker.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "The food isn't tasty.",
+          "why": {
+            "nl": "Voor een bijvoeglijk naamwoord: niet.",
+            "en": "Before an adjective: niet."
+          }
+        },
+        {
+          "q": "Wij hebben ___ tijd.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "en": "We don't have time.",
+          "why": {
+            "nl": "tijd (zonder de): geen.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "Ik vind de film ___ leuk.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "I don't like the movie.",
+          "why": {
+            "nl": "niet leuk.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "Zij drinkt ___ alcohol.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "en": "She doesn't drink alcohol.",
+          "why": {
+            "nl": "alcohol: niet te tellen → geen.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "De bus komt ___.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "The bus isn't coming.",
+          "why": {
+            "nl": "Bij een werkwoord: niet.",
+            "en": "With a verb: niet."
+          }
+        },
+        {
+          "q": "Ik heb ___ huisdieren.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "en": "I don't have pets.",
+          "why": {
+            "nl": "Meervoud zonder de: geen.",
+            "en": "Plural: geen."
+          }
+        },
+        {
+          "q": "Ik ken jouw zus ___.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "I don't know your sister.",
+          "why": {
+            "nl": "jouw zus: niet.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "Ik ga vandaag ___ naar mijn werk.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "I'm not going to work today.",
+          "why": {
+            "nl": "Voor naar: niet.",
+            "en": "Before naar: niet."
+          }
+        },
+        {
+          "q": "U mag hier ___ roken.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 1,
+          "en": "You may not smoke here.",
+          "why": {
+            "nl": "Voor het tweede werkwoord: niet.",
+            "en": "Before the infinitive: niet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de zin goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Ik drink niet koffie.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout: Ik drink geen koffie.",
+            "en": "Wrong: geen koffie."
+          }
+        },
+        {
+          "q": "Hij heeft geen auto.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Wij wonen geen in Rotterdam.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout: Wij wonen niet in Rotterdam.",
+            "en": "Wrong: niet in."
+          }
+        },
+        {
+          "q": "De winkel is niet open.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Zij houdt geen van sport.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Fout: Zij houdt niet van sport.",
+            "en": "Wrong: niet van."
+          }
+        },
+        {
+          "q": "Ik heb geen vragen.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "nee",
+            "ik",
+            "heb",
+            "geen",
+            "kinderen"
+          ],
+          "a": [
+            "Nee, ik heb geen kinderen."
+          ],
+          "en": "No, I don't have children."
+        },
+        {
+          "words": [
+            "ik",
+            "kom",
+            "morgen",
+            "niet"
+          ],
+          "a": [
+            "Ik kom morgen niet."
+          ],
+          "en": "I'm not coming tomorrow."
+        },
+        {
+          "words": [
+            "het",
+            "is",
+            "niet",
+            "ver"
+          ],
+          "a": [
+            "Het is niet ver."
+          ],
+          "en": "It isn't far."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't have a car.",
+          "nl": "Ik heb geen auto."
+        },
+        {
+          "prompt": "Say you don't eat meat.",
+          "nl": "Ik eet geen vlees."
+        },
+        {
+          "prompt": "Say it isn't cold.",
+          "nl": "Het is niet koud."
+        }
+      ]
+    }
+  ]
+}

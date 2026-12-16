@@ -3,7 +3,7 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $id = (string) ($_GET['id'] ?? '');
-if (!preg_match('/^((t\d{1,2}|h\d)-\d{2}|so-\d{1,2}|toets-[ab][12]-\d)$/', $id)) {
+if (!preg_match('/^((t\d{1,2}|h\d)-\d{2}|so-\d{1,2}|toets-[ab][12]-\d|examen-[ab][12])$/', $id)) {
     not_found();
 }
 $themes = load_json('themes.json') ?? not_found();

@@ -1,0 +1,443 @@
+{
+  "id": "t7-13",
+  "number": "7.13",
+  "nl": "Met de bus",
+  "en": "Taking the bus",
+  "goals": [
+    "Read a bus timetable: maandag t/m vrijdag, zaterdag, zondag",
+    "Use instappen, uitstappen, de halte, de chauffeur",
+    "Use net, eindelijk, volgende and blijven"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de halte · de bushalte",
+          "en": "the stop · the bus stop",
+          "say": "duh HAHL-tuh"
+        },
+        {
+          "nl": "de chauffeur",
+          "en": "the driver",
+          "say": "duh shoh-FEUR"
+        },
+        {
+          "nl": "instappen",
+          "en": "to get on",
+          "say": "IN-stahp-puh"
+        },
+        {
+          "nl": "uitstappen",
+          "en": "to get off",
+          "say": "OWT-stahp-puh"
+        },
+        {
+          "nl": "hangen · het hangt",
+          "en": "to hang · it hangs",
+          "say": "HAHNG-uh"
+        },
+        {
+          "nl": "vanavond",
+          "en": "tonight · this evening",
+          "say": "vahn-AAH-vont"
+        },
+        {
+          "nl": "blijven · ik blijf",
+          "en": "to stay · I stay",
+          "say": "BLEY-vuh · ik BLEYF"
+        },
+        {
+          "nl": "slapen · ik slaap",
+          "en": "to sleep · I sleep",
+          "say": "SLAAH-puh · ik SLAAHP"
+        },
+        {
+          "nl": "net",
+          "en": "just (a moment ago)",
+          "say": "NET",
+          "note": "also: neat"
+        },
+        {
+          "nl": "volgend · volgende",
+          "en": "next",
+          "say": "VOL-khunt · VOL-khun-duh"
+        },
+        {
+          "nl": "eindelijk",
+          "en": "finally",
+          "say": "EYN-duh-luk"
+        },
+        {
+          "nl": "t/m (tot en met)",
+          "en": "through · up to and including",
+          "say": "tot en MET"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hidde in de bus",
+      "en": "Hidde on the bus",
+      "lines": [
+        {
+          "nl": "Hidde werkt vandaag in een andere stad. Om 17:30 staat hij bij de bushalte. Er hangt een bord: lijn 26, maandag t/m vrijdag elk kwartier.",
+          "en": "Hidde is working in another town today. At 5:30 p.m. (17:30) he's at the bus stop. There's a sign: line 26, Monday through Friday every quarter of an hour."
+        },
+        {
+          "nl": "Daar komt de bus al! Eerst stappen er drie mensen uit. Dan stapt Hidde in.",
+          "en": "There's the bus already! First three people get off. Then Hidde gets on."
+        },
+        {
+          "nl": "Hij houdt zijn bankpas bij de paal. Piep! Dan vraagt hij de chauffeur:",
+          "en": "He holds his bank card to the card reader. Beep! Then he asks the driver:"
+        },
+        {
+          "who": "Hidde",
+          "nl": "Goedemiddag. Waar moet ik uitstappen voor het station?",
+          "en": "Good afternoon. Where do I get off for the station?"
+        },
+        {
+          "who": "chauffeur",
+          "nl": "Bij de halte Stationsplein. Dat is de vijfde halte. Ik zeg het wel even.",
+          "en": "At the Stationsplein stop. That's the fifth stop. I'll let you know."
+        },
+        {
+          "nl": "Het is druk in de bus. Hidde staat naast de deur. Na twintig minuten zegt de chauffeur: 'De volgende halte is Stationsplein.'",
+          "en": "The bus is crowded. Hidde stands by the door. After twenty minutes the driver says: 'The next stop is Stationsplein.'"
+        },
+        {
+          "nl": "Eindelijk! Hidde drukt op de knop en stapt uit. Vanavond blijft hij lekker thuis. Hij is moe en gaat vroeg slapen.",
+          "en": "Finally! Hidde presses the button and gets off. Tonight he's staying home. He's tired and goes to sleep early."
+        }
+      ],
+      "instruction": "druk = busy, crowded. de knop = the button. Line, stops and times are made up."
+    },
+    {
+      "type": "info",
+      "title": "Instappen en uitstappen",
+      "en": "On the bus",
+      "paragraphs": [
+        "instappen = to get on, uitstappen = to get off. They split: Ik stap in. Hij stapt bij de volgende halte uit.",
+        "Let people get off first (eerst uitstappen), then get on. Many people say hello (Goedemiddag!) to the driver.",
+        "Timetables: maandag t/m vrijdag = Monday through Friday (t/m = tot en met, including Friday). Sundays and holidays often have fewer buses.",
+        "net = just (a moment ago): De bus is net weg. eindelijk = finally. volgende = next: de volgende halte.",
+        "blijven = to stay: Ik blijf thuis. Ze blijft slapen = She stays over."
+      ],
+      "examples": [
+        {
+          "nl": "Waar moet ik uitstappen?",
+          "en": "Where do I have to get off?"
+        },
+        {
+          "nl": "De bus is net weg.",
+          "en": "The bus just left."
+        },
+        {
+          "nl": "Eindelijk! Daar is de bus.",
+          "en": "Finally! There's the bus."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lijn 26 rijdt maandag t/m vrijdag elk kwartier.",
+          "a": true,
+          "en": "Line 26 runs every quarter hour Monday through Friday.",
+          "why": {
+            "nl": "Ja, dat staat op het bord.",
+            "en": "Yes, it's on the sign."
+          }
+        },
+        {
+          "q": "Hidde stapt in voor de andere mensen uitstappen.",
+          "a": false,
+          "en": "Hidde gets on before the others get off.",
+          "why": {
+            "nl": "Nee, eerst stappen er drie mensen uit.",
+            "en": "No, first three people get off."
+          }
+        },
+        {
+          "q": "Hidde moet bij de vijfde halte uitstappen.",
+          "a": true,
+          "en": "Hidde has to get off at the fifth stop.",
+          "why": {
+            "nl": "Ja, bij Stationsplein.",
+            "en": "Yes, at Stationsplein."
+          }
+        },
+        {
+          "q": "Er zijn veel lege plekken in de bus.",
+          "a": false,
+          "en": "There are lots of empty seats on the bus.",
+          "why": {
+            "nl": "Nee, het is druk.",
+            "en": "No, it's crowded."
+          }
+        },
+        {
+          "q": "Hidde gaat vanavond uit eten.",
+          "a": false,
+          "en": "Hidde goes out to dinner tonight.",
+          "why": {
+            "nl": "Nee, hij blijft thuis.",
+            "en": "No, he stays home."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wacht hier op de bus. Dit is de …",
+          "options": [
+            "halte",
+            "chauffeur",
+            "volgende"
+          ],
+          "a": 0,
+          "en": "Wait here for the bus. This is the stop.",
+          "why": {
+            "nl": "de halte.",
+            "en": "stop."
+          }
+        },
+        {
+          "q": "De ___ rijdt de bus.",
+          "options": [
+            "chauffeur",
+            "halte",
+            "kant"
+          ],
+          "a": 0,
+          "en": "The driver drives the bus.",
+          "why": {
+            "nl": "de chauffeur.",
+            "en": "driver."
+          }
+        },
+        {
+          "q": "Ik ben moe. Ik ga …",
+          "options": [
+            "slapen",
+            "instappen",
+            "hangen"
+          ],
+          "a": 0,
+          "en": "I'm tired. I'm going to sleep.",
+          "why": {
+            "nl": "slapen.",
+            "en": "sleep."
+          }
+        },
+        {
+          "q": "Het regent. Ik ___ vandaag thuis.",
+          "options": [
+            "blijf",
+            "stap",
+            "hang"
+          ],
+          "a": 0,
+          "en": "It's raining. I'm staying home today.",
+          "why": {
+            "nl": "blijven.",
+            "en": "stay."
+          }
+        },
+        {
+          "q": "De winkel is open van maandag ___ zaterdag.",
+          "options": [
+            "t/m",
+            "net",
+            "eindelijk"
+          ],
+          "a": 0,
+          "en": "The shop is open Monday through Saturday.",
+          "why": {
+            "nl": "t/m = tot en met.",
+            "en": "through."
+          }
+        },
+        {
+          "q": "Twee jaar wachten, en ___ heb ik een huis!",
+          "options": [
+            "eindelijk",
+            "net",
+            "vanavond"
+          ],
+          "a": 0,
+          "en": "Two years of waiting, and finally I have a house!",
+          "why": {
+            "nl": "eindelijk = finally.",
+            "en": "finally."
+          }
+        },
+        {
+          "q": "Je bent te laat. De trein is ___ weg.",
+          "options": [
+            "net",
+            "volgende",
+            "eindelijk"
+          ],
+          "a": 0,
+          "en": "You're late. The train just left.",
+          "why": {
+            "nl": "net = just.",
+            "en": "just."
+          }
+        },
+        {
+          "q": "Ik stap bij de ___ halte uit.",
+          "options": [
+            "volgende",
+            "net",
+            "vanavond"
+          ],
+          "a": 0,
+          "en": "I get off at the next stop.",
+          "why": {
+            "nl": "volgende = next.",
+            "en": "next."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ bij het station ___.",
+          "verb": "uitstappen",
+          "a": [
+            "stap uit"
+          ],
+          "en": "I get off at the station.",
+          "why": {
+            "nl": "stap … uit",
+            "en": "stap … uit"
+          }
+        },
+        {
+          "q": "Wij ___ achter in de bus ___.",
+          "verb": "instappen",
+          "a": [
+            "stappen in"
+          ],
+          "en": "We get on at the back of the bus.",
+          "why": {
+            "nl": "wij stappen … in",
+            "en": "wij stappen … in"
+          }
+        },
+        {
+          "q": "Mijn zus ___ vannacht bij ons.",
+          "verb": "blijven",
+          "a": [
+            "blijft"
+          ],
+          "en": "My sister is staying with us tonight.",
+          "why": {
+            "nl": "zij → blijf + t",
+            "en": "she → blijft"
+          }
+        },
+        {
+          "q": "De baby ___ nog.",
+          "verb": "slapen",
+          "a": [
+            "slaapt"
+          ],
+          "en": "The baby is still sleeping.",
+          "why": {
+            "nl": "hij → slaap + t",
+            "en": "it → slaapt"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "waar",
+            "moet",
+            "ik",
+            "uitstappen"
+          ],
+          "a": [
+            "Waar moet ik uitstappen?"
+          ],
+          "en": "Where do I have to get off?"
+        },
+        {
+          "words": [
+            "de",
+            "bus",
+            "is",
+            "net",
+            "weg"
+          ],
+          "a": [
+            "De bus is net weg."
+          ],
+          "en": "The bus just left."
+        },
+        {
+          "words": [
+            "hoe",
+            "laat",
+            "gaat",
+            "de",
+            "volgende",
+            "bus"
+          ],
+          "a": [
+            "Hoe laat gaat de volgende bus?"
+          ],
+          "en": "What time is the next bus?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask the driver if this bus goes to the station.",
+          "nl": "Gaat deze bus naar het station?"
+        },
+        {
+          "prompt": "Ask where you have to get off.",
+          "nl": "Waar moet ik uitstappen?"
+        },
+        {
+          "prompt": "Say you're staying home tonight.",
+          "nl": "Ik blijf vanavond thuis."
+        }
+      ]
+    }
+  ]
+}

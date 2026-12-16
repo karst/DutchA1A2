@@ -1,0 +1,330 @@
+{
+  "id": "t8-06",
+  "number": "8.6",
+  "nl": "Een formulier invullen",
+  "en": "Filling in a form",
+  "goals": [
+    "Fill in a form: voornaam, achternaam, adres, postcode, geboortedatum",
+    "Write a Dutch address and postcode the right way",
+    "Use daarom"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het formulier",
+          "en": "the form",
+          "say": "ut for-mew-LEER"
+        },
+        {
+          "nl": "invullen",
+          "en": "to fill in · fill out",
+          "say": "IN-vuhl-luh"
+        },
+        {
+          "nl": "zich inschrijven",
+          "en": "to sign up · to register",
+          "say": "zikh IN-skhrey-vuh"
+        },
+        {
+          "nl": "de cursus",
+          "en": "the course · the class",
+          "say": "duh KUHR-zus"
+        },
+        {
+          "nl": "starten",
+          "en": "to start",
+          "say": "STAHR-tuh"
+        },
+        {
+          "nl": "het adres",
+          "en": "the address",
+          "say": "ut ah-DRES"
+        },
+        {
+          "nl": "het huisnummer",
+          "en": "the house number",
+          "say": "ut HOWS-nuhm-mur"
+        },
+        {
+          "nl": "de postcode",
+          "en": "the zip code · postcode",
+          "say": "duh POST-koh-duh"
+        },
+        {
+          "nl": "de woonplaats",
+          "en": "the town you live in",
+          "say": "duh VOHN-plaahts"
+        },
+        {
+          "nl": "het telefoonnummer",
+          "en": "the phone number",
+          "say": "ut tay-luh-FOHN-nuhm-mur"
+        },
+        {
+          "nl": "het e-mailadres",
+          "en": "the email address",
+          "say": "ut EE-mayl-ah-dres"
+        },
+        {
+          "nl": "de geboortedatum",
+          "en": "the date of birth",
+          "say": "duh khuh-BOHR-tuh-daah-tuhm"
+        },
+        {
+          "nl": "daarom",
+          "en": "that's why · so",
+          "say": "DAAH-rom"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Pim schrijft zich in",
+      "en": "Pim signs up",
+      "lines": [
+        {
+          "nl": "Pim wil beter koken. Daarom wil hij een kookcursus doen bij de bibliotheek.",
+          "en": "Pim wants to cook better. That's why he wants to take a cooking class at the library."
+        },
+        {
+          "nl": "Kookcursus 'Lekker en gezond' · 8 lessen · start op dinsdag 3 maart · elke dinsdag 19:00–21:00 · € 95",
+          "en": "Cooking class 'Tasty and healthy' · 8 lessons · starts Tuesday March 3 · every Tuesday 7–9 p.m. · €95"
+        },
+        {
+          "nl": "Voornaam: Pim · Achternaam: de Graaf · Adres: Lindelaan 27 · Postcode: 5612 KT · Woonplaats: Eindhoven",
+          "en": "First name: Pim · Last name: de Graaf · Address: Lindelaan 27 · Postcode: 5612 KT · Town: Eindhoven"
+        },
+        {
+          "nl": "Telefoonnummer: 06-12345678 · E-mailadres: pim.degraaf@voorbeeld.nl · Geboortedatum: 17-09-1993",
+          "en": "Phone: 06-12345678 · Email: pim.degraaf@voorbeeld.nl · Date of birth: 17-09-1993"
+        }
+      ],
+      "instruction": "Made-up person, address and numbers. de bibliotheek = the library. voorbeeld = example."
+    },
+    {
+      "type": "info",
+      "title": "Een Nederlands adres",
+      "en": "Dutch addresses and dates",
+      "paragraphs": [
+        "Street first, then the number: Lindelaan 27 (not 27 Lindelaan).",
+        "A Dutch postcode is 4 digits + 2 letters: 5612 KT. It goes before the town: 5612 KT Eindhoven.",
+        "Dates go day–month–year: 17-09-1993 is September 17, 1993. (In the US that would be 09-17-1993!)",
+        "Mobile numbers start with 06. Many forms ask for your BSN (citizen service number) — only give it to official organizations.",
+        "daarom = that's why: Ik wil beter Nederlands spreken. Daarom doe ik een cursus. After daarom the verb comes right away (daarom doe ik)."
+      ],
+      "examples": [
+        {
+          "nl": "Wilt u dit formulier invullen?",
+          "en": "Would you fill in this form?"
+        },
+        {
+          "nl": "Ik wil me inschrijven voor de cursus.",
+          "en": "I'd like to sign up for the class."
+        },
+        {
+          "nl": "Wat is uw geboortedatum?",
+          "en": "What's your date of birth?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Lees het formulier",
+      "en": "Read the form",
+      "items": [
+        {
+          "q": "Waarom doet Pim de cursus?",
+          "options": [
+            "Hij wil beter koken.",
+            "Hij werkt in de bibliotheek.",
+            "Hij wil een formulier invullen."
+          ],
+          "a": 0,
+          "en": "Why is Pim taking the class?",
+          "why": {
+            "nl": "Hij wil beter koken.",
+            "en": "To cook better."
+          }
+        },
+        {
+          "q": "Hoeveel lessen heeft de cursus?",
+          "options": [
+            "8",
+            "3",
+            "95"
+          ],
+          "a": 0,
+          "en": "How many lessons?",
+          "why": {
+            "nl": "8 lessen.",
+            "en": "8."
+          }
+        },
+        {
+          "q": "Wat is de postcode van Pim?",
+          "options": [
+            "5612 KT",
+            "27",
+            "06-12345678"
+          ],
+          "a": 0,
+          "en": "What's Pim's postcode?",
+          "why": {
+            "nl": "4 cijfers + 2 letters.",
+            "en": "4 digits + 2 letters."
+          }
+        },
+        {
+          "q": "Wanneer is Pim jarig?",
+          "options": [
+            "17 september",
+            "3 maart",
+            "9 juli"
+          ],
+          "a": 0,
+          "en": "When is Pim's birthday?",
+          "why": {
+            "nl": "17-09: dag eerst, dan maand.",
+            "en": "Day, then month."
+          }
+        },
+        {
+          "q": "Hoelang duurt elke les?",
+          "options": [
+            "twee uur",
+            "acht uur",
+            "een half uur"
+          ],
+          "a": 0,
+          "en": "How long is each lesson?",
+          "why": {
+            "nl": "19:00–21:00.",
+            "en": "7–9 p.m.: two hours."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a value, then what it is.",
+      "pairs": [
+        [
+          "3512 JK",
+          "de postcode"
+        ],
+        [
+          "Kerkstraat 8",
+          "het adres"
+        ],
+        [
+          "06-98765432",
+          "het telefoonnummer"
+        ],
+        [
+          "anna@voorbeeld.nl",
+          "het e-mailadres"
+        ],
+        [
+          "02-04-1990",
+          "de geboortedatum"
+        ],
+        [
+          "Utrecht",
+          "de woonplaats"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Je moet hier je naam …",
+          "options": [
+            "invullen",
+            "starten",
+            "daarom"
+          ],
+          "a": 0,
+          "en": "You have to fill in your name here.",
+          "why": {
+            "nl": "invullen.",
+            "en": "fill in."
+          }
+        },
+        {
+          "q": "De cursus ___ op 1 september.",
+          "options": [
+            "start",
+            "vult in",
+            "schrijft"
+          ],
+          "a": 0,
+          "en": "The class starts on September 1.",
+          "why": {
+            "nl": "starten.",
+            "en": "start."
+          }
+        },
+        {
+          "q": "Ik ben moe, ___ ga ik vroeg naar bed.",
+          "options": [
+            "daarom",
+            "want",
+            "maar"
+          ],
+          "a": 0,
+          "en": "I'm tired, that's why I'm going to bed early.",
+          "why": {
+            "nl": "daarom = that's why.",
+            "en": "that's why."
+          }
+        },
+        {
+          "q": "Ik wil me ___ voor de cursus.",
+          "options": [
+            "inschrijven",
+            "invullen",
+            "starten"
+          ],
+          "a": 0,
+          "en": "I want to sign up for the class.",
+          "why": {
+            "nl": "zich inschrijven = sign up.",
+            "en": "sign up."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your first name and spell it.",
+          "nl": "Mijn voornaam is Maria: M-A-R-I-A."
+        },
+        {
+          "prompt": "Say your date of birth the Dutch way.",
+          "nl": "Mijn geboortedatum is 4 juli 1995."
+        },
+        {
+          "prompt": "Say you'd like to sign up.",
+          "nl": "Ik wil me graag inschrijven."
+        }
+      ]
+    }
+  ]
+}

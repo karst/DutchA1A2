@@ -1748,6 +1748,286 @@
       "nl": "vies",
       "en": "dirty",
       "lesson": "t6-14"
+    },
+    {
+      "nl": "bus",
+      "en": "bus",
+      "lesson": "t7-01"
+    },
+    {
+      "nl": "station",
+      "en": "station",
+      "lesson": "t7-01"
+    },
+    {
+      "nl": "halte",
+      "en": "stop",
+      "lesson": "t7-13"
+    },
+    {
+      "nl": "rechtsaf",
+      "en": "turn right",
+      "lesson": "t7-08"
+    },
+    {
+      "nl": "linksaf",
+      "en": "turn left",
+      "lesson": "t7-08"
+    },
+    {
+      "nl": "rechtdoor",
+      "en": "straight ahead",
+      "lesson": "t7-08"
+    },
+    {
+      "nl": "kaart",
+      "en": "map",
+      "lesson": "t7-05"
+    },
+    {
+      "nl": "vertrekt",
+      "en": "leaves",
+      "lesson": "t7-02"
+    },
+    {
+      "nl": "spoor",
+      "en": "track",
+      "lesson": "t7-11"
+    },
+    {
+      "nl": "naast",
+      "en": "next to",
+      "lesson": "t7-06"
+    },
+    {
+      "nl": "onder",
+      "en": "under",
+      "lesson": "t7-06"
+    },
+    {
+      "nl": "achter",
+      "en": "behind",
+      "lesson": "t7-06"
+    },
+    {
+      "nl": "file",
+      "en": "traffic jam",
+      "lesson": "t7-07"
+    },
+    {
+      "nl": "onze",
+      "en": "our",
+      "lesson": "t7-12"
+    },
+    {
+      "nl": "hun",
+      "en": "their",
+      "lesson": "t7-12"
+    },
+    {
+      "nl": "instappen",
+      "en": "to get on",
+      "lesson": "t7-13"
+    },
+    {
+      "nl": "uitstappen",
+      "en": "to get off",
+      "lesson": "t7-13"
+    },
+    {
+      "nl": "hond",
+      "en": "dog",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "kat",
+      "en": "cat",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "koe",
+      "en": "cow",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "paard",
+      "en": "horse",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "kwijt",
+      "en": "lost",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "overal",
+      "en": "everywhere",
+      "lesson": "t8-01"
+    },
+    {
+      "nl": "sporten",
+      "en": "to work out",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "team",
+      "en": "team",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "wedstrijd",
+      "en": "game",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "iedereen",
+      "en": "everyone",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "hobby",
+      "en": "hobby",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "dansen",
+      "en": "to dance",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "tekenen",
+      "en": "to draw",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "muziek",
+      "en": "music",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "gezond",
+      "en": "healthy",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "formulier",
+      "en": "form",
+      "lesson": "t8-06"
+    },
+    {
+      "nl": "cursus",
+      "en": "course",
+      "lesson": "t8-06"
+    },
+    {
+      "nl": "daarom",
+      "en": "that's why",
+      "lesson": "t8-06"
+    },
+    {
+      "nl": "weekend",
+      "en": "weekend",
+      "lesson": "t8-08"
+    },
+    {
+      "nl": "strand",
+      "en": "beach",
+      "lesson": "t8-08"
+    },
+    {
+      "nl": "zee",
+      "en": "sea",
+      "lesson": "t8-08"
+    },
+    {
+      "nl": "museum",
+      "en": "museum",
+      "lesson": "t8-08"
+    },
+    {
+      "nl": "vakantie",
+      "en": "vacation",
+      "lesson": "t8-10"
+    },
+    {
+      "nl": "camping",
+      "en": "campground",
+      "lesson": "t8-10"
+    },
+    {
+      "nl": "tent",
+      "en": "tent",
+      "lesson": "t8-10"
+    },
+    {
+      "nl": "zon",
+      "en": "sun",
+      "lesson": "t8-10"
+    },
+    {
+      "nl": "schijnt",
+      "en": "shines",
+      "lesson": "t8-10"
+    },
+    {
+      "nl": "langzaam",
+      "en": "slowly",
+      "lesson": "t8-11"
+    },
+    {
+      "nl": "dit",
+      "en": "this",
+      "lesson": "t8-12"
+    },
+    {
+      "nl": "elkaar",
+      "en": "each other",
+      "lesson": "t8-13"
+    },
+    {
+      "nl": "stap",
+      "en": "get (on · off)",
+      "lesson": "t7-13"
+    },
+    {
+      "nl": "welkom",
+      "en": "welcome",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "speelt",
+      "en": "plays",
+      "lesson": "t8-03"
+    },
+    {
+      "nl": "houd",
+      "en": "love (houden van)",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "bewegen",
+      "en": "to exercise",
+      "lesson": "t8-05"
+    },
+    {
+      "nl": "u",
+      "en": "you (polite)",
+      "lesson": "t5-08"
+    },
+    {
+      "nl": "kunt",
+      "en": "can (u kunt)",
+      "lesson": "t7-04"
+    },
+    {
+      "nl": "praten",
+      "en": "to talk",
+      "lesson": "t8-11"
+    },
+    {
+      "nl": "kennen",
+      "en": "to know (a person)",
+      "lesson": "t8-13"
     }
   ],
   "templates": [
@@ -2945,6 +3225,211 @@
       "alt": [
         "Can I exchange this jumper?",
         "May I exchange this sweater?"
+      ]
+    },
+    {
+      "nl": "De trein vertrekt van spoor vijf.",
+      "en": "The train leaves from track five.",
+      "alt": [
+        "The train departs from track five.",
+        "The train leaves from track 5."
+      ]
+    },
+    {
+      "nl": "Ga hier rechtsaf.",
+      "en": "Turn right here.",
+      "alt": [
+        "Go right here."
+      ]
+    },
+    {
+      "nl": "Ga bij het station linksaf.",
+      "en": "Turn left at the station.",
+      "alt": [
+        "Go left at the station."
+      ]
+    },
+    {
+      "nl": "Ga rechtdoor.",
+      "en": "Go straight ahead.",
+      "alt": [
+        "Go straight."
+      ]
+    },
+    {
+      "nl": "Ik sta in de file.",
+      "en": "I'm in a traffic jam.",
+      "alt": [
+        "I am in a traffic jam.",
+        "I'm stuck in traffic."
+      ]
+    },
+    {
+      "nl": "De kat ligt onder de tafel.",
+      "en": "The cat is lying under the table.",
+      "alt": [
+        "The cat lies under the table.",
+        "The cat is under the table."
+      ]
+    },
+    {
+      "nl": "De hond zit achter de bank.",
+      "en": "The dog is sitting behind the couch.",
+      "alt": [
+        "The dog sits behind the couch.",
+        "The dog is behind the couch."
+      ]
+    },
+    {
+      "nl": "Waar moet ik uitstappen?",
+      "en": "Where do I have to get off?",
+      "alt": [
+        "Where do I get off?",
+        "Where should I get off?"
+      ],
+      "sep": [
+        [
+          2,
+          3,
+          "uitstappen",
+          "to get off"
+        ]
+      ]
+    },
+    {
+      "nl": "Ik stap bij het station in.",
+      "en": "I get on at the station.",
+      "alt": [
+        "I'm getting on at the station."
+      ],
+      "sep": [
+        [
+          1,
+          5,
+          "instappen",
+          "to get on"
+        ]
+      ]
+    },
+    {
+      "nl": "Ik ben mijn kaart kwijt.",
+      "en": "I've lost my map.",
+      "alt": [
+        "I have lost my map.",
+        "My map is lost."
+      ]
+    },
+    {
+      "nl": "Iedereen is welkom.",
+      "en": "Everyone is welcome.",
+      "alt": [
+        "Everybody is welcome."
+      ]
+    },
+    {
+      "nl": "Ik ga zaterdag sporten.",
+      "en": "I'm going to work out on Saturday.",
+      "alt": [
+        "I am going to work out on Saturday.",
+        "I'm going to do sports on Saturday."
+      ]
+    },
+    {
+      "nl": "Mijn team speelt een wedstrijd.",
+      "en": "My team is playing a game.",
+      "alt": [
+        "My team plays a game.",
+        "My team is playing a match."
+      ]
+    },
+    {
+      "nl": "Wat is je hobby?",
+      "en": "What's your hobby?",
+      "alt": [
+        "What is your hobby?"
+      ]
+    },
+    {
+      "nl": "Ik houd van muziek.",
+      "en": "I love music.",
+      "alt": [
+        "I like music a lot."
+      ]
+    },
+    {
+      "nl": "Bewegen is gezond.",
+      "en": "Exercise is healthy.",
+      "alt": [
+        "Moving is healthy."
+      ]
+    },
+    {
+      "nl": "Ik wil Nederlands leren, daarom doe ik een cursus.",
+      "en": "I want to learn Dutch, that's why I'm taking a course.",
+      "alt": [
+        "I want to learn Dutch, so I'm taking a course.",
+        "I want to learn Dutch, that's why I'm taking a class."
+      ]
+    },
+    {
+      "nl": "In het weekend gaan wij naar het strand.",
+      "en": "On the weekend we go to the beach.",
+      "alt": [
+        "On the weekend we're going to the beach.",
+        "At the weekend we go to the beach."
+      ]
+    },
+    {
+      "nl": "De zon schijnt.",
+      "en": "The sun is shining.",
+      "alt": [
+        "The sun shines."
+      ]
+    },
+    {
+      "nl": "Wij slapen in een tent.",
+      "en": "We sleep in a tent.",
+      "alt": [
+        "We are sleeping in a tent.",
+        "We're sleeping in a tent."
+      ]
+    },
+    {
+      "nl": "Ik heb geen hond.",
+      "en": "I don't have a dog.",
+      "alt": [
+        "I do not have a dog.",
+        "I have no dog."
+      ]
+    },
+    {
+      "nl": "Kunt u langzaam praten?",
+      "en": "Can you speak slowly?",
+      "alt": [
+        "Could you speak slowly?",
+        "Can you talk slowly?"
+      ]
+    },
+    {
+      "nl": "Dit is mijn vriend.",
+      "en": "This is my friend.",
+      "alt": [
+        "This is my boyfriend."
+      ]
+    },
+    {
+      "nl": "Wij kennen elkaar van school.",
+      "en": "We know each other from school.",
+      "alt": [
+        "We know each other from the school."
+      ]
+    },
+    {
+      "nl": "Wij eten samen.",
+      "en": "We eat together.",
+      "alt": [
+        "We're eating together.",
+        "We are eating together."
       ]
     }
   ],

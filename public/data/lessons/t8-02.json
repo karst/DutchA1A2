@@ -1,0 +1,279 @@
+{
+  "id": "t8-02",
+  "number": "8.2",
+  "nl": "Woorden leren",
+  "en": "Ways to learn words",
+  "goals": [
+    "Know ways to learn new words",
+    "Make a word web and write opposites",
+    "Learn every noun with de or het"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "onthouden",
+          "en": "to remember",
+          "say": "ont-HOW-duh"
+        },
+        {
+          "nl": "het woordweb",
+          "en": "the word web · mind map",
+          "say": "ut VOHRT-vep"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "the opposite",
+          "say": "duh TAY-khun-stel-ling"
+        },
+        {
+          "nl": "de tekening",
+          "en": "the drawing",
+          "say": "duh TAY-kuh-ning"
+        },
+        {
+          "nl": "de woordenlijst",
+          "en": "the word list",
+          "say": "duh VOHR-duh-leyst"
+        },
+        {
+          "nl": "herhalen",
+          "en": "to repeat · to review",
+          "say": "her-HAAH-luh"
+        },
+        {
+          "nl": "weinig",
+          "en": "little · few",
+          "say": "VEY-nukh"
+        },
+        {
+          "nl": "veel",
+          "en": "much · many",
+          "say": "VAYL"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe leer je nieuwe woorden?",
+      "en": "How do you learn new words?",
+      "paragraphs": [
+        "A new language means thousands of new words. There's no single best way — try a few and keep what works for you.",
+        "Look it up: in a dictionary or online. Ask someone: Wat betekent dat?",
+        "Write it down: the word, de or het, and a short sentence. A sentence helps more than a translation alone.",
+        "Make a word web (woordweb): put one word in the middle and connect words that belong to it. Or write opposites: groot ↔ klein, weinig ↔ veel.",
+        "Draw it, say it out loud, put sticky notes on things at home (de deur, het raam …).",
+        "Review often (herhalen): a little every day works better than a lot once a week. In this app the Zinnenmixer and the Woordenboek help."
+      ],
+      "examples": [
+        {
+          "nl": "Hoe onthoud jij nieuwe woorden?",
+          "en": "How do you remember new words?"
+        },
+        {
+          "nl": "Ik schrijf het woord op.",
+          "en": "I write the word down."
+        },
+        {
+          "nl": "Ik herhaal de woorden elke dag.",
+          "en": "I review the words every day."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De tegenstelling",
+      "en": "The opposite",
+      "items": [
+        {
+          "q": "groot ↔ …",
+          "options": [
+            "klein",
+            "dik",
+            "lang"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "groot ↔ klein.",
+            "en": "big ↔ small."
+          }
+        },
+        {
+          "q": "veel ↔ …",
+          "options": [
+            "weinig",
+            "overal",
+            "duur"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "veel ↔ weinig.",
+            "en": "much ↔ little."
+          }
+        },
+        {
+          "q": "ja ↔ …",
+          "options": [
+            "nee",
+            "jawel",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ja ↔ nee.",
+            "en": "yes ↔ no."
+          }
+        },
+        {
+          "q": "de dag ↔ …",
+          "options": [
+            "de nacht",
+            "de ochtend",
+            "de week"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dag ↔ nacht.",
+            "en": "day ↔ night."
+          }
+        },
+        {
+          "q": "altijd ↔ …",
+          "options": [
+            "nooit",
+            "soms",
+            "vaak"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "altijd ↔ nooit.",
+            "en": "always ↔ never."
+          }
+        },
+        {
+          "q": "beginnen ↔ …",
+          "options": [
+            "stoppen",
+            "starten",
+            "spelen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "beginnen ↔ stoppen.",
+            "en": "start ↔ stop."
+          }
+        },
+        {
+          "q": "vies ↔ …",
+          "options": [
+            "schoon",
+            "nat",
+            "warm"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vies ↔ schoon.",
+            "en": "dirty ↔ clean."
+          }
+        },
+        {
+          "q": "mooi ↔ …",
+          "options": [
+            "lelijk",
+            "saai",
+            "jong"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mooi ↔ lelijk.",
+            "en": "pretty ↔ ugly."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past in het woordweb?",
+      "en": "Which word fits the word web?",
+      "items": [
+        {
+          "q": "de keuken: de pan, het mes, de oven, …",
+          "options": [
+            "de koelkast",
+            "de koe",
+            "de trui"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "In de keuken staat een koelkast.",
+            "en": "fridge."
+          }
+        },
+        {
+          "q": "de dokter: ziek, de pijn, het recept, …",
+          "options": [
+            "de apotheek",
+            "het strand",
+            "de bal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "apotheek.",
+            "en": "pharmacy."
+          }
+        },
+        {
+          "q": "de boerderij: de koe, het paard, de boer, …",
+          "options": [
+            "het schaap",
+            "het station",
+            "de snelweg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "schaap.",
+            "en": "sheep."
+          }
+        },
+        {
+          "q": "kleding: de broek, de jas, de trui, …",
+          "options": [
+            "de rok",
+            "de wortel",
+            "het bord"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rok.",
+            "en": "skirt."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what a word means.",
+          "nl": "Wat betekent dat woord?"
+        },
+        {
+          "prompt": "Say you write new words down.",
+          "nl": "Ik schrijf nieuwe woorden op."
+        },
+        {
+          "prompt": "Say you review every day.",
+          "nl": "Ik herhaal elke dag."
+        }
+      ]
+    }
+  ]
+}

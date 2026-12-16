@@ -1,0 +1,327 @@
+{
+  "id": "t8-10",
+  "number": "8.10",
+  "nl": "Op vakantie",
+  "en": "On vacation: a postcard",
+  "goals": [
+    "Read and write a short postcard",
+    "Use vacation words: de camping, de tent, het hotel, de berg",
+    "Say what the weather is like"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de vakantie",
+          "en": "the vacation · the holiday",
+          "say": "duh vah-KAHN-see"
+        },
+        {
+          "nl": "op vakantie gaan",
+          "en": "to go on vacation",
+          "say": "op vah-KAHN-see khaahn"
+        },
+        {
+          "nl": "de ansichtkaart",
+          "en": "the postcard",
+          "say": "duh AHN-sikht-kaahrt"
+        },
+        {
+          "nl": "de camping",
+          "en": "the campground",
+          "say": "duh KEM-ping"
+        },
+        {
+          "nl": "de tent",
+          "en": "the tent",
+          "say": "duh TENT"
+        },
+        {
+          "nl": "het hotel",
+          "en": "the hotel",
+          "say": "ut hoh-TEL"
+        },
+        {
+          "nl": "de berg",
+          "en": "the mountain",
+          "say": "duh BERKH"
+        },
+        {
+          "nl": "wandelen",
+          "en": "to walk · to hike",
+          "say": "VAHN-duh-luh"
+        },
+        {
+          "nl": "de zon",
+          "en": "the sun",
+          "say": "duh ZON"
+        },
+        {
+          "nl": "schijnen",
+          "en": "to shine",
+          "say": "SKHEY-nuh"
+        },
+        {
+          "nl": "lekker",
+          "en": "nice · tasty",
+          "say": "LEK-kur"
+        },
+        {
+          "nl": "de groeten",
+          "en": "greetings · regards",
+          "say": "duh KHROO-tuh"
+        },
+        {
+          "nl": "tot ziens",
+          "en": "see you",
+          "say": "tot ZEENS"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een kaart uit Oostenrijk",
+      "en": "A postcard from Austria",
+      "lines": [
+        {
+          "nl": "Lieve Esmee,",
+          "en": "Dear Esmee,"
+        },
+        {
+          "nl": "Groeten uit Oostenrijk! Wij zijn op een camping bij een meer. We slapen in een kleine tent.",
+          "en": "Greetings from Austria! We're at a campground by a lake. We sleep in a small tent."
+        },
+        {
+          "nl": "Overdag wandelen we in de bergen. De zon schijnt, maar 's avonds is het koud.",
+          "en": "During the day we hike in the mountains. The sun is shining, but in the evening it's cold."
+        },
+        {
+          "nl": "Het eten is lekker: elke dag soep en brood. Vrijdag rijden we weer naar huis.",
+          "en": "The food is good: soup and bread every day. On Friday we drive home again."
+        },
+        {
+          "nl": "Tot ziens! Veel groeten van Ruth en Noud",
+          "en": "See you! Lots of love, Ruth and Noud"
+        }
+      ],
+      "instruction": "het meer = the lake. overdag = during the day. 's avonds = in the evening."
+    },
+    {
+      "type": "info",
+      "title": "Een kaart schrijven",
+      "en": "Writing a postcard",
+      "paragraphs": [
+        "Start: Lieve (dear, for friends and family) or Beste (dear, a bit more neutral) + name.",
+        "Say where you are and what you do: Wij zijn in … / We slapen in een hotel / We wandelen veel.",
+        "The weather: De zon schijnt. Het regent. Het is warm / koud.",
+        "End: Groeten / Veel groeten / Liefs (love) + your name. Tot ziens! (see you)",
+        "Popular Dutch vacations: camping in France, skiing in Austria, a cottage at the coast, or a trip across the border to Germany or Belgium."
+      ],
+      "examples": [
+        {
+          "nl": "Groeten uit Spanje!",
+          "en": "Greetings from Spain!"
+        },
+        {
+          "nl": "Het weer is mooi.",
+          "en": "The weather is nice."
+        },
+        {
+          "nl": "Veel groeten van …",
+          "en": "Lots of love from …"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ruth en Noud zijn in een hotel.",
+          "a": false,
+          "en": "Ruth and Noud are in a hotel.",
+          "why": {
+            "nl": "Nee, op een camping.",
+            "en": "No, at a campground."
+          }
+        },
+        {
+          "q": "Ze slapen in een tent.",
+          "a": true,
+          "en": "They sleep in a tent.",
+          "why": {
+            "nl": "Ja, een kleine tent.",
+            "en": "Yes, a small tent."
+          }
+        },
+        {
+          "q": "Het is 's avonds warm.",
+          "a": false,
+          "en": "It's warm in the evening.",
+          "why": {
+            "nl": "Nee, 's avonds is het koud.",
+            "en": "No, it's cold."
+          }
+        },
+        {
+          "q": "Ze gaan vrijdag naar huis.",
+          "a": true,
+          "en": "They go home on Friday.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Het is mooi weer. De zon …",
+          "options": [
+            "schijnt",
+            "regent",
+            "wandelt"
+          ],
+          "a": 0,
+          "en": "It's nice out. The sun is shining.",
+          "why": {
+            "nl": "schijnen.",
+            "en": "shine."
+          }
+        },
+        {
+          "q": "We slapen niet in een tent, maar in een …",
+          "options": [
+            "hotel",
+            "berg",
+            "kaart"
+          ],
+          "a": 0,
+          "en": "We're not sleeping in a tent but in a hotel.",
+          "why": {
+            "nl": "hotel.",
+            "en": "hotel."
+          }
+        },
+        {
+          "q": "In de ___ is het vaak koud.",
+          "options": [
+            "bergen",
+            "groeten",
+            "tenten"
+          ],
+          "a": 0,
+          "en": "It's often cold in the mountains.",
+          "why": {
+            "nl": "bergen.",
+            "en": "mountains."
+          }
+        },
+        {
+          "q": "___ Daan, groeten uit Italië!",
+          "options": [
+            "Lieve",
+            "Tot ziens",
+            "Liefs"
+          ],
+          "a": 0,
+          "en": "Dear Daan, greetings from Italy!",
+          "why": {
+            "nl": "Begin: Lieve.",
+            "en": "Start: Lieve."
+          }
+        },
+        {
+          "q": "Ik stuur oma een …",
+          "options": [
+            "ansichtkaart",
+            "camping",
+            "berg"
+          ],
+          "a": 0,
+          "en": "I'm sending grandma a postcard.",
+          "why": {
+            "nl": "ansichtkaart.",
+            "en": "postcard."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "groeten",
+            "uit",
+            "frankrijk"
+          ],
+          "a": [
+            "Groeten uit Frankrijk!"
+          ],
+          "en": "Greetings from France!"
+        },
+        {
+          "words": [
+            "wij",
+            "slapen",
+            "in",
+            "een",
+            "tent"
+          ],
+          "a": [
+            "Wij slapen in een tent."
+          ],
+          "en": "We sleep in a tent."
+        },
+        {
+          "words": [
+            "de",
+            "zon",
+            "schijnt",
+            "elke",
+            "dag"
+          ],
+          "a": [
+            "De zon schijnt elke dag."
+          ],
+          "en": "The sun shines every day."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say greetings from a country you like.",
+          "nl": "Groeten uit Italië!"
+        },
+        {
+          "prompt": "Say the sun is shining.",
+          "nl": "De zon schijnt."
+        },
+        {
+          "prompt": "End a postcard.",
+          "nl": "Veel groeten van …"
+        }
+      ]
+    }
+  ]
+}

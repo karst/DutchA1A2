@@ -1,0 +1,250 @@
+{
+  "id": "t8-07",
+  "number": "8.7",
+  "nl": "De broek, een broek – het paard, een paard",
+  "en": "When to use een (and when not)",
+  "goals": [
+    "Use een for one thing that isn't known yet",
+    "Use de/het for something known or specific",
+    "Drop een with plurals and with things you can't count"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "een",
+          "en": "a · an",
+          "say": "un"
+        },
+        {
+          "nl": "tellen",
+          "en": "to count",
+          "say": "TEL-luh"
+        },
+        {
+          "nl": "het lidwoord",
+          "en": "the article",
+          "say": "ut LIT-vohrt"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een, de, het – of niets",
+      "en": "a, the – or nothing",
+      "paragraphs": [
+        "een = a/an: for one thing that's new or not specific: Ik zie een hond. Zij koopt een jurk.",
+        "de/het = the: for something known or specific: De hond is groot. Het paard is bruin.",
+        "Plural: no een (just like English 'some' or nothing): Ik koop schoenen. De schoenen zijn duur.",
+        "Things you can't count (water, rijst, melk, muziek, geld): no een: Ik drink water. Hij heeft geld.",
+        "English sometimes says 'a' where Dutch doesn't: Ik ben docent. (I'm a teacher.) Jobs after zijn have no een!"
+      ],
+      "table": [
+        [
+          "",
+          "nieuw · new",
+          "bekend · known"
+        ],
+        [
+          "één ding",
+          "Ik zie een paard.",
+          "Het paard is mooi."
+        ],
+        [
+          "meer dingen",
+          "Ik zie paarden.",
+          "De paarden zijn mooi."
+        ],
+        [
+          "niet te tellen",
+          "Ik drink thee.",
+          "De thee is heet."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Heb jij broers?",
+            "Heb jij een broers?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud: geen een.",
+            "en": "Plural: no een."
+          }
+        },
+        {
+          "options": [
+            "Ik drink koffie.",
+            "Ik drink een koffie."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Koffie (als drank) tel je niet. In een café zeg je wel: Een koffie, graag!",
+            "en": "Uncountable; but ordering 'een koffie' is fine."
+          }
+        },
+        {
+          "options": [
+            "Mijn moeder is verpleegkundige.",
+            "Mijn moeder is een verpleegkundige."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Beroep na zijn: geen een.",
+            "en": "Job after zijn: no een."
+          }
+        },
+        {
+          "options": [
+            "Ik koop een fiets.",
+            "Ik koop fiets."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eén ding, nieuw: een.",
+            "en": "One new thing: een."
+          }
+        },
+        {
+          "options": [
+            "Wij hebben een tuin.",
+            "Wij hebben tuin."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een tuin.",
+            "en": "een."
+          }
+        },
+        {
+          "options": [
+            "Zij eet rijst.",
+            "Zij eet een rijst."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Rijst tel je niet.",
+            "en": "Uncountable."
+          }
+        },
+        {
+          "options": [
+            "Hij speelt in een team.",
+            "Hij speelt in team."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een team.",
+            "en": "een."
+          }
+        },
+        {
+          "options": [
+            "Ik zie een koe. De koe eet gras.",
+            "Ik zie de koe. Een koe eet gras."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst nieuw (een), dan bekend (de).",
+            "en": "New first (een), then known (de)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Een, de, het of niets?",
+      "en": "een, de, het or nothing?",
+      "items": [
+        {
+          "q": "Ik zie ___ meisje bij de bushalte.",
+          "options": [
+            "een",
+            "het",
+            "—"
+          ],
+          "a": 0,
+          "en": "I see a girl at the bus stop.",
+          "why": {
+            "nl": "Nieuw, één: een.",
+            "en": "New, one: een."
+          }
+        },
+        {
+          "q": "Wij hebben een kat. ___ kat heet Poes.",
+          "options": [
+            "De",
+            "Een",
+            "Het"
+          ],
+          "a": 0,
+          "en": "We have a cat. The cat is called Poes.",
+          "why": {
+            "nl": "Nu bekend: de kat.",
+            "en": "Now known: de kat."
+          }
+        },
+        {
+          "q": "Mijn broer is ___ kok.",
+          "options": [
+            "—",
+            "een",
+            "de"
+          ],
+          "a": 0,
+          "en": "My brother is a cook.",
+          "why": {
+            "nl": "Beroep na zijn: niets.",
+            "en": "Job after zijn: nothing."
+          }
+        },
+        {
+          "q": "Ik eet graag ___ appels.",
+          "options": [
+            "—",
+            "een",
+            "het"
+          ],
+          "a": 0,
+          "en": "I like eating apples.",
+          "why": {
+            "nl": "Meervoud, niet bekend: niets.",
+            "en": "Plural: nothing."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you see a dog.",
+          "nl": "Ik zie een hond."
+        },
+        {
+          "prompt": "Say what you are (job), without een.",
+          "nl": "Ik ben docent."
+        },
+        {
+          "prompt": "Say you drink water.",
+          "nl": "Ik drink water."
+        }
+      ]
+    }
+  ]
+}

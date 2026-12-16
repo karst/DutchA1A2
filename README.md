@@ -306,7 +306,7 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 *and* to `public/bronnen.php` in the same commit.
 
 ### Learning Dutch
-- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1–6, the general approach (level 0 → A1), and the outline of eight themes with their number of lessons (`data/boek.json`, used to spread the milestones; no titles or texts copied).
+- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1–8, the general approach (level 0 → A1), and the outline of eight themes with their number of lessons (`data/boek.json`, used to spread the milestones; no titles or texts copied).
 - [nt2taalmenu.nl](https://nt2taalmenu.nl/) — Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2); its A2 grammar list guides the order of grammar in A2.
 - Eindtermen KNM inburgeringsexamen (herzien 2024), *Staatscourant* 2024, 15802 ([officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/stcrt-2024-15802.pdf)) — the eight KNM themes (work, social conduct, housing, health, history/geography and transport, agencies, the state, education) that the A2 themes follow. A2 is not based on a textbook; all A2 texts are our own.
 - [inburgering.org](https://inburgering.org/nl/inburgering-a2) (an exam-practice site, not official) — the pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the toets pass mark at 72%. DUO sets the real cut-off per exam version.

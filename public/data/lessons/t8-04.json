@@ -1,0 +1,282 @@
+{
+  "id": "t8-04",
+  "number": "8.4",
+  "nl": "Zinnen maken (2)",
+  "en": "Sentences with two verbs",
+  "goals": [
+    "Put the first verb in second place",
+    "Put the second verb at the end",
+    "Use this with willen, kunnen, mogen, moeten and gaan"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de hoofdzin",
+          "en": "the main clause",
+          "say": "duh HOHFT-zin"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "the verb",
+          "say": "ut VERK-vohrt"
+        },
+        {
+          "nl": "aan het einde",
+          "en": "at the end",
+          "say": "ahn ut EYN-duh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Twee werkwoorden",
+      "en": "Two verbs in one sentence",
+      "paragraphs": [
+        "You learned in 3.13: in a main clause the verb is in second place. Ik sport op zaterdag.",
+        "With two verbs, the first one (the one you conjugate) stays in second place. The second verb is the whole verb (infinitive) and goes to the very end.",
+        "This happens with willen, kunnen, mogen, moeten and gaan: Ik ga zaterdag sporten. Wij willen een hond kopen. Je mag hier niet fietsen.",
+        "Starting with something else? The first verb still comes second, the subject right after it: Zaterdag ga ik sporten."
+      ],
+      "table": [
+        [
+          "1",
+          "2a: eerste werkwoord",
+          "3: rest",
+          "2b: tweede werkwoord"
+        ],
+        [
+          "Ik",
+          "wil",
+          "morgen",
+          "zwemmen."
+        ],
+        [
+          "Zij",
+          "moet",
+          "vandaag",
+          "werken."
+        ],
+        [
+          "Morgen",
+          "ga",
+          "ik naar de markt",
+          "fietsen."
+        ],
+        [
+          "Wij",
+          "kunnen",
+          "niet",
+          "komen."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik wil vanavond pizza eten.",
+            "Ik wil eten vanavond pizza.",
+            "Ik vanavond wil pizza eten."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eten aan het einde.",
+            "en": "Infinitive at the end."
+          }
+        },
+        {
+          "options": [
+            "Hij moet morgen vroeg opstaan.",
+            "Hij moet opstaan morgen vroeg.",
+            "Morgen hij moet vroeg opstaan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "opstaan aan het einde.",
+            "en": "At the end."
+          }
+        },
+        {
+          "options": [
+            "Zaterdag gaan wij zwemmen.",
+            "Zaterdag wij gaan zwemmen.",
+            "Zaterdag gaan zwemmen wij."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na zaterdag: werkwoord, dan wij.",
+            "en": "Verb second, then wij."
+          }
+        },
+        {
+          "options": [
+            "Je mag hier niet roken.",
+            "Je mag roken hier niet.",
+            "Je hier mag niet roken."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "roken aan het einde.",
+            "en": "At the end."
+          }
+        },
+        {
+          "options": [
+            "Kun jij mij helpen?",
+            "Kun jij helpen mij?",
+            "Jij kun mij helpen?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraag: werkwoord eerst, helpen aan het einde.",
+            "en": "Question: verb first, infinitive last."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ vrijdag naar de bioscoop gaan.",
+          "verb": "willen",
+          "a": [
+            "wil"
+          ],
+          "en": "I want to go to the movies on Friday.",
+          "why": {
+            "nl": "ik → wil (geen t)",
+            "en": "ik → wil"
+          }
+        },
+        {
+          "q": "Wij ___ morgen niet komen.",
+          "verb": "kunnen",
+          "a": [
+            "kunnen"
+          ],
+          "en": "We can't come tomorrow.",
+          "why": {
+            "nl": "wij → kunnen",
+            "en": "wij → kunnen"
+          }
+        },
+        {
+          "q": "Zij ___ een nieuwe fiets kopen.",
+          "verb": "gaan",
+          "a": [
+            "gaat"
+          ],
+          "en": "She's going to buy a new bike.",
+          "why": {
+            "nl": "zij → gaat",
+            "en": "she → gaat"
+          }
+        },
+        {
+          "q": "Jullie ___ hier wachten.",
+          "verb": "moeten",
+          "a": [
+            "moeten"
+          ],
+          "en": "You (all) have to wait here.",
+          "why": {
+            "nl": "jullie → moeten",
+            "en": "jullie → moeten"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ga",
+            "zaterdag",
+            "voetballen"
+          ],
+          "a": [
+            "Ik ga zaterdag voetballen."
+          ],
+          "en": "I'm going to play soccer on Saturday."
+        },
+        {
+          "words": [
+            "morgen",
+            "moet",
+            "ik",
+            "werken"
+          ],
+          "a": [
+            "Morgen moet ik werken."
+          ],
+          "en": "Tomorrow I have to work."
+        },
+        {
+          "words": [
+            "wil",
+            "je",
+            "koffie",
+            "drinken"
+          ],
+          "a": [
+            "Wil je koffie drinken?"
+          ],
+          "en": "Would you like to drink coffee?"
+        },
+        {
+          "words": [
+            "mijn",
+            "zoon",
+            "kan",
+            "al",
+            "fietsen"
+          ],
+          "a": [
+            "Mijn zoon kan al fietsen."
+          ],
+          "en": "My son can already ride a bike."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're going to do on Saturday.",
+          "nl": "Zaterdag ga ik zwemmen."
+        },
+        {
+          "prompt": "Say you have to work tomorrow.",
+          "nl": "Morgen moet ik werken."
+        },
+        {
+          "prompt": "Ask if someone wants to come along.",
+          "nl": "Wil je meegaan?"
+        }
+      ]
+    }
+  ]
+}

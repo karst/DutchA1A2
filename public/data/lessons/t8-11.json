@@ -1,0 +1,275 @@
+{
+  "id": "t8-11",
+  "number": "8.11",
+  "nl": "Ik begrijp het niet",
+  "en": "When you don't understand",
+  "goals": [
+    "Say you don't understand",
+    "Ask someone to repeat, speak slowly or spell a word",
+    "Ask what a word means"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "begrijpen",
+          "en": "to understand",
+          "say": "buh-KHREY-puh"
+        },
+        {
+          "nl": "herhalen",
+          "en": "to repeat",
+          "say": "her-HAAH-luh"
+        },
+        {
+          "nl": "langzaam",
+          "en": "slow · slowly",
+          "say": "LAHNG-zaahm"
+        },
+        {
+          "nl": "spellen",
+          "en": "to spell",
+          "say": "SPEL-luh"
+        },
+        {
+          "nl": "betekenen",
+          "en": "to mean",
+          "say": "buh-TAY-kuh-nuh"
+        },
+        {
+          "nl": "Pardon?",
+          "en": "Sorry? · Excuse me?",
+          "say": "par-DON"
+        },
+        {
+          "nl": "nog een keer",
+          "en": "once more · again",
+          "say": "nokh un KAYR"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de telefoon",
+      "en": "On the phone",
+      "lines": [
+        {
+          "who": "Wim",
+          "nl": "Met Sportclub De Sprinters, u spreekt met Wim.",
+          "en": "De Sprinters sports club, Wim speaking."
+        },
+        {
+          "who": "Kim",
+          "nl": "Goedemiddag. Ik wil informatie over de training voor volwassenen.",
+          "en": "Good afternoon. I'd like information about the adult training."
+        },
+        {
+          "who": "Wim",
+          "nl": "Ja hoor. Die is op maandag en donderdag van half acht tot negen uur, op de atletiekbaan achter het zwembad.",
+          "en": "Sure. It's Monday and Thursday from seven-thirty to nine, on the track behind the swimming pool."
+        },
+        {
+          "who": "Kim",
+          "nl": "Pardon? Ik begrijp het niet. Kunt u wat langzamer praten?",
+          "en": "Sorry? I don't understand. Could you speak a bit more slowly?"
+        },
+        {
+          "who": "Wim",
+          "nl": "Natuurlijk. Maandag … en … donderdag. Half acht.",
+          "en": "Of course. Monday … and … Thursday. Seven-thirty."
+        },
+        {
+          "who": "Kim",
+          "nl": "Dank u. En wat betekent 'atletiekbaan'?",
+          "en": "Thank you. And what does 'atletiekbaan' mean?"
+        },
+        {
+          "who": "Wim",
+          "nl": "Dat is de baan waar je hardloopt. Een rondje is 400 meter.",
+          "en": "That's the track where you run. One lap is 400 meters."
+        },
+        {
+          "who": "Kim",
+          "nl": "O, nu begrijp ik het. Dank u wel!",
+          "en": "Oh, now I get it. Thank you!"
+        }
+      ],
+      "instruction": "half acht = 7:30 (half before eight, see 6.15)."
+    },
+    {
+      "type": "info",
+      "title": "Wat zeg je als je het niet begrijpt?",
+      "en": "Useful phrases",
+      "paragraphs": [
+        "Pardon? / Sorry? — Ik begrijp het niet. / Ik versta u niet. (I can't hear/understand you.)",
+        "Kunt u dat herhalen? / Nog een keer, alstublieft. (Once more, please.)",
+        "Kunt u wat langzamer praten? (Could you speak more slowly?)",
+        "Kunt u dat spellen? / Hoe schrijf je dat? (How do you spell that?)",
+        "Wat betekent …? (What does … mean?) — Wat is … in het Engels?",
+        "Tip: many Dutch people switch to English when they hear an accent. If you want to practice, say: Ik leer Nederlands. Kunnen we Nederlands praten?"
+      ],
+      "examples": [
+        {
+          "nl": "Sorry, ik begrijp het niet.",
+          "en": "Sorry, I don't understand."
+        },
+        {
+          "nl": "Kunt u dat spellen?",
+          "en": "Could you spell that?"
+        },
+        {
+          "nl": "Wat betekent 'gezellig'?",
+          "en": "What does 'gezellig' mean?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kim belt de sportclub.",
+          "a": true,
+          "en": "Kim calls the sports club.",
+          "why": {
+            "nl": "Ja, ze wil informatie.",
+            "en": "Yes, she wants information."
+          }
+        },
+        {
+          "q": "Kim begrijpt Wim meteen.",
+          "a": false,
+          "en": "Kim understands Wim right away.",
+          "why": {
+            "nl": "Nee, hij praat te snel.",
+            "en": "No, he talks too fast."
+          }
+        },
+        {
+          "q": "De training is op dinsdag.",
+          "a": false,
+          "en": "The training is on Tuesday.",
+          "why": {
+            "nl": "Nee, op maandag en donderdag.",
+            "en": "No, Monday and Thursday."
+          }
+        },
+        {
+          "q": "Een rondje is 400 meter.",
+          "a": true,
+          "en": "One lap is 400 meters.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "De vrouw praat heel snel.",
+          "options": [
+            "Kunt u wat langzamer praten?",
+            "Kunt u dat spellen?",
+            "Tot ziens!"
+          ],
+          "a": 0,
+          "en": "The woman talks very fast.",
+          "why": {
+            "nl": "langzamer.",
+            "en": "slower."
+          }
+        },
+        {
+          "q": "Je kent het woord 'koor' niet.",
+          "options": [
+            "Wat betekent 'koor'?",
+            "Ik begrijp het.",
+            "Pardon, waar is het koor?"
+          ],
+          "a": 0,
+          "en": "You don't know the word 'koor'.",
+          "why": {
+            "nl": "Wat betekent …?",
+            "en": "What does … mean?"
+          }
+        },
+        {
+          "q": "Je wilt een naam opschrijven.",
+          "options": [
+            "Kunt u dat spellen?",
+            "Kunt u dat herhalen?",
+            "Wat betekent dat?"
+          ],
+          "a": 0,
+          "en": "You want to write down a name.",
+          "why": {
+            "nl": "spellen.",
+            "en": "spell."
+          }
+        },
+        {
+          "q": "Je hoort het niet goed.",
+          "options": [
+            "Pardon? Nog een keer, alstublieft.",
+            "Dank u wel.",
+            "Ik begrijp het."
+          ],
+          "a": 0,
+          "en": "You didn't hear it well.",
+          "why": {
+            "nl": "nog een keer.",
+            "en": "once more."
+          }
+        },
+        {
+          "q": "De man praat Engels, maar je wilt Nederlands oefenen.",
+          "options": [
+            "Ik leer Nederlands. Kunnen we Nederlands praten?",
+            "Kunt u dat spellen?",
+            "Wat betekent dat?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zeg dat je Nederlands leert.",
+            "en": "Say you're learning Dutch."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't understand.",
+          "nl": "Sorry, ik begrijp het niet."
+        },
+        {
+          "prompt": "Ask someone to speak more slowly.",
+          "nl": "Kunt u wat langzamer praten?"
+        },
+        {
+          "prompt": "Ask what a word means.",
+          "nl": "Wat betekent dat?"
+        },
+        {
+          "prompt": "Ask someone to repeat.",
+          "nl": "Kunt u dat herhalen?"
+        }
+      ]
+    }
+  ]
+}

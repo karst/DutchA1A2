@@ -1,0 +1,353 @@
+{
+  "id": "t8-03",
+  "number": "8.3",
+  "nl": "Sportclub De Sprinters",
+  "en": "Joining a sports club",
+  "goals": [
+    "Read a club flyer: teams, training times, ages",
+    "Use sport words: trainen, de wedstrijd, het team, spelen",
+    "Use iedereen and vanaf"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "sporten",
+          "en": "to do sports · to work out",
+          "say": "SPOR-tuh"
+        },
+        {
+          "nl": "de club",
+          "en": "the club",
+          "say": "duh KLUHP"
+        },
+        {
+          "nl": "het team",
+          "en": "the team",
+          "say": "ut TEEM"
+        },
+        {
+          "nl": "trainen",
+          "en": "to practice · to train",
+          "say": "TRAY-nuh"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "the match · the game",
+          "say": "duh VET-streyt"
+        },
+        {
+          "nl": "spelen",
+          "en": "to play",
+          "say": "SPAY-luh"
+        },
+        {
+          "nl": "voetballen",
+          "en": "to play soccer",
+          "say": "VOOT-bahl-luh"
+        },
+        {
+          "nl": "de dames · de heren",
+          "en": "the ladies · the gentlemen (women's · men's)",
+          "say": "duh DAAH-mus · duh HAY-ruh"
+        },
+        {
+          "nl": "iedereen",
+          "en": "everyone",
+          "say": "ee-duh-RAYN"
+        },
+        {
+          "nl": "vanaf",
+          "en": "from (… on)",
+          "say": "vahn-AHF"
+        },
+        {
+          "nl": "de informatie",
+          "en": "the information",
+          "say": "duh in-for-MAAH-tsee"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Sportclub De Sprinters",
+      "en": "De Sprinters sports club",
+      "lines": [
+        {
+          "nl": "Wil je samen sporten? Word lid van atletiekclub De Sprinters!",
+          "en": "Want to work out together? Join athletics club De Sprinters!"
+        },
+        {
+          "nl": "Iedereen is welkom: kinderen, dames en heren. Je traint in een groep met andere mensen.",
+          "en": "Everyone is welcome: children, women and men. You train in a group with other people."
+        },
+        {
+          "nl": "Kinderen 6 t/m 11 jaar: woensdag 15:30–16:30.",
+          "en": "Children 6 through 11: Wednesday 3:30–4:30 p.m."
+        },
+        {
+          "nl": "Jeugd 12 t/m 17 jaar: dinsdag en donderdag 18:00–19:00.",
+          "en": "Youth 12 through 17: Tuesday and Thursday 6–7 p.m."
+        },
+        {
+          "nl": "Volwassenen vanaf 18 jaar: maandag en donderdag 19:30–21:00.",
+          "en": "Adults from 18: Monday and Thursday 7:30–9 p.m."
+        },
+        {
+          "nl": "In het voorjaar zijn er wedstrijden, altijd op zondag. Meer informatie? Kijk op onze website.",
+          "en": "In spring there are competitions, always on Sunday. More information? Check our website."
+        }
+      ],
+      "instruction": "lid worden = to become a member. de atletiek = track and field. volwassenen = adults. de jeugd = youth. A made-up club."
+    },
+    {
+      "type": "info",
+      "title": "Sporten in Nederland",
+      "en": "Sports and clubs",
+      "paragraphs": [
+        "Many Dutch people do sports at a club (de vereniging, de club): soccer, field hockey, tennis, running. Kids' teams are often run by volunteers — parents drive and wash the shirts.",
+        "trainen = to practice; de wedstrijd = the game or match. Soccer is voetbal (the word 'soccer' isn't used). voetballen = to play soccer.",
+        "Teams are by age and often split into dames (women) and heren (men).",
+        "vanaf = from … on: vanaf 18 jaar (18 and older). iedereen = everyone — it takes a singular verb: Iedereen is welkom."
+      ],
+      "examples": [
+        {
+          "nl": "Ik sport twee keer per week.",
+          "en": "I work out twice a week."
+        },
+        {
+          "nl": "Ons team speelt zaterdag een wedstrijd.",
+          "en": "Our team plays a game on Saturday."
+        },
+        {
+          "nl": "Iedereen is welkom.",
+          "en": "Everyone is welcome."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Lees de folder",
+      "en": "Read the flyer",
+      "items": [
+        {
+          "q": "Pim is 9 jaar. Wanneer traint hij?",
+          "options": [
+            "op woensdag",
+            "op dinsdag en donderdag",
+            "op maandag"
+          ],
+          "a": 0,
+          "en": "Pim is 9. When does he practice?",
+          "why": {
+            "nl": "6 t/m 11: woensdag.",
+            "en": "6–11: Wednesday."
+          }
+        },
+        {
+          "q": "Fay is 15. Hoe vaak traint ze per week?",
+          "options": [
+            "twee keer",
+            "één keer",
+            "drie keer"
+          ],
+          "a": 0,
+          "en": "Fay is 15. How often does she practice?",
+          "why": {
+            "nl": "Dinsdag en donderdag.",
+            "en": "Tue and Thu."
+          }
+        },
+        {
+          "q": "Ricardo is 34. Hoe laat begint zijn training?",
+          "options": [
+            "om 19:30",
+            "om 18:00",
+            "om 15:30"
+          ],
+          "a": 0,
+          "en": "Ricardo is 34. What time does his practice start?",
+          "why": {
+            "nl": "Volwassenen: 19:30.",
+            "en": "Adults: 19:30 (7:30 p.m.)."
+          }
+        },
+        {
+          "q": "Wanneer zijn de wedstrijden?",
+          "options": [
+            "op zondag",
+            "op woensdag",
+            "op zaterdag"
+          ],
+          "a": 0,
+          "en": "When are the competitions?",
+          "why": {
+            "nl": "Altijd op zondag.",
+            "en": "Always on Sunday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wij hebben morgen een ___ tegen een andere club.",
+          "options": [
+            "wedstrijd",
+            "informatie",
+            "dame"
+          ],
+          "a": 0,
+          "en": "Tomorrow we have a game against another club.",
+          "why": {
+            "nl": "wedstrijd.",
+            "en": "game."
+          }
+        },
+        {
+          "q": "De kinderen ___ buiten met een bal.",
+          "options": [
+            "spelen",
+            "trainen",
+            "sporten"
+          ],
+          "a": 0,
+          "en": "The children play outside with a ball.",
+          "why": {
+            "nl": "spelen.",
+            "en": "play."
+          }
+        },
+        {
+          "q": "De supermarkt is ___ 8:00 open.",
+          "options": [
+            "vanaf",
+            "iedereen",
+            "team"
+          ],
+          "a": 0,
+          "en": "The supermarket is open from 8:00.",
+          "why": {
+            "nl": "vanaf.",
+            "en": "from."
+          }
+        },
+        {
+          "q": "___ is welkom op het feest.",
+          "options": [
+            "Iedereen",
+            "Vanaf",
+            "Team"
+          ],
+          "a": 0,
+          "en": "Everyone is welcome at the party.",
+          "why": {
+            "nl": "iedereen.",
+            "en": "everyone."
+          }
+        },
+        {
+          "q": "Ons ___ heeft elf spelers.",
+          "options": [
+            "team",
+            "dame",
+            "informatie"
+          ],
+          "a": 0,
+          "en": "Our team has eleven players.",
+          "why": {
+            "nl": "team.",
+            "en": "team."
+          }
+        },
+        {
+          "q": "Ik wil fit worden. Ik ga drie keer per week …",
+          "options": [
+            "sporten",
+            "spelen",
+            "dames"
+          ],
+          "a": 0,
+          "en": "I want to get fit. I'm going to work out three times a week.",
+          "why": {
+            "nl": "sporten.",
+            "en": "work out."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ op maandag.",
+          "verb": "trainen",
+          "a": [
+            "train"
+          ],
+          "en": "I practice on Monday.",
+          "why": {
+            "nl": "ik → train",
+            "en": "ik → train"
+          }
+        },
+        {
+          "q": "Mijn dochter ___ graag voetbal.",
+          "verb": "spelen",
+          "a": [
+            "speelt"
+          ],
+          "en": "My daughter likes playing soccer.",
+          "why": {
+            "nl": "zij → speel + t",
+            "en": "she → speelt"
+          }
+        },
+        {
+          "q": "___ jij vaak?",
+          "verb": "sporten",
+          "a": [
+            "Sport"
+          ],
+          "en": "Do you work out often?",
+          "why": {
+            "nl": "Vraag: sport jij — zonder t.",
+            "en": "no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how often someone works out.",
+          "nl": "Hoe vaak sport jij?"
+        },
+        {
+          "prompt": "Say your team has a game on Saturday.",
+          "nl": "Mijn team speelt zaterdag een wedstrijd."
+        },
+        {
+          "prompt": "Say everyone is welcome.",
+          "nl": "Iedereen is welkom."
+        }
+      ]
+    }
+  ]
+}
