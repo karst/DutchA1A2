@@ -1,0 +1,394 @@
+{
+  "id": "t5-10",
+  "number": "5.10",
+  "nl": "Dokter – dokters",
+  "en": "Plurals with -s",
+  "goals": [
+    "Use -s after -el, -em, -en, -er and -je: de dokters, de sleutels, de meisjes",
+    "Choose -en or -s",
+    "Know some odd plurals: de kinderen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de sleutel · de sleutels",
+          "en": "the key · the keys",
+          "say": "duh SLEU-tul · duh SLEU-tuls"
+        },
+        {
+          "nl": "het meisje · de meisjes",
+          "en": "the girl · the girls",
+          "say": "ut MEY-shuh · duh MEY-shus"
+        },
+        {
+          "nl": "de jongen · de jongens",
+          "en": "the boy · the boys",
+          "say": "duh YONG-uh · duh YONG-uns"
+        },
+        {
+          "nl": "de dokter · de dokters",
+          "en": "the doctor · the doctors",
+          "say": "duh DOK-tur · duh DOK-turs"
+        },
+        {
+          "nl": "de bezem · de bezems",
+          "en": "the broom · the brooms",
+          "say": "duh BAY-zum · duh BAY-zums"
+        },
+        {
+          "nl": "de oven · de ovens",
+          "en": "the oven · the ovens",
+          "say": "duh OH-vuh · duh OH-vuns"
+        },
+        {
+          "nl": "het kind · de kinderen",
+          "en": "the child · the children",
+          "say": "ut KINT · duh KIN-duh-ruh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Meervoud met -s",
+      "en": "The plural with -s",
+      "paragraphs": [
+        "In 5.4 and 5.6 you learned -en. Some words get -s instead.",
+        "Words of two or more syllables ending in -el, -em, -en, -er: de tafel → de tafels, de bezem → de bezems, de deken → de dekens, de dokter → de dokters.",
+        "Small words (verkleinwoorden) ending in -je: het doosje → de doosjes, het glaasje → de glaasjes, het huisje → de huisjes.",
+        "Many words from English or French also take -s: de computer → de computers, de baby → de baby's, de auto → de auto's (an apostrophe after a, i, o, u, y).",
+        "A few are just odd: het kind → de kinderen, het ei → de eieren. Learn them by heart."
+      ],
+      "examples": [
+        {
+          "nl": "één tafel – drie tafels",
+          "en": "one table – three tables"
+        },
+        {
+          "nl": "één dokter – twee dokters",
+          "en": "one doctor – two doctors"
+        },
+        {
+          "nl": "één doosje – zes doosjes",
+          "en": "one little box – six little boxes"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "-en of -s?",
+      "en": "-en or -s?",
+      "items": [
+        {
+          "q": "de pil…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pillen: één lettergreep.",
+            "en": "One syllable: -en."
+          }
+        },
+        {
+          "q": "het lepeltje → de lepeltje…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-je → -s: lepeltjes.",
+            "en": "-je: -s."
+          }
+        },
+        {
+          "q": "de druppel…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-el → -s: druppels.",
+            "en": "-el: -s."
+          }
+        },
+        {
+          "q": "de bakker…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "bakkers.",
+            "en": "-er: -s."
+          }
+        },
+        {
+          "q": "de deken…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-en → -s: dekens.",
+            "en": "-en: -s."
+          }
+        },
+        {
+          "q": "de neus…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "neuzen (s wordt z).",
+            "en": "-en (neuzen)."
+          }
+        },
+        {
+          "q": "de kies…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kiezen.",
+            "en": "-en (kiezen)."
+          }
+        },
+        {
+          "q": "de schouder…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "schouders.",
+            "en": "-er: -s."
+          }
+        },
+        {
+          "q": "de tafel…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "tafels: -el → -s.",
+            "en": "-el: -s."
+          }
+        },
+        {
+          "q": "de klacht…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "klachten: één lettergreep.",
+            "en": "One syllable: -en."
+          }
+        },
+        {
+          "q": "de bezem…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "bezems: -em → -s.",
+            "en": "-em: -s."
+          }
+        },
+        {
+          "q": "de huisarts…",
+          "options": [
+            "-en",
+            "-s"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "huisartsen.",
+            "en": "-en."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "items": [
+        {
+          "q": "één doosje – acht …",
+          "options": [
+            "doosjes",
+            "doosjen",
+            "doozen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-je → -s.",
+            "en": "-je → -s."
+          }
+        },
+        {
+          "q": "één spiegel – twee …",
+          "options": [
+            "spiegelen",
+            "spiegels",
+            "spiegells"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-el → -s.",
+            "en": "-el → -s."
+          }
+        },
+        {
+          "q": "één emmer – drie …",
+          "options": [
+            "emmeren",
+            "emmers",
+            "emmerren"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-er → -s.",
+            "en": "-er → -s."
+          }
+        },
+        {
+          "q": "één broertje – twee …",
+          "options": [
+            "broertjes",
+            "broertjen",
+            "broeren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-je → -s.",
+            "en": "-je → -s."
+          }
+        },
+        {
+          "q": "één wortel – negen …",
+          "options": [
+            "wortelen",
+            "wortels",
+            "wortells"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "wortels.",
+            "en": "wortels."
+          }
+        },
+        {
+          "q": "één jongen – vier …",
+          "options": [
+            "jongens",
+            "jongenen",
+            "jongs"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-en → -s: jongens.",
+            "en": "jongens."
+          }
+        },
+        {
+          "q": "één dochter – twee …",
+          "options": [
+            "dochteren",
+            "dochters",
+            "dochterren"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "dochters.",
+            "en": "dochters."
+          }
+        },
+        {
+          "q": "één ei – zes …",
+          "options": [
+            "eis",
+            "eien",
+            "eieren"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Een raar woord: eieren (net als kinderen).",
+            "en": "Odd one: eieren."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "dokters",
+          "hint": "doctors"
+        },
+        {
+          "a": "sleutels",
+          "hint": "keys"
+        },
+        {
+          "a": "meisjes",
+          "hint": "girls"
+        },
+        {
+          "a": "jongens",
+          "hint": "boys"
+        },
+        {
+          "a": "kinderen",
+          "hint": "children"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I have two keys.",
+          "nl": "Ik heb twee sleutels."
+        },
+        {
+          "prompt": "Say: The girls and the boys are at school.",
+          "nl": "De meisjes en de jongens zijn op school."
+        },
+        {
+          "prompt": "Say how many children you see: three.",
+          "nl": "Ik zie drie kinderen."
+        }
+      ]
+    }
+  ]
+}

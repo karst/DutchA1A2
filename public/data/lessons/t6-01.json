@@ -1,0 +1,446 @@
+{
+  "id": "t6-01",
+  "number": "6.1",
+  "nl": "De jas, de broek, de schoenen",
+  "en": "Clothes",
+  "goals": [
+    "Name clothes: de jas, de broek, de trui, het T-shirt …",
+    "Say what someone has: Zij heeft een rode tas",
+    "Make plurals of clothes: de truien, de sokken"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de kleren · de kleding",
+          "en": "the clothes · clothing",
+          "say": "duh KLAY-ruh · duh KLAY-ding"
+        },
+        {
+          "nl": "de jas",
+          "en": "the coat · the jacket",
+          "say": "duh YAHS"
+        },
+        {
+          "nl": "de broek",
+          "en": "the pants · the trousers",
+          "say": "duh BROOK"
+        },
+        {
+          "nl": "de trui",
+          "en": "the sweater",
+          "say": "duh TROW"
+        },
+        {
+          "nl": "de rok",
+          "en": "the skirt",
+          "say": "duh ROK"
+        },
+        {
+          "nl": "het T-shirt",
+          "en": "the T-shirt",
+          "say": "ut TEE-shurt"
+        },
+        {
+          "nl": "het overhemd",
+          "en": "the (dress) shirt",
+          "say": "ut OH-vur-hemt"
+        },
+        {
+          "nl": "het hemd",
+          "en": "the undershirt · the tank top",
+          "say": "ut HEMT"
+        },
+        {
+          "nl": "het vest",
+          "en": "the cardigan · the zip-up",
+          "say": "ut VEST",
+          "note": "het vest is NOT a vest!"
+        },
+        {
+          "nl": "de onderbroek",
+          "en": "the underpants",
+          "say": "duh ON-dur-brook"
+        },
+        {
+          "nl": "de sok · de sokken",
+          "en": "the sock · the socks",
+          "say": "duh SOK · duh SOK-kuh"
+        },
+        {
+          "nl": "de schoen · de schoenen",
+          "en": "the shoe · the shoes",
+          "say": "duh SKHOON · duh SKHOO-nuh"
+        },
+        {
+          "nl": "de tas",
+          "en": "the bag · the purse",
+          "say": "duh TAHS"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wouter pakt zijn koffer",
+      "en": "Wouter packs his suitcase",
+      "lines": [
+        {
+          "nl": "Wouter gaat een weekend naar zijn ouders in Groningen. Hij pakt zijn koffer.",
+          "en": "Wouter is going to his parents' in Groningen for a weekend. He's packing his suitcase."
+        },
+        {
+          "nl": "Twee T-shirts, een overhemd en een blauwe trui.",
+          "en": "Two T-shirts, a dress shirt and a blue sweater."
+        },
+        {
+          "nl": "Drie onderbroeken en drie paar sokken.",
+          "en": "Three pairs of underpants and three pairs of socks."
+        },
+        {
+          "nl": "Een broek heeft hij al aan. Hij neemt nog een zwarte broek mee.",
+          "en": "He's already wearing pants. He's bringing another pair of black pants."
+        },
+        {
+          "nl": "Het is koud in het noorden. Hij doet ook zijn grijze vest in de koffer.",
+          "en": "It's cold in the north. He also puts his gray cardigan in the suitcase."
+        },
+        {
+          "nl": "Zijn dikke jas en zijn bruine schoenen doet hij aan.",
+          "en": "He puts on his thick coat and his brown shoes."
+        },
+        {
+          "nl": "Zijn vriendin Dewi kijkt. 'Heb je ook een tas voor je laptop?' 'O ja!'",
+          "en": "His girlfriend Dewi watches. 'Do you have a bag for your laptop too?' 'Oh, right!'"
+        }
+      ],
+      "instruction": "aanhebben/aandoen = to wear/put on: Hij heeft een broek aan. Hij doet zijn jas aan. More in 6.5."
+    },
+    {
+      "type": "info",
+      "title": "Kleren",
+      "en": "Clothes words",
+      "paragraphs": [
+        "de broek is ONE pair of pants: een broek, twee broeken. Same for een onderbroek (one pair of underpants).",
+        "het vest is a cardigan or zip-up sweater — not a waistcoat. het hemd is an undershirt; a shirt with buttons is het overhemd.",
+        "Colors before a word get -e (3.7): een blauwe trui, een zwarte broek, bruine schoenen. With het-words after een: een blauw vest (no -e)!",
+        "de kleren and de kleding both mean 'clothes'. Kleding is a bit more formal, the word you see in shops."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb een nieuwe jas.",
+          "en": "I have a new coat."
+        },
+        {
+          "nl": "Zij heeft een groen vest.",
+          "en": "She has a green cardigan."
+        },
+        {
+          "nl": "Waar zijn mijn sokken?",
+          "en": "Where are my socks?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Wouter gaat naar zijn ouders.",
+          "a": true,
+          "en": "Wouter is going to his parents'.",
+          "why": {
+            "nl": "Ja, in Groningen.",
+            "en": "Yes, in Groningen."
+          }
+        },
+        {
+          "q": "Hij neemt drie T-shirts mee.",
+          "a": false,
+          "en": "He takes three T-shirts.",
+          "why": {
+            "nl": "Nee, twee T-shirts.",
+            "en": "No, two."
+          }
+        },
+        {
+          "q": "Hij heeft een blauwe trui.",
+          "a": true,
+          "en": "He has a blue sweater.",
+          "why": {
+            "nl": "Ja, een blauwe trui.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het vest van Wouter is grijs.",
+          "a": true,
+          "en": "Wouter's cardigan is gray.",
+          "why": {
+            "nl": "Ja, zijn grijze vest.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Zijn jas doet hij in de koffer.",
+          "a": false,
+          "en": "He puts his coat in the suitcase.",
+          "why": {
+            "nl": "Nee, die doet hij aan.",
+            "en": "No, he wears it."
+          }
+        },
+        {
+          "q": "Dewi vergeet haar tas.",
+          "a": false,
+          "en": "Dewi forgets her bag.",
+          "why": {
+            "nl": "Nee, Wouter vergeet bijna de tas voor zijn laptop.",
+            "en": "No, Wouter almost forgets his laptop bag."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de jas",
+          "the coat"
+        ],
+        [
+          "de broek",
+          "the pants"
+        ],
+        [
+          "de trui",
+          "the sweater"
+        ],
+        [
+          "de rok",
+          "the skirt"
+        ],
+        [
+          "het overhemd",
+          "the dress shirt"
+        ],
+        [
+          "het vest",
+          "the cardigan"
+        ],
+        [
+          "de sokken",
+          "the socks"
+        ],
+        [
+          "de schoenen",
+          "the shoes"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het?",
+      "en": "What is it?",
+      "items": [
+        {
+          "q": "Je draagt het onder je broek.",
+          "options": [
+            "de onderbroek",
+            "de jas",
+            "de tas"
+          ],
+          "a": 0,
+          "en": "You wear it under your pants.",
+          "why": {
+            "nl": "onder = under.",
+            "en": "under."
+          }
+        },
+        {
+          "q": "Je draagt ze in je schoenen.",
+          "options": [
+            "de sokken",
+            "de truien",
+            "de rokken"
+          ],
+          "a": 0,
+          "en": "You wear them in your shoes.",
+          "why": {
+            "nl": "Sokken.",
+            "en": "Socks."
+          }
+        },
+        {
+          "q": "Het heeft knopen en een kraag. Mannen dragen het vaak op hun werk.",
+          "options": [
+            "het overhemd",
+            "het hemd",
+            "de rok"
+          ],
+          "a": 0,
+          "en": "It has buttons and a collar. Men often wear it at work.",
+          "why": {
+            "nl": "het overhemd.",
+            "en": "a dress shirt."
+          }
+        },
+        {
+          "q": "Buiten is het koud. Je doet het aan over je trui.",
+          "options": [
+            "de jas",
+            "het T-shirt",
+            "de sok"
+          ],
+          "a": 0,
+          "en": "It's cold outside. You put it on over your sweater.",
+          "why": {
+            "nl": "de jas.",
+            "en": "the coat."
+          }
+        },
+        {
+          "q": "Je laptop, je telefoon en je sleutels gaan erin.",
+          "options": [
+            "de tas",
+            "de broek",
+            "het vest"
+          ],
+          "a": 0,
+          "en": "Your laptop, phone and keys go in it.",
+          "why": {
+            "nl": "de tas.",
+            "en": "the bag."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ een rode jas.",
+          "verb": "hebben",
+          "a": [
+            "heb"
+          ],
+          "en": "I have a red coat.",
+          "why": {
+            "nl": "ik → heb",
+            "en": "ik → heb"
+          }
+        },
+        {
+          "q": "Het meisje ___ nieuwe schoenen.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "The girl has new shoes.",
+          "why": {
+            "nl": "het meisje = zij → heeft",
+            "en": "she → heeft"
+          }
+        },
+        {
+          "q": "Mijn broers ___ geen warme sokken.",
+          "verb": "hebben",
+          "a": [
+            "hebben"
+          ],
+          "en": "My brothers don't have warm socks.",
+          "why": {
+            "nl": "zij → hebben",
+            "en": "they → hebben"
+          }
+        },
+        {
+          "q": "___ jij een warme jas?",
+          "verb": "hebben",
+          "a": [
+            "Heb"
+          ],
+          "en": "Do you have a warm coat?",
+          "why": {
+            "nl": "Vraag: heb jij — zonder t.",
+            "en": "no t."
+          }
+        },
+        {
+          "q": "U ___ een mooie tas.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "You have a nice bag.",
+          "why": {
+            "nl": "u → heeft",
+            "en": "u → heeft"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "truien",
+          "hint": "sweaters"
+        },
+        {
+          "a": "rokken",
+          "hint": "skirts"
+        },
+        {
+          "a": "broeken",
+          "hint": "pants"
+        },
+        {
+          "a": "jassen",
+          "hint": "coats"
+        },
+        {
+          "a": "tassen",
+          "hint": "bags"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're wearing: a blue sweater.",
+          "nl": "Ik heb een blauwe trui aan."
+        },
+        {
+          "prompt": "Ask: Where are my shoes?",
+          "nl": "Waar zijn mijn schoenen?"
+        },
+        {
+          "prompt": "Say: I have a new coat.",
+          "nl": "Ik heb een nieuwe jas."
+        }
+      ]
+    }
+  ]
+}

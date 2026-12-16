@@ -1,0 +1,436 @@
+{
+  "id": "t6-10",
+  "number": "6.10",
+  "nl": "De tijd",
+  "en": "Time: hours, minutes and parts of the day",
+  "goals": [
+    "Know the words: het uur, de minuut, de seconde, het kwartier, het half uur",
+    "Know the parts of the day: de ochtend, de middag, de avond, de nacht",
+    "Ask the time: Hoe laat is het?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de tijd",
+          "en": "the time",
+          "say": "duh TEYT"
+        },
+        {
+          "nl": "de klok",
+          "en": "the clock",
+          "say": "duh KLOK"
+        },
+        {
+          "nl": "het uur",
+          "en": "the hour · o'clock",
+          "say": "ut EWR"
+        },
+        {
+          "nl": "het half uur",
+          "en": "half an hour",
+          "say": "ut HAHLF ewr"
+        },
+        {
+          "nl": "het kwartier",
+          "en": "the quarter of an hour",
+          "say": "ut kvahr-TEER"
+        },
+        {
+          "nl": "de minuut",
+          "en": "the minute",
+          "say": "duh mee-NEWT"
+        },
+        {
+          "nl": "de seconde",
+          "en": "the second",
+          "say": "duh suh-KON-duh"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "the morning",
+          "say": "duh OKH-tunt"
+        },
+        {
+          "nl": "de middag",
+          "en": "the afternoon",
+          "say": "duh MID-dahkh"
+        },
+        {
+          "nl": "de avond",
+          "en": "the evening",
+          "say": "duh AAH-vont"
+        },
+        {
+          "nl": "de nacht",
+          "en": "the night",
+          "say": "duh NAHKHT"
+        },
+        {
+          "nl": "'s nachts",
+          "en": "at night",
+          "say": "SNAHKHTS"
+        },
+        {
+          "nl": "duren · het duurt",
+          "en": "to last · it takes",
+          "say": "DEW-ruh · ut DEWRT"
+        },
+        {
+          "nl": "Hoe laat is het?",
+          "en": "What time is it?",
+          "say": "hoo LAAHT is ut"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het uur, de minuut, de seconde",
+      "en": "Units of time",
+      "paragraphs": [
+        "60 minuten = een uur. 30 minuten = een half uur. 15 minuten = een kwartier (a quarter of an hour). 60 seconden = een minuut.",
+        "Hoe laat is het? = What time is it? Het is acht uur. Note: Dutch says uur after the number, never 'uren': drie uur.",
+        "Dutch timetables, shops and appointments use the 24-hour clock: 20:00 = 8 PM. Often written with a dot: 20.00 uur. The clocks next to each time show the 12-hour version.",
+        "In speech people often use the 12-hour clock and add the part of the day: 7:00 = zeven uur 's ochtends, 19:00 = zeven uur 's avonds.",
+        "duren = to last: De les duurt een uur. Hoe lang duurt de film?"
+      ],
+      "examples": [
+        {
+          "nl": "Het is elf uur.",
+          "en": "It's eleven o'clock."
+        },
+        {
+          "nl": "De film duurt anderhalf uur.",
+          "en": "The movie lasts an hour and a half."
+        },
+        {
+          "nl": "Ik ben er over een kwartier.",
+          "en": "I'll be there in a quarter of an hour."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De dag",
+      "en": "The parts of the day",
+      "paragraphs": [
+        "De ochtend: from 6:00 to 12:00. Ik ontbijt om 9:00 — negen uur 's ochtends.",
+        "De middag: from 12:00 to 18:00. De school is uit om 16:00 — vier uur 's middags.",
+        "De avond: from 18:00 to midnight. Ik kijk tv om 20:00 — acht uur 's avonds.",
+        "De nacht: from midnight to 6:00. Om 4:00 slaapt iedereen — vier uur 's nachts.",
+        "Careful: de middag is the whole afternoon, not just noon. 12:00 is 'twaalf uur 's middags'."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hoe laat?",
+      "en": "What time?",
+      "lines": [
+        {
+          "who": "Bo",
+          "nl": "Lieke, hoe laat is het?",
+          "en": "Lieke, what time is it?"
+        },
+        {
+          "who": "Lieke",
+          "nl": "Het is kwart voor negen. Waarom?",
+          "en": "It's quarter to nine. Why?"
+        },
+        {
+          "who": "Bo",
+          "nl": "De film begint om negen uur!",
+          "en": "The movie starts at nine!"
+        },
+        {
+          "who": "Lieke",
+          "nl": "Nog vijftien minuten. Dat is genoeg.",
+          "en": "Fifteen more minutes. That's enough."
+        },
+        {
+          "who": "Bo",
+          "nl": "Hoe lang duurt de film?",
+          "en": "How long is the movie?"
+        },
+        {
+          "who": "Lieke",
+          "nl": "Twee uur. Om elf uur 's avonds zijn we klaar.",
+          "en": "Two hours. We'll be done at eleven at night."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede antwoord",
+      "en": "Choose the right answer",
+      "items": [
+        {
+          "q": "Hoeveel minuten heeft een kwartier?",
+          "options": [
+            "vijftien",
+            "dertig",
+            "zestig"
+          ],
+          "a": 0,
+          "en": "How many minutes in a quarter of an hour?",
+          "why": {
+            "nl": "15 minuten.",
+            "en": "15 minutes."
+          }
+        },
+        {
+          "q": "Hoeveel minuten heeft een half uur?",
+          "options": [
+            "vijftien",
+            "dertig",
+            "zestig"
+          ],
+          "a": 1,
+          "en": "How many minutes in half an hour?",
+          "why": {
+            "nl": "30 minuten.",
+            "en": "30 minutes."
+          }
+        },
+        {
+          "q": "Hoeveel seconden heeft een minuut?",
+          "options": [
+            "zestig",
+            "honderd",
+            "twaalf"
+          ],
+          "a": 0,
+          "en": "How many seconds in a minute?",
+          "why": {
+            "nl": "60 seconden.",
+            "en": "60 seconds."
+          }
+        },
+        {
+          "q": "Het is 21:00. Is het ochtend, middag, avond of nacht?",
+          "options": [
+            "de ochtend",
+            "de middag",
+            "de avond",
+            "de nacht"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "21:00 = negen uur 's avonds.",
+            "en": "9 PM: evening."
+          }
+        },
+        {
+          "q": "Het is 3:00. Is het ochtend, middag, avond of nacht?",
+          "options": [
+            "de ochtend",
+            "de middag",
+            "de avond",
+            "de nacht"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "3:00 = drie uur 's nachts.",
+            "en": "3 AM: night."
+          }
+        },
+        {
+          "q": "Het is 10:00. Is het ochtend, middag, avond of nacht?",
+          "options": [
+            "de ochtend",
+            "de middag",
+            "de avond",
+            "de nacht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "10:00 = tien uur 's ochtends.",
+            "en": "10 AM: morning."
+          }
+        },
+        {
+          "q": "Het is 15:00. Is het ochtend, middag, avond of nacht?",
+          "options": [
+            "de ochtend",
+            "de middag",
+            "de avond",
+            "de nacht"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "15:00 = drie uur 's middags.",
+            "en": "3 PM: afternoon."
+          }
+        },
+        {
+          "q": "Het is 0:00. Hoe heet dat ook?",
+          "options": [
+            "middernacht",
+            "de middag",
+            "de ochtend"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "0:00 = middernacht (twaalf uur 's nachts).",
+            "en": "Midnight."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik kijk op de ___. Het is vier uur.",
+          "options": [
+            "klok",
+            "tijd",
+            "nacht"
+          ],
+          "a": 0,
+          "en": "I look at the clock. It's four o'clock.",
+          "why": {
+            "nl": "de klok.",
+            "en": "the clock."
+          }
+        },
+        {
+          "q": "De les ___ twee uur.",
+          "options": [
+            "duurt",
+            "laat",
+            "klok"
+          ],
+          "a": 0,
+          "en": "The class lasts two hours.",
+          "why": {
+            "nl": "duren.",
+            "en": "lasts."
+          }
+        },
+        {
+          "q": "Hoe ___ is het? — Zes uur.",
+          "options": [
+            "laat",
+            "lang",
+            "tijd"
+          ],
+          "a": 0,
+          "en": "What time is it? — Six o'clock.",
+          "why": {
+            "nl": "Hoe laat is het?",
+            "en": "What time?"
+          }
+        },
+        {
+          "q": "Ik slaap ___.",
+          "options": [
+            "'s nachts",
+            "de middag",
+            "het kwartier"
+          ],
+          "a": 0,
+          "en": "I sleep at night.",
+          "why": {
+            "nl": "'s nachts.",
+            "en": "at night."
+          }
+        },
+        {
+          "q": "Ik heb geen ___. Ik moet naar mijn werk!",
+          "options": [
+            "tijd",
+            "klok",
+            "uur"
+          ],
+          "a": 0,
+          "en": "I don't have time. I have to go to work!",
+          "why": {
+            "nl": "tijd = time.",
+            "en": "time."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke tijd hoor je?",
+      "en": "Which time do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "zeven uur 's avonds",
+          "options": [
+            "7:00",
+            "19:00",
+            "17:00"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "twee uur 's nachts",
+          "options": [
+            "2:00",
+            "14:00",
+            "12:00"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tien uur 's ochtends",
+          "options": [
+            "10:00",
+            "22:00",
+            "12:00"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "vier uur 's middags",
+          "options": [
+            "4:00",
+            "14:00",
+            "16:00"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "elf uur 's avonds",
+          "options": [
+            "11:00",
+            "23:00",
+            "21:00"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what time it is.",
+          "nl": "Hoe laat is het?"
+        },
+        {
+          "prompt": "Say it's eight in the morning.",
+          "nl": "Het is acht uur 's ochtends."
+        },
+        {
+          "prompt": "Say the class lasts one hour.",
+          "nl": "De les duurt een uur."
+        }
+      ]
+    }
+  ]
+}

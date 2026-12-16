@@ -1,0 +1,451 @@
+{
+  "id": "t6-08",
+  "number": "6.8",
+  "nl": "De rok is kapot",
+  "en": "Returning something broken",
+  "goals": [
+    "Say what's wrong: Er zit een gat in. Hij is kapot.",
+    "Ask to exchange: Kan ik hem ruilen?",
+    "Use even, jammer, dezelfde and een ogenblik"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "kapot",
+          "en": "broken · torn",
+          "say": "kah-POT"
+        },
+        {
+          "nl": "het gat",
+          "en": "the hole",
+          "say": "ut KHAHT"
+        },
+        {
+          "nl": "ruilen · ik ruil",
+          "en": "to exchange · to swap · I exchange",
+          "say": "ROW-luh · ik ROWL"
+        },
+        {
+          "nl": "werken · ik werk",
+          "en": "to work · I work",
+          "say": "VER-kuh · ik VERK"
+        },
+        {
+          "nl": "sturen · ik stuur",
+          "en": "to send · I send",
+          "say": "STEW-ruh · ik STEWR"
+        },
+        {
+          "nl": "dezelfde",
+          "en": "the same",
+          "say": "duh-ZELF-duh"
+        },
+        {
+          "nl": "even",
+          "en": "for a moment · just",
+          "say": "AY-vuh"
+        },
+        {
+          "nl": "jammer",
+          "en": "a pity · too bad",
+          "say": "YAHM-mur"
+        },
+        {
+          "nl": "wel",
+          "en": "(stresses yes: does · is)",
+          "say": "VEL"
+        },
+        {
+          "nl": "heel",
+          "en": "whole · not broken",
+          "say": "HAYL",
+          "note": "also: very"
+        },
+        {
+          "nl": "meenemen · ik neem … mee",
+          "en": "to take along · I take along",
+          "say": "MAY-nay-muh · ik NAYM … MAY"
+        },
+        {
+          "nl": "Een ogenblik, alstublieft.",
+          "en": "Just a moment, please.",
+          "say": "un OH-khun-blik ahl-stew-BLEEFT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Pieter in de winkel",
+      "en": "Pieter at the store",
+      "lines": [
+        {
+          "nl": "Pieter heeft gisteren een trui gekocht. Thuis ziet hij een gat in de mouw.",
+          "en": "Pieter bought a sweater yesterday. At home he sees a hole in the sleeve."
+        },
+        {
+          "nl": "Hij neemt de trui en de bon mee naar de winkel.",
+          "en": "He takes the sweater and the receipt back to the store."
+        },
+        {
+          "who": "Pieter",
+          "nl": "Goedemorgen. Deze trui is kapot. Er zit een gat in. Kan ik hem ruilen?",
+          "en": "Good morning. This sweater is damaged. There's a hole in it. Can I exchange it?"
+        },
+        {
+          "who": "medewerker",
+          "nl": "O, wat vervelend. Heeft u de bon? … Ja. Een ogenblik, alstublieft. Ik kijk even.",
+          "en": "Oh, how annoying. Do you have the receipt? … Yes. Just a moment, please. I'll have a look."
+        },
+        {
+          "who": "medewerker",
+          "nl": "Ik heb dezelfde trui nog in maat L, maar alleen in het grijs. Groen is op.",
+          "en": "I still have the same sweater in size L, but only in gray. Green is sold out."
+        },
+        {
+          "who": "Pieter",
+          "nl": "Jammer, ik vind groen mooier. Kan ik ook mijn geld terugkrijgen?",
+          "en": "Too bad, I like green better. Can I get my money back too?"
+        },
+        {
+          "who": "medewerker",
+          "nl": "Dat kan wel. Of ik kijk even in onze andere winkel. Dan sturen ze een groene naar u.",
+          "en": "That's possible. Or I'll have a quick look at our other store. Then they'll send you a green one."
+        },
+        {
+          "who": "Pieter",
+          "nl": "Ja, graag! Dan wacht ik.",
+          "en": "Yes, please! Then I'll wait."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Kapot of heel?",
+      "en": "Broken or whole",
+      "paragraphs": [
+        "kapot = broken, torn, not working: De telefoon is kapot. De rok is kapot. The opposite is heel: De rok is weer heel.",
+        "Er zit een gat in = There's a hole in it.",
+        "even softens a request: Ik kijk even. Mag ik even …? It makes things sound quick and friendly.",
+        "wel answers 'no' with 'yes it is/does': Dat kan niet. — Dat kan wél! Also: Het kan wel (it is possible).",
+        "Always keep the receipt (de bon) if you might want to exchange something. Many shops exchange with the receipt — ask the shop what its rules are.",
+        "meenemen splits: Ik neem de bon mee. Neem je de trui mee?"
+      ],
+      "examples": [
+        {
+          "nl": "Mijn fiets is kapot.",
+          "en": "My bike is broken."
+        },
+        {
+          "nl": "Kan ik deze broek ruilen?",
+          "en": "Can I exchange these pants?"
+        },
+        {
+          "nl": "Wat jammer!",
+          "en": "What a pity!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De trui van Pieter heeft een gat.",
+          "a": true,
+          "en": "Pieter's sweater has a hole.",
+          "why": {
+            "nl": "Ja, in de mouw.",
+            "en": "Yes, in the sleeve."
+          }
+        },
+        {
+          "q": "Pieter heeft de bon niet.",
+          "a": false,
+          "en": "Pieter doesn't have the receipt.",
+          "why": {
+            "nl": "Nee, hij neemt de bon mee.",
+            "en": "He brings it."
+          }
+        },
+        {
+          "q": "In de winkel is de trui er nog in het groen.",
+          "a": false,
+          "en": "The shop still has the sweater in green.",
+          "why": {
+            "nl": "Nee, alleen in het grijs.",
+            "en": "No, only gray."
+          }
+        },
+        {
+          "q": "Pieter vindt groen mooier dan grijs.",
+          "a": true,
+          "en": "Pieter likes green better than gray.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Pieter neemt de grijze trui mee.",
+          "a": false,
+          "en": "Pieter takes the gray sweater.",
+          "why": {
+            "nl": "Nee, hij wacht op een groene.",
+            "en": "No, he waits for a green one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik kan niet bellen. Mijn telefoon is …",
+          "options": [
+            "kapot",
+            "heel",
+            "even"
+          ],
+          "a": 0,
+          "en": "I can't call. My phone is …",
+          "why": {
+            "nl": "kapot = broken.",
+            "en": "broken."
+          }
+        },
+        {
+          "q": "De broek is te klein. Ik wil hem …",
+          "options": [
+            "ruilen",
+            "sturen",
+            "werken"
+          ],
+          "a": 0,
+          "en": "The pants are too small. I want to exchange them.",
+          "why": {
+            "nl": "ruilen = exchange.",
+            "en": "exchange."
+          }
+        },
+        {
+          "q": "Er zit een ___ in mijn sok.",
+          "options": [
+            "gat",
+            "bon",
+            "ogenblik"
+          ],
+          "a": 0,
+          "en": "There's a hole in my sock.",
+          "why": {
+            "nl": "een gat = a hole.",
+            "en": "a hole."
+          }
+        },
+        {
+          "q": "Ik ___ een kaart naar mijn oma.",
+          "options": [
+            "stuur",
+            "ruil",
+            "werk"
+          ],
+          "a": 0,
+          "en": "I'm sending a card to my grandma.",
+          "why": {
+            "nl": "sturen = send.",
+            "en": "send."
+          }
+        },
+        {
+          "q": "Jij hebt een blauwe tas en ik ook! We hebben ___ tas.",
+          "options": [
+            "dezelfde",
+            "jammer",
+            "even"
+          ],
+          "a": 0,
+          "en": "You have a blue bag and so do I! We have the same bag.",
+          "why": {
+            "nl": "dezelfde = the same.",
+            "en": "the same."
+          }
+        },
+        {
+          "q": "Je kunt niet komen? Wat …!",
+          "options": [
+            "jammer",
+            "heel",
+            "kapot"
+          ],
+          "a": 0,
+          "en": "You can't come? What a pity!",
+          "why": {
+            "nl": "jammer = a pity.",
+            "en": "a pity."
+          }
+        },
+        {
+          "q": "Mijn zus ___ in een ziekenhuis.",
+          "options": [
+            "werkt",
+            "ruilt",
+            "stuurt"
+          ],
+          "a": 0,
+          "en": "My sister works at a hospital.",
+          "why": {
+            "nl": "werken = to work.",
+            "en": "work."
+          }
+        },
+        {
+          "q": "Wacht ___, ik kom eraan!",
+          "options": [
+            "even",
+            "jammer",
+            "heel"
+          ],
+          "a": 0,
+          "en": "Wait a moment, I'm coming!",
+          "why": {
+            "nl": "even = for a moment.",
+            "en": "a moment."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de schoenen.",
+          "verb": "ruilen",
+          "a": [
+            "ruil"
+          ],
+          "en": "I'm exchanging the shoes.",
+          "why": {
+            "nl": "ik → ruil",
+            "en": "ik → ruil"
+          }
+        },
+        {
+          "q": "De winkel ___ de jas naar mijn huis.",
+          "verb": "sturen",
+          "a": [
+            "stuurt"
+          ],
+          "en": "The store sends the coat to my house.",
+          "why": {
+            "nl": "de winkel = hij → stuur + t",
+            "en": "it → stuurt"
+          }
+        },
+        {
+          "q": "Hij ___ een paraplu mee.",
+          "verb": "meenemen",
+          "a": [
+            "neemt"
+          ],
+          "en": "He takes an umbrella along.",
+          "why": {
+            "nl": "hij neemt … mee",
+            "en": "neemt … mee"
+          }
+        },
+        {
+          "q": "Wij ___ in de winkel.",
+          "verb": "werken",
+          "a": [
+            "werken"
+          ],
+          "en": "We work in the shop.",
+          "why": {
+            "nl": "wij → werken",
+            "en": "wij → werken"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "kan",
+            "ik",
+            "deze",
+            "trui",
+            "ruilen"
+          ],
+          "a": [
+            "Kan ik deze trui ruilen?"
+          ],
+          "en": "Can I exchange this sweater?"
+        },
+        {
+          "words": [
+            "er",
+            "zit",
+            "een",
+            "gat",
+            "in"
+          ],
+          "a": [
+            "Er zit een gat in."
+          ],
+          "en": "There's a hole in it."
+        },
+        {
+          "words": [
+            "ik",
+            "neem",
+            "de",
+            "bon",
+            "mee"
+          ],
+          "a": [
+            "Ik neem de bon mee."
+          ],
+          "en": "I'm bringing the receipt."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say the skirt is torn.",
+          "nl": "De rok is kapot."
+        },
+        {
+          "prompt": "Ask if you can exchange it.",
+          "nl": "Kan ik hem ruilen?"
+        },
+        {
+          "prompt": "Say: what a pity!",
+          "nl": "Wat jammer!"
+        }
+      ]
+    }
+  ]
+}

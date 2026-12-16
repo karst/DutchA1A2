@@ -6,7 +6,7 @@
     { "id": 3, "nl": "Wonen",           "en": "Living",         "lessons": 13 },
     { "id": 4, "nl": "Eten en drinken", "en": "Food and drink", "lessons": 15 },
     { "id": 5, "nl": "De dokter",       "en": "The doctor",     "lessons": 14 },
-    { "id": 6, "nl": "De kleren",       "en": "Clothes",        "lessons": 15 },
+    { "id": 6, "nl": "Kleding",         "en": "Clothes",        "lessons": 15 },
     { "id": 7, "nl": "Reizen",          "en": "Travel",         "lessons": 13 },
     { "id": 8, "nl": "Vrije tijd",      "en": "Free time",      "lessons": 13 }
   ]

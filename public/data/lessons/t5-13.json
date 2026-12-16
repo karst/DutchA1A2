@@ -1,0 +1,333 @@
+{
+  "id": "t5-13",
+  "number": "5.13",
+  "nl": "Waarom?",
+  "en": "Asking why: waarom … ? want …",
+  "goals": [
+    "Ask with waarom",
+    "Answer with want + a normal sentence",
+    "Use all question words: wie, wat, waar, hoeveel, wanneer, waarom"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "waarom",
+          "en": "why",
+          "say": "vaah-ROM"
+        },
+        {
+          "nl": "want",
+          "en": "because",
+          "say": "VAHNT"
+        },
+        {
+          "nl": "wie",
+          "en": "who",
+          "say": "VEE"
+        },
+        {
+          "nl": "wat",
+          "en": "what",
+          "say": "VAHT"
+        },
+        {
+          "nl": "waar",
+          "en": "where",
+          "say": "VAAHR"
+        },
+        {
+          "nl": "hoeveel",
+          "en": "how many · how much",
+          "say": "hoo-VAYL"
+        },
+        {
+          "nl": "wanneer",
+          "en": "when",
+          "say": "vahn-NAYR"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vraagwoorden",
+      "en": "Question words",
+      "paragraphs": [
+        "You know wie, wat, waar, hoeveel and wanneer from Thema 1 and 2. The question word comes first, then the verb: Wanneer kom je?",
+        "waarom = why. Waarom ga je naar de dokter?",
+        "Answer with want (because) + a normal sentence: Ik ga naar de dokter, want ik ben ziek. After want the verb stays in second place: want ik ben …",
+        "Short answer is fine too: Waarom? — Ik ben ziek."
+      ],
+      "table": [
+        [
+          "vraag · question",
+          "antwoord · answer"
+        ],
+        [
+          "Wie is jouw huisarts?",
+          "Dokter Visser."
+        ],
+        [
+          "Wat eet je vanavond?",
+          "Pasta met groente."
+        ],
+        [
+          "Waar woont Mees?",
+          "In Utrecht."
+        ],
+        [
+          "Hoeveel kinderen heb je?",
+          "Ik heb twee kinderen."
+        ],
+        [
+          "Wanneer is je verjaardag?",
+          "Op 14 juni."
+        ],
+        [
+          "Waarom blijf je thuis?",
+          "Ik blijf thuis, want ik heb griep."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk vraagwoord?",
+      "en": "Which question word?",
+      "items": [
+        {
+          "q": "___ belt er? — Mijn moeder.",
+          "options": [
+            "Wie",
+            "Wat",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "Who's calling? — My mother.",
+          "why": {
+            "nl": "Een persoon: wie.",
+            "en": "A person: wie."
+          }
+        },
+        {
+          "q": "___ is de drogist? — In de Kerkstraat.",
+          "options": [
+            "Waar",
+            "Wanneer",
+            "Hoeveel"
+          ],
+          "a": 0,
+          "en": "Where's the drugstore? — On Kerkstraat.",
+          "why": {
+            "nl": "Een plek: waar.",
+            "en": "A place: waar."
+          }
+        },
+        {
+          "q": "___ drink je? — Thee met citroen.",
+          "options": [
+            "Wat",
+            "Wie",
+            "Waarom"
+          ],
+          "a": 0,
+          "en": "What are you drinking?",
+          "why": {
+            "nl": "wat.",
+            "en": "wat."
+          }
+        },
+        {
+          "q": "___ draag je een jas? — Het is koud.",
+          "options": [
+            "Waarom",
+            "Waar",
+            "Wie"
+          ],
+          "a": 0,
+          "en": "Why are you wearing a coat? — It's cold.",
+          "why": {
+            "nl": "Een reden: waarom.",
+            "en": "A reason: waarom."
+          }
+        },
+        {
+          "q": "___ broers heb je? — Drie.",
+          "options": [
+            "Hoeveel",
+            "Wanneer",
+            "Wat"
+          ],
+          "a": 0,
+          "en": "How many brothers do you have?",
+          "why": {
+            "nl": "Een getal: hoeveel.",
+            "en": "A number: hoeveel."
+          }
+        },
+        {
+          "q": "___ is de les? — Op dinsdag.",
+          "options": [
+            "Wanneer",
+            "Waar",
+            "Waarom"
+          ],
+          "a": 0,
+          "en": "When is the class? — On Tuesday.",
+          "why": {
+            "nl": "Een dag: wanneer.",
+            "en": "A day: wanneer."
+          }
+        },
+        {
+          "q": "___ kost de zalf? — Zes euro.",
+          "options": [
+            "Hoeveel",
+            "Wie",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "How much is the ointment?",
+          "why": {
+            "nl": "Een prijs: hoeveel.",
+            "en": "A price: hoeveel."
+          }
+        },
+        {
+          "q": "___ lach je? — De film is grappig.",
+          "options": [
+            "Waarom",
+            "Wanneer",
+            "Wat"
+          ],
+          "a": 0,
+          "en": "Why are you laughing?",
+          "why": {
+            "nl": "waarom.",
+            "en": "waarom."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Maak de zin af",
+      "en": "Finish the sentence",
+      "items": [
+        {
+          "q": "Ik open het raam, want …",
+          "options": [
+            "het is warm.",
+            "is het warm.",
+            "warm het is."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone volgorde: het is.",
+            "en": "want + normal order."
+          }
+        },
+        {
+          "q": "Ik koop een nieuwe fiets, want …",
+          "options": [
+            "mijn oude fiets is kapot.",
+            "is mijn oude fiets kapot.",
+            "kapot mijn oude fiets is."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want mijn oude fiets is …",
+            "en": "normal order."
+          }
+        },
+        {
+          "q": "Hij blijft thuis, want …",
+          "options": [
+            "hij heeft griep.",
+            "heeft hij griep.",
+            "griep hij heeft."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want hij heeft …",
+            "en": "want hij heeft …"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "waarom",
+            "ben",
+            "je",
+            "zo",
+            "moe"
+          ],
+          "a": [
+            "Waarom ben je zo moe?"
+          ],
+          "en": "Why are you so tired?"
+        },
+        {
+          "words": [
+            "ik",
+            "ga",
+            "slapen",
+            "want",
+            "ik",
+            "ben",
+            "moe"
+          ],
+          "a": [
+            "Ik ga slapen, want ik ben moe."
+          ],
+          "en": "I'm going to sleep, because I'm tired."
+        },
+        {
+          "words": [
+            "wanneer",
+            "is",
+            "je",
+            "afspraak"
+          ],
+          "a": [
+            "Wanneer is je afspraak?"
+          ],
+          "en": "When is your appointment?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask a friend why they're laughing.",
+          "nl": "Waarom lach je?"
+        },
+        {
+          "prompt": "Say you're staying home because you're sick.",
+          "nl": "Ik blijf thuis, want ik ben ziek."
+        },
+        {
+          "prompt": "Ask: Who is your family doctor?",
+          "nl": "Wie is je huisarts?"
+        }
+      ]
+    }
+  ]
+}

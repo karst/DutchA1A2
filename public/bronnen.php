@@ -34,7 +34,7 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium"><i>TaalCompleet A1 — Nederlands voor anderstaligen</i></b>
             <span class="body-medium">KleurRijker B.V., 2016 · ISBN 978-94-90807-22-1 · <a href="https://www.taalcompleet.nl/" rel="noopener">taalcompleet.nl</a></span>
-            <span class="body-medium en">The order of themes and topics in Thema 1–4, the general approach (from level 0 to A1), and the outline of eight themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
+            <span class="body-medium en">The order of themes and topics in Thema 1–6, the general approach (from level 0 to A1), and the outline of eight themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
           </li>
           <li class="card">
             <b class="title-medium">nt2taalmenu.nl</b>
@@ -50,6 +50,16 @@ page_start('Bronnen · Sources', [
             <b class="title-medium">inburgering.org</b>
             <span class="body-medium"><a href="https://inburgering.org/nl/inburgering-a2" rel="noopener">inburgering.org</a> · exam-practice site, not official</span>
             <span class="body-medium en">The pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the pass mark of our toetsen at 72%. DUO sets the real cut-off for each exam version.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Thuisarts.nl and Rijksoverheid — health care</b>
+            <span class="body-medium"><a href="https://www.thuisarts.nl/dutch-healthcare/in-case-of-emergency" rel="noopener">thuisarts.nl</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/geneesmiddelen/waar-kan-ik-medicijnen-kopen" rel="noopener">rijksoverheid.nl</a></span>
+            <span class="body-medium en">For Thema 5: when to call 112, your family doctor or the huisartsenpost, and where you can buy medicine with and without a prescription.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Rijksoverheid — shop opening hours</b>
+            <span class="body-medium"><a href="https://www.rijksoverheid.nl/onderwerpen/ondernemen-en-innovatie/vraag-en-antwoord/wat-zijn-de-openingstijden-voor-winkels-op-doordeweekse-dagen-en-op-zaterdag" rel="noopener">rijksoverheid.nl</a></span>
+            <span class="body-medium en">For Thema 6: the Winkeltijdenwet (shops may open 6:00–22:00 on weekdays and Saturday; Sunday opening is decided by each municipality).</span>
           </li>
           <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>

@@ -1,0 +1,431 @@
+{
+  "id": "t5-07",
+  "number": "5.7",
+  "nl": "Naar de dokter",
+  "en": "Going to the doctor",
+  "goals": [
+    "Say what's wrong: Ik ben ziek. Ik heb last van mijn buik.",
+    "Use -pijn words: hoofdpijn, buikpijn, rugpijn",
+    "Understand where you get medicine: de apotheek"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "ziek",
+          "en": "sick · ill",
+          "say": "ZEEK"
+        },
+        {
+          "nl": "de dokter",
+          "en": "the doctor",
+          "say": "duh DOK-tur"
+        },
+        {
+          "nl": "het probleem",
+          "en": "the problem",
+          "say": "ut proh-BLAYM"
+        },
+        {
+          "nl": "last hebben van",
+          "en": "to be bothered by · to have trouble with",
+          "say": "LAHST HEB-buh vahn"
+        },
+        {
+          "nl": "de hoofdpijn",
+          "en": "the headache",
+          "say": "duh HOHFT-peyn"
+        },
+        {
+          "nl": "de buikpijn",
+          "en": "the stomachache",
+          "say": "duh BOWK-peyn"
+        },
+        {
+          "nl": "het medicijn · de medicijnen",
+          "en": "the medicine · medicines",
+          "say": "ut may-dee-SEYN · duh may-dee-SEY-nuh"
+        },
+        {
+          "nl": "nodig hebben",
+          "en": "to need",
+          "say": "NOH-dukh HEB-buh"
+        },
+        {
+          "nl": "halen · ik haal",
+          "en": "to get · to fetch · I get",
+          "say": "HAAH-luh · ik HAAHL"
+        },
+        {
+          "nl": "de apotheek",
+          "en": "the pharmacy",
+          "say": "duh ah-poh-TAYK"
+        },
+        {
+          "nl": "het ziekenhuis",
+          "en": "the hospital",
+          "say": "ut ZEE-kuh-hows"
+        },
+        {
+          "nl": "ander · andere",
+          "en": "other · different",
+          "say": "AHN-dur · AHN-duh-ruh"
+        },
+        {
+          "nl": "soms",
+          "en": "sometimes",
+          "say": "SOMS"
+        },
+        {
+          "nl": "bijvoorbeeld",
+          "en": "for example",
+          "say": "bey-VOHR-baylt"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Iris is ziek",
+      "en": "Iris is sick",
+      "lines": [
+        {
+          "nl": "Iris is ziek. Ze heeft al een week last van haar buik.",
+          "en": "Iris is sick. Her stomach has been bothering her for a week."
+        },
+        {
+          "nl": "Ze maakt een afspraak met de huisarts.",
+          "en": "She makes an appointment with the doctor."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Goedemiddag. Wat is het probleem?",
+          "en": "Good afternoon. What's the problem?"
+        },
+        {
+          "who": "Iris",
+          "nl": "Ik heb buikpijn. En soms heb ik ook hoofdpijn.",
+          "en": "I have a stomachache. And sometimes I have a headache too."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Eet u goed? En drinkt u genoeg water?",
+          "en": "Are you eating well? And drinking enough water?"
+        },
+        {
+          "who": "Iris",
+          "nl": "Nee, niet zo goed.",
+          "en": "No, not very well."
+        },
+        {
+          "who": "huisarts",
+          "nl": "U krijgt een medicijn. U kunt het halen bij de apotheek.",
+          "en": "You'll get a medicine. You can pick it up at the pharmacy."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Is het na een week niet beter? Dan stuur ik u naar een andere dokter in het ziekenhuis.",
+          "en": "If it isn't better after a week, I'll send you to another doctor at the hospital."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik heb last van mijn buik",
+      "en": "Saying what's wrong",
+      "paragraphs": [
+        "Three ways to say the same: Ik heb last van mijn buik. Ik heb pijn in mijn buik. Ik heb buikpijn.",
+        "Stick pijn after the body part: hoofdpijn, buikpijn, rugpijn, nekpijn, keelpijn, kiespijn (toothache).",
+        "The huisarts sends you to a specialist in the hospital only when it's needed — you don't go straight to the hospital yourself (except in an emergency).",
+        "Medicine on a prescription is only sold at de apotheek (the pharmacy). More in 5.12.",
+        "ander/andere: een andere dokter (de-word), een ander boek (het-word)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik ben ziek.",
+          "en": "I'm sick."
+        },
+        {
+          "nl": "Ik heb last van mijn knie.",
+          "en": "My knee is bothering me."
+        },
+        {
+          "nl": "Ik heb soms hoofdpijn.",
+          "en": "I sometimes have a headache."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Iris heeft last van haar buik.",
+          "a": true,
+          "en": "Iris's stomach is bothering her.",
+          "why": {
+            "nl": "Ja, al een week.",
+            "en": "Yes, for a week."
+          }
+        },
+        {
+          "q": "Iris heeft altijd hoofdpijn.",
+          "a": false,
+          "en": "Iris always has a headache.",
+          "why": {
+            "nl": "Nee, soms.",
+            "en": "No, sometimes."
+          }
+        },
+        {
+          "q": "Iris drinkt genoeg water.",
+          "a": false,
+          "en": "Iris drinks enough water.",
+          "why": {
+            "nl": "Nee: 'niet zo goed'.",
+            "en": "No, not very well."
+          }
+        },
+        {
+          "q": "Iris haalt het medicijn bij de apotheek.",
+          "a": true,
+          "en": "Iris picks up the medicine at the pharmacy.",
+          "why": {
+            "nl": "Ja, bij de apotheek.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Iris gaat nu naar het ziekenhuis.",
+          "a": false,
+          "en": "Iris is going to the hospital now.",
+          "why": {
+            "nl": "Nee, alleen als het na een week niet beter is.",
+            "en": "Only if it isn't better after a week."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin betekent bijna hetzelfde?",
+      "en": "Which sentence means almost the same?",
+      "items": [
+        {
+          "q": "Mijn schouder doet pijn.",
+          "options": [
+            "Ik heb last van mijn schouder.",
+            "Ik heb een andere schouder."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "last hebben van ≈ pijn hebben.",
+            "en": "≈ pain."
+          }
+        },
+        {
+          "q": "Wim heeft rugpijn.",
+          "options": [
+            "Wim heeft pijn in zijn rug.",
+            "Wim heeft een rug."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rugpijn = pijn in je rug.",
+            "en": "Pain in your back."
+          }
+        },
+        {
+          "q": "Ik ben niet ziek.",
+          "options": [
+            "Ik ben gezond.",
+            "Ik ben soms ziek."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gezond = niet ziek.",
+            "en": "healthy = not sick."
+          }
+        },
+        {
+          "q": "Ik eet graag groente, bijvoorbeeld wortels.",
+          "options": [
+            "Wortels vind ik lekker.",
+            "Ik eet geen wortels."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bijvoorbeeld = for example.",
+            "en": "for example."
+          }
+        },
+        {
+          "q": "Ik ga brood halen.",
+          "options": [
+            "Ik ga brood kopen en mee naar huis nemen.",
+            "Ik ga brood eten."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "halen = gaan en meenemen.",
+            "en": "fetch = go and get it."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Je haalt medicijnen bij de …",
+          "options": [
+            "apotheek",
+            "slager",
+            "bakker"
+          ],
+          "a": 0,
+          "en": "You get medicine at the …",
+          "why": {
+            "nl": "Medicijnen: de apotheek.",
+            "en": "Medicine: the pharmacy."
+          }
+        },
+        {
+          "q": "Ik heb koorts en hoofdpijn. Ik ben …",
+          "options": [
+            "ziek",
+            "soms",
+            "ander"
+          ],
+          "a": 0,
+          "en": "I have a fever and a headache. I'm …",
+          "why": {
+            "nl": "ziek = sick.",
+            "en": "sick."
+          }
+        },
+        {
+          "q": "Ik eet ___ vis, maar niet vaak.",
+          "options": [
+            "soms",
+            "ziek",
+            "ander"
+          ],
+          "a": 0,
+          "en": "I sometimes eat fish, but not often.",
+          "why": {
+            "nl": "soms = sometimes.",
+            "en": "sometimes."
+          }
+        },
+        {
+          "q": "Mijn computer is kapot. Dat is een groot …",
+          "options": [
+            "probleem",
+            "medicijn",
+            "ziekenhuis"
+          ],
+          "a": 0,
+          "en": "My computer is broken. That's a big problem.",
+          "why": {
+            "nl": "het probleem.",
+            "en": "the problem."
+          }
+        },
+        {
+          "q": "Hij heeft een operatie in het …",
+          "options": [
+            "ziekenhuis",
+            "apotheek",
+            "probleem"
+          ],
+          "a": 0,
+          "en": "He's having an operation in the …",
+          "why": {
+            "nl": "Operaties: in het ziekenhuis.",
+            "en": "Operations: the hospital."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "last",
+            "van",
+            "mijn",
+            "knie"
+          ],
+          "a": [
+            "Ik heb last van mijn knie."
+          ],
+          "en": "My knee is bothering me."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "soms",
+            "hoofdpijn"
+          ],
+          "a": [
+            "Ik heb soms hoofdpijn."
+          ],
+          "en": "I sometimes have a headache."
+        },
+        {
+          "words": [
+            "waar",
+            "is",
+            "de",
+            "apotheek"
+          ],
+          "a": [
+            "Waar is de apotheek?"
+          ],
+          "en": "Where is the pharmacy?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're sick.",
+          "nl": "Ik ben ziek."
+        },
+        {
+          "prompt": "Say your back is bothering you.",
+          "nl": "Ik heb last van mijn rug."
+        },
+        {
+          "prompt": "Say you have a stomachache.",
+          "nl": "Ik heb buikpijn."
+        },
+        {
+          "prompt": "Say you're coming to pick up your medicine.",
+          "nl": "Ik kom mijn medicijnen halen."
+        }
+      ]
+    }
+  ]
+}

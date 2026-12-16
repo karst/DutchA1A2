@@ -1,0 +1,381 @@
+{
+  "id": "t5-04",
+  "number": "5.4",
+  "nl": "Voet – voeten, lip – lippen",
+  "en": "Plurals with -en (1): short vowels",
+  "goals": [
+    "Make the plural with -en: één voet, twee voeten",
+    "Double the consonant after a short vowel: één lip, twee lippen",
+    "Know that plural words always take de"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het enkelvoud",
+          "en": "the singular (one)",
+          "say": "ut EN-kul-vowt"
+        },
+        {
+          "nl": "het meervoud",
+          "en": "the plural (more)",
+          "say": "ut MAYR-vowt"
+        },
+        {
+          "nl": "de klinker",
+          "en": "the vowel",
+          "say": "duh KLIN-kur"
+        },
+        {
+          "nl": "de medeklinker",
+          "en": "the consonant",
+          "say": "duh MAY-duh-klin-kur"
+        },
+        {
+          "nl": "kort",
+          "en": "short",
+          "say": "KORT"
+        },
+        {
+          "nl": "het mes · de messen",
+          "en": "the knife · the knives",
+          "say": "ut MES · duh MES-suh"
+        },
+        {
+          "nl": "de kop · de koppen",
+          "en": "the cup (mug) · the cups",
+          "say": "duh KOP · duh KOP-puh"
+        },
+        {
+          "nl": "de bel · de bellen",
+          "en": "the bell · the bells",
+          "say": "duh BEL · duh BEL-luh"
+        },
+        {
+          "nl": "de zus · de zussen",
+          "en": "the sister · the sisters",
+          "say": "duh ZUHS · duh ZUHS-suh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het meervoud met -en",
+      "en": "The plural with -en",
+      "paragraphs": [
+        "One thing is enkelvoud (singular); two or more is meervoud (plural). Most words get -en: de arm → de armen, de deur → de deuren, de vork → de vorken.",
+        "Short vowel + one consonant at the end? Write that consonant twice: de lip → de lippen, het mes → de messen, de kop → de koppen, de bel → de bellen.",
+        "Why? Remember 4.14: ko-pen would have a long o (and it's a different word: kopen = to buy!). The double p keeps the o short: kop-pen.",
+        "Plural words always take de: het mes → de messen, het kind → de kinderen.",
+        "Already two consonants? Nothing to double: de hand → de handen, de tand → de tanden."
+      ],
+      "examples": [
+        {
+          "nl": "één arm – twee armen",
+          "en": "one arm – two arms"
+        },
+        {
+          "nl": "één lip – twee lippen",
+          "en": "one lip – two lips"
+        },
+        {
+          "nl": "één mes – zes messen",
+          "en": "one knife – six knives"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Eén of meer?",
+      "en": "One or more?",
+      "items": [
+        {
+          "q": "de handen",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "handen = meer dan één hand.",
+            "en": "More than one hand."
+          }
+        },
+        {
+          "q": "de mond",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de mond: één.",
+            "en": "One mouth."
+          }
+        },
+        {
+          "q": "de vorken",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "vorken: -en = meervoud.",
+            "en": "-en: plural."
+          }
+        },
+        {
+          "q": "de kin",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de kin: één.",
+            "en": "One chin."
+          }
+        },
+        {
+          "q": "de knieën",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "knieën: twee knieën.",
+            "en": "Two knees."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "items": [
+        {
+          "q": "één glas – zes …",
+          "options": [
+            "glasen",
+            "glazen",
+            "glassen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een uitzondering: glazen (de a wordt lang!). Leer dit woord apart.",
+            "en": "An exception: glazen. Learn it separately."
+          }
+        },
+        {
+          "q": "één vork – vier …",
+          "options": [
+            "vorken",
+            "vorkken",
+            "vorks"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rk: al twee medeklinkers.",
+            "en": "rk: nothing to double."
+          }
+        },
+        {
+          "q": "één kop – twee …",
+          "options": [
+            "kopen",
+            "koppen",
+            "kops"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Korte o: dubbele p. (kopen = to buy!)",
+            "en": "Short o: double p."
+          }
+        },
+        {
+          "q": "één bel – drie …",
+          "options": [
+            "belen",
+            "bellen",
+            "bels"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Korte e: dubbele l.",
+            "en": "Short e: double l."
+          }
+        },
+        {
+          "q": "één mes – vijf …",
+          "options": [
+            "messen",
+            "mesen",
+            "mezen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Korte e: dubbele s.",
+            "en": "Short e: double s."
+          }
+        },
+        {
+          "q": "één pot – acht …",
+          "options": [
+            "poten",
+            "potten",
+            "pots"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Korte o: dubbele t.",
+            "en": "Short o: double t."
+          }
+        },
+        {
+          "q": "één stad – twee …",
+          "options": [
+            "staden",
+            "steden",
+            "stadden"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een uitzondering: steden. Leer dit woord apart.",
+            "en": "An exception: steden."
+          }
+        },
+        {
+          "q": "één wolk – tien …",
+          "options": [
+            "wolken",
+            "wolkken",
+            "wolks"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "lk: niets dubbel.",
+            "en": "lk: nothing to double."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Eén of meer?",
+      "en": "One or more?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "de koppen",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de vinger",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de armen",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de zussen",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "het mes",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de lippen",
+          "options": [
+            "één · one",
+            "meer · more"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "armen",
+          "hint": "arms"
+        },
+        {
+          "a": "lippen",
+          "hint": "lips"
+        },
+        {
+          "a": "messen",
+          "hint": "knives"
+        },
+        {
+          "a": "tanden",
+          "hint": "teeth"
+        },
+        {
+          "a": "koppen",
+          "hint": "cups"
+        },
+        {
+          "a": "zussen",
+          "hint": "sisters"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I have two sisters.",
+          "nl": "Ik heb twee zussen."
+        },
+        {
+          "prompt": "Say: one cup, two cups.",
+          "nl": "één kop, twee koppen"
+        },
+        {
+          "prompt": "Say: one knife, five knives.",
+          "nl": "één mes, vijf messen"
+        }
+      ]
+    }
+  ]
+}

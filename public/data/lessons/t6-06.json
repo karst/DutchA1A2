@@ -1,0 +1,368 @@
+{
+  "id": "t6-06",
+  "number": "6.6",
+  "nl": "Welk? Welke?",
+  "en": "Which? welk and welke",
+  "goals": [
+    "Ask with welk + het-word: Welk vest?",
+    "Ask with welke + de-word or plural: Welke jas? Welke schoenen?",
+    "Answer: Ik wil de rode."
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "welk",
+          "en": "which (+ het-word)",
+          "say": "VELK"
+        },
+        {
+          "nl": "welke",
+          "en": "which (+ de-word · plural)",
+          "say": "VEL-kuh"
+        },
+        {
+          "nl": "kiezen · ik kies",
+          "en": "to choose · I choose",
+          "say": "KEE-zuh · ik KEES"
+        },
+        {
+          "nl": "liever",
+          "en": "rather · prefer",
+          "say": "LEE-vur"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Welk of welke?",
+      "en": "Which: welk or welke",
+      "paragraphs": [
+        "You know wie, wat, waar, hoeveel, wanneer and waarom. welk/welke = which: you choose from a few things.",
+        "welke + de-word: Welke jas? Welke broek? Welke kleur?",
+        "welk + het-word: Welk vest? Welk T-shirt? Welk jaar?",
+        "welke + every plural: Welke schoenen? Welke sokken? (plurals are always de!)",
+        "Answer without repeating the word: Welke jas wil je? — De lange. / Welk vest? — Het blauwe."
+      ],
+      "table": [
+        [
+          "vraag · question",
+          "antwoord · answer"
+        ],
+        [
+          "Welke tas is van jou?",
+          "De bruine tas is van mij."
+        ],
+        [
+          "Welk overhemd draag je?",
+          "Het witte."
+        ],
+        [
+          "Welke schoenen koop je?",
+          "Ik koop de zwarte schoenen."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk of welke?",
+      "en": "welk or welke?",
+      "items": [
+        {
+          "q": "___ jas is van jou?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 1,
+          "en": "Which coat is yours?",
+          "why": {
+            "nl": "de jas → welke.",
+            "en": "de-word → welke."
+          }
+        },
+        {
+          "q": "___ T-shirt neem je?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 0,
+          "en": "Which T-shirt are you taking?",
+          "why": {
+            "nl": "het T-shirt → welk.",
+            "en": "het-word → welk."
+          }
+        },
+        {
+          "q": "___ sokken zijn schoon?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 1,
+          "en": "Which socks are clean?",
+          "why": {
+            "nl": "Meervoud → welke.",
+            "en": "Plural → welke."
+          }
+        },
+        {
+          "q": "___ dag ben je vrij?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 1,
+          "en": "Which day are you off?",
+          "why": {
+            "nl": "de dag → welke.",
+            "en": "welke."
+          }
+        },
+        {
+          "q": "___ huis is van jullie?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 0,
+          "en": "Which house is yours?",
+          "why": {
+            "nl": "het huis → welk.",
+            "en": "welk."
+          }
+        },
+        {
+          "q": "___ kleur vind je mooi?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 1,
+          "en": "Which color do you like?",
+          "why": {
+            "nl": "de kleur → welke.",
+            "en": "welke."
+          }
+        },
+        {
+          "q": "___ boek lees je?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 0,
+          "en": "Which book are you reading?",
+          "why": {
+            "nl": "het boek → welk.",
+            "en": "welk."
+          }
+        },
+        {
+          "q": "___ kinderen spelen buiten?",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 1,
+          "en": "Which children are playing outside?",
+          "why": {
+            "nl": "Meervoud → welke.",
+            "en": "welke."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk vraagwoord?",
+      "en": "Which question word?",
+      "items": [
+        {
+          "q": "___ draagt een hoed? — Mijn oom.",
+          "options": [
+            "Wie",
+            "Welke",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "Who's wearing a hat? — My uncle.",
+          "why": {
+            "nl": "Een persoon: wie.",
+            "en": "wie."
+          }
+        },
+        {
+          "q": "___ broeken heb je? — Vijf.",
+          "options": [
+            "Hoeveel",
+            "Welk",
+            "Wanneer"
+          ],
+          "a": 0,
+          "en": "How many pants do you have? — Five.",
+          "why": {
+            "nl": "hoeveel.",
+            "en": "hoeveel."
+          }
+        },
+        {
+          "q": "___ jurk koop je? — De gele.",
+          "options": [
+            "Welke",
+            "Welk",
+            "Wie"
+          ],
+          "a": 0,
+          "en": "Which dress are you buying? — The yellow one.",
+          "why": {
+            "nl": "de jurk → welke.",
+            "en": "welke."
+          }
+        },
+        {
+          "q": "___ is mijn sjaal? — In de kast.",
+          "options": [
+            "Waar",
+            "Welk",
+            "Wat"
+          ],
+          "a": 0,
+          "en": "Where's my scarf? — In the closet.",
+          "why": {
+            "nl": "waar.",
+            "en": "waar."
+          }
+        },
+        {
+          "q": "___ ga je trouwen? — In juni.",
+          "options": [
+            "Wanneer",
+            "Welke",
+            "Waarom"
+          ],
+          "a": 0,
+          "en": "When are you getting married? — In June.",
+          "why": {
+            "nl": "wanneer.",
+            "en": "wanneer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk of welke?",
+      "en": "Which do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Welke tas wil je?",
+          "options": [
+            "welk",
+            "welke"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Welk vest is dat?",
+          "options": [
+            "welk",
+            "welke"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Welke maat heeft u?",
+          "options": [
+            "welk",
+            "welke"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "Welk boek is van jou?",
+          "options": [
+            "welk",
+            "welke"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "welke",
+            "schoenen",
+            "wil",
+            "je"
+          ],
+          "a": [
+            "Welke schoenen wil je?"
+          ],
+          "en": "Which shoes do you want?"
+        },
+        {
+          "words": [
+            "welk",
+            "vest",
+            "is",
+            "van",
+            "jou"
+          ],
+          "a": [
+            "Welk vest is van jou?"
+          ],
+          "en": "Which cardigan is yours?"
+        },
+        {
+          "words": [
+            "ik",
+            "wil",
+            "de",
+            "rode"
+          ],
+          "a": [
+            "Ik wil de rode."
+          ],
+          "en": "I want the red one."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask which coat is hers.",
+          "nl": "Welke jas is van jou?"
+        },
+        {
+          "prompt": "Ask which T-shirt you should take.",
+          "nl": "Welk T-shirt neem ik?"
+        },
+        {
+          "prompt": "Say you want the black ones.",
+          "nl": "Ik wil de zwarte."
+        }
+      ]
+    }
+  ]
+}

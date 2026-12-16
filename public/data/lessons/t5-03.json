@@ -1,0 +1,480 @@
+{
+  "id": "t5-03",
+  "number": "5.3",
+  "nl": "Oren, ogen en neus",
+  "en": "The face",
+  "goals": [
+    "Name the parts of the face: het oog, de neus, de mond, het oor …",
+    "Say what you do with them: Ik kijk met mijn ogen",
+    "Describe someone: Hij heeft een baard"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het gezicht",
+          "en": "the face",
+          "say": "ut khuh-ZIKHT"
+        },
+        {
+          "nl": "het haar",
+          "en": "the hair",
+          "say": "ut HAAHR"
+        },
+        {
+          "nl": "het oog · de ogen",
+          "en": "the eye · the eyes",
+          "say": "ut OHKH · duh OH-khuh"
+        },
+        {
+          "nl": "het oor · de oren",
+          "en": "the ear · the ears",
+          "say": "ut OHR · duh OH-ruh"
+        },
+        {
+          "nl": "de neus",
+          "en": "the nose",
+          "say": "duh NEUS"
+        },
+        {
+          "nl": "de mond",
+          "en": "the mouth",
+          "say": "duh MONT"
+        },
+        {
+          "nl": "de lip · de lippen",
+          "en": "the lip · the lips",
+          "say": "duh LIP · duh LIP-puh"
+        },
+        {
+          "nl": "de tand · de tanden",
+          "en": "the tooth · the teeth",
+          "say": "duh TAHNT · duh TAHN-duh"
+        },
+        {
+          "nl": "de wang · de wangen",
+          "en": "the cheek · the cheeks",
+          "say": "duh VAHNG · duh VAHNG-uh"
+        },
+        {
+          "nl": "de kin",
+          "en": "the chin",
+          "say": "duh KIN"
+        },
+        {
+          "nl": "de nek",
+          "en": "the neck (back)",
+          "say": "duh NEK"
+        },
+        {
+          "nl": "de baard",
+          "en": "the beard",
+          "say": "duh BAAHRT"
+        },
+        {
+          "nl": "de snor",
+          "en": "the mustache",
+          "say": "duh SNOR"
+        },
+        {
+          "nl": "kijken · ik kijk",
+          "en": "to look · I look",
+          "say": "KEY-kuh · ik KEYK"
+        },
+        {
+          "nl": "horen · ik hoor",
+          "en": "to hear · I hear",
+          "say": "HOH-ruh · ik HOHR"
+        },
+        {
+          "nl": "praten · ik praat",
+          "en": "to talk · I talk",
+          "say": "PRAAH-tuh · ik PRAAHT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wie is het?",
+      "en": "Who is it?",
+      "lines": [
+        {
+          "nl": "Sem en Yara doen een spel. Sem zegt iets over een man. Yara raadt wie het is.",
+          "en": "Sem and Yara play a game. Sem says something about a man. Yara guesses who it is."
+        },
+        {
+          "who": "Sem",
+          "nl": "Hij heeft kort, zwart haar.",
+          "en": "He has short, black hair."
+        },
+        {
+          "who": "Yara",
+          "nl": "Heeft hij een baard?",
+          "en": "Does he have a beard?"
+        },
+        {
+          "who": "Sem",
+          "nl": "Nee, geen baard. Wel een grote snor.",
+          "en": "No, no beard. But a big mustache."
+        },
+        {
+          "who": "Yara",
+          "nl": "En zijn ogen? Zijn die blauw?",
+          "en": "And his eyes? Are they blue?"
+        },
+        {
+          "who": "Sem",
+          "nl": "Nee, bruin. En hij heeft rode wangen.",
+          "en": "No, brown. And he has red cheeks."
+        },
+        {
+          "who": "Yara",
+          "nl": "Ik weet het! Het is onze buurman, meneer Brink!",
+          "en": "I know! It's our neighbor, Mr. Brink!"
+        },
+        {
+          "who": "Sem",
+          "nl": "Ja, goed zo!",
+          "en": "Yes, well done!"
+        }
+      ],
+      "instruction": "raden = to guess. Wel = 'but … does': Geen baard, wel een snor."
+    },
+    {
+      "type": "info",
+      "title": "Ik kijk met mijn ogen",
+      "en": "What do you do with them?",
+      "paragraphs": [
+        "kijken met je ogen, horen met je oren, praten met je mond, eten met je mond en je tanden.",
+        "het oog → de ogen and het oor → de oren lose one letter in the plural (you'll see why in 5.6).",
+        "het haar (hair on your head) is singular in Dutch: Zij heeft lang haar. Not 'haren'!",
+        "de nek is the back of your neck. Pijn in je nek = a stiff, sore neck."
+      ],
+      "examples": [
+        {
+          "nl": "Oma hoort niet zo goed.",
+          "en": "Grandma doesn't hear very well."
+        },
+        {
+          "nl": "Hij heeft een baard.",
+          "en": "He has a beard."
+        },
+        {
+          "nl": "Zij heeft lang, bruin haar.",
+          "en": "She has long brown hair."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Sem en Yara doen een spel.",
+          "a": true,
+          "en": "Sem and Yara are playing a game.",
+          "why": {
+            "nl": "Ja, Yara raadt wie het is.",
+            "en": "Yes, Yara guesses."
+          }
+        },
+        {
+          "q": "De man heeft lang haar.",
+          "a": false,
+          "en": "The man has long hair.",
+          "why": {
+            "nl": "Nee, kort, zwart haar.",
+            "en": "No, short black hair."
+          }
+        },
+        {
+          "q": "De man heeft rode wangen.",
+          "a": true,
+          "en": "The man has red cheeks.",
+          "why": {
+            "nl": "Ja: 'hij heeft rode wangen'.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Meneer Brink heeft een baard.",
+          "a": false,
+          "en": "Mr. Brink has a beard.",
+          "why": {
+            "nl": "Nee, hij heeft een snor.",
+            "en": "No, a mustache."
+          }
+        },
+        {
+          "q": "Meneer Brink heeft bruine ogen.",
+          "a": true,
+          "en": "Mr. Brink has brown eyes.",
+          "why": {
+            "nl": "Ja: 'Nee, bruin.'",
+            "en": "Yes, brown."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het oog",
+          "the eye"
+        ],
+        [
+          "het oor",
+          "the ear"
+        ],
+        [
+          "de neus",
+          "the nose"
+        ],
+        [
+          "de mond",
+          "the mouth"
+        ],
+        [
+          "de tanden",
+          "the teeth"
+        ],
+        [
+          "de wang",
+          "the cheek"
+        ],
+        [
+          "de baard",
+          "the beard"
+        ],
+        [
+          "de snor",
+          "the mustache"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De muziek is hard. Ik doe mijn handen op mijn …",
+          "options": [
+            "oren",
+            "ogen",
+            "kin"
+          ],
+          "a": 0,
+          "en": "The music is loud. I put my hands over my …",
+          "why": {
+            "nl": "Muziek hoor je met je oren.",
+            "en": "You hear music with your ears."
+          }
+        },
+        {
+          "q": "Ik ben moe. Ik doe mijn ___ dicht.",
+          "options": [
+            "ogen",
+            "oren",
+            "wangen"
+          ],
+          "a": 0,
+          "en": "I'm tired. I close my …",
+          "why": {
+            "nl": "Moe: ogen dicht.",
+            "en": "Tired: eyes closed."
+          }
+        },
+        {
+          "q": "De tandarts kijkt in je …",
+          "options": [
+            "mond",
+            "neus",
+            "nek"
+          ],
+          "a": 0,
+          "en": "The dentist looks in your …",
+          "why": {
+            "nl": "Tanden zitten in je mond.",
+            "en": "Teeth are in your mouth."
+          }
+        },
+        {
+          "q": "Hij heeft zwart …",
+          "options": [
+            "haar",
+            "tand",
+            "lip"
+          ],
+          "a": 0,
+          "en": "He has black …",
+          "why": {
+            "nl": "zwart haar = black hair.",
+            "en": "black hair."
+          }
+        },
+        {
+          "q": "Het is koud! Mijn ___ is rood.",
+          "options": [
+            "neus",
+            "tand",
+            "baard"
+          ],
+          "a": 0,
+          "en": "It's cold! My … is red.",
+          "why": {
+            "nl": "In de kou wordt je neus rood.",
+            "en": "A cold red nose."
+          }
+        },
+        {
+          "q": "Een man met haar op zijn kin en wangen heeft een …",
+          "options": [
+            "baard",
+            "snor",
+            "nek"
+          ],
+          "a": 0,
+          "en": "A man with hair on his chin and cheeks has a …",
+          "why": {
+            "nl": "Dat is een baard.",
+            "en": "That's a beard."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ met mijn ogen.",
+          "verb": "kijken",
+          "a": [
+            "kijk"
+          ],
+          "en": "I look with my eyes.",
+          "why": {
+            "nl": "ik → kijk",
+            "en": "ik → kijk"
+          }
+        },
+        {
+          "q": "Oma ___ niet goed.",
+          "verb": "horen",
+          "a": [
+            "hoort"
+          ],
+          "en": "Grandma doesn't hear well.",
+          "why": {
+            "nl": "oma = zij → hoor + t",
+            "en": "grandma = she → hoor + t"
+          }
+        },
+        {
+          "q": "Wij ___ Nederlands.",
+          "verb": "praten",
+          "a": [
+            "praten"
+          ],
+          "en": "We speak Dutch.",
+          "why": {
+            "nl": "wij → praten",
+            "en": "wij → praten"
+          }
+        },
+        {
+          "q": "___ jij de bel?",
+          "verb": "horen",
+          "a": [
+            "Hoor"
+          ],
+          "en": "Do you hear the doorbell?",
+          "why": {
+            "nl": "Vraag: hoor jij — zonder t.",
+            "en": "Question: no t."
+          }
+        },
+        {
+          "q": "Hij ___ veel.",
+          "verb": "praten",
+          "a": [
+            "praat"
+          ],
+          "en": "He talks a lot.",
+          "why": {
+            "nl": "hij → praat + t = praat (geen tt)",
+            "en": "he → praat: no tt"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "neus",
+          "hint": "nose"
+        },
+        {
+          "a": "mond",
+          "hint": "mouth"
+        },
+        {
+          "a": "baard",
+          "hint": "beard"
+        },
+        {
+          "a": "snor",
+          "hint": "mustache"
+        },
+        {
+          "a": "wang",
+          "hint": "cheek"
+        },
+        {
+          "a": "gezicht",
+          "hint": "face"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I have brown eyes.",
+          "nl": "Ik heb bruine ogen."
+        },
+        {
+          "prompt": "Describe your hair.",
+          "nl": "Ik heb kort, zwart haar."
+        },
+        {
+          "prompt": "Ask: Does he have a beard?",
+          "nl": "Heeft hij een baard?"
+        }
+      ]
+    }
+  ]
+}

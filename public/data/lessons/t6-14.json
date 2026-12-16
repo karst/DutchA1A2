@@ -1,0 +1,465 @@
+{
+  "id": "t6-14",
+  "number": "6.14",
+  "nl": "Kleren wassen",
+  "en": "Doing the laundry",
+  "goals": [
+    "Talk about laundry: wassen, ophangen, droog, schoon, vies",
+    "Read the temperature: op dertig graden",
+    "Use zelf, alles, apart and meteen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "wassen · ik was",
+          "en": "to wash · I wash",
+          "say": "VAHS-suh · ik VAHS"
+        },
+        {
+          "nl": "de wasmachine",
+          "en": "the washing machine",
+          "say": "duh VAHS-mah-shee-nuh"
+        },
+        {
+          "nl": "vies",
+          "en": "dirty",
+          "say": "VEES"
+        },
+        {
+          "nl": "schoon",
+          "en": "clean",
+          "say": "SKHOHN"
+        },
+        {
+          "nl": "donker · donkere",
+          "en": "dark",
+          "say": "DON-kur · DON-kuh-ruh"
+        },
+        {
+          "nl": "licht · wit",
+          "en": "light · white",
+          "say": "LIKHT · VIT"
+        },
+        {
+          "nl": "de graad · de graden",
+          "en": "the degree · degrees",
+          "say": "duh KHRAAHT · duh KHRAAH-duh"
+        },
+        {
+          "nl": "ophangen · ik hang … op",
+          "en": "to hang up · I hang up",
+          "say": "OP-hahng-uh · ik HAHNG … OP"
+        },
+        {
+          "nl": "droog",
+          "en": "dry",
+          "say": "DROHKH"
+        },
+        {
+          "nl": "nat",
+          "en": "wet",
+          "say": "NAHT"
+        },
+        {
+          "nl": "zelf",
+          "en": "(my)self · on your own",
+          "say": "ZELF"
+        },
+        {
+          "nl": "alles",
+          "en": "everything",
+          "say": "AHL-lus"
+        },
+        {
+          "nl": "apart",
+          "en": "separately",
+          "say": "ah-PAHRT"
+        },
+        {
+          "nl": "meteen",
+          "en": "right away · immediately",
+          "say": "muh-TAYN"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een roze T-shirt",
+      "en": "A pink T-shirt",
+      "lines": [
+        {
+          "nl": "Noa is vijftien. Ze wast vandaag voor het eerst zelf haar kleren.",
+          "en": "Noa is fifteen. Today she's washing her own clothes for the first time."
+        },
+        {
+          "nl": "Ze doet alles in de wasmachine: witte T-shirts, een spijkerbroek en haar nieuwe rode trui.",
+          "en": "She puts everything in the washing machine: white T-shirts, jeans and her new red sweater."
+        },
+        {
+          "nl": "Ze draait de knop op zestig graden. Warm is goed, denkt ze.",
+          "en": "She turns the dial to sixty degrees. Hot is good, she thinks."
+        },
+        {
+          "nl": "Na twee uur haalt ze de was eruit. Help! Haar witte T-shirts zijn roze!",
+          "en": "After two hours she takes the laundry out. Help! Her white T-shirts are pink!"
+        },
+        {
+          "nl": "Mama lacht. 'Rode en witte kleren was je apart, Noa. En die trui op dertig graden.'",
+          "en": "Mom laughs. 'You wash red and white clothes separately, Noa. And that sweater at thirty degrees.'"
+        },
+        {
+          "nl": "'En nu?' 'Hang alles meteen op. Morgen is het droog. Roze is ook mooi!'",
+          "en": "'And now?' 'Hang everything up right away. It'll be dry tomorrow. Pink is nice too!'"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op veertig graden",
+      "en": "Laundry tips",
+      "paragraphs": [
+        "Dutch washing machines use Celsius: 30 °C (86 °F) for colors, 40 °C (104 °F) for most clothes, 60 °C (140 °F) for towels and sheets. Op dertig graden = at thirty degrees.",
+        "Many Dutch homes have no dryer: people hang their laundry up (ophangen) on a drying rack (het droogrek) or a line.",
+        "ophangen splits: Ik hang de was op.",
+        "zelf = myself/yourself: Ik doe het zelf. alles = everything. apart = separately. meteen = right away.",
+        "vies ↔ schoon (dirty ↔ clean), nat ↔ droog (wet ↔ dry), donker ↔ licht (dark ↔ light)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik was mijn kleren op veertig graden.",
+          "en": "I wash my clothes at forty degrees."
+        },
+        {
+          "nl": "Ik hang de was meteen op.",
+          "en": "I hang the laundry up right away."
+        },
+        {
+          "nl": "Mijn jas is vies.",
+          "en": "My coat is dirty."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Noa wast vaak zelf haar kleren.",
+          "a": false,
+          "en": "Noa often washes her own clothes.",
+          "why": {
+            "nl": "Nee, vandaag voor het eerst.",
+            "en": "No, it's her first time."
+          }
+        },
+        {
+          "q": "De trui van Noa is rood.",
+          "a": true,
+          "en": "Noa's sweater is red.",
+          "why": {
+            "nl": "Ja, haar nieuwe rode trui.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Noa wast op dertig graden.",
+          "a": false,
+          "en": "Noa washes at thirty degrees.",
+          "why": {
+            "nl": "Nee, op zestig graden.",
+            "en": "No, sixty."
+          }
+        },
+        {
+          "q": "De witte T-shirts zijn nu roze.",
+          "a": true,
+          "en": "The white T-shirts are pink now.",
+          "why": {
+            "nl": "Ja, door de rode trui.",
+            "en": "Yes, because of the red sweater."
+          }
+        },
+        {
+          "q": "Mama is boos.",
+          "a": false,
+          "en": "Mom is angry.",
+          "why": {
+            "nl": "Nee, ze lacht.",
+            "en": "No, she laughs."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek het tegenovergestelde",
+      "en": "Find the opposite",
+      "instruction": "Tap a word, then its opposite.",
+      "pairs": [
+        [
+          "vies",
+          "schoon"
+        ],
+        [
+          "nat",
+          "droog"
+        ],
+        [
+          "donker",
+          "licht"
+        ],
+        [
+          "oud",
+          "nieuw"
+        ],
+        [
+          "open",
+          "dicht"
+        ],
+        [
+          "vol",
+          "leeg"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Je broek is ___ . Doe hem in de wasmachine.",
+          "options": [
+            "vies",
+            "schoon",
+            "droog"
+          ],
+          "a": 0,
+          "en": "Your pants are dirty. Put them in the washing machine.",
+          "why": {
+            "nl": "vies → wassen.",
+            "en": "dirty → wash."
+          }
+        },
+        {
+          "q": "Ik ga niet naar de kapper. Ik knip mijn haar …",
+          "options": [
+            "zelf",
+            "apart",
+            "alles"
+          ],
+          "a": 0,
+          "en": "I don't go to the hairdresser. I cut my hair myself.",
+          "why": {
+            "nl": "zelf = myself.",
+            "en": "myself."
+          }
+        },
+        {
+          "q": "Het regent. De was is nog …",
+          "options": [
+            "nat",
+            "droog",
+            "schoon"
+          ],
+          "a": 0,
+          "en": "It's raining. The laundry is still wet.",
+          "why": {
+            "nl": "nat = wet.",
+            "en": "wet."
+          }
+        },
+        {
+          "q": "De dokter belt. Ik bel ___ terug.",
+          "options": [
+            "meteen",
+            "apart",
+            "zelf"
+          ],
+          "a": 0,
+          "en": "The doctor calls. I call back right away.",
+          "why": {
+            "nl": "meteen = right away.",
+            "en": "right away."
+          }
+        },
+        {
+          "q": "Ik heb honger. Ik eet ___ op!",
+          "options": [
+            "alles",
+            "apart",
+            "zelf"
+          ],
+          "a": 0,
+          "en": "I'm hungry. I'll eat everything!",
+          "why": {
+            "nl": "alles = everything.",
+            "en": "everything."
+          }
+        },
+        {
+          "q": "Mijn kleren zijn nat. Ik hang ze …",
+          "options": [
+            "op",
+            "aan",
+            "mee"
+          ],
+          "a": 0,
+          "en": "My clothes are wet. I hang them up.",
+          "why": {
+            "nl": "ophangen: ik hang ze op.",
+            "en": "hang up."
+          }
+        },
+        {
+          "q": "Ik was de wollen trui op dertig …",
+          "options": [
+            "graden",
+            "minuten",
+            "keer"
+          ],
+          "a": 0,
+          "en": "I wash the wool sweater at thirty degrees.",
+          "why": {
+            "nl": "graden.",
+            "en": "degrees."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ mijn kleren op zaterdag.",
+          "verb": "wassen",
+          "a": [
+            "was"
+          ],
+          "en": "I wash my clothes on Saturday.",
+          "why": {
+            "nl": "ik → was",
+            "en": "ik → was"
+          }
+        },
+        {
+          "q": "Mijn vader ___ de handdoeken op zestig graden.",
+          "verb": "wassen",
+          "a": [
+            "wast"
+          ],
+          "en": "My dad washes the towels at sixty degrees.",
+          "why": {
+            "nl": "hij → was + t",
+            "en": "he → wast"
+          }
+        },
+        {
+          "q": "Wij ___ de was buiten op.",
+          "verb": "ophangen",
+          "a": [
+            "hangen"
+          ],
+          "en": "We hang the laundry up outside.",
+          "why": {
+            "nl": "wij hangen … op",
+            "en": "wij hangen … op"
+          }
+        },
+        {
+          "q": "Zij ___ de jas in de kast.",
+          "verb": "hangen",
+          "a": [
+            "hangt"
+          ],
+          "en": "She hangs the coat in the closet.",
+          "why": {
+            "nl": "zij → hang + t",
+            "en": "she → hangt"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "was",
+            "de",
+            "handdoeken",
+            "op",
+            "zestig",
+            "graden"
+          ],
+          "a": [
+            "Ik was de handdoeken op zestig graden."
+          ],
+          "en": "I wash the towels at sixty degrees."
+        },
+        {
+          "words": [
+            "was",
+            "rode",
+            "kleren",
+            "apart"
+          ],
+          "a": [
+            "Was rode kleren apart."
+          ],
+          "en": "Wash red clothes separately."
+        },
+        {
+          "words": [
+            "is",
+            "de",
+            "was",
+            "al",
+            "droog"
+          ],
+          "a": [
+            "Is de was al droog?"
+          ],
+          "en": "Is the laundry dry yet?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your T-shirt is dirty.",
+          "nl": "Mijn T-shirt is vies."
+        },
+        {
+          "prompt": "Say you'll hang the laundry up right away.",
+          "nl": "Ik hang de was meteen op."
+        },
+        {
+          "prompt": "Say you do it yourself.",
+          "nl": "Ik doe het zelf."
+        }
+      ]
+    }
+  ]
+}

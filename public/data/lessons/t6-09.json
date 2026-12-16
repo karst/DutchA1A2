@@ -1,0 +1,378 @@
+{
+  "id": "t6-09",
+  "number": "6.9",
+  "nl": "Ik wil, jij wil, hij wil, wij willen",
+  "en": "The verb willen (to want)",
+  "goals": [
+    "Use every form of willen",
+    "Know: jij wil or jij wilt (both fine), u wilt, hij wil — no t!",
+    "Put the second verb at the end: Ik wil een jas kopen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "willen · ik wil",
+          "en": "to want · I want",
+          "say": "VIL-luh · ik VIL"
+        },
+        {
+          "nl": "Wat wil je?",
+          "en": "What do you want?",
+          "say": "vaht VIL yuh"
+        },
+        {
+          "nl": "graag",
+          "en": "gladly · (like to)",
+          "say": "KHRAAHKH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "willen",
+      "en": "The verb willen",
+      "paragraphs": [
+        "willen is irregular, like zijn, hebben, komen and gaan.",
+        "hij/zij wil: NO t! Hij wil een nieuwe fiets.",
+        "jij: both jij wil and jij wilt are correct. In a question: Wil jij …?  u: always wilt — Wilt u de bon?",
+        "With a second verb, that verb goes to the end: Ik wil een jas kopen. Wij willen morgen naar de markt gaan.",
+        "Ik wil … can sound blunt in a shop. Ik wil graag … or Mag ik … is friendlier."
+      ],
+      "table": [
+        [
+          "willen",
+          ""
+        ],
+        [
+          "ik",
+          "wil"
+        ],
+        [
+          "jij · je",
+          "wil / wilt"
+        ],
+        [
+          "vraag · question",
+          "wil jij?"
+        ],
+        [
+          "u",
+          "wilt"
+        ],
+        [
+          "hij · zij · het",
+          "wil"
+        ],
+        [
+          "wij · jullie · zij",
+          "willen"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik wil graag een kopje thee.",
+          "en": "I'd like a cup of tea."
+        },
+        {
+          "nl": "Hij wil niet mee.",
+          "en": "He doesn't want to come along."
+        },
+        {
+          "nl": "Wilt u nog iets?",
+          "en": "Would you like anything else?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een berichtje van Bo",
+      "en": "A text from Bo",
+      "lines": [
+        {
+          "who": "Bo",
+          "nl": "Hoi Tim! Ik wil zaterdag naar de stad. Ik wil een nieuwe winterjas kopen. Wil jij mee?",
+          "en": "Hi Tim! I want to go downtown on Saturday. I want to buy a new winter coat. Do you want to come along?"
+        },
+        {
+          "who": "Tim",
+          "nl": "Ja, leuk! Mijn zus wil ook mee. Ze wil schoenen kijken.",
+          "en": "Yes, fun! My sister wants to come too. She wants to look at shoes."
+        },
+        {
+          "who": "Bo",
+          "nl": "Super. Willen jullie daarna ook pannenkoeken eten?",
+          "en": "Great. Do you two want to eat pancakes afterwards too?"
+        },
+        {
+          "who": "Tim",
+          "nl": "Natuurlijk willen we dat! 😄",
+          "en": "Of course we do!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de zin goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Hij wilt een kopje koffie.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "He wants a cup of coffee.",
+          "why": {
+            "nl": "Fout: hij wil — zonder t.",
+            "en": "Wrong: hij wil, no t."
+          }
+        },
+        {
+          "q": "Wij willen naar huis.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "We want to go home.",
+          "why": {
+            "nl": "Goed: wij willen.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Wilt u de bon?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "Would you like the receipt?",
+          "why": {
+            "nl": "Goed: u wilt.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Jullie wil een ijsje.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "You (all) want an ice cream.",
+          "why": {
+            "nl": "Fout: jullie willen.",
+            "en": "Wrong: jullie willen."
+          }
+        },
+        {
+          "q": "Ik wil morgen kleren kopen.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "I want to buy clothes tomorrow.",
+          "why": {
+            "nl": "Goed: kopen aan het eind.",
+            "en": "Right: kopen at the end."
+          }
+        },
+        {
+          "q": "Ik wil kopen een jas.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I want to buy a coat.",
+          "why": {
+            "nl": "Fout: Ik wil een jas kopen.",
+            "en": "Wrong: the 2nd verb goes last."
+          }
+        },
+        {
+          "q": "Jij wilt een nieuwe tas.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "You want a new bag.",
+          "why": {
+            "nl": "Goed: jij wil of jij wilt.",
+            "en": "Right: both forms are OK."
+          }
+        },
+        {
+          "q": "Mijn ouders wil een hond.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "My parents want a dog.",
+          "why": {
+            "nl": "Fout: mijn ouders = zij → willen.",
+            "en": "Wrong: they → willen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ een nieuwe trui.",
+          "verb": "willen",
+          "a": [
+            "wil"
+          ],
+          "en": "I want a new sweater.",
+          "why": {
+            "nl": "ik → wil",
+            "en": "ik → wil"
+          }
+        },
+        {
+          "q": "Lieke ___ naar het feest.",
+          "verb": "willen",
+          "a": [
+            "wil"
+          ],
+          "en": "Lieke wants to go to the party.",
+          "why": {
+            "nl": "Lieke = zij → wil (geen t!)",
+            "en": "she → wil (no t!)"
+          }
+        },
+        {
+          "q": "___ u iets drinken?",
+          "verb": "willen",
+          "a": [
+            "Wilt"
+          ],
+          "en": "Would you like something to drink?",
+          "why": {
+            "nl": "u → wilt",
+            "en": "u → wilt"
+          }
+        },
+        {
+          "q": "Wij ___ graag helpen.",
+          "verb": "willen",
+          "a": [
+            "willen"
+          ],
+          "en": "We'd like to help.",
+          "why": {
+            "nl": "wij → willen",
+            "en": "wij → willen"
+          }
+        },
+        {
+          "q": "___ jij thee of koffie?",
+          "verb": "willen",
+          "a": [
+            "Wil"
+          ],
+          "en": "Do you want tea or coffee?",
+          "why": {
+            "nl": "Vraag: wil jij.",
+            "en": "wil jij?"
+          }
+        },
+        {
+          "q": "De kinderen ___ buiten spelen.",
+          "verb": "willen",
+          "a": [
+            "willen"
+          ],
+          "en": "The children want to play outside.",
+          "why": {
+            "nl": "zij → willen",
+            "en": "they → willen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "een",
+            "jas",
+            "kopen"
+          ],
+          "a": [
+            "Ik wil een jas kopen."
+          ],
+          "en": "I want to buy a coat."
+        },
+        {
+          "words": [
+            "wil",
+            "jij",
+            "mee"
+          ],
+          "a": [
+            "Wil jij mee?"
+          ],
+          "en": "Do you want to come along?"
+        },
+        {
+          "words": [
+            "hij",
+            "wil",
+            "niet",
+            "naar",
+            "school"
+          ],
+          "a": [
+            "Hij wil niet naar school."
+          ],
+          "en": "He doesn't want to go to school."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you'd like a cup of tea.",
+          "nl": "Ik wil graag een kopje thee."
+        },
+        {
+          "prompt": "Ask a friend if they want to come along.",
+          "nl": "Wil je mee?"
+        },
+        {
+          "prompt": "Say what you want to buy.",
+          "nl": "Ik wil nieuwe schoenen kopen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "id": "t6-07",
+  "number": "6.7",
+  "nl": "Welke sieraden draagt zij?",
+  "en": "Accessories and jewelry",
+  "goals": [
+    "Name accessories: de hoed, de muts, de sjaal, de handschoenen, de bril",
+    "Name jewelry: de ring, de ketting, de oorbellen, het horloge",
+    "Say where you wear them: om je nek, aan je handen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het sieraad · de sieraden",
+          "en": "the piece of jewelry · jewelry",
+          "say": "ut SEE-raaht · duh SEE-raah-duh"
+        },
+        {
+          "nl": "de hoed",
+          "en": "the hat (with a brim)",
+          "say": "duh HOOT"
+        },
+        {
+          "nl": "de muts",
+          "en": "the beanie · the knit hat",
+          "say": "duh MUHTS"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "the scarf",
+          "say": "duh SHAAHL"
+        },
+        {
+          "nl": "de handschoen · de handschoenen",
+          "en": "the glove · the gloves",
+          "say": "duh HAHNT-skhoon · duh HAHNT-skhoo-nuh"
+        },
+        {
+          "nl": "de bril",
+          "en": "the glasses",
+          "say": "duh BRIL",
+          "note": "one bril = one pair of glasses"
+        },
+        {
+          "nl": "de hoofddoek",
+          "en": "the headscarf",
+          "say": "duh HOHFT-dook"
+        },
+        {
+          "nl": "de ring",
+          "en": "the ring",
+          "say": "duh RING"
+        },
+        {
+          "nl": "het horloge",
+          "en": "the watch",
+          "say": "ut hor-LOH-zhuh"
+        },
+        {
+          "nl": "de ketting",
+          "en": "the necklace · the chain",
+          "say": "duh KET-ting"
+        },
+        {
+          "nl": "de armband",
+          "en": "the bracelet",
+          "say": "duh AHRM-bahnt"
+        },
+        {
+          "nl": "de oorbel · de oorbellen",
+          "en": "the earring · the earrings",
+          "say": "duh OHR-bel · duh OHR-bel-luh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een winterdag",
+      "en": "A winter day",
+      "lines": [
+        {
+          "nl": "Het is december en het vriest. Oma Riet gaat naar de markt.",
+          "en": "It's December and freezing. Grandma Riet is going to the market."
+        },
+        {
+          "nl": "Ze doet een dikke muts op haar hoofd en een warme sjaal om haar nek.",
+          "en": "She puts a thick knit hat on her head and a warm scarf around her neck."
+        },
+        {
+          "nl": "Aan haar handen draagt ze rode handschoenen.",
+          "en": "On her hands she wears red gloves."
+        },
+        {
+          "nl": "Ze heeft ook haar bril op, want ze leest het boodschappenlijstje.",
+          "en": "She's also wearing her glasses, because she's reading the shopping list."
+        },
+        {
+          "nl": "Om haar arm draagt ze een oud horloge van haar moeder.",
+          "en": "On her wrist she wears an old watch that was her mother's."
+        },
+        {
+          "nl": "En haar mooie gouden ketting? Die draagt ze alleen op een feest.",
+          "en": "And her beautiful gold necklace? She only wears that to a party."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op, om, aan, in",
+      "en": "Where do you wear it?",
+      "paragraphs": [
+        "op je hoofd: een hoed, een muts. Op je neus: een bril. Een bril is one pair of glasses: Ik heb een bril (I wear glasses).",
+        "om je nek: een sjaal, een ketting. Om je arm: een horloge, een armband. Om je vinger: een ring. Om je hoofd: een hoofddoek.",
+        "aan je handen: handschoenen. In je oren: oorbellen.",
+        "opdoen / ophebben for things on your head: Ze doet haar muts op. Hij heeft een bril op.",
+        "het horloge is pronounced the French way: hor-LO-zhuh."
+      ],
+      "examples": [
+        {
+          "nl": "Ik draag een ring om mijn vinger.",
+          "en": "I wear a ring on my finger."
+        },
+        {
+          "nl": "Hij heeft een bril op.",
+          "en": "He's wearing glasses."
+        },
+        {
+          "nl": "Doe je muts op!",
+          "en": "Put your hat on!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het is warm buiten.",
+          "a": false,
+          "en": "It's warm outside.",
+          "why": {
+            "nl": "Nee, het vriest.",
+            "en": "No, it's freezing."
+          }
+        },
+        {
+          "q": "Oma draagt een muts.",
+          "a": true,
+          "en": "Grandma is wearing a knit hat.",
+          "why": {
+            "nl": "Ja, een dikke muts.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Haar handschoenen zijn blauw.",
+          "a": false,
+          "en": "Her gloves are blue.",
+          "why": {
+            "nl": "Nee, rood.",
+            "en": "No, red."
+          }
+        },
+        {
+          "q": "Oma heeft een bril op.",
+          "a": true,
+          "en": "Grandma has her glasses on.",
+          "why": {
+            "nl": "Ja, voor het boodschappenlijstje.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Oma draagt haar gouden ketting naar de markt.",
+          "a": false,
+          "en": "Grandma wears her gold necklace to the market.",
+          "why": {
+            "nl": "Nee, alleen op een feest.",
+            "en": "Only to a party."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de muts",
+          "the knit hat"
+        ],
+        [
+          "de sjaal",
+          "the scarf"
+        ],
+        [
+          "de handschoenen",
+          "the gloves"
+        ],
+        [
+          "de bril",
+          "the glasses"
+        ],
+        [
+          "de ring",
+          "the ring"
+        ],
+        [
+          "het horloge",
+          "the watch"
+        ],
+        [
+          "de ketting",
+          "the necklace"
+        ],
+        [
+          "de oorbellen",
+          "the earrings"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Op, om, aan of in?",
+      "en": "op, om, aan or in?",
+      "items": [
+        {
+          "q": "Mijn trouwring zit ___ mijn vinger.",
+          "options": [
+            "om",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "en": "My wedding ring is on my finger.",
+          "why": {
+            "nl": "om je vinger.",
+            "en": "om: it goes around."
+          }
+        },
+        {
+          "q": "Opa leest de krant. Hij heeft zijn bril ___.",
+          "options": [
+            "op",
+            "om",
+            "aan"
+          ],
+          "a": 0,
+          "en": "Grandpa is reading the paper. He has his glasses on.",
+          "why": {
+            "nl": "een bril op (je neus).",
+            "en": "op."
+          }
+        },
+        {
+          "q": "Brr! Ik doe een sjaal ___ mijn nek.",
+          "options": [
+            "om",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "en": "Brr! I put a scarf around my neck.",
+          "why": {
+            "nl": "om je nek.",
+            "en": "around."
+          }
+        },
+        {
+          "q": "Ze draagt grote, gouden oorbellen ___ haar oren.",
+          "options": [
+            "in",
+            "om",
+            "aan"
+          ],
+          "a": 0,
+          "en": "She wears big gold earrings in her ears.",
+          "why": {
+            "nl": "in je oren.",
+            "en": "in."
+          }
+        },
+        {
+          "q": "Ik kijk op mijn horloge. Het zit ___ mijn arm.",
+          "options": [
+            "om",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "en": "I look at my watch. It's on my wrist.",
+          "why": {
+            "nl": "om je arm.",
+            "en": "around your wrist."
+          }
+        },
+        {
+          "q": "Het vriest. Doe je handschoenen ___!",
+          "options": [
+            "aan",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "en": "It's freezing. Put your gloves on!",
+          "why": {
+            "nl": "handschoenen aandoen.",
+            "en": "aan."
+          }
+        },
+        {
+          "q": "Mijn buurvrouw draagt een blauwe hoofddoek ___ haar hoofd.",
+          "options": [
+            "om",
+            "in",
+            "aan"
+          ],
+          "a": 0,
+          "en": "My neighbor wears a blue headscarf.",
+          "why": {
+            "nl": "om je hoofd.",
+            "en": "around."
+          }
+        },
+        {
+          "q": "De zon schijnt. Ik zet een hoed ___.",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "en": "The sun is shining. I put on a hat.",
+          "why": {
+            "nl": "een hoed op.",
+            "en": "op."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "muts",
+          "hint": "knit hat"
+        },
+        {
+          "a": "sjaal",
+          "hint": "scarf"
+        },
+        {
+          "a": "bril",
+          "hint": "glasses"
+        },
+        {
+          "a": "ring",
+          "hint": "ring"
+        },
+        {
+          "a": "ketting",
+          "hint": "necklace"
+        },
+        {
+          "a": "horloge",
+          "hint": "watch"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you wear glasses.",
+          "nl": "Ik heb een bril."
+        },
+        {
+          "prompt": "Tell a child to put on a hat.",
+          "nl": "Doe je muts op!"
+        },
+        {
+          "prompt": "Say you wear a watch.",
+          "nl": "Ik draag een horloge."
+        }
+      ]
+    }
+  ]
+}

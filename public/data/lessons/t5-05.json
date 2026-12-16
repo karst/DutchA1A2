@@ -1,0 +1,399 @@
+{
+  "id": "t5-05",
+  "number": "5.5",
+  "nl": "Een afspraak maken",
+  "en": "Making an appointment",
+  "goals": [
+    "Call the doctor's office: Ik wil graag een afspraak maken",
+    "Ask for another time: Kan het eerder? Kan het later?",
+    "Use waarom and maar"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "bellen · ik bel",
+          "en": "to call (phone) · I call",
+          "say": "BEL-luh · ik BEL"
+        },
+        {
+          "nl": "de huisarts",
+          "en": "the family doctor · the GP",
+          "say": "duh HOWS-ahrts"
+        },
+        {
+          "nl": "de tandarts",
+          "en": "the dentist",
+          "say": "duh TAHNT-ahrts"
+        },
+        {
+          "nl": "de assistente",
+          "en": "the (doctor's) assistant",
+          "say": "duh ahs-sis-TEN-tuh"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "the appointment",
+          "say": "duh AHF-spraahk"
+        },
+        {
+          "nl": "een afspraak maken",
+          "en": "to make an appointment",
+          "say": "un AHF-spraahk MAAH-kuh"
+        },
+        {
+          "nl": "de controle",
+          "en": "the check-up",
+          "say": "duh kon-TRAW-luh"
+        },
+        {
+          "nl": "de koorts",
+          "en": "the fever",
+          "say": "duh KOHRTS"
+        },
+        {
+          "nl": "de pijn",
+          "en": "the pain",
+          "say": "duh PEYN"
+        },
+        {
+          "nl": "waarom",
+          "en": "why",
+          "say": "vaah-ROM"
+        },
+        {
+          "nl": "eerder",
+          "en": "earlier · sooner",
+          "say": "AYR-dur"
+        },
+        {
+          "nl": "later",
+          "en": "later",
+          "say": "LAAH-tur"
+        },
+        {
+          "nl": "maar",
+          "en": "but",
+          "say": "MAAHR"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Thijs belt de huisarts",
+      "en": "Thijs calls his doctor",
+      "lines": [
+        {
+          "who": "assistente",
+          "nl": "Goedemorgen, huisartsenpraktijk De Linde, met Ilse.",
+          "en": "Good morning, De Linde family practice, Ilse speaking."
+        },
+        {
+          "who": "Thijs",
+          "nl": "Goedemorgen, met Thijs Bakker. Ik wil graag een afspraak maken met de huisarts.",
+          "en": "Good morning, this is Thijs Bakker. I'd like to make an appointment with the doctor."
+        },
+        {
+          "who": "assistente",
+          "nl": "Waarom wilt u een afspraak?",
+          "en": "Why do you want an appointment?"
+        },
+        {
+          "who": "Thijs",
+          "nl": "Ik heb pijn in mijn rug. Al vier dagen.",
+          "en": "I have pain in my back. For four days now."
+        },
+        {
+          "who": "assistente",
+          "nl": "Heeft u ook koorts?",
+          "en": "Do you also have a fever?"
+        },
+        {
+          "who": "Thijs",
+          "nl": "Nee, geen koorts.",
+          "en": "No, no fever."
+        },
+        {
+          "who": "assistente",
+          "nl": "Kunt u vrijdag om 11:45?",
+          "en": "Can you come on Friday at 11:45?"
+        },
+        {
+          "who": "Thijs",
+          "nl": "Hmm, kan het eerder? Ik heb veel pijn.",
+          "en": "Hmm, can it be sooner? I'm in a lot of pain."
+        },
+        {
+          "who": "assistente",
+          "nl": "Vandaag om 15:15 kan ook.",
+          "en": "Today at 15:15 is possible too."
+        },
+        {
+          "who": "Thijs",
+          "nl": "Ja, graag. Dank u wel!",
+          "en": "Yes, please. Thank you!"
+        },
+        {
+          "who": "assistente",
+          "nl": "Graag gedaan. Tot straks.",
+          "en": "You're welcome. See you later."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Naar de huisarts",
+      "en": "Seeing a doctor in the Netherlands",
+      "paragraphs": [
+        "Everyone in the Netherlands is registered with one family doctor (de huisarts) near home. You go there first — for almost everything.",
+        "You call the practice and talk to the doctor's assistant (de assistente). She asks why you want to come and plans the appointment. Many practices want you to call early in the morning.",
+        "Life-threatening? Call 112. Urgent but not life-threatening in the evening, at night, on a weekend or a holiday? Call de huisartsenpost (the out-of-hours GP service). Its number is on your GP's website.",
+        "waarom = why. maar = but: Ik kan donderdag niet, maar vrijdag wel.",
+        "Times: Dutch people say and write the 24-hour clock: om 15:15 (also written 15.15 uur). You'll learn the clock in Thema 6."
+      ],
+      "examples": [
+        {
+          "nl": "Ik wil graag een afspraak maken.",
+          "en": "I'd like to make an appointment."
+        },
+        {
+          "nl": "Kan het eerder?",
+          "en": "Can it be earlier?"
+        },
+        {
+          "nl": "Kan het later?",
+          "en": "Can it be later?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Thijs belt de tandarts.",
+          "a": false,
+          "en": "Thijs calls the dentist.",
+          "why": {
+            "nl": "Nee, hij belt de huisarts.",
+            "en": "No, the family doctor."
+          }
+        },
+        {
+          "q": "Thijs praat met de assistente.",
+          "a": true,
+          "en": "Thijs talks to the assistant.",
+          "why": {
+            "nl": "Ja, met Ilse.",
+            "en": "Yes, with Ilse."
+          }
+        },
+        {
+          "q": "Thijs heeft pijn in zijn buik.",
+          "a": false,
+          "en": "Thijs has a stomachache.",
+          "why": {
+            "nl": "Nee, in zijn rug.",
+            "en": "No, in his back."
+          }
+        },
+        {
+          "q": "Thijs heeft koorts.",
+          "a": false,
+          "en": "Thijs has a fever.",
+          "why": {
+            "nl": "Nee: 'Nee, geen koorts.'",
+            "en": "No fever."
+          }
+        },
+        {
+          "q": "Thijs wil een afspraak eerder dan vrijdag.",
+          "a": true,
+          "en": "Thijs wants an appointment before Friday.",
+          "why": {
+            "nl": "Ja: 'Kan het eerder?'",
+            "en": "Yes: earlier."
+          }
+        },
+        {
+          "q": "Thijs gaat vandaag om 15:15 naar de huisarts.",
+          "a": true,
+          "en": "Thijs goes to the doctor today at 15:15.",
+          "why": {
+            "nl": "Ja, vandaag om 15:15.",
+            "en": "Yes, today."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Mijn hoofd is heel warm: 39 graden! Ik heb …",
+          "options": [
+            "koorts",
+            "een afspraak",
+            "een controle"
+          ],
+          "a": 0,
+          "en": "My head is very hot: 39 degrees! I have a …",
+          "why": {
+            "nl": "39 graden = koorts.",
+            "en": "39 °C (102 °F) = fever."
+          }
+        },
+        {
+          "q": "Elk half jaar ga ik naar de tandarts voor een …",
+          "options": [
+            "controle",
+            "koorts",
+            "pijn"
+          ],
+          "a": 0,
+          "en": "Every six months I go to the dentist for a …",
+          "why": {
+            "nl": "een controle = check-up.",
+            "en": "a check-up."
+          }
+        },
+        {
+          "q": "Ik heb pijn in mijn tand. Ik bel de …",
+          "options": [
+            "tandarts",
+            "slager",
+            "bakker"
+          ],
+          "a": 0,
+          "en": "I have a toothache. I call the …",
+          "why": {
+            "nl": "Tanden: de tandarts.",
+            "en": "Teeth: the dentist."
+          }
+        },
+        {
+          "q": "Ik kan om 9:00 niet. Kan het …?",
+          "options": [
+            "later",
+            "waarom",
+            "maar"
+          ],
+          "a": 0,
+          "en": "I can't make it at 9:00. Can it be later?",
+          "why": {
+            "nl": "later = later.",
+            "en": "later."
+          }
+        },
+        {
+          "q": "___ wilt u een afspraak? — Ik heb pijn.",
+          "options": [
+            "Waarom",
+            "Maar",
+            "Eerder"
+          ],
+          "a": 0,
+          "en": "Why do you want an appointment? — I'm in pain.",
+          "why": {
+            "nl": "waarom = why.",
+            "en": "why = waarom."
+          }
+        },
+        {
+          "q": "Ik wil een ijsje, ___ ik heb geen geld.",
+          "options": [
+            "maar",
+            "waarom",
+            "later"
+          ],
+          "a": 0,
+          "en": "I want an ice cream, but I have no money.",
+          "why": {
+            "nl": "maar = but.",
+            "en": "but = maar."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "graag",
+            "een",
+            "afspraak",
+            "maken"
+          ],
+          "a": [
+            "Ik wil graag een afspraak maken."
+          ],
+          "en": "I'd like to make an appointment."
+        },
+        {
+          "words": [
+            "kan",
+            "het",
+            "eerder"
+          ],
+          "a": [
+            "Kan het eerder?"
+          ],
+          "en": "Can it be earlier?"
+        },
+        {
+          "words": [
+            "waarom",
+            "ga",
+            "je",
+            "naar",
+            "de",
+            "huisarts"
+          ],
+          "a": [
+            "Waarom ga je naar de huisarts?"
+          ],
+          "en": "Why are you going to the doctor?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Call the practice: say good morning and your name.",
+          "nl": "Goedemorgen, met Alex."
+        },
+        {
+          "prompt": "Say you'd like an appointment.",
+          "nl": "Ik wil graag een afspraak maken."
+        },
+        {
+          "prompt": "Say you have a fever.",
+          "nl": "Ik heb koorts."
+        },
+        {
+          "prompt": "Ask if it can be later.",
+          "nl": "Kan het later?"
+        }
+      ]
+    }
+  ]
+}

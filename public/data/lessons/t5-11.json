@@ -1,0 +1,345 @@
+{
+  "id": "t5-11",
+  "number": "5.11",
+  "nl": "Woorden met -oor, -eer of -eur",
+  "en": "The sounds oor, eer and eur",
+  "uitspraak": "klinkers",
+  "goals": [
+    "Hear how r changes the vowel before it",
+    "Say oor, eer and eur well",
+    "Write words with oo, ee, eu + r"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "hoor · ik hoor",
+          "en": "hear · I hear",
+          "say": "HOHR"
+        },
+        {
+          "nl": "voor",
+          "en": "for · in front of",
+          "say": "VOHR"
+        },
+        {
+          "nl": "meer",
+          "en": "more · lake",
+          "say": "MAYR"
+        },
+        {
+          "nl": "de deur",
+          "en": "the door",
+          "say": "duh DEUR"
+        },
+        {
+          "nl": "de kleur",
+          "en": "the color",
+          "say": "duh KLEUR"
+        },
+        {
+          "nl": "de keer",
+          "en": "the time (once, twice)",
+          "say": "duh KAYR"
+        },
+        {
+          "nl": "het oor",
+          "en": "the ear",
+          "say": "ut OHR"
+        },
+        {
+          "nl": "de peer",
+          "en": "the pear",
+          "say": "duh PAYR"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "oo, ee en eu voor een r",
+      "en": "oo, ee and eu before r",
+      "paragraphs": [
+        "Before an r, the vowels oo, ee and eu sound a little different: longer and more open, with no glide at the end.",
+        "ee + r: meer, eerder, meneer, peer. The ee sounds close to the 'ai' in English 'air' — but shorter.",
+        "oo + r: hoor, voor, oor, koorts. Close to English 'or' in 'door', with rounded lips.",
+        "eu + r: deur, kleur. Round your lips as for oo, say ee: eu — then the r.",
+        "The spelling doesn't change: you still write oo, ee and eu."
+      ],
+      "examples": [
+        {
+          "nl": "Ik hoor het.",
+          "en": "I hear it."
+        },
+        {
+          "nl": "Meneer, wilt u nog meer?",
+          "en": "Sir, would you like some more?"
+        },
+        {
+          "nl": "De deur heeft een mooie kleur.",
+          "en": "The door has a nice color."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "oor",
+          "en": "ear"
+        },
+        {
+          "nl": "boor",
+          "en": "drill"
+        },
+        {
+          "nl": "koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "spoor",
+          "en": "track · platform"
+        },
+        {
+          "nl": "peer",
+          "en": "pear"
+        },
+        {
+          "nl": "leren",
+          "en": "to learn"
+        },
+        {
+          "nl": "meneer",
+          "en": "sir"
+        },
+        {
+          "nl": "wanneer",
+          "en": "when"
+        },
+        {
+          "nl": "deur",
+          "en": "door"
+        },
+        {
+          "nl": "kleur",
+          "en": "color"
+        },
+        {
+          "nl": "geur",
+          "en": "smell"
+        },
+        {
+          "nl": "keuren",
+          "en": "to inspect"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "deur",
+          "options": [
+            "deur",
+            "door"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "keer",
+          "options": [
+            "keer",
+            "kier"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "voor",
+          "options": [
+            "vuur",
+            "voor"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "peer",
+          "options": [
+            "peer",
+            "puur"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "kleur",
+          "options": [
+            "kleur",
+            "kleer"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "oor",
+          "options": [
+            "uur",
+            "oor"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "oor, eer of eur?",
+      "en": "oor, eer or eur?",
+      "items": [
+        {
+          "q": "Ik heb k___ts: 39 graden.",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 0,
+          "en": "I have a fever.",
+          "why": {
+            "nl": "koorts.",
+            "en": "koorts."
+          }
+        },
+        {
+          "q": "De d___ is open.",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 2,
+          "en": "The door is open.",
+          "why": {
+            "nl": "deur.",
+            "en": "deur."
+          }
+        },
+        {
+          "q": "Wann___ kom je?",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 1,
+          "en": "When are you coming?",
+          "why": {
+            "nl": "wanneer.",
+            "en": "wanneer."
+          }
+        },
+        {
+          "q": "Welke kl___ heeft je fiets?",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 2,
+          "en": "What color is your bike?",
+          "why": {
+            "nl": "kleur.",
+            "en": "kleur."
+          }
+        },
+        {
+          "q": "Ik eet twee k___ per dag.",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 1,
+          "en": "I eat twice a day.",
+          "why": {
+            "nl": "keer.",
+            "en": "keer."
+          }
+        },
+        {
+          "q": "Wat is het antw___?",
+          "options": [
+            "oor",
+            "eer",
+            "eur"
+          ],
+          "a": 0,
+          "en": "What's the answer?",
+          "why": {
+            "nl": "antwoord.",
+            "en": "antwoord."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "deur",
+          "hint": "door"
+        },
+        {
+          "a": "kleur",
+          "hint": "color"
+        },
+        {
+          "a": "meer",
+          "hint": "more"
+        },
+        {
+          "a": "koorts",
+          "hint": "fever"
+        },
+        {
+          "a": "meneer",
+          "hint": "sir"
+        },
+        {
+          "a": "antwoord",
+          "hint": "answer"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: When is the appointment?",
+          "nl": "Wanneer is de afspraak?"
+        },
+        {
+          "prompt": "Say: Sir, the door is open.",
+          "nl": "Meneer, de deur is open."
+        },
+        {
+          "prompt": "Say: I have a fever.",
+          "nl": "Ik heb koorts."
+        }
+      ]
+    }
+  ]
+}

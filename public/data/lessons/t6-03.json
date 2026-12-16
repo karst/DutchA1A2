@@ -1,0 +1,468 @@
+{
+  "id": "t6-03",
+  "number": "6.3",
+  "nl": "Kleding kopen",
+  "en": "Buying clothes",
+  "goals": [
+    "Ask in a clothes shop: Mag ik deze broek passen?",
+    "Say what's wrong: Hij is te groot. Heeft u een maat kleiner?",
+    "Use mogen: mag ik …?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de medewerker · de verkoper",
+          "en": "the shop assistant · the salesperson",
+          "say": "duh MAY-duh-ver-kur · duh vur-KOH-pur"
+        },
+        {
+          "nl": "het feest",
+          "en": "the party",
+          "say": "ut FAYST"
+        },
+        {
+          "nl": "trouwen",
+          "en": "to get married",
+          "say": "TROW-wuh"
+        },
+        {
+          "nl": "de bloes",
+          "en": "the blouse",
+          "say": "duh BLOOS"
+        },
+        {
+          "nl": "de knoop · de knopen",
+          "en": "the button · the buttons",
+          "say": "duh KNOHP · duh KNOH-puh"
+        },
+        {
+          "nl": "de maat",
+          "en": "the size",
+          "say": "duh MAAHT"
+        },
+        {
+          "nl": "passen · ik pas",
+          "en": "to try on · to fit · I try on",
+          "say": "PAHS-suh · ik PAHS"
+        },
+        {
+          "nl": "de paskamer",
+          "en": "the fitting room",
+          "say": "duh PAHS-kaah-mur"
+        },
+        {
+          "nl": "te groot · te klein",
+          "en": "too big · too small",
+          "say": "tuh KHROHT · tuh KLEYN"
+        },
+        {
+          "nl": "mogen · ik mag",
+          "en": "may · to be allowed · I may",
+          "say": "MOH-khuh · ik MAHKH"
+        },
+        {
+          "nl": "Een moment, alstublieft.",
+          "en": "One moment, please.",
+          "say": "un moh-MENT ahl-stew-BLEEFT"
+        },
+        {
+          "nl": "Kan ik u helpen?",
+          "en": "Can I help you?",
+          "say": "KAHN ik ew HEL-puh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Hanna zoekt een jurk",
+      "en": "Hanna is looking for a dress",
+      "lines": [
+        {
+          "who": "verkoper",
+          "nl": "Goedemiddag! Kan ik u helpen?",
+          "en": "Good afternoon! Can I help you?"
+        },
+        {
+          "who": "Hanna",
+          "nl": "Ja, graag. Mijn broer gaat trouwen. Ik zoek iets moois voor het feest.",
+          "en": "Yes, please. My brother is getting married. I'm looking for something nice for the party."
+        },
+        {
+          "who": "verkoper",
+          "nl": "Deze groene bloes is nieuw. En deze zwarte broek past er goed bij.",
+          "en": "This green blouse is new. And these black pants go well with it."
+        },
+        {
+          "who": "Hanna",
+          "nl": "Mooi! Mag ik ze passen?",
+          "en": "Nice! May I try them on?"
+        },
+        {
+          "who": "verkoper",
+          "nl": "Natuurlijk. De paskamer is daar, achterin.",
+          "en": "Of course. The fitting room is over there, in the back."
+        },
+        {
+          "who": "Hanna",
+          "nl": "Even later … 'De bloes past goed. Maar de broek is te lang. Heeft u hem korter?'",
+          "en": "A little later … 'The blouse fits well. But the pants are too long. Do you have them shorter?'"
+        },
+        {
+          "who": "verkoper",
+          "nl": "Een moment, alstublieft … Alstublieft, deze is korter. Zelfde maat, 38.",
+          "en": "One moment, please … Here you go, these are shorter. Same size, 38."
+        },
+        {
+          "who": "Hanna",
+          "nl": "Ja, deze past! Ik neem allebei.",
+          "en": "Yes, this one fits! I'll take both."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Mag ik passen?",
+      "en": "Shopping for clothes",
+      "paragraphs": [
+        "mogen = may / to be allowed: ik mag, jij mag, hij mag, wij mogen. Mag ik … ? is a polite way to ask: Mag ik deze broek passen?",
+        "passen means two things: to try on (Mag ik passen?) and to fit (De bloes past goed).",
+        "te = too: te groot, te klein, te duur, te lang.",
+        "Sizes: women's clothes in the Netherlands use European sizes (36, 38, 40 …), not US sizes. Ask: Welke maat heeft u? Labels often show both S/M/L and a number.",
+        "Ik neem … = I'll take …: Ik neem de rode."
+      ],
+      "examples": [
+        {
+          "nl": "Mag ik deze trui passen?",
+          "en": "May I try on this sweater?"
+        },
+        {
+          "nl": "De jas is te klein.",
+          "en": "The coat is too small."
+        },
+        {
+          "nl": "Heeft u een maat groter?",
+          "en": "Do you have a size bigger?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Hanna gaat trouwen.",
+          "a": false,
+          "en": "Hanna is getting married.",
+          "why": {
+            "nl": "Nee, haar broer gaat trouwen.",
+            "en": "No, her brother is."
+          }
+        },
+        {
+          "q": "Hanna zoekt kleding voor een feest.",
+          "a": true,
+          "en": "Hanna is looking for clothes for a party.",
+          "why": {
+            "nl": "Ja, voor het trouwfeest.",
+            "en": "Yes, for the wedding party."
+          }
+        },
+        {
+          "q": "De bloes is groen.",
+          "a": true,
+          "en": "The blouse is green.",
+          "why": {
+            "nl": "Ja, een groene bloes.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De broek is te kort.",
+          "a": false,
+          "en": "The pants are too short.",
+          "why": {
+            "nl": "Nee, te lang.",
+            "en": "No, too long."
+          }
+        },
+        {
+          "q": "Hanna koopt alleen de bloes.",
+          "a": false,
+          "en": "Hanna only buys the blouse.",
+          "why": {
+            "nl": "Nee: 'Ik neem allebei.'",
+            "en": "No, both."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de paskamer",
+          "the fitting room"
+        ],
+        [
+          "de maat",
+          "the size"
+        ],
+        [
+          "passen",
+          "to try on"
+        ],
+        [
+          "de knopen",
+          "the buttons"
+        ],
+        [
+          "het feest",
+          "the party"
+        ],
+        [
+          "trouwen",
+          "to get married"
+        ],
+        [
+          "de bloes",
+          "the blouse"
+        ],
+        [
+          "de medewerker",
+          "the shop assistant"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik wil deze jurk passen. Is de ___ vrij?",
+          "options": [
+            "paskamer",
+            "maat",
+            "knoop"
+          ],
+          "a": 0,
+          "en": "I want to try on this dress. Is the fitting room free?",
+          "why": {
+            "nl": "Passen doe je in de paskamer.",
+            "en": "Fitting room."
+          }
+        },
+        {
+          "q": "Welke ___ heeft u? — Medium.",
+          "options": [
+            "maat",
+            "feest",
+            "knoop"
+          ],
+          "a": 0,
+          "en": "What size are you? — Medium.",
+          "why": {
+            "nl": "Een maat is een getal of S, M, L.",
+            "en": "Size."
+          }
+        },
+        {
+          "q": "Mijn overhemd mist twee …",
+          "options": [
+            "knopen",
+            "maten",
+            "feesten"
+          ],
+          "a": 0,
+          "en": "My shirt is missing two …",
+          "why": {
+            "nl": "knopen = buttons.",
+            "en": "buttons."
+          }
+        },
+        {
+          "q": "___ ik even uw pen gebruiken?",
+          "options": [
+            "Mag",
+            "Past",
+            "Trouw"
+          ],
+          "a": 0,
+          "en": "May I use your pen for a moment?",
+          "why": {
+            "nl": "Mag ik …? = May I …?",
+            "en": "May I."
+          }
+        },
+        {
+          "q": "De schoenen zijn ___ klein. Ik heb maat 42, niet 40.",
+          "options": [
+            "te",
+            "mag",
+            "past"
+          ],
+          "a": 0,
+          "en": "The shoes are too small.",
+          "why": {
+            "nl": "te = too.",
+            "en": "too."
+          }
+        },
+        {
+          "q": "Esther en Tim gaan in mei …",
+          "options": [
+            "trouwen",
+            "passen",
+            "mogen"
+          ],
+          "a": 0,
+          "en": "Esther and Tim are getting married in May.",
+          "why": {
+            "nl": "trouwen = to get married.",
+            "en": "marry."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "___ ik deze rok passen?",
+          "verb": "mogen",
+          "a": [
+            "Mag"
+          ],
+          "en": "May I try on this skirt?",
+          "why": {
+            "nl": "ik → mag",
+            "en": "ik → mag"
+          }
+        },
+        {
+          "q": "Jij ___ ook iets kiezen.",
+          "verb": "mogen",
+          "a": [
+            "mag"
+          ],
+          "en": "You may choose something too.",
+          "why": {
+            "nl": "jij → mag (geen t!)",
+            "en": "jij → mag (no t!)"
+          }
+        },
+        {
+          "q": "De kinderen ___ niet in de paskamer spelen.",
+          "verb": "mogen",
+          "a": [
+            "mogen"
+          ],
+          "en": "The children may not play in the fitting room.",
+          "why": {
+            "nl": "zij → mogen",
+            "en": "they → mogen"
+          }
+        },
+        {
+          "q": "De trui ___ goed.",
+          "verb": "passen",
+          "a": [
+            "past"
+          ],
+          "en": "The sweater fits well.",
+          "why": {
+            "nl": "de trui = hij → pas + t",
+            "en": "it → past"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "mag",
+            "ik",
+            "deze",
+            "broek",
+            "passen"
+          ],
+          "a": [
+            "Mag ik deze broek passen?"
+          ],
+          "en": "May I try on these pants?"
+        },
+        {
+          "words": [
+            "heeft",
+            "u",
+            "een",
+            "maat",
+            "groter"
+          ],
+          "a": [
+            "Heeft u een maat groter?"
+          ],
+          "en": "Do you have a size bigger?"
+        },
+        {
+          "words": [
+            "de",
+            "jas",
+            "is",
+            "te",
+            "klein"
+          ],
+          "a": [
+            "De jas is te klein."
+          ],
+          "en": "The coat is too small."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you may try on the blouse.",
+          "nl": "Mag ik de bloes passen?"
+        },
+        {
+          "prompt": "Ask where the fitting room is.",
+          "nl": "Waar is de paskamer?"
+        },
+        {
+          "prompt": "Say the pants are too big.",
+          "nl": "De broek is te groot."
+        },
+        {
+          "prompt": "Say you'll take it.",
+          "nl": "Ik neem hem."
+        }
+      ]
+    }
+  ]
+}

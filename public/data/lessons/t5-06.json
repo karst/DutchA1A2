@@ -1,0 +1,334 @@
+{
+  "id": "t5-06",
+  "number": "5.6",
+  "nl": "Been – benen, huis – huizen",
+  "en": "Plurals with -en (2): long vowels, f → v, s → z",
+  "goals": [
+    "Drop one vowel letter in the plural: één been, twee benen",
+    "Change f into v: één neef, drie neven",
+    "Change s into z: één huis, vier huizen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "lang",
+          "en": "long",
+          "say": "LAHNG"
+        },
+        {
+          "nl": "de muur · de muren",
+          "en": "the wall · the walls",
+          "say": "duh MEWR · duh MEW-ruh"
+        },
+        {
+          "nl": "het raam · de ramen",
+          "en": "the window · the windows",
+          "say": "ut RAAHM · duh RAAH-muh"
+        },
+        {
+          "nl": "de neef · de neven",
+          "en": "the nephew · male cousin · nephews",
+          "say": "duh NAYF · duh NAY-vuh"
+        },
+        {
+          "nl": "het huis · de huizen",
+          "en": "the house · the houses",
+          "say": "ut HOWS · duh HOW-zuh"
+        },
+        {
+          "nl": "de brief · de brieven",
+          "en": "the letter · the letters",
+          "say": "duh BREEF · duh BREE-vuh"
+        },
+        {
+          "nl": "de prijs · de prijzen",
+          "en": "the price · the prices",
+          "say": "duh PREYS · duh PREY-zuh"
+        },
+        {
+          "nl": "de straat · de straten",
+          "en": "the street · the streets",
+          "say": "duh STRAAHT · duh STRAAH-tuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Lange klinker in het meervoud",
+      "en": "Long vowels in the plural",
+      "paragraphs": [
+        "Two of the same vowels (aa, ee, oo, uu) + one consonant at the end? In the plural one vowel goes: het jaar → de jaren, de week → de weken, het uur → de uren, het oor → de oren.",
+        "The sound stays long! we-ken: the e ends the syllable, so one e is enough (4.14).",
+        "Ends in f? Write v: de druif → de druiven, de brief → de brieven.",
+        "Ends in s? Write z: de reis → de reizen, de kaas → de kazen. (Not always: de bus → de bussen. Short vowel = double s.)",
+        "Two different vowels like oe, ui, ie don't change: de voet → de voeten, de knie → de knieën."
+      ],
+      "examples": [
+        {
+          "nl": "één oor – twee oren",
+          "en": "one ear – two ears"
+        },
+        {
+          "nl": "een brief – zes brieven",
+          "en": "a letter – six letters"
+        },
+        {
+          "nl": "een reis – twee reizen",
+          "en": "a trip – two trips"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "items": [
+        {
+          "q": "één teen – tien …",
+          "options": [
+            "teenen",
+            "tenen",
+            "tennen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ee + n: één e weg → tenen.",
+            "en": "Drop one e: tenen."
+          }
+        },
+        {
+          "q": "één buur – drie …",
+          "options": [
+            "buuren",
+            "buren",
+            "burren"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "uu + r: buren.",
+            "en": "buren."
+          }
+        },
+        {
+          "q": "één taart – twee …",
+          "options": [
+            "taarten",
+            "tarten",
+            "taarrten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rt: twee medeklinkers, dus aa blijft: taarten.",
+            "en": "Two consonants after aa: it stays."
+          }
+        },
+        {
+          "q": "één boom – vijf …",
+          "options": [
+            "boomen",
+            "bomen",
+            "bommen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "bomen. (bommen = bombs!)",
+            "en": "bomen (bommen = bombs!)."
+          }
+        },
+        {
+          "q": "één jaar – twee …",
+          "options": [
+            "jaaren",
+            "jaren",
+            "jarren"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "jaren.",
+            "en": "jaren."
+          }
+        },
+        {
+          "q": "één druif – twintig …",
+          "options": [
+            "druifen",
+            "druiven",
+            "druiffen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "f wordt v: druiven.",
+            "en": "f becomes v."
+          }
+        },
+        {
+          "q": "één reis – drie …",
+          "options": [
+            "reisen",
+            "reizen",
+            "reissen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "s wordt z: reizen.",
+            "en": "s becomes z."
+          }
+        },
+        {
+          "q": "één roos – twaalf …",
+          "options": [
+            "rozen",
+            "roosen",
+            "roozen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "één o weg + s wordt z: rozen.",
+            "en": "Drop one o, s → z: rozen."
+          }
+        },
+        {
+          "q": "één kaas – vier …",
+          "options": [
+            "kaasen",
+            "kazen",
+            "kaazen"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "kazen.",
+            "en": "kazen."
+          }
+        },
+        {
+          "q": "één week – zes …",
+          "options": [
+            "weeken",
+            "weken",
+            "wekken"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "weken.",
+            "en": "weken."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Short vowel: double consonant. Long vowel: one vowel letter.",
+      "items": [
+        {
+          "audio": "de benen",
+          "options": [
+            "de bennen",
+            "de benen"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de ramen",
+          "options": [
+            "de rammen",
+            "de ramen"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de pannen",
+          "options": [
+            "de pannen",
+            "de panen"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de neven",
+          "options": [
+            "de neven",
+            "de nevven"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de huizen",
+          "options": [
+            "de huisen",
+            "de huizen"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de zussen",
+          "options": [
+            "de zussen",
+            "de zuzen"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Schrijf het meervoud",
+      "en": "Write the plural",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "benen",
+          "hint": "legs"
+        },
+        {
+          "a": "ogen",
+          "hint": "eyes"
+        },
+        {
+          "a": "ramen",
+          "hint": "windows"
+        },
+        {
+          "a": "neven",
+          "hint": "nephews"
+        },
+        {
+          "a": "huizen",
+          "hint": "houses"
+        },
+        {
+          "a": "brieven",
+          "hint": "letters"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I have two cousins (neven).",
+          "nl": "Ik heb twee neven."
+        },
+        {
+          "prompt": "Say: The house has six windows.",
+          "nl": "Het huis heeft zes ramen."
+        },
+        {
+          "prompt": "Say: one house, four houses.",
+          "nl": "één huis, vier huizen"
+        }
+      ]
+    }
+  ]
+}

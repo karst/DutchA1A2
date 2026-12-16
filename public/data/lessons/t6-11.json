@@ -1,0 +1,422 @@
+{
+  "id": "t6-11",
+  "number": "6.11",
+  "nl": "Is de winkel open?",
+  "en": "Opening hours and shopping online",
+  "goals": [
+    "Read opening hours: maandag 12:00–18:00, zondag gesloten",
+    "Use open, dicht and gesloten",
+    "Talk about buying online: bestellen, brengen, ophalen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "open",
+          "en": "open",
+          "say": "OH-pun"
+        },
+        {
+          "nl": "dicht · gesloten",
+          "en": "closed",
+          "say": "DIKHT · khuh-SLOH-tuh"
+        },
+        {
+          "nl": "de openingstijden",
+          "en": "the opening hours",
+          "say": "duh OH-puh-nings-tey-duh"
+        },
+        {
+          "nl": "de feestdag · de feestdagen",
+          "en": "the (public) holiday",
+          "say": "duh FAYST-dahkh · duh FAYST-daah-khuh"
+        },
+        {
+          "nl": "behalve",
+          "en": "except",
+          "say": "buh-HAHL-vuh"
+        },
+        {
+          "nl": "toch",
+          "en": "still · anyway",
+          "say": "TOKH"
+        },
+        {
+          "nl": "online",
+          "en": "online",
+          "say": "ON-line"
+        },
+        {
+          "nl": "bestellen · ik bestel",
+          "en": "to order · I order",
+          "say": "buh-STEL-luh · ik buh-STEL"
+        },
+        {
+          "nl": "brengen · ik breng",
+          "en": "to bring · to deliver · I bring",
+          "say": "BRENG-uh · ik BRENG"
+        },
+        {
+          "nl": "ophalen · ik haal … op",
+          "en": "to pick up · I pick up",
+          "say": "OP-haah-luh · ik HAAHL … OP"
+        },
+        {
+          "nl": "de spullen",
+          "en": "the stuff · the things",
+          "say": "duh SPUHL-luh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Sportwinkel Snel",
+      "en": "Snel sports shop",
+      "lines": [
+        {
+          "nl": "Openingstijden Sportwinkel Snel",
+          "en": "Opening hours Snel sports shop"
+        },
+        {
+          "nl": "maandag 11:00–18:00 · dinsdag t/m zaterdag 9:00–17:30 · vrijdag koopavond tot 21:00 · zondag 12:00–17:00",
+          "en": "Monday 11 AM–6 PM · Tuesday through Saturday 9 AM–5:30 PM · Friday late shopping until 9 PM · Sunday noon–5 PM"
+        },
+        {
+          "nl": "Alle feestdagen dicht, behalve Tweede Paasdag.",
+          "en": "Closed on all public holidays, except Easter Monday."
+        },
+        {
+          "nl": "Te laat? Onze webshop is nooit dicht.",
+          "en": "Too late? Our web shop never closes."
+        },
+        {
+          "nl": "De bezorger brengt uw pakje binnen twee dagen. Liever zelf ophalen? Dat kan gratis in de winkel.",
+          "en": "The courier delivers your package within two days. Rather pick it up yourself? You can, for free, in the shop."
+        }
+      ],
+      "instruction": "t/m = tot en met = up to and including. de bezorger = the delivery person. het pakje = the package."
+    },
+    {
+      "type": "info",
+      "title": "Wanneer zijn winkels open?",
+      "en": "When are shops open?",
+      "paragraphs": [
+        "By law, Dutch shops may be open on weekdays and Saturday between 6:00 and 22:00. Most shops are open roughly 9:00–18:00; supermarkets often longer.",
+        "Sunday: it depends on the town (de gemeente). In many cities shops are open on Sunday afternoon; in some towns they stay closed.",
+        "Many towns have one evening for late shopping (de koopavond), often Thursday or Friday until 21:00.",
+        "Shops are often closed on Monday morning and on holidays like Eerste Kerstdag (December 25). Check the opening hours on the door or online.",
+        "dicht and gesloten both mean closed. behalve = except: Elke dag open, behalve op zondag. toch = still/anyway: Het regent, maar ik ga toch."
+      ],
+      "examples": [
+        {
+          "nl": "De winkel is open van 9:00 tot 18:00.",
+          "en": "The shop is open from 9 to 6."
+        },
+        {
+          "nl": "Op zondag is de bakker dicht.",
+          "en": "On Sunday the bakery is closed."
+        },
+        {
+          "nl": "Ik bestel het online.",
+          "en": "I'll order it online."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Op maandag gaat de winkel om 11:00 open.",
+          "a": true,
+          "en": "On Monday the shop opens at 11:00.",
+          "why": {
+            "nl": "Ja: maandag 11:00–18:00.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Op zondag is de winkel dicht.",
+          "a": false,
+          "en": "The shop is closed on Sunday.",
+          "why": {
+            "nl": "Nee, zondag 12:00–17:00 open.",
+            "en": "No, open noon to 5."
+          }
+        },
+        {
+          "q": "Op vrijdag kun je tot 21:00 winkelen.",
+          "a": true,
+          "en": "On Friday you can shop until 21:00.",
+          "why": {
+            "nl": "Ja, koopavond.",
+            "en": "Yes, late shopping."
+          }
+        },
+        {
+          "q": "Op zaterdag gaat de winkel om 18:00 dicht.",
+          "a": false,
+          "en": "On Saturday the shop closes at 18:00.",
+          "why": {
+            "nl": "Nee, om 17:30.",
+            "en": "No, at 17:30."
+          }
+        },
+        {
+          "q": "De webshop is altijd open.",
+          "a": true,
+          "en": "The web shop is always open.",
+          "why": {
+            "nl": "Ja, nooit dicht.",
+            "en": "Yes, never closed."
+          }
+        },
+        {
+          "q": "Ophalen in de winkel kost geld.",
+          "a": false,
+          "en": "Picking up in the shop costs money.",
+          "why": {
+            "nl": "Nee, het is gratis.",
+            "en": "No, it's free."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Kan ik vanavond nog brood kopen? — Nee, de bakker is al …",
+          "options": [
+            "dicht",
+            "open",
+            "online"
+          ],
+          "a": 0,
+          "en": "Can I still buy bread tonight? — No, the bakery is already closed.",
+          "why": {
+            "nl": "dicht = closed.",
+            "en": "closed."
+          }
+        },
+        {
+          "q": "Ik heb geen tijd voor de winkel. Ik ___ de schoenen online.",
+          "options": [
+            "bestel",
+            "breng",
+            "haal"
+          ],
+          "a": 0,
+          "en": "I don't have time for the shop. I order the shoes online.",
+          "why": {
+            "nl": "bestellen = to order.",
+            "en": "order."
+          }
+        },
+        {
+          "q": "De supermarkt is elke dag open, ___ op Eerste Kerstdag.",
+          "options": [
+            "behalve",
+            "toch",
+            "dicht"
+          ],
+          "a": 0,
+          "en": "The supermarket is open every day, except on Christmas Day.",
+          "why": {
+            "nl": "behalve = except.",
+            "en": "except."
+          }
+        },
+        {
+          "q": "De jas is duur, maar ik koop hem …",
+          "options": [
+            "toch",
+            "behalve",
+            "gesloten"
+          ],
+          "a": 0,
+          "en": "The coat is expensive, but I'm buying it anyway.",
+          "why": {
+            "nl": "toch = anyway.",
+            "en": "anyway."
+          }
+        },
+        {
+          "q": "Ik ___ mijn pakje op bij de supermarkt.",
+          "options": [
+            "haal",
+            "bestel",
+            "breng"
+          ],
+          "a": 0,
+          "en": "I pick up my package at the supermarket.",
+          "why": {
+            "nl": "ophalen: ik haal … op.",
+            "en": "pick up."
+          }
+        },
+        {
+          "q": "Mijn kamer is vol. Ik heb te veel …",
+          "options": [
+            "spullen",
+            "feestdagen",
+            "openingstijden"
+          ],
+          "a": 0,
+          "en": "My room is full. I have too much stuff.",
+          "why": {
+            "nl": "de spullen = stuff.",
+            "en": "stuff."
+          }
+        },
+        {
+          "q": "Koningsdag is een …",
+          "options": [
+            "feestdag",
+            "openingstijd",
+            "spul"
+          ],
+          "a": 0,
+          "en": "King's Day is a holiday.",
+          "why": {
+            "nl": "een feestdag.",
+            "en": "a holiday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ een nieuwe telefoon.",
+          "verb": "bestellen",
+          "a": [
+            "bestel"
+          ],
+          "en": "I'm ordering a new phone.",
+          "why": {
+            "nl": "ik → bestel",
+            "en": "ik → bestel"
+          }
+        },
+        {
+          "q": "De postbode ___ het pakje.",
+          "verb": "brengen",
+          "a": [
+            "brengt"
+          ],
+          "en": "The mail carrier brings the package.",
+          "why": {
+            "nl": "hij → breng + t",
+            "en": "he → brengt"
+          }
+        },
+        {
+          "q": "Wij ___ de kinderen om 15:00 op.",
+          "verb": "ophalen",
+          "a": [
+            "halen"
+          ],
+          "en": "We pick up the children at 15:00.",
+          "why": {
+            "nl": "wij halen … op",
+            "en": "wij halen … op"
+          }
+        },
+        {
+          "q": "___ jij de spullen op?",
+          "verb": "ophalen",
+          "a": [
+            "Haal"
+          ],
+          "en": "Are you picking up the things?",
+          "why": {
+            "nl": "Vraag: haal jij … op?",
+            "en": "haal jij … op?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "is",
+            "de",
+            "winkel",
+            "op",
+            "zondag",
+            "open"
+          ],
+          "a": [
+            "Is de winkel op zondag open?"
+          ],
+          "en": "Is the shop open on Sunday?"
+        },
+        {
+          "words": [
+            "wat",
+            "zijn",
+            "de",
+            "openingstijden"
+          ],
+          "a": [
+            "Wat zijn de openingstijden?"
+          ],
+          "en": "What are the opening hours?"
+        },
+        {
+          "words": [
+            "ik",
+            "haal",
+            "het",
+            "morgen",
+            "op"
+          ],
+          "a": [
+            "Ik haal het morgen op."
+          ],
+          "en": "I'll pick it up tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what the opening hours are.",
+          "nl": "Wat zijn de openingstijden?"
+        },
+        {
+          "prompt": "Ask if the shop is open on Sunday.",
+          "nl": "Is de winkel op zondag open?"
+        },
+        {
+          "prompt": "Say you'll order it online.",
+          "nl": "Ik bestel het online."
+        }
+      ]
+    }
+  ]
+}

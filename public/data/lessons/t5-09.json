@@ -1,0 +1,500 @@
+{
+  "id": "t5-09",
+  "number": "5.9",
+  "nl": "Wat zijn uw klachten?",
+  "en": "Telling the doctor your symptoms",
+  "goals": [
+    "Name common complaints: keelpijn, hoesten, griep, koorts",
+    "Say how long: sinds maandag, al drie dagen",
+    "Understand the doctor: het recept, Beterschap!"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de klacht · de klachten",
+          "en": "the complaint · the symptoms",
+          "say": "duh KLAHKHT · duh KLAHKH-tuh"
+        },
+        {
+          "nl": "de keel",
+          "en": "the throat",
+          "say": "duh KAYL"
+        },
+        {
+          "nl": "de spier · de spieren",
+          "en": "the muscle · the muscles",
+          "say": "duh SPEER · duh SPEE-ruh"
+        },
+        {
+          "nl": "hoesten · ik hoest",
+          "en": "to cough · I cough",
+          "say": "HOOS-tuh · ik HOOST"
+        },
+        {
+          "nl": "de griep",
+          "en": "the flu",
+          "say": "duh KHREEP"
+        },
+        {
+          "nl": "het recept",
+          "en": "the prescription (also: recipe)",
+          "say": "ut ruh-SEPT"
+        },
+        {
+          "nl": "sinds",
+          "en": "since",
+          "say": "SINTS"
+        },
+        {
+          "nl": "nog",
+          "en": "still · yet · more",
+          "say": "NOKH"
+        },
+        {
+          "nl": "erg",
+          "en": "very · bad",
+          "say": "ERKH"
+        },
+        {
+          "nl": "natuurlijk",
+          "en": "of course",
+          "say": "nah-TEWR-luk"
+        },
+        {
+          "nl": "waarschijnlijk",
+          "en": "probably",
+          "say": "vaahr-SKHEYN-luk"
+        },
+        {
+          "nl": "Beterschap!",
+          "en": "Get well soon!",
+          "say": "BAY-tur-skhahp"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ravi bij de huisarts",
+      "en": "Ravi at the doctor's",
+      "lines": [
+        {
+          "who": "huisarts",
+          "nl": "Goedemorgen, meneer Kumar. Wat zijn uw klachten?",
+          "en": "Good morning, Mr. Kumar. What are your symptoms?"
+        },
+        {
+          "who": "Ravi",
+          "nl": "Ik heb pijn in mijn keel en ik hoest veel.",
+          "en": "My throat hurts and I cough a lot."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Sinds wanneer?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ravi",
+          "nl": "Sinds maandag. Ik heb ook pijn in mijn spieren.",
+          "en": "Since Monday. My muscles hurt too."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Heeft u koorts?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Ravi",
+          "nl": "Ja, 38,5 graden.",
+          "en": "Yes, 38.5 degrees."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Ik kijk even in uw keel … U heeft waarschijnlijk griep.",
+          "en": "Let me look in your throat … You probably have the flu."
+        },
+        {
+          "who": "Ravi",
+          "nl": "Heb ik medicijnen nodig?",
+          "en": "Do I need medicine?"
+        },
+        {
+          "who": "huisarts",
+          "nl": "Nee. Drink veel water en blijf thuis. Na een week bent u waarschijnlijk weer beter. Heeft u nog vragen?",
+          "en": "No. Drink a lot of water and stay home. You'll probably be better in a week. Do you have any more questions?"
+        },
+        {
+          "who": "Ravi",
+          "nl": "Nee, dank u.",
+          "en": "No, thank you."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Beterschap!",
+          "en": "Get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Sinds maandag",
+      "en": "How long have you had it?",
+      "paragraphs": [
+        "sinds = since: Ik ben ziek sinds maandag. Or with al: Ik hoest al drie dagen (I've been coughing for three days). Dutch uses the present tense here — not 'I have been'.",
+        "38,5 graden: Dutch measures temperature in Celsius and writes a comma: 38,5 °C ≈ 101.3 °F. From about 38 °C you have koorts.",
+        "het recept: with a prescription you get medicine at the pharmacy. Careful: het recept also means a cooking recipe (4.4)!",
+        "Beterschap! = Get well soon! Say it to anyone who's sick.",
+        "nog: Heeft u nog vragen? = Do you have any more questions? Ben je nog ziek? = Are you still sick?"
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb keelpijn sinds zondag.",
+          "en": "I've had a sore throat since Sunday."
+        },
+        {
+          "nl": "Ik hoest al een week.",
+          "en": "I've been coughing for a week."
+        },
+        {
+          "nl": "U heeft waarschijnlijk griep.",
+          "en": "You probably have the flu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ravi heeft pijn in zijn keel.",
+          "a": true,
+          "en": "Ravi's throat hurts.",
+          "why": {
+            "nl": "Ja, en hij hoest veel.",
+            "en": "Yes, and he coughs a lot."
+          }
+        },
+        {
+          "q": "Ravi is ziek sinds vrijdag.",
+          "a": false,
+          "en": "Ravi has been sick since Friday.",
+          "why": {
+            "nl": "Nee, sinds maandag.",
+            "en": "No, since Monday."
+          }
+        },
+        {
+          "q": "Ravi heeft geen koorts.",
+          "a": false,
+          "en": "Ravi has no fever.",
+          "why": {
+            "nl": "Nee, hij heeft 38,5 graden.",
+            "en": "He has 38.5 degrees."
+          }
+        },
+        {
+          "q": "De dokter denkt: Ravi heeft griep.",
+          "a": true,
+          "en": "The doctor thinks Ravi has the flu.",
+          "why": {
+            "nl": "Ja, waarschijnlijk griep.",
+            "en": "Yes, probably flu."
+          }
+        },
+        {
+          "q": "Ravi krijgt een recept.",
+          "a": false,
+          "en": "Ravi gets a prescription.",
+          "why": {
+            "nl": "Nee, hij heeft geen medicijnen nodig.",
+            "en": "No, no medicine needed."
+          }
+        },
+        {
+          "q": "De dokter zegt: 'Beterschap!'",
+          "a": true,
+          "en": "The doctor says 'Get well soon!'",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik heb pijn in mijn ___. Praten is moeilijk.",
+          "options": [
+            "keel",
+            "spier",
+            "griep"
+          ],
+          "a": 0,
+          "en": "My throat hurts. Talking is hard.",
+          "why": {
+            "nl": "Praten doe je met je keel.",
+            "en": "Talking uses your throat."
+          }
+        },
+        {
+          "q": "Na het sporten heb ik pijn in mijn …",
+          "options": [
+            "spieren",
+            "recept",
+            "griep"
+          ],
+          "a": 0,
+          "en": "After sports my … hurt.",
+          "why": {
+            "nl": "Spieren doen pijn na sport.",
+            "en": "Muscles hurt after sports."
+          }
+        },
+        {
+          "q": "Het is ___ koud vandaag: min tien graden!",
+          "options": [
+            "erg",
+            "sinds",
+            "nog"
+          ],
+          "a": 0,
+          "en": "It's very cold today: minus ten degrees!",
+          "why": {
+            "nl": "erg = heel.",
+            "en": "erg = very."
+          }
+        },
+        {
+          "q": "Mijn zus is ziek. Ik stuur haar een kaart: '…!'",
+          "options": [
+            "Beterschap",
+            "Natuurlijk",
+            "Sinds"
+          ],
+          "a": 0,
+          "en": "My sister is sick. I send her a card: 'Get well soon!'",
+          "why": {
+            "nl": "Beterschap! = get well soon.",
+            "en": "Get well soon."
+          }
+        },
+        {
+          "q": "De lucht is grijs. Het gaat ___ regenen.",
+          "options": [
+            "waarschijnlijk",
+            "sinds",
+            "erg"
+          ],
+          "a": 0,
+          "en": "The sky is gray. It's probably going to rain.",
+          "why": {
+            "nl": "waarschijnlijk = probably.",
+            "en": "probably."
+          }
+        },
+        {
+          "q": "Ik woon hier ___ 2024.",
+          "options": [
+            "sinds",
+            "nog",
+            "erg"
+          ],
+          "a": 0,
+          "en": "I've lived here since 2024.",
+          "why": {
+            "nl": "sinds = since.",
+            "en": "since."
+          }
+        },
+        {
+          "q": "Mag ik je pen lenen? — Ja, …!",
+          "options": [
+            "natuurlijk",
+            "beterschap",
+            "klachten"
+          ],
+          "a": 0,
+          "en": "May I borrow your pen? — Yes, of course!",
+          "why": {
+            "nl": "natuurlijk = of course.",
+            "en": "of course."
+          }
+        },
+        {
+          "q": "Ben je ___ ziek? — Nee, ik ben weer beter.",
+          "options": [
+            "nog",
+            "sinds",
+            "erg"
+          ],
+          "a": 0,
+          "en": "Are you still sick? — No, I'm better again.",
+          "why": {
+            "nl": "nog = still.",
+            "en": "still."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Wij ___ griep.",
+          "verb": "hebben",
+          "a": [
+            "hebben"
+          ],
+          "en": "We have the flu.",
+          "why": {
+            "nl": "wij → hebben",
+            "en": "wij → hebben"
+          }
+        },
+        {
+          "q": "Hij ___ vaak klachten.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "He often has complaints.",
+          "why": {
+            "nl": "hij → heeft",
+            "en": "hij → heeft"
+          }
+        },
+        {
+          "q": "Ik ___ een recept.",
+          "verb": "hebben",
+          "a": [
+            "heb"
+          ],
+          "en": "I have a prescription.",
+          "why": {
+            "nl": "ik → heb",
+            "en": "ik → heb"
+          }
+        },
+        {
+          "q": "U ___ waarschijnlijk koorts.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "You probably have a fever.",
+          "why": {
+            "nl": "u → heeft",
+            "en": "u → heeft"
+          }
+        },
+        {
+          "q": "___ je pijn in je keel?",
+          "verb": "hebben",
+          "a": [
+            "Heb"
+          ],
+          "en": "Does your throat hurt?",
+          "why": {
+            "nl": "Vraag met je: heb je.",
+            "en": "heb je?"
+          }
+        },
+        {
+          "q": "Ravi ___ veel.",
+          "verb": "hoesten",
+          "a": [
+            "hoest"
+          ],
+          "en": "Ravi coughs a lot.",
+          "why": {
+            "nl": "hij → hoest + t = hoest (geen tt)",
+            "en": "no tt: hoest"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "hoest",
+            "al",
+            "drie",
+            "dagen"
+          ],
+          "a": [
+            "Ik hoest al drie dagen."
+          ],
+          "en": "I've been coughing for three days."
+        },
+        {
+          "words": [
+            "blijf",
+            "vandaag",
+            "maar",
+            "thuis"
+          ],
+          "a": [
+            "Blijf vandaag maar thuis."
+          ],
+          "en": "Just stay home today."
+        },
+        {
+          "words": [
+            "heeft",
+            "u",
+            "ook",
+            "pijn",
+            "in",
+            "uw",
+            "spieren"
+          ],
+          "a": [
+            "Heeft u ook pijn in uw spieren?"
+          ],
+          "en": "Do your muscles hurt too?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Tell the doctor your throat hurts.",
+          "nl": "Ik heb pijn in mijn keel."
+        },
+        {
+          "prompt": "Say you've been sick since Monday.",
+          "nl": "Ik ben ziek sinds maandag."
+        },
+        {
+          "prompt": "Wish a sick friend well.",
+          "nl": "Beterschap!"
+        }
+      ]
+    }
+  ]
+}

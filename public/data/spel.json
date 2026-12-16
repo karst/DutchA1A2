@@ -1568,7 +1568,7 @@
     {
       "nl": "neem",
       "en": "take",
-      "lesson": "t11-03"
+      "lesson": "t5-12"
     },
     {
       "nl": "mee",
@@ -1591,6 +1591,163 @@
       "en": "desire",
       "lesson": "t11-12",
       "gloss": "feeling like"
+    },
+    {
+      "nl": "pijn",
+      "en": "pain",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "rug",
+      "en": "back",
+      "lesson": "t5-01"
+    },
+    {
+      "nl": "knie",
+      "en": "knee",
+      "lesson": "t5-01"
+    },
+    {
+      "nl": "doet",
+      "en": "does",
+      "lesson": "t5-01"
+    },
+    {
+      "nl": "baard",
+      "en": "beard",
+      "lesson": "t5-03"
+    },
+    {
+      "nl": "koorts",
+      "en": "fever",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "afspraak",
+      "en": "appointment",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "maken",
+      "en": "make",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "waarom",
+      "en": "why",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "huisarts",
+      "en": "doctor",
+      "lesson": "t5-05",
+      "gloss": "family doctor · GP"
+    },
+    {
+      "nl": "eerder",
+      "en": "earlier",
+      "lesson": "t5-05"
+    },
+    {
+      "nl": "hoofdpijn",
+      "en": "headache",
+      "lesson": "t5-07"
+    },
+    {
+      "nl": "ziek",
+      "en": "sick",
+      "lesson": "t5-07"
+    },
+    {
+      "nl": "dokter",
+      "en": "doctor",
+      "lesson": "t5-07"
+    },
+    {
+      "nl": "apotheek",
+      "en": "pharmacy",
+      "lesson": "t5-07"
+    },
+    {
+      "nl": "pil",
+      "en": "pill",
+      "lesson": "t5-12"
+    },
+    {
+      "nl": "nieuwe",
+      "en": "new",
+      "lesson": "t6-01"
+    },
+    {
+      "nl": "broek",
+      "en": "pants",
+      "lesson": "t6-01",
+      "gloss": "trousers"
+    },
+    {
+      "nl": "schoenen",
+      "en": "shoes",
+      "lesson": "t6-01"
+    },
+    {
+      "nl": "aan",
+      "en": "on",
+      "lesson": "t6-01",
+      "gloss": "wearing"
+    },
+    {
+      "nl": "deze",
+      "en": "this",
+      "lesson": "t6-03"
+    },
+    {
+      "nl": "passen",
+      "en": "try on",
+      "lesson": "t6-03"
+    },
+    {
+      "nl": "ruilen",
+      "en": "exchange",
+      "lesson": "t6-08"
+    },
+    {
+      "nl": "laat",
+      "en": "late",
+      "lesson": "t6-10",
+      "gloss": "what time"
+    },
+    {
+      "nl": "kwart",
+      "en": "quarter",
+      "lesson": "t6-12"
+    },
+    {
+      "nl": "over",
+      "en": "past",
+      "lesson": "t6-12",
+      "gloss": "after"
+    },
+    {
+      "nl": "half",
+      "en": "half",
+      "lesson": "t6-15",
+      "gloss": "half to"
+    },
+    {
+      "nl": "winkel",
+      "en": "shop",
+      "lesson": "t4-01",
+      "gloss": "store"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed",
+      "lesson": "t6-11"
+    },
+    {
+      "nl": "vies",
+      "en": "dirty",
+      "lesson": "t6-14"
     }
   ],
   "templates": [
@@ -2574,6 +2731,221 @@
         "Would you like some coffee?"
       ],
       "note": "zin hebben in = to feel like (something)."
+    },
+    {
+      "nl": "Ik heb pijn in mijn rug.",
+      "en": "I have pain in my back.",
+      "alt": [
+        "My back hurts.",
+        "I have a pain in my back.",
+        "My back is hurting."
+      ],
+      "note": "pijn in + body part = it hurts there."
+    },
+    {
+      "nl": "Ik heb hoofdpijn.",
+      "en": "I have a headache.",
+      "alt": [
+        "I've got a headache."
+      ],
+      "note": "hoofd + pijn = headache. Same for buikpijn, rugpijn."
+    },
+    {
+      "nl": "Ik ben ziek.",
+      "en": "I am sick.",
+      "alt": [
+        "I'm sick.",
+        "I am ill.",
+        "I'm ill."
+      ]
+    },
+    {
+      "nl": "Heb je koorts?",
+      "en": "Do you have a fever?",
+      "alt": [
+        "Have you got a fever?",
+        "Do you have a temperature?"
+      ]
+    },
+    {
+      "nl": "Ik wil graag een afspraak maken.",
+      "en": "I would like to make an appointment.",
+      "alt": [
+        "I'd like to make an appointment."
+      ],
+      "note": "Ik wil graag … = I'd like … (polite)."
+    },
+    {
+      "nl": "Waarom ga je naar de dokter?",
+      "en": "Why are you going to the doctor?",
+      "alt": [
+        "Why do you go to the doctor?",
+        "Why are you going to the doctor's?"
+      ]
+    },
+    {
+      "nl": "Ik ga naar de huisarts, want ik ben ziek.",
+      "en": "I am going to the doctor, because I am sick.",
+      "alt": [
+        "I'm going to the doctor because I'm sick.",
+        "I am going to the GP because I am sick.",
+        "I'm going to the doctor, because I'm sick."
+      ],
+      "note": "de huisarts = your family doctor (GP)."
+    },
+    {
+      "nl": "Kan het eerder?",
+      "en": "Can it be earlier?",
+      "alt": [
+        "Can it be sooner?",
+        "Could it be earlier?"
+      ]
+    },
+    {
+      "nl": "Waar is de apotheek?",
+      "en": "Where is the pharmacy?",
+      "alt": [
+        "Where's the pharmacy?"
+      ]
+    },
+    {
+      "nl": "Mijn knie doet pijn.",
+      "en": "My knee hurts.",
+      "alt": [
+        "My knee is hurting."
+      ],
+      "note": "doet pijn = hurts (literally 'does pain')."
+    },
+    {
+      "nl": "Ik neem de pil in.",
+      "en": "I take the pill.",
+      "alt": [
+        "I am taking the pill.",
+        "I'm taking the pill."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "innemen",
+          "to take (medicine)"
+        ]
+      ],
+      "note": "innemen is a separable verb: neem … in."
+    },
+    {
+      "nl": "Hij heeft een baard.",
+      "en": "He has a beard.",
+      "alt": [
+        "He's got a beard."
+      ]
+    },
+    {
+      "nl": "Ik heb een nieuwe jas.",
+      "en": "I have a new coat.",
+      "alt": [
+        "I have a new jacket.",
+        "I've got a new coat."
+      ]
+    },
+    {
+      "nl": "Ik heb een trui aan.",
+      "en": "I am wearing a sweater.",
+      "alt": [
+        "I'm wearing a sweater.",
+        "I have a sweater on.",
+        "I am wearing a jumper."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "aanhebben",
+          "to wear"
+        ]
+      ],
+      "note": "aanhebben is a separable verb: heb … aan = to wear."
+    },
+    {
+      "nl": "Mag ik deze broek passen?",
+      "en": "May I try on these pants?",
+      "alt": [
+        "Can I try on these pants?",
+        "May I try these pants on?",
+        "May I try on these trousers?"
+      ],
+      "note": "passen = to try on (and to fit)."
+    },
+    {
+      "nl": "De trui is te groot.",
+      "en": "The sweater is too big.",
+      "alt": [
+        "The jumper is too big."
+      ]
+    },
+    {
+      "nl": "Welke schoenen wil je?",
+      "en": "Which shoes do you want?",
+      "alt": [
+        "Which shoes would you like?"
+      ],
+      "note": "welke + de-word or plural; welk + het-word."
+    },
+    {
+      "nl": "Hij wil een jurk kopen.",
+      "en": "He wants to buy a dress.",
+      "note": "hij wil — no t! The second verb goes to the end."
+    },
+    {
+      "nl": "Hoe laat is het?",
+      "en": "What time is it?",
+      "note": "Literally 'how late is it?'."
+    },
+    {
+      "nl": "Het is half drie.",
+      "en": "It is half past two.",
+      "alt": [
+        "It's half past two.",
+        "It is two thirty.",
+        "It's two thirty.",
+        "It's 2:30.",
+        "It is 2:30."
+      ],
+      "note": "half drie = 2:30 — half TO three, not half past three!"
+    },
+    {
+      "nl": "Het is kwart over vier.",
+      "en": "It is a quarter past four.",
+      "alt": [
+        "It's a quarter past four.",
+        "It is quarter past four.",
+        "It's quarter past four.",
+        "It is four fifteen."
+      ]
+    },
+    {
+      "nl": "De winkel is dicht.",
+      "en": "The shop is closed.",
+      "alt": [
+        "The store is closed.",
+        "The shop is shut."
+      ]
+    },
+    {
+      "nl": "Mijn broek is vies.",
+      "en": "My pants are dirty.",
+      "alt": [
+        "My trousers are dirty."
+      ],
+      "note": "de broek is one pair of pants: is, not zijn."
+    },
+    {
+      "nl": "Kan ik deze trui ruilen?",
+      "en": "Can I exchange this sweater?",
+      "alt": [
+        "Can I exchange this jumper?",
+        "May I exchange this sweater?"
+      ]
     }
   ],
   "profile": {

@@ -1,0 +1,452 @@
+{
+  "id": "t6-05",
+  "number": "6.5",
+  "nl": "Wat draagt zij?",
+  "en": "What is she wearing?",
+  "goals": [
+    "Say what people wear: Zij draagt een jurk. Hij heeft een pak aan.",
+    "Use kort/korte, lang/lange, net/nette",
+    "Talk about work and free days: Ik ben vrij"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "dragen · ik draag",
+          "en": "to wear · to carry · I wear",
+          "say": "DRAAH-khuh · ik DRAAHKH"
+        },
+        {
+          "nl": "aanhebben · ik heb … aan",
+          "en": "to have on · to wear",
+          "say": "AAHN-heb-buh · ik HEP … AAHN"
+        },
+        {
+          "nl": "de jurk",
+          "en": "the dress",
+          "say": "duh YUHRK"
+        },
+        {
+          "nl": "de laars · de laarzen",
+          "en": "the boot · the boots",
+          "say": "duh LAAHRS · duh LAAHR-zuh"
+        },
+        {
+          "nl": "het pak",
+          "en": "the suit",
+          "say": "ut PAHK"
+        },
+        {
+          "nl": "net · nette",
+          "en": "neat · dressy · smart",
+          "say": "NET · NET-tuh"
+        },
+        {
+          "nl": "kort · korte",
+          "en": "short",
+          "say": "KORT · KOR-tuh"
+        },
+        {
+          "nl": "lang · lange",
+          "en": "long",
+          "say": "LAHNG · LAHNG-uh"
+        },
+        {
+          "nl": "het werk",
+          "en": "the work · the job",
+          "say": "ut VERK"
+        },
+        {
+          "nl": "vrij",
+          "en": "free · off (not working)",
+          "say": "VREY"
+        },
+        {
+          "nl": "allebei",
+          "en": "both",
+          "say": "ahl-luh-BEY"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Drie mensen, drie keer andere kleren",
+      "en": "Three people, three sets of clothes",
+      "lines": [
+        {
+          "nl": "Ayla heeft een sollicitatiegesprek. Ze draagt een nette broek, een witte bloes en zwarte schoenen.",
+          "en": "Ayla has a job interview. She's wearing dressy pants, a white blouse and black shoes."
+        },
+        {
+          "nl": "Sven gaat naar zijn werk in de bouw. Hij heeft een oude spijkerbroek en grote laarzen aan.",
+          "en": "Sven is going to his job in construction. He's wearing old jeans and big boots."
+        },
+        {
+          "nl": "Femke en haar zus zijn vandaag vrij. Het is warm.",
+          "en": "Femke and her sister are off today. It's warm."
+        },
+        {
+          "nl": "Ze hebben allebei een korte jurk aan. Ze gaan naar het strand.",
+          "en": "They're both wearing short dresses. They're going to the beach."
+        },
+        {
+          "nl": "En de man van Femke? Die draagt een pak. Hij moet vandaag wél werken.",
+          "en": "And Femke's husband? He's wearing a suit. He does have to work today."
+        }
+      ],
+      "instruction": "het sollicitatiegesprek = the job interview. de spijkerbroek = jeans. wél (with an accent) stresses 'does': he DOES have to work."
+    },
+    {
+      "type": "info",
+      "title": "Hij draagt een pak",
+      "en": "Wearing and describing",
+      "paragraphs": [
+        "Two ways to say what someone wears: Zij draagt een jurk. = Zij heeft een jurk aan. aanhebben splits: heeft … aan.",
+        "dragen also means to carry: Ik draag de tas.",
+        "Adjectives before a word usually get -e: een korte jurk, lange laarzen, nette kleren. Only after een with a het-word there is no -e: een net pak, een lang overhemd, een kort jasje.",
+        "After the verb: no -e: De jurk is kort. Het pak is net.",
+        "vrij = off work or free: Ik ben vrij op zaterdag. allebei = both of them: Ze zijn allebei vrij."
+      ],
+      "examples": [
+        {
+          "nl": "Zij draagt lange laarzen.",
+          "en": "She's wearing long boots."
+        },
+        {
+          "nl": "Hij heeft een pak aan.",
+          "en": "He's wearing a suit."
+        },
+        {
+          "nl": "Wij zijn allebei vrij.",
+          "en": "We're both off."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ayla draagt een jurk.",
+          "a": false,
+          "en": "Ayla is wearing a dress.",
+          "why": {
+            "nl": "Nee, een nette broek en een bloes.",
+            "en": "No, dressy pants and a blouse."
+          }
+        },
+        {
+          "q": "Sven heeft laarzen aan.",
+          "a": true,
+          "en": "Sven is wearing boots.",
+          "why": {
+            "nl": "Ja, grote laarzen.",
+            "en": "Yes, big boots."
+          }
+        },
+        {
+          "q": "Femke werkt vandaag.",
+          "a": false,
+          "en": "Femke works today.",
+          "why": {
+            "nl": "Nee, ze is vrij.",
+            "en": "No, she's off."
+          }
+        },
+        {
+          "q": "Femke en haar zus dragen allebei een korte jurk.",
+          "a": true,
+          "en": "Femke and her sister both wear short dresses.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De man van Femke draagt een pak.",
+          "a": true,
+          "en": "Femke's husband wears a suit.",
+          "why": {
+            "nl": "Ja, hij moet werken.",
+            "en": "Yes, he has to work."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de jurk",
+          "the dress"
+        ],
+        [
+          "de laarzen",
+          "the boots"
+        ],
+        [
+          "het pak",
+          "the suit"
+        ],
+        [
+          "net",
+          "dressy"
+        ],
+        [
+          "kort",
+          "short"
+        ],
+        [
+          "lang",
+          "long"
+        ],
+        [
+          "vrij",
+          "off (work)"
+        ],
+        [
+          "allebei",
+          "both"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Op zondag werk ik niet. Dan ben ik …",
+          "options": [
+            "vrij",
+            "net",
+            "lang"
+          ],
+          "a": 0,
+          "en": "On Sunday I don't work. Then I'm …",
+          "why": {
+            "nl": "vrij = off.",
+            "en": "off."
+          }
+        },
+        {
+          "q": "Het regent. Ik doe mijn ___ aan.",
+          "options": [
+            "laarzen",
+            "jurk",
+            "werk"
+          ],
+          "a": 0,
+          "en": "It's raining. I put on my boots.",
+          "why": {
+            "nl": "Laarzen bij regen.",
+            "en": "Boots in the rain."
+          }
+        },
+        {
+          "q": "Voor een bruiloft draag je ___ kleren.",
+          "options": [
+            "nette",
+            "korte",
+            "vrije"
+          ],
+          "a": 0,
+          "en": "For a wedding you wear dressy clothes.",
+          "why": {
+            "nl": "nette kleren.",
+            "en": "dressy clothes."
+          }
+        },
+        {
+          "q": "Hij ___ een blauw overhemd aan.",
+          "options": [
+            "heeft",
+            "draagt",
+            "is"
+          ],
+          "a": 0,
+          "en": "He's wearing a blue shirt.",
+          "why": {
+            "nl": "heeft … aan.",
+            "en": "heeft … aan."
+          }
+        },
+        {
+          "q": "Zij ___ een rode jurk.",
+          "options": [
+            "draagt",
+            "heeft aan",
+            "is"
+          ],
+          "a": 0,
+          "en": "She's wearing a red dress.",
+          "why": {
+            "nl": "draagt (zonder aan).",
+            "en": "draagt — no aan."
+          }
+        },
+        {
+          "q": "Ik heb twee broers. Ze wonen ___ in Utrecht.",
+          "options": [
+            "allebei",
+            "vrij",
+            "net"
+          ],
+          "a": 0,
+          "en": "I have two brothers. They both live in Utrecht.",
+          "why": {
+            "nl": "allebei = both.",
+            "en": "both."
+          }
+        },
+        {
+          "q": "In de zomer draag ik een ___ broek.",
+          "options": [
+            "korte",
+            "kort",
+            "lang"
+          ],
+          "a": 0,
+          "en": "In summer I wear shorts.",
+          "why": {
+            "nl": "de broek: een korte broek (-e).",
+            "en": "de-word: korte."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ vandaag een rok.",
+          "verb": "dragen",
+          "a": [
+            "draag"
+          ],
+          "en": "I'm wearing a skirt today.",
+          "why": {
+            "nl": "ik → draag",
+            "en": "ik → draag"
+          }
+        },
+        {
+          "q": "Hij ___ altijd een pak.",
+          "verb": "dragen",
+          "a": [
+            "draagt"
+          ],
+          "en": "He always wears a suit.",
+          "why": {
+            "nl": "hij → draag + t",
+            "en": "he → draagt"
+          }
+        },
+        {
+          "q": "Wij ___ allebei een jas.",
+          "verb": "dragen",
+          "a": [
+            "dragen"
+          ],
+          "en": "We're both wearing a coat.",
+          "why": {
+            "nl": "wij → dragen (één a: dra-gen)",
+            "en": "wij → dragen"
+          }
+        },
+        {
+          "q": "___ jij een muts?",
+          "verb": "dragen",
+          "a": [
+            "Draag"
+          ],
+          "en": "Are you wearing a hat?",
+          "why": {
+            "nl": "Vraag: draag jij — zonder t.",
+            "en": "no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "zij",
+            "heeft",
+            "een",
+            "jurk",
+            "aan"
+          ],
+          "a": [
+            "Zij heeft een jurk aan."
+          ],
+          "en": "She's wearing a dress."
+        },
+        {
+          "words": [
+            "ik",
+            "draag",
+            "lange",
+            "laarzen"
+          ],
+          "a": [
+            "Ik draag lange laarzen."
+          ],
+          "en": "I'm wearing long boots."
+        },
+        {
+          "words": [
+            "wij",
+            "zijn",
+            "allebei",
+            "vrij"
+          ],
+          "a": [
+            "Wij zijn allebei vrij."
+          ],
+          "en": "We're both off."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're wearing today.",
+          "nl": "Ik heb een spijkerbroek en een trui aan."
+        },
+        {
+          "prompt": "Say you're off on Saturday.",
+          "nl": "Op zaterdag ben ik vrij."
+        },
+        {
+          "prompt": "Ask: What are you wearing to the party?",
+          "nl": "Wat draag jij naar het feest?"
+        }
+      ]
+    }
+  ]
+}

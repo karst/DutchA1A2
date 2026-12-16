@@ -1,0 +1,355 @@
+{
+  "id": "t5-02",
+  "number": "5.2",
+  "nl": "Schou-der",
+  "en": "Word stress: SCHOU-der",
+  "uitspraak": "klinkers",
+  "goals": [
+    "Hear which syllable is loudest: de klemtoon",
+    "Know that most Dutch words stress the first syllable",
+    "Know the common exceptions: be-, ge-, ver- and words like ba-NAAN"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de klemtoon",
+          "en": "the stress (on a syllable)",
+          "say": "duh KLEM-tohn"
+        },
+        {
+          "nl": "de lettergreep · de lettergrepen",
+          "en": "the syllable · the syllables",
+          "say": "duh LET-tur-khrayp · duh LET-tur-khray-puh"
+        },
+        {
+          "nl": "hoog · hoger",
+          "en": "high · higher",
+          "say": "HOHKH · HOH-khur"
+        },
+        {
+          "nl": "de klank",
+          "en": "the sound",
+          "say": "duh KLAHNK"
+        },
+        {
+          "nl": "leren",
+          "en": "to learn",
+          "say": "LAY-ruh"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "the dictionary",
+          "say": "ut VOHR-duh-book"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar ligt de klemtoon?",
+      "en": "Where's the stress?",
+      "paragraphs": [
+        "In 4.14 you split words into syllables: schou-der, fa-mi-lie. In every word ONE syllable is a bit louder and higher. That's de klemtoon.",
+        "Most Dutch words: stress on the FIRST syllable — SCHOU-der, VIN-ger, KEU-ken, ZA-ter-dag, BOO-ter-ham.",
+        "Words that start with be-, ge- or ver- never stress that part: be-DANKT, ge-TROUWD, ver-KO-per.",
+        "Many words from French or Latin stress the end: ci-TROEN, a-po-THEEK, ca-DEAU, res-tau-RANT. And some just have to be learned: me-di-CIJN, as-sis-TEN-te, ok-TO-ber.",
+        "Not sure? A dictionary shows it — in our Woordenboek you can listen to every word."
+      ],
+      "examples": [
+        {
+          "nl": "SCHOU-der",
+          "en": "shoulder"
+        },
+        {
+          "nl": "a-po-THEEK",
+          "en": "pharmacy"
+        },
+        {
+          "nl": "me-di-CIJN",
+          "en": "medicine"
+        },
+        {
+          "nl": "be-TA-len",
+          "en": "to pay"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "schouder",
+          "en": "SCHOU-der · shoulder"
+        },
+        {
+          "nl": "vinger",
+          "en": "VIN-ger · finger"
+        },
+        {
+          "nl": "keuken",
+          "en": "KEU-ken · kitchen"
+        },
+        {
+          "nl": "boterham",
+          "en": "BO-ter-ham · slice of bread"
+        },
+        {
+          "nl": "citroen",
+          "en": "ci-TROEN · lemon"
+        },
+        {
+          "nl": "apotheek",
+          "en": "a-po-THEEK · pharmacy"
+        },
+        {
+          "nl": "medicijn",
+          "en": "me-di-CIJN · medicine"
+        },
+        {
+          "nl": "oktober",
+          "en": "ok-TO-ber · October"
+        },
+        {
+          "nl": "betalen",
+          "en": "be-TA-len · to pay"
+        },
+        {
+          "nl": "vergeten",
+          "en": "ver-GE-ten · to forget"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Waar ligt de klemtoon?",
+      "en": "Where's the stress?",
+      "instruction": "Listen for the syllable that's a little louder and higher.",
+      "items": [
+        {
+          "audio": "huisarts",
+          "options": [
+            "HUIS-arts",
+            "huis-ARTS"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "cadeau",
+          "options": [
+            "CA-deau",
+            "ca-DEAU"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "lichaam",
+          "options": [
+            "LI-chaam",
+            "li-CHAAM"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "ontbijt",
+          "options": [
+            "ONT-bijt",
+            "ont-BIJT"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "knoflook",
+          "options": [
+            "KNOF-look",
+            "knof-LOOK"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "bezoek",
+          "options": [
+            "BE-zoek",
+            "be-ZOEK"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "spinazie",
+          "options": [
+            "SPI-na-zie",
+            "spi-NA-zie"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "ziekenhuis",
+          "options": [
+            "ZIE-ken-huis",
+            "zie-ken-HUIS"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar ligt de klemtoon?",
+      "en": "Where's the stress?",
+      "items": [
+        {
+          "q": "september",
+          "options": [
+            "SEP-tem-ber",
+            "sep-TEM-ber",
+            "sep-tem-BER"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "sep-TEM-ber, net als de-CEM-ber.",
+            "en": "sep-TEM-ber, like de-CEM-ber."
+          }
+        },
+        {
+          "q": "gezellig",
+          "options": [
+            "GE-zel-lig",
+            "ge-ZEL-lig",
+            "ge-zel-LIG"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ge- heeft nooit de klemtoon: ge-ZEL-lig.",
+            "en": "ge- is never stressed."
+          }
+        },
+        {
+          "q": "internet",
+          "options": [
+            "IN-ter-net",
+            "in-TER-net"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "IN-ter-net: de eerste lettergreep.",
+            "en": "First syllable."
+          }
+        },
+        {
+          "q": "tomaat",
+          "options": [
+            "TO-maat",
+            "to-MAAT"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "to-MAAT: de klemtoon aan het eind.",
+            "en": "Stress at the end."
+          }
+        },
+        {
+          "q": "gebruiken",
+          "options": [
+            "GE-brui-ken",
+            "ge-BRUI-ken",
+            "ge-brui-KEN"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ge-BRUI-ken: ge- niet.",
+            "en": "Not on ge-."
+          }
+        },
+        {
+          "q": "lekker",
+          "options": [
+            "LEK-ker",
+            "lek-KER"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "LEK-ker: de eerste lettergreep.",
+            "en": "First syllable."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "In elk woord heeft één lettergreep de …",
+          "options": [
+            "klemtoon",
+            "klank",
+            "letter"
+          ],
+          "a": 0,
+          "en": "In every word one syllable has the …",
+          "why": {
+            "nl": "de klemtoon = stress.",
+            "en": "stress = klemtoon."
+          }
+        },
+        {
+          "q": "De klemtoon zeg je met een ___ klank.",
+          "options": [
+            "hogere",
+            "lange",
+            "kleine"
+          ],
+          "a": 0,
+          "en": "You say the stressed syllable with a higher sound.",
+          "why": {
+            "nl": "hoger = higher.",
+            "en": "higher = hoger."
+          }
+        },
+        {
+          "q": "Weet je de klemtoon niet? Kijk in je …",
+          "options": [
+            "woordenboek",
+            "lichaam",
+            "klank"
+          ],
+          "a": 0,
+          "en": "Don't know the stress? Look in your …",
+          "why": {
+            "nl": "Het woordenboek helpt.",
+            "en": "The dictionary helps."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say 'zaterdag' with the stress on ZA.",
+          "nl": "ZA-ter-dag"
+        },
+        {
+          "prompt": "Say 'apotheek' with the stress at the end.",
+          "nl": "a-po-THEEK"
+        },
+        {
+          "prompt": "Say 'assistente' the Dutch way.",
+          "nl": "as-sis-TEN-te"
+        }
+      ]
+    }
+  ]
+}

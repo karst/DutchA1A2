@@ -506,6 +506,268 @@
       ]
     },
     {
+      "id": 5,
+      "level": "A1",
+      "nl": "De dokter",
+      "en": "The doctor — the body, making an appointment, symptoms, the pharmacy and the dentist, plurals, jij or u",
+      "lessons": [
+        {
+          "id": "t5-01",
+          "number": "5.1",
+          "nl": "Hoofd, schouders, knie en teen",
+          "en": "Parts of the body",
+          "ready": true
+        },
+        {
+          "id": "t5-02",
+          "number": "5.2",
+          "nl": "Schou-der",
+          "en": "Word stress: SCHOU-der",
+          "ready": true
+        },
+        {
+          "id": "t5-03",
+          "number": "5.3",
+          "nl": "Oren, ogen en neus",
+          "en": "The face",
+          "ready": true
+        },
+        {
+          "id": "t5-04",
+          "number": "5.4",
+          "nl": "Voet – voeten, lip – lippen",
+          "en": "Plurals with -en (1): short vowels",
+          "ready": true
+        },
+        {
+          "id": "t5-05",
+          "number": "5.5",
+          "nl": "Een afspraak maken",
+          "en": "Making an appointment",
+          "ready": true
+        },
+        {
+          "id": "t5-06",
+          "number": "5.6",
+          "nl": "Been – benen, huis – huizen",
+          "en": "Plurals with -en (2): long vowels, f → v, s → z",
+          "ready": true
+        },
+        {
+          "id": "t5-07",
+          "number": "5.7",
+          "nl": "Naar de dokter",
+          "en": "Going to the doctor",
+          "ready": true
+        },
+        {
+          "id": "t5-08",
+          "number": "5.8",
+          "nl": "Jij of u?",
+          "en": "Informal jij or formal u?",
+          "ready": true
+        },
+        {
+          "id": "t5-09",
+          "number": "5.9",
+          "nl": "Wat zijn uw klachten?",
+          "en": "Telling the doctor your symptoms",
+          "ready": true
+        },
+        {
+          "id": "t5-10",
+          "number": "5.10",
+          "nl": "Dokter – dokters",
+          "en": "Plurals with -s",
+          "ready": true
+        },
+        {
+          "id": "t5-11",
+          "number": "5.11",
+          "nl": "Woorden met -oor, -eer of -eur",
+          "en": "The sounds oor, eer and eur",
+          "ready": true
+        },
+        {
+          "id": "t5-12",
+          "number": "5.12",
+          "nl": "Naar de apotheek",
+          "en": "At the pharmacy",
+          "ready": true
+        },
+        {
+          "id": "t5-13",
+          "number": "5.13",
+          "nl": "Waarom?",
+          "en": "Asking why: waarom … ? want …",
+          "ready": true
+        },
+        {
+          "id": "t5-14",
+          "number": "5.14",
+          "nl": "Bij de tandarts",
+          "en": "At the dentist",
+          "ready": true
+        },
+        {
+          "id": "so-5",
+          "number": "SO",
+          "nl": "SO Thema 5",
+          "en": "Quiz — everything from Thema 5 (The doctor)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            5
+          ],
+          "questions": 15,
+          "pass": 0.5
+        },
+        {
+          "id": "toets-a1-2",
+          "number": "T2",
+          "nl": "Toets A1 · 2",
+          "en": "Test 2 of A1 — Thema 1 to 5",
+          "ready": true,
+          "kind": "toets",
+          "covers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "questions": 25,
+          "pass": 0.72
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "level": "A1",
+      "nl": "Kleding",
+      "en": "Clothes — shopping for clothes, de and het, welk/welke, willen, opening hours, telling time, big numbers, laundry",
+      "lessons": [
+        {
+          "id": "t6-01",
+          "number": "6.1",
+          "nl": "De jas, de broek, de schoenen",
+          "en": "Clothes",
+          "ready": true
+        },
+        {
+          "id": "t6-02",
+          "number": "6.2",
+          "nl": "De en het",
+          "en": "The two words for 'the': de and het",
+          "ready": true
+        },
+        {
+          "id": "t6-03",
+          "number": "6.3",
+          "nl": "Kleding kopen",
+          "en": "Buying clothes",
+          "ready": true
+        },
+        {
+          "id": "t6-04",
+          "number": "6.4",
+          "nl": "Woorden met -ooi, -aai of -oei",
+          "en": "The sounds ooi, aai and oei",
+          "ready": true
+        },
+        {
+          "id": "t6-05",
+          "number": "6.5",
+          "nl": "Wat draagt zij?",
+          "en": "What is she wearing?",
+          "ready": true
+        },
+        {
+          "id": "t6-06",
+          "number": "6.6",
+          "nl": "Welk? Welke?",
+          "en": "Which? welk and welke",
+          "ready": true
+        },
+        {
+          "id": "t6-07",
+          "number": "6.7",
+          "nl": "Welke sieraden draagt zij?",
+          "en": "Accessories and jewelry",
+          "ready": true
+        },
+        {
+          "id": "t6-08",
+          "number": "6.8",
+          "nl": "De rok is kapot",
+          "en": "Returning something broken",
+          "ready": true
+        },
+        {
+          "id": "t6-09",
+          "number": "6.9",
+          "nl": "Ik wil, jij wil, hij wil, wij willen",
+          "en": "The verb willen (to want)",
+          "ready": true
+        },
+        {
+          "id": "t6-10",
+          "number": "6.10",
+          "nl": "De tijd",
+          "en": "Time: hours, minutes and parts of the day",
+          "ready": true
+        },
+        {
+          "id": "t6-11",
+          "number": "6.11",
+          "nl": "Is de winkel open?",
+          "en": "Opening hours and shopping online",
+          "ready": true
+        },
+        {
+          "id": "t6-12",
+          "number": "6.12",
+          "nl": "Hoe laat is het? (1)",
+          "en": "Telling time (1): over, voor and kwart",
+          "ready": true
+        },
+        {
+          "id": "t6-13",
+          "number": "6.13",
+          "nl": "Duizend, miljoen, miljard",
+          "en": "Big numbers",
+          "ready": true
+        },
+        {
+          "id": "t6-14",
+          "number": "6.14",
+          "nl": "Kleren wassen",
+          "en": "Doing the laundry",
+          "ready": true
+        },
+        {
+          "id": "t6-15",
+          "number": "6.15",
+          "nl": "Hoe laat is het? (2)",
+          "en": "Telling time (2): half",
+          "ready": true
+        },
+        {
+          "id": "so-6",
+          "number": "SO",
+          "nl": "SO Thema 6",
+          "en": "Quiz — everything from Thema 6 (Clothes)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            6
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": 11,
       "level": "A2",
       "nl": "Mijn nieuwe leven",

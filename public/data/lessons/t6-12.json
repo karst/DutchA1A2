@@ -1,0 +1,383 @@
+{
+  "id": "t6-12",
+  "number": "6.12",
+  "nl": "Hoe laat is het? (1)",
+  "en": "Telling time (1): over, voor and kwart",
+  "goals": [
+    "Say the time with over and voor: vijf over twee, tien voor drie",
+    "Use kwart over and kwart voor",
+    "Understand that in speech Dutch uses 12-hour times"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "over",
+          "en": "past (after the hour)",
+          "say": "OH-vur"
+        },
+        {
+          "nl": "voor",
+          "en": "to (before the hour)",
+          "say": "VOHR"
+        },
+        {
+          "nl": "kwart over",
+          "en": "quarter past",
+          "say": "KVAHRT OH-vur"
+        },
+        {
+          "nl": "kwart voor",
+          "en": "quarter to",
+          "say": "KVAHRT VOHR"
+        },
+        {
+          "nl": "precies",
+          "en": "exactly",
+          "say": "pruh-SEES"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Over en voor",
+      "en": "Past and to",
+      "paragraphs": [
+        "Up to a quarter past the hour, count minutes OVER (past) the hour: 18:05 = vijf over zes. 18:15 = kwart over zes.",
+        "From a quarter to, count minutes VOOR (to) the NEXT hour: 18:45 = kwart voor zeven. 18:55 = vijf voor zeven.",
+        "The minutes in between (:20 to :40) use half — that's 6.15. Wait for it, it's tricky!",
+        "In speech, Dutch uses the 12-hour clock: 18:10 is 'tien over zes', not 'tien over achttien'. Add 's avonds if it's not clear.",
+        "Hoe laat is het? — Het is precies drie uur. (exactly three)"
+      ],
+      "table": [
+        [
+          "tijd · time",
+          "zo zeg je het · you say"
+        ],
+        [
+          "18:00",
+          "zes uur"
+        ],
+        [
+          "18:05",
+          "vijf over zes"
+        ],
+        [
+          "18:10",
+          "tien over zes"
+        ],
+        [
+          "18:15",
+          "kwart over zes"
+        ],
+        [
+          "18:45",
+          "kwart voor zeven"
+        ],
+        [
+          "18:50",
+          "tien voor zeven"
+        ],
+        [
+          "18:55",
+          "vijf voor zeven"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe zeg je het?",
+      "en": "How do you say it?",
+      "items": [
+        {
+          "q": "Het is 9:05. Hoe zeg je het?",
+          "options": [
+            "vijf over negen",
+            "vijf voor negen",
+            "negen over vijf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 minuten na negen: vijf over negen.",
+            "en": "Five past nine."
+          }
+        },
+        {
+          "q": "Het is 16:15. Hoe zeg je het?",
+          "options": [
+            "kwart voor vier",
+            "kwart over vier",
+            "kwart over zestien"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "kwart over vier (16 = vier uur 's middags).",
+            "en": "Quarter past four."
+          }
+        },
+        {
+          "q": "Het is 7:50. Hoe zeg je het?",
+          "options": [
+            "tien over acht",
+            "tien voor acht",
+            "tien voor zeven"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "10 minuten voor acht.",
+            "en": "Ten to eight."
+          }
+        },
+        {
+          "q": "Het is 11:45. Hoe zeg je het?",
+          "options": [
+            "kwart voor twaalf",
+            "kwart over elf",
+            "kwart voor elf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "15 minuten voor twaalf.",
+            "en": "Quarter to twelve."
+          }
+        },
+        {
+          "q": "Het is 20:10. Hoe zeg je het?",
+          "options": [
+            "tien over acht",
+            "tien voor acht",
+            "tien over twintig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "20:00 = acht uur 's avonds: tien over acht.",
+            "en": "Ten past eight."
+          }
+        },
+        {
+          "q": "Het is 5:55. Hoe zeg je het?",
+          "options": [
+            "vijf voor zes",
+            "vijf over vijf",
+            "vijf voor vijf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 minuten voor zes.",
+            "en": "Five to six."
+          }
+        },
+        {
+          "q": "Het is 13:00. Hoe zeg je het?",
+          "options": [
+            "één uur",
+            "dertien uur",
+            "kwart over één"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "13:00 = één uur 's middags.",
+            "en": "One o'clock."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het is 18:50. 'Het is tien over zes.'",
+          "options": [
+            "waar",
+            "niet waar"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Niet waar: tien voor zeven.",
+            "en": "Not true: ten to seven."
+          }
+        },
+        {
+          "q": "Het is 10:15. 'Het is kwart over tien.'",
+          "options": [
+            "waar",
+            "niet waar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Waar.",
+            "en": "True."
+          }
+        },
+        {
+          "q": "Het is 22:45. 'Het is kwart over elf.'",
+          "options": [
+            "waar",
+            "niet waar"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Niet waar: kwart voor elf.",
+            "en": "Not true: quarter to eleven."
+          }
+        },
+        {
+          "q": "Het is 3:05. 'Het is vijf over drie.'",
+          "options": [
+            "waar",
+            "niet waar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Waar.",
+            "en": "True."
+          }
+        },
+        {
+          "q": "Het is 12:55. 'Het is vijf voor één.'",
+          "options": [
+            "waar",
+            "niet waar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Waar.",
+            "en": "True."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke tijd hoor je?",
+      "en": "Which time do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "kwart over drie",
+          "options": [
+            "3:15",
+            "3:45",
+            "2:45"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tien voor vijf",
+          "options": [
+            "5:10",
+            "4:50",
+            "5:50"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vijf over elf",
+          "options": [
+            "11:05",
+            "10:55",
+            "5:11"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "kwart voor negen",
+          "options": [
+            "9:15",
+            "8:45",
+            "9:45"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "tien over zeven",
+          "options": [
+            "7:10",
+            "6:50",
+            "10:07"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "het",
+            "is",
+            "kwart",
+            "over",
+            "acht"
+          ],
+          "a": [
+            "Het is kwart over acht."
+          ],
+          "en": "It's quarter past eight."
+        },
+        {
+          "words": [
+            "hoe",
+            "laat",
+            "begint",
+            "de",
+            "les"
+          ],
+          "a": [
+            "Hoe laat begint de les?"
+          ],
+          "en": "What time does class start?"
+        },
+        {
+          "words": [
+            "de",
+            "bus",
+            "komt",
+            "om",
+            "tien",
+            "voor",
+            "negen"
+          ],
+          "a": [
+            "De bus komt om tien voor negen."
+          ],
+          "en": "The bus comes at ten to nine."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say it's quarter past three.",
+          "nl": "Het is kwart over drie."
+        },
+        {
+          "prompt": "Say it's ten to six.",
+          "nl": "Het is tien voor zes."
+        },
+        {
+          "prompt": "Ask what time it is.",
+          "nl": "Hoe laat is het?"
+        }
+      ]
+    }
+  ]
+}

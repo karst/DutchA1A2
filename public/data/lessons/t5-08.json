@@ -1,0 +1,443 @@
+{
+  "id": "t5-08",
+  "number": "5.8",
+  "nl": "Jij of u?",
+  "en": "Informal jij or formal u?",
+  "goals": [
+    "Choose jij (informal) or u (formal)",
+    "Use first name or meneer/mevrouw + last name",
+    "Answer Hoe gaat het met je? and Hoe gaat het met u?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "zeggen tegen",
+          "en": "to say to · to call someone",
+          "say": "ZEKH-khuh TAY-khuh"
+        },
+        {
+          "nl": "kennen · ik ken",
+          "en": "to know (a person) · I know",
+          "say": "KEN-nuh · ik KEN"
+        },
+        {
+          "nl": "jong",
+          "en": "young",
+          "say": "YONG"
+        },
+        {
+          "nl": "oud",
+          "en": "old",
+          "say": "OWT"
+        },
+        {
+          "nl": "de voornaam",
+          "en": "the first name",
+          "say": "duh VOHR-naahm"
+        },
+        {
+          "nl": "de achternaam",
+          "en": "the last name",
+          "say": "duh AKH-tur-naahm"
+        },
+        {
+          "nl": "meneer",
+          "en": "Mr. · sir",
+          "say": "muh-NAYR"
+        },
+        {
+          "nl": "mevrouw",
+          "en": "Mrs. · Ms. · ma'am",
+          "say": "muh-VROW"
+        },
+        {
+          "nl": "Hoe gaat het met je?",
+          "en": "How are you? (informal)",
+          "say": "hoo KHAAHT ut met yuh"
+        },
+        {
+          "nl": "Hoe gaat het met u?",
+          "en": "How are you? (formal)",
+          "say": "hoo KHAAHT ut met EW"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op straat en bij de dokter",
+      "en": "On the street and at the doctor's",
+      "lines": [
+        {
+          "who": "Anouk",
+          "nl": "Hoi Kees!",
+          "en": "Hi Kees!"
+        },
+        {
+          "who": "Kees",
+          "nl": "Hoi Anouk! Hoe gaat het met je?",
+          "en": "Hi Anouk! How are you?"
+        },
+        {
+          "who": "Anouk",
+          "nl": "Goed! En met jou?",
+          "en": "Good! And you?"
+        },
+        {
+          "who": "Kees",
+          "nl": "Ook goed, dank je.",
+          "en": "Good too, thanks."
+        },
+        {
+          "nl": "Een uur later is Anouk bij de huisarts.",
+          "en": "An hour later Anouk is at the doctor's."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Goedemiddag, mevrouw Smit.",
+          "en": "Good afternoon, Ms. Smit."
+        },
+        {
+          "who": "Anouk",
+          "nl": "Dag dokter.",
+          "en": "Hello, doctor."
+        },
+        {
+          "who": "huisarts",
+          "nl": "Hoe gaat het met u?",
+          "en": "How are you?"
+        },
+        {
+          "who": "Anouk",
+          "nl": "Goed, dank u. Maar mijn knie niet.",
+          "en": "Fine, thank you. But my knee isn't."
+        }
+      ],
+      "instruction": "Kees is Anouk's neighbor: they say jij/je. The doctor and Anouk say u."
+    },
+    {
+      "type": "info",
+      "title": "Jij of u?",
+      "en": "Informal or formal?",
+      "paragraphs": [
+        "Dutch has two words for 'you'. jij/je is informal; u is polite and formal.",
+        "The Netherlands is quite informal: colleagues, shop staff your age and neighbors your age often say jij. When in doubt, start with u — people will tell you if jij is fine (Zeg maar jij!).",
+        "With u the verb takes -t like hij: u heeft, u komt, u bent. Questions keep the t: Komt u ook?",
+        "Last names with van, de, van der: in a sentence write a capital: mevrouw Van Dijk. With a first name: Lieke van Dijk."
+      ],
+      "table": [
+        [
+          "jij · je",
+          "u"
+        ],
+        [
+          "kinderen",
+          "mensen die oud zijn"
+        ],
+        [
+          "mensen die jong zijn",
+          "mensen die je een beetje kent (de dokter, de buurvrouw van 80)"
+        ],
+        [
+          "mensen die je goed kent",
+          "mensen die je niet kent"
+        ],
+        [
+          "voornaam: Hoi Kees!",
+          "meneer / mevrouw + achternaam: Dag mevrouw Smit."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Hoe gaat het met je?",
+          "en": "How are you? (informal)"
+        },
+        {
+          "nl": "Hoe gaat het met u?",
+          "en": "How are you? (formal)"
+        },
+        {
+          "nl": "Zeg maar jij.",
+          "en": "Just call me jij."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je: jij of u?",
+      "en": "Which do you use: jij or u?",
+      "items": [
+        {
+          "q": "de dokter in het ziekenhuis",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Een dokter ken je een beetje: u.",
+            "en": "Someone you know a little: u."
+          }
+        },
+        {
+          "q": "je broer",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Familie ken je goed: jij.",
+            "en": "Family: jij."
+          }
+        },
+        {
+          "q": "een kind van zes",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kinderen: jij.",
+            "en": "Children: jij."
+          }
+        },
+        {
+          "q": "een oude man op straat",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Iemand die oud is en die je niet kent: u.",
+            "en": "Old and a stranger: u."
+          }
+        },
+        {
+          "q": "je beste vriendin",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Iemand die je goed kent: jij.",
+            "en": "Someone you know well: jij."
+          }
+        },
+        {
+          "q": "de directeur van je school",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Iemand met een belangrijke functie die je niet goed kent: u.",
+            "en": "Formal: u."
+          }
+        },
+        {
+          "q": "een andere cursist in de klas",
+          "options": [
+            "jij",
+            "u"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "In de klas zeg je meestal jij.",
+            "en": "In class you usually say jij."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Wat ___ jij ___ je juf: jij of u?",
+          "options": [
+            "zeg … tegen",
+            "ken … van",
+            "ben … met"
+          ],
+          "a": 0,
+          "en": "What do you call your teacher: jij or u?",
+          "why": {
+            "nl": "zeggen tegen = to call someone (jij/u).",
+            "en": "zeggen tegen."
+          }
+        },
+        {
+          "q": "Mijn ___ is Anouk.",
+          "options": [
+            "voornaam",
+            "achternaam",
+            "oud"
+          ],
+          "a": 0,
+          "en": "My first name is Anouk.",
+          "why": {
+            "nl": "Anouk is een voornaam.",
+            "en": "Anouk = first name."
+          }
+        },
+        {
+          "q": "De boom in het park is 300 jaar. Hij is heel …",
+          "options": [
+            "oud",
+            "jong",
+            "kent"
+          ],
+          "a": 0,
+          "en": "The tree in the park is 300 years old. It's very …",
+          "why": {
+            "nl": "300 jaar = oud.",
+            "en": "300 = old."
+          }
+        },
+        {
+          "q": "De baby is twee weken. Hij is heel …",
+          "options": [
+            "jong",
+            "oud",
+            "achternaam"
+          ],
+          "a": 0,
+          "en": "The baby is two weeks old. He's very …",
+          "why": {
+            "nl": "2 weken = jong.",
+            "en": "young."
+          }
+        },
+        {
+          "q": "Ik ___ mijn buurman niet goed.",
+          "options": [
+            "ken",
+            "zeg",
+            "ben"
+          ],
+          "a": 0,
+          "en": "I don't know my neighbor well.",
+          "why": {
+            "nl": "kennen = iemand kennen.",
+            "en": "know a person = kennen."
+          }
+        },
+        {
+          "q": "Hoe is uw …? — Van Dam.",
+          "options": [
+            "achternaam",
+            "voornaam",
+            "jong"
+          ],
+          "a": 0,
+          "en": "What's your last name? — Van Dam.",
+          "why": {
+            "nl": "Van Dam is een achternaam.",
+            "en": "A last name."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "___ u uit Amerika?",
+          "verb": "komen",
+          "a": [
+            "Komt"
+          ],
+          "en": "Do you come from America?",
+          "why": {
+            "nl": "u → kom + t, ook in een vraag.",
+            "en": "u always takes t, also in a question."
+          }
+        },
+        {
+          "q": "___ jij uit Amerika?",
+          "verb": "komen",
+          "a": [
+            "Kom"
+          ],
+          "en": "Do you come from America?",
+          "why": {
+            "nl": "Vraag met jij: zonder t.",
+            "en": "jij-question: no t."
+          }
+        },
+        {
+          "q": "U ___ koorts.",
+          "verb": "hebben",
+          "a": [
+            "heeft"
+          ],
+          "en": "You have a fever.",
+          "why": {
+            "nl": "u → heeft (of hebt)",
+            "en": "u → heeft"
+          }
+        },
+        {
+          "q": "Ik ___ de buren nog niet.",
+          "verb": "kennen",
+          "a": [
+            "ken"
+          ],
+          "en": "I don't know the neighbors yet.",
+          "why": {
+            "nl": "ik → ken",
+            "en": "ik → ken"
+          }
+        },
+        {
+          "q": "___ u de weg?",
+          "verb": "kennen",
+          "a": [
+            "Kent"
+          ],
+          "en": "Do you know the way?",
+          "why": {
+            "nl": "u → kent",
+            "en": "u → kent"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask your doctor how they are.",
+          "nl": "Hoe gaat het met u?"
+        },
+        {
+          "prompt": "Ask a friend how they are.",
+          "nl": "Hoe gaat het met je?"
+        },
+        {
+          "prompt": "Tell someone to just call you jij.",
+          "nl": "Zeg maar jij."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": "t6-04",
+  "number": "6.4",
+  "nl": "Woorden met -ooi, -aai of -oei",
+  "en": "The sounds ooi, aai and oei",
+  "uitspraak": "combinaties",
+  "goals": [
+    "Read ooi, aai and oei",
+    "Say them: you write -ooi, you say 'ooj'",
+    "Spell common words: mooi, saai, doei"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "mooi",
+          "en": "beautiful · nice",
+          "say": "MOHY"
+        },
+        {
+          "nl": "ooit",
+          "en": "ever · once",
+          "say": "OHYT"
+        },
+        {
+          "nl": "gooien",
+          "en": "to throw",
+          "say": "KHOH-yuh"
+        },
+        {
+          "nl": "de fooi",
+          "en": "the tip (money)",
+          "say": "duh FOHY"
+        },
+        {
+          "nl": "saai",
+          "en": "boring",
+          "say": "SAAHY"
+        },
+        {
+          "nl": "de haai",
+          "en": "the shark",
+          "say": "duh HAAHY"
+        },
+        {
+          "nl": "zwaaien",
+          "en": "to wave",
+          "say": "ZVAAH-yuh"
+        },
+        {
+          "nl": "doei",
+          "en": "bye",
+          "say": "DOOY"
+        },
+        {
+          "nl": "de koe · de koeien",
+          "en": "the cow · the cows",
+          "say": "duh KOO · duh KOO-yuh"
+        },
+        {
+          "nl": "bloeien",
+          "en": "to bloom",
+          "say": "BLOO-yuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "ooi, aai, oei",
+      "en": "Three vowel + i combinations",
+      "paragraphs": [
+        "You see -ooi, -aai or -oei. You say -ooj, -aaj, -oej: the i sounds like an English y at the end.",
+        "ooi: mooi, ooit, gooien, fooi. aai: saai, haai, zwaaien. oei: doei, koeien, bloeien.",
+        "Don't mix them up with ui (huis) or ij (wijn) — those are one sound.",
+        "In Dutch restaurants a tip (fooi) is not expected like in the US: service is included. People often round up or leave a few euros if they liked it."
+      ],
+      "examples": [
+        {
+          "nl": "Wat een mooie jas!",
+          "en": "What a beautiful coat!"
+        },
+        {
+          "nl": "De film is saai.",
+          "en": "The movie is boring."
+        },
+        {
+          "nl": "Doei! Tot morgen!",
+          "en": "Bye! See you tomorrow!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "mooi",
+          "en": "beautiful"
+        },
+        {
+          "nl": "ooit",
+          "en": "ever"
+        },
+        {
+          "nl": "fooi",
+          "en": "tip"
+        },
+        {
+          "nl": "saai",
+          "en": "boring"
+        },
+        {
+          "nl": "haai",
+          "en": "shark"
+        },
+        {
+          "nl": "zwaaien",
+          "en": "to wave"
+        },
+        {
+          "nl": "doei",
+          "en": "bye"
+        },
+        {
+          "nl": "bloeien",
+          "en": "to bloom"
+        },
+        {
+          "nl": "koeien",
+          "en": "cows"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "mooi",
+          "options": [
+            "mooi",
+            "maai",
+            "moei"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "haai",
+          "options": [
+            "hooi",
+            "haai",
+            "hoei"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "doei",
+          "options": [
+            "dooi",
+            "daai",
+            "doei"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "gooien",
+          "options": [
+            "gooien",
+            "gaaien",
+            "goeien"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zwaaien",
+          "options": [
+            "zwooien",
+            "zwaaien",
+            "zwoeien"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bloeien",
+          "options": [
+            "blooien",
+            "blaaien",
+            "bloeien"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "ooi, aai of oei?",
+      "en": "ooi, aai or oei?",
+      "items": [
+        {
+          "q": "Wat een m___ jurk!",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 0,
+          "en": "What a beautiful dress!",
+          "why": {
+            "nl": "mooi.",
+            "en": "mooi."
+          }
+        },
+        {
+          "q": "De les is niet leuk. Hij is s___.",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 1,
+          "en": "The class isn't fun. It's boring.",
+          "why": {
+            "nl": "saai.",
+            "en": "saai."
+          }
+        },
+        {
+          "q": "D___! Tot ziens!",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 2,
+          "en": "Bye! See you!",
+          "why": {
+            "nl": "doei.",
+            "en": "doei."
+          }
+        },
+        {
+          "q": "Ben je ___t in Amsterdam geweest?",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 0,
+          "en": "Have you ever been to Amsterdam?",
+          "why": {
+            "nl": "ooit.",
+            "en": "ooit."
+          }
+        },
+        {
+          "q": "In het voorjaar bl___en de tulpen.",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 2,
+          "en": "In spring the tulips bloom.",
+          "why": {
+            "nl": "bloeien.",
+            "en": "bloeien."
+          }
+        },
+        {
+          "q": "Het kind zw___t naar oma.",
+          "options": [
+            "ooi",
+            "aai",
+            "oei"
+          ],
+          "a": 1,
+          "en": "The child waves to grandma.",
+          "why": {
+            "nl": "zwaait.",
+            "en": "zwaait."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "mooi",
+          "hint": "beautiful"
+        },
+        {
+          "a": "saai",
+          "hint": "boring"
+        },
+        {
+          "a": "doei",
+          "hint": "bye"
+        },
+        {
+          "a": "fooi",
+          "hint": "tip"
+        },
+        {
+          "a": "zwaaien",
+          "hint": "to wave"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say something is beautiful.",
+          "nl": "Wat mooi!"
+        },
+        {
+          "prompt": "Say the movie is boring.",
+          "nl": "De film is saai."
+        },
+        {
+          "prompt": "Say goodbye casually.",
+          "nl": "Doei!"
+        }
+      ]
+    }
+  ]
+}

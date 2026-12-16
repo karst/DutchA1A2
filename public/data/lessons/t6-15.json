@@ -1,0 +1,372 @@
+{
+  "id": "t6-15",
+  "number": "6.15",
+  "nl": "Hoe laat is het? (2)",
+  "en": "Telling time (2): half",
+  "goals": [
+    "Say half: 14:30 = half drie (half before three!)",
+    "Say the minutes around half: vijf voor half, tien over half",
+    "Ask and tell the time in a conversation"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "half",
+          "en": "half (before the next hour)",
+          "say": "HAHLF"
+        },
+        {
+          "nl": "voor half",
+          "en": "… to half (before :30)",
+          "say": "vohr HAHLF"
+        },
+        {
+          "nl": "over half",
+          "en": "… past half (after :30)",
+          "say": "OH-vur HAHLF"
+        },
+        {
+          "nl": "Hoe laat begint …?",
+          "en": "What time does … start?",
+          "say": "hoo LAAHT buh-KHINT"
+        },
+        {
+          "nl": "Om hoe laat?",
+          "en": "At what time?",
+          "say": "om hoo LAAHT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Half drie = 2:30!",
+      "en": "half: the big trap for English speakers",
+      "paragraphs": [
+        "This is the one to remember: Dutch half points to the NEXT hour. Half drie is half an hour BEFORE three: 14:30, half past two in the afternoon. Not half past three!",
+        "Think: 'half on the way to three'. 15:30 = half vier. 8:30 = half negen. 12:30 = half één.",
+        "Around half, count from half: 14:25 = vijf voor half drie. 14:35 = vijf over half drie.",
+        "And :20 and :40 too: 14:20 = tien voor half drie. 14:40 = tien over half drie. (Some people say twintig over twee — you'll hear both.)",
+        "All together: :00 uur · :05 vijf over · :10 tien over · :15 kwart over · :20 tien voor half · :25 vijf voor half · :30 half · :35 vijf over half · :40 tien over half · :45 kwart voor · :50 tien voor · :55 vijf voor."
+      ],
+      "table": [
+        [
+          "tijd · time",
+          "zo zeg je het · you say"
+        ],
+        [
+          "15:00",
+          "drie uur"
+        ],
+        [
+          "15:20",
+          "tien voor half vier"
+        ],
+        [
+          "15:25",
+          "vijf voor half vier"
+        ],
+        [
+          "15:30",
+          "half vier"
+        ],
+        [
+          "15:35",
+          "vijf over half vier"
+        ],
+        [
+          "15:40",
+          "tien over half vier"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe zeg je het?",
+      "en": "How do you say it?",
+      "items": [
+        {
+          "q": "Het is 16:30. Hoe zeg je het?",
+          "options": [
+            "half vier",
+            "half vijf",
+            "half zestien"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Half naar vijf: half vijf.",
+            "en": "Half on the way to five: half vijf."
+          }
+        },
+        {
+          "q": "Het is 9:30. Hoe zeg je het?",
+          "options": [
+            "half negen",
+            "half tien",
+            "negen en half"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Half naar tien: half tien.",
+            "en": "half tien = 9:30."
+          }
+        },
+        {
+          "q": "Het is 12:30. Hoe zeg je het?",
+          "options": [
+            "half twaalf",
+            "half één",
+            "half dertien"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Half naar één: half één.",
+            "en": "half één = 12:30."
+          }
+        },
+        {
+          "q": "Het is 7:25. Hoe zeg je het?",
+          "options": [
+            "vijf voor half acht",
+            "vijf over zeven",
+            "vijf voor half zeven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 minuten voor half acht.",
+            "en": "Five before half-to-eight."
+          }
+        },
+        {
+          "q": "Het is 19:35. Hoe zeg je het?",
+          "options": [
+            "vijf over half acht",
+            "vijf over half zeven",
+            "vijf voor acht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 minuten na half acht.",
+            "en": "Five past half-to-eight."
+          }
+        },
+        {
+          "q": "Het is 10:20. Hoe zeg je het?",
+          "options": [
+            "tien voor half elf",
+            "tien over tien",
+            "tien voor half tien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "10 minuten voor half elf (ook: twintig over tien).",
+            "en": "Also: twintig over tien."
+          }
+        },
+        {
+          "q": "Het is 21:40. Hoe zeg je het?",
+          "options": [
+            "tien over half tien",
+            "tien over half elf",
+            "tien voor half tien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "10 minuten na half tien.",
+            "en": "Ten past half-to-ten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke tijd is het?",
+      "en": "Which time is it?",
+      "items": [
+        {
+          "q": "half drie 's middags",
+          "options": [
+            "14:30",
+            "15:30",
+            "13:30"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "half drie = 14:30.",
+            "en": "2:30 PM."
+          }
+        },
+        {
+          "q": "vijf voor half zes 's avonds",
+          "options": [
+            "17:25",
+            "17:35",
+            "18:25"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "17:25.",
+            "en": "5:25 PM."
+          }
+        },
+        {
+          "q": "tien over half acht 's ochtends",
+          "options": [
+            "7:40",
+            "8:40",
+            "7:20"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "7:40.",
+            "en": "7:40 AM."
+          }
+        },
+        {
+          "q": "half elf 's avonds",
+          "options": [
+            "22:30",
+            "23:30",
+            "21:30"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "22:30.",
+            "en": "10:30 PM."
+          }
+        },
+        {
+          "q": "vijf over half één 's middags",
+          "options": [
+            "12:35",
+            "13:35",
+            "12:25"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "12:35.",
+            "en": "12:35 PM."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke tijd hoor je?",
+      "en": "Which time do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "half vier",
+          "options": [
+            "3:30",
+            "4:30",
+            "4:00"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "vijf voor half negen",
+          "options": [
+            "8:25",
+            "8:35",
+            "9:25"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tien over half twee",
+          "options": [
+            "2:40",
+            "1:40",
+            "2:20"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "half zeven",
+          "options": [
+            "6:30",
+            "7:30",
+            "7:00"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "vijf over half elf",
+          "options": [
+            "11:35",
+            "10:35",
+            "10:25"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een afspraak",
+      "en": "Making plans",
+      "lines": [
+        {
+          "who": "Femke",
+          "nl": "Zullen we zaterdag samen naar de markt gaan?",
+          "en": "Shall we go to the market together on Saturday?"
+        },
+        {
+          "who": "Dewi",
+          "nl": "Leuk! Hoe laat?",
+          "en": "Fun! What time?"
+        },
+        {
+          "who": "Femke",
+          "nl": "Om half tien?",
+          "en": "At half past nine?"
+        },
+        {
+          "who": "Dewi",
+          "nl": "Hmm, kan het later? Om kwart over tien?",
+          "en": "Hmm, can it be later? At quarter past ten?"
+        },
+        {
+          "who": "Femke",
+          "nl": "Prima. Ik kom om vijf over tien bij jou.",
+          "en": "Fine. I'll come to your place at five past ten."
+        },
+        {
+          "who": "Dewi",
+          "nl": "Top. Tot zaterdag!",
+          "en": "Great. See you Saturday!"
+        }
+      ],
+      "instruction": "Femke first suggests 9:30 (half tien), then they meet at 10:15. Zullen we …? = Shall we …?"
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say it's half past two (2:30).",
+          "nl": "Het is half drie."
+        },
+        {
+          "prompt": "Ask what time the class starts.",
+          "nl": "Hoe laat begint de les?"
+        },
+        {
+          "prompt": "Say you'll come at 19:25.",
+          "nl": "Ik kom om vijf voor half acht."
+        }
+      ]
+    }
+  ]
+}

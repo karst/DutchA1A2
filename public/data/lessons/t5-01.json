@@ -1,0 +1,464 @@
+{
+  "id": "t5-01",
+  "number": "5.1",
+  "nl": "Hoofd, schouders, knie en teen",
+  "en": "Parts of the body",
+  "goals": [
+    "Name the parts of the body: het hoofd, de arm, de buik, het been …",
+    "Say one or more: één hand, twee handen",
+    "Say what you do with them: Ik loop met mijn benen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het lichaam",
+          "en": "the body",
+          "say": "ut LIKH-aahm"
+        },
+        {
+          "nl": "de mens · de mensen",
+          "en": "the person · people",
+          "say": "duh MENS · duh MEN-suh"
+        },
+        {
+          "nl": "het hoofd",
+          "en": "the head",
+          "say": "ut HOHFT"
+        },
+        {
+          "nl": "de schouder · de schouders",
+          "en": "the shoulder · the shoulders",
+          "say": "duh SKHOW-dur · duh SKHOW-durs"
+        },
+        {
+          "nl": "de arm · de armen",
+          "en": "the arm · the arms",
+          "say": "duh AHRM · duh AHR-muh"
+        },
+        {
+          "nl": "de hand · de handen",
+          "en": "the hand · the hands",
+          "say": "duh HAHNT · duh HAHN-duh"
+        },
+        {
+          "nl": "de vinger · de vingers",
+          "en": "the finger · the fingers",
+          "say": "duh VING-ur · duh VING-urs"
+        },
+        {
+          "nl": "de buik",
+          "en": "the belly · the stomach",
+          "say": "duh BOWK"
+        },
+        {
+          "nl": "de rug",
+          "en": "the back",
+          "say": "duh RUHKH"
+        },
+        {
+          "nl": "de bil · de billen",
+          "en": "the buttock · the bottom",
+          "say": "duh BIL · duh BIL-luh"
+        },
+        {
+          "nl": "het been · de benen",
+          "en": "the leg · the legs",
+          "say": "ut BAYN · duh BAY-nuh"
+        },
+        {
+          "nl": "de knie · de knieën",
+          "en": "the knee · the knees",
+          "say": "duh KNEE · duh KNEE-yuh"
+        },
+        {
+          "nl": "de voet · de voeten",
+          "en": "the foot · the feet",
+          "say": "duh VOOT · duh VOO-tuh"
+        },
+        {
+          "nl": "de teen · de tenen",
+          "en": "the toe · the toes",
+          "say": "duh TAYN · duh TAY-nuh"
+        },
+        {
+          "nl": "lopen · ik loop",
+          "en": "to walk · I walk",
+          "say": "LOH-puh · ik LOHP"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Yoga met Noor",
+      "en": "Yoga with Noor",
+      "lines": [
+        {
+          "nl": "Noor geeft yogales in de sporthal.",
+          "en": "Noor teaches a yoga class in the sports hall."
+        },
+        {
+          "who": "Noor",
+          "nl": "'Goedemorgen allemaal! We beginnen.'",
+          "en": "'Good morning, everyone! Let's begin.'"
+        },
+        {
+          "who": "Noor",
+          "nl": "'Doe je armen omhoog. Je handen zijn boven je hoofd.'",
+          "en": "'Put your arms up. Your hands are above your head.'"
+        },
+        {
+          "who": "Noor",
+          "nl": "'Nu naar beneden. Je vingers zijn op je tenen.'",
+          "en": "'Now down. Your fingers are on your toes.'"
+        },
+        {
+          "who": "Daan",
+          "nl": "'Au! Ik kom niet bij mijn tenen!'",
+          "en": "'Ouch! I can't reach my toes!'"
+        },
+        {
+          "who": "Noor",
+          "nl": "'Geen probleem, Daan. Je handen op je knieën is ook goed.'",
+          "en": "'No problem, Daan. Your hands on your knees is fine too.'"
+        },
+        {
+          "who": "Noor",
+          "nl": "'Nu op één been staan. Je rug is recht.'",
+          "en": "'Now stand on one leg. Your back is straight.'"
+        },
+        {
+          "nl": "Na de les heeft Daan pijn in zijn schouders. Maar hij is blij.",
+          "en": "After class Daan's shoulders hurt. But he's happy."
+        }
+      ],
+      "instruction": "omhoog = up, naar beneden = down. Au! is what you say when something hurts."
+    },
+    {
+      "type": "info",
+      "title": "Eén hand, twee handen",
+      "en": "One and more",
+      "paragraphs": [
+        "Most body words get -en for more than one: de arm → de armen, de hand → de handen, de voet → de voeten. You'll learn all the rules in 5.4, 5.6 and 5.10.",
+        "Watch out: het been → de benen and de teen → de tenen lose one e. De knie → de knieën gets two dots: knie-en, two syllables.",
+        "With body parts Dutch uses mijn, jouw, zijn, haar: Ik heb pijn in mijn rug. English does the same.",
+        "het hoofd is 'the head'. Your face is het gezicht — that's 5.3."
+      ],
+      "examples": [
+        {
+          "nl": "Daan heeft lange armen.",
+          "en": "Daan has long arms."
+        },
+        {
+          "nl": "Mijn voeten zijn koud.",
+          "en": "My feet are cold."
+        },
+        {
+          "nl": "Ik heb pijn in mijn schouder.",
+          "en": "My shoulder hurts."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Noor geeft de yogales.",
+          "a": true,
+          "en": "Noor teaches the yoga class.",
+          "why": {
+            "nl": "Ja, in de sporthal.",
+            "en": "Yes, in the sports hall."
+          }
+        },
+        {
+          "q": "Eerst zijn de handen boven het hoofd.",
+          "a": true,
+          "en": "First the hands are above the head.",
+          "why": {
+            "nl": "Ja: 'Doe je armen omhoog.'",
+            "en": "Yes: arms up."
+          }
+        },
+        {
+          "q": "Daan doet zijn handen op zijn buik.",
+          "a": false,
+          "en": "Daan puts his hands on his belly.",
+          "why": {
+            "nl": "Nee, op zijn knieën.",
+            "en": "No, on his knees."
+          }
+        },
+        {
+          "q": "Ze staan op twee benen.",
+          "a": false,
+          "en": "They stand on two legs.",
+          "why": {
+            "nl": "Nee, op één been.",
+            "en": "No, on one leg."
+          }
+        },
+        {
+          "q": "Daan komt niet bij zijn tenen.",
+          "a": true,
+          "en": "Daan can't reach his toes.",
+          "why": {
+            "nl": "Ja: 'Ik kom niet bij mijn tenen!'",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Na de les heeft Daan pijn in zijn knieën.",
+          "a": false,
+          "en": "After class Daan's knees hurt.",
+          "why": {
+            "nl": "Nee, in zijn schouders.",
+            "en": "No, his shoulders."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het hoofd",
+          "the head"
+        ],
+        [
+          "de schouder",
+          "the shoulder"
+        ],
+        [
+          "de buik",
+          "the belly"
+        ],
+        [
+          "de rug",
+          "the back"
+        ],
+        [
+          "het been",
+          "the leg"
+        ],
+        [
+          "de knie",
+          "the knee"
+        ],
+        [
+          "de voet",
+          "the foot"
+        ],
+        [
+          "de teen",
+          "the toe"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Mijn schoenen zijn te klein. Ik heb pijn aan mijn …",
+          "options": [
+            "tenen",
+            "oren",
+            "schouders"
+          ],
+          "a": 0,
+          "en": "My shoes are too small. My … hurt.",
+          "why": {
+            "nl": "Schoenen zitten om je voeten en tenen.",
+            "en": "Shoes are around your feet and toes."
+          }
+        },
+        {
+          "q": "Een ring draag je om je …",
+          "options": [
+            "vinger",
+            "knie",
+            "rug"
+          ],
+          "a": 0,
+          "en": "You wear a ring on your …",
+          "why": {
+            "nl": "Een ring zit om een vinger.",
+            "en": "A ring goes on a finger."
+          }
+        },
+        {
+          "q": "De stoel is hard. Au, mijn …!",
+          "options": [
+            "billen",
+            "tenen",
+            "handen"
+          ],
+          "a": 0,
+          "en": "The chair is hard. Ouch, my …!",
+          "why": {
+            "nl": "Op een stoel zit je op je billen.",
+            "en": "You sit on your bottom."
+          }
+        },
+        {
+          "q": "Ik draag een zware tas op mijn …",
+          "options": [
+            "schouder",
+            "teen",
+            "knie"
+          ],
+          "a": 0,
+          "en": "I carry a heavy bag on my …",
+          "why": {
+            "nl": "Een tas draag je op je schouder.",
+            "en": "A bag goes on your shoulder."
+          }
+        },
+        {
+          "q": "Een voet heeft vijf …",
+          "options": [
+            "tenen",
+            "vingers",
+            "knieën"
+          ],
+          "a": 0,
+          "en": "A foot has five …",
+          "why": {
+            "nl": "Aan je voet zitten tenen.",
+            "en": "Toes are on your foot."
+          }
+        },
+        {
+          "q": "Ik heb veel gegeten. Mijn ___ is vol.",
+          "options": [
+            "buik",
+            "rug",
+            "arm"
+          ],
+          "a": 0,
+          "en": "I ate a lot. My … is full.",
+          "why": {
+            "nl": "Eten gaat naar je buik.",
+            "en": "Food goes to your belly."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "mens",
+          "hint": "person"
+        },
+        {
+          "a": "buik",
+          "hint": "belly"
+        },
+        {
+          "a": "hoofd",
+          "hint": "head"
+        },
+        {
+          "a": "rug",
+          "hint": "back"
+        },
+        {
+          "a": "schouder",
+          "hint": "shoulder"
+        },
+        {
+          "a": "knie",
+          "hint": "knee"
+        },
+        {
+          "a": "voet",
+          "hint": "foot"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "mijn",
+            "rug",
+            "doet",
+            "pijn"
+          ],
+          "a": [
+            "Mijn rug doet pijn."
+          ],
+          "en": "My back hurts."
+        },
+        {
+          "words": [
+            "doe",
+            "je",
+            "armen",
+            "omhoog"
+          ],
+          "a": [
+            "Doe je armen omhoog."
+          ],
+          "en": "Put your arms up."
+        },
+        {
+          "words": [
+            "Daan",
+            "staat",
+            "op",
+            "één",
+            "been"
+          ],
+          "a": [
+            "Daan staat op één been."
+          ],
+          "en": "Daan is standing on one leg."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Point to your head and say it.",
+          "nl": "Dit is mijn hoofd."
+        },
+        {
+          "prompt": "Say: my knee hurts.",
+          "nl": "Mijn knie doet pijn."
+        },
+        {
+          "prompt": "Say: Ouch, my toes!",
+          "nl": "Au, mijn tenen!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "id": "t6-13",
+  "number": "6.13",
+  "nl": "Duizend, miljoen, miljard",
+  "en": "Big numbers",
+  "goals": [
+    "Count in hundreds and thousands: honderd, tweehonderd, duizend",
+    "Say years and prices: negentienhonderd, vijftienhonderd euro",
+    "Use ongeveer (about) and precies (exactly)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "honderd",
+          "en": "a hundred",
+          "say": "HON-durt"
+        },
+        {
+          "nl": "duizend",
+          "en": "a thousand",
+          "say": "DOW-zunt"
+        },
+        {
+          "nl": "miljoen",
+          "en": "a million",
+          "say": "mil-YOON"
+        },
+        {
+          "nl": "miljard",
+          "en": "a billion",
+          "say": "mil-YAHRT"
+        },
+        {
+          "nl": "het getal · de getallen",
+          "en": "the number · the numbers",
+          "say": "ut khuh-TAHL · duh khuh-TAHL-luh"
+        },
+        {
+          "nl": "ongeveer",
+          "en": "about · approximately",
+          "say": "on-khuh-VAYR"
+        },
+        {
+          "nl": "precies",
+          "en": "exactly",
+          "say": "pruh-SEES"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Grote getallen",
+      "en": "Big numbers",
+      "paragraphs": [
+        "100 honderd (not 'een honderd'), 103 honderddrie, 140 honderdveertig, 135 honderdvijfendertig, 300 driehonderd, 750 zevenhonderdvijftig.",
+        "1.000 duizend, 3.000 drieduizend, 20.000 twintigduizend, 600.000 zeshonderdduizend, 1.000.000 een miljoen, 1.000.000.000 een miljard.",
+        "Numbers are written as one long word: 365 = driehonderdvijfenzestig.",
+        "Dutch writes a DOT for thousands and a COMMA for decimals — the opposite of English: 2.500 = two thousand five hundred; € 3,50 = three euros fifty.",
+        "1.100 to 1.900 and years are often said in hundreds: 1.200 = twaalfhonderd; the year 1984 = negentienhonderdvierentachtig; 2026 = tweeduizendzesentwintig.",
+        "ongeveer = about: Het concert duurt ongeveer twee uur. precies = exactly: Het kost precies € 20,-."
+      ],
+      "examples": [
+        {
+          "nl": "De fiets kost vierhonderd euro.",
+          "en": "The bike costs four hundred euros."
+        },
+        {
+          "nl": "Ik ben geboren in negentienhonderdnegentig.",
+          "en": "I was born in 1990."
+        },
+        {
+          "nl": "Het is ongeveer duizend kilometer.",
+          "en": "It's about a thousand kilometers."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies het goede getal",
+      "en": "Choose the right number",
+      "items": [
+        {
+          "q": "driehonderd",
+          "options": [
+            "30",
+            "300",
+            "3.000"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "drie × honderd = 300.",
+            "en": "300."
+          }
+        },
+        {
+          "q": "tweeduizend",
+          "options": [
+            "200",
+            "2.000",
+            "20.000"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "2.000.",
+            "en": "2,000."
+          }
+        },
+        {
+          "q": "honderdzeventien",
+          "options": [
+            "107",
+            "117",
+            "170"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "100 + 17 = 117.",
+            "en": "117."
+          }
+        },
+        {
+          "q": "vijfhonderdtachtig",
+          "options": [
+            "580",
+            "518",
+            "508"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "500 + 80.",
+            "en": "580."
+          }
+        },
+        {
+          "q": "twaalfhonderd",
+          "options": [
+            "120",
+            "1.200",
+            "12.000"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "12 × 100 = 1.200.",
+            "en": "1,200."
+          }
+        },
+        {
+          "q": "veertigduizend",
+          "options": [
+            "4.000",
+            "40.000",
+            "400.000"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "40 × 1.000.",
+            "en": "40,000."
+          }
+        },
+        {
+          "q": "drie miljoen",
+          "options": [
+            "3.000",
+            "3.000.000",
+            "3.000.000.000"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "miljoen = 1.000.000.",
+            "en": "million."
+          }
+        },
+        {
+          "q": "negenhonderdnegenennegentig",
+          "options": [
+            "999",
+            "990",
+            "909"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "900 + 99.",
+            "en": "999."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe zeg je het?",
+      "en": "How do you say it?",
+      "items": [
+        {
+          "q": "250",
+          "options": [
+            "tweehonderdvijftig",
+            "vijftigtweehonderd",
+            "tweevijftig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "twee-honderd-vijftig.",
+            "en": "two hundred fifty."
+          }
+        },
+        {
+          "q": "€ 1.800",
+          "options": [
+            "achttienhonderd euro",
+            "honderdtachtig euro",
+            "achttien euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "1.800 = achttienhonderd (of duizend achthonderd).",
+            "en": "1,800."
+          }
+        },
+        {
+          "q": "1999 (het jaar)",
+          "options": [
+            "negentienhonderdnegenennegentig",
+            "duizend negenhonderd negen",
+            "negentien negen negen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Jaren zeg je in honderden.",
+            "en": "Years in hundreds."
+          }
+        },
+        {
+          "q": "€ 2,75",
+          "options": [
+            "twee euro vijfenzeventig",
+            "tweeduizend vijfenzeventig",
+            "tweehonderd vijfenzeventig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De komma = decimalen: € 2,75.",
+            "en": "Comma = decimals."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "De reis duurt 58 minuten. Dat is ___ een uur.",
+          "options": [
+            "ongeveer",
+            "precies",
+            "getal"
+          ],
+          "a": 0,
+          "en": "The trip takes 58 minutes. That's about an hour.",
+          "why": {
+            "nl": "ongeveer = about.",
+            "en": "about."
+          }
+        },
+        {
+          "q": "De tas kost € 30,00. Dat is ___ dertig euro.",
+          "options": [
+            "precies",
+            "ongeveer",
+            "miljard"
+          ],
+          "a": 0,
+          "en": "The bag costs €30.00. That's exactly thirty euros.",
+          "why": {
+            "nl": "precies = exactly.",
+            "en": "exactly."
+          }
+        },
+        {
+          "q": "7 is een …",
+          "options": [
+            "getal",
+            "miljoen",
+            "precies"
+          ],
+          "a": 0,
+          "en": "7 is a …",
+          "why": {
+            "nl": "het getal = number.",
+            "en": "number."
+          }
+        },
+        {
+          "q": "Duizend keer duizend is een …",
+          "options": [
+            "miljoen",
+            "miljard",
+            "honderd"
+          ],
+          "a": 0,
+          "en": "A thousand times a thousand is a …",
+          "why": {
+            "nl": "1.000 × 1.000 = 1.000.000.",
+            "en": "million."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk getal hoor je?",
+      "en": "Which number do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "honderdvijftig",
+          "options": [
+            "115",
+            "150",
+            "1.500"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "drieduizend",
+          "options": [
+            "300",
+            "3.000",
+            "30.000"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zeshonderdtwintig",
+          "options": [
+            "620",
+            "602",
+            "6.020"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tweeënhalf miljoen",
+          "options": [
+            "2.500",
+            "250.000",
+            "2.500.000"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "negentienhonderd",
+          "options": [
+            "900",
+            "1.900",
+            "19.000"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how much your phone cost, e.g. €400.",
+          "nl": "Mijn telefoon kost vierhonderd euro."
+        },
+        {
+          "prompt": "Say the year you were born.",
+          "nl": "Ik ben geboren in negentienhonderdvijfennegentig."
+        },
+        {
+          "prompt": "Say it's about a thousand euros.",
+          "nl": "Het is ongeveer duizend euro."
+        }
+      ]
+    }
+  ]
+}

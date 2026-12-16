@@ -1,0 +1,450 @@
+{
+  "id": "t5-14",
+  "number": "5.14",
+  "nl": "Bij de tandarts",
+  "en": "At the dentist",
+  "goals": [
+    "Name what the dentist talks about: de kies, het gaatje, het gebit",
+    "Understand: Alles is in orde. Ik moet het gaatje vullen.",
+    "Use misschien, helaas, elke and helemaal"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de kies · de kiezen",
+          "en": "the molar · the back teeth",
+          "say": "duh KEES · duh KEE-zuh"
+        },
+        {
+          "nl": "het gaatje",
+          "en": "the cavity (little hole)",
+          "say": "ut KHAAHT-yuh"
+        },
+        {
+          "nl": "de foto",
+          "en": "the X-ray · the photo",
+          "say": "duh FOH-toh"
+        },
+        {
+          "nl": "poetsen · ik poets",
+          "en": "to brush (teeth) · I brush",
+          "say": "POOT-suh · ik POOTS"
+        },
+        {
+          "nl": "vullen",
+          "en": "to fill",
+          "say": "VUHL-luh"
+        },
+        {
+          "nl": "het gebit",
+          "en": "the teeth (all of them)",
+          "say": "ut khuh-BIT"
+        },
+        {
+          "nl": "in orde",
+          "en": "okay · fine",
+          "say": "in OR-duh"
+        },
+        {
+          "nl": "misschien",
+          "en": "maybe · perhaps",
+          "say": "mis-SKHEEN"
+        },
+        {
+          "nl": "helaas",
+          "en": "unfortunately",
+          "say": "hay-LAAHS"
+        },
+        {
+          "nl": "vervelend",
+          "en": "annoying · unpleasant",
+          "say": "vur-VAY-lunt"
+        },
+        {
+          "nl": "elk · elke",
+          "en": "every · each",
+          "say": "ELK · EL-kuh"
+        },
+        {
+          "nl": "helemaal",
+          "en": "completely · totally",
+          "say": "HAY-luh-maahl"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Kees heeft kiespijn",
+      "en": "Kees has a toothache",
+      "lines": [
+        {
+          "nl": "Kees heeft al twee dagen kiespijn. Hij belt tandarts Mulder en mag meteen komen.",
+          "en": "Kees has had a toothache for two days. He calls dentist Mulder and can come right away."
+        },
+        {
+          "who": "tandarts",
+          "nl": "Dag meneer De Wit. Welke kies is het?",
+          "en": "Hello Mr. De Wit. Which molar is it?"
+        },
+        {
+          "who": "Kees",
+          "nl": "Links, onder. Ik kan helaas niet goed eten.",
+          "en": "Bottom left. Unfortunately I can't eat properly."
+        },
+        {
+          "who": "tandarts",
+          "nl": "Even kijken … Ik zie een gaatje. Ik maak ook een foto.",
+          "en": "Let me see … I see a cavity. I'll take an X-ray too."
+        },
+        {
+          "who": "Kees",
+          "nl": "Is het erg?",
+          "en": "Is it bad?"
+        },
+        {
+          "who": "tandarts",
+          "nl": "Nee hoor. De rest van uw gebit is in orde. Ik vul het gaatje vandaag.",
+          "en": "No, not at all. The rest of your teeth are fine. I'll fill the cavity today."
+        },
+        {
+          "who": "Kees",
+          "nl": "Gelukkig! Misschien eet ik dan vanavond weer een appel.",
+          "en": "What a relief! Maybe I can eat an apple again tonight."
+        },
+        {
+          "who": "tandarts",
+          "nl": "Eet vandaag liever iets zachts. En vergeet niet: poets elke ochtend en elke avond.",
+          "en": "Better eat something soft today. And don't forget: brush every morning and every evening."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Elk of elke?",
+      "en": "Grammar and tips",
+      "paragraphs": [
+        "elke with de-words: elke dag, elke ochtend, elke avond. elk with het-words: elk jaar, elk kind. You'll learn de and het in 6.2.",
+        "de tand = any tooth; de kies = a back tooth (molar). Kiespijn = toothache.",
+        "Dutch dentists usually want a check-up (de controle) once or twice a year.",
+        "helaas = unfortunately; misschien = maybe; helemaal = completely: Het is helemaal in orde (It's completely fine)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik poets elke dag mijn tanden.",
+          "en": "I brush my teeth every day."
+        },
+        {
+          "nl": "Helaas heb ik een gaatje.",
+          "en": "Unfortunately I have a cavity."
+        },
+        {
+          "nl": "Misschien kom ik morgen.",
+          "en": "Maybe I'll come tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kees heeft pijn in een kies.",
+          "a": true,
+          "en": "Kees has pain in a molar.",
+          "why": {
+            "nl": "Ja, links onder.",
+            "en": "Yes, bottom left."
+          }
+        },
+        {
+          "q": "Kees moet een week wachten.",
+          "a": false,
+          "en": "Kees has to wait a week.",
+          "why": {
+            "nl": "Nee, hij mag meteen komen.",
+            "en": "No, he can come right away."
+          }
+        },
+        {
+          "q": "De rest van zijn gebit is in orde.",
+          "a": true,
+          "en": "The rest of his teeth are fine.",
+          "why": {
+            "nl": "Ja, zegt de tandarts.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De tandarts vult het gaatje morgen.",
+          "a": false,
+          "en": "The dentist fills the cavity tomorrow.",
+          "why": {
+            "nl": "Nee, vandaag.",
+            "en": "No, today."
+          }
+        },
+        {
+          "q": "Kees moet vandaag een appel eten.",
+          "a": false,
+          "en": "Kees has to eat an apple today.",
+          "why": {
+            "nl": "Nee, liever iets zachts.",
+            "en": "No, something soft."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik heb last van mijn …",
+          "options": [
+            "kies",
+            "foto",
+            "in orde"
+          ],
+          "a": 0,
+          "en": "My molar is bothering me.",
+          "why": {
+            "nl": "kies.",
+            "en": "kies."
+          }
+        },
+        {
+          "q": "Ik ___ mijn tanden twee keer per dag.",
+          "options": [
+            "poets",
+            "vul",
+            "misschien"
+          ],
+          "a": 0,
+          "en": "I brush my teeth twice a day.",
+          "why": {
+            "nl": "poetsen = brush.",
+            "en": "brush."
+          }
+        },
+        {
+          "q": "Ik heb een ___ in mijn tand.",
+          "options": [
+            "gaatje",
+            "gebit",
+            "elke"
+          ],
+          "a": 0,
+          "en": "I have a cavity in my tooth.",
+          "why": {
+            "nl": "een gaatje.",
+            "en": "a cavity."
+          }
+        },
+        {
+          "q": "De fles is ___ leeg. Er is niets meer.",
+          "options": [
+            "helemaal",
+            "elke",
+            "in orde"
+          ],
+          "a": 0,
+          "en": "The bottle is completely empty. There's nothing left.",
+          "why": {
+            "nl": "helemaal = completely.",
+            "en": "completely."
+          }
+        },
+        {
+          "q": "Het regent. ___ gaan we morgen naar het strand.",
+          "options": [
+            "Misschien",
+            "Helaas",
+            "Elke"
+          ],
+          "a": 0,
+          "en": "It's raining. Maybe we'll go to the beach tomorrow.",
+          "why": {
+            "nl": "misschien = maybe.",
+            "en": "maybe."
+          }
+        },
+        {
+          "q": "De trein is ___ te laat.",
+          "options": [
+            "helaas",
+            "helemaal",
+            "elke"
+          ],
+          "a": 0,
+          "en": "Unfortunately the train is late.",
+          "why": {
+            "nl": "helaas = unfortunately.",
+            "en": "unfortunately."
+          }
+        },
+        {
+          "q": "Mijn telefoon is kapot. Wat ___!",
+          "options": [
+            "vervelend",
+            "in orde",
+            "misschien"
+          ],
+          "a": 0,
+          "en": "My phone is broken. How annoying!",
+          "why": {
+            "nl": "vervelend = annoying.",
+            "en": "annoying."
+          }
+        },
+        {
+          "q": "Ik sport ___ week twee keer.",
+          "options": [
+            "elke",
+            "elk",
+            "helaas"
+          ],
+          "a": 0,
+          "en": "I exercise twice every week.",
+          "why": {
+            "nl": "de week → elke week.",
+            "en": "de-word: elke."
+          }
+        },
+        {
+          "q": "Ik ga ___ jaar naar mijn familie in Amerika.",
+          "options": [
+            "elk",
+            "elke",
+            "helemaal"
+          ],
+          "a": 0,
+          "en": "I visit my family in America every year.",
+          "why": {
+            "nl": "het jaar → elk jaar.",
+            "en": "het-word: elk."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het woord?",
+      "en": "What does the word mean?",
+      "items": [
+        {
+          "q": "poetsen",
+          "options": [
+            "schoonmaken met een borstel",
+            "een foto maken",
+            "een gaatje vullen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je poetst je tanden met een tandenborstel.",
+            "en": "Cleaning with a brush."
+          }
+        },
+        {
+          "q": "helaas",
+          "options": [
+            "jammer genoeg",
+            "gelukkig",
+            "misschien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "helaas = jammer genoeg.",
+            "en": "Unfortunately."
+          }
+        },
+        {
+          "q": "de kies",
+          "options": [
+            "een tand achter in je mond",
+            "een gaatje",
+            "een foto van je tanden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kiezen zitten achter in je mond.",
+            "en": "A back tooth."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ elke avond mijn tanden.",
+          "verb": "poetsen",
+          "a": [
+            "poets"
+          ],
+          "en": "I brush my teeth every evening.",
+          "why": {
+            "nl": "ik → poets",
+            "en": "ik → poets"
+          }
+        },
+        {
+          "q": "De tandarts ___ het gaatje.",
+          "verb": "vullen",
+          "a": [
+            "vult"
+          ],
+          "en": "The dentist fills the cavity.",
+          "why": {
+            "nl": "hij → vul + t",
+            "en": "he → vul + t"
+          }
+        },
+        {
+          "q": "___ jij elke dag?",
+          "verb": "poetsen",
+          "a": [
+            "Poets"
+          ],
+          "en": "Do you brush every day?",
+          "why": {
+            "nl": "Vraag: poets jij — zonder t.",
+            "en": "no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you have a toothache.",
+          "nl": "Ik heb kiespijn."
+        },
+        {
+          "prompt": "Say you brush your teeth twice a day.",
+          "nl": "Ik poets twee keer per dag mijn tanden."
+        },
+        {
+          "prompt": "React to bad news: how annoying!",
+          "nl": "Wat vervelend!"
+        }
+      ]
+    }
+  ]
+}

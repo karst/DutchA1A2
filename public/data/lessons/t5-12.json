@@ -1,0 +1,443 @@
+{
+  "id": "t5-12",
+  "number": "5.12",
+  "nl": "Naar de apotheek",
+  "en": "At the pharmacy",
+  "goals": [
+    "Name kinds of medicine: de pil, de zalf, de druppels",
+    "Read how to use it: twee keer per dag één pil innemen",
+    "Know where to buy medicine: apotheek, drogist, supermarkt"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de pil · de pillen",
+          "en": "the pill · the pills",
+          "say": "duh PIL · duh PIL-luh"
+        },
+        {
+          "nl": "de zalf",
+          "en": "the ointment · the cream",
+          "say": "duh ZAHLF"
+        },
+        {
+          "nl": "de druppel · de druppels",
+          "en": "the drop · the drops",
+          "say": "duh DRUHP-pul · duh DRUHP-puls"
+        },
+        {
+          "nl": "het doosje",
+          "en": "the little box",
+          "say": "ut DOHS-yuh"
+        },
+        {
+          "nl": "innemen · ik neem in",
+          "en": "to take (medicine) · I take",
+          "say": "IN-nay-muh · ik NAYM in"
+        },
+        {
+          "nl": "smeren · ik smeer",
+          "en": "to rub (on) · to spread · I spread",
+          "say": "SMAY-ruh · ik SMAYR"
+        },
+        {
+          "nl": "de huid",
+          "en": "the skin",
+          "say": "duh HOWT"
+        },
+        {
+          "nl": "de drogist",
+          "en": "the drugstore",
+          "say": "duh droh-KHIST"
+        },
+        {
+          "nl": "daar",
+          "en": "there",
+          "say": "DAAHR"
+        },
+        {
+          "nl": "de keer · twee keer",
+          "en": "the time · twice",
+          "say": "duh KAYR · TVAY kayr"
+        },
+        {
+          "nl": "per dag",
+          "en": "a day · per day",
+          "say": "pur DAHKH"
+        },
+        {
+          "nl": "dagelijks",
+          "en": "daily",
+          "say": "DAAH-khuh-luks"
+        },
+        {
+          "nl": "sommige",
+          "en": "some",
+          "say": "SOM-mi-khuh"
+        },
+        {
+          "nl": "zonder",
+          "en": "without",
+          "say": "ZON-dur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Fleur bij de apotheek",
+      "en": "Fleur at the pharmacy",
+      "lines": [
+        {
+          "nl": "Fleur heeft een recept van de huisarts voor haar zoon Mees. Ze gaat naar de apotheek.",
+          "en": "Fleur has a prescription from the doctor for her son Mees. She goes to the pharmacy."
+        },
+        {
+          "who": "Fleur",
+          "nl": "Goedemiddag. Ik kom de medicijnen voor mijn zoon halen.",
+          "en": "Good afternoon. I've come to pick up the medicine for my son."
+        },
+        {
+          "who": "apotheker",
+          "nl": "Even kijken … Mees heeft druppels voor zijn oor en een zalf.",
+          "en": "Let me see … Mees has drops for his ear and an ointment."
+        },
+        {
+          "who": "Fleur",
+          "nl": "Hoe vaak moet hij de druppels gebruiken?",
+          "en": "How often should he use the drops?"
+        },
+        {
+          "who": "apotheker",
+          "nl": "Drie keer per dag twee druppels in zijn oor. Het staat ook op het doosje.",
+          "en": "Two drops in his ear, three times a day. It's on the box too."
+        },
+        {
+          "who": "Fleur",
+          "nl": "En de zalf?",
+          "en": "And the ointment?"
+        },
+        {
+          "who": "apotheker",
+          "nl": "Die smeert u 's avonds op zijn huid. Dagelijks, één week.",
+          "en": "You rub it on his skin in the evening. Daily, for one week."
+        },
+        {
+          "who": "Fleur",
+          "nl": "Ik wil ook graag paracetamol voor mezelf.",
+          "en": "I'd also like some paracetamol for myself."
+        },
+        {
+          "who": "apotheker",
+          "nl": "Natuurlijk. Daar heeft u geen recept voor nodig. Die kunt u ook bij de drogist kopen.",
+          "en": "Of course. You don't need a prescription for that. You can also buy it at the drugstore."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar koop je medicijnen?",
+      "en": "Where do you buy medicine?",
+      "paragraphs": [
+        "Medicine on a prescription (het recept) you only get at the pharmacy (de apotheek). The pharmacist explains how to use it.",
+        "Some medicine needs no prescription, like paracetamol: you buy it at the pharmacy, the drugstore (de drogist) — and some kinds also at the supermarket.",
+        "innemen is a separable verb: Ik neem de pil in. Neem je de pillen in? In the infinitive it's one word: Je moet de pil innemen.",
+        "twee keer per dag = twice a day. dagelijks = every day. Always read the box (het doosje) and the leaflet."
+      ],
+      "examples": [
+        {
+          "nl": "Ik neem twee keer per dag een pil in.",
+          "en": "I take a pill twice a day."
+        },
+        {
+          "nl": "Je smeert de zalf op je huid.",
+          "en": "You rub the ointment on your skin."
+        },
+        {
+          "nl": "Daar is de apotheek.",
+          "en": "The pharmacy is over there."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fleur haalt medicijnen voor haar dochter.",
+          "a": false,
+          "en": "Fleur picks up medicine for her daughter.",
+          "why": {
+            "nl": "Nee, voor haar zoon Mees.",
+            "en": "No, for her son Mees."
+          }
+        },
+        {
+          "q": "Mees krijgt druppels voor zijn oor.",
+          "a": true,
+          "en": "Mees gets drops for his ear.",
+          "why": {
+            "nl": "Ja, en een zalf.",
+            "en": "Yes, and an ointment."
+          }
+        },
+        {
+          "q": "De druppels gebruikt hij één keer per dag.",
+          "a": false,
+          "en": "He uses the drops once a day.",
+          "why": {
+            "nl": "Nee, drie keer per dag.",
+            "en": "No, three times a day."
+          }
+        },
+        {
+          "q": "De zalf smeert Fleur op de huid van Mees.",
+          "a": true,
+          "en": "Fleur rubs the ointment on Mees's skin.",
+          "why": {
+            "nl": "Ja, 's avonds.",
+            "en": "Yes, in the evening."
+          }
+        },
+        {
+          "q": "Voor paracetamol heb je een recept nodig.",
+          "a": false,
+          "en": "You need a prescription for paracetamol.",
+          "why": {
+            "nl": "Nee, dat kun je zonder recept kopen.",
+            "en": "No, it's sold without one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de pillen",
+          "the pills"
+        ],
+        [
+          "de zalf",
+          "the ointment"
+        ],
+        [
+          "de druppels",
+          "the drops"
+        ],
+        [
+          "de huid",
+          "the skin"
+        ],
+        [
+          "de drogist",
+          "the drugstore"
+        ],
+        [
+          "innemen",
+          "to take (medicine)"
+        ],
+        [
+          "smeren",
+          "to rub on"
+        ],
+        [
+          "dagelijks",
+          "daily"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Mijn handen zijn droog. Ik smeer er een beetje ___ op.",
+          "options": [
+            "zalf",
+            "pil",
+            "drogist"
+          ],
+          "a": 0,
+          "en": "My hands are dry. I rub a bit of … on them.",
+          "why": {
+            "nl": "Zalf smeer je.",
+            "en": "Ointment is rubbed on."
+          }
+        },
+        {
+          "q": "Ik zwem ___ — elke dag.",
+          "options": [
+            "dagelijks",
+            "sommige",
+            "daar"
+          ],
+          "a": 0,
+          "en": "I swim daily — every day.",
+          "why": {
+            "nl": "dagelijks = elke dag.",
+            "en": "daily."
+          }
+        },
+        {
+          "q": "Waar is de bakker? — ___, naast de bank.",
+          "options": [
+            "Daar",
+            "Keer",
+            "Sommige"
+          ],
+          "a": 0,
+          "en": "Where's the bakery? — There, next to the bank.",
+          "why": {
+            "nl": "daar = there.",
+            "en": "there."
+          }
+        },
+        {
+          "q": "___ winkels zijn op zondag open, andere niet.",
+          "options": [
+            "Sommige",
+            "Dagelijks",
+            "Daar"
+          ],
+          "a": 0,
+          "en": "Some shops are open on Sunday, others aren't.",
+          "why": {
+            "nl": "sommige = some.",
+            "en": "some."
+          }
+        },
+        {
+          "q": "Ik eet drie ___ per dag.",
+          "options": [
+            "keer",
+            "huid",
+            "doosje"
+          ],
+          "a": 0,
+          "en": "I eat three times a day.",
+          "why": {
+            "nl": "drie keer = three times.",
+            "en": "three times."
+          }
+        },
+        {
+          "q": "Shampoo en tandpasta koop je bij de …",
+          "options": [
+            "drogist",
+            "slager",
+            "huisarts"
+          ],
+          "a": 0,
+          "en": "You buy shampoo and toothpaste at the …",
+          "why": {
+            "nl": "De drogist verkoopt ook shampoo.",
+            "en": "The drugstore."
+          }
+        },
+        {
+          "q": "De zon is sterk. Smeer je ___ in!",
+          "options": [
+            "huid",
+            "pil",
+            "keer"
+          ],
+          "a": 0,
+          "en": "The sun is strong. Put cream on your skin!",
+          "why": {
+            "nl": "Zonnebrand smeer je op je huid.",
+            "en": "Sunscreen on your skin."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de pil met water in.",
+          "verb": "innemen",
+          "a": [
+            "neem"
+          ],
+          "en": "I take the pill with water.",
+          "why": {
+            "nl": "ik neem … in",
+            "en": "ik neem … in"
+          }
+        },
+        {
+          "q": "Zij ___ de zalf op haar arm.",
+          "verb": "smeren",
+          "a": [
+            "smeert"
+          ],
+          "en": "She rubs the ointment on her arm.",
+          "why": {
+            "nl": "zij → smeer + t",
+            "en": "she → smeer + t"
+          }
+        },
+        {
+          "q": "Wij ___ de medicijnen bij de apotheek.",
+          "verb": "halen",
+          "a": [
+            "halen"
+          ],
+          "en": "We get the medicine at the pharmacy.",
+          "why": {
+            "nl": "wij → halen",
+            "en": "wij → halen"
+          }
+        },
+        {
+          "q": "___ jij de druppels?",
+          "verb": "gebruiken",
+          "a": [
+            "Gebruik"
+          ],
+          "en": "Do you use the drops?",
+          "why": {
+            "nl": "Vraag: gebruik jij — zonder t.",
+            "en": "no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask where the pharmacy is.",
+          "nl": "Waar is de apotheek?"
+        },
+        {
+          "prompt": "Say you're coming to pick up your medicine.",
+          "nl": "Ik kom mijn medicijnen halen."
+        },
+        {
+          "prompt": "Ask how often you should take the pills.",
+          "nl": "Hoe vaak moet ik de pillen innemen?"
+        }
+      ]
+    }
+  ]
+}

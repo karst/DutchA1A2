@@ -1,0 +1,393 @@
+{
+  "id": "t6-02",
+  "number": "6.2",
+  "nl": "De en het",
+  "en": "The two words for 'the': de and het",
+  "goals": [
+    "Know that every word has de or het",
+    "Use de for all plurals and het for all small words (-je)",
+    "Learn each new word together with de or het"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het lidwoord",
+          "en": "the article (de, het, een)",
+          "say": "ut LIT-vohrt"
+        },
+        {
+          "nl": "het verkleinwoord",
+          "en": "the diminutive (small word with -je)",
+          "say": "ut vur-KLEYN-vohrt"
+        },
+        {
+          "nl": "het broekje",
+          "en": "the shorts · the little pants",
+          "say": "ut BROOK-yuh"
+        },
+        {
+          "nl": "het tasje",
+          "en": "the little bag · handbag",
+          "say": "ut TAHS-yuh"
+        },
+        {
+          "nl": "het rokje",
+          "en": "the short skirt",
+          "say": "ut ROK-yuh"
+        },
+        {
+          "nl": "het huisje",
+          "en": "the little house · cottage",
+          "say": "ut HOWS-yuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De of het?",
+      "en": "de or het?",
+      "paragraphs": [
+        "English has one word for 'the'. Dutch has two: de and het. About two thirds of the words take de.",
+        "There's no full rule — learn every new word WITH its article: de jas, het vest, de broek, het overhemd. That's why our word lists always show de or het.",
+        "Two rules you can trust: 1. Every plural takes de: het raam → de ramen, het bed → de bedden. 2. Every small word with -je (verkleinwoord) takes het: de jas → het jasje, de kop → het kopje.",
+        "Good to know: words for people are almost always de: de man, de vrouw, de jongen. Exceptions: het kind, het meisje (that's a -je word!).",
+        "een works for both: een jas, een vest.",
+        "Not sure? Look it up in the dictionary (het woordenboek) — in ours too."
+      ],
+      "table": [
+        [
+          "de-woorden",
+          "het-woorden"
+        ],
+        [
+          "de man",
+          "het kind"
+        ],
+        [
+          "de stoel",
+          "het raam"
+        ],
+        [
+          "de jas",
+          "het vest"
+        ],
+        [
+          "de trui",
+          "het overhemd"
+        ],
+        [
+          "de keuken",
+          "het bed"
+        ],
+        [
+          "de dag",
+          "het jaar"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "de jas – het jasje",
+          "en": "the coat – the little jacket"
+        },
+        {
+          "nl": "het raam – de ramen",
+          "en": "the window – the windows"
+        },
+        {
+          "nl": "de kop – het kopje",
+          "en": "the mug – the cup"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De of het?",
+      "en": "de or het?",
+      "items": [
+        {
+          "q": "… boek",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "het boek.",
+            "en": "het boek."
+          }
+        },
+        {
+          "q": "… boeken",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud: altijd de.",
+            "en": "Plural: always de."
+          }
+        },
+        {
+          "q": "… kopje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-je: altijd het.",
+            "en": "-je: always het."
+          }
+        },
+        {
+          "q": "… vrouw",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een persoon: meestal de.",
+            "en": "A person: mostly de."
+          }
+        },
+        {
+          "q": "… meisje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-je: het meisje.",
+            "en": "-je: het."
+          }
+        },
+        {
+          "q": "… overhemd",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "het overhemd.",
+            "en": "het."
+          }
+        },
+        {
+          "q": "… sokken",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud: de.",
+            "en": "Plural: de."
+          }
+        },
+        {
+          "q": "… kind",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "het kind — leer dit apart!",
+            "en": "het kind — learn it."
+          }
+        },
+        {
+          "q": "… trui",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de trui.",
+            "en": "de."
+          }
+        },
+        {
+          "q": "… T-shirt",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "het T-shirt.",
+            "en": "het."
+          }
+        },
+        {
+          "q": "… huisje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "-je: het.",
+            "en": "-je: het."
+          }
+        },
+        {
+          "q": "… kinderen",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud: de.",
+            "en": "Plural: de."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Maak het klein",
+      "en": "Make it small",
+      "items": [
+        {
+          "q": "de tas → … tasje",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Verkleinwoord: het.",
+            "en": "Diminutive: het."
+          }
+        },
+        {
+          "q": "de jas → het …",
+          "options": [
+            "jasje",
+            "jassie",
+            "jasje's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "jas + je = jasje.",
+            "en": "jasje."
+          }
+        },
+        {
+          "q": "de boom → het …",
+          "options": [
+            "boompje",
+            "boomje",
+            "bommetje"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na m: -pje (boompje).",
+            "en": "After m: -pje."
+          }
+        },
+        {
+          "q": "het huis → de …",
+          "options": [
+            "huizen",
+            "huisjes",
+            "huizes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud van huis: huizen.",
+            "en": "Plural of huis."
+          }
+        },
+        {
+          "q": "de kop → het …",
+          "options": [
+            "kopje",
+            "koppie",
+            "kopjes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kop + je = kopje.",
+            "en": "kopje."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "het tasje",
+          "options": [
+            "de tas",
+            "het tasje"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "de broeken",
+          "options": [
+            "het broekje",
+            "de broeken"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "het rokje",
+          "options": [
+            "het rokje",
+            "de rok"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "de huizen",
+          "options": [
+            "het huisje",
+            "de huizen"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: the bag, the little bag.",
+          "nl": "de tas, het tasje"
+        },
+        {
+          "prompt": "Say: the house, the houses.",
+          "nl": "het huis, de huizen"
+        },
+        {
+          "prompt": "Say: the child, the children.",
+          "nl": "het kind, de kinderen"
+        }
+      ]
+    }
+  ]
+}
