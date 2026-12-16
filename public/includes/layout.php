@@ -303,6 +303,13 @@ function points_meta(): string
     foreach ($themes['themes'] as $t) {
         foreach ($t['lessons'] as $l) {
             if (empty($l['ready'])) continue;
+            $tid = (string) $t['id'];
+            if (is_test($l)) {          // SO / toets: one slot per question (best attempt), bonus when passed; not counted as a lesson
+                $n = (int) ($l['questions'] ?? 0);
+                $lessons[$l['id']] = ['n' => $n, 't' => $tid];
+                $built[$tid]['max'] = ($built[$tid]['max'] ?? 0) + $n * $per + $bonus;
+                continue;
+            }
             $data = load_json('lessons/' . $l['id'] . '.json');
             $n = 0;
             foreach ($data['sections'] ?? [] as $sec) {
@@ -332,7 +339,15 @@ function points_meta(): string
     $ms = [];
     foreach ($m['milestones'] as $x) {
         $o = array_intersect_key($x, array_flip(['id', 'kind', 'nl', 'en', 'desc', 'href']));
-        if (isset($x['track'])) {
+        if (isset($x['test'])) {        // badge for passing a SO/toets: sorted at the end of the test's theme
+            $o['test'] = (string) $x['test'];
+            $o['points'] = 0;
+            foreach ($themes['themes'] as $t) {
+                foreach ($t['lessons'] as $l) {
+                    if ($l['id'] === $o['test']) { $tid = (string) $t['id']; $o['theme'] = $tid; $o['points'] = (int) (round(($start[$tid] ?? 0) + ($size[$tid] ?? 0)) / 50) * 50; }
+                }
+            }
+        } elseif (isset($x['track'])) {
             $tr = (string) $x['track'];
             $o['track'] = $tr;
             $o['points'] = (int) ceil(($built[$tr]['max'] ?? 0) * ($x['share'] ?? 1));
@@ -522,7 +537,7 @@ function lesson_order(array $themes): array
         }
         foreach ($theme['lessons'] as $l) {
             if (!empty($l['ready'])) {
-                $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en']];
+                $out[] = ['id' => $l['id'], 'number' => $l['number'], 'nl' => $l['nl'], 'en' => $l['en']] + (is_test($l) ? ['kind' => $l['kind']] : []);
             }
         }
     }
@@ -607,3 +622,127 @@ function own_dictionary(array $themes): array
     }
     return $out;
 }
+
+/** A SO (quiz after a theme) or toets (test after a third of a level): an entry in themes.json with kind so/toets. */
+function is_test(array $lesson): bool
+{
+    return in_array($lesson['kind'] ?? '', ['so', 'toets'], true);
+}
+
+/**
+ * Questions for one SO/toets attempt, picked at random on every page load from the exercises of the
+ * lessons it covers (our own exercises): reading (a lesson text with its waar/niet waar items),
+ * listening (only clips that are recorded in the Dutch voice), and words & grammar (choice,
+ * conjugate, word order). Items with a 24-hour time are left out (the test shows no clock help);
+ * so are choice sets that only make sense next to their lesson text.
+ * @return array{texts: list<array>, questions: list<array>}
+ */
+function test_questions(array $themes, array $test): array
+{
+    $n = (int) ($test['questions'] ?? 15);
+    $covers = array_map('strval', $test['covers'] ?? []);
+    $skipTitles = ['Lees de folder', 'Wie zegt het?'];
+    $hasTime = fn($x) => (bool) preg_match('/\b([01]?\d|2[0-3]):[0-5]\d\b/', json_encode($x, JSON_UNESCAPED_UNICODE));
+    $pool = ['reading' => [], 'listen' => [], 'choice' => [], 'conj' => [], 'order' => []];   // [theme][lesson] => items
+    foreach ($themes['themes'] as $t) {
+        $tid = (string) $t['id'];
+        if (!in_array($tid, $covers, true)) continue;
+        foreach ($t['lessons'] as $meta) {
+            if (empty($meta['ready']) || is_test($meta)) continue;
+            $lid = $meta['id'];
+            $lesson = load_json('lessons/' . $lid . '.json');
+            if (!$lesson) continue;
+            $text = null;
+            foreach ($lesson['sections'] as $sec) {
+                $type = $sec['type'] ?? '';
+                if ($type === 'text') { $text = $sec; continue; }
+                if ($type !== 'exercise') continue;
+                $kind = $sec['kind'] ?? '';
+                $head = ['title' => $sec['title'] ?? '', 'ten' => $sec['en'] ?? '', 'les' => $meta['number']];
+                if ($kind === 'truefalse') {
+                    if ($text && !$hasTime($text)) {
+                        $items = array_values(array_filter($sec['items'] ?? [], fn($i) => !$hasTime($i)));
+                        if (count($items) >= 3) {
+                            $pool['reading'][$tid][$lid][] = ['text' => ['title' => $text['title'], 'en' => $text['en'], 'les' => $meta['number'],
+                                'lines' => array_values(array_map(fn($l) => array_filter(['who' => $l['who'] ?? null, 'nl' => $l['nl']]), array_filter($text['lines'], fn($l) => isset($l['nl']))))], 'items' => $items];
+                        }
+                    }
+                    $text = null;
+                    continue;
+                }
+                foreach ($sec['items'] ?? [] as $it) {
+                    if ($hasTime($it)) continue;
+                    if ($kind === 'listen') {
+                        $slug = audio_slug((string) ($it['audio'] ?? ''));
+                        if ($slug !== '' && is_file(AUDIO_DIR . '/' . audio_file($lid, $slug, 'native'))) {
+                            $pool['listen'][$tid][$lid][] = $head + ['type' => 'listen', 'audio' => '/audio/' . audio_file($lid, $slug, 'native'),
+                                'options' => $it['options'], 'a' => $it['a'], 'heard' => $it['options'][$it['a']] ?? ''];
+                        }
+                    } elseif ($kind === 'choice' && !in_array($sec['title'] ?? '', $skipTitles, true)) {
+                        $pool['choice'][$tid][$lid][] = $head + ['type' => 'choice', 'q' => $it['q'] ?? null, 'options' => $it['options'], 'a' => $it['a'],
+                            'en' => $it['en'] ?? null, 'why' => $it['why'] ?? null];
+                    } elseif ($kind === 'conjugate') {
+                        $pool['conj'][$tid][$lid][] = $head + ['type' => 'conj', 'q' => $it['q'], 'verb' => $it['verb'] ?? null, 'a' => (array) $it['a'],
+                            'en' => $it['en'] ?? null, 'why' => $it['why'] ?? null, 'full' => conjugate_full($it)];
+                    } elseif ($kind === 'order') {
+                        $pool['order'][$tid][$lid][] = $head + ['type' => 'order', 'words' => $it['words'], 'a' => (array) $it['a'],
+                            'en' => $it['en'] ?? null, 'why' => $it['why'] ?? null];
+                    }
+                }
+            }
+        }
+    }
+    // Pick $k items spread over the themes, then over different lessons, at random.
+    $pick = function (array $byTheme, int $k) {
+        $out = [];
+        $themesLeft = array_keys($byTheme);
+        $buckets = [];
+        foreach ($byTheme as $tid => $byLesson) {
+            $ls = array_keys($byLesson);
+            shuffle($ls);
+            foreach ($ls as $lid) { $items = $byLesson[$lid]; shuffle($items); $buckets[$tid][] = $items; }
+        }
+        while (count($out) < $k && $buckets) {
+            $tids = array_keys($buckets);
+            shuffle($tids);
+            foreach ($tids as $tid) {
+                if (count($out) >= $k) break;
+                $lessonItems = array_shift($buckets[$tid]);
+                $out[] = array_shift($lessonItems);
+                if ($lessonItems) $buckets[$tid][] = $lessonItems;      // this lesson again later, after the others
+                if (!$buckets[$tid]) unset($buckets[$tid]);
+            }
+        }
+        return $out;
+    };
+    $isToets = ($test['kind'] ?? '') === 'toets';
+    $texts = [];
+    $qs = ['read' => [], 'listen' => [], 'words' => []];
+    foreach ($pick($pool['reading'], $isToets ? 2 : 1) as $r) {
+        $items = $r['items'];
+        shuffle($items);
+        $g = count($texts);
+        $texts[] = $r['text'];
+        foreach (array_slice($items, 0, 4) as $it) {
+            $qs['read'][] = ['type' => 'tf', 'group' => $g, 'q' => $it['q'], 'a' => (bool) $it['a'], 'en' => $it['en'] ?? null, 'why' => $it['why'] ?? null];
+        }
+    }
+    $qs['listen'] = $pick($pool['listen'], min($isToets ? 5 : 3, $n - count($qs['read'])));
+    $rest = $n - count($qs['read']) - count($qs['listen']);
+    $nConj = (int) round($rest * 0.15);
+    $nOrder = (int) round($rest * 0.15);
+    $conj = $pick($pool['conj'], $nConj);
+    $order = $pick($pool['order'], $nOrder);
+    $choice = $pick($pool['choice'], $rest - count($conj) - count($order));
+    $qs['words'] = array_merge($choice, $conj, $order);
+    shuffle($qs['words']);
+    if (count($qs['words']) < $rest) {      // not enough of one kind: top up with any other
+        $more = $pick($pool['choice'], $rest);
+        foreach ($more as $m) { if (count($qs['words']) >= $rest) break; if (!in_array($m, $qs['words'], true)) $qs['words'][] = $m; }
+    }
+    $part = ['read' => 'lezen', 'listen' => 'luisteren', 'words' => 'woorden'];
+    $questions = [];
+    foreach ($qs as $k => $list) { foreach ($list as $q) { $questions[] = $q + ['part' => $part[$k]]; } }
+    return ['texts' => $texts, 'questions' => $questions];
+}
+

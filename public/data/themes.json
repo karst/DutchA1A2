@@ -110,6 +110,19 @@
           "nl": "Ik heb, jij hebt, hij heeft, wij hebben",
           "en": "The verb hebben (to have)",
           "ready": true
+        },
+        {
+          "id": "so-1",
+          "number": "SO",
+          "nl": "SO Thema 1",
+          "en": "Quiz — everything from Thema 1 (Hello)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            1
+          ],
+          "questions": 15,
+          "pass": 0.5
         }
       ]
     },
@@ -223,6 +236,19 @@
           "nl": "Alsjeblieft, dank je wel",
           "en": "Please, thank you, you're welcome",
           "ready": true
+        },
+        {
+          "id": "so-2",
+          "number": "SO",
+          "nl": "SO Thema 2",
+          "en": "Quiz — everything from Thema 2 (School)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            2
+          ],
+          "questions": 15,
+          "pass": 0.5
         }
       ]
     },
@@ -322,6 +348,34 @@
           "nl": "Zinnen maken (1)",
           "en": "Making sentences (1): the verb in second place",
           "ready": true
+        },
+        {
+          "id": "so-3",
+          "number": "SO",
+          "nl": "SO Thema 3",
+          "en": "Quiz — everything from Thema 3 (Living)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            3
+          ],
+          "questions": 15,
+          "pass": 0.5
+        },
+        {
+          "id": "toets-a1-1",
+          "number": "T1",
+          "nl": "Toets A1 · 1",
+          "en": "Test 1 of A1 — Thema 1 to 3 (the first third)",
+          "ready": true,
+          "kind": "toets",
+          "covers": [
+            1,
+            2,
+            3
+          ],
+          "questions": 25,
+          "pass": 0.72
         }
       ]
     },
@@ -435,6 +489,19 @@
           "nl": "In de supermarkt",
           "en": "At the supermarket",
           "ready": true
+        },
+        {
+          "id": "so-4",
+          "number": "SO",
+          "nl": "SO Thema 4",
+          "en": "Quiz — everything from Thema 4 (Food and drink)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            4
+          ],
+          "questions": 15,
+          "pass": 0.5
         }
       ]
     },

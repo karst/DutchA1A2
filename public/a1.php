@@ -17,7 +17,7 @@ $short  = fn(string $en) => trim(explode(' — ', $en)[0]);
 $totalReady = 0;
 foreach ($themes['themes'] as $t) {
     if (($t['level'] ?? '') === 'A1' && ($t['kind'] ?? '') !== 'review') {
-        $totalReady += count(array_filter($t['lessons'], fn($l) => !empty($l['ready'])));
+        $totalReady += count(array_filter($t['lessons'], fn($l) => !empty($l['ready']) && !is_test($l)));
     }
 }
 
@@ -32,7 +32,7 @@ function a1_row(array $themes, array $lesson, int $i, bool $review): string
     }
     $req = $review ? null : lesson_requires($themes, $lesson['id']);
     return '          <li><a class="lesson-row lesson-row--sm card card--interactive state-layer" href="' . h(lesson_url($lesson['id'])) . '"'
-        . ' data-lesson-row="' . h($lesson['id']) . '" data-requires="' . h($req['id'] ?? '') . '">'
+        . ' data-lesson-row="' . h($lesson['id']) . '" data-requires="' . h($req['id'] ?? '') . '"' . (is_test($lesson) ? ' data-test' : '') . '>'
         . '<span class="lesson-row__num" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="' . ['cookie9', 'sunny', 'clover4', 'flower'][$i % 4] . '"/></svg><span>' . h($lesson['number']) . '</span></span>'
         . '<span class="lesson-row__text"><span class="title-medium nl" lang="nl">' . h($lesson['nl']) . '</span>'
         . '<span class="body-small en">' . h($lesson['en']) . ' <span class="lesson-row__state label-small"></span></span></span>'
@@ -71,7 +71,7 @@ page_start('A1 · Beginner', [
             </div>
           </div>
 <?php continue; endif;
-    $ready = count(array_filter($t['lessons'], fn($l) => !empty($l['ready'])));
+    $ready = count(array_filter($t['lessons'], fn($l) => !empty($l['ready']) && !is_test($l)));
     $first = null;
     foreach ($t['lessons'] as $l) { if (!empty($l['ready'])) { $first = $l; break; } }
     $firstReq = $first ? lesson_requires($themes, $first['id']) : null; ?>

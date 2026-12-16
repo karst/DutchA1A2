@@ -3,11 +3,15 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 
 $id = (string) ($_GET['id'] ?? '');
-if (!preg_match('/^(t\d{1,2}|h\d)-\d{2}$/', $id)) {
+if (!preg_match('/^((t\d{1,2}|h\d)-\d{2}|so-\d{1,2}|toets-[ab][12]-\d)$/', $id)) {
     not_found();
 }
 $themes = load_json('themes.json') ?? not_found();
 $meta   = find_lesson_meta($themes, $id);
+if ($meta && is_test($meta['lesson'])) {
+    require __DIR__ . '/includes/toets.php';      // SO / toets page
+    exit;
+}
 $lesson = load_json("lessons/$id.json");
 if (!$meta || !$lesson || empty($meta['lesson']['ready'])) {
     not_found('Deze les is er nog niet · This lesson is not ready yet.');
@@ -54,7 +58,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     <div class="container lesson-body" id="lesson"
          data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>" data-number="<?= h($lesson['number']) ?>"
          data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
-         data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number']]) : 'null') ?>">
+         data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number'], 'nl' => $next['nl']] + (is_test($next) ? ['kind' => $next['kind']] : [])) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to use the lessons.</p></noscript>
     </div>
 
@@ -65,7 +69,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
       <a class="btn btn--tonal state-layer" href="<?= h($back) ?>"><?= icon('arrow_back') ?> <?= h(theme_label($theme)) ?></a>
 <?php endif; ?>
 <?php if ($next): ?>
-      <a class="btn btn--filled state-layer" href="<?= h(lesson_url($next['id'])) ?>">Volgende les · <?= h($next['number']) ?> <?= icon('arrow_forward') ?></a>
+      <a class="btn btn--filled state-layer" href="<?= h(lesson_url($next['id'])) ?>"><?= is_test($next) ? 'Naar de ' . h($next['nl']) : 'Volgende les · ' . h($next['number']) ?> <?= icon('arrow_forward') ?></a>
 <?php else: ?>
       <a class="btn btn--filled state-layer" href="<?= h($back) ?>">Klaar! · Done <?= icon('check') ?></a>
 <?php endif; ?>

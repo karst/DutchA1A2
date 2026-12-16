@@ -535,6 +535,14 @@
   const lessonUrl = (id) => `/les/${encodeURIComponent(id)}`;
 
   function lockScreen() {
+    if (requires.kind) {   // the SO/toets before this lesson must be passed first
+      return el("section", { class: "lesson-section" }, el("div", { class: "card lock-card" },
+        el("div", { class: "lock-card__icon", "aria-hidden": "true" }, icon("lock")),
+        el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: "Deze les is nog op slot" }), en(" · This lesson is still locked", "title-medium")),
+        el("p", { class: "body-large" }, "Haal eerst een voldoende (5,5) voor ", el("b", { lang: "nl", text: requires.nl }), ".",
+          el("br"), en(`Pass ${requires.nl} (${requires.en}) with a 5.5 or higher first — then this lesson opens.`, "body-medium")),
+        el("div", { class: "lock-card__actions" }, el("a", { class: "btn btn--filled state-layer", href: lessonUrl(requires.id) }, icon("arrow_forward"), `Naar de ${requires.nl}`))));
+    }
     const go = el("a", { class: "btn btn--filled state-layer", href: lessonUrl(requires.id) },
       icon("arrow_back"), `Naar les ${requires.number} · Go to lesson ${requires.number}`);
     return el("section", { class: "lesson-section" },
@@ -550,7 +558,7 @@
     const doneBoxes = new Set();
     const status = el("p", { class: "body-large finish-card__status" });
     const nextBtn = next ? el("a", { class: "btn btn--filled state-layer", href: lessonUrl(next.id) },
-      `Volgende les · ${next.number}`, icon("arrow_forward")) : null;
+      next.kind ? `Naar de ${next.nl}` : `Volgende les · ${next.number}`, icon("arrow_forward")) : null;
     const card = el("section", { class: "lesson-section" },
       el("div", { class: "card finish-card" },
         el("div", { class: "finish-card__icon", "aria-hidden": "true" }, icon("task_alt")),
@@ -560,7 +568,7 @@
       card.querySelector(".finish-card").classList.toggle("is-done", done);
       if (nextBtn) nextBtn.hidden = !done;
       status.replaceChildren(done
-        ? el("span", {}, el("b", { lang: "nl", text: "Les klaar!" }), " · Lesson complete." + (next ? ` Lesson ${next.number} is open.` : ""))
+        ? el("span", {}, el("b", { lang: "nl", text: "Les klaar!" }), " · Lesson complete." + (next ? (next.kind ? ` ${next.nl} is open.` : ` Lesson ${next.number} is open.`) : ""))
         : el("span", {}, el("b", { lang: "nl", text: `Nog ${total - doneBoxes.size} van ${total} oefeningen` }),
             ` · ${total - doneBoxes.size} of ${total} exercises to go — finish them to open the next lesson.`));
     };

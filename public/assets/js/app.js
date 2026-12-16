@@ -287,7 +287,7 @@
     const byId = (id) => MS.find((m) => m.id === id);
     const have = (m, s, t) => (m.track ? sum(s, m.track) : t);
     // reached by points right now (without forcing / having been reached before)
-    const reached = (m, s = state(), t = total(s)) => have(m, s, t) >= m.points;
+    const reached = (m, s = state(), t = total(s)) => (m.test ? progress.done(m.test) : have(m, s, t) >= m.points);   // test badges: passed
     // open = forced, reached before (stays open when thresholds move), or reached now
     const unlocked = (id, s = state(), t = total(s)) => {
       const m = byId(id);
@@ -408,7 +408,7 @@
     const box = document.querySelector("[data-milestones]");
     if (!box) return;
     const ms = points.milestones;
-    const main = ms.filter((m) => !m.track);
+    const main = ms.filter((m) => !m.track && !m.test);
     const next = main.find((m) => !points.unlocked(m.id, s, t));
     const prevPts = next ? Math.max(0, ...main.filter((m) => m.points < next.points).map((m) => m.points)) : 0;
     const pct = next ? Math.round(((t - prevPts) / Math.max(1, next.points - prevPts)) * 100) : 100;
@@ -425,7 +425,7 @@
       return `<li class="ms-item ms-item--${m.kind}${open ? " is-open" : ""}">
         <span class="ms-item__icon">${iconSvg(open ? KIND_ICON[m.kind] || "star" : "lock")}</span>
         <span class="ms-item__text"><b class="title-small" lang="nl">${m.nl}</b><span class="body-small en">${m.en} — ${m.desc || ""}</span></span>
-        <span class="ms-item__pts label-large">${open ? iconSvg("check") : `${m.estimated ? "≈ " : ""}${fmt(m.points)}${m.track ? `<small>${whereNl(m)}</small>` : m.theme ? `<small>${whereNl(m)}</small>` : ""}`}</span>${go}</li>`;
+        <span class="ms-item__pts label-large">${open ? iconSvg("check") : m.test ? `${iconSvg("school")}<small>${whereNl(m)}</small>` : `${m.estimated ? "≈ " : ""}${fmt(m.points)}${m.track ? `<small>${whereNl(m)}</small>` : m.theme ? `<small>${whereNl(m)}</small>` : ""}`}</span>${go}</li>`;
     }).join("");
     const pals = [["standaard", "Standaard", "Standard"], ...Object.entries(PALETTES).filter(([id]) => points.unlocked(id, s, t)).map(([id, v]) => [v, points.byId(id).nl.replace("Kleur: ", ""), points.byId(id).en.replace("Colour theme: ", "")])];
     const picker = `<div class="card ms-palette"><p class="label-large">${iconSvg("palette")} Kleuren · Colours</p>
@@ -459,7 +459,7 @@
     lessonRows.forEach((row) => {
       const done = progress.done(row.dataset.lessonRow);
       const open = progress.open(row.dataset.requires);
-      if (done && !row.closest("[data-review]")) n++;   // A1 page: the review track isn't part of the A1 count
+      if (done && !row.closest("[data-review]") && !row.hasAttribute("data-test")) n++;   // A1 page: the review track isn't part of the A1 count; SO/toets aren't lessons
       row.classList.toggle("is-done", done);
       row.classList.toggle("is-closed", !done && !open);
       const use = row.querySelector(".lesson-row__status use");
@@ -475,7 +475,7 @@
   // theme is unlocked (its first lesson is open; the review track: its milestone is reached).
   function paintDrawers(initial) {
     document.querySelectorAll("[data-a1-theme]").forEach((d) => {
-      const rows = d.querySelectorAll("[data-lesson-row]");
+      const rows = d.querySelectorAll("[data-lesson-row]:not([data-test])");
       let n = 0;
       rows.forEach((r) => { if (progress.done(r.dataset.lessonRow)) n++; });
       const c = d.querySelector("[data-theme-count]");

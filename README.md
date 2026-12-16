@@ -211,11 +211,20 @@ YouTube itself (each search uses 100 of the free 10,000 daily units):
 bonus per finished lesson; lessons finished before points existed count as fully correct. Milestones in
 `public/data/milestones.json` unlock games (Zinnenmixer, Op tijd!), modes (typing, dictation, station levels 3–4),
 the review track, colour themes and badges. A milestone opens at fixed points, at a share of a theme of the A1 path
-(`theme` + `share`, spread over the six themes in `data/boek.json`; themes that aren't built yet are estimated with the
+(`theme` + `share`, spread over the eight themes in `data/boek.json`; themes that aren't built yet are estimated with the
 average points per lesson, shown as "≈"), or at a share of a side track's own points (`track`, e.g. the review track).
 Once reached, a milestone stays open even if thresholds move. Elements with `data-unlock="<id>"` and pages with `page_start([... 'unlock' => '<id>'])`
 are locked by `app.js`. The total is calculated from the stored answers, so importing/merging can't double-count.
 Never remove or rename a milestone id — devices store them (the progress-file test checks this).
+
+**SO and toets.** After every theme comes a SO (*schriftelijke overhoring*, quiz: 15 questions, pass with half right);
+after Thema 3 and 5 a toets (a third and two thirds of the eight themes; 25 questions, pass at 72% — the bar of the A2 inburgering reading/listening exams), later a
+final A1 exam. They are entries in `themes.json` (`kind` so/toets, `covers`, `questions`, `pass`) in the lesson chain, so
+passing one opens the next lesson (`includes/toets.php` + `assets/js/toets.js`). Questions are picked at random on every
+page load from the covered lessons' own exercises (`test_questions()` in layout.php): a lesson text with its waar/niet waar
+items (reading), listen items that have a Dutch recording, and choice/conjugate/order items (no 24-hour times, no choice sets
+that need their lesson text). Graded on the Dutch 1–10 scale (5,5 = the pass mark, linear on both sides). The best number
+right counts for points (slot 0 of the test id; bonus when passed) and badges use `test` in milestones.json — no new storage.
 
 `/debug` (not linked, `noindex`) adds/removes points, forces milestones, marks lessons done and holds the
 recording checklist (`/debug/?script=1` downloads the missing lines). Lessons no longer have cheat buttons.
@@ -288,8 +297,9 @@ is not affiliated with or endorsed by any of them. The same list is on the site 
 *and* to `public/bronnen.php` in the same commit.
 
 ### Learning Dutch
-- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1–4, the general approach (level 0 → A1), and the outline of six themes with their number of lessons (`data/boek.json`, used to spread the milestones; no titles or texts copied).
+- *TaalCompleet A1 — Nederlands voor anderstaligen*, KleurRijker B.V., 2016, ISBN 978-94-90807-22-1 ([taalcompleet.nl](https://www.taalcompleet.nl/)) — order of themes/topics in Thema 1–4, the general approach (level 0 → A1), and the outline of eight themes with their number of lessons (`data/boek.json`, used to spread the milestones; no titles or texts copied).
 - [nt2taalmenu.nl](https://nt2taalmenu.nl/) — Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2).
+- [inburgering.org](https://inburgering.org/nl/inburgering-a2) (an exam-practice site, not official) — the pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the toets pass mark at 72%. DUO sets the real cut-off per exam version.
 - Can't Dutch This — in-person A1 course (2025). The review track *Herhaling* (H1–H5) covers the same grammar topics as classes 1–5, with our own sentences and exercises. Course material is not published here.
 
 ### Car theory exam (`theorie.php`, concept)

@@ -127,6 +127,10 @@ def main():
             card(f"thema-{theme['id']}", f"{theme['level']} · {label}", theme["nl"], theme["en"], str(theme["id"]), "cookie9")
         for i, l in enumerate(theme["lessons"]):
             if not l.get("ready"): continue
+            if l.get("kind") in ("so", "toets"):   # SO / toets: no lesson number; tertiary colours
+                kindLabel = "SO · Quiz" if l["kind"] == "so" else "Toets · Test"
+                card(l["id"], f"{label} · {theme['nl']} · {kindLabel}", l["nl"], l["en"], l["number"], "clover4", ("tc", "ontc"))
+                continue
             eyebrow = f"{label} · Les {l['number']}" if review else f"{label} · {theme['nl']} · Les {l['number']}"
             card(l["id"], eyebrow, l["nl"], l["en"], l["number"], ["cookie9", "sunny", "clover4", "flower"][i % 4], colors)
 

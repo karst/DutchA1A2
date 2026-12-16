@@ -34,12 +34,17 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium"><i>TaalCompleet A1 — Nederlands voor anderstaligen</i></b>
             <span class="body-medium">KleurRijker B.V., 2016 · ISBN 978-94-90807-22-1 · <a href="https://www.taalcompleet.nl/" rel="noopener">taalcompleet.nl</a></span>
-            <span class="body-medium en">The order of themes and topics in Thema 1–4, the general approach (from level 0 to A1), and the outline of six themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
+            <span class="body-medium en">The order of themes and topics in Thema 1–4, the general approach (from level 0 to A1), and the outline of eight themes with their number of lessons, which spreads the points milestones over the whole A1 path. Texts and exercises here are written for this site.</span>
           </li>
           <li class="card">
             <b class="title-medium">nt2taalmenu.nl</b>
             <span class="body-medium"><a href="https://nt2taalmenu.nl/" rel="noopener">nt2taalmenu.nl</a></span>
             <span class="body-medium en">Dutch-as-a-second-language practice material, used as a guide for topics and level (A1–A2). Nothing is copied from it.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">inburgering.org</b>
+            <span class="body-medium"><a href="https://inburgering.org/nl/inburgering-a2" rel="noopener">inburgering.org</a> · exam-practice site, not official</span>
+            <span class="body-medium en">The pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the pass mark of our toetsen at 72%. DUO sets the real cut-off for each exam version.</span>
           </li>
           <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
