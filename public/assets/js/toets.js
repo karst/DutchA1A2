@@ -68,18 +68,13 @@
     }
     return d[g.length][w.length] <= 1 ? "typo" : "wrong";
   }
-  // Dutch grade 1,0–10,0: linear from 1 to 5,5 below the pass mark, from 5,5 to 10 above it.
-  function grade(right, n = N, pass = PASS) {
-    const p = n ? right / n : 0;
-    let g = p < pass ? 1 + 4.5 * (p / pass) : 5.5 + 4.5 * ((p - pass) / (1 - pass));
-    g = Math.round(g * 10) / 10;
-    if (p < pass) g = Math.min(g, 5.4);
-    return g;
-  }
-  const fmtGrade = (g) => g.toFixed(1).replace(".", ",");
+  // Dutch grade 1,0–10,0 and its colour: shared with the cijferlijst (LeerNL.grades in app.js).
+  const G = window.LeerNL && window.LeerNL.grades;
+  const grade = (right, n = N, pass = PASS) => G.grade(right, n, pass);
+  const fmtGrade = (g) => G.fmt(g);
   const progress = window.LeerNL && window.LeerNL.progress;
   const pts = window.LeerNL && window.LeerNL.points;
-  const best = () => { try { return Number((pts.state().awarded[ID] || {})[0]) || 0; } catch { return 0; } };
+  const best = () => G.best(ID);   // null = never tried
 
   /* ---------------- locked: the lesson or test before this one isn't done yet ---------------- */
   if (progress && requires && !progress.done(requires.id) && !progress.done(ID)) {
@@ -263,13 +258,15 @@
   function intro() {
     const b = best();
     const passed = progress && progress.done(ID);
-    const start = el("button", { type: "button", class: "btn btn--filled state-layer" }, icon("play_arrow"), passed || b ? "Opnieuw · Try again" : "Begin · Start");
+    const start = el("button", { type: "button", class: "btn btn--filled state-layer" }, icon("play_arrow"), b !== null ? "Opnieuw · Try again" : "Begin · Start");
     const card = el("section", { class: "lesson-section" }, el("div", { class: "card toets-intro" },
       el("div", { class: "toets-intro__icon", "aria-hidden": "true" }, icon(isSo ? "edit_note" : "school")),
       el("div", { class: "toets-intro__body" },
         el("p", { class: "body-large", lang: "nl" }, el("b", { text: `${N} vragen` }), ` · voldoende vanaf ${NEED} goed (een 5,5)`),
         el("p", { class: "body-medium en", text: `Dutch schools grade from 1 to 10. A 5.5 or higher is a pass (een voldoende); 8 or more is very good. Answer all ${N} questions — you can change your answers until you hand in.` }),
-        b ? el("p", { class: "body-medium" }, el("b", { lang: "nl", text: `Je beste cijfer: ${fmtGrade(grade(b))}` }), ` (${b} / ${N})${passed ? " — gehaald · passed" : ""}`) : null,
+        b !== null ? el("p", { class: "body-medium toets-intro__best" }, el("span", { lang: "nl", text: "Je beste cijfer · Your best grade: " }),
+          el("span", { class: `grade-chip label-large ${G.cls(grade(b))}`, text: fmtGrade(grade(b)) }), ` (${b} / ${N} goed) · `,
+          el("a", { href: "/cijfers", class: "toets-intro__link" }, "Cijferlijst · Grades")) : null,
         el("div", { class: "toets-intro__actions" }, start))));
     start.addEventListener("click", () => { build(); window.scrollTo({ top: root.offsetTop - 80, behavior: "smooth" }); });
     root.replaceChildren(card);
@@ -293,23 +290,31 @@
   function result(right) {
     const g = grade(right), passed = right >= NEED;
     const before = progress ? progress.done(ID) : false;
-    if (pts) pts.award(ID, 0, right);
+    const prevBest = best();
+    if (pts) {
+      if (!pts.award(ID, 0, right) && prevBest === null) {   // 0 right on a first try still counts as a grade (1,0)
+        const s = pts.state(); s.awarded[ID] = { 0: 0 }; pts.write(s);
+      }
+    }
+    const improved = prevBest !== null && right > prevBest;
     if (passed && progress && !before) progress.set(ID);
     window.LeerNL && window.LeerNL.sfx(passed ? "correct" : "wrong");
     const actions = el("div", { class: "toets-result__actions" },
-      passed && next ? el("a", { class: "btn btn--filled state-layer", href: lessonUrl(next.id) },
+      next ? el("a", { class: `btn ${passed ? "btn--filled" : "btn--tonal"} state-layer`, href: lessonUrl(next.id) },
         next.kind ? `Naar de ${next.nl}` : `Volgende les · ${next.number}`, icon("arrow_forward")) : null,
       el("button", { type: "button", class: `btn ${passed ? "btn--tonal" : "btn--filled"} state-layer`, onclick: () => location.reload() }, icon("replay"), "Opnieuw, nieuwe vragen · Retry with new questions"),
-      el("a", { class: "btn btn--text state-layer", href: root.dataset.back }, icon("arrow_back"), "Naar het thema · To the theme"));
+      el("a", { class: "btn btn--text state-layer", href: "/cijfers" }, icon("grading"), "Cijferlijst · Grades"));
     const card = el("section", { class: "lesson-section" }, el("div", { class: `card toets-result ${passed ? "is-pass" : "is-fail"}` },
-      el("div", { class: "toets-result__grade", "aria-label": `Cijfer ${fmtGrade(g)}` }, el("span", { class: "display-medium", text: fmtGrade(g) })),
+      el("div", { class: `toets-result__grade ${G.cls(g)}`, "aria-label": `Cijfer ${fmtGrade(g)}` }, el("span", { class: "display-medium", text: fmtGrade(g) })),
       el("div", { class: "toets-result__body" },
         el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: passed ? "Voldoende — gehaald!" : "Onvoldoende — nog niet gehaald" }),
           en(passed ? " · Pass!" : " · Not a pass yet", "title-medium")),
         el("p", { class: "body-large", lang: "nl" }, `${right} van de ${N} goed. Voor een voldoende heb je ${NEED} goed nodig.`),
-        el("p", { class: "body-medium en", text: passed
-          ? (next && !before ? `${next.kind ? next.nl : `Lesson ${next.number}`} is open now. ` : "") + "Scroll down to see what went wrong, or try again for a higher grade."
-          : `You need ${NEED} of ${N} right (a 5.5). Look at the answers below, practise the lessons they come from, then try again — you get new questions every time.` }),
+        el("p", { class: "body-medium", lang: "nl", text: prevBest === null ? "Dit cijfer staat nu in je cijferlijst." : improved ? `Hoger dan je vorige beste cijfer (${fmtGrade(grade(prevBest))}) — je cijferlijst is bijgewerkt.` : `Je beste cijfer blijft ${fmtGrade(grade(Math.max(prevBest, right)))}.` }),
+        el("p", { class: "body-medium en", text: (passed
+          ? "Scroll down to see what went wrong, or try again for a higher grade."
+          : `A pass needs ${NEED} of ${N} right (a 5.5). Look at the answers below and practise the lessons they come from. You can carry on with the next lessons and come back to redo it — new questions every time.`)
+          + " Only your best grade counts in the cijferlijst." }),
         actions)));
     root.prepend(card);
     bar.remove();

@@ -438,7 +438,24 @@
     }));
   }
 
+  /* ---------------- Grades (SO / toets / examen) ----------------
+     Dutch 1,0–10,0: linear from 1 to 5,5 below the pass mark, from 5,5 to 10 above it; a fail never shows 5,5.
+     The grade of a test = its best number right (points slot 0 of the test id), so redoing can only raise it. */
+  const grades = {
+    grade(right, n, pass) {
+      const p = n ? right / n : 0;
+      let g = p < pass ? 1 + 4.5 * (p / pass) : 5.5 + 4.5 * ((p - pass) / (1 - pass));
+      g = Math.round(g * 10) / 10;
+      return p < pass ? Math.min(g, 5.4) : g;
+    },
+    fmt: (g) => g.toFixed(1).replace(".", ","),
+    // ≤4,0 dark red · 4,1–5,4 red · 5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green
+    cls(g) { return g <= 4 ? "grade--darkred" : g < 5.5 ? "grade--red" : g < 6 ? "grade--orange" : g < 8 ? "grade--yellow" : g < 10 ? "grade--green" : "grade--darkgreen"; },
+    best(id) { const a = (points.state().awarded || {})[id]; return a && 0 in a ? Number(a[0]) || 0 : null; },   // null = never tried
+  };
+
   window.LeerNL = {
+    grades,
     migrated,
     rate,
     toast,
@@ -466,6 +483,18 @@
       if (use) use.setAttribute("href", `${ICONS}#${done ? "check_circle" : open ? "chevron_right" : "lock"}`);
       const st = row.querySelector(".lesson-row__state");
       if (st) st.textContent = done ? "gedaan · done" : open ? "" : "op slot · locked";
+      // SO / toets rows: the grade instead of done
+      if (row.hasAttribute("data-test")) {
+        const b = grades.best(row.dataset.lessonRow);
+        row.querySelector(".grade-chip")?.remove();
+        if (b !== null) {
+          const g = grades.grade(b, Number(row.dataset.n), Number(row.dataset.pass));
+          if (st) st.textContent = "";
+          const chip = document.createElement("span");
+          chip.className = `grade-chip label-large ${grades.cls(g)}`; chip.textContent = grades.fmt(g); chip.title = "Je beste cijfer · Your best grade";
+          row.querySelector(".lesson-row__status")?.before(chip);
+        }
+      }
     });
     const count = document.querySelector(".progress-count");
     if (count) count.textContent = n;

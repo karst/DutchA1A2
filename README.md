@@ -219,8 +219,12 @@ Never remove or rename a milestone id — devices store them (the progress-file 
 
 **SO and toets.** After every theme comes a SO (*schriftelijke overhoring*, quiz: 15 questions, pass with half right);
 after Thema 3 and 5 a toets (a third and two thirds of the eight themes; 25 questions, pass at 72% — the bar of the A2 inburgering reading/listening exams), later a
-final A1 exam. They are entries in `themes.json` (`kind` so/toets, `covers`, `questions`, `pass`) in the lesson chain, so
-passing one opens the next lesson (`includes/toets.php` + `assets/js/toets.js`). Questions are picked at random on every
+final A1 exam. They are entries in `themes.json` (`kind` so/toets, `covers`, `questions`, `pass`) between the lessons
+(`includes/toets.php` + `assets/js/toets.js`). They lock nothing: `lesson_requires()` skips them, and a test opens once the
+lesson before it is done. Grades go into the **cijferlijst** (`/cijfers`, `cijfers.php` + `cijfers.js`): best grade per test and
+the weighted average (SO 1×, toets 3×, examen 5× — `test_weight()`, like Magister), colours ≤4,0 dark red · <5,5 red ·
+5,5–5,9 orange · 6,0–7,9 yellow · 8,0–9,9 green · 10 dark green (`.grade--*` in lesson.css, `LeerNL.grades` in app.js).
+Redoing can only raise a grade. Questions are picked at random on every
 page load from the covered lessons' own exercises (`test_questions()` in layout.php): a lesson text with its waar/niet waar
 items (reading), listen items that have a Dutch recording, and choice/conjugate/order items (no 24-hour times, no choice sets
 that need their lesson text). Graded on the Dutch 1–10 scale (5,5 = the pass mark, linear on both sides). The best number

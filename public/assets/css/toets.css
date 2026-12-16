@@ -36,11 +36,10 @@
 .toets-intro__actions, .toets-result__actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .toets-result__grade {
   width: 112px; height: 112px; display: grid; place-items: center; border-radius: 42% 58% 55% 45% / 50% 44% 56% 50%;
-  background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); font-variant-numeric: tabular-nums;
+  background: var(--grade-bg, var(--md-sys-color-error)); color: var(--grade-fg, var(--md-sys-color-on-error)); font-variant-numeric: tabular-nums;
 }
 .toets-result__grade span { font-weight: 700; }
 .toets-result.is-pass { background: var(--app-color-success-container); color: var(--app-color-on-success-container); }
-.toets-result.is-pass .toets-result__grade { background: var(--app-color-success); color: var(--app-color-on-success, #fff); }
 .toets-result.is-fail { background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); }
 @media (max-width: 520px) {
   .toets-bar { flex-wrap: nowrap; padding: 8px 8px 8px 16px; }

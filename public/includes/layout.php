@@ -390,6 +390,7 @@ function nav_current(): string
         'woordenboek' => 'woorden',
         'extra', 'theorie', 'bronnen' => 'extra',
         'voortgang' => 'voortgang',
+        'cijfers' => 'cijfers',
         default => '',
     };
 }
@@ -404,6 +405,7 @@ function app_shell(?string $back = null): string
         ['uitspraak', '/uitspraak', 'record_voice_over', 'Uitspraak', 'Pronunciation'],
         ['woorden', '/woordenboek', 'menu_book', 'Woorden', 'Dictionary'],
         ['extra', '/extra', 'apps', 'Extra', 'Extras'],
+        ['cijfers', '/cijfers', 'grading', 'Cijfers', 'Grades'],
         ['voortgang', '/voortgang', 'save', 'Voortgang', 'Save progress'],
     ];
     $o = '  <header class="top-app-bar" id="topbar">' . "\n";
@@ -560,16 +562,29 @@ function theme_label(array $theme): string
     return ($theme['kind'] ?? '') === 'review' ? 'Herhaling' : 'Thema ' . $theme['id'];
 }
 
-/** The lesson that has to be done before $id (null for the very first lesson). */
+/**
+ * The lesson that has to be done before $id (null for the very first lesson). SO/toets never lock
+ * anything (they only add a grade to the cijferlijst): the chain skips them, and a test itself opens
+ * once the lesson before it is done.
+ */
 function lesson_requires(array $themes, string $id): ?array
 {
     $order = lesson_order($themes);
     foreach ($order as $i => $l) {
         if ($l['id'] === $id) {
-            return $order[$i - 1] ?? null;
+            for ($j = $i - 1; $j >= 0; $j--) {
+                if (!isset($order[$j]['kind'])) return $order[$j];
+            }
+            return null;
         }
     }
     return null;
+}
+
+/** How often a grade counts in the cijferlijst average: SO 1×, toets 3×, examen 5× (like Magister at school). */
+function test_weight(string $kind): int
+{
+    return ['so' => 1, 'toets' => 3, 'examen' => 5][$kind] ?? 1;
 }
 
 /**
@@ -626,7 +641,7 @@ function own_dictionary(array $themes): array
 /** A SO (quiz after a theme) or toets (test after a third of a level): an entry in themes.json with kind so/toets. */
 function is_test(array $lesson): bool
 {
-    return in_array($lesson['kind'] ?? '', ['so', 'toets'], true);
+    return in_array($lesson['kind'] ?? '', ['so', 'toets', 'examen'], true);
 }
 
 /**

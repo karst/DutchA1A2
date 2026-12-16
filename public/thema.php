@@ -40,7 +40,7 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
 <?php if (!empty($lesson['ready'])): $req = lesson_requires($themes, $lesson['id']); ?>
           <li>
             <a class="lesson-row card card--interactive state-layer" href="<?= h(lesson_url($lesson['id'])) ?>"
-               data-lesson-row="<?= h($lesson['id']) ?>" data-requires="<?= h($req['id'] ?? '') ?>"<?= is_test($lesson) ? ' data-test' : '' ?>>
+               data-lesson-row="<?= h($lesson['id']) ?>" data-requires="<?= h($req['id'] ?? '') ?>"<?= is_test($lesson) ? ' data-test data-n="' . (int) $lesson['questions'] . '" data-pass="' . h((string) $lesson['pass']) . '"' : '' ?>>
               <span class="lesson-row__num" aria-hidden="true">
                 <svg viewBox="0 0 100 100"><path data-shape="<?= ['cookie9', 'sunny', 'clover4', 'flower'][$i % 4] ?>"/></svg>
                 <span><?= h($lesson['number']) ?></span>
@@ -71,9 +71,11 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
         </ol>
         <p class="lesson-list__foot body-medium"><?= $review
             ? 'Review lessons are always open — do them in any order, as often as you like. Your progress stays only in this browser.'
-            : 'Lessons open one by one: finish the exercises of a lesson to open the next one. After each theme comes a SO (a short quiz, pass with half right); after Thema 3 and 5 a toets (pass with a 5.5, 72% right). Your progress stays only in this browser.' ?>
+            : 'Lessons open one by one: finish the exercises of a lesson to open the next one. After each theme comes a SO (a short quiz, a 5.5 = half right); after Thema 3 and 5 a toets (a 5.5 = 72% right). They do not lock anything: your grades go into your cijferlijst, and you can redo them any time. Your progress stays only in this browser.' ?>
           <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button>
-          <a class="btn btn--text btn--sm state-layer" href="/voortgang"><?= icon('devices') ?> Naar een ander apparaat · To another device</a></p>
+          <a class="btn btn--text btn--sm state-layer" href="/voortgang"><?= icon('devices') ?> Naar een ander apparaat · To another device</a>
+<?php if (!$review): ?>          <a class="btn btn--text btn--sm state-layer" href="/cijfers"><?= icon('grading') ?> Cijferlijst · Grades</a>
+<?php endif; ?></p>
       </div>
     </section>
   </main>

@@ -41,7 +41,7 @@ page_start($test['nl'], [
         <ul class="goals body-medium">
           <li><?= icon('task_alt') ?><span lang="nl"><?= $n ?> vragen over <?= h($coversNl) ?>: lezen, luisteren, woorden en zinnen</span></li>
           <li><?= icon('task_alt') ?><span>Pass with a <b>5.5</b> or higher: <b><?= $need ?> of <?= $n ?></b> right (<?= (int) round($pass * 100) ?>%)<?= $isSo ? '' : ' — the same bar as the A2 inburgering reading and listening exams' ?></span></li>
-          <li><?= icon('task_alt') ?><span><?= $next ? 'Passing opens ' . h(isset($next['kind']) ? $next['nl'] : 'lesson ' . $next['number'] . ' (' . $next['en'] . ')') . '. ' : '' ?>New questions every try — retake it as often as you like.</span></li>
+          <li><?= icon('task_alt') ?><span>Your best grade goes into your <a href="/cijfers">cijferlijst</a> (a SO counts once, a toets 3×, an exam 5×). It doesn't lock anything — redo it any time, with new questions, to raise your grade.</span></li>
         </ul>
       </div>
     </section>
@@ -49,6 +49,7 @@ page_start($test['nl'], [
     <div class="container lesson-body toets" id="toets"
          data-id="<?= h($id) ?>" data-kind="<?= h($test['kind']) ?>" data-n="<?= $n ?>" data-pass="<?= h((string) $pass) ?>" data-need="<?= $need ?>"
          data-name="<?= h($test['nl']) ?>" data-back="<?= h($back) ?>"
+         data-weight="<?= test_weight($test['kind']) ?>"
          data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
          data-next="<?= h($next ? json_encode($next, JSON_UNESCAPED_UNICODE) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to take the test.</p></noscript>
