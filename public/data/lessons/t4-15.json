@@ -1,0 +1,534 @@
+{
+  "id": "t4-15",
+  "number": "4.15",
+  "nl": "In de supermarkt",
+  "en": "At the supermarket",
+  "goals": [
+    "Pay at the checkout: Mag ik pinnen?",
+    "Understand the cashier: Wilt u de bon? Heeft u een tas nodig?",
+    "Use want (because), daarna (after that) and mee"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het pak · de pakken",
+          "en": "the carton · the pack",
+          "say": "ut PAHK · duh PAHK-kuh"
+        },
+        {
+          "nl": "in de aanbieding",
+          "en": "on sale",
+          "say": "in duh AAHN-bee-ding"
+        },
+        {
+          "nl": "goedkoop",
+          "en": "cheap",
+          "say": "khoot-KOHP"
+        },
+        {
+          "nl": "de kassa",
+          "en": "the checkout · the register",
+          "say": "duh KAHS-sah"
+        },
+        {
+          "nl": "pinnen · ik pin",
+          "en": "to pay by debit card · I pay by card",
+          "say": "PIN-nuh · ik PIN"
+        },
+        {
+          "nl": "contant",
+          "en": "(in) cash",
+          "say": "kon-TAHNT"
+        },
+        {
+          "nl": "het geld",
+          "en": "the money",
+          "say": "ut KHELT"
+        },
+        {
+          "nl": "de bon",
+          "en": "the receipt",
+          "say": "duh BON"
+        },
+        {
+          "nl": "de zegel · de zegels",
+          "en": "the (savings) stamp · the stamps",
+          "say": "duh ZAY-khul · duh ZAY-khuls"
+        },
+        {
+          "nl": "het boodschappenlijstje",
+          "en": "the shopping list",
+          "say": "ut BOHT-skhahp-puh-leys-yuh"
+        },
+        {
+          "nl": "iets",
+          "en": "something",
+          "say": "EETS"
+        },
+        {
+          "nl": "mee",
+          "en": "along · with (me)",
+          "say": "MAY"
+        },
+        {
+          "nl": "daarna",
+          "en": "after that · then",
+          "say": "DAAHR-nah"
+        },
+        {
+          "nl": "want",
+          "en": "because · since",
+          "say": "VAHNT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Floor in de supermarkt",
+      "en": "Floor at the supermarket",
+      "lines": [
+        {
+          "nl": "Floor heeft een boodschappenlijstje: melk, kaas, brood en koffie.",
+          "en": "Floor has a shopping list: milk, cheese, bread and coffee."
+        },
+        {
+          "nl": "Ze pakt twee pakken melk.",
+          "en": "She takes two cartons of milk."
+        },
+        {
+          "nl": "Koffie is in de aanbieding: twee pakken voor vijf euro. Dat is goedkoop!",
+          "en": "Coffee is on sale: two packs for five euros. That's cheap!"
+        },
+        {
+          "nl": "Ze pakt ook iets lekkers: een zak drop.",
+          "en": "She also grabs something tasty: a bag of Dutch licorice."
+        },
+        {
+          "nl": "Daarna gaat ze naar de kassa.",
+          "en": "After that she goes to the checkout."
+        },
+        {
+          "who": "kassamedewerker",
+          "nl": "Hallo! Spaart u zegels?",
+          "en": "Hello! Are you collecting stamps?"
+        },
+        {
+          "who": "Floor",
+          "nl": "Nee, dank u. Mag ik pinnen? Ik heb geen contant geld mee.",
+          "en": "No, thank you. Can I pay by card? I don't have any cash with me."
+        },
+        {
+          "who": "kassamedewerker",
+          "nl": "Ja hoor. Dat is dan vijftien euro tachtig.",
+          "en": "Sure. That'll be fifteen eighty."
+        },
+        {
+          "who": "kassamedewerker",
+          "nl": "Wilt u de bon?",
+          "en": "Would you like the receipt?"
+        },
+        {
+          "who": "Floor",
+          "nl": "Nee, dank u. Ik heb een tas mee.",
+          "en": "No, thank you. I brought a bag."
+        },
+        {
+          "who": "kassamedewerker",
+          "nl": "Fijne dag!",
+          "en": "Have a nice day!"
+        },
+        {
+          "who": "Floor",
+          "nl": "Dank u, tot ziens!",
+          "en": "Thank you, goodbye!"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Betalen in Nederland",
+      "en": "Paying in the Netherlands",
+      "paragraphs": [
+        "pinnen = paying with your debit card (de pinpas) — by far the most common way to pay. Some shops say Alleen pinnen (card only). Mag ik pinnen? = Can I pay by card? Contactless phone payment counts as pinnen too.",
+        "Bring your own bag: plastic bags cost money. You also pack your own groceries at the checkout.",
+        "Many supermarkets give zegels (savings stamps) or have a loyalty app for discounts. You can always say Nee, dank u.",
+        "want = because. After want the word order stays normal: Ik pin, want ik heb geen geld mee.",
+        "mee = along, with you: Ik heb een tas mee (I've brought a bag). Ga je mee? (Are you coming along?)",
+        "daarna = after that: Eerst de melk, daarna de kaas."
+      ],
+      "examples": [
+        {
+          "nl": "Mag ik pinnen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "nl": "Ik pin, want ik heb geen geld mee.",
+          "en": "I'll pay by card, because I don't have cash on me."
+        },
+        {
+          "nl": "Daarna gaan we naar huis.",
+          "en": "After that we go home."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Floor koopt melk.",
+          "a": true,
+          "en": "Floor buys milk.",
+          "why": {
+            "nl": "Ja, twee pakken melk.",
+            "en": "Yes, two cartons."
+          }
+        },
+        {
+          "q": "Koffie is duur in de supermarkt.",
+          "a": false,
+          "en": "Coffee is expensive at the supermarket.",
+          "why": {
+            "nl": "Nee, koffie is in de aanbieding: goedkoop!",
+            "en": "No, it's on sale: cheap!"
+          }
+        },
+        {
+          "q": "Floor wil zegels.",
+          "a": false,
+          "en": "Floor wants stamps.",
+          "why": {
+            "nl": "Nee: 'Nee, dank u.'",
+            "en": "No, thank you."
+          }
+        },
+        {
+          "q": "Floor betaalt contant.",
+          "a": false,
+          "en": "Floor pays in cash.",
+          "why": {
+            "nl": "Nee, ze pint. Ze heeft geen contant geld mee.",
+            "en": "No, she pays by card — no cash with her."
+          }
+        },
+        {
+          "q": "Floor wil de bon niet.",
+          "a": true,
+          "en": "Floor doesn't want the receipt.",
+          "why": {
+            "nl": "Ja: 'Nee, dank u.'",
+            "en": "Right: no thanks."
+          }
+        },
+        {
+          "q": "Floor heeft een tas mee.",
+          "a": true,
+          "en": "Floor brought a bag.",
+          "why": {
+            "nl": "Ja: 'Ik heb een tas mee.'",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de kassa",
+          "the checkout"
+        ],
+        [
+          "de bon",
+          "the receipt"
+        ],
+        [
+          "het geld",
+          "the money"
+        ],
+        [
+          "pinnen",
+          "to pay by card"
+        ],
+        [
+          "het pak",
+          "the carton"
+        ],
+        [
+          "de zegels",
+          "the stamps"
+        ],
+        [
+          "goedkoop",
+          "cheap"
+        ],
+        [
+          "contant",
+          "cash"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Eerst ga ik naar de bakker. ___ ga ik naar de slager.",
+          "options": [
+            "Daarna",
+            "Want",
+            "Iets"
+          ],
+          "a": 0,
+          "en": "First I go to the bakery. After that I go to the butcher's.",
+          "why": {
+            "nl": "daarna = after that.",
+            "en": "after that = daarna."
+          }
+        },
+        {
+          "q": "Ik eet veel fruit, ___ ik vind fruit lekker.",
+          "options": [
+            "want",
+            "daarna",
+            "mee"
+          ],
+          "a": 0,
+          "en": "I eat a lot of fruit, because I like fruit.",
+          "why": {
+            "nl": "want = because.",
+            "en": "because = want."
+          }
+        },
+        {
+          "q": "De kaas is ___: van € 4,- voor € 3,-.",
+          "options": [
+            "in de aanbieding",
+            "de bon",
+            "het pak"
+          ],
+          "a": 0,
+          "en": "The cheese is on sale: was €4, now €3.",
+          "why": {
+            "nl": "Van … voor …: in de aanbieding.",
+            "en": "Was … now …: on sale."
+          }
+        },
+        {
+          "q": "Ik betaal met mijn pinpas. Ik ___.",
+          "options": [
+            "pin",
+            "kassa",
+            "bon"
+          ],
+          "a": 0,
+          "en": "I pay with my debit card. I pay by card.",
+          "why": {
+            "nl": "pinnen = met de pinpas betalen.",
+            "en": "pinnen = paying by card."
+          }
+        },
+        {
+          "q": "Wil je ___ drinken? — Ja, een glas water.",
+          "options": [
+            "iets",
+            "mee",
+            "want"
+          ],
+          "a": 0,
+          "en": "Would you like something to drink? — Yes, a glass of water.",
+          "why": {
+            "nl": "iets = something.",
+            "en": "something = iets."
+          }
+        },
+        {
+          "q": "Ik ga naar de markt. Ga je ___?",
+          "options": [
+            "mee",
+            "iets",
+            "daarna"
+          ],
+          "a": 0,
+          "en": "I'm going to the market. Are you coming along?",
+          "why": {
+            "nl": "Ga je mee? = Are you coming along?",
+            "en": "Coming along = mee."
+          }
+        },
+        {
+          "q": "Ik kan geen nieuwe fiets kopen, want ik heb geen ___.",
+          "options": [
+            "geld",
+            "bon",
+            "kassa"
+          ],
+          "a": 0,
+          "en": "I can't buy a new bike, because I have no money.",
+          "why": {
+            "nl": "Kopen kost geld.",
+            "en": "Buying costs money."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "You want to pay with your debit card.",
+          "options": [
+            "Mag ik pinnen?",
+            "Wilt u de bon?",
+            "Spaart u zegels?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Mag ik pinnen?",
+            "en": "Can I pay by card?"
+          }
+        },
+        {
+          "q": "The cashier asks: 'Spaart u zegels?' You don't want them.",
+          "options": [
+            "Nee, dank u.",
+            "Ja, ik pin.",
+            "Daarna."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nee, dank u.",
+            "en": "No, thank you."
+          }
+        },
+        {
+          "q": "The cashier asks if you want the receipt. You do.",
+          "options": [
+            "Ja, graag.",
+            "Nee, ik heb geen geld.",
+            "Fijne dag!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, graag = yes, please.",
+            "en": "Yes, please."
+          }
+        },
+        {
+          "q": "You explain: you're paying by card because you have no cash.",
+          "options": [
+            "Ik pin, want ik heb geen contant geld.",
+            "Ik pin, daarna ik heb geen contant geld.",
+            "Want ik pin, geen geld."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone volgorde: want ik heb …",
+            "en": "want + normal order: want ik heb …"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "mag",
+            "ik",
+            "pinnen"
+          ],
+          "a": [
+            "Mag ik pinnen?"
+          ],
+          "en": "Can I pay by card?"
+        },
+        {
+          "words": [
+            "wilt",
+            "u",
+            "de",
+            "bon"
+          ],
+          "a": [
+            "Wilt u de bon?"
+          ],
+          "en": "Would you like the receipt?"
+        },
+        {
+          "words": [
+            "ik",
+            "pin",
+            "want",
+            "ik",
+            "heb",
+            "geen",
+            "geld",
+            "mee"
+          ],
+          "a": [
+            "Ik pin, want ik heb geen geld mee."
+          ],
+          "en": "I'll pay by card, because I have no money with me."
+        },
+        {
+          "words": [
+            "daarna",
+            "gaat",
+            "ze",
+            "naar",
+            "de",
+            "kassa"
+          ],
+          "a": [
+            "Daarna gaat ze naar de kassa."
+          ],
+          "en": "After that she goes to the checkout."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you can pay by card.",
+          "nl": "Mag ik pinnen?"
+        },
+        {
+          "prompt": "Say no to the stamps, politely.",
+          "nl": "Nee, dank u."
+        },
+        {
+          "prompt": "Say you'd like the receipt.",
+          "nl": "Ja, graag."
+        },
+        {
+          "prompt": "Say goodbye to the cashier.",
+          "nl": "Dank u, tot ziens!"
+        }
+      ]
+    }
+  ]
+}

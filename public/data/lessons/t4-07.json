@@ -1,0 +1,487 @@
+{
+  "id": "t4-07",
+  "number": "4.7",
+  "nl": "Wat vind je lekker?",
+  "en": "What do you like (to eat)?",
+  "goals": [
+    "Say what you like: Ik vind kaas lekker. Ik vind vis niet lekker.",
+    "Name more food: de kip, de vis, de rijst, de kaas, de worst, de boterham …",
+    "Say how often: altijd, meestal, vaak, nooit"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "lekker",
+          "en": "tasty · delicious · nice",
+          "say": "LEK-kur"
+        },
+        {
+          "nl": "vinden · ik vind",
+          "en": "to find · to think (opinion) · I find",
+          "say": "VIN-duh · ik VINT"
+        },
+        {
+          "nl": "Wat vind je lekker?",
+          "en": "What do you like (to eat)?",
+          "say": "VAHT VINT yuh LEK-kur"
+        },
+        {
+          "nl": "de vis",
+          "en": "the fish",
+          "say": "duh VIS"
+        },
+        {
+          "nl": "de rijst",
+          "en": "the rice",
+          "say": "duh REYST"
+        },
+        {
+          "nl": "de kaas",
+          "en": "the cheese",
+          "say": "duh KAAHS"
+        },
+        {
+          "nl": "de worst",
+          "en": "the sausage",
+          "say": "duh VORST"
+        },
+        {
+          "nl": "de bloemkool",
+          "en": "the cauliflower",
+          "say": "duh BLOOM-kohl"
+        },
+        {
+          "nl": "de boterham · de boterhammen",
+          "en": "the slice of bread (sandwich) · the slices",
+          "say": "duh BOH-tur-hahm · duh BOH-tur-hahm-muh"
+        },
+        {
+          "nl": "altijd",
+          "en": "always",
+          "say": "AHL-teyt"
+        },
+        {
+          "nl": "meestal",
+          "en": "usually · mostly",
+          "say": "MAYS-tahl"
+        },
+        {
+          "nl": "nooit",
+          "en": "never",
+          "say": "NOHYT"
+        },
+        {
+          "nl": "vies",
+          "en": "gross · dirty",
+          "say": "VEES"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik vind het lekker",
+      "en": "Saying what you like",
+      "paragraphs": [
+        "vinden = to find, but also 'to think / to feel about': Ik vind kaas lekker = I like cheese (I find cheese tasty). Ik vind Nederlands moeilijk = I think Dutch is hard.",
+        "Not tasty: Ik vind vis niet lekker. Really not: Ik vind het vies!",
+        "lekker is for food, but Dutch people use it for everything nice: lekker weer (nice weather), lekker slapen (sleep well).",
+        "How often goes right after the verb: Ik eet altijd brood. Ik eet nooit vis. Hij drinkt meestal thee.",
+        "een boterham = one slice of bread with something on it; Dutch 'sandwiches' are usually open, one slice at a time."
+      ],
+      "examples": [
+        {
+          "nl": "Ik vind kip lekker.",
+          "en": "I like chicken."
+        },
+        {
+          "nl": "Ik eet nooit vlees.",
+          "en": "I never eat meat."
+        },
+        {
+          "nl": "Wat vind jij lekker?",
+          "en": "What do you like?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat vind jij lekker?",
+      "en": "What do you like?",
+      "lines": [
+        {
+          "nl": "Elif vraagt aan twee mensen wat ze lekker vinden.",
+          "en": "Elif asks two people what they like to eat."
+        },
+        {
+          "who": "Elif",
+          "nl": "Stijn, wat vind jij lekker?",
+          "en": "Stijn, what do you like?"
+        },
+        {
+          "who": "Stijn",
+          "nl": "Ik vind kaas heel lekker! Ik eet altijd boterhammen met kaas bij de lunch.",
+          "en": "I really like cheese! I always eat cheese sandwiches for lunch."
+        },
+        {
+          "who": "Elif",
+          "nl": "En vis?",
+          "en": "And fish?"
+        },
+        {
+          "who": "Stijn",
+          "nl": "Nee, vis vind ik vies. Ik eet nooit vis.",
+          "en": "No, I think fish is gross. I never eat fish."
+        },
+        {
+          "who": "Elif",
+          "nl": "En jij, Ayla?",
+          "en": "And you, Ayla?"
+        },
+        {
+          "who": "Ayla",
+          "nl": "Ik eet geen vlees. Ik vind rijst met bloemkool lekker.",
+          "en": "I don't eat meat. I like rice with cauliflower."
+        },
+        {
+          "who": "Ayla",
+          "nl": "Ik eet meestal warm bij de lunch, met een kopje thee.",
+          "en": "I usually have a hot lunch, with a cup of tea."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Stijn vindt kaas lekker.",
+          "a": true,
+          "en": "Stijn likes cheese.",
+          "why": {
+            "nl": "Ja, heel lekker!",
+            "en": "Yes, very much!"
+          }
+        },
+        {
+          "q": "Stijn eet vaak vis.",
+          "a": false,
+          "en": "Stijn often eats fish.",
+          "why": {
+            "nl": "Nee, hij eet nooit vis. Hij vindt het vies.",
+            "en": "No, never — he thinks it's gross."
+          }
+        },
+        {
+          "q": "Ayla eet kip.",
+          "a": false,
+          "en": "Ayla eats chicken.",
+          "why": {
+            "nl": "Nee, Ayla eet geen vlees.",
+            "en": "No, Ayla doesn't eat meat."
+          }
+        },
+        {
+          "q": "Ayla vindt bloemkool lekker.",
+          "a": true,
+          "en": "Ayla likes cauliflower.",
+          "why": {
+            "nl": "Ja, rijst met bloemkool.",
+            "en": "Yes, rice with cauliflower."
+          }
+        },
+        {
+          "q": "Ayla eet bij de lunch meestal brood.",
+          "a": false,
+          "en": "Ayla usually eats bread for lunch.",
+          "why": {
+            "nl": "Nee, ze eet meestal warm.",
+            "en": "No, she usually has a hot lunch."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Altijd, meestal of nooit?",
+      "en": "Always, usually or never?",
+      "items": [
+        {
+          "q": "Zondag komt ___ na zaterdag.",
+          "options": [
+            "altijd",
+            "meestal",
+            "nooit"
+          ],
+          "a": 0,
+          "en": "Sunday always comes after Saturday.",
+          "why": {
+            "nl": "Elke week: altijd.",
+            "en": "Every week: always."
+          }
+        },
+        {
+          "q": "Ik eet ___ vlees. Ik vind het niet lekker.",
+          "options": [
+            "altijd",
+            "nooit",
+            "meestal"
+          ],
+          "a": 1,
+          "en": "I never eat meat. I don't like it.",
+          "why": {
+            "nl": "Niet lekker → nooit.",
+            "en": "Not tasty → never."
+          }
+        },
+        {
+          "q": "Ik drink ___ koffie. Maar op zondag drink ik thee.",
+          "options": [
+            "meestal",
+            "nooit",
+            "altijd"
+          ],
+          "a": 0,
+          "en": "I usually drink coffee. But on Sunday I drink tea.",
+          "why": {
+            "nl": "Bijna altijd, maar niet op zondag: meestal.",
+            "en": "Almost always, not Sundays: usually."
+          }
+        },
+        {
+          "q": "Een vis woont ___ in het water.",
+          "options": [
+            "altijd",
+            "nooit",
+            "meestal"
+          ],
+          "a": 0,
+          "en": "A fish always lives in the water.",
+          "why": {
+            "nl": "Een vis: altijd in het water.",
+            "en": "A fish: always in water."
+          }
+        },
+        {
+          "q": "Een kind van vijf drinkt ___ wijn.",
+          "options": [
+            "nooit",
+            "altijd",
+            "meestal"
+          ],
+          "a": 0,
+          "en": "A five-year-old never drinks wine.",
+          "why": {
+            "nl": "Wijn is niet voor kinderen.",
+            "en": "Wine isn't for kids."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de kip",
+          "the chicken"
+        ],
+        [
+          "de vis",
+          "the fish"
+        ],
+        [
+          "de rijst",
+          "the rice"
+        ],
+        [
+          "de kaas",
+          "the cheese"
+        ],
+        [
+          "de worst",
+          "the sausage"
+        ],
+        [
+          "de bloemkool",
+          "the cauliflower"
+        ],
+        [
+          "altijd",
+          "always"
+        ],
+        [
+          "nooit",
+          "never"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ kaas lekker.",
+          "verb": "vinden",
+          "a": [
+            "vind"
+          ],
+          "en": "I like cheese.",
+          "why": {
+            "nl": "ik → vind (d, je zegt t)",
+            "en": "ik → vind (write d, say t)"
+          }
+        },
+        {
+          "q": "Stijn ___ vis vies.",
+          "verb": "vinden",
+          "a": [
+            "vindt"
+          ],
+          "en": "Stijn thinks fish is gross.",
+          "why": {
+            "nl": "Stijn = hij → vind + t = vindt",
+            "en": "Stijn = he → vind + t = vindt"
+          }
+        },
+        {
+          "q": "Wat ___ jij lekker?",
+          "verb": "vinden",
+          "a": [
+            "vind"
+          ],
+          "en": "What do you like?",
+          "why": {
+            "nl": "Vraag: vind jij — zonder t.",
+            "en": "Question: vind jij — no t."
+          }
+        },
+        {
+          "q": "Wij ___ rijst lekker.",
+          "verb": "vinden",
+          "a": [
+            "vinden"
+          ],
+          "en": "We like rice.",
+          "why": {
+            "nl": "wij → vinden",
+            "en": "wij → vinden"
+          }
+        },
+        {
+          "q": "Ayla ___ meestal warm.",
+          "verb": "eten",
+          "a": [
+            "eet"
+          ],
+          "en": "Ayla usually eats a hot meal.",
+          "why": {
+            "nl": "Ayla = zij → eet",
+            "en": "Ayla = she → eet"
+          }
+        },
+        {
+          "q": "Jullie ___ de soep lekker.",
+          "verb": "vinden",
+          "a": [
+            "vinden"
+          ],
+          "en": "You like the soup.",
+          "why": {
+            "nl": "jullie → vinden",
+            "en": "jullie → vinden"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "vind",
+            "kaas",
+            "lekker"
+          ],
+          "a": [
+            "Ik vind kaas lekker."
+          ],
+          "en": "I like cheese."
+        },
+        {
+          "words": [
+            "ik",
+            "eet",
+            "nooit",
+            "vis"
+          ],
+          "a": [
+            "Ik eet nooit vis."
+          ],
+          "en": "I never eat fish."
+        },
+        {
+          "words": [
+            "hij",
+            "drinkt",
+            "meestal",
+            "thee"
+          ],
+          "a": [
+            "Hij drinkt meestal thee."
+          ],
+          "en": "He usually drinks tea."
+        },
+        {
+          "words": [
+            "wat",
+            "vind",
+            "jij",
+            "lekker"
+          ],
+          "a": [
+            "Wat vind jij lekker?"
+          ],
+          "en": "What do you like?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what food you like.",
+          "nl": "Ik vind kip lekker."
+        },
+        {
+          "prompt": "Say what you never eat.",
+          "nl": "Ik eet nooit vis."
+        },
+        {
+          "prompt": "Ask a friend what they like.",
+          "nl": "Wat vind jij lekker?"
+        }
+      ]
+    }
+  ]
+}

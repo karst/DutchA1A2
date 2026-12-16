@@ -1,0 +1,510 @@
+{
+  "id": "t4-14",
+  "number": "4.14",
+  "nl": "Su-per-markt",
+  "en": "Syllables: su-per-markt",
+  "goals": [
+    "Split a word into syllables (lettergrepen)",
+    "Count syllables: één, twee, drie",
+    "See how syllables explain the spelling of long and short vowels"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de lettergreep · de lettergrepen",
+          "en": "the syllable · the syllables",
+          "say": "duh LET-tur-khrayp · duh LET-tur-khray-puh"
+        },
+        {
+          "nl": "het stukje",
+          "en": "the little piece",
+          "say": "ut STUHK-yuh"
+        },
+        {
+          "nl": "verdelen",
+          "en": "to divide · to split",
+          "say": "vur-DAY-luh"
+        },
+        {
+          "nl": "de klinker",
+          "en": "the vowel",
+          "say": "duh KLIN-kur"
+        },
+        {
+          "nl": "de medeklinker",
+          "en": "the consonant",
+          "say": "duh MAY-duh-klin-kur"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een woord in stukjes",
+      "en": "A word in pieces",
+      "paragraphs": [
+        "Every syllable has one vowel sound (a, ee, oe, ui …). Count the vowel sounds and you know the number of syllables. Clap along while you say the word!",
+        "One consonant between two vowels goes to the NEXT syllable: bo-ter, ma-ken, ta-fel.",
+        "Two consonants between vowels: split them: bak-ker, kof-fie, mor-gen.",
+        "This is why spelling works the way it does (3.6): a syllable that ends in a vowel needs only one letter for a long sound — bo-ter, not boo-ter. Bak-ker has a short a, so the k is doubled."
+      ],
+      "table": [
+        [
+          "",
+          ""
+        ],
+        [
+          "één lettergreep",
+          "kaas · sla · pond"
+        ],
+        [
+          "twee lettergrepen",
+          "bo-ter · bak-ker · ap-pel"
+        ],
+        [
+          "drie lettergrepen",
+          "su-per-markt · ver-ko-per · aard-ap-pel"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "su-per-markt",
+          "en": "supermarket (3 syllables)"
+        },
+        {
+          "nl": "bo-ter-ham",
+          "en": "slice of bread (3 syllables)"
+        },
+        {
+          "nl": "bloem-kool",
+          "en": "cauliflower (2 syllables)"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na en klap",
+      "en": "Repeat and clap each syllable",
+      "items": [
+        {
+          "nl": "su-per-markt",
+          "en": "supermarket"
+        },
+        {
+          "nl": "ver-ko-per",
+          "en": "seller"
+        },
+        {
+          "nl": "bo-ter-ham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "aard-ap-pel",
+          "en": "potato"
+        },
+        {
+          "nl": "ap-pel-taart",
+          "en": "apple pie"
+        },
+        {
+          "nl": "ge-zel-lig",
+          "en": "cozy"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoeveel lettergrepen heeft het woord?",
+      "en": "How many syllables does the word have?",
+      "items": [
+        {
+          "q": "kaas",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kaas — 1 lettergreep.",
+            "en": "kaas — 1 syllable."
+          }
+        },
+        {
+          "q": "boter",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "bo-ter — 2 lettergrepen.",
+            "en": "bo-ter — 2 syllables."
+          }
+        },
+        {
+          "q": "ontbijt",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ont-bijt — 2 lettergrepen.",
+            "en": "ont-bijt — 2 syllables."
+          }
+        },
+        {
+          "q": "komkommer",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "kom-kom-mer — 3 lettergrepen.",
+            "en": "kom-kom-mer — 3 syllables."
+          }
+        },
+        {
+          "q": "brood",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "brood — 1 lettergreep.",
+            "en": "brood — 1 syllable."
+          }
+        },
+        {
+          "q": "tomaat",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "to-maat — 2 lettergrepen.",
+            "en": "to-maat — 2 syllables."
+          }
+        },
+        {
+          "q": "citroen",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ci-troen — 2 lettergrepen.",
+            "en": "ci-troen — 2 syllables."
+          }
+        },
+        {
+          "q": "banaan",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ba-naan — 2 lettergrepen.",
+            "en": "ba-naan — 2 syllables."
+          }
+        },
+        {
+          "q": "aardbeien",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "aard-bei-en — 3 lettergrepen.",
+            "en": "aard-bei-en — 3 syllables."
+          }
+        },
+        {
+          "q": "sla",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sla — 1 lettergreep.",
+            "en": "sla — 1 syllable."
+          }
+        },
+        {
+          "q": "lepel",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "le-pel — 2 lettergrepen.",
+            "en": "le-pel — 2 syllables."
+          }
+        },
+        {
+          "q": "goedkoop",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "goed-koop — 2 lettergrepen.",
+            "en": "goed-koop — 2 syllables."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar is de streep?",
+      "en": "Where does the word split?",
+      "items": [
+        {
+          "q": "koffie",
+          "options": [
+            "kof-fie",
+            "ko-ffie",
+            "koff-ie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Twee medeklinkers (ff): kof-fie.",
+            "en": "Two consonants: split them — kof-fie."
+          }
+        },
+        {
+          "q": "maken",
+          "options": [
+            "mak-en",
+            "ma-ken",
+            "m-aken"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Eén medeklinker gaat naar de volgende lettergreep: ma-ken.",
+            "en": "One consonant goes to the next syllable: ma-ken."
+          }
+        },
+        {
+          "q": "winkel",
+          "options": [
+            "wi-nkel",
+            "win-kel",
+            "wink-el"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "n en k: win-kel.",
+            "en": "n and k split: win-kel."
+          }
+        },
+        {
+          "q": "peper",
+          "options": [
+            "pep-er",
+            "pe-per",
+            "pe-pe-r"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Eén p: pe-per.",
+            "en": "One p: pe-per."
+          }
+        },
+        {
+          "q": "lekker",
+          "options": [
+            "lek-ker",
+            "le-kker",
+            "lekk-er"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kk: lek-ker.",
+            "en": "kk: lek-ker."
+          }
+        },
+        {
+          "q": "minuten",
+          "options": [
+            "mi-nu-ten",
+            "min-ut-en",
+            "mi-nut-en"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mi-nu-ten: elke keer één medeklinker.",
+            "en": "One consonant each time: mi-nu-ten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Eén of twee letters?",
+      "en": "One or two letters?",
+      "items": [
+        {
+          "q": "bo-ter: de o is lang. Schrijf je o of oo?",
+          "options": [
+            "boter",
+            "booter"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Lang + einde van de lettergreep: één o.",
+            "en": "Long vowel at the end of a syllable: one o."
+          }
+        },
+        {
+          "q": "ba-na-nen: schrijf je bananen of baanaanen?",
+          "options": [
+            "bananen",
+            "baanaanen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Elke a aan het eind van een lettergreep: één a.",
+            "en": "One a at the end of each syllable."
+          }
+        },
+        {
+          "q": "De a in 'bakker' is kort. Schrijf je bakker of baker?",
+          "options": [
+            "bakker",
+            "baker"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kort: dubbele medeklinker (kk).",
+            "en": "Short: double the consonant (kk)."
+          }
+        },
+        {
+          "q": "ap-pel: de a is kort. Schrijf je appel of apel?",
+          "options": [
+            "appel",
+            "apel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kort: pp.",
+            "en": "Short: pp."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Hoeveel lettergrepen hoor je?",
+      "en": "How many syllables do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "bloemkool",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vlees",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "boodschappen",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "verkoper",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "wortel",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "supermarkt",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say 'supermarkt' and clap the syllables.",
+          "nl": "su-per-markt"
+        },
+        {
+          "prompt": "Say 'boterham' slowly, piece by piece.",
+          "nl": "bo-ter-ham"
+        },
+        {
+          "prompt": "Say 'appeltaart' and clap.",
+          "nl": "ap-pel-taart"
+        }
+      ]
+    }
+  ]
+}

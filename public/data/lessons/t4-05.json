@@ -1,0 +1,512 @@
+{
+  "id": "t4-05",
+  "number": "4.5",
+  "nl": "Aan tafel!",
+  "en": "Dinner's ready!",
+  "goals": [
+    "Name what's on the table: het bord, het mes, de vork, de lepel, het glas",
+    "Say what people say at dinner: Aan tafel! Eet smakelijk!",
+    "Use roepen, zetten, op and allemaal"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "Aan tafel!",
+          "en": "Dinner's ready! · Come to the table!",
+          "say": "ahn TAAH-ful"
+        },
+        {
+          "nl": "het eten",
+          "en": "the food · the meal",
+          "say": "ut AY-tuh"
+        },
+        {
+          "nl": "roepen · ik roep",
+          "en": "to call (out) · I call",
+          "say": "ROO-puh · ik ROOP"
+        },
+        {
+          "nl": "zetten · ik zet",
+          "en": "to put (standing up) · I put",
+          "say": "ZET-tuh · ik ZET"
+        },
+        {
+          "nl": "het bord · de borden",
+          "en": "the plate · the plates",
+          "say": "ut BORT · duh BOR-duh"
+        },
+        {
+          "nl": "het mes",
+          "en": "the knife",
+          "say": "ut MES"
+        },
+        {
+          "nl": "de vork",
+          "en": "the fork",
+          "say": "duh VORK"
+        },
+        {
+          "nl": "de lepel",
+          "en": "the spoon",
+          "say": "duh LAY-pul"
+        },
+        {
+          "nl": "het glas",
+          "en": "the glass",
+          "say": "ut KHLAHS"
+        },
+        {
+          "nl": "Eet smakelijk!",
+          "en": "Enjoy your meal!",
+          "say": "AYT SMAAH-kuh-luk"
+        },
+        {
+          "nl": "op",
+          "en": "finished · all gone",
+          "say": "OP",
+          "note": "Het eten is op = the food is all gone"
+        },
+        {
+          "nl": "allemaal",
+          "en": "all · everyone",
+          "say": "AHL-luh-maahl"
+        },
+        {
+          "nl": "het ijs · het ijsje",
+          "en": "the ice cream · the ice-cream cone",
+          "say": "ut EYS · ut EYS-yuh"
+        },
+        {
+          "nl": "krijgen · ik krijg",
+          "en": "to get · I get",
+          "say": "KREY-khuh · ik KREYKH"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Eten bij Vera",
+      "en": "Dinner at Vera's",
+      "lines": [
+        {
+          "nl": "Vera roept de kinderen: 'Aan tafel! Het eten is klaar!'",
+          "en": "Vera calls the children: 'Dinner's ready!'"
+        },
+        {
+          "nl": "Jop zet de borden op tafel.",
+          "en": "Jop puts the plates on the table."
+        },
+        {
+          "nl": "Zijn zus Ruby legt de messen en de vorken op tafel.",
+          "en": "His sister Ruby puts the knives and forks on the table."
+        },
+        {
+          "nl": "Vera zet de pannen op tafel.",
+          "en": "Vera puts the pots on the table."
+        },
+        {
+          "nl": "Ze hebben allemaal een glas water.",
+          "en": "They all have a glass of water."
+        },
+        {
+          "nl": "'Eet smakelijk!'",
+          "en": "'Enjoy your meal!'"
+        },
+        {
+          "nl": "Ze eten rijst, kip en groente.",
+          "en": "They eat rice, chicken and vegetables."
+        },
+        {
+          "nl": "Het eten is lekker. Na tien minuten is alles op.",
+          "en": "The food is delicious. After ten minutes everything is gone."
+        },
+        {
+          "nl": "Jop en Ruby krijgen een ijsje. Dat eten ze met een lepel.",
+          "en": "Jop and Ruby get some ice cream. They eat it with a spoon."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Eet smakelijk!",
+      "en": "Table manners",
+      "paragraphs": [
+        "Before you start, everyone says Eet smakelijk! (or just Smakelijk!). Wait until it's been said.",
+        "zetten for things that will stand (borden, pannen, glazen): Ik zet de borden op tafel. Things that lie flat (messen, vorken) are leggen — like liggen in 3.12.",
+        "Het eten is op = the food is all gone (eaten up). Op is a little word with many jobs!",
+        "Dutch people keep the knife in the right hand and the fork in the left the whole meal — no switching like in the US.",
+        "allemaal = all of them / everybody: Ze hebben allemaal een glas."
+      ],
+      "examples": [
+        {
+          "nl": "Aan tafel!",
+          "en": "Dinner's ready!"
+        },
+        {
+          "nl": "Ik zet de glazen op tafel.",
+          "en": "I put the glasses on the table."
+        },
+        {
+          "nl": "De soep is op.",
+          "en": "The soup is all gone."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Vera roept de kinderen.",
+          "a": true,
+          "en": "Vera calls the children.",
+          "why": {
+            "nl": "Ja: 'Aan tafel!'",
+            "en": "Yes: 'Dinner's ready!'"
+          }
+        },
+        {
+          "q": "Ruby zet de borden op tafel.",
+          "a": false,
+          "en": "Ruby puts the plates on the table.",
+          "why": {
+            "nl": "Nee, Jop zet de borden op tafel. Ruby legt de messen en vorken neer.",
+            "en": "No, Jop does the plates; Ruby the knives and forks."
+          }
+        },
+        {
+          "q": "Ze drinken melk.",
+          "a": false,
+          "en": "They drink milk.",
+          "why": {
+            "nl": "Nee, ze hebben allemaal een glas water.",
+            "en": "No, they all have water."
+          }
+        },
+        {
+          "q": "Ze eten rijst met kip.",
+          "a": true,
+          "en": "They eat rice with chicken.",
+          "why": {
+            "nl": "Ja, rijst, kip en groente.",
+            "en": "Yes, rice, chicken and vegetables."
+          }
+        },
+        {
+          "q": "Na het eten krijgen de kinderen een ijsje.",
+          "a": true,
+          "en": "After dinner the children get ice cream.",
+          "why": {
+            "nl": "Ja, ze eten het met een lepel.",
+            "en": "Yes, with a spoon."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het bord",
+          "the plate"
+        ],
+        [
+          "het mes",
+          "the knife"
+        ],
+        [
+          "de vork",
+          "the fork"
+        ],
+        [
+          "de lepel",
+          "the spoon"
+        ],
+        [
+          "het glas",
+          "the glass"
+        ],
+        [
+          "het ijs",
+          "the ice cream"
+        ],
+        [
+          "allemaal",
+          "all"
+        ],
+        [
+          "roepen",
+          "to call out"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Soep eet je met een ___.",
+          "options": [
+            "lepel",
+            "vork",
+            "mes"
+          ],
+          "a": 0,
+          "en": "You eat soup with a spoon.",
+          "why": {
+            "nl": "Soep: met een lepel.",
+            "en": "Soup: a spoon."
+          }
+        },
+        {
+          "q": "Vlees snijd je met een ___.",
+          "options": [
+            "mes",
+            "glas",
+            "lepel"
+          ],
+          "a": 0,
+          "en": "You cut meat with a knife.",
+          "why": {
+            "nl": "Snijden: met een mes.",
+            "en": "Cutting: a knife."
+          }
+        },
+        {
+          "q": "Ik drink water uit een ___.",
+          "options": [
+            "glas",
+            "bord",
+            "vork"
+          ],
+          "a": 0,
+          "en": "I drink water from a glass.",
+          "why": {
+            "nl": "Drinken: uit een glas.",
+            "en": "Drinking: a glass."
+          }
+        },
+        {
+          "q": "Het eten is klaar. ___!",
+          "options": [
+            "Eet smakelijk",
+            "Tot ziens",
+            "Goedemorgen"
+          ],
+          "a": 0,
+          "en": "The food is ready. Enjoy your meal!",
+          "why": {
+            "nl": "Voor het eten zeg je: Eet smakelijk!",
+            "en": "Before eating: Eet smakelijk!"
+          }
+        },
+        {
+          "q": "Er is geen soep meer. De soep is ___.",
+          "options": [
+            "op",
+            "warm",
+            "allemaal"
+          ],
+          "a": 0,
+          "en": "There's no more soup. The soup is all gone.",
+          "why": {
+            "nl": "op = alles is weg.",
+            "en": "op = all gone."
+          }
+        },
+        {
+          "q": "Papa ___: 'Aan tafel!'",
+          "options": [
+            "roept",
+            "zet",
+            "krijgt"
+          ],
+          "a": 0,
+          "en": "Dad calls out: 'Dinner's ready!'",
+          "why": {
+            "nl": "Hij roept de kinderen.",
+            "en": "He calls the children."
+          }
+        },
+        {
+          "q": "Ik ___ de borden op tafel.",
+          "options": [
+            "zet",
+            "roep",
+            "eet"
+          ],
+          "a": 0,
+          "en": "I put the plates on the table.",
+          "why": {
+            "nl": "zetten = rechtop neerzetten.",
+            "en": "zetten = put down (standing)."
+          }
+        },
+        {
+          "q": "Wij hebben ___ een lepel.",
+          "options": [
+            "allemaal",
+            "op",
+            "klaar"
+          ],
+          "a": 0,
+          "en": "We all have a spoon.",
+          "why": {
+            "nl": "allemaal = iedereen.",
+            "en": "allemaal = all of us."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de kinderen.",
+          "verb": "roepen",
+          "a": [
+            "roep"
+          ],
+          "en": "I call the children.",
+          "why": {
+            "nl": "ik → roep",
+            "en": "ik → roep"
+          }
+        },
+        {
+          "q": "Mama ___ de pan op tafel.",
+          "verb": "zetten",
+          "a": [
+            "zet"
+          ],
+          "en": "Mom puts the pot on the table.",
+          "why": {
+            "nl": "mama = zij → zet (geen tt!)",
+            "en": "mom = she → zet: no tt at the end!"
+          }
+        },
+        {
+          "q": "Wij ___ een ijsje.",
+          "verb": "krijgen",
+          "a": [
+            "krijgen"
+          ],
+          "en": "We get an ice cream.",
+          "why": {
+            "nl": "wij → krijgen",
+            "en": "wij → krijgen"
+          }
+        },
+        {
+          "q": "Jij ___ de glazen op tafel.",
+          "verb": "zetten",
+          "a": [
+            "zet"
+          ],
+          "en": "You put the glasses on the table.",
+          "why": {
+            "nl": "jij → zet + t = zet",
+            "en": "jij → zet: no tt"
+          }
+        },
+        {
+          "q": "Hij ___ een groot bord.",
+          "verb": "krijgen",
+          "a": [
+            "krijgt"
+          ],
+          "en": "He gets a big plate.",
+          "why": {
+            "nl": "hij → krijg + t",
+            "en": "he → krijg + t"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "het",
+            "eten",
+            "is",
+            "klaar"
+          ],
+          "a": [
+            "Het eten is klaar."
+          ],
+          "en": "The food is ready."
+        },
+        {
+          "words": [
+            "ik",
+            "zet",
+            "de",
+            "borden",
+            "op",
+            "tafel"
+          ],
+          "a": [
+            "Ik zet de borden op tafel."
+          ],
+          "en": "I put the plates on the table."
+        },
+        {
+          "words": [
+            "ze",
+            "eten",
+            "soep",
+            "met",
+            "een",
+            "lepel"
+          ],
+          "a": [
+            "Ze eten soep met een lepel."
+          ],
+          "en": "They eat soup with a spoon."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Call everyone to the table.",
+          "nl": "Aan tafel!"
+        },
+        {
+          "prompt": "Wish everyone a good meal.",
+          "nl": "Eet smakelijk!"
+        },
+        {
+          "prompt": "Ask for a spoon.",
+          "nl": "Mag ik een lepel?"
+        }
+      ]
+    }
+  ]
+}

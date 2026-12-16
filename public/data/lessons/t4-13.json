@@ -1,0 +1,525 @@
+{
+  "id": "t4-13",
+  "number": "4.13",
+  "nl": "Van € 1,50 voor € 0,99!",
+  "en": "Was €1.50, now €0.99!",
+  "goals": [
+    "Read a supermarket ad: van … voor …, gratis, 1 + 1 gratis",
+    "Name fruit and vegetables: de banaan, de peer, de sinaasappel, de druif …",
+    "Compare prices: Wat is goedkoper?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het fruit",
+          "en": "fruit",
+          "say": "ut FROWT"
+        },
+        {
+          "nl": "de banaan · de bananen",
+          "en": "the banana · the bananas",
+          "say": "duh bah-NAAHN · duh bah-NAAH-nuh"
+        },
+        {
+          "nl": "de peer · de peren",
+          "en": "the pear · the pears",
+          "say": "duh PAYR · duh PAY-ruh"
+        },
+        {
+          "nl": "de sinaasappel · de sinaasappels",
+          "en": "the orange · the oranges",
+          "say": "duh SEE-naahs-ahp-pul · duh SEE-naahs-ahp-puls"
+        },
+        {
+          "nl": "de citroen · de citroenen",
+          "en": "the lemon · the lemons",
+          "say": "duh see-TROON · duh see-TROO-nuh"
+        },
+        {
+          "nl": "de druif · de druiven",
+          "en": "the grape · the grapes",
+          "say": "duh DROWF · duh DROW-vuh"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "the cucumber",
+          "say": "duh kom-KOM-mur"
+        },
+        {
+          "nl": "de sla",
+          "en": "the lettuce",
+          "say": "duh SLAAH"
+        },
+        {
+          "nl": "de boon · de bonen",
+          "en": "the bean · the beans",
+          "say": "duh BOHN · duh BOH-nuh"
+        },
+        {
+          "nl": "de zak",
+          "en": "the bag (plastic, paper)",
+          "say": "duh ZAHK"
+        },
+        {
+          "nl": "in de aanbieding",
+          "en": "on sale",
+          "say": "in duh AAHN-bee-ding"
+        },
+        {
+          "nl": "gratis",
+          "en": "free (no money)",
+          "say": "KHRAAH-tis"
+        },
+        {
+          "nl": "alle",
+          "en": "all",
+          "say": "AHL-luh"
+        },
+        {
+          "nl": "de soort · de soorten",
+          "en": "the kind · the kinds",
+          "say": "duh SOHRT · duh SOHR-tuh"
+        },
+        {
+          "nl": "van … voor …",
+          "en": "was … now …",
+          "say": "fahn … fohr …"
+        },
+        {
+          "nl": "goedkoop",
+          "en": "cheap",
+          "say": "khoot-KOHP"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De folder van De Fruitkraam",
+      "en": "The ad from De Fruitkraam (a made-up shop)",
+      "paragraphs": [
+        "Van € 1,89 voor € 1,29 = it was € 1,89, now it's € 1,29. That's how every Dutch ad shows a sale.",
+        "1 + 1 gratis = buy one, get one free: the second one costs € 0,00. Gratis = free of charge (vrij is free as in freedom).",
+        "Druiven: alle soorten = all kinds of grapes, green and red.",
+        "Plurals again: banaan → bananen (aa → a, like wonen), druif → druiven (f → v, like 3.11), peer → peren."
+      ],
+      "table": [
+        [
+          "",
+          "van",
+          "voor"
+        ],
+        [
+          "bananen · 1 kg",
+          "€ 1,89",
+          "€ 1,29"
+        ],
+        [
+          "peren · 1 kg",
+          "€ 2,49",
+          "€ 1,99"
+        ],
+        [
+          "sinaasappels · 2 kg",
+          "€ 3,29",
+          "€ 2,49"
+        ],
+        [
+          "citroenen · 4 stuks",
+          "€ 1,49",
+          "€ 0,99"
+        ],
+        [
+          "druiven · 500 g",
+          "€ 2,79",
+          "€ 2,19"
+        ],
+        [
+          "wortels · 1 kg",
+          "€ 1,19",
+          "€ 0,89"
+        ],
+        [
+          "sla · 1 stuk",
+          "€ 1,29",
+          "€ 0,99"
+        ],
+        [
+          "komkommer",
+          "",
+          "€ 0,79 · 1 + 1 gratis"
+        ],
+        [
+          "aardappels · zak 3 kg",
+          "",
+          "€ 2,99"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Wat kopen we?",
+      "en": "What shall we buy?",
+      "lines": [
+        {
+          "who": "Nina",
+          "nl": "Kijk, de folder! Bananen zijn in de aanbieding.",
+          "en": "Look, the ad! Bananas are on sale."
+        },
+        {
+          "who": "Bas",
+          "nl": "Hoeveel kosten ze?",
+          "en": "How much are they?"
+        },
+        {
+          "who": "Nina",
+          "nl": "Van € 1,89 voor € 1,29.",
+          "en": "Was one eighty-nine, now one twenty-nine."
+        },
+        {
+          "who": "Bas",
+          "nl": "Goedkoop! En de komkommers: één plus één gratis.",
+          "en": "Cheap! And the cucumbers: buy one, get one free."
+        },
+        {
+          "who": "Nina",
+          "nl": "Dan nemen we twee komkommers en betalen we er één.",
+          "en": "Then we take two cucumbers and pay for one."
+        },
+        {
+          "who": "Bas",
+          "nl": "Druiven vind ik lekker. Alle soorten zijn in de aanbieding.",
+          "en": "I like grapes. All kinds are on sale."
+        },
+        {
+          "who": "Nina",
+          "nl": "Oké, een pond druiven. En sinaasappels?",
+          "en": "Okay, a pound of grapes. And oranges?"
+        },
+        {
+          "who": "Bas",
+          "nl": "Nee, we hebben nog genoeg.",
+          "en": "No, we still have enough."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Lees de folder",
+      "en": "Read the ad",
+      "items": [
+        {
+          "q": "Hoeveel kost een kilo bananen nu?",
+          "options": [
+            "€ 1,89",
+            "€ 1,29",
+            "€ 0,99"
+          ],
+          "a": 1,
+          "en": "How much is a kilo of bananas now?",
+          "why": {
+            "nl": "Van € 1,89 voor € 1,29: nu € 1,29.",
+            "en": "Now €1.29."
+          }
+        },
+        {
+          "q": "Hoeveel kost de tweede komkommer?",
+          "options": [
+            "€ 0,79",
+            "€ 0,00",
+            "€ 1,58"
+          ],
+          "a": 1,
+          "en": "How much is the second cucumber?",
+          "why": {
+            "nl": "1 + 1 gratis: de tweede is gratis.",
+            "en": "Buy one, get one free."
+          }
+        },
+        {
+          "q": "Hoeveel citroenen krijg je voor € 0,99?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "a": 2,
+          "en": "How many lemons do you get for €0.99?",
+          "why": {
+            "nl": "4 stuks voor € 0,99.",
+            "en": "Four for €0.99."
+          }
+        },
+        {
+          "q": "Hoeveel kilo is de zak aardappels?",
+          "options": [
+            "1 kilo",
+            "3 kilo",
+            "5 kilo"
+          ],
+          "a": 1,
+          "en": "How many kilos is the bag of potatoes?",
+          "why": {
+            "nl": "Een zak van 3 kilo.",
+            "en": "A 3-kilo bag."
+          }
+        },
+        {
+          "q": "Wat kost meer: 1 kilo peren of 1 kilo bananen?",
+          "options": [
+            "de peren",
+            "de bananen"
+          ],
+          "a": 0,
+          "en": "What costs more: a kilo of pears or a kilo of bananas?",
+          "why": {
+            "nl": "Peren € 1,99, bananen € 1,29.",
+            "en": "Pears €1.99, bananas €1.29."
+          }
+        },
+        {
+          "q": "Wat kost minder: een sla of 500 gram druiven?",
+          "options": [
+            "de sla",
+            "de druiven"
+          ],
+          "a": 0,
+          "en": "What costs less: a head of lettuce or 500 g of grapes?",
+          "why": {
+            "nl": "Sla € 0,99, druiven € 2,19.",
+            "en": "Lettuce €0.99, grapes €2.19."
+          }
+        },
+        {
+          "q": "Welke druiven zijn in de aanbieding?",
+          "options": [
+            "alleen groene",
+            "alleen rode",
+            "alle soorten"
+          ],
+          "a": 2,
+          "en": "Which grapes are on sale?",
+          "why": {
+            "nl": "Alle soorten druiven.",
+            "en": "All kinds."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de banaan",
+          "the banana"
+        ],
+        [
+          "de peer",
+          "the pear"
+        ],
+        [
+          "de sinaasappel",
+          "the orange"
+        ],
+        [
+          "de citroen",
+          "the lemon"
+        ],
+        [
+          "de druiven",
+          "the grapes"
+        ],
+        [
+          "de komkommer",
+          "the cucumber"
+        ],
+        [
+          "de sla",
+          "the lettuce"
+        ],
+        [
+          "de bonen",
+          "the beans"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past niet?",
+      "en": "Which word doesn't fit?",
+      "items": [
+        {
+          "options": [
+            "de banaan",
+            "de peer",
+            "de citroen",
+            "de stoel"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Een stoel is geen fruit.",
+            "en": "A chair isn't fruit."
+          }
+        },
+        {
+          "options": [
+            "de sla",
+            "de wortel",
+            "de bonen",
+            "de euro"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "De euro is geld, geen groente.",
+            "en": "The euro is money, not a vegetable."
+          }
+        },
+        {
+          "options": [
+            "gratis",
+            "goedkoop",
+            "in de aanbieding",
+            "de zak"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Een zak is een ding, geen prijs.",
+            "en": "A bag is a thing, not a price."
+          }
+        },
+        {
+          "options": [
+            "de druiven",
+            "de sinaasappels",
+            "de bananen",
+            "de lepels"
+          ],
+          "a": 3,
+          "why": {
+            "nl": "Lepels eet je niet!",
+            "en": "You don't eat spoons!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent bijna hetzelfde?",
+      "en": "What means almost the same?",
+      "items": [
+        {
+          "q": "De tweede komkommer is gratis.",
+          "options": [
+            "De tweede komkommer kost € 0,-.",
+            "De tweede komkommer kost € 1,-."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gratis = € 0,-.",
+            "en": "free = €0."
+          }
+        },
+        {
+          "q": "Ik koop twee soorten brood.",
+          "options": [
+            "Ik koop twee verschillende broden.",
+            "Ik koop twee bruine broden."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "twee soorten = twee verschillende.",
+            "en": "two kinds = two different ones."
+          }
+        },
+        {
+          "q": "Ik koop fruit.",
+          "options": [
+            "Ik koop peren.",
+            "Ik koop bonen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Peren zijn fruit; bonen zijn groente.",
+            "en": "Pears are fruit; beans are vegetables."
+          }
+        },
+        {
+          "q": "Alle druiven kosten € 1,99.",
+          "options": [
+            "De groene en de rode druiven kosten € 1,99.",
+            "Alleen de rode druiven kosten € 1,99."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "alle = allemaal.",
+            "en": "all = all of them."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "peren",
+          "hint": "pears"
+        },
+        {
+          "a": "bananen",
+          "hint": "bananas"
+        },
+        {
+          "a": "bonen",
+          "hint": "beans"
+        },
+        {
+          "a": "fruit",
+          "hint": "fruit"
+        },
+        {
+          "a": "citroen",
+          "hint": "lemon"
+        },
+        {
+          "a": "wortels",
+          "hint": "carrots"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: The bananas are cheap.",
+          "nl": "De bananen zijn goedkoop."
+        },
+        {
+          "prompt": "Say: Buy one, get one free!",
+          "nl": "Eén plus één gratis!"
+        },
+        {
+          "prompt": "Say: I like grapes.",
+          "nl": "Ik vind druiven lekker."
+        }
+      ]
+    }
+  ]
+}

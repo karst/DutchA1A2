@@ -1,0 +1,502 @@
+{
+  "id": "t4-09",
+  "number": "4.9",
+  "nl": "Appeltaart maken",
+  "en": "Making apple pie",
+  "goals": [
+    "Talk about amounts: genoeg, meer, minder, de gram",
+    "Use aan and uit: De oven is aan",
+    "Say something silly happened: Dom!"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de taart",
+          "en": "the cake · the pie",
+          "say": "duh TAAHRT"
+        },
+        {
+          "nl": "de appeltaart",
+          "en": "the apple pie",
+          "say": "duh AHP-pul-taahrt"
+        },
+        {
+          "nl": "de gram",
+          "en": "the gram",
+          "say": "duh KHRAHM"
+        },
+        {
+          "nl": "het ei · de eieren",
+          "en": "the egg · the eggs",
+          "say": "ut EY · duh EY-uh-ruh"
+        },
+        {
+          "nl": "de oven",
+          "en": "the oven",
+          "say": "duh OH-vuh"
+        },
+        {
+          "nl": "aan",
+          "en": "on",
+          "say": "AAHN"
+        },
+        {
+          "nl": "uit",
+          "en": "off · out",
+          "say": "OWT"
+        },
+        {
+          "nl": "koud",
+          "en": "cold",
+          "say": "KOWT"
+        },
+        {
+          "nl": "genoeg",
+          "en": "enough",
+          "say": "khuh-NOOKH"
+        },
+        {
+          "nl": "meer",
+          "en": "more",
+          "say": "MAYR"
+        },
+        {
+          "nl": "minder",
+          "en": "less · fewer",
+          "say": "MIN-dur"
+        },
+        {
+          "nl": "oké",
+          "en": "okay",
+          "say": "oh-KAY"
+        },
+        {
+          "nl": "dom",
+          "en": "stupid · silly",
+          "say": "DOM"
+        },
+        {
+          "nl": "de graad · de graden",
+          "en": "the degree · the degrees",
+          "say": "duh KHRAAHT · duh KHRAAH-duh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een taart voor mama",
+      "en": "A cake for Mom",
+      "lines": [
+        {
+          "who": "Hugo",
+          "nl": "Mama is morgen jarig. Zullen we een appeltaart maken?",
+          "en": "Mom's birthday is tomorrow. Shall we make an apple pie?"
+        },
+        {
+          "who": "Nina",
+          "nl": "Leuk! Hebben we genoeg appels?",
+          "en": "Fun! Do we have enough apples?"
+        },
+        {
+          "who": "Hugo",
+          "nl": "We hebben zes appels. Dat is genoeg.",
+          "en": "We have six apples. That's enough."
+        },
+        {
+          "who": "Nina",
+          "nl": "En boter? We hebben tweehonderd gram nodig.",
+          "en": "And butter? We need two hundred grams."
+        },
+        {
+          "who": "Hugo",
+          "nl": "Er is maar honderd gram. Ik koop meer boter.",
+          "en": "There's only a hundred grams. I'll buy more butter."
+        },
+        {
+          "who": "Nina",
+          "nl": "Suiker hebben we wel. Driehonderd gram. Dat is te veel: we nemen minder.",
+          "en": "We do have sugar. Three hundred grams. That's too much: we'll use less."
+        },
+        {
+          "who": "Hugo",
+          "nl": "En één ei. Oké!",
+          "en": "And one egg. Okay!"
+        },
+        {
+          "who": "Nina",
+          "nl": "Is de oven aan?",
+          "en": "Is the oven on?"
+        },
+        {
+          "who": "Hugo",
+          "nl": "Nee, hij is uit … en koud. Dom!",
+          "en": "No, it's off … and cold. Silly me!"
+        },
+        {
+          "who": "Nina",
+          "nl": "Zet hem maar aan: honderdvijfenzeventig graden.",
+          "en": "Go ahead and turn it on: a hundred and seventy-five degrees."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Meer, minder, genoeg — en graden",
+      "en": "More, less, enough — and degrees",
+      "paragraphs": [
+        "genoeg = enough · meer = more · minder = less. Ik wil meer koffie. Neem minder suiker. Is het genoeg?",
+        "aan = on, uit = off: De oven is aan. De lamp is uit. Zet de oven aan = Turn the oven on.",
+        "The Netherlands uses grams and degrees Celsius. 100 grams is about 3.5 ounces. 175 °C (honderdvijfenzeventig graden) is about 350 °F — a normal oven for cakes.",
+        "Dom! = Stupid! — said about yourself after a silly mistake it's friendly. About someone else it's rude.",
+        "Appeltaart is a Dutch classic: deep, with lots of apple and cinnamon (kaneel), eaten with whipped cream (slagroom)."
+      ],
+      "examples": [
+        {
+          "nl": "We hebben genoeg appels.",
+          "en": "We have enough apples."
+        },
+        {
+          "nl": "Ik wil minder suiker.",
+          "en": "I want less sugar."
+        },
+        {
+          "nl": "De oven is aan.",
+          "en": "The oven is on."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De moeder van Hugo is morgen jarig.",
+          "a": true,
+          "en": "Hugo's mother has her birthday tomorrow.",
+          "why": {
+            "nl": "Ja: 'Mama is morgen jarig.'",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze hebben niet genoeg appels.",
+          "a": false,
+          "en": "They don't have enough apples.",
+          "why": {
+            "nl": "Nee, zes appels is genoeg.",
+            "en": "No, six apples is enough."
+          }
+        },
+        {
+          "q": "Ze hebben genoeg boter.",
+          "a": false,
+          "en": "They have enough butter.",
+          "why": {
+            "nl": "Nee, ze hebben 100 gram en ze hebben 200 gram nodig.",
+            "en": "No: 100 g, but they need 200 g."
+          }
+        },
+        {
+          "q": "Ze nemen minder suiker.",
+          "a": true,
+          "en": "They use less sugar.",
+          "why": {
+            "nl": "Ja, 300 gram is te veel.",
+            "en": "Yes, 300 g is too much."
+          }
+        },
+        {
+          "q": "De oven is aan.",
+          "a": false,
+          "en": "The oven is on.",
+          "why": {
+            "nl": "Nee, de oven is uit en koud.",
+            "en": "No, it's off and cold."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik heb 500 gram kip. Ik wil 750 gram. Ik wil …",
+          "options": [
+            "meer",
+            "minder",
+            "genoeg"
+          ],
+          "a": 0,
+          "en": "I have 500 g of chicken. I want 750 g. I want …",
+          "why": {
+            "nl": "750 is meer dan 500.",
+            "en": "750 is more than 500."
+          }
+        },
+        {
+          "q": "Wil je nog koffie? — Nee, dank je. Ik heb …",
+          "options": [
+            "genoeg",
+            "meer",
+            "koud"
+          ],
+          "a": 0,
+          "en": "More coffee? — No thanks. I have …",
+          "why": {
+            "nl": "Ik heb genoeg = I have enough.",
+            "en": "enough = genoeg."
+          }
+        },
+        {
+          "q": "Dit is 600 gram vis. Ik wil 400 gram. Ik wil …",
+          "options": [
+            "minder",
+            "meer",
+            "aan"
+          ],
+          "a": 0,
+          "en": "This is 600 g of fish. I want 400 g. I want …",
+          "why": {
+            "nl": "400 is minder dan 600.",
+            "en": "400 is less than 600."
+          }
+        },
+        {
+          "q": "Het is donker. Doe de lamp …",
+          "options": [
+            "aan",
+            "uit",
+            "koud"
+          ],
+          "a": 0,
+          "en": "It's dark. Turn the lamp …",
+          "why": {
+            "nl": "Donker → lamp aan.",
+            "en": "Dark → lamp on."
+          }
+        },
+        {
+          "q": "We gaan slapen. Doe de tv …",
+          "options": [
+            "uit",
+            "aan",
+            "meer"
+          ],
+          "a": 0,
+          "en": "We're going to sleep. Turn the TV …",
+          "why": {
+            "nl": "Slapen → tv uit.",
+            "en": "Sleep → TV off."
+          }
+        },
+        {
+          "q": "IJs is …",
+          "options": [
+            "koud",
+            "warm",
+            "aan"
+          ],
+          "a": 0,
+          "en": "Ice cream is …",
+          "why": {
+            "nl": "IJs is koud.",
+            "en": "Ice cream is cold."
+          }
+        },
+        {
+          "q": "Ik ben mijn sleutel weer vergeten. …!",
+          "options": [
+            "Dom",
+            "Genoeg",
+            "Oké"
+          ],
+          "a": 0,
+          "en": "I forgot my key again. …!",
+          "why": {
+            "nl": "Een domme fout: Dom!",
+            "en": "A silly mistake: Dom!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het tegenovergestelde?",
+      "en": "What's the opposite?",
+      "items": [
+        {
+          "q": "aan",
+          "options": [
+            "uit",
+            "koud",
+            "op"
+          ],
+          "a": 0,
+          "en": "on",
+          "why": {
+            "nl": "aan – uit",
+            "en": "on – off"
+          }
+        },
+        {
+          "q": "meer",
+          "options": [
+            "minder",
+            "genoeg",
+            "dom"
+          ],
+          "a": 0,
+          "en": "more",
+          "why": {
+            "nl": "meer – minder",
+            "en": "more – less"
+          }
+        },
+        {
+          "q": "warm",
+          "options": [
+            "koud",
+            "uit",
+            "klein"
+          ],
+          "a": 0,
+          "en": "hot",
+          "why": {
+            "nl": "warm – koud",
+            "en": "hot – cold"
+          }
+        },
+        {
+          "q": "groot",
+          "options": [
+            "klein",
+            "minder",
+            "uit"
+          ],
+          "a": 0,
+          "en": "big",
+          "why": {
+            "nl": "groot – klein",
+            "en": "big – small"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de taart",
+          "the cake"
+        ],
+        [
+          "het ei",
+          "the egg"
+        ],
+        [
+          "de oven",
+          "the oven"
+        ],
+        [
+          "de gram",
+          "the gram"
+        ],
+        [
+          "genoeg",
+          "enough"
+        ],
+        [
+          "meer",
+          "more"
+        ],
+        [
+          "minder",
+          "less"
+        ],
+        [
+          "koud",
+          "cold"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "we",
+            "hebben",
+            "genoeg",
+            "appels"
+          ],
+          "a": [
+            "We hebben genoeg appels."
+          ],
+          "en": "We have enough apples."
+        },
+        {
+          "words": [
+            "de",
+            "oven",
+            "is",
+            "aan"
+          ],
+          "a": [
+            "De oven is aan."
+          ],
+          "en": "The oven is on."
+        },
+        {
+          "words": [
+            "ik",
+            "wil",
+            "minder",
+            "suiker"
+          ],
+          "a": [
+            "Ik wil minder suiker."
+          ],
+          "en": "I want less sugar."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask: Do we have enough eggs?",
+          "nl": "Hebben we genoeg eieren?"
+        },
+        {
+          "prompt": "Say: I want more cake.",
+          "nl": "Ik wil meer taart."
+        },
+        {
+          "prompt": "Say: The oven is off.",
+          "nl": "De oven is uit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "id": "t4-12",
+  "number": "4.12",
+  "nl": "Op de markt",
+  "en": "At the market",
+  "goals": [
+    "Buy something at the market: Mag ik een pond …, alstublieft?",
+    "Know Dutch weights: de kilo, het pond, het ons",
+    "Understand the seller: Anders nog iets? U krijgt … terug."
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de verkoper",
+          "en": "the seller · the salesperson",
+          "say": "duh vur-KOH-pur"
+        },
+        {
+          "nl": "Kan ik u helpen?",
+          "en": "Can I help you?",
+          "say": "KAHN ik ew HEL-puh"
+        },
+        {
+          "nl": "de kilo",
+          "en": "the kilo",
+          "say": "duh KEE-loh"
+        },
+        {
+          "nl": "het pond",
+          "en": "the pound (500 g)",
+          "say": "ut PONT"
+        },
+        {
+          "nl": "het ons",
+          "en": "100 grams",
+          "say": "ut ONS"
+        },
+        {
+          "nl": "de helft",
+          "en": "the half",
+          "say": "duh HELFT"
+        },
+        {
+          "nl": "per",
+          "en": "per · a",
+          "say": "PER"
+        },
+        {
+          "nl": "duur",
+          "en": "expensive",
+          "say": "DEWR"
+        },
+        {
+          "nl": "de aardbei · de aardbeien",
+          "en": "the strawberry · the strawberries",
+          "say": "duh AAHRT-bey · duh AAHRT-bey-uh"
+        },
+        {
+          "nl": "jong · oud",
+          "en": "young · old (cheese: mild · aged)",
+          "say": "YONG · OWT"
+        },
+        {
+          "nl": "Anders nog iets?",
+          "en": "Anything else?",
+          "say": "AHN-durs nokh EETS"
+        },
+        {
+          "nl": "terug",
+          "en": "back",
+          "say": "tuh-RUHKH"
+        },
+        {
+          "nl": "U krijgt … terug.",
+          "en": "Here's … change.",
+          "say": "ew KREYKHT … tuh-RUHKH"
+        },
+        {
+          "nl": "Fijne dag!",
+          "en": "Have a nice day!",
+          "say": "FEY-nuh DAHKH"
+        },
+        {
+          "nl": "U ook!",
+          "en": "You too!",
+          "say": "ew OHK"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een kilo, een pond, een ons",
+      "en": "Dutch weights",
+      "paragraphs": [
+        "A pond is half a kilo (de helft van een kilo). At the market and the cheese counter people still say pond and ons: Mag ik een pond aardbeien? Twee ons kaas, alstublieft.",
+        "Handy for Americans: a Dutch pond (500 g) is just a little more than a US pound (454 g).",
+        "Cheese: jong (young, mild), belegen (in between) and oud (old, aged, strong).",
+        "At the market you say u to the seller, and you'll often hear Anders nog iets? (anything else?) — answer Nee, dank u or name the next thing."
+      ],
+      "table": [
+        [
+          "",
+          "gram",
+          "US"
+        ],
+        [
+          "een kilo",
+          "1000 g",
+          "2.2 lb"
+        ],
+        [
+          "een pond",
+          "500 g",
+          "1.1 lb"
+        ],
+        [
+          "een ons",
+          "100 g",
+          "3.5 oz"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Mag ik een pond aardbeien, alstublieft?",
+          "en": "Can I have a pound of strawberries, please?"
+        },
+        {
+          "nl": "Twee ons jonge kaas, graag.",
+          "en": "Two hundred grams of young cheese, please."
+        },
+        {
+          "nl": "De aardbeien kosten vier euro per kilo.",
+          "en": "The strawberries are four euros a kilo."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Roos op de markt",
+      "en": "Roos at the market",
+      "lines": [
+        {
+          "who": "verkoper",
+          "nl": "Goedemorgen! Kan ik u helpen?",
+          "en": "Good morning! Can I help you?"
+        },
+        {
+          "who": "Roos",
+          "nl": "Ja, graag. Hoeveel kosten de aardbeien?",
+          "en": "Yes, please. How much are the strawberries?"
+        },
+        {
+          "who": "verkoper",
+          "nl": "Vier euro per kilo.",
+          "en": "Four euros a kilo."
+        },
+        {
+          "who": "Roos",
+          "nl": "Dat is duur! Mag ik een pond, alstublieft?",
+          "en": "That's expensive! Can I have a pound, please?"
+        },
+        {
+          "who": "verkoper",
+          "nl": "Een pond aardbeien, twee euro. Anders nog iets?",
+          "en": "A pound of strawberries, two euros. Anything else?"
+        },
+        {
+          "who": "Roos",
+          "nl": "Ja, drie ons jonge kaas.",
+          "en": "Yes, three hundred grams of young cheese."
+        },
+        {
+          "who": "verkoper",
+          "nl": "Alstublieft. Dat is samen zes euro vijftig.",
+          "en": "Here you are. That's six fifty in total."
+        },
+        {
+          "who": "Roos",
+          "nl": "Ik heb een briefje van tien.",
+          "en": "I have a ten."
+        },
+        {
+          "who": "verkoper",
+          "nl": "Dank u. U krijgt drie euro vijftig terug. Fijne dag!",
+          "en": "Thank you. Here's three fifty change. Have a nice day!"
+        },
+        {
+          "who": "Roos",
+          "nl": "Dank u wel. U ook!",
+          "en": "Thank you. You too!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De aardbeien kosten vier euro per kilo.",
+          "a": true,
+          "en": "The strawberries are four euros a kilo.",
+          "why": {
+            "nl": "Ja, vier euro per kilo.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Roos vindt de aardbeien goedkoop.",
+          "a": false,
+          "en": "Roos thinks the strawberries are cheap.",
+          "why": {
+            "nl": "Nee, ze zegt: 'Dat is duur!'",
+            "en": "No, she says they're expensive."
+          }
+        },
+        {
+          "q": "Roos koopt een kilo aardbeien.",
+          "a": false,
+          "en": "Roos buys a kilo of strawberries.",
+          "why": {
+            "nl": "Nee, een pond: de helft van een kilo.",
+            "en": "No, a pound: half a kilo."
+          }
+        },
+        {
+          "q": "Roos koopt ook kaas.",
+          "a": true,
+          "en": "Roos also buys cheese.",
+          "why": {
+            "nl": "Ja, drie ons jonge kaas.",
+            "en": "Yes, 300 g of young cheese."
+          }
+        },
+        {
+          "q": "Roos betaalt € 6,50.",
+          "a": true,
+          "en": "Roos pays €6.50.",
+          "why": {
+            "nl": "Ja, zes euro vijftig.",
+            "en": "Yes, six fifty."
+          }
+        },
+        {
+          "q": "Roos krijgt € 4,50 terug.",
+          "a": false,
+          "en": "Roos gets €4.50 back.",
+          "why": {
+            "nl": "Nee: 10 − 6,50 = 3,50.",
+            "en": "No: 10 − 6.50 = 3.50."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoeveel is het?",
+      "en": "How much is it?",
+      "items": [
+        {
+          "q": "Een pond is …",
+          "options": [
+            "100 gram",
+            "500 gram",
+            "1000 gram"
+          ],
+          "a": 1,
+          "en": "A pound is …",
+          "why": {
+            "nl": "Een pond = 500 gram.",
+            "en": "A pond = 500 g."
+          }
+        },
+        {
+          "q": "Een ons is …",
+          "options": [
+            "100 gram",
+            "500 gram",
+            "1000 gram"
+          ],
+          "a": 0,
+          "en": "An ons is …",
+          "why": {
+            "nl": "Een ons = 100 gram.",
+            "en": "An ons = 100 g."
+          }
+        },
+        {
+          "q": "De helft van een kilo is …",
+          "options": [
+            "een ons",
+            "een pond",
+            "twee kilo"
+          ],
+          "a": 1,
+          "en": "Half a kilo is …",
+          "why": {
+            "nl": "500 gram = een pond.",
+            "en": "500 g = a pond."
+          }
+        },
+        {
+          "q": "Twee pond is …",
+          "options": [
+            "een kilo",
+            "twee ons",
+            "twee kilo"
+          ],
+          "a": 0,
+          "en": "Two pounds is …",
+          "why": {
+            "nl": "2 × 500 = 1000 gram = een kilo.",
+            "en": "2 × 500 g = 1 kilo."
+          }
+        },
+        {
+          "q": "Vijf ons is …",
+          "options": [
+            "een pond",
+            "een kilo",
+            "vijftig gram"
+          ],
+          "a": 0,
+          "en": "Five ons is …",
+          "why": {
+            "nl": "5 × 100 = 500 gram = een pond.",
+            "en": "5 × 100 g = a pond."
+          }
+        },
+        {
+          "q": "Aardbeien: € 4,- per kilo. Een pond kost …",
+          "options": [
+            "€ 2,-",
+            "€ 4,-",
+            "€ 8,-"
+          ],
+          "a": 0,
+          "en": "Strawberries: €4 a kilo. A pound costs …",
+          "why": {
+            "nl": "De helft van € 4,- = € 2,-.",
+            "en": "Half of €4 = €2."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "The seller asks: 'Anders nog iets?' You don't want anything else.",
+          "options": [
+            "Nee, dank u.",
+            "Ja, graag.",
+            "U ook!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nee, dank u = no, thank you.",
+            "en": "No, thank you."
+          }
+        },
+        {
+          "q": "The seller says: 'Fijne dag!'",
+          "options": [
+            "U ook!",
+            "Anders nog iets?",
+            "Dat is duur!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "U ook = you too.",
+            "en": "You too."
+          }
+        },
+        {
+          "q": "You want 500 grams of strawberries.",
+          "options": [
+            "Mag ik een pond aardbeien?",
+            "Mag ik een ons aardbeien?",
+            "Mag ik een kilo aardbeien?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "500 gram = een pond.",
+            "en": "500 g = een pond."
+          }
+        },
+        {
+          "q": "Something costs a lot of money.",
+          "options": [
+            "Dat is duur!",
+            "Dat is genoeg!",
+            "Fijne dag!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Veel geld = duur.",
+            "en": "Lots of money = duur."
+          }
+        },
+        {
+          "q": "The seller wants to help you. She says:",
+          "options": [
+            "Kan ik u helpen?",
+            "U krijgt twee euro terug.",
+            "Dank u wel."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kan ik u helpen? = Can I help you?",
+            "en": "Can I help you?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "een pond",
+          "options": [
+            "een ons",
+            "een pond",
+            "een kilo"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "twee ons kaas",
+          "options": [
+            "twee ons kaas",
+            "twee kilo kaas",
+            "twaalf ons kaas"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "vijf euro per kilo",
+          "options": [
+            "€ 5,- per kilo",
+            "€ 5,- per pond",
+            "€ 15,- per kilo"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Anders nog iets?",
+          "options": [
+            "Kan ik u helpen?",
+            "Anders nog iets?",
+            "Fijne dag!"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "mag",
+            "ik",
+            "een",
+            "pond",
+            "aardbeien"
+          ],
+          "a": [
+            "Mag ik een pond aardbeien?"
+          ],
+          "en": "Can I have a pound of strawberries?"
+        },
+        {
+          "words": [
+            "u",
+            "krijgt",
+            "twee",
+            "euro",
+            "terug"
+          ],
+          "a": [
+            "U krijgt twee euro terug."
+          ],
+          "en": "Here's two euros change."
+        },
+        {
+          "words": [
+            "de",
+            "kaas",
+            "is",
+            "duur"
+          ],
+          "a": [
+            "De kaas is duur."
+          ],
+          "en": "The cheese is expensive."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask for a pound of strawberries.",
+          "nl": "Mag ik een pond aardbeien, alstublieft?"
+        },
+        {
+          "prompt": "Ask how much the cheese is.",
+          "nl": "Hoeveel kost de kaas?"
+        },
+        {
+          "prompt": "Answer 'Anything else?' with no.",
+          "nl": "Nee, dank u."
+        },
+        {
+          "prompt": "Wish the seller a nice day.",
+          "nl": "Fijne dag!"
+        }
+      ]
+    }
+  ]
+}

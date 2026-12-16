@@ -1,0 +1,495 @@
+{
+  "id": "t4-04",
+  "number": "4.4",
+  "nl": "Soep koken",
+  "en": "Making soup",
+  "goals": [
+    "Read a simple recipe: Wat heb je nodig?",
+    "Say what you need: Ik heb een pan nodig",
+    "Use snijden, koken and doen in a recipe"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de soep",
+          "en": "the soup",
+          "say": "duh SOOP"
+        },
+        {
+          "nl": "koken · ik kook",
+          "en": "to cook · to boil · I cook",
+          "say": "KOH-kuh · ik KOHK"
+        },
+        {
+          "nl": "snijden · ik snijd",
+          "en": "to cut · I cut",
+          "say": "SNEY-duh · ik SNEYT"
+        },
+        {
+          "nl": "doen · ik doe",
+          "en": "to do · to put (in) · I do",
+          "say": "DOON · ik DOO"
+        },
+        {
+          "nl": "nodig hebben",
+          "en": "to need",
+          "say": "NOH-dukh HEB-buh"
+        },
+        {
+          "nl": "de pan",
+          "en": "the pan · the pot",
+          "say": "duh PAHN"
+        },
+        {
+          "nl": "de liter",
+          "en": "the liter",
+          "say": "duh LEE-tur"
+        },
+        {
+          "nl": "de ui · de uien",
+          "en": "the onion · the onions",
+          "say": "duh OW · duh OW-uh"
+        },
+        {
+          "nl": "de wortel · de wortels",
+          "en": "the carrot · the carrots",
+          "say": "duh VOR-tul · duh VOR-tuls"
+        },
+        {
+          "nl": "de kip",
+          "en": "the chicken",
+          "say": "duh KIP"
+        },
+        {
+          "nl": "het zout",
+          "en": "the salt",
+          "say": "ut ZOWT"
+        },
+        {
+          "nl": "de peper",
+          "en": "the pepper",
+          "say": "duh PAY-pur"
+        },
+        {
+          "nl": "de minuut · de minuten",
+          "en": "the minute · the minutes",
+          "say": "duh mee-NEWT · duh mee-NEW-tuh"
+        },
+        {
+          "nl": "klaar",
+          "en": "ready · done · finished",
+          "say": "KLAAHR"
+        },
+        {
+          "nl": "het recept",
+          "en": "the recipe",
+          "say": "ut ruh-SEPT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Kippensoep van Merel",
+      "en": "Merel's chicken soup",
+      "lines": [
+        {
+          "nl": "Wat heb je nodig? (voor 4 personen)",
+          "en": "What do you need? (for 4 people)"
+        },
+        {
+          "nl": "Twee liter water, een stuk kip, drie wortels, twee uien, zout en peper.",
+          "en": "Two liters of water, a piece of chicken, three carrots, two onions, salt and pepper."
+        },
+        {
+          "nl": "Je snijdt de uien en de wortels.",
+          "en": "You cut the onions and the carrots."
+        },
+        {
+          "nl": "Je doet het water in een grote pan.",
+          "en": "You put the water in a big pot."
+        },
+        {
+          "nl": "Dan doe je de kip, de uien en de wortels in de pan.",
+          "en": "Then you put the chicken, the onions and the carrots in the pot."
+        },
+        {
+          "nl": "Je kookt de soep veertig minuten.",
+          "en": "You cook the soup for forty minutes."
+        },
+        {
+          "nl": "Je doet ook een beetje zout en peper in de pan.",
+          "en": "You also put a little salt and pepper in the pot."
+        },
+        {
+          "nl": "Na veertig minuten is de soep klaar!",
+          "en": "After forty minutes the soup is ready!"
+        }
+      ],
+      "instruction": "Recipes often use je for 'you' in general: Je snijdt de uien = You cut the onions."
+    },
+    {
+      "type": "info",
+      "title": "Ik heb een pan nodig",
+      "en": "Need: nodig hebben",
+      "paragraphs": [
+        "nodig hebben = to need. hebben is the verb in second place, nodig goes to the END: Ik heb een pan nodig. Wij hebben geen zout nodig.",
+        "Question: Wat heb je nodig? = What do you need?",
+        "snijden: ik snijd — you write a d but say a t. jij snijdt, hij snijdt: d + t, both written (you only hear one t).",
+        "doen = to do, but in the kitchen also 'to put': Je doet het water in de pan.",
+        "A liter is a little more than a US quart (1 l ≈ 1.06 qt)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb drie wortels nodig.",
+          "en": "I need three carrots."
+        },
+        {
+          "nl": "Hij snijdt de uien.",
+          "en": "He cuts the onions."
+        },
+        {
+          "nl": "De soep is klaar.",
+          "en": "The soup is ready."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Je hebt drie liter water nodig.",
+          "a": false,
+          "en": "You need three liters of water.",
+          "why": {
+            "nl": "Nee, twee liter water.",
+            "en": "No, two liters."
+          }
+        },
+        {
+          "q": "Je hebt twee uien nodig.",
+          "a": true,
+          "en": "You need two onions.",
+          "why": {
+            "nl": "Ja, twee uien.",
+            "en": "Yes, two onions."
+          }
+        },
+        {
+          "q": "Je snijdt de kip.",
+          "a": false,
+          "en": "You cut the chicken.",
+          "why": {
+            "nl": "Nee, je snijdt de uien en de wortels.",
+            "en": "No, you cut the onions and carrots."
+          }
+        },
+        {
+          "q": "Het water doe je in een pan.",
+          "a": true,
+          "en": "You put the water in a pot.",
+          "why": {
+            "nl": "Ja, in een grote pan.",
+            "en": "Yes, in a big pot."
+          }
+        },
+        {
+          "q": "De soep kookt twintig minuten.",
+          "a": false,
+          "en": "The soup cooks for twenty minutes.",
+          "why": {
+            "nl": "Nee, veertig minuten.",
+            "en": "No, forty minutes."
+          }
+        },
+        {
+          "q": "Er gaat zout in de soep.",
+          "a": true,
+          "en": "Salt goes into the soup.",
+          "why": {
+            "nl": "Ja, een beetje zout en peper.",
+            "en": "Yes, a little salt and pepper."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik kook de soep in een ___.",
+          "options": [
+            "pan",
+            "liter",
+            "ui"
+          ],
+          "a": 0,
+          "en": "I cook the soup in a pot.",
+          "why": {
+            "nl": "Koken doe je in een pan.",
+            "en": "You cook in a pot."
+          }
+        },
+        {
+          "q": "Ik heb een mes nodig. Ik ___ de wortels.",
+          "options": [
+            "snijd",
+            "kook",
+            "doe"
+          ],
+          "a": 0,
+          "en": "I need a knife. I cut the carrots.",
+          "why": {
+            "nl": "Met een mes snijd je.",
+            "en": "A knife is for cutting."
+          }
+        },
+        {
+          "q": "De soep is ___. We kunnen eten!",
+          "options": [
+            "klaar",
+            "nodig",
+            "zout"
+          ],
+          "a": 0,
+          "en": "The soup is ready. We can eat!",
+          "why": {
+            "nl": "klaar = ready.",
+            "en": "ready = klaar."
+          }
+        },
+        {
+          "q": "Een uur heeft zestig ___.",
+          "options": [
+            "minuten",
+            "liters",
+            "pannen"
+          ],
+          "a": 0,
+          "en": "An hour has sixty minutes.",
+          "why": {
+            "nl": "60 minuten = 1 uur.",
+            "en": "60 minutes = 1 hour."
+          }
+        },
+        {
+          "q": "Ik heb twee ___ melk.",
+          "options": [
+            "liter",
+            "minuut",
+            "pan"
+          ],
+          "a": 0,
+          "en": "I have two liters of milk.",
+          "why": {
+            "nl": "Melk meet je in liters.",
+            "en": "Milk is measured in liters."
+          }
+        },
+        {
+          "q": "Ik heb geen tomaten ___.",
+          "options": [
+            "nodig",
+            "klaar",
+            "kook"
+          ],
+          "a": 0,
+          "en": "I don't need tomatoes.",
+          "why": {
+            "nl": "nodig hebben: nodig aan het eind.",
+            "en": "nodig goes at the end."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de uien.",
+          "verb": "snijden",
+          "a": [
+            "snijd"
+          ],
+          "en": "I cut the onions.",
+          "why": {
+            "nl": "ik → snijd (met d!)",
+            "en": "ik → snijd (keep the d!)"
+          }
+        },
+        {
+          "q": "Merel ___ de wortels.",
+          "verb": "snijden",
+          "a": [
+            "snijdt"
+          ],
+          "en": "Merel cuts the carrots.",
+          "why": {
+            "nl": "Merel = zij → snijd + t = snijdt",
+            "en": "Merel = she → snijd + t = snijdt"
+          }
+        },
+        {
+          "q": "Wij ___ vanavond soep.",
+          "verb": "koken",
+          "a": [
+            "koken"
+          ],
+          "en": "We're making soup tonight.",
+          "why": {
+            "nl": "wij → koken",
+            "en": "wij → koken"
+          }
+        },
+        {
+          "q": "Mijn vader ___ elke dag.",
+          "verb": "koken",
+          "a": [
+            "kookt"
+          ],
+          "en": "My father cooks every day.",
+          "why": {
+            "nl": "mijn vader = hij → kook + t",
+            "en": "my father = he → kook + t"
+          }
+        },
+        {
+          "q": "Ik ___ het zout in de pan.",
+          "verb": "doen",
+          "a": [
+            "doe"
+          ],
+          "en": "I put the salt in the pot.",
+          "why": {
+            "nl": "ik → doe",
+            "en": "ik → doe"
+          }
+        },
+        {
+          "q": "Wat ___ jij nodig?",
+          "verb": "hebben",
+          "a": [
+            "heb"
+          ],
+          "en": "What do you need?",
+          "why": {
+            "nl": "Vraag: heb jij — zonder t.",
+            "en": "Question: heb jij — no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "een",
+            "pan",
+            "nodig"
+          ],
+          "a": [
+            "Ik heb een pan nodig."
+          ],
+          "en": "I need a pot."
+        },
+        {
+          "words": [
+            "je",
+            "snijdt",
+            "de",
+            "uien"
+          ],
+          "a": [
+            "Je snijdt de uien."
+          ],
+          "en": "You cut the onions."
+        },
+        {
+          "words": [
+            "de",
+            "soep",
+            "is",
+            "klaar"
+          ],
+          "a": [
+            "De soep is klaar."
+          ],
+          "en": "The soup is ready."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "soep",
+          "hint": "soup"
+        },
+        {
+          "a": "pan",
+          "hint": "pot"
+        },
+        {
+          "a": "zout",
+          "hint": "salt"
+        },
+        {
+          "a": "wortel",
+          "hint": "carrot"
+        },
+        {
+          "a": "klaar",
+          "hint": "ready"
+        },
+        {
+          "a": "liter",
+          "hint": "liter"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I need two onions.",
+          "nl": "Ik heb twee uien nodig."
+        },
+        {
+          "prompt": "Ask: What do you need?",
+          "nl": "Wat heb je nodig?"
+        },
+        {
+          "prompt": "Call out that the soup is ready.",
+          "nl": "De soep is klaar!"
+        }
+      ]
+    }
+  ]
+}

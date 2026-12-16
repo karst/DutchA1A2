@@ -326,6 +326,119 @@
       ]
     },
     {
+      "id": 4,
+      "level": "A1",
+      "nl": "Eten en drinken",
+      "en": "Food and drink — shopping, meals, cooking, the euro, the market and the supermarket, questions",
+      "lessons": [
+        {
+          "id": "t4-01",
+          "number": "4.1",
+          "nl": "Boodschappen doen",
+          "en": "Grocery shopping",
+          "ready": true
+        },
+        {
+          "id": "t4-02",
+          "number": "4.2",
+          "nl": "Ik kom, wij komen – ik ga, wij gaan",
+          "en": "Two irregular verbs: komen and gaan",
+          "ready": true
+        },
+        {
+          "id": "t4-03",
+          "number": "4.3",
+          "nl": "Ontbijt, lunch en avondeten",
+          "en": "Breakfast, lunch and dinner",
+          "ready": true
+        },
+        {
+          "id": "t4-04",
+          "number": "4.4",
+          "nl": "Soep koken",
+          "en": "Making soup",
+          "ready": true
+        },
+        {
+          "id": "t4-05",
+          "number": "4.5",
+          "nl": "Aan tafel!",
+          "en": "Dinner's ready!",
+          "ready": true
+        },
+        {
+          "id": "t4-06",
+          "number": "4.6",
+          "nl": "Woorden met -ig",
+          "en": "Words ending in -ig",
+          "ready": true
+        },
+        {
+          "id": "t4-07",
+          "number": "4.7",
+          "nl": "Wat vind je lekker?",
+          "en": "What do you like (to eat)?",
+          "ready": true
+        },
+        {
+          "id": "t4-08",
+          "number": "4.8",
+          "nl": "Vragen maken (1)",
+          "en": "Making questions (1): question words",
+          "ready": true
+        },
+        {
+          "id": "t4-09",
+          "number": "4.9",
+          "nl": "Appeltaart maken",
+          "en": "Making apple pie",
+          "ready": true
+        },
+        {
+          "id": "t4-10",
+          "number": "4.10",
+          "nl": "De euro",
+          "en": "The euro",
+          "ready": true
+        },
+        {
+          "id": "t4-11",
+          "number": "4.11",
+          "nl": "Vragen maken (2)",
+          "en": "Making questions (2): yes/no questions",
+          "ready": true
+        },
+        {
+          "id": "t4-12",
+          "number": "4.12",
+          "nl": "Op de markt",
+          "en": "At the market",
+          "ready": true
+        },
+        {
+          "id": "t4-13",
+          "number": "4.13",
+          "nl": "Van € 1,50 voor € 0,99!",
+          "en": "Was €1.50, now €0.99!",
+          "ready": true
+        },
+        {
+          "id": "t4-14",
+          "number": "4.14",
+          "nl": "Su-per-markt",
+          "en": "Syllables: su-per-markt",
+          "ready": true
+        },
+        {
+          "id": "t4-15",
+          "number": "4.15",
+          "nl": "In de supermarkt",
+          "en": "At the supermarket",
+          "ready": true
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

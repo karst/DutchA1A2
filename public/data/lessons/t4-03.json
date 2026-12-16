@@ -1,0 +1,507 @@
+{
+  "id": "t4-03",
+  "number": "4.3",
+  "nl": "Ontbijt, lunch en avondeten",
+  "en": "Breakfast, lunch and dinner",
+  "goals": [
+    "Name the meals and the parts of the day: 's ochtends, 's middags, 's avonds",
+    "Say what you eat and drink: Ik eet brood. Ik drink thee.",
+    "Use dan (then) and of (or)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast",
+          "say": "ut ont-BEYT"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch",
+          "say": "duh LUHNSH"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner (evening meal)",
+          "say": "ut AAH-vont-ay-tuh"
+        },
+        {
+          "nl": "'s ochtends",
+          "en": "in the morning",
+          "say": "SOKH-tuns"
+        },
+        {
+          "nl": "'s middags",
+          "en": "in the afternoon · at midday",
+          "say": "SMID-dahkhs"
+        },
+        {
+          "nl": "'s avonds",
+          "en": "in the evening",
+          "say": "SAAH-vonts"
+        },
+        {
+          "nl": "eten · ik eet",
+          "en": "to eat · I eat",
+          "say": "AY-tuh · ik AYT"
+        },
+        {
+          "nl": "drinken · ik drink",
+          "en": "to drink · I drink",
+          "say": "DRIN-kuh · ik DRINK"
+        },
+        {
+          "nl": "de aardappel · de aardappels",
+          "en": "the potato · the potatoes",
+          "say": "duh AAHRT-ahp-pul · duh AAHRT-ahp-puls"
+        },
+        {
+          "nl": "de wijn",
+          "en": "the wine",
+          "say": "duh VEYN"
+        },
+        {
+          "nl": "de hagelslag",
+          "en": "chocolate sprinkles (on bread)",
+          "say": "duh HAAH-khul-slahkh"
+        },
+        {
+          "nl": "warm",
+          "en": "warm · hot (food)",
+          "say": "VAHRM"
+        },
+        {
+          "nl": "dan",
+          "en": "then",
+          "say": "DAHN"
+        },
+        {
+          "nl": "of",
+          "en": "or",
+          "say": "OF"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe eten Nederlanders?",
+      "en": "How do Dutch people eat?",
+      "paragraphs": [
+        "het ontbijt: often bread (brood) with butter and cheese — or hagelslag, chocolate sprinkles on buttered bread. Yes, adults eat it too!",
+        "de lunch: usually cold and simple — a few slices of bread from home, with a glass of milk. Many people eat lunch at work in 15–30 minutes.",
+        "het avondeten: the one warm meal of the day, quite early: around 6 o'clock in the evening (6 PM). The classic: aardappels, groente en vlees.",
+        "'s ochtends, 's middags, 's avonds: the 's is short for 'des' (of the). Say it together with the word: SOKH-tuns."
+      ],
+      "examples": [
+        {
+          "nl": "'s Ochtends eet ik brood.",
+          "en": "In the morning I eat bread."
+        },
+        {
+          "nl": "Wat eet jij 's avonds?",
+          "en": "What do you eat in the evening?"
+        },
+        {
+          "nl": "Wil je thee of koffie?",
+          "en": "Would you like tea or coffee?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat eet Luuk?",
+      "en": "What does Luuk eat?",
+      "lines": [
+        {
+          "nl": "Luuk eet 's ochtends twee boterhammen met hagelslag.",
+          "en": "In the morning Luuk eats two slices of bread with chocolate sprinkles."
+        },
+        {
+          "nl": "Hij drinkt dan een kopje thee.",
+          "en": "He drinks a cup of tea with it."
+        },
+        {
+          "nl": "'s Middags eet hij op zijn werk.",
+          "en": "In the afternoon he eats at work."
+        },
+        {
+          "nl": "Hij eet brood met kaas van huis.",
+          "en": "He eats bread and cheese from home."
+        },
+        {
+          "nl": "Om zes uur eet Luuk warm.",
+          "en": "At six o'clock Luuk has a hot meal."
+        },
+        {
+          "nl": "Hij eet aardappels, groente en vis.",
+          "en": "He eats potatoes, vegetables and fish."
+        },
+        {
+          "nl": "Hij drinkt water of een glas wijn.",
+          "en": "He drinks water or a glass of wine."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Luuk eet 's ochtends brood.",
+          "a": true,
+          "en": "Luuk eats bread in the morning.",
+          "why": {
+            "nl": "Ja, twee boterhammen met hagelslag.",
+            "en": "Yes, with chocolate sprinkles."
+          }
+        },
+        {
+          "q": "Bij het ontbijt drinkt hij koffie.",
+          "a": false,
+          "en": "He drinks coffee at breakfast.",
+          "why": {
+            "nl": "Nee, hij drinkt thee.",
+            "en": "No, he drinks tea."
+          }
+        },
+        {
+          "q": "'s Middags eet Luuk thuis.",
+          "a": false,
+          "en": "Luuk eats at home in the afternoon.",
+          "why": {
+            "nl": "Nee, hij eet op zijn werk.",
+            "en": "No, he eats at work."
+          }
+        },
+        {
+          "q": "Om zes uur eet hij warm.",
+          "a": true,
+          "en": "He has a hot meal at six.",
+          "why": {
+            "nl": "Ja, aardappels, groente en vis.",
+            "en": "Yes: potatoes, vegetables and fish."
+          }
+        },
+        {
+          "q": "Luuk eet 's avonds vlees.",
+          "a": false,
+          "en": "Luuk eats meat in the evening.",
+          "why": {
+            "nl": "Nee, hij eet vis.",
+            "en": "No, he eats fish."
+          }
+        },
+        {
+          "q": "Bij het avondeten drinkt hij water of wijn.",
+          "a": true,
+          "en": "At dinner he drinks water or wine.",
+          "why": {
+            "nl": "Ja, water of een glas wijn.",
+            "en": "Yes, water or a glass of wine."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "het ontbijt",
+          "breakfast"
+        ],
+        [
+          "de lunch",
+          "lunch"
+        ],
+        [
+          "het avondeten",
+          "dinner"
+        ],
+        [
+          "'s ochtends",
+          "in the morning"
+        ],
+        [
+          "'s middags",
+          "in the afternoon"
+        ],
+        [
+          "'s avonds",
+          "in the evening"
+        ],
+        [
+          "de aardappels",
+          "the potatoes"
+        ],
+        [
+          "de wijn",
+          "the wine"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Het ontbijt eet je …",
+          "options": [
+            "'s ochtends",
+            "'s avonds"
+          ],
+          "a": 0,
+          "en": "You eat breakfast …",
+          "why": {
+            "nl": "Het ontbijt = het eerste eten van de dag.",
+            "en": "Breakfast is the first meal of the day."
+          }
+        },
+        {
+          "q": "Het avondeten eet je …",
+          "options": [
+            "'s middags",
+            "'s avonds"
+          ],
+          "a": 1,
+          "en": "You eat dinner …",
+          "why": {
+            "nl": "avond-eten: 's avonds.",
+            "en": "evening meal: 's avonds."
+          }
+        },
+        {
+          "q": "Wil je thee ___ koffie?",
+          "options": [
+            "of",
+            "dan",
+            "warm"
+          ],
+          "a": 0,
+          "en": "Would you like tea or coffee?",
+          "why": {
+            "nl": "of = or.",
+            "en": "or = of."
+          }
+        },
+        {
+          "q": "Eerst eet ik, ___ drink ik koffie.",
+          "options": [
+            "dan",
+            "of",
+            "wijn"
+          ],
+          "a": 0,
+          "en": "First I eat, then I drink coffee.",
+          "why": {
+            "nl": "dan = then.",
+            "en": "then = dan."
+          }
+        },
+        {
+          "q": "Veel Nederlanders eten 's avonds aardappels, groente en …",
+          "options": [
+            "vlees",
+            "hagelslag",
+            "ontbijt"
+          ],
+          "a": 0,
+          "en": "Many Dutch people eat potatoes, vegetables and … in the evening.",
+          "why": {
+            "nl": "Aardappels, groente en vlees: het klassieke avondeten.",
+            "en": "The classic Dutch dinner."
+          }
+        },
+        {
+          "q": "Een kind drinkt geen ___.",
+          "options": [
+            "wijn",
+            "water",
+            "melk"
+          ],
+          "a": 0,
+          "en": "A child doesn't drink …",
+          "why": {
+            "nl": "Wijn is alcohol: niet voor kinderen.",
+            "en": "Wine is alcohol: not for kids."
+          }
+        },
+        {
+          "q": "De soep is ___.",
+          "options": [
+            "warm",
+            "of",
+            "dan"
+          ],
+          "a": 0,
+          "en": "The soup is hot.",
+          "why": {
+            "nl": "Soep is warm.",
+            "en": "Soup is hot."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ 's ochtends brood.",
+          "verb": "eten",
+          "a": [
+            "eet"
+          ],
+          "en": "I eat bread in the morning.",
+          "why": {
+            "nl": "ik → eet (ee)",
+            "en": "ik → eet (ee)"
+          }
+        },
+        {
+          "q": "Hij ___ 's middags op zijn werk.",
+          "verb": "eten",
+          "a": [
+            "eet"
+          ],
+          "en": "He eats at work in the afternoon.",
+          "why": {
+            "nl": "hij → eet + t = eet (geen tt!)",
+            "en": "he → eet: no tt at the end!"
+          }
+        },
+        {
+          "q": "Wij ___ om zes uur.",
+          "verb": "eten",
+          "a": [
+            "eten"
+          ],
+          "en": "We eat at six.",
+          "why": {
+            "nl": "wij → eten",
+            "en": "wij → eten"
+          }
+        },
+        {
+          "q": "Wat ___ jij bij het ontbijt?",
+          "verb": "drinken",
+          "a": [
+            "drink"
+          ],
+          "en": "What do you drink at breakfast?",
+          "why": {
+            "nl": "Vraag: drink jij — zonder t.",
+            "en": "Question: drink jij — no t."
+          }
+        },
+        {
+          "q": "Mijn moeder ___ geen wijn.",
+          "verb": "drinken",
+          "a": [
+            "drinkt"
+          ],
+          "en": "My mother doesn't drink wine.",
+          "why": {
+            "nl": "mijn moeder = zij → drink + t",
+            "en": "my mother = she → drink + t"
+          }
+        },
+        {
+          "q": "___ jullie samen?",
+          "verb": "eten",
+          "a": [
+            "Eten"
+          ],
+          "en": "Do you eat together?",
+          "why": {
+            "nl": "jullie → eten",
+            "en": "jullie → eten"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "'s",
+            "ochtends",
+            "eet",
+            "ik",
+            "brood"
+          ],
+          "a": [
+            "'s Ochtends eet ik brood."
+          ],
+          "en": "In the morning I eat bread."
+        },
+        {
+          "words": [
+            "ik",
+            "drink",
+            "thee",
+            "of",
+            "koffie"
+          ],
+          "a": [
+            "Ik drink thee of koffie.",
+            "Ik drink koffie of thee."
+          ],
+          "en": "I drink tea or coffee."
+        },
+        {
+          "words": [
+            "wat",
+            "eet",
+            "jij",
+            "'s",
+            "avonds"
+          ],
+          "a": [
+            "Wat eet jij 's avonds?"
+          ],
+          "en": "What do you eat in the evening?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you eat in the morning.",
+          "nl": "'s Ochtends eet ik brood."
+        },
+        {
+          "prompt": "Say what you drink at breakfast.",
+          "nl": "Bij het ontbijt drink ik koffie."
+        },
+        {
+          "prompt": "Ask: What do you eat in the evening?",
+          "nl": "Wat eet jij 's avonds?"
+        }
+      ]
+    }
+  ]
+}

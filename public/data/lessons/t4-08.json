@@ -1,0 +1,576 @@
+{
+  "id": "t4-08",
+  "number": "4.8",
+  "nl": "Vragen maken (1)",
+  "en": "Making questions (1): question words",
+  "goals": [
+    "Use the question words wie, wat, waar, wanneer, hoe, hoeveel, welke",
+    "Build a question: question word + verb + who/what + rest",
+    "Remember: with jij the verb loses its t"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de vraag · de vragen",
+          "en": "the question · the questions",
+          "say": "duh VRAAHKH · duh VRAAH-khuh"
+        },
+        {
+          "nl": "het vraagwoord",
+          "en": "the question word",
+          "say": "ut VRAAHKH-vohrt"
+        },
+        {
+          "nl": "wie",
+          "en": "who",
+          "say": "VEE"
+        },
+        {
+          "nl": "wat",
+          "en": "what",
+          "say": "VAHT"
+        },
+        {
+          "nl": "waar",
+          "en": "where",
+          "say": "VAAHR"
+        },
+        {
+          "nl": "wanneer",
+          "en": "when",
+          "say": "vahn-NAYR"
+        },
+        {
+          "nl": "hoe",
+          "en": "how",
+          "say": "HOO"
+        },
+        {
+          "nl": "hoeveel",
+          "en": "how much · how many",
+          "say": "hoo-VAYL"
+        },
+        {
+          "nl": "de afwas",
+          "en": "the dishes (washing up)",
+          "say": "duh AHF-vahs"
+        },
+        {
+          "nl": "welk · welke",
+          "en": "which",
+          "say": "VELK · VEL-kuh"
+        },
+        {
+          "nl": "per dag",
+          "en": "a day · per day",
+          "say": "per DAHKH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vraagwoord + werkwoord",
+      "en": "Question word + verb",
+      "paragraphs": [
+        "The question word comes first, the verb second — just like in 3.13, the verb stays in place 2.",
+        "Then who or what (jij, Lars, jullie), then the rest.",
+        "With jij/je behind the verb, the t falls off: Jij drinkt koffie → Wat drink jij? Jij koopt brood → Waar koop jij brood?",
+        "Wie can be the who itself: Wie kookt vanavond? (Who's cooking tonight?)"
+      ],
+      "table": [
+        [
+          "1 · vraagwoord",
+          "2 · werkwoord",
+          "3 · wie of wat",
+          "4 · rest"
+        ],
+        [
+          "Wat",
+          "eet",
+          "jij",
+          "'s ochtends?"
+        ],
+        [
+          "Waar",
+          "koopt",
+          "Lars",
+          "zijn brood?"
+        ],
+        [
+          "Wanneer",
+          "doen",
+          "jullie",
+          "boodschappen?"
+        ],
+        [
+          "Hoeveel",
+          "kost",
+          "de kaas?",
+          ""
+        ],
+        [
+          "Wie",
+          "kookt",
+          "",
+          "vanavond?"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Wat drink jij 's ochtends?",
+          "en": "What do you drink in the morning?"
+        },
+        {
+          "nl": "Waar koop je vlees?",
+          "en": "Where do you buy meat?"
+        },
+        {
+          "nl": "Hoeveel koffie drink je per dag?",
+          "en": "How much coffee do you drink a day?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De nieuwe huisgenoot",
+      "en": "The new housemate",
+      "lines": [
+        {
+          "who": "Selin",
+          "nl": "Welkom, Koen! Mag ik je wat vragen?",
+          "en": "Welcome, Koen! Can I ask you something?"
+        },
+        {
+          "who": "Koen",
+          "nl": "Natuurlijk.",
+          "en": "Of course."
+        },
+        {
+          "who": "Selin",
+          "nl": "Wat eet jij 's ochtends?",
+          "en": "What do you eat in the morning?"
+        },
+        {
+          "who": "Koen",
+          "nl": "Yoghurt met fruit.",
+          "en": "Yogurt with fruit."
+        },
+        {
+          "who": "Selin",
+          "nl": "Waar doe je boodschappen?",
+          "en": "Where do you do your shopping?"
+        },
+        {
+          "who": "Koen",
+          "nl": "Op de markt en in de supermarkt.",
+          "en": "At the market and at the supermarket."
+        },
+        {
+          "who": "Selin",
+          "nl": "Wanneer kook je?",
+          "en": "When do you cook?"
+        },
+        {
+          "who": "Koen",
+          "nl": "Op maandag en donderdag.",
+          "en": "On Monday and Thursday."
+        },
+        {
+          "who": "Selin",
+          "nl": "Hoeveel koffie drink je per dag?",
+          "en": "How much coffee do you drink a day?"
+        },
+        {
+          "who": "Koen",
+          "nl": "Vier kopjes!",
+          "en": "Four cups!"
+        },
+        {
+          "who": "Koen",
+          "nl": "Wie doet de afwas?",
+          "en": "Who does the dishes?"
+        },
+        {
+          "who": "Selin",
+          "nl": "Wij allemaal!",
+          "en": "All of us!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Koen eet 's ochtends brood.",
+          "a": false,
+          "en": "Koen eats bread in the morning.",
+          "why": {
+            "nl": "Nee, yoghurt met fruit.",
+            "en": "No, yogurt with fruit."
+          }
+        },
+        {
+          "q": "Koen doet boodschappen op de markt.",
+          "a": true,
+          "en": "Koen shops at the market.",
+          "why": {
+            "nl": "Ja, op de markt en in de supermarkt.",
+            "en": "Yes, and at the supermarket."
+          }
+        },
+        {
+          "q": "Koen kookt op dinsdag.",
+          "a": false,
+          "en": "Koen cooks on Tuesday.",
+          "why": {
+            "nl": "Nee, op maandag en donderdag.",
+            "en": "No, Monday and Thursday."
+          }
+        },
+        {
+          "q": "Koen drinkt vier kopjes koffie per dag.",
+          "a": true,
+          "en": "Koen drinks four cups of coffee a day.",
+          "why": {
+            "nl": "Ja, vier kopjes!",
+            "en": "Yes, four!"
+          }
+        },
+        {
+          "q": "Selin doet altijd de afwas alleen.",
+          "a": false,
+          "en": "Selin always does the dishes alone.",
+          "why": {
+            "nl": "Nee: 'Wij allemaal!'",
+            "en": "No: everyone does."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk vraagwoord?",
+      "en": "Which question word?",
+      "items": [
+        {
+          "q": "___ woon je? — In Utrecht.",
+          "options": [
+            "Waar",
+            "Wanneer",
+            "Wie"
+          ],
+          "a": 0,
+          "en": "Where do you live? — In Utrecht.",
+          "why": {
+            "nl": "Een plaats → waar.",
+            "en": "A place → waar."
+          }
+        },
+        {
+          "q": "___ kom je? — Morgen.",
+          "options": [
+            "Wat",
+            "Wanneer",
+            "Hoe"
+          ],
+          "a": 1,
+          "en": "When are you coming? — Tomorrow.",
+          "why": {
+            "nl": "Een tijd → wanneer.",
+            "en": "A time → wanneer."
+          }
+        },
+        {
+          "q": "___ is dat? — Mijn broer.",
+          "options": [
+            "Wie",
+            "Waar",
+            "Hoeveel"
+          ],
+          "a": 0,
+          "en": "Who's that? — My brother.",
+          "why": {
+            "nl": "Een persoon → wie.",
+            "en": "A person → wie."
+          }
+        },
+        {
+          "q": "___ eet je? — Soep.",
+          "options": [
+            "Wat",
+            "Wie",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "What are you eating? — Soup.",
+          "why": {
+            "nl": "Een ding → wat.",
+            "en": "A thing → wat."
+          }
+        },
+        {
+          "q": "___ kinderen heb je? — Twee.",
+          "options": [
+            "Hoeveel",
+            "Hoe",
+            "Wanneer"
+          ],
+          "a": 0,
+          "en": "How many children do you have? — Two.",
+          "why": {
+            "nl": "Een getal → hoeveel.",
+            "en": "A number → hoeveel."
+          }
+        },
+        {
+          "q": "___ gaat het? — Goed!",
+          "options": [
+            "Hoe",
+            "Wat",
+            "Waar"
+          ],
+          "a": 0,
+          "en": "How are you? — Good!",
+          "why": {
+            "nl": "Hoe gaat het?",
+            "en": "How's it going? = Hoe gaat het?"
+          }
+        },
+        {
+          "q": "___ kleur vind je mooi? — Groen.",
+          "options": [
+            "Welke",
+            "Wie",
+            "Hoeveel"
+          ],
+          "a": 0,
+          "en": "Which color do you like? — Green.",
+          "why": {
+            "nl": "Kiezen uit kleuren → welke.",
+            "en": "Choosing → welke."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vraag is goed?",
+      "en": "Which question is right?",
+      "items": [
+        {
+          "options": [
+            "Waar koopt jij brood?",
+            "Waar koop jij brood?"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Jij achter het werkwoord: geen t.",
+            "en": "jij after the verb: no t."
+          }
+        },
+        {
+          "options": [
+            "Wat drinkt hij?",
+            "Wat hij drinkt?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het werkwoord op plaats 2.",
+            "en": "The verb goes second."
+          }
+        },
+        {
+          "options": [
+            "Wanneer jullie eten?",
+            "Wanneer eten jullie?"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Wanneer + werkwoord + jullie.",
+            "en": "Wanneer + verb + jullie."
+          }
+        },
+        {
+          "options": [
+            "Hoeveel kost de kaas?",
+            "Hoeveel de kaas kost?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kost op plaats 2.",
+            "en": "kost goes second."
+          }
+        },
+        {
+          "options": [
+            "Wat eet je 's avonds?",
+            "Wat eet je 's avonds."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een vraag eindigt met een vraagteken.",
+            "en": "A question ends with ?."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Wat ___ jij bij de lunch?",
+          "verb": "drinken",
+          "a": [
+            "drink"
+          ],
+          "en": "What do you drink at lunch?",
+          "why": {
+            "nl": "Vraag: drink jij — zonder t.",
+            "en": "Question: drink jij — no t."
+          }
+        },
+        {
+          "q": "Waar ___ Lars zijn vlees?",
+          "verb": "kopen",
+          "a": [
+            "koopt"
+          ],
+          "en": "Where does Lars buy his meat?",
+          "why": {
+            "nl": "Lars = hij → koopt",
+            "en": "Lars = he → koopt"
+          }
+        },
+        {
+          "q": "Wanneer ___ je?",
+          "verb": "koken",
+          "a": [
+            "kook"
+          ],
+          "en": "When do you cook?",
+          "why": {
+            "nl": "Vraag: kook je — zonder t.",
+            "en": "Question: kook je — no t."
+          }
+        },
+        {
+          "q": "Hoeveel boterhammen ___ jullie?",
+          "verb": "eten",
+          "a": [
+            "eten"
+          ],
+          "en": "How many slices of bread do you eat?",
+          "why": {
+            "nl": "jullie → eten",
+            "en": "jullie → eten"
+          }
+        },
+        {
+          "q": "Wie ___ er vanavond?",
+          "verb": "koken",
+          "a": [
+            "kookt"
+          ],
+          "en": "Who's cooking tonight?",
+          "why": {
+            "nl": "wie → hij-vorm: kookt",
+            "en": "who → he-form: kookt"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "wat",
+            "eet",
+            "jij",
+            "'s",
+            "ochtends"
+          ],
+          "a": [
+            "Wat eet jij 's ochtends?"
+          ],
+          "en": "What do you eat in the morning?"
+        },
+        {
+          "words": [
+            "waar",
+            "doe",
+            "je",
+            "boodschappen"
+          ],
+          "a": [
+            "Waar doe je boodschappen?"
+          ],
+          "en": "Where do you do your shopping?"
+        },
+        {
+          "words": [
+            "hoeveel",
+            "koffie",
+            "drink",
+            "je",
+            "per",
+            "dag"
+          ],
+          "a": [
+            "Hoeveel koffie drink je per dag?"
+          ],
+          "en": "How much coffee do you drink a day?"
+        },
+        {
+          "words": [
+            "wanneer",
+            "komen",
+            "jullie"
+          ],
+          "a": [
+            "Wanneer komen jullie?"
+          ],
+          "en": "When are you coming?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what someone eats in the morning.",
+          "nl": "Wat eet jij 's ochtends?"
+        },
+        {
+          "prompt": "Ask where someone does their shopping.",
+          "nl": "Waar doe jij boodschappen?"
+        },
+        {
+          "prompt": "Ask how much coffee someone drinks a day.",
+          "nl": "Hoeveel koffie drink jij per dag?"
+        }
+      ]
+    }
+  ]
+}

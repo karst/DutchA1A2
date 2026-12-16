@@ -1,0 +1,576 @@
+{
+  "id": "t4-10",
+  "number": "4.10",
+  "nl": "De euro",
+  "en": "The euro",
+  "goals": [
+    "Name the notes and coins: het briefje, de munt, de cent",
+    "Read and say prices: € 2,50 = twee euro vijftig",
+    "Ask: Hoeveel kost …? and use kosten, betalen, bijna"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de euro",
+          "en": "the euro",
+          "say": "duh UR-roh"
+        },
+        {
+          "nl": "de cent",
+          "en": "the cent",
+          "say": "duh SENT"
+        },
+        {
+          "nl": "het briefje · de briefjes",
+          "en": "the (bank) note · the notes",
+          "say": "ut BREEF-yuh · duh BREEF-yus"
+        },
+        {
+          "nl": "de munt · de munten",
+          "en": "the coin · the coins",
+          "say": "duh MUHNT · duh MUHN-tuh"
+        },
+        {
+          "nl": "het bedrag",
+          "en": "the amount",
+          "say": "ut buh-DRAHKH"
+        },
+        {
+          "nl": "kosten · het kost",
+          "en": "to cost · it costs",
+          "say": "KOS-tuh · ut KOST"
+        },
+        {
+          "nl": "Hoeveel kost het?",
+          "en": "How much is it?",
+          "say": "hoo-VAYL KOST ut"
+        },
+        {
+          "nl": "betalen · ik betaal",
+          "en": "to pay · I pay",
+          "say": "buh-TAAH-luh · ik buh-TAAHL"
+        },
+        {
+          "nl": "gebruiken · ik gebruik",
+          "en": "to use · I use",
+          "say": "khuh-BROW-kuh · ik khuh-BROWK"
+        },
+        {
+          "nl": "verschillend · verschillende",
+          "en": "different",
+          "say": "vur-SKHIL-lunt · vur-SKHIL-lun-duh"
+        },
+        {
+          "nl": "bijna",
+          "en": "almost",
+          "say": "BEY-nah"
+        },
+        {
+          "nl": "samen",
+          "en": "together · in total",
+          "say": "SAAH-muh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Briefjes en munten",
+      "en": "Notes and coins",
+      "paragraphs": [
+        "There are seven different notes (verschillende briefjes) — but € 200 and € 500 notes are very rare; many shops don't accept big notes.",
+        "Coins: 1, 2, 5, 10, 20 and 50 cent, € 1 and € 2. Dutch shops round cash payments to 5 cents, so 1 and 2 cent coins are hardly used. Most people pay by card anyway (4.15)."
+      ],
+      "table": [
+        [
+          "",
+          ""
+        ],
+        [
+          "briefjes",
+          "€ 5 · € 10 · € 20 · € 50 · € 100 · € 200 · (€ 500)"
+        ],
+        [
+          "munten",
+          "1 · 2 · 5 · 10 · 20 · 50 cent · € 1 · € 2"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "info",
+      "title": "Prijzen lezen en zeggen",
+      "en": "Reading and saying prices",
+      "paragraphs": [
+        "Dutch writes € before the amount and uses a comma for cents: € 2,50 (in the US: $2.50). ,- means 'no cents'.",
+        "Saying it, you can drop 'euro' and 'cent': twee vijftig. Euro has no plural: tien euro (not euros)."
+      ],
+      "table": [
+        [
+          "je schrijft",
+          "je zegt"
+        ],
+        [
+          "€ 2,50",
+          "twee euro vijftig · twee vijftig"
+        ],
+        [
+          "€ 6,24",
+          "zes euro vierentwintig · zes vierentwintig"
+        ],
+        [
+          "€ 0,80",
+          "tachtig cent"
+        ],
+        [
+          "€ 15,-",
+          "vijftien euro"
+        ],
+        [
+          "€ 29,95",
+          "negenentwintig vijfennegentig · bijna dertig euro"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Hoeveel kost de kaas?",
+          "en": "How much is the cheese?"
+        },
+        {
+          "nl": "Het brood kost twee euro vijftig.",
+          "en": "The bread costs two fifty."
+        },
+        {
+          "nl": "Dat is samen bijna tien euro.",
+          "en": "That's almost ten euros in total."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bij de bakker",
+      "en": "At the bakery",
+      "lines": [
+        {
+          "who": "bakker",
+          "nl": "Goedemorgen! Wat mag het zijn?",
+          "en": "Good morning! What can I get you?"
+        },
+        {
+          "who": "Lars",
+          "nl": "Een bruin brood, alstublieft. Hoeveel kost het?",
+          "en": "A loaf of brown bread, please. How much is it?"
+        },
+        {
+          "who": "bakker",
+          "nl": "Twee euro negentig.",
+          "en": "Two ninety."
+        },
+        {
+          "who": "Lars",
+          "nl": "En hoeveel kosten de koekjes?",
+          "en": "And how much are the cookies?"
+        },
+        {
+          "who": "bakker",
+          "nl": "Vier koekjes kosten drie euro.",
+          "en": "Four cookies cost three euros."
+        },
+        {
+          "who": "Lars",
+          "nl": "Doe maar vier koekjes.",
+          "en": "I'll take four cookies."
+        },
+        {
+          "who": "bakker",
+          "nl": "Dat is samen vijf euro negentig. Bijna zes euro.",
+          "en": "That's five ninety in total. Almost six euros."
+        },
+        {
+          "who": "Lars",
+          "nl": "Alstublieft, een briefje van tien.",
+          "en": "Here you go, a ten."
+        },
+        {
+          "who": "bakker",
+          "nl": "Dank u. U krijgt vier euro tien terug.",
+          "en": "Thank you. Here's four ten change."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lars koopt een wit brood.",
+          "a": false,
+          "en": "Lars buys white bread.",
+          "why": {
+            "nl": "Nee, een bruin brood.",
+            "en": "No, brown bread."
+          }
+        },
+        {
+          "q": "Het brood kost € 2,90.",
+          "a": true,
+          "en": "The bread costs €2.90.",
+          "why": {
+            "nl": "Ja, twee euro negentig.",
+            "en": "Yes, two ninety."
+          }
+        },
+        {
+          "q": "Vier koekjes kosten vier euro.",
+          "a": false,
+          "en": "Four cookies cost four euros.",
+          "why": {
+            "nl": "Nee, drie euro.",
+            "en": "No, three euros."
+          }
+        },
+        {
+          "q": "Lars betaalt met een briefje van tien.",
+          "a": true,
+          "en": "Lars pays with a ten-euro note.",
+          "why": {
+            "nl": "Ja, een briefje van tien.",
+            "en": "Yes, a ten."
+          }
+        },
+        {
+          "q": "Lars krijgt € 4,10 terug.",
+          "a": true,
+          "en": "Lars gets €4.10 back.",
+          "why": {
+            "nl": "Ja: 10 − 5,90 = 4,10.",
+            "en": "Yes: 10 − 5.90 = 4.10."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat kost het?",
+      "en": "What does it cost?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "twee euro vijftig",
+          "options": [
+            "€ 2,15",
+            "€ 2,50",
+            "€ 12,50"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zes vierentwintig",
+          "options": [
+            "€ 6,24",
+            "€ 6,42",
+            "€ 4,26"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tachtig cent",
+          "options": [
+            "€ 0,18",
+            "€ 0,80",
+            "€ 8,-"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "negentien vijfennegentig",
+          "options": [
+            "€ 19,95",
+            "€ 95,19",
+            "€ 90,95"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "drie euro dertig",
+          "options": [
+            "€ 3,13",
+            "€ 13,30",
+            "€ 3,30"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "vijftien euro",
+          "options": [
+            "€ 50,-",
+            "€ 15,-",
+            "€ 5,15"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe zeg je het?",
+      "en": "How do you say it?",
+      "items": [
+        {
+          "q": "€ 4,50",
+          "options": [
+            "vier vijftig",
+            "vijftig vier",
+            "vier vijftien"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst de euro's, dan de centen: vier vijftig.",
+            "en": "Euros first, then cents: vier vijftig."
+          }
+        },
+        {
+          "q": "€ 1,99",
+          "options": [
+            "één negenennegentig",
+            "negenennegentig één",
+            "één negentig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "één euro negenennegentig.",
+            "en": "één (euro) negenennegentig."
+          }
+        },
+        {
+          "q": "€ 0,50",
+          "options": [
+            "vijftig cent",
+            "vijftig euro",
+            "vijf cent"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geen euro's: vijftig cent.",
+            "en": "No euros: vijftig cent."
+          }
+        },
+        {
+          "q": "€ 20,-",
+          "options": [
+            "twintig euro",
+            "twintig cent",
+            "twee euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": ",- = geen centen.",
+            "en": ",- = no cents."
+          }
+        },
+        {
+          "q": "€ 9,95",
+          "options": [
+            "bijna tien euro",
+            "bijna negen euro",
+            "meer dan tien euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "9,95 is bijna 10.",
+            "en": "9.95 is almost 10."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Hoeveel ___ de appels?",
+          "options": [
+            "kosten",
+            "betalen",
+            "munten"
+          ],
+          "a": 0,
+          "en": "How much are the apples?",
+          "why": {
+            "nl": "De appels = zij → kosten.",
+            "en": "the apples = they → kosten."
+          }
+        },
+        {
+          "q": "Ik ___ met een briefje van twintig.",
+          "options": [
+            "betaal",
+            "kost",
+            "gebruik"
+          ],
+          "a": 0,
+          "en": "I pay with a twenty.",
+          "why": {
+            "nl": "ik betaal = I pay.",
+            "en": "I pay = ik betaal."
+          }
+        },
+        {
+          "q": "€ 1 en € 2 zijn ___.",
+          "options": [
+            "munten",
+            "briefjes",
+            "bedragen"
+          ],
+          "a": 0,
+          "en": "€1 and €2 are coins.",
+          "why": {
+            "nl": "€ 1 en € 2 zijn munten.",
+            "en": "€1 and €2 are coins."
+          }
+        },
+        {
+          "q": "Het ___ is € 12,40.",
+          "options": [
+            "bedrag",
+            "briefje",
+            "bijna"
+          ],
+          "a": 0,
+          "en": "The amount is €12.40.",
+          "why": {
+            "nl": "het bedrag = the amount.",
+            "en": "the amount = het bedrag."
+          }
+        },
+        {
+          "q": "Het is ___ vijf uur. Nog twee minuten!",
+          "options": [
+            "bijna",
+            "samen",
+            "verschillend"
+          ],
+          "a": 0,
+          "en": "It's almost five o'clock. Two more minutes!",
+          "why": {
+            "nl": "bijna = almost.",
+            "en": "almost = bijna."
+          }
+        },
+        {
+          "q": "Ik ___ altijd mijn fiets.",
+          "options": [
+            "gebruik",
+            "kost",
+            "betaalt"
+          ],
+          "a": 0,
+          "en": "I always use my bike.",
+          "why": {
+            "nl": "gebruiken = to use.",
+            "en": "to use = gebruiken."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ met munten.",
+          "verb": "betalen",
+          "a": [
+            "betaal"
+          ],
+          "en": "I pay with coins.",
+          "why": {
+            "nl": "ik → betaal (aa)",
+            "en": "ik → betaal (aa)"
+          }
+        },
+        {
+          "q": "Wat ___ het brood?",
+          "verb": "kosten",
+          "a": [
+            "kost"
+          ],
+          "en": "How much is the bread?",
+          "why": {
+            "nl": "het brood = het → kost",
+            "en": "the bread = it → kost"
+          }
+        },
+        {
+          "q": "De tomaten ___ € 2,-.",
+          "verb": "kosten",
+          "a": [
+            "kosten"
+          ],
+          "en": "The tomatoes cost €2.",
+          "why": {
+            "nl": "de tomaten = zij → kosten",
+            "en": "the tomatoes = they → kosten"
+          }
+        },
+        {
+          "q": "Lars ___ met een briefje.",
+          "verb": "betalen",
+          "a": [
+            "betaalt"
+          ],
+          "en": "Lars pays with a note.",
+          "why": {
+            "nl": "Lars = hij → betaal + t",
+            "en": "Lars = he → betaal + t"
+          }
+        },
+        {
+          "q": "Wij ___ geen munten van één cent.",
+          "verb": "gebruiken",
+          "a": [
+            "gebruiken"
+          ],
+          "en": "We don't use one-cent coins.",
+          "why": {
+            "nl": "wij → gebruiken",
+            "en": "wij → gebruiken"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how much the bread is.",
+          "nl": "Hoeveel kost het brood?"
+        },
+        {
+          "prompt": "Say the price € 3,75.",
+          "nl": "Drie vijfenzeventig."
+        },
+        {
+          "prompt": "Say: I pay with a twenty.",
+          "nl": "Ik betaal met een briefje van twintig."
+        }
+      ]
+    }
+  ]
+}

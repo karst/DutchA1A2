@@ -1,0 +1,564 @@
+{
+  "id": "t4-06",
+  "number": "4.6",
+  "nl": "Woorden met -ig",
+  "en": "Words ending in -ig",
+  "uitspraak": "medeklinkers",
+  "goals": [
+    "Say the ending -ig the Dutch way: -ukh",
+    "Count in tens: twintig, dertig … negentig",
+    "Learn useful -ig words: nodig, gezellig, jarig, handig …"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Je ziet -ig, je zegt -ukh",
+      "en": "You see -ig, you say -ukh",
+      "paragraphs": [
+        "At the end of a word, -ig does NOT sound like English 'ig' (as in 'big'). The i becomes a short, lazy 'uh' (like the e in 'the') and the g is the Dutch throat sound: -ukh.",
+        "twintig → TVIN-tukh · gezellig → khuh-ZEL-lukh · nodig → NOH-dukh.",
+        "The stress is never on -ig: it's always on an earlier part of the word.",
+        "Same lazy sound in -lijk: smakelijk → SMAAH-kuh-luk (you met it in Eet smakelijk!)."
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Woorden met -ig",
+      "en": "Words with -ig",
+      "items": [
+        {
+          "nl": "twintig",
+          "en": "twenty",
+          "say": "TVIN-tukh"
+        },
+        {
+          "nl": "dertig",
+          "en": "thirty",
+          "say": "DER-tukh"
+        },
+        {
+          "nl": "veertig",
+          "en": "forty",
+          "say": "FAYR-tukh"
+        },
+        {
+          "nl": "vijftig",
+          "en": "fifty",
+          "say": "FEYF-tukh"
+        },
+        {
+          "nl": "zestig",
+          "en": "sixty",
+          "say": "ZES-tukh"
+        },
+        {
+          "nl": "zeventig",
+          "en": "seventy",
+          "say": "ZAY-vun-tukh"
+        },
+        {
+          "nl": "tachtig",
+          "en": "eighty",
+          "say": "TAHKH-tukh"
+        },
+        {
+          "nl": "negentig",
+          "en": "ninety",
+          "say": "NAY-khun-tukh"
+        },
+        {
+          "nl": "nodig",
+          "en": "needed",
+          "say": "NOH-dukh"
+        },
+        {
+          "nl": "gezellig",
+          "en": "cozy · fun",
+          "say": "khuh-ZEL-lukh"
+        },
+        {
+          "nl": "aardig",
+          "en": "nice · kind",
+          "say": "AAHR-dukh"
+        },
+        {
+          "nl": "rustig",
+          "en": "quiet · calm",
+          "say": "RUHS-tukh"
+        },
+        {
+          "nl": "jarig",
+          "en": "having a birthday",
+          "say": "YAAH-rukh",
+          "note": "Ik ben jarig = It's my birthday"
+        },
+        {
+          "nl": "handig",
+          "en": "handy · useful",
+          "say": "HAHN-dukh"
+        },
+        {
+          "nl": "grappig",
+          "en": "funny",
+          "say": "KHRAHP-pukh"
+        },
+        {
+          "nl": "gelukkig",
+          "en": "happy · luckily",
+          "say": "khuh-LUHK-kukh"
+        },
+        {
+          "nl": "lastig",
+          "en": "difficult · annoying",
+          "say": "LAHS-tukh"
+        },
+        {
+          "nl": "vorig · vorige",
+          "en": "last (week, year …)",
+          "say": "VOH-rukh · VOH-ruh-khuh"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "twintig",
+          "en": "twenty"
+        },
+        {
+          "nl": "veertig",
+          "en": "forty"
+        },
+        {
+          "nl": "tachtig",
+          "en": "eighty"
+        },
+        {
+          "nl": "nodig",
+          "en": "needed"
+        },
+        {
+          "nl": "gezellig",
+          "en": "cozy"
+        },
+        {
+          "nl": "jarig",
+          "en": "having a birthday"
+        },
+        {
+          "nl": "grappig",
+          "en": "funny"
+        },
+        {
+          "nl": "gelukkig",
+          "en": "happy"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ik ben jarig!",
+      "en": "It's my birthday!",
+      "lines": [
+        {
+          "nl": "Vandaag is Gijs jarig. Hij wordt dertig.",
+          "en": "Today is Gijs's birthday. He's turning thirty."
+        },
+        {
+          "nl": "Zijn vrienden komen allemaal. Het is heel gezellig.",
+          "en": "All his friends are coming. It's really fun."
+        },
+        {
+          "nl": "Zijn buurvrouw is ook aardig: ze geeft hem een handig boek over koken.",
+          "en": "His neighbor is nice too: she gives him a handy book about cooking."
+        },
+        {
+          "nl": "Zijn broer vertelt een grappig verhaal.",
+          "en": "His brother tells a funny story."
+        },
+        {
+          "nl": "Om tien uur is het weer rustig in huis.",
+          "en": "At ten o'clock the house is quiet again."
+        },
+        {
+          "nl": "Gijs is moe, maar heel gelukkig.",
+          "en": "Gijs is tired, but very happy."
+        }
+      ],
+      "instruction": "Every word ending in -ig here: the ending is -ukh."
+    },
+    {
+      "type": "info",
+      "title": "Een verjaardag in Nederland",
+      "en": "A Dutch birthday",
+      "paragraphs": [
+        "On your birthday you often bring the treat yourself (cake at work!). At a birthday party at home, guests sit in a circle and congratulate EVERYONE — not just the birthday person: Gefeliciteerd met je zoon! (Congratulations on your son!)."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Gijs is vandaag jarig.",
+          "a": true,
+          "en": "It's Gijs's birthday today.",
+          "why": {
+            "nl": "Ja, hij wordt dertig.",
+            "en": "Yes, he's turning thirty."
+          }
+        },
+        {
+          "q": "Gijs wordt veertig.",
+          "a": false,
+          "en": "Gijs is turning forty.",
+          "why": {
+            "nl": "Nee, dertig.",
+            "en": "No, thirty."
+          }
+        },
+        {
+          "q": "Het feest is gezellig.",
+          "a": true,
+          "en": "The party is fun.",
+          "why": {
+            "nl": "Ja, heel gezellig.",
+            "en": "Yes, very."
+          }
+        },
+        {
+          "q": "Zijn buurvrouw geeft hem een boek.",
+          "a": true,
+          "en": "His neighbor gives him a book.",
+          "why": {
+            "nl": "Ja, een handig boek over koken.",
+            "en": "Yes, a cookbook."
+          }
+        },
+        {
+          "q": "Om tien uur is het druk in huis.",
+          "a": false,
+          "en": "At ten the house is busy.",
+          "why": {
+            "nl": "Nee, dan is het weer rustig.",
+            "en": "No, then it's quiet again."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk getal?",
+      "en": "Which number?",
+      "items": [
+        {
+          "q": "40",
+          "options": [
+            "veertien",
+            "veertig",
+            "vierentwintig"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "40 = veertig (VAYR-tukh). Let op: vier → veer!",
+            "en": "40 = veertig. Note: vier → veer!"
+          }
+        },
+        {
+          "q": "80",
+          "options": [
+            "achttien",
+            "tachtig",
+            "achtentwintig"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "80 = tachtig — met een t ervoor!",
+            "en": "80 = tachtig — with an extra t in front!"
+          }
+        },
+        {
+          "q": "30",
+          "options": [
+            "dertig",
+            "dertien",
+            "drie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "30 = dertig. drie → der!",
+            "en": "30 = dertig. drie → der!"
+          }
+        },
+        {
+          "q": "90",
+          "options": [
+            "negentien",
+            "negen",
+            "negentig"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "90 = negentig.",
+            "en": "90 = negentig."
+          }
+        },
+        {
+          "q": "70",
+          "options": [
+            "zeventig",
+            "zeventien",
+            "zevenentwintig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "70 = zeventig.",
+            "en": "70 = zeventig."
+          }
+        },
+        {
+          "q": "50",
+          "options": [
+            "vijftien",
+            "vijftig",
+            "vijfentwintig"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "50 = vijftig.",
+            "en": "50 = vijftig."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk getal hoor je?",
+      "en": "Which number do you hear?",
+      "instruction": "-tien (13–19) has stress at the end: der-TEEN. -tig (20–90) has stress at the start: DER-tukh.",
+      "items": [
+        {
+          "audio": "veertig",
+          "options": [
+            "14",
+            "40",
+            "44"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "dertien",
+          "options": [
+            "13",
+            "30",
+            "3"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "tachtig",
+          "options": [
+            "18",
+            "80",
+            "88"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "zestig",
+          "options": [
+            "16",
+            "60",
+            "66"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "negentien",
+          "options": [
+            "9",
+            "19",
+            "90"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "vijftig",
+          "options": [
+            "15",
+            "50",
+            "55"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord is weg?",
+      "en": "Which word is missing?",
+      "items": [
+        {
+          "q": "Ik heb een pen ___. Heb jij er een?",
+          "options": [
+            "nodig",
+            "jarig",
+            "grappig"
+          ],
+          "a": 0,
+          "en": "I need a pen. Do you have one?",
+          "why": {
+            "nl": "nodig hebben = to need.",
+            "en": "need = nodig hebben."
+          }
+        },
+        {
+          "q": "Vandaag ben ik ___! Ik word vijfentwintig.",
+          "options": [
+            "jarig",
+            "rustig",
+            "lastig"
+          ],
+          "a": 0,
+          "en": "Today is my birthday! I'm turning twenty-five.",
+          "why": {
+            "nl": "jarig = het is je verjaardag.",
+            "en": "jarig = it's your birthday."
+          }
+        },
+        {
+          "q": "Hij vertelt een ___ verhaal. Iedereen lacht.",
+          "options": [
+            "grappig",
+            "nodig",
+            "vorig"
+          ],
+          "a": 0,
+          "en": "He tells a funny story. Everyone laughs.",
+          "why": {
+            "nl": "Iedereen lacht: grappig.",
+            "en": "Everyone laughs: funny."
+          }
+        },
+        {
+          "q": "Op zondag is het ___ in de stad: weinig mensen.",
+          "options": [
+            "rustig",
+            "jarig",
+            "handig"
+          ],
+          "a": 0,
+          "en": "On Sunday it's quiet downtown: few people.",
+          "why": {
+            "nl": "Weinig mensen = rustig.",
+            "en": "Few people = quiet."
+          }
+        },
+        {
+          "q": "___ week was ik in Parijs.",
+          "options": [
+            "Vorige",
+            "Gezellige",
+            "Aardige"
+          ],
+          "a": 0,
+          "en": "Last week I was in Paris.",
+          "why": {
+            "nl": "vorige week = last week.",
+            "en": "last week = vorige week."
+          }
+        },
+        {
+          "q": "Een fiets is heel ___ in Nederland.",
+          "options": [
+            "handig",
+            "jarig",
+            "lastig"
+          ],
+          "a": 0,
+          "en": "A bike is very handy in the Netherlands.",
+          "why": {
+            "nl": "handig = useful.",
+            "en": "useful = handig."
+          }
+        },
+        {
+          "q": "De buren zijn heel ___. Ze helpen altijd.",
+          "options": [
+            "aardig",
+            "vorig",
+            "nodig"
+          ],
+          "a": 0,
+          "en": "The neighbors are very nice. They always help.",
+          "why": {
+            "nl": "aardig = nice, kind.",
+            "en": "nice = aardig."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "twintig",
+          "hint": "twenty"
+        },
+        {
+          "a": "nodig",
+          "hint": "needed"
+        },
+        {
+          "a": "jarig",
+          "hint": "birthday"
+        },
+        {
+          "a": "rustig",
+          "hint": "quiet"
+        },
+        {
+          "a": "grappig",
+          "hint": "funny"
+        },
+        {
+          "a": "aardig",
+          "hint": "nice"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: Today is my birthday!",
+          "nl": "Vandaag ben ik jarig!"
+        },
+        {
+          "prompt": "Say it's really cozy.",
+          "nl": "Het is heel gezellig."
+        },
+        {
+          "prompt": "Count in tens from twenty to fifty.",
+          "nl": "Twintig, dertig, veertig, vijftig."
+        }
+      ]
+    }
+  ]
+}

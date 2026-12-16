@@ -1,0 +1,517 @@
+{
+  "id": "t4-01",
+  "number": "4.1",
+  "nl": "Boodschappen doen",
+  "en": "Grocery shopping",
+  "goals": [
+    "Name the shops: de supermarkt, de markt, de bakker, de slager",
+    "Say what you buy where: Ik koop brood bij de bakker",
+    "Use kopen: ik koop, hij koopt, wij kopen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de boodschappen",
+          "en": "the groceries · the shopping",
+          "say": "duh BOHT-skhahp-puh"
+        },
+        {
+          "nl": "boodschappen doen",
+          "en": "to go grocery shopping",
+          "say": "BOHT-skhahp-puh DOON"
+        },
+        {
+          "nl": "kopen · ik koop",
+          "en": "to buy · I buy",
+          "say": "KOH-puh · ik KOHP"
+        },
+        {
+          "nl": "de winkel",
+          "en": "the shop · the store",
+          "say": "duh VIN-kul"
+        },
+        {
+          "nl": "de supermarkt",
+          "en": "the supermarket",
+          "say": "duh SEW-pur-mahrkt"
+        },
+        {
+          "nl": "de markt",
+          "en": "the (outdoor) market",
+          "say": "duh MAHRKT"
+        },
+        {
+          "nl": "de bakker",
+          "en": "the baker · the bakery",
+          "say": "duh BAHK-kur"
+        },
+        {
+          "nl": "de slager",
+          "en": "the butcher · the butcher shop",
+          "say": "duh SLAAH-khur"
+        },
+        {
+          "nl": "het brood",
+          "en": "the bread · the loaf",
+          "say": "ut BROHT"
+        },
+        {
+          "nl": "het vlees",
+          "en": "the meat",
+          "say": "ut FLAYS"
+        },
+        {
+          "nl": "de groente · de groenten",
+          "en": "the vegetable · the vegetables",
+          "say": "duh KHROON-tuh · duh KHROON-tuh"
+        },
+        {
+          "nl": "de appel · de appels",
+          "en": "the apple · the apples",
+          "say": "duh AHP-pul · duh AHP-puls"
+        },
+        {
+          "nl": "de boter",
+          "en": "the butter",
+          "say": "duh BOH-tur"
+        },
+        {
+          "nl": "de suiker",
+          "en": "the sugar",
+          "say": "duh SOW-kur"
+        },
+        {
+          "nl": "eerst",
+          "en": "first",
+          "say": "AYRST"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar koop je wat?",
+      "en": "Where do you buy what?",
+      "paragraphs": [
+        "de bakker is the baker AND the bakery; de slager is the butcher AND his shop. Ik ga naar de bakker = I'm going to the bakery.",
+        "bij means 'at' a person or shop: Ik koop brood bij de bakker. Op is for the market: Ik koop appels op de markt. In is for inside a building: in de supermarkt.",
+        "Almost every Dutch town has a weekly outdoor market (de markt) with vegetables, fruit, cheese, fish and flowers — often on Saturday.",
+        "kopen has a long oo: ik koop, jij koopt, wij kopen (like wonen in 3.6)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik koop brood bij de bakker.",
+          "en": "I buy bread at the bakery."
+        },
+        {
+          "nl": "Wij kopen groenten op de markt.",
+          "en": "We buy vegetables at the market."
+        },
+        {
+          "nl": "Hij doet boodschappen in de supermarkt.",
+          "en": "He's doing the shopping at the supermarket."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Esra doet boodschappen",
+      "en": "Esra goes shopping",
+      "lines": [
+        {
+          "nl": "Het is zaterdag. Esra doet boodschappen.",
+          "en": "It's Saturday. Esra is doing the shopping."
+        },
+        {
+          "nl": "Eerst gaat ze naar de markt.",
+          "en": "First she goes to the market."
+        },
+        {
+          "nl": "Daar koopt ze groenten en appels.",
+          "en": "There she buys vegetables and apples."
+        },
+        {
+          "nl": "Dan gaat ze naar de bakker. Ze koopt een bruin brood.",
+          "en": "Then she goes to the bakery. She buys a loaf of brown bread."
+        },
+        {
+          "nl": "Naar de slager gaat ze niet. Esra eet geen vlees.",
+          "en": "She doesn't go to the butcher. Esra doesn't eat meat."
+        },
+        {
+          "nl": "In de supermarkt koopt ze boter, suiker en koffie.",
+          "en": "At the supermarket she buys butter, sugar and coffee."
+        },
+        {
+          "nl": "Haar tas is nu heel zwaar!",
+          "en": "Her bag is very heavy now!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Esra doet boodschappen op zondag.",
+          "a": false,
+          "en": "Esra goes shopping on Sunday.",
+          "why": {
+            "nl": "Nee, het is zaterdag.",
+            "en": "No, it's Saturday."
+          }
+        },
+        {
+          "q": "Op de markt koopt ze groenten.",
+          "a": true,
+          "en": "At the market she buys vegetables.",
+          "why": {
+            "nl": "Ja, groenten en appels.",
+            "en": "Yes, vegetables and apples."
+          }
+        },
+        {
+          "q": "Ze koopt brood bij de slager.",
+          "a": false,
+          "en": "She buys bread at the butcher's.",
+          "why": {
+            "nl": "Nee, brood koop je bij de bakker.",
+            "en": "No, bread comes from the bakery."
+          }
+        },
+        {
+          "q": "Esra eet geen vlees.",
+          "a": true,
+          "en": "Esra doesn't eat meat.",
+          "why": {
+            "nl": "Ja, daarom gaat ze niet naar de slager.",
+            "en": "Yes, so she skips the butcher."
+          }
+        },
+        {
+          "q": "In de supermarkt koopt ze appels.",
+          "a": false,
+          "en": "At the supermarket she buys apples.",
+          "why": {
+            "nl": "Nee, daar koopt ze boter, suiker en koffie.",
+            "en": "No: butter, sugar and coffee."
+          }
+        },
+        {
+          "q": "Haar tas is zwaar.",
+          "a": true,
+          "en": "Her bag is heavy.",
+          "why": {
+            "nl": "Ja, heel zwaar!",
+            "en": "Yes, very heavy!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Zoek bij elkaar",
+      "en": "Find the pairs",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de bakker",
+          "the bakery"
+        ],
+        [
+          "de slager",
+          "the butcher"
+        ],
+        [
+          "de markt",
+          "the market"
+        ],
+        [
+          "het brood",
+          "the bread"
+        ],
+        [
+          "het vlees",
+          "the meat"
+        ],
+        [
+          "de groenten",
+          "the vegetables"
+        ],
+        [
+          "de boter",
+          "the butter"
+        ],
+        [
+          "de suiker",
+          "the sugar"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar koop je het?",
+      "en": "Where do you buy it?",
+      "items": [
+        {
+          "q": "Ik koop vlees bij …",
+          "options": [
+            "de bakker",
+            "de slager",
+            "de markt"
+          ],
+          "a": 1,
+          "en": "I buy meat at …",
+          "why": {
+            "nl": "Vlees koop je bij de slager.",
+            "en": "Meat: the butcher."
+          }
+        },
+        {
+          "q": "Ik koop brood bij …",
+          "options": [
+            "de bakker",
+            "de slager"
+          ],
+          "a": 0,
+          "en": "I buy bread at …",
+          "why": {
+            "nl": "Brood koop je bij de bakker.",
+            "en": "Bread: the bakery."
+          }
+        },
+        {
+          "q": "Ik koop appels op …",
+          "options": [
+            "de bakker",
+            "de markt",
+            "de slager"
+          ],
+          "a": 1,
+          "en": "I buy apples at …",
+          "why": {
+            "nl": "op de markt — op, want het is buiten.",
+            "en": "op de markt — outdoors, so op."
+          }
+        },
+        {
+          "q": "Brood, vlees, boter, koffie: alles in één winkel!",
+          "options": [
+            "de supermarkt",
+            "de bakker",
+            "de slager"
+          ],
+          "a": 0,
+          "en": "Bread, meat, butter, coffee: everything in one shop!",
+          "why": {
+            "nl": "In de supermarkt is alles.",
+            "en": "The supermarket has everything."
+          }
+        },
+        {
+          "q": "Ik ga ___ de markt.",
+          "options": [
+            "naar",
+            "bij",
+            "van"
+          ],
+          "a": 0,
+          "en": "I'm going to the market.",
+          "why": {
+            "nl": "gaan + naar: ik ga naar de markt.",
+            "en": "going to = gaan naar."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ een brood.",
+          "verb": "kopen",
+          "a": [
+            "koop"
+          ],
+          "en": "I buy a loaf of bread.",
+          "why": {
+            "nl": "ik → koop (oo)",
+            "en": "ik → koop (oo)"
+          }
+        },
+        {
+          "q": "Esra ___ appels op de markt.",
+          "verb": "kopen",
+          "a": [
+            "koopt"
+          ],
+          "en": "Esra buys apples at the market.",
+          "why": {
+            "nl": "Esra = zij → koop + t",
+            "en": "Esra = she → koop + t"
+          }
+        },
+        {
+          "q": "Wij ___ boodschappen.",
+          "verb": "doen",
+          "a": [
+            "doen"
+          ],
+          "en": "We're doing the shopping.",
+          "why": {
+            "nl": "wij → doen",
+            "en": "wij → doen"
+          }
+        },
+        {
+          "q": "Hij ___ boodschappen op zaterdag.",
+          "verb": "doen",
+          "a": [
+            "doet"
+          ],
+          "en": "He does the shopping on Saturday.",
+          "why": {
+            "nl": "hij → doet",
+            "en": "hij → doet"
+          }
+        },
+        {
+          "q": "___ jij vlees bij de slager?",
+          "verb": "kopen",
+          "a": [
+            "Koop"
+          ],
+          "en": "Do you buy meat at the butcher's?",
+          "why": {
+            "nl": "Vraag: koop jij — zonder t.",
+            "en": "Question: koop jij — the t falls off."
+          }
+        },
+        {
+          "q": "Mijn ouders ___ alles in de supermarkt.",
+          "verb": "kopen",
+          "a": [
+            "kopen"
+          ],
+          "en": "My parents buy everything at the supermarket.",
+          "why": {
+            "nl": "mijn ouders = zij → kopen",
+            "en": "my parents = they → kopen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "koop",
+            "brood",
+            "bij",
+            "de",
+            "bakker"
+          ],
+          "a": [
+            "Ik koop brood bij de bakker."
+          ],
+          "en": "I buy bread at the bakery."
+        },
+        {
+          "words": [
+            "wij",
+            "doen",
+            "boodschappen",
+            "op",
+            "zaterdag"
+          ],
+          "a": [
+            "Wij doen boodschappen op zaterdag."
+          ],
+          "en": "We do the shopping on Saturday."
+        },
+        {
+          "words": [
+            "waar",
+            "koop",
+            "jij",
+            "vlees"
+          ],
+          "a": [
+            "Waar koop jij vlees?"
+          ],
+          "en": "Where do you buy meat?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Maak goede woorden",
+      "en": "Make the right words",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "brood",
+          "hint": "bread"
+        },
+        {
+          "a": "vlees",
+          "hint": "meat"
+        },
+        {
+          "a": "bakker",
+          "hint": "baker"
+        },
+        {
+          "a": "markt",
+          "hint": "market"
+        },
+        {
+          "a": "boter",
+          "hint": "butter"
+        },
+        {
+          "a": "suiker",
+          "hint": "sugar"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm doing the shopping.",
+          "nl": "Ik doe boodschappen."
+        },
+        {
+          "prompt": "Say: I buy bread at the bakery.",
+          "nl": "Ik koop brood bij de bakker."
+        },
+        {
+          "prompt": "Ask: Where do you buy vegetables?",
+          "nl": "Waar koop jij groenten?"
+        }
+      ]
+    }
+  ]
+}

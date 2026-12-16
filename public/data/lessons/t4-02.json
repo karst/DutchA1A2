@@ -1,0 +1,509 @@
+{
+  "id": "t4-02",
+  "number": "4.2",
+  "nl": "Ik kom, wij komen – ik ga, wij gaan",
+  "en": "Two irregular verbs: komen and gaan",
+  "goals": [
+    "Use every form of komen and gaan",
+    "Know that staan goes just like gaan",
+    "Say where you're going: naar huis, naar de markt"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "komen · ik kom",
+          "en": "to come · I come",
+          "say": "KOH-muh · ik KOM"
+        },
+        {
+          "nl": "gaan · ik ga",
+          "en": "to go · I go",
+          "say": "KHAAHN · ik KHAAH"
+        },
+        {
+          "nl": "staan · ik sta",
+          "en": "to stand · I stand",
+          "say": "STAAHN · ik STAAH"
+        },
+        {
+          "nl": "naar",
+          "en": "to (a place)",
+          "say": "NAAHR"
+        },
+        {
+          "nl": "naar huis",
+          "en": "home (going home)",
+          "say": "naahr HOWS"
+        },
+        {
+          "nl": "de stad",
+          "en": "the city · downtown",
+          "say": "duh STAHT"
+        },
+        {
+          "nl": "Kom je ook?",
+          "en": "Are you coming too?",
+          "say": "KOM yuh OHK"
+        },
+        {
+          "nl": "Tot zaterdag!",
+          "en": "See you Saturday!",
+          "say": "tot ZAAH-tur-dahkh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik kom, wij komen – ik ga, wij gaan",
+      "en": "Two irregular verbs",
+      "paragraphs": [
+        "You already know two irregular verbs: zijn and hebben. komen and gaan are almost regular — learn the ik-form and the rest follows the normal rules.",
+        "komen: the oo in the verb becomes a short o: ik kom (not ik koom!), jij komt, wij komen.",
+        "gaan: ik ga, jij gaat, wij gaan. staan goes exactly like gaan: ik sta, jij staat, wij staan.",
+        "Question with jij: the t falls off — Kom jij ook? Ga jij naar huis?"
+      ],
+      "table": [
+        [
+          "",
+          "komen",
+          "gaan",
+          "staan"
+        ],
+        [
+          "ik",
+          "kom",
+          "ga",
+          "sta"
+        ],
+        [
+          "jij · je",
+          "komt",
+          "gaat",
+          "staat"
+        ],
+        [
+          "vraag · question",
+          "kom jij?",
+          "ga jij?",
+          "sta jij?"
+        ],
+        [
+          "u",
+          "komt",
+          "gaat",
+          "staat"
+        ],
+        [
+          "hij · zij · het",
+          "komt",
+          "gaat",
+          "staat"
+        ],
+        [
+          "wij · jullie · zij",
+          "komen",
+          "gaan",
+          "staan"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik kom uit Amerika.",
+          "en": "I come from America."
+        },
+        {
+          "nl": "Wij gaan naar de markt.",
+          "en": "We're going to the market."
+        },
+        {
+          "nl": "Ga jij ook naar huis?",
+          "en": "Are you going home too?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een berichtje",
+      "en": "A text message",
+      "lines": [
+        {
+          "who": "Roos",
+          "nl": "Hoi Teun! Ik ga zaterdag naar de markt in de stad. Kom je ook?",
+          "en": "Hi Teun! I'm going to the market downtown on Saturday. Are you coming too?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Ja, leuk! Gaat Isa ook mee?",
+          "en": "Yes, fun! Is Isa coming along too?"
+        },
+        {
+          "who": "Roos",
+          "nl": "Nee, Isa gaat naar haar oma. Haar ouders komen ook.",
+          "en": "No, Isa is going to her grandma's. Her parents are coming too."
+        },
+        {
+          "who": "Teun",
+          "nl": "En Bas en Floor?",
+          "en": "And Bas and Floor?"
+        },
+        {
+          "who": "Roos",
+          "nl": "Zij komen niet. Ze gaan zwemmen.",
+          "en": "They're not coming. They're going swimming."
+        },
+        {
+          "who": "Teun",
+          "nl": "Oké! Ik kom om tien uur naar jouw huis.",
+          "en": "Okay! I'll come to your house at ten."
+        },
+        {
+          "who": "Roos",
+          "nl": "Super. Tot zaterdag!",
+          "en": "Great. See you Saturday!"
+        }
+      ],
+      "instruction": "mee means 'along': Ga je mee? = Are you coming along? You'll see it again in 4.15."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Roos gaat naar de markt.",
+          "a": true,
+          "en": "Roos is going to the market.",
+          "why": {
+            "nl": "Ja, zaterdag, in de stad.",
+            "en": "Yes, on Saturday, downtown."
+          }
+        },
+        {
+          "q": "Teun komt niet.",
+          "a": false,
+          "en": "Teun isn't coming.",
+          "why": {
+            "nl": "Nee, Teun zegt: 'Ja, leuk!'",
+            "en": "No, Teun says yes."
+          }
+        },
+        {
+          "q": "Isa gaat naar haar oma.",
+          "a": true,
+          "en": "Isa is going to her grandma's.",
+          "why": {
+            "nl": "Ja, naar haar oma.",
+            "en": "Yes, to her grandma's."
+          }
+        },
+        {
+          "q": "Bas en Floor gaan naar de markt.",
+          "a": false,
+          "en": "Bas and Floor are going to the market.",
+          "why": {
+            "nl": "Nee, ze gaan zwemmen.",
+            "en": "No, they're going swimming."
+          }
+        },
+        {
+          "q": "Teun komt naar het huis van Roos.",
+          "a": true,
+          "en": "Teun is coming to Roos's house.",
+          "why": {
+            "nl": "Ja: 'Ik kom om tien uur naar jouw huis.'",
+            "en": "Yes, at ten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de zin goed of fout?",
+      "en": "Is the sentence right or wrong?",
+      "items": [
+        {
+          "q": "Ik koom uit Canada.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I come from Canada.",
+          "why": {
+            "nl": "Fout: ik kom — met één o.",
+            "en": "Wrong: ik kom — one o."
+          }
+        },
+        {
+          "q": "Jullie gaan naar huis.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "You're going home.",
+          "why": {
+            "nl": "Goed: jullie gaan.",
+            "en": "Right: jullie gaan."
+          }
+        },
+        {
+          "q": "Mijn zus gaan naar school.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "My sister goes to school.",
+          "why": {
+            "nl": "Fout: mijn zus = zij → gaat.",
+            "en": "Wrong: my sister = she → gaat."
+          }
+        },
+        {
+          "q": "Komt jij morgen?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "Are you coming tomorrow?",
+          "why": {
+            "nl": "Fout: kom jij? — zonder t.",
+            "en": "Wrong: kom jij? — no t."
+          }
+        },
+        {
+          "q": "Wij komen om negen uur.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "We're coming at nine.",
+          "why": {
+            "nl": "Goed: wij komen.",
+            "en": "Right: wij komen."
+          }
+        },
+        {
+          "q": "Ik gaat naar de bakker.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "I'm going to the bakery.",
+          "why": {
+            "nl": "Fout: ik ga.",
+            "en": "Wrong: ik ga."
+          }
+        },
+        {
+          "q": "De kinderen staan in de keuken.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "The children are standing in the kitchen.",
+          "why": {
+            "nl": "Goed: de kinderen = zij → staan.",
+            "en": "Right: the children = they → staan."
+          }
+        },
+        {
+          "q": "U komt uit Engeland.",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "You come from England.",
+          "why": {
+            "nl": "Goed: u komt.",
+            "en": "Right: u komt."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ naar de slager.",
+          "verb": "gaan",
+          "a": [
+            "ga"
+          ],
+          "en": "I'm going to the butcher's.",
+          "why": {
+            "nl": "ik → ga",
+            "en": "ik → ga"
+          }
+        },
+        {
+          "q": "Hij ___ uit Ierland.",
+          "verb": "komen",
+          "a": [
+            "komt"
+          ],
+          "en": "He comes from Ireland.",
+          "why": {
+            "nl": "hij → kom + t",
+            "en": "hij → kom + t"
+          }
+        },
+        {
+          "q": "Wij ___ morgen niet.",
+          "verb": "komen",
+          "a": [
+            "komen"
+          ],
+          "en": "We're not coming tomorrow.",
+          "why": {
+            "nl": "wij → komen",
+            "en": "wij → komen"
+          }
+        },
+        {
+          "q": "Jullie ___ naar de stad.",
+          "verb": "gaan",
+          "a": [
+            "gaan"
+          ],
+          "en": "You're going downtown.",
+          "why": {
+            "nl": "jullie → gaan",
+            "en": "jullie → gaan"
+          }
+        },
+        {
+          "q": "___ jij ook naar huis?",
+          "verb": "gaan",
+          "a": [
+            "Ga"
+          ],
+          "en": "Are you going home too?",
+          "why": {
+            "nl": "Vraag: ga jij — zonder t.",
+            "en": "Question: ga jij — no t."
+          }
+        },
+        {
+          "q": "Ik ___ uit de Verenigde Staten.",
+          "verb": "komen",
+          "a": [
+            "kom"
+          ],
+          "en": "I come from the United States.",
+          "why": {
+            "nl": "ik → kom (één o)",
+            "en": "ik → kom (one o)"
+          }
+        },
+        {
+          "q": "De fiets ___ in de schuur.",
+          "verb": "staan",
+          "a": [
+            "staat"
+          ],
+          "en": "The bike is in the shed.",
+          "why": {
+            "nl": "de fiets = hij → staat",
+            "en": "the bike = it → staat"
+          }
+        },
+        {
+          "q": "Mijn buren ___ zaterdag eten.",
+          "verb": "komen",
+          "a": [
+            "komen"
+          ],
+          "en": "My neighbors are coming to dinner on Saturday.",
+          "why": {
+            "nl": "mijn buren = zij → komen",
+            "en": "my neighbors = they → komen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ga",
+            "naar",
+            "huis"
+          ],
+          "a": [
+            "Ik ga naar huis."
+          ],
+          "en": "I'm going home."
+        },
+        {
+          "words": [
+            "kom",
+            "jij",
+            "ook"
+          ],
+          "a": [
+            "Kom jij ook?"
+          ],
+          "en": "Are you coming too?"
+        },
+        {
+          "words": [
+            "wij",
+            "gaan",
+            "zaterdag",
+            "naar",
+            "de",
+            "markt"
+          ],
+          "a": [
+            "Wij gaan zaterdag naar de markt."
+          ],
+          "en": "We're going to the market on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you come from.",
+          "nl": "Ik kom uit Amerika."
+        },
+        {
+          "prompt": "Say: I'm going to the supermarket.",
+          "nl": "Ik ga naar de supermarkt."
+        },
+        {
+          "prompt": "Ask a friend: Are you coming too?",
+          "nl": "Kom jij ook?"
+        }
+      ]
+    }
+  ]
+}

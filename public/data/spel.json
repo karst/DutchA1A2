@@ -1361,6 +1361,182 @@
       "nl": "ligt",
       "en": "lies",
       "lesson": "t3-12"
+    },
+    {
+      "nl": "koop",
+      "en": "buy",
+      "lesson": "t4-01"
+    },
+    {
+      "nl": "boodschappen",
+      "en": "groceries",
+      "lesson": "t4-01",
+      "gloss": "shopping"
+    },
+    {
+      "nl": "doe",
+      "en": "do",
+      "lesson": "t4-01"
+    },
+    {
+      "nl": "bij",
+      "en": "at",
+      "lesson": "t4-01"
+    },
+    {
+      "nl": "bakker",
+      "en": "baker",
+      "lesson": "t4-01",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "slager",
+      "en": "butcher",
+      "lesson": "t4-01",
+      "cats": [
+        "person"
+      ]
+    },
+    {
+      "nl": "markt",
+      "en": "market",
+      "lesson": "t4-01"
+    },
+    {
+      "nl": "brood",
+      "en": "bread",
+      "lesson": "t4-01"
+    },
+    {
+      "nl": "ook",
+      "en": "too",
+      "lesson": "t4-02",
+      "gloss": "also"
+    },
+    {
+      "nl": "eet",
+      "en": "eat",
+      "lesson": "t4-03"
+    },
+    {
+      "nl": "wijn",
+      "en": "wine",
+      "lesson": "t4-03",
+      "cats": [
+        "drink"
+      ]
+    },
+    {
+      "nl": "soep",
+      "en": "soup",
+      "lesson": "t4-04"
+    },
+    {
+      "nl": "nodig",
+      "en": "needed",
+      "lesson": "t4-04"
+    },
+    {
+      "nl": "klaar",
+      "en": "ready",
+      "lesson": "t4-04"
+    },
+    {
+      "nl": "jarig",
+      "en": "having a birthday",
+      "lesson": "t4-06",
+      "gloss": "birthday"
+    },
+    {
+      "nl": "vind",
+      "en": "find",
+      "lesson": "t4-07",
+      "gloss": "find (think)"
+    },
+    {
+      "nl": "lekker",
+      "en": "tasty",
+      "lesson": "t4-07"
+    },
+    {
+      "nl": "kaas",
+      "en": "cheese",
+      "lesson": "t4-07"
+    },
+    {
+      "nl": "altijd",
+      "en": "always",
+      "lesson": "t4-07"
+    },
+    {
+      "nl": "nooit",
+      "en": "never",
+      "lesson": "t4-07"
+    },
+    {
+      "nl": "hoeveel",
+      "en": "how much",
+      "lesson": "t4-08"
+    },
+    {
+      "nl": "meer",
+      "en": "more",
+      "lesson": "t4-09"
+    },
+    {
+      "nl": "kost",
+      "en": "costs",
+      "lesson": "t4-10"
+    },
+    {
+      "nl": "euro",
+      "en": "euros",
+      "lesson": "t4-10",
+      "gloss": "euro"
+    },
+    {
+      "nl": "honger",
+      "en": "hunger",
+      "lesson": "t4-11"
+    },
+    {
+      "nl": "mag",
+      "en": "may",
+      "lesson": "t4-12",
+      "gloss": "may (can)"
+    },
+    {
+      "nl": "pond",
+      "en": "pound",
+      "lesson": "t4-12",
+      "gloss": "pound (500 g)"
+    },
+    {
+      "nl": "aardbeien",
+      "en": "strawberries",
+      "lesson": "t4-12"
+    },
+    {
+      "nl": "pinnen",
+      "en": "pay by card",
+      "lesson": "t4-15"
+    },
+    {
+      "nl": "pin",
+      "en": "pay by card",
+      "lesson": "t4-15"
+    },
+    {
+      "nl": "want",
+      "en": "because",
+      "lesson": "t4-15"
+    },
+    {
+      "nl": "geld",
+      "en": "money",
+      "lesson": "t4-15"
     }
   ],
   "templates": [
@@ -2071,6 +2247,166 @@
         "My key is lying on the table."
       ],
       "note": "Flat things 'lie' in Dutch: liggen."
+    },
+    {
+      "nl": "Ik koop brood bij de bakker.",
+      "en": "I buy bread at the bakery.",
+      "alt": [
+        "I am buying bread at the bakery.",
+        "I'm buying bread at the bakery.",
+        "I buy bread at the baker's."
+      ]
+    },
+    {
+      "nl": "Ik doe boodschappen.",
+      "en": "I do the shopping.",
+      "alt": [
+        "I am doing the shopping.",
+        "I'm doing the shopping.",
+        "I do the groceries.",
+        "I go grocery shopping.",
+        "I am doing the groceries.",
+        "I'm doing the groceries."
+      ],
+      "note": "boodschappen doen = to do the (grocery) shopping."
+    },
+    {
+      "nl": "{name} gaat naar de markt.",
+      "en": "{name} is going to the market.",
+      "alt": [
+        "{name} goes to the market."
+      ]
+    },
+    {
+      "nl": "{name} gaat naar de bakker.",
+      "en": "{name} is going to the bakery.",
+      "alt": [
+        "{name} goes to the bakery.",
+        "{name} is going to the baker's.",
+        "{name} goes to the baker's."
+      ],
+      "note": "de bakker = the baker and the bakery."
+    },
+    {
+      "nl": "Kom jij ook?",
+      "en": "Are you coming too?",
+      "alt": [
+        "Are you coming as well?",
+        "Do you come too?",
+        "Are you also coming?"
+      ],
+      "note": "Question with jij: kom jij — the t falls off."
+    },
+    {
+      "nl": "Ik vind {food} lekker.",
+      "en": "I like {food}.",
+      "alt": [
+        "I find {food} tasty.",
+        "I find {food} delicious.",
+        "I think {food} is tasty.",
+        "I think {food} is delicious."
+      ],
+      "gloss": {
+        "1": "find (think)"
+      },
+      "note": "Literally: I find … tasty — the Dutch way to say you like food."
+    },
+    {
+      "nl": "Ik eet nooit {food}.",
+      "en": "I never eat {food}.",
+      "note": "nooit comes right after the verb."
+    },
+    {
+      "nl": "{name} eet altijd {food}.",
+      "en": "{name} always eats {food}.",
+      "note": "altijd comes right after the verb."
+    },
+    {
+      "nl": "Ik heb een {thing} nodig.",
+      "en": "I need a {thing}.",
+      "note": "nodig hebben = to need; nodig goes to the end. Literally: I have a … needed."
+    },
+    {
+      "nl": "De soep is klaar.",
+      "en": "The soup is ready.",
+      "alt": [
+        "The soup is done."
+      ]
+    },
+    {
+      "nl": "Hoeveel kost de kaas?",
+      "en": "How much is the cheese?",
+      "alt": [
+        "How much does the cheese cost?"
+      ],
+      "note": "Literally: how much costs the cheese?"
+    },
+    {
+      "nl": "Het brood kost twee euro.",
+      "en": "The bread costs two euros.",
+      "alt": [
+        "The bread is two euros.",
+        "The bread costs 2 euros.",
+        "The bread is 2 euros."
+      ],
+      "note": "euro has no plural in Dutch: twee euro."
+    },
+    {
+      "nl": "Mag ik een pond aardbeien?",
+      "en": "Can I have a pound of strawberries?",
+      "alt": [
+        "May I have a pound of strawberries?",
+        "Could I have a pound of strawberries?"
+      ],
+      "note": "een pond = 500 grams. Literally: may I a pound strawberries?"
+    },
+    {
+      "nl": "Heb jij honger?",
+      "en": "Are you hungry?",
+      "note": "Literally: have you hunger?"
+    },
+    {
+      "nl": "Ik ben vandaag jarig.",
+      "en": "It is my birthday today.",
+      "alt": [
+        "It's my birthday today.",
+        "Today is my birthday.",
+        "Today it is my birthday."
+      ],
+      "note": "jarig zijn = to have your birthday. Literally: I am birthday-ish today."
+    },
+    {
+      "nl": "Ik wil meer koffie.",
+      "en": "I want more coffee.",
+      "alt": [
+        "I would like more coffee.",
+        "I'd like more coffee."
+      ]
+    },
+    {
+      "nl": "Mag ik pinnen?",
+      "en": "Can I pay by card?",
+      "alt": [
+        "May I pay by card?",
+        "Can I pay with my card?",
+        "May I pay with my card?",
+        "Can I pay with card?"
+      ],
+      "note": "pinnen = paying with your debit card (de pinpas)."
+    },
+    {
+      "nl": "Ik pin, want ik heb geen geld.",
+      "en": "I pay by card, because I have no money.",
+      "alt": [
+        "I pay by card because I have no money.",
+        "I'm paying by card, because I have no money.",
+        "I'm paying by card because I have no money.",
+        "I pay by card, because I don't have money.",
+        "I pay by card because I don't have money.",
+        "I pay by card, because I don't have any money.",
+        "I pay by card because I don't have any money."
+      ],
+      "note": "want = because; after want the word order stays normal."
     }
   ],
   "profile": {

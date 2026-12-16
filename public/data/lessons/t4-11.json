@@ -1,0 +1,527 @@
+{
+  "id": "t4-11",
+  "number": "4.11",
+  "nl": "Vragen maken (2)",
+  "en": "Making questions (2): yes/no questions",
+  "goals": [
+    "Make a yes/no question: start with the verb",
+    "Answer with ja or nee: Ja, ik … / Nee, ik … niet / geen …",
+    "Tell a question from a statement"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het antwoord",
+          "en": "the answer",
+          "say": "ut AHNT-vohrt"
+        },
+        {
+          "nl": "ja",
+          "en": "yes",
+          "say": "YAAH"
+        },
+        {
+          "nl": "nee",
+          "en": "no",
+          "say": "NAY"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger",
+          "say": "duh HONG-ur",
+          "note": "Ik heb honger = I'm hungry"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst",
+          "say": "duh DORST",
+          "note": "Ik heb dorst = I'm thirsty"
+        },
+        {
+          "nl": "heel",
+          "en": "very",
+          "say": "HAYL"
+        },
+        {
+          "nl": "Natuurlijk!",
+          "en": "Of course!",
+          "say": "naah-TEWR-luk"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het werkwoord op de eerste plaats",
+      "en": "The verb in first place",
+      "paragraphs": [
+        "In 4.8 a question started with a question word. A question without one starts with the VERB: Gaat Teun naar de markt?",
+        "The answer begins with ja or nee: Ja, hij gaat naar de markt. Nee, hij gaat niet naar de markt.",
+        "With jij the t falls off again: Jij koopt kip → Koop jij kip? Jij wilt koffie → Wil jij koffie?",
+        "Nee + a noun with een or no article → geen: Heb je rijst? — Nee, ik heb geen rijst. Otherwise niet: Kom je? — Nee, ik kom niet.",
+        "Honger and dorst go with hebben: Ik heb honger (literally: I have hunger)."
+      ],
+      "table": [
+        [
+          "zin · sentence",
+          "vraag · question"
+        ],
+        [
+          "Jij wilt een kopje koffie.",
+          "Wil jij een kopje koffie?"
+        ],
+        [
+          "Teun gaat naar de markt.",
+          "Gaat Teun naar de markt?"
+        ],
+        [
+          "De soep is klaar.",
+          "Is de soep klaar?"
+        ],
+        [
+          "Jullie vinden het eten lekker.",
+          "Vinden jullie het eten lekker?"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Heb jij honger?",
+          "en": "Are you hungry?"
+        },
+        {
+          "nl": "Ja, ik heb honger.",
+          "en": "Yes, I'm hungry."
+        },
+        {
+          "nl": "Nee, ik eet geen vis.",
+          "en": "No, I don't eat fish."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat eten we vanavond?",
+      "en": "What are we having tonight?",
+      "lines": [
+        {
+          "who": "Zoë",
+          "nl": "Heb jij honger?",
+          "en": "Are you hungry?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Ja, heel erg! Koken we vanavond?",
+          "en": "Yes, very! Are we cooking tonight?"
+        },
+        {
+          "who": "Zoë",
+          "nl": "Natuurlijk. Heb jij rijst?",
+          "en": "Of course. Do you have rice?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Nee, ik heb geen rijst. Wel aardappels.",
+          "en": "No, I don't have rice. But I have potatoes."
+        },
+        {
+          "who": "Zoë",
+          "nl": "Eet je vis?",
+          "en": "Do you eat fish?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Nee, ik eet geen vis.",
+          "en": "No, I don't eat fish."
+        },
+        {
+          "who": "Zoë",
+          "nl": "Vind je kip lekker?",
+          "en": "Do you like chicken?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Ja, kip vind ik heel lekker.",
+          "en": "Yes, I really like chicken."
+        },
+        {
+          "who": "Zoë",
+          "nl": "Oké: aardappels met kip en bloemkool. Help je mij?",
+          "en": "Okay: potatoes with chicken and cauliflower. Will you help me?"
+        },
+        {
+          "who": "Teun",
+          "nl": "Ja, ik snijd de bloemkool!",
+          "en": "Yes, I'll cut the cauliflower!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Teun heeft honger.",
+          "a": true,
+          "en": "Teun is hungry.",
+          "why": {
+            "nl": "Ja, heel erg!",
+            "en": "Yes, very!"
+          }
+        },
+        {
+          "q": "Teun heeft rijst.",
+          "a": false,
+          "en": "Teun has rice.",
+          "why": {
+            "nl": "Nee, hij heeft geen rijst, wel aardappels.",
+            "en": "No — potatoes, not rice."
+          }
+        },
+        {
+          "q": "Teun eet geen vis.",
+          "a": true,
+          "en": "Teun doesn't eat fish.",
+          "why": {
+            "nl": "Ja: 'Ik eet geen vis.'",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Ze eten vanavond kip.",
+          "a": true,
+          "en": "They're having chicken tonight.",
+          "why": {
+            "nl": "Ja, aardappels met kip en bloemkool.",
+            "en": "Yes, with potatoes and cauliflower."
+          }
+        },
+        {
+          "q": "Zoë snijdt de bloemkool.",
+          "a": false,
+          "en": "Zoë cuts the cauliflower.",
+          "why": {
+            "nl": "Nee, Teun snijdt de bloemkool.",
+            "en": "No, Teun does."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Vraag of zin?",
+      "en": "Question or sentence?",
+      "items": [
+        {
+          "q": "Eet jij vis",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het werkwoord staat vooraan: een vraag.",
+            "en": "Verb first: a question."
+          }
+        },
+        {
+          "q": "Hugo maakt een appeltaart",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Hugo + werkwoord: een gewone zin.",
+            "en": "Hugo + verb: a normal sentence."
+          }
+        },
+        {
+          "q": "Staat de oven aan",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Staat vooraan: een vraag.",
+            "en": "Verb first: a question."
+          }
+        },
+        {
+          "q": "Ik heb genoeg eieren",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Ik + werkwoord: een zin.",
+            "en": "Ik + verb: a sentence."
+          }
+        },
+        {
+          "q": "Betaalt Lars met munten",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Betaalt vooraan: een vraag.",
+            "en": "Verb first: a question."
+          }
+        },
+        {
+          "q": "Wij doen boodschappen op de markt",
+          "options": [
+            "vraag · question",
+            "zin · sentence"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Wij + werkwoord: een zin.",
+            "en": "Wij + verb: a sentence."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is de vraag goed of fout?",
+      "en": "Is the question right or wrong?",
+      "items": [
+        {
+          "q": "Koopt jij vlees bij de slager?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "Do you buy meat at the butcher's?",
+          "why": {
+            "nl": "Fout: Koop jij — zonder t.",
+            "en": "Wrong: Koop jij — no t."
+          }
+        },
+        {
+          "q": "Woont Elif in een dorp?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "Does Elif live in a village?",
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "De wc is in de badkamer?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "Is the toilet in the bathroom?",
+          "why": {
+            "nl": "Fout: Is de wc in de badkamer? — werkwoord eerst.",
+            "en": "Wrong: verb first — Is de wc …?"
+          }
+        },
+        {
+          "q": "Drink je melk bij het eten?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "Do you drink milk with your meal?",
+          "why": {
+            "nl": "Goed.",
+            "en": "Right."
+          }
+        },
+        {
+          "q": "Jullie hebben honger?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 1,
+          "en": "Are you hungry?",
+          "why": {
+            "nl": "Fout: Hebben jullie honger?",
+            "en": "Wrong: Hebben jullie honger?"
+          }
+        },
+        {
+          "q": "Vind jij Nederlands moeilijk?",
+          "options": [
+            "goed",
+            "fout"
+          ],
+          "a": 0,
+          "en": "Do you think Dutch is hard?",
+          "why": {
+            "nl": "Goed: vind jij — zonder t.",
+            "en": "Right: vind jij — no t."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is de vraag?",
+      "en": "What's the question?",
+      "items": [
+        {
+          "q": "Ja, ik heb dorst.",
+          "options": [
+            "Heb jij dorst?",
+            "Hebt dorst jij?",
+            "Jij hebt dorst?"
+          ],
+          "a": 0,
+          "en": "Yes, I'm thirsty.",
+          "why": {
+            "nl": "Werkwoord eerst: Heb jij dorst?",
+            "en": "Verb first: Heb jij dorst?"
+          }
+        },
+        {
+          "q": "Ja, de soep is klaar.",
+          "options": [
+            "Is de soep klaar?",
+            "De soep klaar is?",
+            "Klaar de soep is?"
+          ],
+          "a": 0,
+          "en": "Yes, the soup is ready.",
+          "why": {
+            "nl": "Is de soep klaar?",
+            "en": "Is de soep klaar?"
+          }
+        },
+        {
+          "q": "Nee, hij komt niet.",
+          "options": [
+            "Komt hij?",
+            "Hij komt?",
+            "Kom hij?"
+          ],
+          "a": 0,
+          "en": "No, he isn't coming.",
+          "why": {
+            "nl": "Komt hij? (bij hij blijft de t)",
+            "en": "Komt hij? (the t stays with hij)"
+          }
+        },
+        {
+          "q": "Ja, wij vinden het lekker.",
+          "options": [
+            "Vinden jullie het lekker?",
+            "Jullie vinden het lekker?",
+            "Vindt jullie het lekker?"
+          ],
+          "a": 0,
+          "en": "Yes, we like it.",
+          "why": {
+            "nl": "Vinden jullie …?",
+            "en": "Vinden jullie …?"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "heb",
+            "jij",
+            "honger"
+          ],
+          "a": [
+            "Heb jij honger?"
+          ],
+          "en": "Are you hungry?"
+        },
+        {
+          "words": [
+            "eet",
+            "je",
+            "vis"
+          ],
+          "a": [
+            "Eet je vis?"
+          ],
+          "en": "Do you eat fish?"
+        },
+        {
+          "words": [
+            "gaat",
+            "Teun",
+            "naar",
+            "de",
+            "markt"
+          ],
+          "a": [
+            "Gaat Teun naar de markt?"
+          ],
+          "en": "Is Teun going to the market?"
+        },
+        {
+          "words": [
+            "nee",
+            "ik",
+            "eet",
+            "geen",
+            "vlees"
+          ],
+          "a": [
+            "Nee, ik eet geen vlees."
+          ],
+          "en": "No, I don't eat meat."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask a friend if they're hungry.",
+          "nl": "Heb jij honger?"
+        },
+        {
+          "prompt": "Say: Yes, I'm thirsty.",
+          "nl": "Ja, ik heb dorst."
+        },
+        {
+          "prompt": "Ask: Do you like chicken?",
+          "nl": "Vind jij kip lekker?"
+        },
+        {
+          "prompt": "Answer: No, I don't eat meat.",
+          "nl": "Nee, ik eet geen vlees."
+        }
+      ]
+    }
+  ]
+}
