@@ -1,7 +1,7 @@
 {
   "id": "t7-08",
   "number": "7.8",
-  "nl": "Waar is het station?",
+  "nl": "De weg vragen",
   "en": "Asking the way",
   "goals": [
     "Ask the way: Weet u de weg naar het station?",
@@ -77,8 +77,8 @@
       "en": "Wessel looks for the museum",
       "lines": [
         {
-          "nl": "Wessel is in Leiden. Hij zoekt het museum. Hij vraagt de weg aan een vrouw.",
-          "en": "Wessel is in Leiden. He's looking for the museum. He asks a woman for directions."
+          "nl": "Wessel is in Leiden. Hij zoekt het museum. Hij spreekt een vrouw aan: 'Sorry, waar is het museum?'",
+          "en": "Wessel is in Leiden. He's looking for the museum. He stops a woman: 'Excuse me, where is the museum?'"
         },
         {
           "who": "Wessel",
@@ -150,12 +150,12 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Wessel vraagt de weg aan een man.",
+          "q": "Wessel praat met een man.",
           "a": false,
-          "en": "Wessel asks a man for directions.",
+          "en": "Wessel talks to a man.",
           "why": {
-            "nl": "Nee, aan een vrouw.",
-            "en": "No, a woman."
+            "nl": "Nee, met een vrouw.",
+            "en": "No, with a woman."
           }
         },
         {

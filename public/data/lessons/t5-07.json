@@ -1,7 +1,7 @@
 {
   "id": "t5-07",
   "number": "5.7",
-  "nl": "Naar de dokter",
+  "nl": "Ik voel me niet goed",
   "en": "Going to the doctor",
   "goals": [
     "Say what's wrong: Ik ben ziek. Ik heb last van mijn buik.",
@@ -213,7 +213,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welke zin betekent bijna hetzelfde?",
+      "title": "Wat betekent ongeveer hetzelfde?",
       "en": "Which sentence means almost the same?",
       "items": [
         {

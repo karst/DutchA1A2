@@ -1,7 +1,7 @@
 {
   "id": "t4-02",
   "number": "4.2",
-  "nl": "Ik kom, wij komen – ik ga, wij gaan",
+  "nl": "Komen en gaan",
   "en": "Two irregular verbs: komen and gaan",
   "goals": [
     "Use every form of komen and gaan",
@@ -58,7 +58,7 @@
     },
     {
       "type": "info",
-      "title": "Ik kom, wij komen – ik ga, wij gaan",
+      "title": "Komen en gaan",
       "en": "Two irregular verbs",
       "paragraphs": [
         "You already know two irregular verbs: zijn and hebben. komen and gaan are almost regular — learn the ik-form and the rest follows the normal rules.",
@@ -225,7 +225,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Is de zin goed of fout?",
+      "title": "Klopt de zin?",
       "en": "Is the sentence right or wrong?",
       "items": [
         {

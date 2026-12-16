@@ -1,7 +1,7 @@
 {
   "id": "t5-09",
   "number": "5.9",
-  "nl": "Wat zijn uw klachten?",
+  "nl": "Waar heeft u last van?",
   "en": "Telling the doctor your symptoms",
   "goals": [
     "Name common complaints: keelpijn, hoesten, griep, koorts",

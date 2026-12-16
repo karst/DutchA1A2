@@ -1,7 +1,7 @@
 {
   "id": "t4-07",
   "number": "4.7",
-  "nl": "Wat vind je lekker?",
+  "nl": "Lekker!",
   "en": "What do you like (to eat)?",
   "goals": [
     "Say what you like: Ik vind kaas lekker. Ik vind vis niet lekker.",
@@ -113,8 +113,8 @@
       "en": "What do you like?",
       "lines": [
         {
-          "nl": "Elif vraagt aan twee mensen wat ze lekker vinden.",
-          "en": "Elif asks two people what they like to eat."
+          "nl": "Elif maakt een filmpje voor school. Ze stelt een vraag op straat.",
+          "en": "Elif is making a video for school. She asks people on the street a question."
         },
         {
           "who": "Elif",

@@ -1,7 +1,7 @@
 {
   "id": "t8-09",
   "number": "8.9",
-  "nl": "Geen of niet",
+  "nl": "Nee zeggen",
   "en": "Saying no: geen or niet",
   "goals": [
     "Use geen instead of een, and with plurals or uncountable words without de",
@@ -32,7 +32,7 @@
       "en": "geen or niet?",
       "paragraphs": [
         "geen replaces een: Heb je een auto? — Nee, ik heb geen auto.",
-        "geen also goes with plurals and uncountable words that have no de/het: Heb je kinderen? — Nee, ik heb geen kinderen. Drink je melk? — Nee, ik drink geen melk.",
+        "geen also goes with plurals and uncountable words that have no de/het: Heb je huisdieren? — Nee, ik heb geen huisdieren. Drink je melk? — Nee, ik drink geen melk.",
         "niet in all other cases: with verbs, adjectives, de/het-words, names and places: Ik werk niet. Het is niet duur. Ik zie de bus niet. Ik woon niet in Utrecht.",
         "Where does niet go? Usually at the end, or before an adjective, a place (in, naar …) or the second verb: Ik kom morgen niet. Hij is niet ziek. Ik ga niet naar huis. Ik kan niet zwemmen."
       ],
@@ -211,7 +211,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Is de zin goed of fout?",
+      "title": "Klopt de zin?",
       "en": "Is the sentence right or wrong?",
       "items": [
         {
@@ -301,12 +301,12 @@
             "ik",
             "heb",
             "geen",
-            "kinderen"
+            "broers"
           ],
           "a": [
-            "Nee, ik heb geen kinderen."
+            "Nee, ik heb geen broers."
           ],
-          "en": "No, I don't have children."
+          "en": "No, I don't have brothers."
         },
         {
           "words": [

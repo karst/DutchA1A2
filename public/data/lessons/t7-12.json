@@ -1,12 +1,12 @@
 {
   "id": "t7-12",
   "number": "7.12",
-  "nl": "Mijn auto, jouw auto, onze auto",
+  "nl": "Van wie is het?",
   "en": "Possessives: mijn, jouw, zijn, haar, ons/onze …",
   "goals": [
     "Use all the possessives: mijn, jouw/je, uw, zijn, haar, ons/onze, jullie, hun",
     "Choose onze (de-word, plural) or ons (het-word)",
-    "Answer: Van wie is de tas?"
+    "Answer: Van wie is die fiets?"
   ],
   "sections": [
     {
@@ -70,7 +70,7 @@
         "jouw and je mean the same; jouw gets stress: Is dit jouw jas of mijn jas?",
         "zijn = his (also the verb 'to be'!). haar = her (also 'hair'!). Context helps.",
         "hun = their: Mijn buren hebben een hond. Het is hun hond.",
-        "Van wie is de tas? — Van mij. Van jou. Van hem. Van haar. Van ons. Van hen."
+        "Van wie is die fiets? — Van mij. Van jou. Van hem. Van haar. Van ons. Van hen."
       ],
       "table": [
         [
@@ -360,7 +360,7 @@
         },
         {
           "prompt": "Ask whose bag it is.",
-          "nl": "Van wie is de tas?"
+          "nl": "Van wie is die fiets?"
         },
         {
           "prompt": "Say it's our house.",

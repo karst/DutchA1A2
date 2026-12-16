@@ -1,7 +1,7 @@
 {
   "id": "t8-05",
   "number": "8.5",
-  "nl": "Wat is je hobby?",
+  "nl": "Mijn vrije tijd",
   "en": "Hobbies",
   "goals": [
     "Talk about hobbies: tekenen, zwemmen, dansen, muziek",
@@ -182,59 +182,77 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Welke zin betekent bijna hetzelfde?",
-      "en": "Which sentence means almost the same?",
+      "title": "Welke hobby is het?",
+      "en": "Which hobby is it?",
       "items": [
         {
-          "q": "Esmee houdt van katten.",
+          "q": "Hidde ligt in het water van het zwembad.",
           "options": [
-            "Esmee vindt katten heel leuk.",
-            "Esmee heeft een kat.",
-            "Esmee vindt katten vervelend."
+            "zwemmen",
+            "dansen",
+            "tekenen"
           ],
           "a": 0,
+          "en": "Hidde is in the water of the swimming pool.",
           "why": {
-            "nl": "houden van = heel leuk vinden.",
-            "en": "love = like a lot."
+            "nl": "In het water: zwemmen.",
+            "en": "Swimming."
           }
         },
         {
-          "q": "Hardlopen is mijn hobby.",
+          "q": "Karin beweegt op de muziek.",
           "options": [
-            "Ik loop graag hard.",
-            "Ik loop nooit hard.",
-            "Hardlopen is mijn werk."
+            "dansen",
+            "koken",
+            "lezen"
           ],
           "a": 0,
+          "en": "Karin moves to the music.",
           "why": {
-            "nl": "Een hobby doe je graag.",
-            "en": "A hobby is something you enjoy."
+            "nl": "Bewegen op muziek: dansen.",
+            "en": "Dancing."
           }
         },
         {
-          "q": "Groente is gezond.",
+          "q": "Ahmet staat in de keuken met een grote pan.",
           "options": [
-            "Groente is goed voor je lichaam.",
-            "Groente is lekker.",
-            "Groente is duur."
+            "koken",
+            "zwemmen",
+            "tekenen"
           ],
           "a": 0,
+          "en": "Ahmet is in the kitchen with a big pan.",
           "why": {
-            "nl": "gezond = goed voor je lichaam.",
-            "en": "good for your body."
+            "nl": "Keuken en pan: koken.",
+            "en": "Cooking."
           }
         },
         {
-          "q": "De bus is weer te laat.",
+          "q": "Noud heeft papier en een potlood.",
           "options": [
-            "De bus is nog een keer te laat.",
-            "De bus is nooit te laat.",
-            "De bus is op tijd."
+            "tekenen",
+            "dansen",
+            "voetballen"
           ],
           "a": 0,
+          "en": "Noud has paper and a pencil.",
           "why": {
-            "nl": "weer = nog een keer.",
-            "en": "again."
+            "nl": "Papier en potlood: tekenen.",
+            "en": "Drawing."
+          }
+        },
+        {
+          "q": "Fay rent elke ochtend een rondje door het park.",
+          "options": [
+            "hardlopen",
+            "zingen",
+            "koken"
+          ],
+          "a": 0,
+          "en": "Fay runs a loop through the park every morning.",
+          "why": {
+            "nl": "Rennen: hardlopen.",
+            "en": "Running."
           }
         }
       ]

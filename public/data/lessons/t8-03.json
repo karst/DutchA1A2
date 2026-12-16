@@ -85,16 +85,16 @@
           "en": "Everyone is welcome: children, women and men. You train in a group with other people."
         },
         {
-          "nl": "Kinderen 6 t/m 11 jaar: woensdag 15:30–16:30.",
-          "en": "Children 6 through 11: Wednesday 3:30–4:30 p.m."
+          "nl": "Kinderen (6–11): woensdag van 14:00 tot 15:00.",
+          "en": "Kids (6–11): Wednesday from 2 to 3 p.m."
         },
         {
-          "nl": "Jeugd 12 t/m 17 jaar: dinsdag en donderdag 18:00–19:00.",
-          "en": "Youth 12 through 17: Tuesday and Thursday 6–7 p.m."
+          "nl": "Jongeren (12–17): dinsdag en vrijdag van 18:30 tot 19:30.",
+          "en": "Teens (12–17): Tuesday and Friday from 6:30 to 7:30 p.m."
         },
         {
-          "nl": "Volwassenen vanaf 18 jaar: maandag en donderdag 19:30–21:00.",
-          "en": "Adults from 18: Monday and Thursday 7:30–9 p.m."
+          "nl": "Volwassenen (18+): maandag en woensdag van 20:00 tot 21:30.",
+          "en": "Adults (18+): Monday and Wednesday from 8 to 9:30 p.m."
         },
         {
           "nl": "In het voorjaar zijn er wedstrijden, altijd op zondag. Meer informatie? Kijk op onze website.",
@@ -138,7 +138,7 @@
           "q": "Pim is 9 jaar. Wanneer traint hij?",
           "options": [
             "op woensdag",
-            "op dinsdag en donderdag",
+            "op dinsdag en vrijdag",
             "op maandag"
           ],
           "a": 0,
@@ -158,22 +158,22 @@
           "a": 0,
           "en": "Fay is 15. How often does she practice?",
           "why": {
-            "nl": "Dinsdag en donderdag.",
-            "en": "Tue and Thu."
+            "nl": "Dinsdag en vrijdag.",
+            "en": "Tue and Fri."
           }
         },
         {
           "q": "Ricardo is 34. Hoe laat begint zijn training?",
           "options": [
-            "om 19:30",
-            "om 18:00",
-            "om 15:30"
+            "om 20:00",
+            "om 18:30",
+            "om 14:00"
           ],
           "a": 0,
           "en": "Ricardo is 34. What time does his practice start?",
           "why": {
-            "nl": "Volwassenen: 19:30.",
-            "en": "Adults: 19:30 (7:30 p.m.)."
+            "nl": "Volwassenen: 20:00.",
+            "en": "Adults: 20:00 (8 p.m.)."
           }
         },
         {

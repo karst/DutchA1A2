@@ -1,8 +1,8 @@
 {
   "id": "t5-05",
   "number": "5.5",
-  "nl": "Een afspraak maken",
-  "en": "Making an appointment",
+  "nl": "De huisarts bellen",
+  "en": "Calling the doctor's office",
   "goals": [
     "Call the doctor's office: Ik wil graag een afspraak maken",
     "Ask for another time: Kan het eerder? Kan het later?",
@@ -93,8 +93,8 @@
         },
         {
           "who": "Thijs",
-          "nl": "Goedemorgen, met Thijs Bakker. Ik wil graag een afspraak maken met de huisarts.",
-          "en": "Good morning, this is Thijs Bakker. I'd like to make an appointment with the doctor."
+          "nl": "Goedemorgen, met Thijs Bakker. Kan ik bij de huisarts komen?",
+          "en": "Good morning, this is Thijs Bakker. Can I come see the doctor?"
         },
         {
           "who": "assistente",

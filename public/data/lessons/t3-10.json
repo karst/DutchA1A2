@@ -1,7 +1,7 @@
 {
   "id": "t3-10",
   "number": "3.10",
-  "nl": "Te huur",
+  "nl": "Een huis zoeken",
   "en": "For rent",
   "goals": [
     "Read a simple rental ad: plaats, aantal kamers, prijs",

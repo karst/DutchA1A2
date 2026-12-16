@@ -1,7 +1,7 @@
 {
   "id": "t3-02",
   "number": "3.2",
-  "nl": "Ik zeg, wij zeggen",
+  "nl": "Korte klinkers in werkwoorden",
   "en": "Verbs with a short vowel: ik zeg, wij zeggen",
   "goals": [
     "Make the ik-form of verbs like zeggen, spellen and zitten",
@@ -219,7 +219,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Is de zin goed of fout?",
+      "title": "Klopt de zin?",
       "en": "Is the sentence right or wrong?",
       "items": [
         {

@@ -1,7 +1,7 @@
 {
   "id": "t4-14",
   "number": "4.14",
-  "nl": "Su-per-markt",
+  "nl": "Lettergrepen",
   "en": "Syllables: su-per-markt",
   "goals": [
     "Split a word into syllables (lettergrepen)",

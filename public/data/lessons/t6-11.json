@@ -1,7 +1,7 @@
 {
   "id": "t6-11",
   "number": "6.11",
-  "nl": "Is de winkel open?",
+  "nl": "Open of dicht?",
   "en": "Opening hours and shopping online",
   "goals": [
     "Read opening hours: maandag 12:00–18:00, zondag gesloten",

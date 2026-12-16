@@ -1,7 +1,7 @@
 {
   "id": "t7-06",
   "number": "7.6",
-  "nl": "Op de doos, achter de doos, in de doos",
+  "nl": "Waar ligt de kat?",
   "en": "Prepositions of place",
   "goals": [
     "Say where something is: op, onder, in, naast, voor, achter, tussen",
@@ -123,10 +123,10 @@
       "en": "Where is it?",
       "paragraphs": [
         "op = on top of · onder = under · in = in · naast = next to · voor = in front of · achter = behind · tussen = between (two things).",
-        "boven = above (not touching): De lamp hangt boven de tafel. aan = hanging on: De foto hangt aan de muur.",
+        "boven = above (not touching): De klok hangt boven de deur. aan = hanging on: De foto hangt aan de muur.",
         "over = across, over (moving): De kat springt over de stoel. uit = out of: De kat springt uit de doos.",
         "tegenover = across from: De bakker is tegenover de bank.",
-        "Dutch often uses staan, liggen, zitten or hangen instead of 'is' (3.12): Het boek ligt op tafel. De lamp hangt boven de tafel."
+        "Dutch often uses staan, liggen, zitten or hangen instead of 'is' (3.12): Het boek ligt op het bed. De klok hangt boven de deur."
       ],
       "examples": [
         {

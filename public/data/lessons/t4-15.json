@@ -1,7 +1,7 @@
 {
   "id": "t4-15",
   "number": "4.15",
-  "nl": "In de supermarkt",
+  "nl": "Bij de kassa",
   "en": "At the supermarket",
   "goals": [
     "Pay at the checkout: Mag ik pinnen?",
@@ -285,14 +285,14 @@
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Eerst ga ik naar de bakker. ___ ga ik naar de slager.",
+          "q": "Eerst haal ik brood. ___ koop ik vlees.",
           "options": [
             "Daarna",
             "Want",
             "Iets"
           ],
           "a": 0,
-          "en": "First I go to the bakery. After that I go to the butcher's.",
+          "en": "First I get bread. After that I buy meat.",
           "why": {
             "nl": "daarna = after that.",
             "en": "after that = daarna."

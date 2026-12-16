@@ -1,7 +1,7 @@
 {
   "id": "t8-08",
   "number": "8.8",
-  "nl": "Wat doe jij in het weekend?",
+  "nl": "Een dagje weg",
   "en": "The weekend",
   "goals": [
     "Talk about the weekend: op bezoek, uit eten, een dagje weg",
@@ -110,7 +110,7 @@
       "title": "Als het mooi weer is …",
       "en": "als = if / when",
       "paragraphs": [
-        "op bezoek gaan bij = to visit someone: Ik ga op bezoek bij mijn oma. uit eten gaan = to eat out: We gaan uit eten in een restaurant.",
+        "op bezoek gaan bij = to visit someone: Zondag gaan we op bezoek bij opa. uit eten gaan = to eat out: We gaan uit eten in een restaurant.",
         "een dagje weg = a day trip: naar het strand, naar de zee, naar een museum.",
         "als = if/when: Als het regent, blijf ik thuis. In the als-part the verb goes to the end (regent). You'll practice this more in A2.",
         "The Netherlands is a small country: the coast is never very far away."
@@ -237,14 +237,14 @@
           }
         },
         {
-          "q": "Ik luister naar een mooi …",
+          "q": "Op de radio is een nieuw …",
           "options": [
             "liedje",
             "strand",
             "bezoek"
           ],
           "a": 0,
-          "en": "I'm listening to a nice song.",
+          "en": "There's a new song on the radio.",
           "why": {
             "nl": "liedje.",
             "en": "song."
@@ -274,12 +274,12 @@
       "instruction": "Type the right form of the verb.",
       "items": [
         {
-          "q": "Ik ___ op bezoek bij mijn oma.",
+          "q": "Ik ___ vanmiddag op bezoek bij een vriendin.",
           "verb": "gaan",
           "a": [
             "ga"
           ],
-          "en": "I'm visiting my grandma.",
+          "en": "I'm visiting a friend this afternoon.",
           "why": {
             "nl": "ik → ga",
             "en": "ik → ga"

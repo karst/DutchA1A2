@@ -1,7 +1,7 @@
 {
   "id": "t7-03",
   "number": "7.3",
-  "nl": "Regels in het verkeer",
+  "nl": "Veilig op weg",
   "en": "Traffic rules",
   "goals": [
     "Understand traffic words: het verkeer, de weg, het fietspad, het stoplicht",
@@ -125,8 +125,8 @@
           "en": "You may drive 50 km/h here."
         },
         {
-          "nl": "Het stoplicht is rood. Je moet stoppen.",
-          "en": "The light is red. You have to stop."
+          "nl": "Rood licht? Dan wacht je.",
+          "en": "Red light? Then you wait."
         },
         {
           "nl": "Let op! Een fietser!",

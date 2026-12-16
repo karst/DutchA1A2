@@ -1,8 +1,8 @@
 {
   "id": "t4-13",
   "number": "4.13",
-  "nl": "Van € 1,50 voor € 0,99!",
-  "en": "Was €1.50, now €0.99!",
+  "nl": "In de aanbieding",
+  "en": "On sale: a supermarket ad",
   "goals": [
     "Read a supermarket ad: van … voor …, gratis, 1 + 1 gratis",
     "Name fruit and vegetables: de banaan, de peer, de sinaasappel, de druif …",
@@ -103,7 +103,7 @@
       "paragraphs": [
         "Van € 1,89 voor € 1,29 = it was € 1,89, now it's € 1,29. That's how every Dutch ad shows a sale.",
         "1 + 1 gratis = buy one, get one free: the second one costs € 0,00. Gratis = free of charge (vrij is free as in freedom).",
-        "Druiven: alle soorten = all kinds of grapes, green and red.",
+        "soorten = kinds: twee soorten brood = two kinds of bread.",
         "Plurals again: banaan → bananen (aa → a, like wonen), druif → druiven (f → v, like 3.11), peer → peren."
       ],
       "table": [
@@ -192,8 +192,8 @@
         },
         {
           "who": "Bas",
-          "nl": "Druiven vind ik lekker. Alle soorten zijn in de aanbieding.",
-          "en": "I like grapes. All kinds are on sale."
+          "nl": "Druiven vind ik lekker. Die zijn ook goedkoper.",
+          "en": "I like grapes. They're cheaper too."
         },
         {
           "who": "Nina",
@@ -296,17 +296,17 @@
           }
         },
         {
-          "q": "Welke druiven zijn in de aanbieding?",
+          "q": "Welke citroenen zijn in de aanbieding?",
           "options": [
-            "alleen groene",
-            "alleen rode",
-            "alle soorten"
+            "één citroen",
+            "twee citroenen",
+            "vier citroenen"
           ],
           "a": 2,
-          "en": "Which grapes are on sale?",
+          "en": "Which lemons are on sale?",
           "why": {
-            "nl": "Alle soorten druiven.",
-            "en": "All kinds."
+            "nl": "Vier stuks voor € 0,99.",
+            "en": "Four for €0.99."
           }
         }
       ]
@@ -415,8 +415,8 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat betekent bijna hetzelfde?",
-      "en": "What means almost the same?",
+      "title": "Zeg het anders",
+      "en": "Say it another way",
       "items": [
         {
           "q": "De tweede komkommer is gratis.",
@@ -455,10 +455,10 @@
           }
         },
         {
-          "q": "Alle druiven kosten € 1,99.",
+          "q": "Alle peren zijn goedkoper.",
           "options": [
-            "De groene en de rode druiven kosten € 1,99.",
-            "Alleen de rode druiven kosten € 1,99."
+            "De groene en de gele peren zijn goedkoper.",
+            "Alleen de groene peren zijn goedkoper."
           ],
           "a": 0,
           "why": {

@@ -9,105 +9,105 @@
         {
           "id": "t1-01",
           "number": "1.1",
-          "nl": "Hallo, mijn naam is …",
-          "en": "Hello, my name is …",
+          "nl": "Ik heet …",
+          "en": "Introducing yourself",
           "ready": true
         },
         {
           "id": "t1-02",
           "number": "1.2",
-          "nl": "Hoi, hallo, doei, tot ziens",
+          "nl": "Hoi en dag!",
           "en": "Saying hello and goodbye",
           "ready": true
         },
         {
           "id": "t1-03",
           "number": "1.3",
-          "nl": "Maan – man",
+          "nl": "Aa of a?",
           "en": "Long and short vowels",
           "ready": true
         },
         {
           "id": "t1-04",
           "number": "1.4",
-          "nl": "Familie (1)",
-          "en": "Family (1)",
+          "nl": "Mijn familie",
+          "en": "My family",
           "ready": true
         },
         {
           "id": "t1-05",
           "number": "1.5",
-          "nl": "A, b, c",
+          "nl": "Het alfabet",
           "en": "The alphabet and spelling your name",
           "ready": true
         },
         {
           "id": "t1-06",
           "number": "1.6",
-          "nl": "Ik, jij, wij",
+          "nl": "Wie bedoel je?",
           "en": "Personal pronouns",
           "ready": true
         },
         {
           "id": "t1-07",
           "number": "1.7",
-          "nl": "Fiets, boek, trein",
+          "nl": "Ie, oe en ei",
           "en": "The sounds ie, oe, ei/ij",
           "ready": true
         },
         {
           "id": "t1-08",
           "number": "1.8",
-          "nl": "Hoe gaat het?",
+          "nl": "Alles goed?",
           "en": "How are you?",
           "ready": true
         },
         {
           "id": "t1-09",
           "number": "1.9",
-          "nl": "Letter, woord, zin",
-          "en": "Letter, word, sentence",
+          "nl": "Van letter tot zin",
+          "en": "From letter to sentence",
           "ready": true
         },
         {
           "id": "t1-10",
           "number": "1.10",
-          "nl": "Familie (2)",
-          "en": "Family (2)",
+          "nl": "Nog meer familie",
+          "en": "More family",
           "ready": true
         },
         {
           "id": "t1-11",
           "number": "1.11",
-          "nl": "Huis, neus, touw",
+          "nl": "Ui, eu en ou",
           "en": "The sounds ui, eu, au/ou",
           "ready": true
         },
         {
           "id": "t1-12",
           "number": "1.12",
-          "nl": "Ik ben, jij bent, hij is, wij zijn",
+          "nl": "Het werkwoord zijn",
           "en": "The verb zijn (to be)",
           "ready": true
         },
         {
           "id": "t1-13",
           "number": "1.13",
-          "nl": "Waar kom je vandaan?",
+          "nl": "Uit welk land?",
           "en": "Where are you from?",
           "ready": true
         },
         {
           "id": "t1-14",
           "number": "1.14",
-          "nl": "Wie? Wat? Waar?",
+          "nl": "Drie vraagwoorden",
           "en": "Question words: who, what, where",
           "ready": true
         },
         {
           "id": "t1-15",
           "number": "1.15",
-          "nl": "Ik heb, jij hebt, hij heeft, wij hebben",
+          "nl": "Het werkwoord hebben",
           "en": "The verb hebben (to have)",
           "ready": true
         },
@@ -135,105 +135,105 @@
         {
           "id": "t2-01",
           "number": "2.1",
-          "nl": "Naar school",
-          "en": "Going to school",
+          "nl": "Op weg naar de les",
+          "en": "On the way to class",
           "ready": true
         },
         {
           "id": "t2-02",
           "number": "2.2",
-          "nl": "Eén, twee, drie",
+          "nl": "Tellen tot twintig",
           "en": "Numbers 0 to 20",
           "ready": true
         },
         {
           "id": "t2-03",
           "number": "2.3",
-          "nl": "De cursisten leren Nederlands",
+          "nl": "Leren, lezen, schrijven",
           "en": "Learning Dutch in class",
           "ready": true
         },
         {
           "id": "t2-04",
           "number": "2.4",
-          "nl": "De dagen van de week",
+          "nl": "Maandag tot en met zondag",
           "en": "The days of the week",
           "ready": true
         },
         {
           "id": "t2-05",
           "number": "2.5",
-          "nl": "Hoeveel? Wanneer?",
+          "nl": "Vragen over aantal en tijd",
           "en": "Question words (2): how many, when",
           "ready": true
         },
         {
           "id": "t2-06",
           "number": "2.6",
-          "nl": "Twintig, dertig, veertig",
+          "nl": "Tellen tot honderd",
           "en": "Numbers 20 to 100",
           "ready": true
         },
         {
           "id": "t2-07",
           "number": "2.7",
-          "nl": "Wat zegt u?",
+          "nl": "Kunt u dat herhalen?",
           "en": "When you don't understand",
           "ready": true
         },
         {
           "id": "t2-08",
           "number": "2.8",
-          "nl": "In de klas",
+          "nl": "Het klaslokaal",
           "en": "In the classroom",
           "ready": true
         },
         {
           "id": "t2-09",
           "number": "2.9",
-          "nl": "Een opdracht maken",
+          "nl": "Kruisje, rondje, streep",
           "en": "Doing an exercise",
           "ready": true
         },
         {
           "id": "t2-10",
           "number": "2.10",
-          "nl": "De maanden van het jaar",
+          "nl": "Januari tot december",
           "en": "The months of the year",
           "ready": true
         },
         {
           "id": "t2-11",
           "number": "2.11",
-          "nl": "In de pauze",
+          "nl": "Koffie of thee?",
           "en": "In the break: something to drink",
           "ready": true
         },
         {
           "id": "t2-12",
           "number": "2.12",
-          "nl": "Woorden met -ch of -sch",
+          "nl": "De klanken ch en sch",
           "en": "The sounds ch and sch",
           "ready": true
         },
         {
           "id": "t2-13",
           "number": "2.13",
-          "nl": "Ik drink, hij drinkt, wij drinken",
+          "nl": "De tegenwoordige tijd (1)",
           "en": "Present tense of regular verbs (1)",
           "ready": true
         },
         {
           "id": "t2-14",
           "number": "2.14",
-          "nl": "Begrijp je het?",
+          "nl": "Weten en begrijpen",
           "en": "Do you get it? Working in class",
           "ready": true
         },
         {
           "id": "t2-15",
           "number": "2.15",
-          "nl": "Alsjeblieft, dank je wel",
+          "nl": "Bedankt!",
           "en": "Please, thank you, you're welcome",
           "ready": true
         },
@@ -261,91 +261,91 @@
         {
           "id": "t3-01",
           "number": "3.1",
-          "nl": "Het huis",
+          "nl": "Waar woon jij?",
           "en": "The house",
           "ready": true
         },
         {
           "id": "t3-02",
           "number": "3.2",
-          "nl": "Ik zeg, wij zeggen",
+          "nl": "Korte klinkers in werkwoorden",
           "en": "Verbs with a short vowel: ik zeg, wij zeggen",
           "ready": true
         },
         {
           "id": "t3-03",
           "number": "3.3",
-          "nl": "De kamers",
+          "nl": "Boven en beneden",
           "en": "The rooms",
           "ready": true
         },
         {
           "id": "t3-04",
           "number": "3.4",
-          "nl": "Ik wil me graag voorstellen",
+          "nl": "De nieuwe buren",
           "en": "Meeting the neighbors",
           "ready": true
         },
         {
           "id": "t3-05",
           "number": "3.5",
-          "nl": "De meubels",
+          "nl": "Bank, tafel, kast",
           "en": "Furniture",
           "ready": true
         },
         {
           "id": "t3-06",
           "number": "3.6",
-          "nl": "Ik woon, wij wonen",
+          "nl": "Lange klinkers in werkwoorden",
           "en": "Verbs with a long vowel: ik woon, wij wonen",
           "ready": true
         },
         {
           "id": "t3-07",
           "number": "3.7",
-          "nl": "De kleuren",
+          "nl": "Rood, geel, blauw",
           "en": "Colors",
           "ready": true
         },
         {
           "id": "t3-08",
           "number": "3.8",
-          "nl": "De buurt",
+          "nl": "Mijn wijk",
           "en": "The neighborhood",
           "ready": true
         },
         {
           "id": "t3-09",
           "number": "3.9",
-          "nl": "Eerste, tweede, derde",
+          "nl": "Welke verdieping?",
           "en": "First, second, third",
           "ready": true
         },
         {
           "id": "t3-10",
           "number": "3.10",
-          "nl": "Te huur",
+          "nl": "Een huis zoeken",
           "en": "For rent",
           "ready": true
         },
         {
           "id": "t3-11",
           "number": "3.11",
-          "nl": "Ik schrijf, wij schrijven",
+          "nl": "Van v naar f, van z naar s",
           "en": "v becomes f, z becomes s: ik schrijf, ik kies",
           "ready": true
         },
         {
           "id": "t3-12",
           "number": "3.12",
-          "nl": "Ik ben mijn sleutel vergeten",
-          "en": "I forgot my key",
+          "nl": "Buitengesloten!",
+          "en": "Locked out!",
           "ready": true
         },
         {
           "id": "t3-13",
           "number": "3.13",
-          "nl": "Zinnen maken (1)",
+          "nl": "Het werkwoord op plek 2",
           "en": "Making sentences (1): the verb in second place",
           "ready": true
         },
@@ -388,105 +388,105 @@
         {
           "id": "t4-01",
           "number": "4.1",
-          "nl": "Boodschappen doen",
+          "nl": "Naar de winkel",
           "en": "Grocery shopping",
           "ready": true
         },
         {
           "id": "t4-02",
           "number": "4.2",
-          "nl": "Ik kom, wij komen – ik ga, wij gaan",
+          "nl": "Komen en gaan",
           "en": "Two irregular verbs: komen and gaan",
           "ready": true
         },
         {
           "id": "t4-03",
           "number": "4.3",
-          "nl": "Ontbijt, lunch en avondeten",
+          "nl": "Drie maaltijden",
           "en": "Breakfast, lunch and dinner",
           "ready": true
         },
         {
           "id": "t4-04",
           "number": "4.4",
-          "nl": "Soep koken",
+          "nl": "Kippensoep",
           "en": "Making soup",
           "ready": true
         },
         {
           "id": "t4-05",
           "number": "4.5",
-          "nl": "Aan tafel!",
+          "nl": "Het eten is klaar!",
           "en": "Dinner's ready!",
           "ready": true
         },
         {
           "id": "t4-06",
           "number": "4.6",
-          "nl": "Woorden met -ig",
+          "nl": "De uitspraak van -ig",
           "en": "Words ending in -ig",
           "ready": true
         },
         {
           "id": "t4-07",
           "number": "4.7",
-          "nl": "Wat vind je lekker?",
+          "nl": "Lekker!",
           "en": "What do you like (to eat)?",
           "ready": true
         },
         {
           "id": "t4-08",
           "number": "4.8",
-          "nl": "Vragen maken (1)",
+          "nl": "Vragen met een vraagwoord",
           "en": "Making questions (1): question words",
           "ready": true
         },
         {
           "id": "t4-09",
           "number": "4.9",
-          "nl": "Appeltaart maken",
-          "en": "Making apple pie",
+          "nl": "Taart bakken",
+          "en": "Baking a pie",
           "ready": true
         },
         {
           "id": "t4-10",
           "number": "4.10",
-          "nl": "De euro",
-          "en": "The euro",
+          "nl": "Munten en briefjes",
+          "en": "Coins and bills: the euro",
           "ready": true
         },
         {
           "id": "t4-11",
           "number": "4.11",
-          "nl": "Vragen maken (2)",
+          "nl": "Ja/nee-vragen",
           "en": "Making questions (2): yes/no questions",
           "ready": true
         },
         {
           "id": "t4-12",
           "number": "4.12",
-          "nl": "Op de markt",
+          "nl": "Kilo, pond en ons",
           "en": "At the market",
           "ready": true
         },
         {
           "id": "t4-13",
           "number": "4.13",
-          "nl": "Van € 1,50 voor € 0,99!",
-          "en": "Was €1.50, now €0.99!",
+          "nl": "In de aanbieding",
+          "en": "On sale: a supermarket ad",
           "ready": true
         },
         {
           "id": "t4-14",
           "number": "4.14",
-          "nl": "Su-per-markt",
+          "nl": "Lettergrepen",
           "en": "Syllables: su-per-markt",
           "ready": true
         },
         {
           "id": "t4-15",
           "number": "4.15",
-          "nl": "In de supermarkt",
+          "nl": "Bij de kassa",
           "en": "At the supermarket",
           "ready": true
         },
@@ -514,98 +514,98 @@
         {
           "id": "t5-01",
           "number": "5.1",
-          "nl": "Hoofd, schouders, knie en teen",
+          "nl": "Mijn lichaam",
           "en": "Parts of the body",
           "ready": true
         },
         {
           "id": "t5-02",
           "number": "5.2",
-          "nl": "Schou-der",
+          "nl": "De klemtoon",
           "en": "Word stress: SCHOU-der",
           "ready": true
         },
         {
           "id": "t5-03",
           "number": "5.3",
-          "nl": "Oren, ogen en neus",
+          "nl": "Mijn gezicht",
           "en": "The face",
           "ready": true
         },
         {
           "id": "t5-04",
           "number": "5.4",
-          "nl": "Voet – voeten, lip – lippen",
+          "nl": "Meervoud met -en (1)",
           "en": "Plurals with -en (1): short vowels",
           "ready": true
         },
         {
           "id": "t5-05",
           "number": "5.5",
-          "nl": "Een afspraak maken",
-          "en": "Making an appointment",
+          "nl": "De huisarts bellen",
+          "en": "Calling the doctor's office",
           "ready": true
         },
         {
           "id": "t5-06",
           "number": "5.6",
-          "nl": "Been – benen, huis – huizen",
+          "nl": "Meervoud met -en (2)",
           "en": "Plurals with -en (2): long vowels, f → v, s → z",
           "ready": true
         },
         {
           "id": "t5-07",
           "number": "5.7",
-          "nl": "Naar de dokter",
+          "nl": "Ik voel me niet goed",
           "en": "Going to the doctor",
           "ready": true
         },
         {
           "id": "t5-08",
           "number": "5.8",
-          "nl": "Jij of u?",
+          "nl": "Beleefd of gewoon?",
           "en": "Informal jij or formal u?",
           "ready": true
         },
         {
           "id": "t5-09",
           "number": "5.9",
-          "nl": "Wat zijn uw klachten?",
+          "nl": "Waar heeft u last van?",
           "en": "Telling the doctor your symptoms",
           "ready": true
         },
         {
           "id": "t5-10",
           "number": "5.10",
-          "nl": "Dokter – dokters",
+          "nl": "Meervoud met -s",
           "en": "Plurals with -s",
           "ready": true
         },
         {
           "id": "t5-11",
           "number": "5.11",
-          "nl": "Woorden met -oor, -eer of -eur",
+          "nl": "Oor, eer en eur",
           "en": "The sounds oor, eer and eur",
           "ready": true
         },
         {
           "id": "t5-12",
           "number": "5.12",
-          "nl": "Naar de apotheek",
+          "nl": "Medicijnen halen",
           "en": "At the pharmacy",
           "ready": true
         },
         {
           "id": "t5-13",
           "number": "5.13",
-          "nl": "Waarom?",
+          "nl": "Een reden geven",
           "en": "Asking why: waarom … ? want …",
           "ready": true
         },
         {
           "id": "t5-14",
           "number": "5.14",
-          "nl": "Bij de tandarts",
+          "nl": "Au, mijn kies!",
           "en": "At the dentist",
           "ready": true
         },
@@ -650,105 +650,105 @@
         {
           "id": "t6-01",
           "number": "6.1",
-          "nl": "De jas, de broek, de schoenen",
+          "nl": "Wat trek je aan?",
           "en": "Clothes",
           "ready": true
         },
         {
           "id": "t6-02",
           "number": "6.2",
-          "nl": "De en het",
+          "nl": "De-woorden en het-woorden",
           "en": "The two words for 'the': de and het",
           "ready": true
         },
         {
           "id": "t6-03",
           "number": "6.3",
-          "nl": "Kleding kopen",
+          "nl": "In de kledingwinkel",
           "en": "Buying clothes",
           "ready": true
         },
         {
           "id": "t6-04",
           "number": "6.4",
-          "nl": "Woorden met -ooi, -aai of -oei",
+          "nl": "Ooi, aai en oei",
           "en": "The sounds ooi, aai and oei",
           "ready": true
         },
         {
           "id": "t6-05",
           "number": "6.5",
-          "nl": "Wat draagt zij?",
-          "en": "What is she wearing?",
+          "nl": "Dragen en aanhebben",
+          "en": "Wearing clothes",
           "ready": true
         },
         {
           "id": "t6-06",
           "number": "6.6",
-          "nl": "Welk? Welke?",
+          "nl": "Welke kies je?",
           "en": "Which? welk and welke",
           "ready": true
         },
         {
           "id": "t6-07",
           "number": "6.7",
-          "nl": "Welke sieraden draagt zij?",
+          "nl": "Ketting, ring en bril",
           "en": "Accessories and jewelry",
           "ready": true
         },
         {
           "id": "t6-08",
           "number": "6.8",
-          "nl": "De rok is kapot",
+          "nl": "Iets ruilen",
           "en": "Returning something broken",
           "ready": true
         },
         {
           "id": "t6-09",
           "number": "6.9",
-          "nl": "Ik wil, jij wil, hij wil, wij willen",
+          "nl": "Het werkwoord willen",
           "en": "The verb willen (to want)",
           "ready": true
         },
         {
           "id": "t6-10",
           "number": "6.10",
-          "nl": "De tijd",
+          "nl": "Uren en minuten",
           "en": "Time: hours, minutes and parts of the day",
           "ready": true
         },
         {
           "id": "t6-11",
           "number": "6.11",
-          "nl": "Is de winkel open?",
+          "nl": "Open of dicht?",
           "en": "Opening hours and shopping online",
           "ready": true
         },
         {
           "id": "t6-12",
           "number": "6.12",
-          "nl": "Hoe laat is het? (1)",
+          "nl": "Kwart over, tien voor",
           "en": "Telling time (1): over, voor and kwart",
           "ready": true
         },
         {
           "id": "t6-13",
           "number": "6.13",
-          "nl": "Duizend, miljoen, miljard",
+          "nl": "Heel veel nullen",
           "en": "Big numbers",
           "ready": true
         },
         {
           "id": "t6-14",
           "number": "6.14",
-          "nl": "Kleren wassen",
+          "nl": "De was doen",
           "en": "Doing the laundry",
           "ready": true
         },
         {
           "id": "t6-15",
           "number": "6.15",
-          "nl": "Hoe laat is het? (2)",
+          "nl": "Half drie",
           "en": "Telling time (2): half",
           "ready": true
         },
@@ -776,91 +776,91 @@
         {
           "id": "t7-01",
           "number": "7.1",
-          "nl": "Ik ga op reis",
+          "nl": "Fiets, trein of auto?",
           "en": "Ways to travel",
           "ready": true
         },
         {
           "id": "t7-02",
           "number": "7.2",
-          "nl": "Hoe?",
+          "nl": "Hoe laat, hoelang, hoe vaak",
           "en": "Questions with hoe: hoe laat, hoelang, hoe vaak …",
           "ready": true
         },
         {
           "id": "t7-03",
           "number": "7.3",
-          "nl": "Regels in het verkeer",
+          "nl": "Veilig op weg",
           "en": "Traffic rules",
           "ready": true
         },
         {
           "id": "t7-04",
           "number": "7.4",
-          "nl": "Ik kan, wij kunnen – ik mag, wij mogen",
+          "nl": "Kunnen en mogen",
           "en": "kunnen (can) and mogen (may)",
           "ready": true
         },
         {
           "id": "t7-05",
           "number": "7.5",
-          "nl": "De kaart van Nederland",
+          "nl": "Provincies en steden",
           "en": "The map of the Netherlands",
           "ready": true
         },
         {
           "id": "t7-06",
           "number": "7.6",
-          "nl": "Op de doos, achter de doos, in de doos",
+          "nl": "Waar ligt de kat?",
           "en": "Prepositions of place",
           "ready": true
         },
         {
           "id": "t7-07",
           "number": "7.7",
-          "nl": "In de file",
+          "nl": "Vast in het verkeer",
           "en": "Stuck in traffic",
           "ready": true
         },
         {
           "id": "t7-08",
           "number": "7.8",
-          "nl": "Waar is het station?",
+          "nl": "De weg vragen",
           "en": "Asking the way",
           "ready": true
         },
         {
           "id": "t7-09",
           "number": "7.9",
-          "nl": "Woorden opzoeken",
+          "nl": "In het woordenboek",
           "en": "Looking up words",
           "ready": true
         },
         {
           "id": "t7-10",
           "number": "7.10",
-          "nl": "Voor het eten, op donderdag, om negen uur",
+          "nl": "Om, op, in: woorden voor tijd",
           "en": "Prepositions of time",
           "ready": true
         },
         {
           "id": "t7-11",
           "number": "7.11",
-          "nl": "Op het station",
+          "nl": "Een ander spoor",
           "en": "At the train station",
           "ready": true
         },
         {
           "id": "t7-12",
           "number": "7.12",
-          "nl": "Mijn auto, jouw auto, onze auto",
+          "nl": "Van wie is het?",
           "en": "Possessives: mijn, jouw, zijn, haar, ons/onze …",
           "ready": true
         },
         {
           "id": "t7-13",
           "number": "7.13",
-          "nl": "Met de bus",
+          "nl": "Met lijn 26",
           "en": "Taking the bus",
           "ready": true
         },
@@ -888,14 +888,14 @@
         {
           "id": "t8-01",
           "number": "8.1",
-          "nl": "De boerderij",
+          "nl": "Dieren",
           "en": "Animals and the farm",
           "ready": true
         },
         {
           "id": "t8-02",
           "number": "8.2",
-          "nl": "Woorden leren",
+          "nl": "Hoe onthoud je woorden?",
           "en": "Ways to learn words",
           "ready": true
         },
@@ -909,70 +909,70 @@
         {
           "id": "t8-04",
           "number": "8.4",
-          "nl": "Zinnen maken (2)",
+          "nl": "Twee werkwoorden in één zin",
           "en": "Sentences with two verbs",
           "ready": true
         },
         {
           "id": "t8-05",
           "number": "8.5",
-          "nl": "Wat is je hobby?",
+          "nl": "Mijn vrije tijd",
           "en": "Hobbies",
           "ready": true
         },
         {
           "id": "t8-06",
           "number": "8.6",
-          "nl": "Een formulier invullen",
-          "en": "Filling in a form",
+          "nl": "Je inschrijven",
+          "en": "Signing up: filling in a form",
           "ready": true
         },
         {
           "id": "t8-07",
           "number": "8.7",
-          "nl": "De broek, een broek – het paard, een paard",
+          "nl": "Een, de, het of niets?",
           "en": "When to use een (and when not)",
           "ready": true
         },
         {
           "id": "t8-08",
           "number": "8.8",
-          "nl": "Wat doe jij in het weekend?",
+          "nl": "Een dagje weg",
           "en": "The weekend",
           "ready": true
         },
         {
           "id": "t8-09",
           "number": "8.9",
-          "nl": "Geen of niet",
+          "nl": "Nee zeggen",
           "en": "Saying no: geen or niet",
           "ready": true
         },
         {
           "id": "t8-10",
           "number": "8.10",
-          "nl": "Op vakantie",
+          "nl": "Groeten uit …",
           "en": "On vacation: a postcard",
           "ready": true
         },
         {
           "id": "t8-11",
           "number": "8.11",
-          "nl": "Ik begrijp het niet",
+          "nl": "Pardon?",
           "en": "When you don't understand",
           "ready": true
         },
         {
           "id": "t8-12",
           "number": "8.12",
-          "nl": "Dit, dat, deze, die",
+          "nl": "Hier of daar?",
           "en": "this, that, these, those",
           "ready": true
         },
         {
           "id": "t8-13",
           "number": "8.13",
-          "nl": "Vrienden",
+          "nl": "Een goede vriendin",
           "en": "Friends",
           "ready": true
         },
@@ -1041,7 +1041,7 @@
         {
           "id": "t11-04",
           "number": "11.4",
-          "nl": "Een afspraak maken",
+          "nl": "Een afspraak plannen",
           "en": "Making, moving and canceling an appointment",
           "ready": true
         },

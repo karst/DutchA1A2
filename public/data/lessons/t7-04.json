@@ -1,7 +1,7 @@
 {
   "id": "t7-04",
   "number": "7.4",
-  "nl": "Ik kan, wij kunnen – ik mag, wij mogen",
+  "nl": "Kunnen en mogen",
   "en": "kunnen (can) and mogen (may)",
   "goals": [
     "Use every form of kunnen: ik kan, jij kan/kunt, wij kunnen",
@@ -189,7 +189,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Is de zin goed of fout?",
+      "title": "Klopt de zin?",
       "en": "Is the sentence right or wrong?",
       "items": [
         {

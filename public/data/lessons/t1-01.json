@@ -1,8 +1,8 @@
 {
   "id": "t1-01",
   "number": "1.1",
-  "nl": "Hallo, mijn naam is …",
-  "en": "Hello, my name is …",
+  "nl": "Ik heet …",
+  "en": "Introducing yourself",
   "goals": [
     "Say hello and your name",
     "Say your age, where you're from and where you live",

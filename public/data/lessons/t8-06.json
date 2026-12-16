@@ -1,8 +1,8 @@
 {
   "id": "t8-06",
   "number": "8.6",
-  "nl": "Een formulier invullen",
-  "en": "Filling in a form",
+  "nl": "Je inschrijven",
+  "en": "Signing up: filling in a form",
   "goals": [
     "Fill in a form: voornaam, achternaam, adres, postcode, geboortedatum",
     "Write a Dutch address and postcode the right way",

@@ -1,7 +1,7 @@
 {
   "id": "t5-13",
   "number": "5.13",
-  "nl": "Waarom?",
+  "nl": "Een reden geven",
   "en": "Asking why: waarom … ? want …",
   "goals": [
     "Ask with waarom",
@@ -57,8 +57,8 @@
       "en": "Question words",
       "paragraphs": [
         "You know wie, wat, waar, hoeveel and wanneer from Thema 1 and 2. The question word comes first, then the verb: Wanneer kom je?",
-        "waarom = why. Waarom ga je naar de dokter?",
-        "Answer with want (because) + a normal sentence: Ik ga naar de dokter, want ik ben ziek. After want the verb stays in second place: want ik ben …",
+        "waarom = why. Waarom bel je de huisarts?",
+        "Answer with want (because) + a normal sentence: Ik blijf in bed, want ik heb koorts. After want the verb stays in second place: want ik heb …",
         "Short answer is fine too: Waarom? — Ik ben ziek."
       ],
       "table": [

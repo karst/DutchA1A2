@@ -1,7 +1,7 @@
 {
   "id": "t5-08",
   "number": "5.8",
-  "nl": "Jij of u?",
+  "nl": "Beleefd of gewoon?",
   "en": "Informal jij or formal u?",
   "goals": [
     "Choose jij (informal) or u (formal)",

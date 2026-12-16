@@ -1,7 +1,7 @@
 {
   "id": "t6-09",
   "number": "6.9",
-  "nl": "Ik wil, jij wil, hij wil, wij willen",
+  "nl": "Het werkwoord willen",
   "en": "The verb willen (to want)",
   "goals": [
     "Use every form of willen",
@@ -118,7 +118,7 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Is de zin goed of fout?",
+      "title": "Klopt de zin?",
       "en": "Is the sentence right or wrong?",
       "items": [
         {

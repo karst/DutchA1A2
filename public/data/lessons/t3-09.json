@@ -1,7 +1,7 @@
 {
   "id": "t3-09",
   "number": "3.9",
-  "nl": "Eerste, tweede, derde",
+  "nl": "Welke verdieping?",
   "en": "First, second, third",
   "goals": [
     "Count in order: eerste, tweede, derde … tiende",

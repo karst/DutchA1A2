@@ -2028,6 +2028,11 @@
       "nl": "kennen",
       "en": "to know (a person)",
       "lesson": "t8-13"
+    },
+    {
+      "nl": "blijf",
+      "en": "stay",
+      "lesson": "t7-13"
     }
   ],
   "templates": [
@@ -3064,14 +3069,13 @@
       ]
     },
     {
-      "nl": "Ik ga naar de huisarts, want ik ben ziek.",
-      "en": "I am going to the doctor, because I am sick.",
+      "nl": "Ik blijf thuis, want ik ben ziek.",
+      "en": "I'm staying home because I'm sick.",
       "alt": [
-        "I'm going to the doctor because I'm sick.",
-        "I am going to the GP because I am sick.",
-        "I'm going to the doctor, because I'm sick."
-      ],
-      "note": "de huisarts = your family doctor (GP)."
+        "I am staying home because I am sick.",
+        "I stay home because I'm sick.",
+        "I'm staying at home because I'm sick."
+      ]
     },
     {
       "nl": "Kan het eerder?",

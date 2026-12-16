@@ -1,7 +1,7 @@
 {
   "id": "t4-12",
   "number": "4.12",
-  "nl": "Op de markt",
+  "nl": "Kilo, pond en ons",
   "en": "At the market",
   "goals": [
     "Buy something at the market: Mag ik een pond …, alstublieft?",
@@ -96,7 +96,7 @@
       "title": "Een kilo, een pond, een ons",
       "en": "Dutch weights",
       "paragraphs": [
-        "A pond is half a kilo (de helft van een kilo). At the market and the cheese counter people still say pond and ons: Mag ik een pond aardbeien? Twee ons kaas, alstublieft.",
+        "A pond is 500 grams, so two pond make a kilo. At the market and the cheese counter people still say pond and ons: Mag ik een pond aardbeien? Twee ons kaas, alstublieft.",
         "Handy for Americans: a Dutch pond (500 g) is just a little more than a US pound (454 g).",
         "Cheese: jong (young, mild), belegen (in between) and oud (old, aged, strong).",
         "At the market you say u to the seller, and you'll often hear Anders nog iets? (anything else?) — answer Nee, dank u or name the next thing."
@@ -225,7 +225,7 @@
           "a": false,
           "en": "Roos buys a kilo of strawberries.",
           "why": {
-            "nl": "Nee, een pond: de helft van een kilo.",
+            "nl": "Nee, een pond: 500 gram.",
             "en": "No, a pound: half a kilo."
           }
         },
@@ -293,7 +293,7 @@
           }
         },
         {
-          "q": "De helft van een kilo is …",
+          "q": "500 gram is een …",
           "options": [
             "een ons",
             "een pond",

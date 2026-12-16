@@ -1,8 +1,8 @@
 {
   "id": "t3-12",
   "number": "3.12",
-  "nl": "Ik ben mijn sleutel vergeten",
-  "en": "I forgot my key",
+  "nl": "Buitengesloten!",
+  "en": "Locked out!",
   "goals": [
     "Say what's wrong: De deur is op slot. Ik kan mijn sleutel niet vinden.",
     "Use kunnen + another verb at the end",

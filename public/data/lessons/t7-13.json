@@ -1,7 +1,7 @@
 {
   "id": "t7-13",
   "number": "7.13",
-  "nl": "Met de bus",
+  "nl": "Met lijn 26",
   "en": "Taking the bus",
   "goals": [
     "Read a bus timetable: maandag t/m vrijdag, zaterdag, zondag",

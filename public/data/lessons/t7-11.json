@@ -1,7 +1,7 @@
 {
   "id": "t7-11",
   "number": "7.11",
-  "nl": "Op het station",
+  "nl": "Een ander spoor",
   "en": "At the train station",
   "goals": [
     "Read a departure board: vertrektijd, naar, via, spoor",
