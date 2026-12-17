@@ -24,6 +24,7 @@ $prev    = $lessons[$pos - 1] ?? null;
 $next    = $lessons[$pos + 1] ?? null;
 $back    = theme_url($theme['id']);
 $requires = lesson_requires($themes, $id);
+$mixer    = lesson_mixer_words($lesson);   // words you can record here for the Zinnenmixer
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'og_title'    => 'Les ' . $lesson['number'] . ' · ' . $lesson['nl'],
@@ -32,7 +33,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'og_image'    => $id,
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
-    'scripts' => ['/assets/js/lesson.js'],
+    'scripts' => ['/assets/js/stem.js', '/assets/js/lesson.js'],
     'unlock'  => ($theme['kind'] ?? '') === 'review' ? 'herhaling' : class_unlock($theme),
 ]);
 ?>
@@ -52,11 +53,13 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
 <?php endforeach; ?>
         </ul>
 <?php endif; ?>
+        <?= sound_legend((bool) $mixer) ?>
       </div>
     </section>
 
     <div class="container lesson-body" id="lesson"
          data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>" data-number="<?= h($lesson['number']) ?>"
+         data-mixer="<?= h(json_encode((object) $mixer, JSON_UNESCAPED_UNICODE)) ?>"
          data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
          data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number'], 'nl' => $next['nl']] + (is_test($next) ? ['kind' => $next['kind']] : [])) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to use the lessons.</p></noscript>

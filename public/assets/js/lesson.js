@@ -3,7 +3,8 @@
    Section types: vocab, text, info, exercise
    Exercise kinds: truefalse, choice, listen, match, spell, say, repeat, conjugate, order
    Audio: /audio/<lesson-id>/<slug(text)>.mp3 for every "nl" and "audio" field
-   (played by app.js through [data-audio] buttons). Nothing is saved.
+   (played by app.js through [data-audio] buttons). Lesson state isn't saved here; recordings of
+   Zinnenmixer words (mic on vocab cards / repeat chips) go to the Zinnenmixer's store (stem.js).
    ========================================================================== */
 (() => {
   "use strict";
@@ -51,7 +52,7 @@
     return svg;
   }
   const MODES = {
-    listen: { icon: "volume_up", cls: "icon-btn--tonal", label: "Luister · Listen" },
+    listen: { icon: "volume_up", cls: "icon-btn--tonal audio-btn--native", label: "Luister · Listen" },
     native: { icon: "hearing", cls: "icon-btn--tonal audio-btn--native", label: "Luister (Nederlands) · Listen (Dutch)" },
     accent: { icon: "record_voice_over", cls: "audio-btn--accent", label: "Zeg na (met accent) · Repeat (English accent)" },
   };
@@ -68,6 +69,63 @@
   // Pair for words you both hear and repeat: Dutch + English-accent version
   const audioPair = (text, size = "icon-btn--sm") =>
     el("div", { class: "audio-pair" }, audioBtn(text, size, null, "native"), audioBtn(text, size, null, "accent"));
+  /* ---------------- record yourself (Zinnenmixer words) ----------------
+     root[data-mixer] = { lesson text: { id, nl } } (layout.php lesson_mixer_words). The take is stored
+     under the Zinnenmixer word id, so the game reuses it; recording again replaces it. */
+  const MIXER = (() => { try { return JSON.parse(root.dataset.mixer || "{}"); } catch { return {}; } })();
+  const STEM = window.LeerNLStem;
+  const myClips = {};                    // word id → { sampleRate, data } (this device)
+  const recRows = [];                    // { id, cmp } — compare buttons to show once a take exists
+  const glyph = (name, cls) => el("span", { class: `btn-glyph ${cls}`, "aria-hidden": "true" }, icon(name));
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  let savedToast = false;
+  async function compare(id, text) {
+    const clip = myClips[id];
+    if (!clip) return;
+    STEM.unlock();
+    const ok = await STEM.playClips([clip]);
+    if (!ok) return;
+    await sleep(350);
+    await STEM.playUrl(audioSrc(text, "accent"), { rejectMissing: true })
+      .catch(() => window.LeerNL && window.LeerNL.toast("De Zeg na-opname komt nog · The repeat-after-me recording isn't there yet."));
+  }
+  function recControls(text) {
+    const m = MIXER[text];
+    if (!m || !STEM) return null;
+    const mic = el("button", {
+      type: "button", class: "icon-btn icon-btn--sm audio-btn--record record-btn state-layer",
+      "aria-label": `Neem op · Record yourself: ${m.nl}`, title: "Neem op · Record yourself (for the Zinnenmixer)",
+    }, icon("mic"), icon("stop", "icon icon--stop"));
+    const cmp = el("button", {
+      type: "button", class: "btn btn--tonal btn--sm state-layer rec-compare", hidden: !myClips[m.id],
+      "aria-label": `Vergelijk · Compare: jij, dan Zeg na · you, then repeat after me: ${m.nl}`, title: "Jij, dan Zeg na · You, then repeat after me",
+    }, icon("face"), "Jij", icon("arrow_forward", "icon rec-compare__arrow"), glyph("record_voice_over", "audio-btn--accent"));
+    cmp.addEventListener("click", () => compare(m.id, text));
+    mic.addEventListener("click", () => STEM.record(mic, {
+      start: () => mic.classList.add("is-recording"),
+      finishing: () => mic.classList.add("is-finishing"),
+      end: () => mic.classList.remove("is-recording", "is-finishing"),
+      done: async (clip) => {
+        myClips[m.id] = clip;
+        try { await STEM.store.put(m.id, clip); } catch { window.LeerNL && window.LeerNL.toast("Opslaan lukt niet · Couldn't save the recording on this device."); }
+        recRows.filter((r) => r.id === m.id).forEach((r) => { r.cmp.hidden = false; });
+        if (!savedToast && window.LeerNL) { savedToast = true; window.LeerNL.toast("Bewaard voor de Zinnenmixer · Saved for the Zinnenmixer. Record again to replace it."); }
+        compare(m.id, text);
+      },
+    }));
+    recRows.push({ id: m.id, cmp });
+    // vocab card says "de vader", the game word is "vader": tell the learner what to say
+    const say = el("span", { class: "rec-row__say body-small" }, "Neem op · Record", m.nl !== text ? [": ", el("b", { lang: "nl", text: m.nl })] : null);
+    return { mic, cmp, say, differs: m.nl !== text };
+  }
+  // Takes recorded earlier (here or in the Zinnenmixer): show their compare buttons.
+  if (STEM && window.indexedDB && Object.keys(MIXER).length) {
+    Promise.resolve(window.LeerNL && window.LeerNL.migrated).catch(() => {})
+      .then(() => Promise.all([...new Set(Object.values(MIXER).map((m) => m.id))].map((id) =>
+        STEM.store.get(id).then((clip) => { if (clip && !myClips[id]) myClips[id] = clip; }))))
+      .then(() => recRows.forEach((r) => { if (myClips[r.id]) r.cmp.hidden = false; }))
+      .catch(() => {});
+  }
   const nl = (text, cls = "") => el("span", { class: `nl ${cls}`, lang: "nl", text });
   const en = (text, cls = "") => el("span", { class: `en ${cls}`, text });
   const shuffle = (arr) => {
@@ -179,7 +237,8 @@
             el("div", { class: "vocab-card__text" },
               en(w.en),
               w.say ? el("span", { class: "say-hint body-medium" }, "Say: ", el("b", { text: w.say })) : null,
-              w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null)))));
+              w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null),
+            ((r) => r && el("div", { class: "rec-row" }, r.mic, r.say, r.cmp))(recControls(w.nl))))));
     },
 
     text(s) {
@@ -523,7 +582,8 @@
 
     repeat(s) {
       return el("ul", { class: "repeat-grid" }, s.items.map((it) =>
-        el("li", { class: "repeat-chip" }, audioBtn(it.nl, "icon-btn--sm", null, "accent"), nl(it.nl), it.en ? en(it.en, "body-medium") : null)));
+        el("li", { class: "repeat-chip" }, audioBtn(it.nl, "icon-btn--sm", null, "accent"), nl(it.nl), it.en ? en(it.en, "body-medium") : null,
+          ((r) => r && el("span", { class: "rec-row rec-row--chip" }, r.mic, r.differs ? r.say : null, r.cmp))(recControls(it.nl)))));
     },
   };
 

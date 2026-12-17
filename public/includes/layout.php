@@ -231,6 +231,55 @@ function audio_pair(string $folder, string $text, string $size = 'icon-btn--sm')
     return $out . '</div>';
 }
 
+/** A small, non-clickable copy of a sound/record button, for instructions and legends (instead of emojis). */
+function btn_glyph(string $icon, string $cls, string $label): string
+{
+    return '<span class="btn-glyph ' . h($cls) . '" role="img" aria-label="' . h($label) . '" title="' . h($label) . '">'
+        . icon($icon) . '</span>';
+}
+
+/** Legend above a lesson: what the listen / repeat (/ record) buttons do. */
+function sound_legend(bool $withMic): string
+{
+    $items = [
+        [btn_glyph('hearing', 'audio-btn--native', 'Luister · Listen'), '<b lang="nl">Luister</b> · Listen: a Dutch speaker'],
+        [btn_glyph('record_voice_over', 'audio-btn--accent', 'Zeg na · Repeat'), '<b lang="nl">Zeg na</b> · Repeat after me: the same with an English accent, easy to copy'],
+    ];
+    if ($withMic) {
+        $items[] = [btn_glyph('mic', 'audio-btn--record', 'Neem op · Record'), '<b lang="nl">Neem op</b> · Record yourself and compare with “Zeg na”. Kept on this device for the Zinnenmixer'];
+    }
+    $out = '<ul class="sound-legend body-medium" aria-label="Knoppen · Buttons">';
+    foreach ($items as [$g, $t]) { $out .= '<li>' . $g . '<span>' . $t . '</span></li>'; }
+    return $out . '</ul>';
+}
+
+/**
+ * Zinnenmixer words a lesson lets you record: lesson text (vocab card / repeat chip) → word.
+ * Exact match, or the word without its article ("de vader" → "vader"; the learner then says just "vader").
+ * @return array<string, array{id: string, nl: string}>
+ */
+function lesson_mixer_words(array $lesson): array
+{
+    $game = load_json('spel.json');
+    if (!$game) { return []; }
+    $bySlug = [];
+    foreach ($game['words'] as $w) { $bySlug[audio_slug($w['nl'])] = $w['nl']; }
+    $out = [];
+    foreach ($lesson['sections'] ?? [] as $s) {
+        $isVocab = ($s['type'] ?? '') === 'vocab';
+        $isRepeat = ($s['type'] ?? '') === 'exercise' && ($s['kind'] ?? '') === 'repeat';
+        if (!$isVocab && !$isRepeat) { continue; }
+        foreach ($s['items'] ?? [] as $it) {
+            $text = (string) ($it['nl'] ?? '');
+            foreach ([$text, (string) preg_replace('/^(de|het|een)\s+/iu', '', $text)] as $try) {
+                $slug = audio_slug($try);
+                if ($slug !== '' && isset($bySlug[$slug])) { $out[$text] = ['id' => $slug, 'nl' => $bySlug[$slug]]; break; }
+            }
+        }
+    }
+    return $out;
+}
+
 function find_lesson_meta(array $themes, string $id): ?array
 {
     foreach ($themes['themes'] as $theme) {

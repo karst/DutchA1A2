@@ -33,7 +33,7 @@ page_start('Zinnenmixer · Sentence mixer', [
     'og_image'    => 'spel',
     'back'    => '/spellen',
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css', '/assets/css/spel.css'],
-    'scripts' => ['/assets/js/woorden.js', '/assets/js/spel.js'],
+    'scripts' => ['/assets/js/woorden.js', '/assets/js/stem.js', '/assets/js/spel.js'],
     'unlock'  => 'zinnenmixer',
 ]);
 ?>
@@ -110,7 +110,7 @@ page_start('Zinnenmixer · Sentence mixer', [
         <section class="lesson-section" id="opnemen">
           <header class="section-head lesson-section__head">
             <h2 class="headline-medium" lang="nl">Neem je woorden op</h2>
-            <p class="body-large en">Tap <?= icon('mic') ?> and say the word — it stops by itself when you stop talking.
+            <p class="body-large en">Tap <?= btn_glyph('mic', 'audio-btn--record', 'Neem op · Record') ?> and say the word — it stops by itself when you stop talking.
               You don't need all of them: the game uses whatever you've recorded.</p>
             <p class="spel-progress score label-large"><span class="spel-count">0</span> / <span class="spel-total"><?= count($words) ?></span> opgenomen · recorded</p>
             <p class="spel-locked-note body-medium en" hidden></p>

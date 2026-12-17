@@ -248,7 +248,7 @@ manifest.json          {"format": "leernl-voortgang", "version": 1, "created": â
 voortgang.json         finished lessons  { "t1-01": <timestamp>, â€¦ }   (localStorage "leernl-voortgang")
 profiel.json           Zinnenmixer profile, if filled in                (localStorage "leernl-profiel")
 opnames/index.json     [{ "id": "<word id>", "file": "opnames/001-<id>.wav", "sampleRate": 48000 }]
-opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (IndexedDB "leernl-zinnenmixer")
+opnames/*.wav          Zinnenmixer recordings, 16-bit mono PCM          (IndexedDB "leernl-zinnenmixer"; recorded in the game or on a lesson's word cards)
 punten.json            points, unlocks, colour theme (v2+)              (localStorage "leernl-punten")
 woorden.json           imported words: Duolingo (via duome.eu) and      (localStorage "leernl-woorden")
                        pasted lists (v3+)
