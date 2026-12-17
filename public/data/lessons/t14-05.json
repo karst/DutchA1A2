@@ -1,0 +1,388 @@
+{
+  "id": "t14-05",
+  "number": "14.5",
+  "nl": "Mijn eerste werkdag",
+  "en": "At work: colleagues, schedule, breaks and meetings",
+  "goals": [
+    "Understand a work schedule (rooster) and break times",
+    "Talk with colleagues: small talk, asking for help",
+    "Know Dutch work habits: lunch at your desk, direct feedback, overleg"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de collega",
+          "en": "the colleague",
+          "say": "duh ko-LAY-khah"
+        },
+        {
+          "nl": "het rooster",
+          "en": "the schedule · roster",
+          "say": "ut ROH-stur"
+        },
+        {
+          "nl": "de dienst",
+          "en": "the shift",
+          "say": "duh DEENST"
+        },
+        {
+          "nl": "de pauze",
+          "en": "the break",
+          "say": "duh POW-zuh"
+        },
+        {
+          "nl": "het overleg",
+          "en": "the meeting · consultation",
+          "say": "ut OH-vur-lekh"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "the (formal) meeting",
+          "say": "duh vur-KHAAH-duh-ring"
+        },
+        {
+          "nl": "de leidinggevende",
+          "en": "the manager",
+          "say": "duh LEY-ding-khuh-vun-duh"
+        },
+        {
+          "nl": "inwerken",
+          "en": "to train in (a new colleague)",
+          "say": "IN-ver-kuh"
+        },
+        {
+          "nl": "de kantine",
+          "en": "the canteen",
+          "say": "duh kahn-TEE-nuh"
+        },
+        {
+          "nl": "de broodjes",
+          "en": "the sandwiches · rolls",
+          "say": "duh BROHT-yus"
+        },
+        {
+          "nl": "Kun je me even helpen?",
+          "en": "Can you help me for a moment?",
+          "say": "kuhn yuh muh AY-vuh HEL-puh"
+        },
+        {
+          "nl": "ruilen",
+          "en": "to swap",
+          "say": "ROW-luh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Eerste dag bij Fietsplaats",
+      "en": "First day at Fietsplaats",
+      "lines": [
+        {
+          "who": "Jeroen",
+          "nl": "Welkom! Ik ben Jeroen, ik werk je in. Hier is je rooster voor deze week.",
+          "en": "Welcome! I'm Jeroen, I'll train you in. Here's your schedule for this week."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dank je. Maandag begin ik om half negen?",
+          "en": "Thanks. On Monday I start at half past eight?"
+        },
+        {
+          "who": "Jeroen",
+          "nl": "Ja. Om tien uur is er overleg met het hele team, een kwartiertje. Om half één lunchen we in de kantine.",
+          "en": "Yes. At ten there's a short meeting with the whole team, fifteen minutes. At half past twelve we have lunch in the canteen."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Moet ik zelf lunch meenemen?",
+          "en": "Do I have to bring my own lunch?"
+        },
+        {
+          "who": "Jeroen",
+          "nl": "De meeste mensen nemen broodjes mee. Er is ook soep. Wil je koffie?",
+          "en": "Most people bring sandwiches. There's soup too. Would you like coffee?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Graag! En als ik iets niet weet?",
+          "en": "Yes please! And if I don't know something?"
+        },
+        {
+          "who": "Jeroen",
+          "nl": "Vraag het gewoon. Hier zeggen we het eerlijk, ook als iets niet goed gaat. Dat is niet onbeleefd bedoeld.",
+          "en": "Just ask. Here we say it honestly, even when something isn't going well. It's not meant rudely."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Werken in Nederland",
+      "en": "Working in the Netherlands",
+      "paragraphs": [
+        "Lunch is often short and simple: a sandwich (broodje) in the canteen, around 12:00–13:00. The big warm meal is dinner at home.",
+        "Dutch colleagues are often direct: they give feedback openly and expect you to say what you think in an overleg. That's usually meant to help, not to be rude.",
+        "Hierarchy is quite flat: you often say je and use first names, also with your manager — follow what others do.",
+        "Times in a rooster are 24-hour: 08:30–17:00 = 8:30 a.m. – 5 p.m."
+      ],
+      "examples": [
+        {
+          "nl": "Hoe laat begint mijn dienst?",
+          "en": "What time does my shift start?"
+        },
+        {
+          "nl": "Kun je me even helpen?",
+          "en": "Can you help me for a moment?"
+        },
+        {
+          "nl": "Mag ik volgende week met jou ruilen?",
+          "en": "Can I swap with you next week?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Jeroen werkt Taylor in.",
+          "a": true,
+          "en": "Jeroen trains Taylor in.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het overleg duurt een uur.",
+          "a": false,
+          "en": "The meeting lasts an hour.",
+          "why": {
+            "nl": "Nee, een kwartiertje.",
+            "en": "No, 15 minutes."
+          }
+        },
+        {
+          "q": "Ze lunchen om 12:30.",
+          "a": true,
+          "en": "They have lunch at 12:30.",
+          "why": {
+            "nl": "Ja, om half één.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Er is een warme maaltijd met vlees en aardappels.",
+          "a": false,
+          "en": "There's a hot meal with meat and potatoes.",
+          "why": {
+            "nl": "Nee, broodjes en soep.",
+            "en": "No, sandwiches and soup."
+          }
+        },
+        {
+          "q": "Jeroen zegt: vraag het gewoon als je iets niet weet.",
+          "a": true,
+          "en": "Jeroen says: just ask if you don't know something.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je weet niet hoe het systeem werkt.",
+          "options": [
+            "Kun je me even helpen?",
+            "Ik ga naar huis.",
+            "Gefeliciteerd!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Hulp vragen.",
+            "en": "Ask for help."
+          }
+        },
+        {
+          "q": "Je wilt je dienst van zaterdag met een collega wisselen.",
+          "options": [
+            "Mag ik zaterdag met jou ruilen?",
+            "Mag ik zaterdag vrij?",
+            "Ik werk niet."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ruilen = swap.",
+            "en": "swap."
+          }
+        },
+        {
+          "q": "Je collega zegt: 'Dit is niet goed, doe het anders.' Dat is …",
+          "options": [
+            "normaal, direct",
+            "heel boos",
+            "een grap"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Direct is normaal.",
+            "en": "Direct is normal."
+          }
+        },
+        {
+          "q": "Rooster: 13:00–21:30. Hoe laat stop je?",
+          "options": [
+            "9:30 p.m.",
+            "9:30 a.m.",
+            "1:30 p.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "21:30 = half tien 's avonds.",
+            "en": "9:30 p.m."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "hoe",
+            "laat",
+            "begint",
+            "mijn",
+            "dienst"
+          ],
+          "a": [
+            "Hoe laat begint mijn dienst?"
+          ],
+          "en": "What time does my shift start?"
+        },
+        {
+          "words": [
+            "kun",
+            "je",
+            "me",
+            "even",
+            "helpen"
+          ],
+          "a": [
+            "Kun je me even helpen?"
+          ],
+          "en": "Can you help me for a moment?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Maandag ___ ik om half negen. (11.2)",
+          "options": [
+            "begin",
+            "ik begin"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Half één = … (6.15)",
+          "options": [
+            "12:30",
+            "1:30",
+            "0:30 a.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een half uur voor één.",
+            "en": "12:30."
+          }
+        },
+        {
+          "q": "Ik neem broodjes ___. (11.3)",
+          "options": [
+            "mee",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meenemen.",
+            "en": "mee."
+          }
+        },
+        {
+          "q": "Een kwartier = … (6.12)",
+          "options": [
+            "15 minuten",
+            "4 minuten",
+            "45 minuten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kwart = een vierde uur.",
+            "en": "15 min."
+          }
+        },
+        {
+          "q": "Wil je koffie? — ___! (2.11)",
+          "options": [
+            "Graag",
+            "Gefeliciteerd",
+            "Beterschap"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Graag = yes please.",
+            "en": "Yes please."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what time your shift starts.",
+          "nl": "Hoe laat begint mijn dienst?"
+        },
+        {
+          "prompt": "Ask a colleague for help.",
+          "nl": "Kun je me even helpen?"
+        },
+        {
+          "prompt": "Ask to swap shifts.",
+          "nl": "Mag ik met jou ruilen?"
+        }
+      ]
+    }
+  ]
+}

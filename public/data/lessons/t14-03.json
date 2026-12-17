@@ -1,0 +1,397 @@
+{
+  "id": "t14-03",
+  "number": "14.3",
+  "nl": "Solliciteren",
+  "en": "Applying: the e-mail and the interview",
+  "goals": [
+    "Write a short application e-mail",
+    "Answer common interview questions",
+    "Ask your own questions at the end"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "solliciteren (naar)",
+          "en": "to apply (for)",
+          "say": "so-lee-see-TAY-ruh"
+        },
+        {
+          "nl": "de sollicitatie",
+          "en": "the application",
+          "say": "duh so-lee-see-TAAH-see"
+        },
+        {
+          "nl": "de sollicitatiebrief",
+          "en": "the cover letter",
+          "say": "duh so-lee-see-TAAH-see-breef"
+        },
+        {
+          "nl": "het sollicitatiegesprek",
+          "en": "the job interview",
+          "say": "ut so-lee-see-TAAH-see-khuh-sprek"
+        },
+        {
+          "nl": "de motivatie",
+          "en": "the motivation",
+          "say": "duh moh-tee-VAAH-see"
+        },
+        {
+          "nl": "de sterke punten",
+          "en": "the strengths",
+          "say": "duh STER-kuh PUHN-tuh"
+        },
+        {
+          "nl": "uitnodigen",
+          "en": "to invite",
+          "say": "OWT-noh-duh-khuh"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "the attachment",
+          "say": "duh BEY-laah-khuh"
+        },
+        {
+          "nl": "beschikbaar",
+          "en": "available",
+          "say": "buh-SKHIK-baahr"
+        },
+        {
+          "nl": "Waarom wilt u hier werken?",
+          "en": "Why do you want to work here?",
+          "say": "VAAH-rom vilt uu heer VER-kuh"
+        },
+        {
+          "nl": "zich voorstellen",
+          "en": "to introduce oneself",
+          "say": "zikh VOHR-stel-luh"
+        },
+        {
+          "nl": "Ik kijk uit naar …",
+          "en": "I look forward to …",
+          "say": "ik KEIK OWT naahr"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De e-mail",
+      "en": "The e-mail",
+      "lines": [
+        {
+          "nl": "Onderwerp: Sollicitatie medewerker klantenservice",
+          "en": "Subject: Application customer service employee"
+        },
+        {
+          "nl": "Beste heer, mevrouw,",
+          "en": "Dear Sir or Madam,"
+        },
+        {
+          "nl": "Met veel interesse heb ik uw vacature gelezen. Graag solliciteer ik naar deze functie.",
+          "en": "I read your job ad with great interest. I would like to apply for this position."
+        },
+        {
+          "nl": "Ik spreek Engels als moedertaal en mijn Nederlands wordt elke week beter. Ik ben vriendelijk en geduldig, en ik fiets elke dag!",
+          "en": "I'm a native English speaker and my Dutch gets better every week. I'm friendly and patient, and I cycle every day!"
+        },
+        {
+          "nl": "In de bijlage vindt u mijn cv. Ik ben beschikbaar vanaf 1 februari.",
+          "en": "Please find my CV attached. I'm available from February 1."
+        },
+        {
+          "nl": "Ik kijk uit naar uw reactie.",
+          "en": "I look forward to your reply."
+        },
+        {
+          "nl": "Met vriendelijke groet, Taylor Brooks",
+          "en": "Kind regards, Taylor Brooks"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In het gesprek",
+      "en": "In the interview",
+      "lines": [
+        {
+          "who": "Sanne de Wit",
+          "nl": "Fijn dat u er bent. Wilt u zich eerst even voorstellen?",
+          "en": "Glad you're here. Would you first introduce yourself?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Natuurlijk. Ik ben Taylor, ik kom uit de Verenigde Staten en ik woon twee jaar in Utrecht.",
+          "en": "Of course. I'm Taylor, I'm from the United States and I've lived in Utrecht for two years."
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Waarom wilt u bij ons werken?",
+          "en": "Why do you want to work for us?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik help graag mensen en ik vind fietsen geweldig. En ik wil meer Nederlands spreken.",
+          "en": "I like helping people and I love bikes. And I want to speak more Dutch."
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Wat zijn uw sterke punten?",
+          "en": "What are your strengths?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik ben geduldig en ik los graag problemen op.",
+          "en": "I'm patient and I like solving problems."
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Heeft u zelf nog vragen?",
+          "en": "Do you have any questions yourself?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja: hoe ziet een normale werkdag eruit?",
+          "en": "Yes: what does a normal workday look like?"
+        }
+      ],
+      "instruction": "Sanne de Wit and the company are made up."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor stuurt het cv in de bijlage.",
+          "a": true,
+          "en": "Taylor sends the CV as an attachment.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor kan meteen beginnen.",
+          "a": false,
+          "en": "Taylor can start right away.",
+          "why": {
+            "nl": "Nee, vanaf 1 februari.",
+            "en": "No, from February 1."
+          }
+        },
+        {
+          "q": "Taylor wil meer Nederlands spreken.",
+          "a": true,
+          "en": "Taylor wants to speak more Dutch.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft geen vragen.",
+          "a": false,
+          "en": "Taylor has no questions.",
+          "why": {
+            "nl": "Nee, Taylor vraagt naar een normale werkdag.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is een goed antwoord?",
+      "en": "What's a good answer?",
+      "items": [
+        {
+          "q": "Wilt u zich even voorstellen?",
+          "options": [
+            "Ik ben …, ik kom uit … en ik werk als …",
+            "Nee.",
+            "Wat wilt u weten?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vertel kort wie je bent.",
+            "en": "Say who you are."
+          }
+        },
+        {
+          "q": "Waarom wilt u hier werken?",
+          "options": [
+            "Omdat ik graag mensen help.",
+            "Ik weet het niet.",
+            "Voor het geld."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Positief en concreet.",
+            "en": "Positive."
+          }
+        },
+        {
+          "q": "Wanneer kunt u beginnen?",
+          "options": [
+            "Vanaf 1 februari.",
+            "Om negen uur.",
+            "Gisteren."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een datum.",
+            "en": "A date."
+          }
+        },
+        {
+          "q": "Hoe begin je een formele mail aan iemand die je niet kent?",
+          "options": [
+            "Beste heer, mevrouw,",
+            "Hoi!",
+            "Hé jij,"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Formeel (11.10).",
+            "en": "Formal."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "graag",
+            "solliciteer",
+            "ik",
+            "naar",
+            "deze",
+            "functie"
+          ],
+          "a": [
+            "Graag solliciteer ik naar deze functie."
+          ],
+          "en": "I'd like to apply for this position."
+        },
+        {
+          "words": [
+            "in",
+            "de",
+            "bijlage",
+            "vindt",
+            "u",
+            "mijn",
+            "cv"
+          ],
+          "a": [
+            "In de bijlage vindt u mijn cv."
+          ],
+          "en": "Please find my CV attached."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ uw vacature gelezen. (11.11)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "lezen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Ik woon ___ twee jaar in Utrecht. (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al.",
+            "en": "al."
+          }
+        },
+        {
+          "q": "Wilt u zich ___ voorstellen? (13.2)",
+          "options": [
+            "even",
+            "zich",
+            "maar geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "even = just for a moment.",
+            "en": "even."
+          }
+        },
+        {
+          "q": "Ik solliciteer, omdat ik graag mensen ___. (13.8)",
+          "options": [
+            "help",
+            "helpt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik help, aan het eind.",
+            "en": "help."
+          }
+        },
+        {
+          "q": "Beste heer, mevrouw = … (11.10)",
+          "options": [
+            "Dear Sir or Madam",
+            "Hi there",
+            "Good luck"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Formeel.",
+            "en": "Formal."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce yourself in a job interview.",
+          "nl": "Ik ben …, ik kom uit … en ik woon … jaar in Nederland."
+        },
+        {
+          "prompt": "Say why you want to work there.",
+          "nl": "Ik wil hier werken, omdat …"
+        },
+        {
+          "prompt": "Ask what a normal workday looks like.",
+          "nl": "Hoe ziet een normale werkdag eruit?"
+        }
+      ]
+    }
+  ]
+}

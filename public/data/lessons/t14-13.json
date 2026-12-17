@@ -1,0 +1,324 @@
+{
+  "id": "t14-13",
+  "number": "14.13",
+  "nl": "Luisteren: het sollicitatiegesprek",
+  "en": "Listening: a job interview",
+  "goals": [
+    "Follow a longer job interview",
+    "Catch the facts: hours, start date, contract, salary",
+    "Review all of Thema 14"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de proeftijd",
+          "en": "the probation period",
+          "say": "duh PROOF-teit"
+        },
+        {
+          "nl": "het team",
+          "en": "the team",
+          "say": "ut TEEM"
+        },
+        {
+          "nl": "thuiswerken",
+          "en": "to work from home",
+          "say": "TOWS-ver-kuh"
+        },
+        {
+          "nl": "flexibel",
+          "en": "flexible",
+          "say": "flek-SEE-bul"
+        },
+        {
+          "nl": "de reistijd",
+          "en": "the commute time",
+          "say": "duh REIS-teit"
+        },
+        {
+          "nl": "het aanbod",
+          "en": "the offer",
+          "say": "ut AAHN-bot"
+        },
+        {
+          "nl": "We nemen contact met u op.",
+          "en": "We'll get in touch with you.",
+          "say": "vuh NAY-muh kon-TAHKT met uu OP"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het gesprek",
+      "en": "The interview",
+      "lines": [
+        {
+          "who": "Sanne de Wit",
+          "nl": "Goedemiddag, welkom. Heeft u het makkelijk kunnen vinden?",
+          "en": "Good afternoon, welcome. Did you find it easily?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja hoor, ik ben op de fiets gekomen. Twintig minuten.",
+          "en": "Yes, I came by bike. Twenty minutes."
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Mooi. Deze functie is voor 32 uur, verdeeld over vier dagen. Eén dag per week kunt u thuiswerken.",
+          "en": "Nice. This job is 32 hours, spread over four days. One day a week you can work from home."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dat klinkt goed. Welke dagen zijn het?",
+          "en": "That sounds good. Which days are they?"
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Dat is flexibel, maar op dinsdag hebben we altijd teamoverleg, dus dan bent u er.",
+          "en": "That's flexible, but on Tuesday we always have a team meeting, so you're in then."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Prima. Wanneer zou ik kunnen beginnen?",
+          "en": "Fine. When could I start?"
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Op 1 februari. U krijgt eerst een contract voor een jaar, met een proeftijd van een maand.",
+          "en": "On February 1. You first get a one-year contract, with a one-month probation period."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En het salaris staat in de vacature?",
+          "en": "And the salary is in the ad?"
+        },
+        {
+          "who": "Sanne de Wit",
+          "nl": "Ja, € 2.650 bruto per maand, plus 8% vakantiegeld en een reiskostenvergoeding. We nemen vrijdag contact met u op.",
+          "en": "Yes, €2,650 gross a month, plus 8% holiday pay and a travel allowance. We'll get in touch with you on Friday."
+        }
+      ],
+      "instruction": "A made-up interview."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor is met de bus gekomen.",
+          "a": false,
+          "en": "Taylor came by bus.",
+          "why": {
+            "nl": "Nee, op de fiets.",
+            "en": "No, by bike."
+          }
+        },
+        {
+          "q": "De functie is 32 uur, vier dagen.",
+          "a": true,
+          "en": "The job is 32 hours, four days.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor kan twee dagen thuiswerken.",
+          "a": false,
+          "en": "Taylor can work from home two days.",
+          "why": {
+            "nl": "Nee, één dag per week.",
+            "en": "No, one day."
+          }
+        },
+        {
+          "q": "Op dinsdag is er teamoverleg.",
+          "a": true,
+          "en": "There's a team meeting on Tuesday.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De proeftijd is een maand.",
+          "a": true,
+          "en": "The probation period is one month.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor hoort maandag of het gelukt is.",
+          "a": false,
+          "en": "Taylor hears on Monday whether it worked out.",
+          "why": {
+            "nl": "Nee, vrijdag.",
+            "en": "No, Friday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Eén dag per week kunt u thuiswerken.",
+          "options": [
+            "Eén dag per week kunt u thuiswerken.",
+            "Twee dagen per week kunt u thuiswerken.",
+            "U kunt niet thuiswerken."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "op dinsdag hebben we altijd teamoverleg",
+          "options": [
+            "op dinsdag hebben we altijd teamoverleg",
+            "op donderdag hebben we altijd teamoverleg",
+            "op dinsdag is er nooit overleg"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "We nemen vrijdag contact met u op.",
+          "options": [
+            "We nemen vrijdag contact met u op.",
+            "U belt ons vrijdag.",
+            "We nemen maandag contact met u op."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 14",
+      "en": "Review of Theme 14",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Bruto is … (14.1)",
+          "options": [
+            "before tax",
+            "after tax"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bruto = voor belasting.",
+            "en": "gross."
+          }
+        },
+        {
+          "q": "Ik heb een baan ___. (14.4: vinden)",
+          "options": [
+            "gevonden",
+            "gevindt",
+            "vond"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vinden → gevonden.",
+            "en": "gevonden."
+          }
+        },
+        {
+          "q": "Het is dinsdag, ___ ik ga naar kantoor. (14.6)",
+          "options": [
+            "dus",
+            "of",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gevolg → dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "Hoeveel vakantie-uren heb je minstens bij 32 uur per week? (14.7)",
+          "options": [
+            "128",
+            "32",
+            "64"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "4 × 32.",
+            "en": "4 × 32."
+          }
+        },
+        {
+          "q": "Als ik de baan krijg, ___ ik op 1 februari. (14.8)",
+          "options": [
+            "begin",
+            "ik begin"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Betaald ouderschapsverlof: hoeveel weken? (14.9)",
+          "options": [
+            "9 (van de 26)",
+            "26",
+            "52"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "9 van de 26 weken.",
+            "en": "9 of 26."
+          }
+        },
+        {
+          "q": "Ik leer Nederlands ___ een baan te vinden. (14.11)",
+          "options": [
+            "om",
+            "omdat",
+            "voor"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask which days you'd work.",
+          "nl": "Welke dagen zou ik werken?"
+        },
+        {
+          "prompt": "Ask when you could start.",
+          "nl": "Wanneer zou ik kunnen beginnen?"
+        },
+        {
+          "prompt": "Thank them at the end of the interview.",
+          "nl": "Dank u wel voor het gesprek."
+        }
+      ]
+    }
+  ]
+}

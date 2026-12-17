@@ -1,0 +1,370 @@
+{
+  "id": "t14-07",
+  "number": "14.7",
+  "nl": "Mijn loonstrook",
+  "en": "Your payslip: bruto, netto and holiday pay",
+  "goals": [
+    "Read the main lines of a payslip",
+    "Know what loonheffing and vakantiegeld are",
+    "Know your rights: at least 8% holiday pay and 4× your weekly hours in vacation time"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de loonstrook",
+          "en": "the payslip",
+          "say": "duh LOHN-strohk"
+        },
+        {
+          "nl": "het brutoloon",
+          "en": "the gross wage",
+          "say": "ut BRUU-toh-lohn"
+        },
+        {
+          "nl": "het nettoloon",
+          "en": "the net wage",
+          "say": "ut NET-toh-lohn"
+        },
+        {
+          "nl": "de loonheffing",
+          "en": "payroll tax (tax + premiums)",
+          "say": "duh LOHN-hef-fing"
+        },
+        {
+          "nl": "het vakantiegeld",
+          "en": "holiday pay",
+          "say": "ut vah-KAHN-see-khelt",
+          "note": "also: vakantiebijslag"
+        },
+        {
+          "nl": "de pensioenpremie",
+          "en": "the pension contribution",
+          "say": "duh pen-SHOON-pray-mee"
+        },
+        {
+          "nl": "de uitbetaling",
+          "en": "the payment",
+          "say": "duh OWT-buh-taah-ling"
+        },
+        {
+          "nl": "inhouden",
+          "en": "to withhold · deduct",
+          "say": "IN-how-duh"
+        },
+        {
+          "nl": "het uurloon",
+          "en": "the hourly wage",
+          "say": "ut UUR-lohn"
+        },
+        {
+          "nl": "de reiskostenvergoeding",
+          "en": "the travel allowance",
+          "say": "duh REIS-kos-tuh-vur-khoo-ding"
+        },
+        {
+          "nl": "de cao",
+          "en": "the collective labor agreement",
+          "say": "duh say-aah-OH"
+        },
+        {
+          "nl": "het overwerk",
+          "en": "the overtime",
+          "say": "ut OH-vur-verk"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Loonstrook januari",
+      "en": "Payslip January",
+      "lines": [
+        {
+          "who": "loonstrook",
+          "nl": "Werknemer: T. Brooks — 32 uur per week",
+          "en": "Employee: T. Brooks — 32 hours a week"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Brutoloon: € 2.650,00",
+          "en": "Gross wage: €2,650.00"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Pensioenpremie: – € 145,75",
+          "en": "Pension contribution: –€145.75"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Loonheffing: – € 402,10",
+          "en": "Payroll tax: –€402.10"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Reiskostenvergoeding: + € 48,00",
+          "en": "Travel allowance: +€48.00"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Nettoloon: € 2.150,15",
+          "en": "Net wage: €2,150.15"
+        },
+        {
+          "who": "loonstrook",
+          "nl": "Opgebouwd vakantiegeld (8%): € 212,00 — uitbetaling in mei",
+          "en": "Holiday pay built up (8%): €212.00 — paid out in May"
+        }
+      ],
+      "instruction": "Made-up amounts for practice — real tax depends on your situation."
+    },
+    {
+      "type": "info",
+      "title": "Wat staat erop?",
+      "en": "What's on it?",
+      "paragraphs": [
+        "Bruto is what you earn before deductions. The employer withholds loonheffing (income tax + national insurance premiums) and often a pension contribution. What's left — plus allowances like travel costs — is netto, the amount in your bank account.",
+        "Vakantiegeld (holiday pay): by law at least 8% of your gross wage. You build it up every month; most employers pay it out once a year, usually in May or June. Your payslip shows how much you've built up.",
+        "Vacation time: by law at least 4 times your weekly working hours per year. 32 hours a week → 128 vacation hours (that's 4 weeks off). Many cao's give more. Your employer may not pay out these legal days instead of giving you time off.",
+        "A cao (collective labor agreement) is an agreement for a whole sector — it often gives extra pay or days. Ask which cao you fall under.",
+        "US comparison: no law there for paid vacation or holiday pay; here both are required."
+      ],
+      "examples": [
+        {
+          "nl": "Wanneer krijg ik vakantiegeld?",
+          "en": "When do I get holiday pay?"
+        },
+        {
+          "nl": "Hoeveel vakantie-uren heb ik?",
+          "en": "How many vacation hours do I have?"
+        },
+        {
+          "nl": "Valt mijn baan onder een cao?",
+          "en": "Is my job covered by a cao?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het brutoloon is € 2.650.",
+          "a": true,
+          "en": "The gross wage is €2,650.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor krijgt € 2.650 op de bankrekening.",
+          "a": false,
+          "en": "Taylor gets €2,650 in the bank account.",
+          "why": {
+            "nl": "Nee, netto € 2.150,15.",
+            "en": "No, net €2,150.15."
+          }
+        },
+        {
+          "q": "De reiskostenvergoeding komt erbij.",
+          "a": true,
+          "en": "The travel allowance is added.",
+          "why": {
+            "nl": "Ja: + € 48.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het vakantiegeld wordt elke maand uitbetaald.",
+          "a": false,
+          "en": "Holiday pay is paid out every month.",
+          "why": {
+            "nl": "Nee, in mei.",
+            "en": "No, in May."
+          }
+        },
+        {
+          "q": "Met 32 uur per week heb je minstens 128 vakantie-uren.",
+          "a": true,
+          "en": "With 32 hours a week you have at least 128 vacation hours.",
+          "why": {
+            "nl": "Ja: 4 × 32 = 128.",
+            "en": "Yes: 4 × 32."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het?",
+      "en": "What is it?",
+      "items": [
+        {
+          "q": "Het geld dat echt op je rekening komt:",
+          "options": [
+            "netto",
+            "bruto",
+            "loonheffing"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "netto.",
+            "en": "net."
+          }
+        },
+        {
+          "q": "Belasting en premies die de werkgever inhoudt:",
+          "options": [
+            "loonheffing",
+            "vakantiegeld",
+            "overwerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "loonheffing.",
+            "en": "payroll tax."
+          }
+        },
+        {
+          "q": "Minstens 8% extra, meestal in mei of juni:",
+          "options": [
+            "vakantiegeld",
+            "pensioen",
+            "reiskosten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vakantiegeld.",
+            "en": "holiday pay."
+          }
+        },
+        {
+          "q": "Je werkt 40 uur per week. Hoeveel wettelijke vakantie-uren?",
+          "options": [
+            "160",
+            "40",
+            "80"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "4 × 40 = 160.",
+            "en": "4 × 40."
+          }
+        },
+        {
+          "q": "Een afspraak voor een hele sector over loon en vrije dagen:",
+          "options": [
+            "de cao",
+            "de loonstrook",
+            "de vacature"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "cao.",
+            "en": "cao."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "€ 2.150,15 = … (4.10)",
+          "options": [
+            "tweeduizend honderdvijftig euro vijftien",
+            "twee euro vijftien",
+            "tweehonderdvijftien euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "2.150,15.",
+            "en": "2,150.15."
+          }
+        },
+        {
+          "q": "Ik krijg ___ vakantiegeld dan vorig jaar. (13.11: veel)",
+          "options": [
+            "meer",
+            "veeler",
+            "meest"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "veel → meer.",
+            "en": "meer."
+          }
+        },
+        {
+          "q": "Ik heb het geld ___. (14.4: krijgen)",
+          "options": [
+            "gekregen",
+            "gekrijgd",
+            "gekregt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "krijgen → gekregen.",
+            "en": "gekregen."
+          }
+        },
+        {
+          "q": "Het salaris is goed, ___ de reistijd is lang. (14.6)",
+          "options": [
+            "maar",
+            "dus",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "maar.",
+            "en": "but."
+          }
+        },
+        {
+          "q": "Het verplichte eigen risico betaal je aan de … (13.6)",
+          "options": [
+            "zorgverzekeraar",
+            "werkgever",
+            "gemeente"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zorgverzekeraar.",
+            "en": "insurer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask when you'll get holiday pay.",
+          "nl": "Wanneer krijg ik vakantiegeld?"
+        },
+        {
+          "prompt": "Ask how many vacation hours you have.",
+          "nl": "Hoeveel vakantie-uren heb ik?"
+        },
+        {
+          "prompt": "Say what your net salary is (make up a number).",
+          "nl": "Mijn nettoloon is … euro."
+        }
+      ]
+    }
+  ]
+}

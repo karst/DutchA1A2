@@ -1,0 +1,328 @@
+{
+  "id": "t14-02",
+  "number": "14.2",
+  "nl": "Mijn cv",
+  "en": "Writing a Dutch CV",
+  "goals": [
+    "Know the parts of a Dutch cv: personalia, werkervaring, opleiding, vaardigheden, talen",
+    "Describe your work and studies in short phrases",
+    "Know what you don't have to put on it"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het cv",
+          "en": "the CV · résumé",
+          "say": "ut say-VAY"
+        },
+        {
+          "nl": "de personalia",
+          "en": "personal details",
+          "say": "duh per-soh-NAAH-lee-yah"
+        },
+        {
+          "nl": "de werkervaring",
+          "en": "the work experience",
+          "say": "duh VERK-ur-vaah-ring"
+        },
+        {
+          "nl": "de opleiding",
+          "en": "the education · training",
+          "say": "duh OP-ley-ding"
+        },
+        {
+          "nl": "het diploma",
+          "en": "the diploma",
+          "say": "ut dee-PLOH-mah"
+        },
+        {
+          "nl": "de vaardigheden",
+          "en": "the skills",
+          "say": "duh VAAHR-dukh-hay-duh"
+        },
+        {
+          "nl": "de talen",
+          "en": "the languages",
+          "say": "duh TAAH-luh"
+        },
+        {
+          "nl": "moedertaal",
+          "en": "native language",
+          "say": "MOO-dur-taahl"
+        },
+        {
+          "nl": "de stage",
+          "en": "the internship",
+          "say": "duh STAAH-zhuh"
+        },
+        {
+          "nl": "verantwoordelijk voor",
+          "en": "responsible for",
+          "say": "vur-ahnt-VOHR-duh-luk vohr"
+        },
+        {
+          "nl": "heden",
+          "en": "present (now)",
+          "say": "HAY-duh"
+        },
+        {
+          "nl": "de referentie",
+          "en": "the reference",
+          "say": "duh ray-fuh-REN-see"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een Nederlands cv",
+      "en": "A Dutch CV",
+      "paragraphs": [
+        "A Dutch cv is usually 1–2 pages, newest first: personalia (name, phone, e-mail, city), a short profile, werkervaring, opleiding, vaardigheden, talen, sometimes hobby's.",
+        "You don't have to give your age, nationality, religion, marital status or a photo. Leaving those out can help prevent unfair treatment (more in 14.10).",
+        "Languages with a level: Engels — moedertaal · Nederlands — A2 (de cursus loopt).",
+        "Dates: 2022 – heden = 2022 – present. Short phrases, no 'ik' needed: Verantwoordelijk voor klantcontact."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het cv van Taylor",
+      "en": "Taylor's CV",
+      "lines": [
+        {
+          "nl": "Taylor Brooks — Utrecht — 06-12345678 — taylor@voorbeeld.nl",
+          "en": "Taylor Brooks — Utrecht — phone — e-mail"
+        },
+        {
+          "nl": "Profiel: Grafisch ontwerper met acht jaar ervaring. Creatief, precies en goed in teamwerk.",
+          "en": "Profile: Graphic designer with eight years of experience. Creative, precise and good at teamwork."
+        },
+        {
+          "nl": "Werkervaring: 2024 – heden: freelance ontwerper, Utrecht. 2018 – 2024: ontwerper bij een reclamebureau in Nashville (VS).",
+          "en": "Work experience: 2024 – present: freelance designer, Utrecht. 2018 – 2024: designer at an ad agency in Nashville (US)."
+        },
+        {
+          "nl": "Opleiding: Bachelor Grafisch Ontwerp, Verenigde Staten, 2018.",
+          "en": "Education: Bachelor's in Graphic Design, United States, 2018."
+        },
+        {
+          "nl": "Talen: Engels (moedertaal), Nederlands (A2, cursus loopt), Spaans (basis).",
+          "en": "Languages: English (native), Dutch (A2, course ongoing), Spanish (basic)."
+        }
+      ],
+      "instruction": "Made-up details; the phone number and e-mail are examples."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft acht jaar ervaring.",
+          "a": true,
+          "en": "Taylor has eight years of experience.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor werkt nu bij een reclamebureau in Nashville.",
+          "a": false,
+          "en": "Taylor now works at an ad agency in Nashville.",
+          "why": {
+            "nl": "Nee, dat was tot 2024. Nu freelance in Utrecht.",
+            "en": "No, until 2024."
+          }
+        },
+        {
+          "q": "Nederlands is de moedertaal van Taylor.",
+          "a": false,
+          "en": "Dutch is Taylor's native language.",
+          "why": {
+            "nl": "Nee, Engels.",
+            "en": "No, English."
+          }
+        },
+        {
+          "q": "Op een Nederlands cv moet een foto.",
+          "a": false,
+          "en": "A Dutch CV must have a photo.",
+          "why": {
+            "nl": "Nee, dat hoeft niet.",
+            "en": "No, not required."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat het op je cv?",
+      "en": "Where does it go on your CV?",
+      "items": [
+        {
+          "q": "Bachelor Biologie, 2015",
+          "options": [
+            "opleiding",
+            "werkervaring",
+            "talen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een studie → opleiding.",
+            "en": "education."
+          }
+        },
+        {
+          "q": "2020 – heden: kok bij restaurant De Zon",
+          "options": [
+            "werkervaring",
+            "opleiding",
+            "personalia"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werk → werkervaring.",
+            "en": "work experience."
+          }
+        },
+        {
+          "q": "Duits (basis)",
+          "options": [
+            "talen",
+            "vaardigheden",
+            "opleiding"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een taal → talen.",
+            "en": "languages."
+          }
+        },
+        {
+          "q": "Je telefoonnummer en e-mail",
+          "options": [
+            "personalia",
+            "profiel",
+            "referenties"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gegevens → personalia.",
+            "en": "personal details."
+          }
+        },
+        {
+          "q": "Moet je je geloof op je cv zetten?",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dat hoeft niet.",
+            "en": "Not required."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "2018 – 2024 is in het … (13.5)",
+          "options": [
+            "verleden",
+            "heden"
+          ],
+          "a": 0,
+          "en": "past",
+          "why": {
+            "nl": "Voorbij = verleden.",
+            "en": "past."
+          }
+        },
+        {
+          "q": "Ik werk ___ ontwerper. (11.1)",
+          "options": [
+            "als",
+            "een",
+            "bij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werken als + beroep.",
+            "en": "als."
+          }
+        },
+        {
+          "q": "Ik ___ in 2018 mijn diploma gehaald. (11.11)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "halen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "de taal → de … (12.10)",
+          "options": [
+            "talen",
+            "taalen",
+            "taals"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ta-len: open lettergreep.",
+            "en": "talen."
+          }
+        },
+        {
+          "q": "Taylor is precies. Taylor werkt ___ dan ik. (13.11)",
+          "options": [
+            "preciezer",
+            "preciesser",
+            "meest precies"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "s → z: preciezer.",
+            "en": "preciezer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you studied.",
+          "nl": "Ik heb … gestudeerd."
+        },
+        {
+          "prompt": "Say how many years of experience you have.",
+          "nl": "Ik heb … jaar ervaring."
+        },
+        {
+          "prompt": "Say which languages you speak.",
+          "nl": "Ik spreek Engels en een beetje Nederlands."
+        }
+      ]
+    }
+  ]
+}

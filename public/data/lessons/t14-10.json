@@ -1,0 +1,365 @@
+{
+  "id": "t14-10",
+  "number": "14.10",
+  "nl": "Gelijke behandeling",
+  "en": "Discrimination at work: your rights and where to go",
+  "goals": [
+    "Know that employers may not treat people unequally because of origin, religion, gender, age and more",
+    "Know the steps: talk to your employer, get advice, report it",
+    "Know the words to describe what happened"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "discriminatie",
+          "en": "discrimination",
+          "say": "dis-kree-mee-NAAH-see"
+        },
+        {
+          "nl": "gelijke behandeling",
+          "en": "equal treatment",
+          "say": "khuh-LEI-kuh buh-HAHN-duh-ling"
+        },
+        {
+          "nl": "ongelijk behandeld worden",
+          "en": "to be treated unequally",
+          "say": "ON-khuh-leik buh-HAHN-dult vor-duh"
+        },
+        {
+          "nl": "de afkomst",
+          "en": "the origin · background",
+          "say": "duh AHF-komst"
+        },
+        {
+          "nl": "het geloof",
+          "en": "the religion · faith",
+          "say": "ut khuh-LOHF"
+        },
+        {
+          "nl": "de leeftijd",
+          "en": "the age",
+          "say": "duh LAYF-teit"
+        },
+        {
+          "nl": "het geslacht",
+          "en": "the gender · sex",
+          "say": "ut khuh-SLAHKHT"
+        },
+        {
+          "nl": "melden",
+          "en": "to report",
+          "say": "MEL-duh"
+        },
+        {
+          "nl": "de klacht",
+          "en": "the complaint",
+          "say": "duh KLAHKHT"
+        },
+        {
+          "nl": "de vertrouwenspersoon",
+          "en": "the confidential adviser",
+          "say": "duh vur-TROW-uns-per-sohn"
+        },
+        {
+          "nl": "de ondernemingsraad (OR)",
+          "en": "the works council",
+          "say": "duh on-dur-NAY-mings-raaht"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "the evidence · proof",
+          "say": "ut buh-VEIS"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wat zegt de wet?",
+      "en": "What does the law say?",
+      "paragraphs": [
+        "In the Netherlands it's against the law to treat people unequally at work or when they apply because of things like origin, skin color, religion, gender, sexual orientation, age, disability, nationality or working part-time. The Grondwet (constitution, article 1) says everyone must be treated equally in equal cases.",
+        "What can you do? 1) First talk to your employer — maybe there's an internal complaints procedure or a vertrouwenspersoon (confidential adviser). The works council (OR) can also help. 2) Get advice: Discriminatie.nl (the local anti-discrimination offices, phone 0800-0880), the Juridisch Loket or a union. 3) File a complaint with the College voor de Rechten van de Mens (Netherlands Institute for Human Rights). Its judgment isn't legally binding, but employers usually follow it. You can also go to court.",
+        "Write down what happened: date, time, who, what was said. Keep e-mails. That helps as evidence.",
+        "Remember (14.2): you don't have to put your age, religion or nationality on your cv, and an employer may not ask about pregnancy in a job interview."
+      ],
+      "examples": [
+        {
+          "nl": "Ik voel me ongelijk behandeld.",
+          "en": "I feel I've been treated unequally."
+        },
+        {
+          "nl": "Ik wil dit melden.",
+          "en": "I want to report this."
+        },
+        {
+          "nl": "Wanneer is het gebeurd?",
+          "en": "When did it happen?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een gesprek met de vertrouwenspersoon",
+      "en": "A talk with the confidential adviser",
+      "lines": [
+        {
+          "who": "vertrouwenspersoon",
+          "nl": "Fijn dat je bent gekomen. Wat is er gebeurd?",
+          "en": "Glad you came. What happened?"
+        },
+        {
+          "who": "Ayoub",
+          "nl": "Ik heb drie keer naar een hogere functie gesolliciteerd. Elke keer zei mijn leidinggevende: 'Jouw Nederlands is niet goed genoeg.'",
+          "en": "I applied three times for a higher position. Each time my manager said: 'Your Dutch isn't good enough.'"
+        },
+        {
+          "who": "vertrouwenspersoon",
+          "nl": "Is Nederlands belangrijk voor die functie?",
+          "en": "Is Dutch important for that job?"
+        },
+        {
+          "who": "Ayoub",
+          "nl": "Nee, alle vergaderingen zijn in het Engels. En een collega met hetzelfde Nederlands kreeg de baan wel.",
+          "en": "No, all meetings are in English. And a colleague with the same level of Dutch did get the job."
+        },
+        {
+          "who": "vertrouwenspersoon",
+          "nl": "Heb je het opgeschreven? Data, wat er gezegd is?",
+          "en": "Have you written it down? Dates, what was said?"
+        },
+        {
+          "who": "Ayoub",
+          "nl": "Ja, en ik heb de e-mails bewaard.",
+          "en": "Yes, and I've kept the e-mails."
+        },
+        {
+          "who": "vertrouwenspersoon",
+          "nl": "Goed. Eerst gaan we samen met je leidinggevende praten. Helpt dat niet, dan kun je advies vragen bij Discriminatie.nl of een klacht indienen bij het College voor de Rechten van de Mens.",
+          "en": "Good. First we'll talk with your manager together. If that doesn't help, you can get advice from Discriminatie.nl or file a complaint with the Netherlands Institute for Human Rights."
+        }
+      ],
+      "instruction": "A made-up situation."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ayoub heeft één keer gesolliciteerd.",
+          "a": false,
+          "en": "Ayoub applied once.",
+          "why": {
+            "nl": "Nee, drie keer.",
+            "en": "No, three times."
+          }
+        },
+        {
+          "q": "De vergaderingen zijn in het Nederlands.",
+          "a": false,
+          "en": "The meetings are in Dutch.",
+          "why": {
+            "nl": "Nee, in het Engels.",
+            "en": "No, English."
+          }
+        },
+        {
+          "q": "Ayoub heeft de e-mails bewaard.",
+          "a": true,
+          "en": "Ayoub kept the e-mails.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De eerste stap is een gesprek met de leidinggevende.",
+          "a": true,
+          "en": "The first step is a talk with the manager.",
+          "why": {
+            "nl": "Ja, samen met de vertrouwenspersoon.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het oordeel van het College is juridisch bindend.",
+          "a": false,
+          "en": "The Institute's judgment is legally binding.",
+          "why": {
+            "nl": "Nee, maar werkgevers volgen het meestal.",
+            "en": "No, but usually followed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Mag een werkgever je afwijzen omdat je moslim of joods bent?",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geloof is een discriminatiegrond.",
+            "en": "Religion is protected."
+          }
+        },
+        {
+          "q": "Mag een werkgever in een sollicitatiegesprek vragen of je zwanger bent?",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dat mag niet.",
+            "en": "Not allowed."
+          }
+        },
+        {
+          "q": "Waar kun je gratis advies krijgen over discriminatie?",
+          "options": [
+            "Discriminatie.nl (0800-0880)",
+            "de apotheek",
+            "de KvK"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Antidiscriminatiebureaus.",
+            "en": "Anti-discrimination offices."
+          }
+        },
+        {
+          "q": "Wat helpt als bewijs?",
+          "options": [
+            "datum, tijd, wat er gezegd is, e-mails",
+            "niets opschrijven",
+            "alleen je gevoel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Schrijf alles op.",
+            "en": "Write it down."
+          }
+        },
+        {
+          "q": "Wat is meestal de eerste stap?",
+          "options": [
+            "praten met je werkgever",
+            "meteen naar de rechter",
+            "ontslag nemen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst intern proberen.",
+            "en": "Try internally first."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb drie keer ___. (14.4/11.11: solliciteren)",
+          "options": [
+            "gesolliciteerd",
+            "gesolliciteert",
+            "solliciteerd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'t kofschip: r → -d.",
+            "en": "-d."
+          }
+        },
+        {
+          "q": "Ik voel ___ ongelijk behandeld. (13.2)",
+          "options": [
+            "me",
+            "zich",
+            "mij zelf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "me."
+          }
+        },
+        {
+          "q": "Als het niet helpt, ___ je een klacht indienen. (14.8)",
+          "options": [
+            "kun",
+            "je kunt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na als-bijzin: werkwoord.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Ik heb de e-mails ___. (bewaren)",
+          "options": [
+            "bewaard",
+            "gebewaard",
+            "bewaart"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "be- → geen ge-.",
+            "en": "No ge-."
+          }
+        },
+        {
+          "q": "Je hoeft je leeftijd niet op je ___ te zetten. (14.2)",
+          "options": [
+            "cv",
+            "loonstrook",
+            "rooster"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "cv.",
+            "en": "CV."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you feel treated unequally.",
+          "nl": "Ik voel me ongelijk behandeld."
+        },
+        {
+          "prompt": "Say you want to report something.",
+          "nl": "Ik wil iets melden."
+        },
+        {
+          "prompt": "Ask where you can get advice.",
+          "nl": "Waar kan ik advies krijgen?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "t14-08",
+  "number": "14.8",
+  "nl": "Als ik tijd heb …",
+  "en": "als (if/when): another clause with the verb at the end",
+  "goals": [
+    "Use als for 'if' and for 'when(ever)'",
+    "Put the verb at the end after als, like omdat",
+    "Start with Als …, then verb–subject: Als ik tijd heb, kom ik"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Als + werkwoord aan het eind",
+      "en": "Als + verb at the end",
+      "paragraphs": [
+        "als = if (Als het regent, …) and also when/whenever for something that happens often or in the future (Als ik thuiskom, drink ik thee).",
+        "Like omdat (13.8), als sends the verb to the END of its clause: als ik tijd HEB.",
+        "Starting with the als-clause? It's place 1, so the main verb comes right after the comma: Als ik tijd heb, KOM ik.",
+        "Careful: for one moment in the past Dutch uses toen, not als: Toen ik in Nederland aankwam, … (more in Thema 15).",
+        "Very common at work: Als je vragen hebt, … · Als je ziek bent, … · Als het druk is, …"
+      ],
+      "table": [
+        [
+          "",
+          "bijzin",
+          "hoofdzin"
+        ],
+        [
+          "als eerst",
+          "Als ik tijd heb,",
+          "kom ik."
+        ],
+        [
+          "als achter",
+          "Ik kom,",
+          "als ik tijd heb."
+        ],
+        [
+          "twee werkwoorden",
+          "Als ik moet werken,",
+          "kan ik niet komen."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Als je vragen hebt, kun je me altijd bellen.",
+          "en": "If you have questions, you can always call me."
+        },
+        {
+          "nl": "Als het druk is, werk ik over.",
+          "en": "When it's busy, I work overtime."
+        },
+        {
+          "nl": "Ik help je, als ik klaar ben.",
+          "en": "I'll help you when I'm done."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Regels voor nieuwe medewerkers",
+      "en": "Rules for new staff",
+      "lines": [
+        {
+          "nl": "Als je ziek bent, bel je vóór half negen je leidinggevende.",
+          "en": "If you're sick, call your manager before 8:30."
+        },
+        {
+          "nl": "Als je later komt, stuur je een berichtje in de teamapp.",
+          "en": "If you're coming later, send a message in the team app."
+        },
+        {
+          "nl": "Als je vrij wilt, vraag je het minstens twee weken van tevoren aan.",
+          "en": "If you want time off, request it at least two weeks in advance."
+        },
+        {
+          "nl": "Als het druk is, kun je overwerken. Overuren worden uitbetaald.",
+          "en": "When it's busy, you can work overtime. Overtime is paid."
+        },
+        {
+          "nl": "Als je vragen hebt, loop je gewoon even binnen.",
+          "en": "If you have questions, just drop by."
+        }
+      ],
+      "instruction": "Made-up rules of a made-up company."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Als je ziek bent, stuur je een appje in de teamapp.",
+          "a": false,
+          "en": "If you're sick, you send a message in the team app.",
+          "why": {
+            "nl": "Nee, je belt je leidinggevende.",
+            "en": "No, you call your manager."
+          }
+        },
+        {
+          "q": "Vrij vragen moet minstens twee weken van tevoren.",
+          "a": true,
+          "en": "Time off must be requested at least two weeks ahead.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Overuren worden niet betaald.",
+          "a": false,
+          "en": "Overtime isn't paid.",
+          "why": {
+            "nl": "Nee, ze worden uitbetaald.",
+            "en": "No, they're paid."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Als ik tijd heb, kom ik.",
+            "Als ik heb tijd, ik kom.",
+            "Als ik tijd heb, ik kom."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als … heb, kom ik.",
+            "en": "Verb end + inversion."
+          }
+        },
+        {
+          "options": [
+            "Ik bel je, als ik klaar ben.",
+            "Ik bel je, als ik ben klaar."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ben aan het eind.",
+            "en": "ben at the end."
+          }
+        },
+        {
+          "options": [
+            "Als het regent, neem ik de bus.",
+            "Als het regent, ik neem de bus."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Daarna: werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "options": [
+            "Als je wilt, kun je thuiswerken.",
+            "Als je wilt, je kunt thuiswerken."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kun je.",
+            "en": "kun je."
+          }
+        },
+        {
+          "q": "Gisteren, één keer in het verleden:",
+          "options": [
+            "Toen ik thuiskwam, was ik moe.",
+            "Als ik thuiskwam, was ik moe."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eén moment in het verleden → toen.",
+            "en": "Past single moment → toen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "als",
+            "ik",
+            "tijd",
+            "heb",
+            "kom",
+            "ik"
+          ],
+          "a": [
+            "Als ik tijd heb kom ik."
+          ],
+          "en": "If I have time, I'll come."
+        },
+        {
+          "words": [
+            "als",
+            "je",
+            "vragen",
+            "hebt",
+            "kun",
+            "je",
+            "me",
+            "bellen"
+          ],
+          "a": [
+            "Als je vragen hebt kun je me bellen."
+          ],
+          "en": "If you have questions, you can call me."
+        },
+        {
+          "words": [
+            "ik",
+            "help",
+            "je",
+            "als",
+            "ik",
+            "klaar",
+            "ben"
+          ],
+          "a": [
+            "Ik help je als ik klaar ben."
+          ],
+          "en": "I'll help you when I'm done."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik blijf thuis, omdat ik ziek ___. (13.8)",
+          "options": [
+            "ben",
+            "is",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ben aan het eind.",
+            "en": "ben."
+          }
+        },
+        {
+          "q": "Omdat het regent, ___ ik de bus. (13.8)",
+          "options": [
+            "neem",
+            "ik neem"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na de bijzin: werkwoord.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Ik vraag vrij ___. (11.3: aanvragen)",
+          "options": [
+            "aan",
+            "op",
+            "mee"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aanvragen.",
+            "en": "aan."
+          }
+        },
+        {
+          "q": "Het is druk, ___ ik werk over. (14.6)",
+          "options": [
+            "dus",
+            "of",
+            "maar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gevolg → dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "Je bent ziek. Je ___ het je leidinggevende laten weten. (11.5)",
+          "options": [
+            "moet",
+            "mag niet",
+            "hoeft niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "moeten.",
+            "en": "moeten."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: If I have time, I'll come.",
+          "nl": "Als ik tijd heb, kom ik."
+        },
+        {
+          "prompt": "Say: If it rains, I take the train.",
+          "nl": "Als het regent, neem ik de trein."
+        },
+        {
+          "prompt": "Tell a new colleague they can call you if they have questions.",
+          "nl": "Als je vragen hebt, kun je me bellen."
+        }
+      ]
+    }
+  ]
+}

@@ -2264,6 +2264,132 @@
       "nl": "dan",
       "en": "than",
       "lesson": "t13-11"
+    },
+    {
+      "nl": "baan",
+      "en": "job",
+      "lesson": "t14-01"
+    },
+    {
+      "nl": "functie",
+      "en": "position",
+      "lesson": "t14-01",
+      "gloss": "job (position)"
+    },
+    {
+      "nl": "salaris",
+      "en": "salary",
+      "lesson": "t14-01"
+    },
+    {
+      "nl": "bruto",
+      "en": "gross",
+      "lesson": "t14-01"
+    },
+    {
+      "nl": "netto",
+      "en": "net",
+      "lesson": "t14-01"
+    },
+    {
+      "nl": "of",
+      "en": "or",
+      "lesson": "t14-01"
+    },
+    {
+      "nl": "brief",
+      "en": "letter",
+      "lesson": "t14-03"
+    },
+    {
+      "nl": "gevonden",
+      "en": "found",
+      "lesson": "t14-04"
+    },
+    {
+      "nl": "geschreven",
+      "en": "written",
+      "lesson": "t14-04"
+    },
+    {
+      "nl": "kun",
+      "en": "can",
+      "lesson": "t14-05"
+    },
+    {
+      "nl": "even",
+      "en": "for a moment",
+      "lesson": "t14-05",
+      "gloss": "just (for a moment)"
+    },
+    {
+      "nl": "dus",
+      "en": "so",
+      "lesson": "t14-06"
+    },
+    {
+      "nl": "regent",
+      "en": "rains",
+      "lesson": "t14-06",
+      "gloss": "is raining"
+    },
+    {
+      "nl": "wanneer",
+      "en": "when",
+      "lesson": "t14-07"
+    },
+    {
+      "nl": "krijg",
+      "en": "get",
+      "lesson": "t14-07"
+    },
+    {
+      "nl": "vakantiegeld",
+      "en": "holiday pay",
+      "lesson": "t14-07"
+    },
+    {
+      "nl": "als",
+      "en": "if",
+      "lesson": "t14-08",
+      "gloss": "if / when"
+    },
+    {
+      "nl": "tijd",
+      "en": "time",
+      "lesson": "t14-08"
+    },
+    {
+      "nl": "volgende",
+      "en": "next",
+      "lesson": "t14-09"
+    },
+    {
+      "nl": "vrij",
+      "en": "free",
+      "lesson": "t14-09",
+      "gloss": "off (free)"
+    },
+    {
+      "nl": "spaar",
+      "en": "save",
+      "lesson": "t14-11"
+    },
+    {
+      "nl": "voor",
+      "en": "for",
+      "lesson": "t14-12"
+    },
+    {
+      "nl": "mezelf",
+      "en": "myself",
+      "lesson": "t14-12"
+    },
+    {
+      "nl": "beginnen",
+      "en": "start",
+      "lesson": "t14-12",
+      "gloss": "begin"
     }
   ],
   "templates": [
@@ -3887,6 +4013,89 @@
       "en": "Cycling is healthier than the bus.",
       "alt": [
         "Biking is healthier than the bus."
+      ]
+    },
+    {
+      "nl": "Ik heb een baan gevonden.",
+      "en": "I found a job.",
+      "alt": [
+        "I have found a job.",
+        "I've found a job."
+      ]
+    },
+    {
+      "nl": "Hoeveel uur per week is de functie?",
+      "en": "How many hours a week is the job?",
+      "alt": [
+        "How many hours per week is the job?"
+      ]
+    },
+    {
+      "nl": "Is het salaris bruto of netto?",
+      "en": "Is the salary gross or net?",
+      "alt": []
+    },
+    {
+      "nl": "Ik heb een brief geschreven.",
+      "en": "I wrote a letter.",
+      "alt": [
+        "I have written a letter.",
+        "I've written a letter."
+      ]
+    },
+    {
+      "nl": "Kun je me even helpen?",
+      "en": "Can you help me for a moment?",
+      "alt": [
+        "Could you help me for a moment?",
+        "Can you help me?"
+      ]
+    },
+    {
+      "nl": "Het regent, dus ik neem de trein.",
+      "en": "It is raining, so I am taking the train.",
+      "alt": [
+        "It's raining, so I'm taking the train.",
+        "It rains, so I take the train."
+      ]
+    },
+    {
+      "nl": "Wanneer krijg ik vakantiegeld?",
+      "en": "When do I get holiday pay?",
+      "alt": [
+        "When will I get holiday pay?",
+        "When do I get vacation pay?"
+      ]
+    },
+    {
+      "nl": "Als ik tijd heb, kom ik.",
+      "en": "If I have time, I will come.",
+      "alt": [
+        "If I have time, I'll come.",
+        "When I have time, I come."
+      ]
+    },
+    {
+      "nl": "Mag ik volgende week vrij?",
+      "en": "May I have next week off?",
+      "alt": [
+        "Can I have next week off?"
+      ]
+    },
+    {
+      "nl": "Ik spaar om een fiets te kopen.",
+      "en": "I am saving to buy a bike.",
+      "alt": [
+        "I'm saving to buy a bike.",
+        "I save to buy a bike.",
+        "I'm saving up to buy a bicycle."
+      ]
+    },
+    {
+      "nl": "Ik wil voor mezelf beginnen.",
+      "en": "I want to start my own business.",
+      "alt": [
+        "I want to work for myself."
       ]
     }
   ],

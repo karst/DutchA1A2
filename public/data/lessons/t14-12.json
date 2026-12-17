@@ -1,0 +1,345 @@
+{
+  "id": "t14-12",
+  "number": "14.12",
+  "nl": "Voor jezelf beginnen",
+  "en": "Starting your own business: KvK and zzp",
+  "goals": [
+    "Know what a zzp'er is",
+    "Know that you register a business with the KvK (Chamber of Commerce)",
+    "Talk about your own plans"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de zzp'er",
+          "en": "the freelancer (self-employed, no staff)",
+          "say": "duh zet-zet-PAY-ur",
+          "note": "zelfstandige zonder personeel"
+        },
+        {
+          "nl": "de ondernemer",
+          "en": "the entrepreneur",
+          "say": "duh on-dur-NAY-mur"
+        },
+        {
+          "nl": "het bedrijf",
+          "en": "the company · business",
+          "say": "ut buh-DREIF"
+        },
+        {
+          "nl": "de KvK",
+          "en": "the Chamber of Commerce",
+          "say": "duh kaah-vay-KAAH",
+          "note": "Kamer van Koophandel"
+        },
+        {
+          "nl": "zich inschrijven",
+          "en": "to register",
+          "say": "zikh IN-skhrey-vuh"
+        },
+        {
+          "nl": "de klant · de opdrachtgever",
+          "en": "the client",
+          "say": "duh KLAHNT · duh OP-drahkht-khay-vur"
+        },
+        {
+          "nl": "de btw",
+          "en": "VAT (sales tax)",
+          "say": "duh bay-tay-VAY"
+        },
+        {
+          "nl": "de factuur",
+          "en": "the invoice",
+          "say": "duh fahk-TUUR"
+        },
+        {
+          "nl": "het uurtarief",
+          "en": "the hourly rate",
+          "say": "ut UUR-taah-reef"
+        },
+        {
+          "nl": "de administratie",
+          "en": "the bookkeeping",
+          "say": "duh aht-mee-nee-STRAAH-see"
+        },
+        {
+          "nl": "het ondernemingsplan",
+          "en": "the business plan",
+          "say": "ut on-dur-NAY-mings-plahn"
+        },
+        {
+          "nl": "verzekeren",
+          "en": "to insure",
+          "say": "vur-ZAY-kuh-ruh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een eigen bedrijf",
+      "en": "Your own business",
+      "paragraphs": [
+        "Many people in the Netherlands work as a zzp'er: self-employed without staff (freelancer). Taylor is one (14.2).",
+        "If you start a business, you must register in the Handelsregister of the KvK (Kamer van Koophandel). You make an appointment and bring your ID; you get a KvK number right away. The Belastingdienst then automatically sends you your btw (VAT) numbers.",
+        "As a zzp'er you do it all yourself: your bookkeeping, your hourly rate, sending invoices, btw returns (often every quarter), and insurance. There's no employer paying you when you're sick (13.9) or giving you holiday pay (14.7) — you arrange that yourself.",
+        "Good free help: ondernemersplein.nl and the KvK website. Facts and costs change — always check there."
+      ],
+      "examples": [
+        {
+          "nl": "Ik wil voor mezelf beginnen.",
+          "en": "I want to start my own business."
+        },
+        {
+          "nl": "Ik schrijf me in bij de KvK.",
+          "en": "I'm registering with the Chamber of Commerce."
+        },
+        {
+          "nl": "Ik stuur de klant een factuur.",
+          "en": "I send the client an invoice."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een droom",
+      "en": "A dream",
+      "lines": [
+        {
+          "who": "Priya",
+          "nl": "Ik wil later voor mezelf beginnen.",
+          "en": "Later on I want to start my own business."
+        },
+        {
+          "who": "Taylor",
+          "nl": "O ja? Wat voor bedrijf?",
+          "en": "Oh really? What kind of business?"
+        },
+        {
+          "who": "Priya",
+          "nl": "Een kleine bakkerij met Indiase koekjes en Nederlandse taart.",
+          "en": "A small bakery with Indian cookies and Dutch cake."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Lekker! Wat moet je daarvoor regelen?",
+          "en": "Yummy! What do you need to arrange for that?"
+        },
+        {
+          "who": "Priya",
+          "nl": "Eerst schrijf ik een ondernemingsplan. Dan schrijf ik me in bij de KvK. En ik heb een vergunning en een verzekering nodig.",
+          "en": "First I'll write a business plan. Then I'll register with the KvK. And I need a permit and insurance."
+        },
+        {
+          "who": "Priya",
+          "nl": "Jij bent zzp'er, toch? Hoe vind je het?",
+          "en": "You're a freelancer, right? How do you like it?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik ben vrij en dat is fijn. Maar de administratie … daar word ik niet blij van!",
+          "en": "I'm free and that's nice. But the bookkeeping … that doesn't make me happy!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Priya wil een restaurant beginnen.",
+          "a": false,
+          "en": "Priya wants to start a restaurant.",
+          "why": {
+            "nl": "Nee, een kleine bakkerij.",
+            "en": "No, a bakery."
+          }
+        },
+        {
+          "q": "Priya schrijft eerst een ondernemingsplan.",
+          "a": true,
+          "en": "Priya first writes a business plan.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor vindt de administratie leuk.",
+          "a": false,
+          "en": "Taylor likes the bookkeeping.",
+          "why": {
+            "nl": "Nee, daar wordt Taylor niet blij van.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Een zzp'er krijgt vakantiegeld van een werkgever.",
+          "a": false,
+          "en": "A freelancer gets holiday pay from an employer.",
+          "why": {
+            "nl": "Nee, een zzp'er heeft geen werkgever.",
+            "en": "No employer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Waar schrijf je een nieuw bedrijf in?",
+          "options": [
+            "bij de KvK",
+            "bij de huisarts",
+            "bij het UWV"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Handelsregister van de KvK.",
+            "en": "KvK."
+          }
+        },
+        {
+          "q": "Een rekening die je naar een klant stuurt:",
+          "options": [
+            "een factuur",
+            "een loonstrook",
+            "een recept"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "factuur = invoice.",
+            "en": "invoice."
+          }
+        },
+        {
+          "q": "Wat je per uur vraagt als zzp'er:",
+          "options": [
+            "je uurtarief",
+            "je minimumloon",
+            "je premie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "uurtarief.",
+            "en": "hourly rate."
+          }
+        },
+        {
+          "q": "Na je inschrijving bij de KvK krijg je je btw-nummers van …",
+          "options": [
+            "de Belastingdienst",
+            "de gemeente",
+            "de bank"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Automatisch van de Belastingdienst.",
+            "en": "Tax office."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik schrijf me in om een bedrijf te ___. (14.11)",
+          "options": [
+            "beginnen",
+            "begin",
+            "begonnen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Eerst schrijf ik een plan. ___ schrijf ik me in. (11.2)",
+          "options": [
+            "Dan",
+            "Dus ik",
+            "Want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dan + werkwoord.",
+            "en": "Dan + verb."
+          }
+        },
+        {
+          "q": "Een zzp'er is ziek. Wie betaalt? (13.9)",
+          "options": [
+            "niemand automatisch — zelf regelen",
+            "de werkgever 2 jaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geen werkgever.",
+            "en": "No employer."
+          }
+        },
+        {
+          "q": "Ik ben vrij, ___ de administratie is saai. (14.6)",
+          "options": [
+            "maar",
+            "dus",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "maar.",
+            "en": "but."
+          }
+        },
+        {
+          "q": "Koekjes en taart zijn … (12.10: meervoud)",
+          "options": [
+            "de koekjes, de taarten",
+            "het koekjes, de taartes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud: altijd de.",
+            "en": "Plural: de."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you want to start your own business later.",
+          "nl": "Ik wil later voor mezelf beginnen."
+        },
+        {
+          "prompt": "Say what kind of business it would be.",
+          "nl": "Ik wil een … beginnen."
+        },
+        {
+          "prompt": "Say you're registering with the KvK.",
+          "nl": "Ik schrijf me in bij de KvK."
+        }
+      ]
+    }
+  ]
+}

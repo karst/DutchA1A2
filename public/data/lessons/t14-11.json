@@ -1,0 +1,361 @@
+{
+  "id": "t14-11",
+  "number": "14.11",
+  "nl": "Ik spaar om een fiets te kopen",
+  "en": "om … te: saying why (purpose)",
+  "goals": [
+    "Use om … te + infinitive for a purpose: in order to",
+    "Put te + infinitive at the end",
+    "Know om … te vs omdat"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Om … te + infinitief",
+      "en": "Om … te + infinitive",
+      "paragraphs": [
+        "om … te + infinitive = (in order) to. It says WHY or WHAT FOR: Ik leer Nederlands om een baan te vinden.",
+        "te + the infinitive go to the END. Separable verbs put te in the middle: om op te staan, om mee te nemen, om aan te vragen.",
+        "You only use it when the subject is the same. Different subject? Use omdat or zodat: Ik leer Nederlands, omdat mijn partner Nederlands is.",
+        "English often just says 'to' — Dutch needs om … te: I came to help → Ik kwam om te helpen."
+      ],
+      "table": [
+        [
+          "hoofdzin",
+          "om",
+          "…",
+          "te + infinitief"
+        ],
+        [
+          "Ik spaar",
+          "om",
+          "een fiets",
+          "te kopen."
+        ],
+        [
+          "Ik leer Nederlands",
+          "om",
+          "met mijn buren",
+          "te praten."
+        ],
+        [
+          "Ze belt",
+          "om",
+          "zich ziek",
+          "te melden."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik ga naar de bibliotheek om te studeren.",
+          "en": "I'm going to the library to study."
+        },
+        {
+          "nl": "Hij werkt over om meer te verdienen.",
+          "en": "He works overtime to earn more."
+        },
+        {
+          "nl": "Ik bel om een afspraak te maken.",
+          "en": "I'm calling to make an appointment."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waarom leer je Nederlands?",
+      "en": "Why are you learning Dutch?",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Ik leer Nederlands om met mijn schoonfamilie te praten.",
+          "en": "I'm learning Dutch to talk with my in-laws."
+        },
+        {
+          "who": "Ayoub",
+          "nl": "Ik leer het om een betere baan te vinden.",
+          "en": "I'm learning it to find a better job."
+        },
+        {
+          "who": "Priya",
+          "nl": "Ik volg de cursus om mijn inburgeringsexamen te halen.",
+          "en": "I'm taking the course to pass my integration exam."
+        },
+        {
+          "who": "Melle",
+          "nl": "En ik? Ik leer Nederlands om de ondertitels niet meer te hoeven lezen!",
+          "en": "And me? I'm learning Dutch so I don't have to read the subtitles anymore!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor wil met de schoonfamilie praten.",
+          "a": true,
+          "en": "Taylor wants to talk with the in-laws.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ayoub wil een betere baan.",
+          "a": true,
+          "en": "Ayoub wants a better job.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Priya leert Nederlands voor haar werk.",
+          "a": false,
+          "en": "Priya learns Dutch for her job.",
+          "why": {
+            "nl": "Nee, voor het inburgeringsexamen.",
+            "en": "No, for the exam."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik spaar om een auto te kopen.",
+            "Ik spaar om te kopen een auto.",
+            "Ik spaar een auto te kopen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te kopen aan het eind.",
+            "en": "te + infinitive at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik bel om een afspraak te maken.",
+            "Ik bel voor een afspraak te maken."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te, niet voor … te.",
+            "en": "Not voor … te."
+          }
+        },
+        {
+          "options": [
+            "Ik ga vroeg naar bed om op tijd op te staan.",
+            "Ik ga vroeg naar bed om op tijd te opstaan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Scheidbaar: op te staan.",
+            "en": "Separable: op te staan."
+          }
+        },
+        {
+          "q": "Andere persoon in de tweede zin:",
+          "options": [
+            "Ik leer Nederlands, omdat mijn partner Nederlands is.",
+            "Ik leer Nederlands om mijn partner Nederlands te zijn."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ander onderwerp → omdat.",
+            "en": "Different subject → omdat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ga naar de winkel om brood te ___. (kopen)",
+          "verb": "kopen",
+          "a": [
+            "kopen"
+          ],
+          "en": "I'm going to the shop to buy bread.",
+          "why": {
+            "nl": "om … te + heel werkwoord",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Ik bel om mijn adres door te ___. (doorgeven)",
+          "verb": "doorgeven",
+          "a": [
+            "geven"
+          ],
+          "en": "I'm calling to pass on my address.",
+          "why": {
+            "nl": "door + te + geven",
+            "en": "te in the middle."
+          }
+        },
+        {
+          "q": "Ze komt om de lamp ___ ___. (ophangen)",
+          "verb": "ophangen",
+          "a": [
+            "op te hangen"
+          ],
+          "en": "She's coming to hang up the lamp.",
+          "why": {
+            "nl": "op + te + hangen",
+            "en": "op te hangen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "spaar",
+            "om",
+            "een",
+            "fiets",
+            "te",
+            "kopen"
+          ],
+          "a": [
+            "Ik spaar om een fiets te kopen."
+          ],
+          "en": "I'm saving to buy a bike."
+        },
+        {
+          "words": [
+            "ik",
+            "leer",
+            "Nederlands",
+            "om",
+            "met",
+            "mijn",
+            "buren",
+            "te",
+            "praten"
+          ],
+          "a": [
+            "Ik leer Nederlands om met mijn buren te praten."
+          ],
+          "en": "I'm learning Dutch to talk with my neighbors."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik werk over, ___ het druk is. (14.8: when)",
+          "options": [
+            "als",
+            "om",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als + bijzin.",
+            "en": "als."
+          }
+        },
+        {
+          "q": "Ik bel om me ziek te ___. (13.9)",
+          "options": [
+            "melden",
+            "meld",
+            "gemeld"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "te + heel werkwoord.",
+            "en": "melden."
+          }
+        },
+        {
+          "q": "Ik spaar, ___ ik wil een fiets kopen. (14.6)",
+          "options": [
+            "want",
+            "omdat",
+            "om"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone volgorde.",
+            "en": "want."
+          }
+        },
+        {
+          "q": "Hij wil meer ___. (verdienen)",
+          "options": [
+            "verdienen",
+            "verdient",
+            "verdiend"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wil + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Ondertitels = …",
+          "options": [
+            "subtitles",
+            "headlines",
+            "credits"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "onder + titel.",
+            "en": "subtitles."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say why you're learning Dutch (om … te).",
+          "nl": "Ik leer Nederlands om …"
+        },
+        {
+          "prompt": "Say you're calling to make an appointment.",
+          "nl": "Ik bel om een afspraak te maken."
+        },
+        {
+          "prompt": "Say you're saving to buy something.",
+          "nl": "Ik spaar om … te kopen."
+        }
+      ]
+    }
+  ]
+}

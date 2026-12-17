@@ -1,0 +1,404 @@
+{
+  "id": "t14-01",
+  "number": "14.1",
+  "nl": "Gezocht!",
+  "en": "Reading job ads",
+  "goals": [
+    "Read a job ad: functie, uren, salaris, eisen, aanbod",
+    "Know bruto (gross) vs netto (net) and fulltime/parttime",
+    "Know there's a legal minimum wage per hour"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de vacature",
+          "en": "the job opening · ad",
+          "say": "duh vah-kah-TUU-ruh"
+        },
+        {
+          "nl": "de functie",
+          "en": "the position · job",
+          "say": "duh FUHNK-see"
+        },
+        {
+          "nl": "fulltime · parttime",
+          "en": "full-time · part-time",
+          "say": "FOOL-taim · PAHRT-taim"
+        },
+        {
+          "nl": "het salaris",
+          "en": "the salary",
+          "say": "ut sah-LAAH-ris"
+        },
+        {
+          "nl": "bruto",
+          "en": "gross (before tax)",
+          "say": "BRUU-toh"
+        },
+        {
+          "nl": "netto",
+          "en": "net (after tax)",
+          "say": "NET-toh"
+        },
+        {
+          "nl": "de eis · de eisen",
+          "en": "the requirement(s)",
+          "say": "duh EYS"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "the experience",
+          "say": "duh ur-VAAH-ring"
+        },
+        {
+          "nl": "het contract",
+          "en": "the contract",
+          "say": "ut kon-TRAHKT"
+        },
+        {
+          "nl": "tijdelijk · vast",
+          "en": "temporary · permanent",
+          "say": "TEI-duh-luk · VAHST"
+        },
+        {
+          "nl": "de werkgever",
+          "en": "the employer",
+          "say": "duh VERK-khay-vur"
+        },
+        {
+          "nl": "de werknemer",
+          "en": "the employee",
+          "say": "duh VERK-nay-mur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Vacature",
+      "en": "Job opening",
+      "lines": [
+        {
+          "who": "advertentie",
+          "nl": "Gezocht: medewerker klantenservice (24–32 uur per week)",
+          "en": "Wanted: customer service employee (24–32 hours a week)"
+        },
+        {
+          "who": "advertentie",
+          "nl": "Bij Fietsplaats Utrecht help je klanten aan de telefoon, per mail en in de chat.",
+          "en": "At Fietsplaats Utrecht you help customers on the phone, by e-mail and in the chat."
+        },
+        {
+          "who": "advertentie",
+          "nl": "Wat vragen wij? Je spreekt Nederlands en Engels. Je bent vriendelijk en geduldig. Ervaring is een pluspunt, maar niet nodig.",
+          "en": "What do we ask? You speak Dutch and English. You're friendly and patient. Experience is a plus, but not required."
+        },
+        {
+          "who": "advertentie",
+          "nl": "Wat bieden wij? Een contract voor een jaar, daarna kans op een vast contract. Salaris € 2.650 bruto per maand bij 32 uur. Een fiets van de zaak!",
+          "en": "What do we offer? A one-year contract, then a chance of a permanent one. Salary €2,650 gross per month for 32 hours. A company bike!"
+        },
+        {
+          "who": "advertentie",
+          "nl": "Reageren? Stuur je cv en een korte motivatie vóór 15 januari naar vacatures@fietsplaats.example.",
+          "en": "Interested? Send your CV and a short motivation before January 15 to vacatures@fietsplaats.example."
+        }
+      ],
+      "instruction": "A made-up ad and company for practice."
+    },
+    {
+      "type": "info",
+      "title": "Bruto, netto en het minimumloon",
+      "en": "Gross, net and minimum wage",
+      "paragraphs": [
+        "Salaries in the Netherlands are usually given bruto per maand (gross per month), not per year like in the US. Netto is what's left after tax and premiums — what you actually get in your account (more in 14.7).",
+        "Fulltime is usually 36–40 hours a week. Many Dutch people work parttime — 24 or 32 hours is very normal.",
+        "There is a legal minimum wage per hour for everyone 21 and older: € 15,29 bruto per hour from January 1, 2027 (it's updated every January and July — check rijksoverheid.nl).",
+        "Tijdelijk contract = temporary; vast contract = permanent ('voor onbepaalde tijd')."
+      ],
+      "examples": [
+        {
+          "nl": "Hoeveel uur per week is de functie?",
+          "en": "How many hours a week is the job?"
+        },
+        {
+          "nl": "Is het salaris bruto of netto?",
+          "en": "Is the salary gross or net?"
+        },
+        {
+          "nl": "Is het een vast contract?",
+          "en": "Is it a permanent contract?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De functie is fulltime, 40 uur.",
+          "a": false,
+          "en": "The job is full-time, 40 hours.",
+          "why": {
+            "nl": "Nee, 24 tot 32 uur.",
+            "en": "No, 24–32 hours."
+          }
+        },
+        {
+          "q": "Je moet Nederlands en Engels spreken.",
+          "a": true,
+          "en": "You must speak Dutch and English.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je moet ervaring hebben.",
+          "a": false,
+          "en": "You must have experience.",
+          "why": {
+            "nl": "Nee, dat is een pluspunt, niet nodig.",
+            "en": "No, a plus only."
+          }
+        },
+        {
+          "q": "Het salaris is € 2.650 netto.",
+          "a": false,
+          "en": "The salary is €2,650 net.",
+          "why": {
+            "nl": "Nee, bruto.",
+            "en": "No, gross."
+          }
+        },
+        {
+          "q": "Je krijgt meteen een vast contract.",
+          "a": false,
+          "en": "You get a permanent contract right away.",
+          "why": {
+            "nl": "Nee, eerst een jaar, daarna misschien vast.",
+            "en": "No, first one year."
+          }
+        },
+        {
+          "q": "Je moet reageren vóór 15 januari.",
+          "a": true,
+          "en": "You must reply before January 15.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het?",
+      "en": "What does it mean?",
+      "items": [
+        {
+          "q": "€ 2.650 bruto",
+          "options": [
+            "before tax",
+            "after tax",
+            "per year"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bruto = voor belasting.",
+            "en": "gross."
+          }
+        },
+        {
+          "q": "een vast contract",
+          "options": [
+            "permanent",
+            "temporary",
+            "part-time"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vast = permanent.",
+            "en": "permanent."
+          }
+        },
+        {
+          "q": "Ervaring is een pluspunt.",
+          "options": [
+            "nice to have",
+            "required",
+            "not wanted"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pluspunt = extra, niet nodig.",
+            "en": "a plus."
+          }
+        },
+        {
+          "q": "Wat vragen wij?",
+          "options": [
+            "requirements",
+            "salary",
+            "address"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eisen.",
+            "en": "requirements."
+          }
+        },
+        {
+          "q": "Het minimumloon in Nederland is …",
+          "options": [
+            "per uur (21+)",
+            "per jaar",
+            "er is geen minimumloon"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een minimumloon per uur.",
+            "en": "Per hour."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "hoeveel",
+            "uur",
+            "per",
+            "week",
+            "is",
+            "de",
+            "functie"
+          ],
+          "a": [
+            "Hoeveel uur per week is de functie?"
+          ],
+          "en": "How many hours a week is the job?"
+        },
+        {
+          "words": [
+            "is",
+            "het",
+            "salaris",
+            "bruto",
+            "of",
+            "netto"
+          ],
+          "a": [
+            "Is het salaris bruto of netto?"
+          ],
+          "en": "Is the salary gross or net?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Vóór 15 januari = … (2.10, US)",
+          "options": [
+            "before January 15",
+            "after January 15",
+            "on January 15"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vóór = before.",
+            "en": "before."
+          }
+        },
+        {
+          "q": "€ 2.650 zeg je als … (6.13)",
+          "options": [
+            "tweeduizend zeshonderdvijftig euro",
+            "twintig zesenvijftig euro",
+            "tweehonderdvijfenzestig euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "2.650.",
+            "en": "2,650."
+          }
+        },
+        {
+          "q": "Je ___ Nederlands en Engels. (2.13)",
+          "options": [
+            "spreekt",
+            "spreek",
+            "spreken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "je spreekt.",
+            "en": "je spreekt."
+          }
+        },
+        {
+          "q": "Is het ___ vaste baan? (8.7)",
+          "options": [
+            "een",
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een baan.",
+            "en": "een."
+          }
+        },
+        {
+          "q": "Ik werk ___ als docent. (11.1)",
+          "options": [
+            "al twee jaar",
+            "sinds twee jaar geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al + periode.",
+            "en": "al."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how many hours a week the job is.",
+          "nl": "Hoeveel uur per week is de functie?"
+        },
+        {
+          "prompt": "Ask if the salary is gross or net.",
+          "nl": "Is het salaris bruto of netto?"
+        },
+        {
+          "prompt": "Say you're looking for a part-time job.",
+          "nl": "Ik zoek een parttime baan."
+        }
+      ]
+    }
+  ]
+}

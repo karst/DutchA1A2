@@ -1,0 +1,352 @@
+{
+  "id": "t14-09",
+  "number": "14.9",
+  "nl": "Vrij vragen",
+  "en": "Time off: vacation and leave",
+  "goals": [
+    "Ask for vacation days politely",
+    "Know the main kinds of leave: vakantie, bijzonder verlof, ouderschapsverlof",
+    "Know the basics of paid parental leave"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "vrij vragen",
+          "en": "to ask for time off",
+          "say": "VREI vraah-khuh"
+        },
+        {
+          "nl": "het verlof",
+          "en": "the leave",
+          "say": "ut vur-LOF"
+        },
+        {
+          "nl": "de vakantiedag",
+          "en": "the vacation day",
+          "say": "duh vah-KAHN-see-dahkh"
+        },
+        {
+          "nl": "opnemen",
+          "en": "to take (leave)",
+          "say": "OP-nay-muh"
+        },
+        {
+          "nl": "goedkeuren",
+          "en": "to approve",
+          "say": "KHOOT-keu-ruh"
+        },
+        {
+          "nl": "het ouderschapsverlof",
+          "en": "parental leave",
+          "say": "ut OW-dur-skhahps-vur-lof"
+        },
+        {
+          "nl": "het bijzonder verlof",
+          "en": "special leave (wedding, funeral …)",
+          "say": "ut bee-ZON-dur vur-LOF"
+        },
+        {
+          "nl": "de feestdag",
+          "en": "the public holiday",
+          "say": "duh FAYST-dahkh"
+        },
+        {
+          "nl": "de uitkering",
+          "en": "the benefit (payment)",
+          "say": "duh OWT-kay-ring"
+        },
+        {
+          "nl": "het UWV",
+          "en": "employee insurance agency",
+          "say": "ut uu-way-VAY"
+        },
+        {
+          "nl": "de vervanger",
+          "en": "the replacement · cover",
+          "say": "duh vur-VAHNG-ur"
+        },
+        {
+          "nl": "tot en met",
+          "en": "up to and including",
+          "say": "tot en MET"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een mailtje aan de leidinggevende",
+      "en": "An e-mail to the manager",
+      "lines": [
+        {
+          "nl": "Hoi Sanne,",
+          "en": "Hi Sanne,"
+        },
+        {
+          "nl": "Mag ik van maandag 3 tot en met vrijdag 14 mei vrij? Mijn ouders komen uit Tennessee en we willen samen door Nederland reizen.",
+          "en": "May I have time off from Monday May 3 through Friday May 14? My parents are coming from Tennessee and we want to travel around the Netherlands together."
+        },
+        {
+          "nl": "Dat zijn tien vakantiedagen. Jeroen kan mijn klanten overnemen, dat heb ik al met hem besproken.",
+          "en": "That's ten vacation days. Jeroen can take over my customers, I've already discussed it with him."
+        },
+        {
+          "nl": "Laat je me weten of het goed is?",
+          "en": "Will you let me know if that's okay?"
+        },
+        {
+          "nl": "Groetjes, Taylor",
+          "en": "Cheers, Taylor"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Soorten verlof",
+      "en": "Kinds of leave",
+      "paragraphs": [
+        "Vakantie: legally at least 4 × your weekly hours per year (14.7). You ask for it in advance; your employer may only say no for an important business reason.",
+        "Public holidays (feestdagen) like Koningsdag or Tweede Kerstdag: whether you're free and paid depends on your contract or cao — there's no general law that gives everyone the day off.",
+        "Bijzonder verlof (special leave) for a wedding, a funeral or a doctor's visit: depends on your cao or contract.",
+        "Ouderschapsverlof (parental leave): each parent can take 26 times their weekly hours. 9 of those weeks are paid if you take them in the child's first year: you get a benefit from UWV of 70% of your daily wage (up to a maximum). Your employer may not refuse parental leave — you discuss together how to take it.",
+        "Sick? That's not leave — you call in sick (13.9)."
+      ],
+      "examples": [
+        {
+          "nl": "Mag ik volgende week vrijdag vrij?",
+          "en": "May I have next Friday off?"
+        },
+        {
+          "nl": "Ik wil twee weken vakantie opnemen.",
+          "en": "I'd like to take two weeks of vacation."
+        },
+        {
+          "nl": "Wie is mijn vervanger?",
+          "en": "Who's covering for me?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor wil in mei vrij.",
+          "a": true,
+          "en": "Taylor wants time off in May.",
+          "why": {
+            "nl": "Ja, 3 tot en met 14 mei.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor gaat naar Tennessee.",
+          "a": false,
+          "en": "Taylor is going to Tennessee.",
+          "why": {
+            "nl": "Nee, de ouders komen naar Nederland.",
+            "en": "No, the parents come here."
+          }
+        },
+        {
+          "q": "Jeroen neemt de klanten over.",
+          "a": true,
+          "en": "Jeroen takes over the customers.",
+          "why": {
+            "nl": "Ja, dat is al besproken.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Betaald ouderschapsverlof is 26 weken.",
+          "a": false,
+          "en": "Paid parental leave is 26 weeks.",
+          "why": {
+            "nl": "Nee: 26 weken verlof, waarvan 9 weken betaald.",
+            "en": "No: 9 of 26 are paid."
+          }
+        },
+        {
+          "q": "Bij betaald ouderschapsverlof krijg je 70% van je dagloon van het UWV.",
+          "a": true,
+          "en": "During paid parental leave you get 70% of your daily wage from UWV.",
+          "why": {
+            "nl": "Ja (tot een maximum).",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk verlof?",
+      "en": "Which leave?",
+      "items": [
+        {
+          "q": "Je zus gaat trouwen.",
+          "options": [
+            "bijzonder verlof (volgens je cao)",
+            "ouderschapsverlof",
+            "ziekmelden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Bruiloft → bijzonder verlof.",
+            "en": "Wedding → special leave."
+          }
+        },
+        {
+          "q": "Je hebt koorts.",
+          "options": [
+            "je ziek melden",
+            "vakantie opnemen",
+            "bijzonder verlof"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ziek is geen verlof (13.9).",
+            "en": "Call in sick."
+          }
+        },
+        {
+          "q": "Je baby is drie maanden oud en je wilt meer thuis zijn.",
+          "options": [
+            "ouderschapsverlof",
+            "vakantie",
+            "overwerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ouderschapsverlof.",
+            "en": "parental leave."
+          }
+        },
+        {
+          "q": "Je gaat twee weken naar Spanje.",
+          "options": [
+            "vakantiedagen opnemen",
+            "ouderschapsverlof",
+            "ziekmelden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vakantie.",
+            "en": "vacation."
+          }
+        },
+        {
+          "q": "Wie betaalt de uitkering bij betaald ouderschapsverlof?",
+          "options": [
+            "het UWV",
+            "de gemeente",
+            "de zorgverzekeraar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "UWV.",
+            "en": "UWV."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "3 tot en met 14 mei = … (2.4)",
+          "options": [
+            "May 3 through 14",
+            "May 3 to 13",
+            "March 14"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "tot en met = including.",
+            "en": "through."
+          }
+        },
+        {
+          "q": "Dat heb ik al met hem ___. (14.4: bespreken)",
+          "options": [
+            "besproken",
+            "gebesproken",
+            "bespreekt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "be- → geen ge-; e → o.",
+            "en": "besproken."
+          }
+        },
+        {
+          "q": "Mag ik vrij, ___ mijn ouders komen? (13.8)",
+          "options": [
+            "omdat",
+            "want ik"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "omdat + bijzin.",
+            "en": "omdat."
+          }
+        },
+        {
+          "q": "Als ik vrij ben, ___ ik naar het strand. (14.8)",
+          "options": [
+            "ga",
+            "ik ga"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na als-bijzin: werkwoord.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Laat je me weten ___ het goed is? (yes/no inside a sentence)",
+          "options": [
+            "of",
+            "als",
+            "dat"
+          ],
+          "a": 0,
+          "en": "whether",
+          "why": {
+            "nl": "of = whether (meer in 16.5).",
+            "en": "of = whether."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you can have next Friday off.",
+          "nl": "Mag ik volgende week vrijdag vrij?"
+        },
+        {
+          "prompt": "Say you want to take two weeks of vacation.",
+          "nl": "Ik wil twee weken vakantie opnemen."
+        },
+        {
+          "prompt": "Say who will take over your work.",
+          "nl": "… neemt mijn werk over."
+        }
+      ]
+    }
+  ]
+}

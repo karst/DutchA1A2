@@ -1363,6 +1363,118 @@
       ]
     },
     {
+      "id": 14,
+      "level": "A2",
+      "nl": "Werk",
+      "en": "Work — job ads, CV, applying, irregular participles, at work, en/maar/want/of/dus, payslip, als, leave, equal treatment, om … te, own business",
+      "lessons": [
+        {
+          "id": "t14-01",
+          "number": "14.1",
+          "nl": "Gezocht!",
+          "en": "Reading job ads",
+          "ready": true
+        },
+        {
+          "id": "t14-02",
+          "number": "14.2",
+          "nl": "Mijn cv",
+          "en": "Writing a Dutch CV",
+          "ready": true
+        },
+        {
+          "id": "t14-03",
+          "number": "14.3",
+          "nl": "Solliciteren",
+          "en": "Applying: the e-mail and the interview",
+          "ready": true
+        },
+        {
+          "id": "t14-04",
+          "number": "14.4",
+          "nl": "Ik heb het gevonden!",
+          "en": "Irregular past participles",
+          "ready": true
+        },
+        {
+          "id": "t14-05",
+          "number": "14.5",
+          "nl": "Mijn eerste werkdag",
+          "en": "At work: colleagues, schedule, breaks and meetings",
+          "ready": true
+        },
+        {
+          "id": "t14-06",
+          "number": "14.6",
+          "nl": "En, maar, want, of, dus",
+          "en": "Linking words with normal word order — and dus",
+          "ready": true
+        },
+        {
+          "id": "t14-07",
+          "number": "14.7",
+          "nl": "Mijn loonstrook",
+          "en": "Your payslip: bruto, netto and holiday pay",
+          "ready": true
+        },
+        {
+          "id": "t14-08",
+          "number": "14.8",
+          "nl": "Als ik tijd heb …",
+          "en": "als (if/when): another clause with the verb at the end",
+          "ready": true
+        },
+        {
+          "id": "t14-09",
+          "number": "14.9",
+          "nl": "Vrij vragen",
+          "en": "Time off: vacation and leave",
+          "ready": true
+        },
+        {
+          "id": "t14-10",
+          "number": "14.10",
+          "nl": "Gelijke behandeling",
+          "en": "Discrimination at work: your rights and where to go",
+          "ready": true
+        },
+        {
+          "id": "t14-11",
+          "number": "14.11",
+          "nl": "Ik spaar om een fiets te kopen",
+          "en": "om … te: saying why (purpose)",
+          "ready": true
+        },
+        {
+          "id": "t14-12",
+          "number": "14.12",
+          "nl": "Voor jezelf beginnen",
+          "en": "Starting your own business: KvK and zzp",
+          "ready": true
+        },
+        {
+          "id": "t14-13",
+          "number": "14.13",
+          "nl": "Luisteren: het sollicitatiegesprek",
+          "en": "Listening: a job interview",
+          "ready": true
+        },
+        {
+          "id": "so-14",
+          "number": "SO",
+          "nl": "SO Thema 14",
+          "en": "Quiz — everything from A2 Thema 14 (Work)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            14
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

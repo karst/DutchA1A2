@@ -1,0 +1,429 @@
+{
+  "id": "t14-04",
+  "number": "14.4",
+  "nl": "Ik heb het gevonden!",
+  "en": "Irregular past participles",
+  "goals": [
+    "Learn the most common irregular participles",
+    "See the vowel patterns: i–o (drinken–gedronken), ij–e (schrijven–geschreven)",
+    "Use them with hebben or zijn"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Onregelmatige voltooide deelwoorden",
+      "en": "Irregular past participles",
+      "paragraphs": [
+        "Regular verbs get ge-…-t/-d (11.11). Many everyday verbs are irregular — they usually end in -en and often change the vowel.",
+        "There are patterns, but you mostly just learn them. Tip: learn three forms together: drinken – dronk – gedronken (the middle one is the simple past, Thema 15).",
+        "Verbs that start with be-, ge-, ver-, ont-, her- get NO extra ge-: beginnen → begonnen, verliezen → verloren, ontvangen → ontvangen.",
+        "hebben or zijn? Same rule as 13.5: movement to a place and change → zijn (Ik ben begonnen, Ik ben gebleven)."
+      ],
+      "table": [
+        [
+          "patroon",
+          "werkwoord",
+          "voltooid deelwoord"
+        ],
+        [
+          "i → o",
+          "drinken · vinden · beginnen",
+          "gedronken · gevonden · begonnen (zijn)"
+        ],
+        [
+          "ij → e",
+          "schrijven · blijven · krijgen",
+          "geschreven · gebleven (zijn) · gekregen"
+        ],
+        [
+          "ie → o",
+          "bieden · verliezen",
+          "geboden · verloren"
+        ],
+        [
+          "e → o",
+          "spreken · nemen · helpen",
+          "gesproken · genomen · geholpen"
+        ],
+        [
+          "e/ee → e",
+          "lezen · geven · eten",
+          "gelezen · gegeven · gegeten"
+        ],
+        [
+          "-acht",
+          "denken · brengen · kopen · zoeken",
+          "gedacht · gebracht · gekocht · gezocht"
+        ],
+        [
+          "helemaal anders",
+          "zijn · hebben · gaan · zien · doen",
+          "geweest · gehad · gegaan · gezien · gedaan"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik heb een nieuwe baan gevonden!",
+          "en": "I've found a new job!"
+        },
+        {
+          "nl": "Ze heeft een brief geschreven.",
+          "en": "She wrote a letter."
+        },
+        {
+          "nl": "De vergadering is om negen uur begonnen.",
+          "en": "The meeting started at nine."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Goed nieuws",
+      "en": "Good news",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Raad eens: ik heb een baan gevonden!",
+          "en": "Guess what: I've found a job!"
+        },
+        {
+          "who": "Romy",
+          "nl": "Echt? Gefeliciteerd! Hoe is het gegaan?",
+          "en": "Really? Congratulations! How did it go?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik heb vorige week een brief geschreven en gisteren hebben ze me gebeld.",
+          "en": "I wrote a letter last week and yesterday they called me."
+        },
+        {
+          "who": "Romy",
+          "nl": "En het gesprek?",
+          "en": "And the interview?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik heb met twee mensen gesproken. Ze hebben veel vragen gesteld, maar het ging goed.",
+          "en": "I spoke with two people. They asked lots of questions, but it went well."
+        },
+        {
+          "who": "Romy",
+          "nl": "Heb je het contract al gekregen?",
+          "en": "Have you received the contract yet?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja! Ik heb het vanochtend gelezen en meteen getekend.",
+          "en": "Yes! I read it this morning and signed it right away."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft een baan gevonden.",
+          "a": true,
+          "en": "Taylor found a job.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft met drie mensen gesproken.",
+          "a": false,
+          "en": "Taylor spoke with three people.",
+          "why": {
+            "nl": "Nee, met twee.",
+            "en": "No, two."
+          }
+        },
+        {
+          "q": "Taylor heeft het contract nog niet gelezen.",
+          "a": false,
+          "en": "Taylor hasn't read the contract yet.",
+          "why": {
+            "nl": "Nee, vanochtend gelezen en getekend.",
+            "en": "No, read and signed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Het voltooid deelwoord",
+      "en": "The past participle",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik heb een baan ___. (vinden)",
+          "verb": "vinden",
+          "a": [
+            "gevonden"
+          ],
+          "en": "I found a job.",
+          "why": {
+            "nl": "vinden → gevonden",
+            "en": "i → o"
+          }
+        },
+        {
+          "q": "Ze heeft een mail ___. (schrijven)",
+          "verb": "schrijven",
+          "a": [
+            "geschreven"
+          ],
+          "en": "She wrote an e-mail.",
+          "why": {
+            "nl": "schrijven → geschreven",
+            "en": "ij → e"
+          }
+        },
+        {
+          "q": "We hebben Nederlands ___. (spreken)",
+          "verb": "spreken",
+          "a": [
+            "gesproken"
+          ],
+          "en": "We spoke Dutch.",
+          "why": {
+            "nl": "spreken → gesproken",
+            "en": "e → o"
+          }
+        },
+        {
+          "q": "Heb je het contract ___? (krijgen)",
+          "verb": "krijgen",
+          "a": [
+            "gekregen"
+          ],
+          "en": "Did you get the contract?",
+          "why": {
+            "nl": "krijgen → gekregen",
+            "en": "ij → e"
+          }
+        },
+        {
+          "q": "Ik heb aan jou ___. (denken)",
+          "verb": "denken",
+          "a": [
+            "gedacht"
+          ],
+          "en": "I thought of you.",
+          "why": {
+            "nl": "denken → gedacht",
+            "en": "-acht"
+          }
+        },
+        {
+          "q": "De les is al ___. (beginnen)",
+          "verb": "beginnen",
+          "a": [
+            "begonnen"
+          ],
+          "en": "The class has already started.",
+          "why": {
+            "nl": "be- → geen ge-",
+            "en": "No ge- after be-."
+          }
+        },
+        {
+          "q": "Wat heb je ___? (kopen)",
+          "verb": "kopen",
+          "a": [
+            "gekocht"
+          ],
+          "en": "What did you buy?",
+          "why": {
+            "nl": "kopen → gekocht",
+            "en": "-acht/-ocht"
+          }
+        },
+        {
+          "q": "Ik heb hem gisteren ___. (zien)",
+          "verb": "zien",
+          "a": [
+            "gezien"
+          ],
+          "en": "I saw him yesterday.",
+          "why": {
+            "nl": "zien → gezien",
+            "en": "zien → gezien"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vorm is goed?",
+      "en": "Which form is right?",
+      "items": [
+        {
+          "q": "Ik heb koffie …",
+          "options": [
+            "gedronken",
+            "gedrinkt",
+            "gedronkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "drinken → gedronken.",
+            "en": "gedronken."
+          }
+        },
+        {
+          "q": "Ik heb mijn sleutel …",
+          "options": [
+            "verloren",
+            "geverloren",
+            "verliesd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ver- → geen ge-.",
+            "en": "No ge-."
+          }
+        },
+        {
+          "q": "Wie heeft dat …?",
+          "options": [
+            "gedaan",
+            "gedoed",
+            "gedoen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "doen → gedaan.",
+            "en": "gedaan."
+          }
+        },
+        {
+          "q": "We hebben een cadeau …",
+          "options": [
+            "gebracht",
+            "gebrengd",
+            "gebrocht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "brengen → gebracht.",
+            "en": "gebracht."
+          }
+        },
+        {
+          "q": "Ik heb het boek …",
+          "options": [
+            "gelezen",
+            "geleest",
+            "gelazen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "lezen → gelezen.",
+            "en": "gelezen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ naar het gesprek gefietst. (13.5)",
+          "options": [
+            "ben",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Naar een plaats → zijn.",
+            "en": "ben."
+          }
+        },
+        {
+          "q": "Ik heb gewerkt / Ik heb ge___ (11.11: wonen)",
+          "options": [
+            "woond",
+            "woont",
+            "woonde"
+          ],
+          "a": 0,
+          "en": "gewoond",
+          "why": {
+            "nl": "'t kofschip: n → -d.",
+            "en": "-d."
+          }
+        },
+        {
+          "q": "Ik heb je gisteren ___. (11.3: opbellen)",
+          "options": [
+            "opgebeld",
+            "geopbeld",
+            "opgebelt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "op + ge + beld.",
+            "en": "ge goes after op."
+          }
+        },
+        {
+          "q": "Gefeliciteerd! zeg je bij … (12.9)",
+          "options": [
+            "goed nieuws",
+            "slecht nieuws"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Felicitatie.",
+            "en": "Good news."
+          }
+        },
+        {
+          "q": "Het ging goed, ___ het was spannend. (3.8)",
+          "options": [
+            "maar",
+            "want",
+            "omdat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tegenstelling → maar.",
+            "en": "but."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you found a job.",
+          "nl": "Ik heb een baan gevonden!"
+        },
+        {
+          "prompt": "Say you wrote an e-mail.",
+          "nl": "Ik heb een e-mail geschreven."
+        },
+        {
+          "prompt": "Say what you ate and drank this morning.",
+          "nl": "Vanochtend heb ik … gegeten en … gedronken."
+        }
+      ]
+    }
+  ]
+}

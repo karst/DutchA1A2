@@ -1,0 +1,392 @@
+{
+  "id": "t14-06",
+  "number": "14.6",
+  "nl": "En, maar, want, of, dus",
+  "en": "Linking words with normal word order — and dus",
+  "goals": [
+    "Join two main clauses with en, maar, want, of (normal word order)",
+    "Use dus (so): it takes inversion!",
+    "Choose between want and omdat (13.8)"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Nevenschikkende voegwoorden",
+      "en": "Coordinating conjunctions",
+      "paragraphs": [
+        "After en, maar, want and of nothing changes: the second clause keeps normal order (subject – verb). They don't count as place 1.",
+        "dus is different: it can count as place 1, so the verb comes right after it: …, dus blijf ik thuis. In speech you also hear …, dus ik blijf thuis. Both are understood; in writing use inversion.",
+        "want vs omdat (13.8): same meaning, different order. want + normal order; omdat + verb at the end. You can't start a sentence with want.",
+        "Same subject twice with en? You can leave it out: Ik werk en (ik) studeer."
+      ],
+      "table": [
+        [
+          "woord",
+          "betekenis",
+          "voorbeeld"
+        ],
+        [
+          "en",
+          "and",
+          "Ik werk parttime en ik studeer."
+        ],
+        [
+          "maar",
+          "but",
+          "Het werk is leuk, maar het salaris is laag."
+        ],
+        [
+          "want",
+          "because",
+          "Ik neem de fiets, want de bus is te laat."
+        ],
+        [
+          "of",
+          "or",
+          "Werk je vandaag thuis of ga je naar kantoor?"
+        ],
+        [
+          "dus",
+          "so",
+          "Ik ben ziek, dus ik blijf thuis. (of: dus blijf ik thuis)"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik wil solliciteren, maar mijn Nederlands is nog niet zo goed.",
+          "en": "I want to apply, but my Dutch isn't that good yet."
+        },
+        {
+          "nl": "Het regent, dus ik neem de trein.",
+          "en": "It's raining, so I'm taking the train."
+        },
+        {
+          "nl": "Wil je koffie of thee?",
+          "en": "Do you want coffee or tea?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een appje aan Jeroen",
+      "en": "A text to Jeroen",
+      "lines": [
+        {
+          "nl": "Hoi Jeroen, ik kom vandaag wat later, want mijn trein heeft vertraging.",
+          "en": "Hi Jeroen, I'll be a bit later today, because my train is delayed."
+        },
+        {
+          "nl": "Ik ben er om tien uur, dus ik mis het overleg.",
+          "en": "I'll be there at ten, so I'll miss the meeting."
+        },
+        {
+          "nl": "Kun jij aantekeningen maken, of zal ik het verslag lezen?",
+          "en": "Can you take notes, or shall I read the minutes?"
+        },
+        {
+          "nl": "Sorry! Ik neem koffie mee voor het team en ik werk vanavond een half uurtje langer.",
+          "en": "Sorry! I'll bring coffee for the team and I'll work half an hour longer tonight."
+        },
+        {
+          "nl": "Groetjes, Taylor",
+          "en": "Cheers, Taylor"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor komt later, want de trein heeft vertraging.",
+          "a": true,
+          "en": "Taylor is late because the train is delayed.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor is op tijd voor het overleg.",
+          "a": false,
+          "en": "Taylor is on time for the meeting.",
+          "why": {
+            "nl": "Nee, Taylor mist het overleg.",
+            "en": "No, misses it."
+          }
+        },
+        {
+          "q": "Taylor werkt vanavond langer.",
+          "a": true,
+          "en": "Taylor works longer tonight.",
+          "why": {
+            "nl": "Ja, een half uurtje.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Ik heb honger, ___ ik eet een broodje.",
+          "options": [
+            "dus",
+            "of",
+            "maar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gevolg → dus.",
+            "en": "Result → so."
+          }
+        },
+        {
+          "q": "Het werk is zwaar, ___ ik vind het leuk.",
+          "options": [
+            "maar",
+            "dus",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tegenstelling → maar.",
+            "en": "Contrast → but."
+          }
+        },
+        {
+          "q": "Wil je vandaag ___ morgen werken?",
+          "options": [
+            "of",
+            "en",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Keuze → of.",
+            "en": "Choice → or."
+          }
+        },
+        {
+          "q": "Ik blijf thuis, ___ ik ben ziek.",
+          "options": [
+            "want",
+            "dus",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Reden → want.",
+            "en": "Reason → because."
+          }
+        },
+        {
+          "q": "Ik spreek Engels ___ een beetje Nederlands.",
+          "options": [
+            "en",
+            "maar",
+            "dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Toevoegen → en.",
+            "en": "and."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik ben moe, want ik heb slecht geslapen.",
+            "Ik ben moe, want ik slecht heb geslapen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na want: gewone volgorde.",
+            "en": "Normal order after want."
+          }
+        },
+        {
+          "options": [
+            "Het regent, dus neem ik de bus.",
+            "Het regent, dus de bus neem ik."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na dus: werkwoord, dan onderwerp.",
+            "en": "Verb after dus."
+          }
+        },
+        {
+          "options": [
+            "Ik werk thuis, omdat het rustiger is.",
+            "Ik werk thuis, omdat het is rustiger."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na omdat: werkwoord aan het eind.",
+            "en": "Verb at the end after omdat."
+          }
+        },
+        {
+          "options": [
+            "Ik kom niet, maar ik bel je morgen.",
+            "Ik kom niet, maar bel ik je morgen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na maar: gewone volgorde.",
+            "en": "Normal order after maar."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "solliciteren",
+            "maar",
+            "ik",
+            "heb",
+            "geen",
+            "cv"
+          ],
+          "a": [
+            "Ik wil solliciteren maar ik heb geen cv."
+          ],
+          "en": "I want to apply but I don't have a CV."
+        },
+        {
+          "words": [
+            "het",
+            "regent",
+            "dus",
+            "ik",
+            "neem",
+            "de",
+            "trein"
+          ],
+          "a": [
+            "Het regent dus ik neem de trein.",
+            "Het regent dus neem ik de trein."
+          ],
+          "en": "It's raining so I'm taking the train."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Mijn trein ___ vertraging. (7.11)",
+          "options": [
+            "heeft",
+            "is",
+            "doet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vertraging hebben.",
+            "en": "heeft."
+          }
+        },
+        {
+          "q": "Ik kom later, omdat de trein vertraging ___. (13.8)",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "heeft aan het eind.",
+            "en": "heeft at the end."
+          }
+        },
+        {
+          "q": "Ik neem koffie ___ voor het team. (11.3)",
+          "options": [
+            "mee",
+            "aan",
+            "op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meenemen.",
+            "en": "mee."
+          }
+        },
+        {
+          "q": "Groetjes = … (11.10)",
+          "options": [
+            "informal goodbye in a message",
+            "formal letter opening"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Informeel.",
+            "en": "Informal."
+          }
+        },
+        {
+          "q": "Een half ___. (diminutive, 12.10: always het)",
+          "options": [
+            "uurtje",
+            "uurje",
+            "uurtjes"
+          ],
+          "a": 0,
+          "en": "half an hour (a short one)",
+          "why": {
+            "nl": "uur → uurtje.",
+            "en": "uurtje."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're late because the train is delayed (use want).",
+          "nl": "Ik ben te laat, want de trein heeft vertraging."
+        },
+        {
+          "prompt": "Say it's raining, so you're taking the bus (use dus).",
+          "nl": "Het regent, dus ik neem de bus."
+        },
+        {
+          "prompt": "Ask: Are you working at home or at the office?",
+          "nl": "Werk je thuis of op kantoor?"
+        }
+      ]
+    }
+  ]
+}
