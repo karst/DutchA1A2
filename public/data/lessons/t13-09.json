@@ -2,13 +2,62 @@
   "id": "t13-09",
   "number": "13.9",
   "nl": "Ik meld me ziek",
-  "en": "Calling in sick at work or school",
+  "en": "Calling in sick — and your privacy",
   "goals": [
     "Call in sick: zich ziek melden",
-    "Say how long you think you'll be away",
-    "Write a short sick message for school"
+    "Know your rights: your employer may NOT ask what illness you have or what caused it (privacy law)",
+    "Know that your employer keeps paying (part of) your salary for up to two years"
   ],
   "sections": [
+    {
+      "type": "info",
+      "title": "Privacy: dit mag je baas NIET vragen",
+      "en": "Privacy: what your boss may NOT ask",
+      "paragraphs": [
+        "IMPORTANT: in the Netherlands your employer is NOT allowed to ask what illness you have or what caused it. Your health is private — that's the privacy law (de AVG, the European GDPR). The Autoriteit Persoonsgegevens (the Dutch privacy authority) explains this in its rules 'De zieke werknemer' and can fine employers who ask or write it down.",
+        "Your employer MAY ask: how long you expect to be away, which work or appointments someone needs to take over, where you can be reached, and whether it was an accident (at work or in traffic).",
+        "Does your manager ask anyway? You don't have to answer. You can say: Dat wil ik liever niet zeggen. You may tell them yourself if you want — that's your choice.",
+        "Only the bedrijfsarts (company doctor) may ask about your illness. The bedrijfsarts tells your employer only what you can and can't do for work — not what you have.",
+        "This is stricter than in many US jobs, where an employer can often ask for a doctor's note."
+      ],
+      "table": [
+        [
+          "mag WEL vragen",
+          "mag NIET vragen"
+        ],
+        [
+          "Hoe lang denk je dat je ziek bent?",
+          "Wat heb je? Welke ziekte?"
+        ],
+        [
+          "Welk werk moet iemand overnemen? Welke afspraken lopen er?",
+          "Waardoor komt het? Wat is de oorzaak?"
+        ],
+        [
+          "Op welk adres en telefoonnummer ben je bereikbaar?",
+          "Ben je bij de dokter geweest? Welke medicijnen neem je?"
+        ],
+        [
+          "Is het een ongeluk op het werk of in het verkeer?",
+          "Heeft het met je werk te maken?"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik wil me ziek melden.",
+          "en": "I'd like to call in sick."
+        },
+        {
+          "nl": "Dat wil ik liever niet zeggen.",
+          "en": "I'd rather not say."
+        },
+        {
+          "nl": "Ik verwacht dat ik over drie dagen weer kom.",
+          "en": "I expect to be back in three days."
+        }
+      ]
+    },
     {
       "type": "vocab",
       "title": "Woorden",
@@ -35,6 +84,21 @@
           "say": "duh buh-DREIFS-ahrts"
         },
         {
+          "nl": "de privacy",
+          "en": "privacy",
+          "say": "duh pree-VAH-see"
+        },
+        {
+          "nl": "de privacywet",
+          "en": "the privacy law (AVG/GDPR)",
+          "say": "duh pree-VAH-see-vet"
+        },
+        {
+          "nl": "Dat wil ik liever niet zeggen.",
+          "en": "I'd rather not say.",
+          "say": "daht vil ik LEE-vur neet ZEKH-khuh"
+        },
+        {
           "nl": "verwachten",
           "en": "to expect",
           "say": "vur-VAHKH-tuh"
@@ -45,55 +109,19 @@
           "say": "vaahr-SKHEIN-luk"
         },
         {
-          "nl": "de mentor",
-          "en": "the class teacher · mentor",
-          "say": "duh MEN-tor"
+          "nl": "het loon",
+          "en": "the wage · salary",
+          "say": "ut LOHN"
         },
         {
-          "nl": "afwezig",
-          "en": "absent",
-          "say": "ahf-VAY-zukh"
-        },
-        {
-          "nl": "de dienst",
-          "en": "the shift",
-          "say": "duh DEENST"
-        },
-        {
-          "nl": "overnemen",
-          "en": "to take over",
-          "say": "OH-vur-nay-muh"
+          "nl": "doorbetalen",
+          "en": "to keep paying",
+          "say": "DOHR-buh-taah-luh"
         },
         {
           "nl": "beterschap!",
           "en": "get well soon!",
           "say": "BAY-tur-skhahp"
-        }
-      ]
-    },
-    {
-      "type": "info",
-      "title": "Ziek melden in Nederland",
-      "en": "Calling in sick in the Netherlands",
-      "paragraphs": [
-        "Sick? Call your leidinggevende (manager) yourself, early in the morning, before your work starts — most employers want a phone call, not just an app. Follow the rules of your own company.",
-        "Your employer may ask how long you expect to be away and which work needs to be taken over — but not what is wrong with you. That's private (the Autoriteit Persoonsgegevens rules on sick employees). You may tell them yourself, but you don't have to. If you're sick longer, you talk to the bedrijfsarts (company doctor).",
-        "Better again? You meld je beter (report back).",
-        "For a child: parents call or message the school before classes start.",
-        "Remember (13.2): zich ziek melden is reflexive, and ziek comes before the verb at the end: Ik meld me ziek. Ik heb me ziek gemeld. Omdat ik me ziek meld …"
-      ],
-      "examples": [
-        {
-          "nl": "Ik wil me ziek melden.",
-          "en": "I'd like to call in sick."
-        },
-        {
-          "nl": "Ik verwacht dat ik morgen weer kom.",
-          "en": "I expect I'll be back tomorrow."
-        },
-        {
-          "nl": "Mijn zoon is ziek, hij komt vandaag niet naar school.",
-          "en": "My son is sick, he's not coming to school today."
         }
       ]
     },
@@ -109,18 +137,8 @@
         },
         {
           "who": "leidinggevende",
-          "nl": "O, vervelend. Sterkte!",
-          "en": "Oh, that's a pity. Hang in there!"
-        },
-        {
-          "who": "Taylor",
-          "nl": "Dank je. Ik heb koorts en ik heb vannacht weinig geslapen.",
-          "en": "Thanks. I have a fever and I hardly slept last night."
-        },
-        {
-          "who": "leidinggevende",
-          "nl": "Hoe lang denk je dat je weg bent?",
-          "en": "How long do you think you'll be away?"
+          "nl": "O, vervelend. Sterkte! Hoe lang denk je dat je weg bent?",
+          "en": "Oh, that's a pity. Hang in there! How long do you think you'll be away?"
         },
         {
           "who": "Taylor",
@@ -142,6 +160,52 @@
           "nl": "Prima. Beterschap!",
           "en": "Great. Get well soon!"
         }
+      ],
+      "instruction": "A good example: the manager asks only how long and who takes over the work — not what's wrong."
+    },
+    {
+      "type": "text",
+      "title": "Een andere baas",
+      "en": "A different boss",
+      "lines": [
+        {
+          "who": "baas",
+          "nl": "Wat heb je precies? Ben je bij de dokter geweest?",
+          "en": "What exactly do you have? Have you been to the doctor?"
+        },
+        {
+          "who": "Melle",
+          "nl": "Dat wil ik liever niet zeggen. Ik verwacht dat ik vrijdag weer kom.",
+          "en": "I'd rather not say. I expect to be back on Friday."
+        },
+        {
+          "who": "baas",
+          "nl": "O, sorry. Dat mag ik ook niet vragen. Beterschap!",
+          "en": "Oh, sorry. I'm not allowed to ask that either. Get well soon!"
+        }
+      ],
+      "instruction": "This boss asks two things that aren't allowed. Melle answers politely and only gives what the employer may know."
+    },
+    {
+      "type": "info",
+      "title": "Loon bij ziekte",
+      "en": "Pay when you're sick",
+      "paragraphs": [
+        "When you're an employee and get sick, your employer keeps paying your salary (loondoorbetaling) for up to 2 years (104 weeks) — with a permanent or a temporary contract (a temporary contract stops paying when it ends).",
+        "By law you get at least 70% of your wage. In the first year it may not be lower than the minimum wage. Many cao's (collective labor agreements) give 100% in the first year — check your contract or cao.",
+        "In the second year it's still at least 70%, but the employer no longer has to top it up to the minimum wage. If your household income drops too low, you can ask UWV for a supplement.",
+        "Some contracts have 1 or 2 wachtdagen (waiting days): no pay for the first day or two.",
+        "During those two years you and your employer work together on getting back to work (re-integratie), with help from the bedrijfsarts. Compare: the US has no federal law for paid sick leave — it depends on the state and the employer."
+      ],
+      "examples": [
+        {
+          "nl": "Mijn werkgever betaalt mijn loon door.",
+          "en": "My employer keeps paying my salary."
+        },
+        {
+          "nl": "Ik krijg minstens zeventig procent.",
+          "en": "I get at least seventy percent."
+        }
       ]
     },
     {
@@ -154,12 +218,8 @@
           "en": "Dear Mr. De Groot,"
         },
         {
-          "nl": "Mijn dochter Lisa (groep 5) is vandaag ziek. Ze heeft buikpijn en koorts.",
-          "en": "My daughter Lisa (grade 3, 'groep 5') is sick today. She has a stomachache and a fever."
-        },
-        {
-          "nl": "Ze komt waarschijnlijk morgen weer naar school.",
-          "en": "She'll probably be back at school tomorrow."
+          "nl": "Mijn dochter Lisa (groep 5) is vandaag ziek. Ze komt waarschijnlijk morgen weer naar school.",
+          "en": "My daughter Lisa (grade 3, 'groep 5') is sick today. She'll probably be back at school tomorrow."
         },
         {
           "nl": "Met vriendelijke groet,",
@@ -179,48 +239,66 @@
       "en": "True or not true?",
       "items": [
         {
-          "q": "Taylor stuurt een appje naar de leidinggevende.",
-          "a": false,
-          "en": "Taylor sends a text to the manager.",
-          "why": {
-            "nl": "Nee, Taylor belt.",
-            "en": "No, Taylor calls."
-          }
-        },
-        {
-          "q": "Taylor vertelt zelf dat het koorts is.",
+          "q": "Taylor belt de leidinggevende.",
           "a": true,
-          "en": "Taylor says it's a fever, without being asked.",
+          "en": "Taylor calls the manager.",
           "why": {
-            "nl": "Ja. Dat mag, maar het hoeft niet.",
-            "en": "Yes — allowed, but not required."
-          }
-        },
-        {
-          "q": "Taylor is waarschijnlijk een week weg.",
-          "a": false,
-          "en": "Taylor will probably be away a week.",
-          "why": {
-            "nl": "Nee, twee of drie dagen.",
-            "en": "No, 2–3 days."
-          }
-        },
-        {
-          "q": "Jeroen neemt de presentatie over.",
-          "a": true,
-          "en": "Jeroen takes over the presentation.",
-          "why": {
-            "nl": "Ja.",
+            "nl": "Ja, Taylor belt om zich ziek te melden.",
             "en": "Yes."
           }
         },
         {
-          "q": "Lisa heeft hoofdpijn.",
+          "q": "De leidinggevende van Taylor vraagt wat Taylor heeft.",
           "a": false,
-          "en": "Lisa has a headache.",
+          "en": "Taylor's manager asks what Taylor has.",
           "why": {
-            "nl": "Nee, buikpijn en koorts.",
-            "en": "No, stomachache and fever."
+            "nl": "Nee, en dat mag ook niet (privacywet).",
+            "en": "No — and that's not allowed."
+          }
+        },
+        {
+          "q": "Je werkgever mag vragen hoe lang je ziek bent.",
+          "a": true,
+          "en": "Your employer may ask how long you'll be sick.",
+          "why": {
+            "nl": "Ja, de verwachte duur mag hij vragen.",
+            "en": "Yes, the expected duration."
+          }
+        },
+        {
+          "q": "Je werkgever mag vragen wat de oorzaak van je ziekte is.",
+          "a": false,
+          "en": "Your employer may ask what caused your illness.",
+          "why": {
+            "nl": "Nee! Ziekte en oorzaak zijn privé.",
+            "en": "No! Illness and cause are private."
+          }
+        },
+        {
+          "q": "De baas van Melle mag vragen of Melle bij de dokter is geweest.",
+          "a": false,
+          "en": "Melle's boss may ask if Melle saw a doctor.",
+          "why": {
+            "nl": "Nee, dat mag niet.",
+            "en": "No, that's not allowed."
+          }
+        },
+        {
+          "q": "Je werkgever betaalt maximaal twee jaar je loon door.",
+          "a": true,
+          "en": "Your employer keeps paying your wage for up to two years.",
+          "why": {
+            "nl": "Ja, minstens 70%.",
+            "en": "Yes, at least 70%."
+          }
+        },
+        {
+          "q": "In het eerste ziektejaar krijg je minder dan het minimumloon.",
+          "a": false,
+          "en": "In the first year of sickness you get less than the minimum wage.",
+          "why": {
+            "nl": "Nee, in het eerste jaar minstens het minimumloon.",
+            "en": "No — at least minimum wage in year 1."
           }
         }
       ]
@@ -228,116 +306,153 @@
     {
       "type": "exercise",
       "kind": "choice",
-      "title": "Wat zeg of schrijf je?",
-      "en": "What do you say or write?",
+      "title": "Mag dat?",
+      "en": "Is that allowed?",
       "items": [
         {
-          "q": "Je belt je werk. Je bent ziek.",
+          "q": "Je baas vraagt: 'Wat heb je?'",
           "options": [
-            "Ik wil me ziek melden.",
-            "Ik wil me beter melden.",
-            "Ik wil me inschrijven."
+            "Mag niet",
+            "Mag wel"
           ],
           "a": 0,
           "why": {
-            "nl": "ziek melden.",
-            "en": "call in sick."
+            "nl": "De ziekte is privé.",
+            "en": "Your illness is private."
           }
         },
         {
-          "q": "Je collega is ziek. Je zegt:",
+          "q": "Je baas vraagt: 'Hoe lang denk je dat je weg bent?'",
           "options": [
-            "Beterschap!",
-            "Gefeliciteerd!",
-            "Eet smakelijk!"
-          ],
-          "a": 0,
-          "why": {
-            "nl": "Beterschap = get well.",
-            "en": "Get well soon."
-          }
-        },
-        {
-          "q": "Mag je werkgever vragen welke ziekte je hebt?",
-          "options": [
-            "Nee, dat is privé.",
-            "Ja, altijd."
-          ],
-          "a": 0,
-          "why": {
-            "nl": "Nee. Wel: hoe lang je weg bent en welk werk iemand moet overnemen.",
-            "en": "No. Only how long and which work."
-          }
-        },
-        {
-          "q": "Wat mag je werkgever wel vragen?",
-          "options": [
-            "Hoe lang denk je dat je weg bent?",
-            "Wat zei de dokter?",
-            "Welke medicijnen neem je?"
+            "Mag wel",
+            "Mag niet"
           ],
           "a": 0,
           "why": {
             "nl": "De verwachte duur mag hij vragen.",
-            "en": "Expected duration."
+            "en": "Expected duration is allowed."
           }
         },
         {
-          "q": "Je bent weer gezond en je gaat weer werken. Je …",
+          "q": "Je baas vraagt: 'Komt het door de stress op je werk?'",
           "options": [
-            "meldt je beter",
-            "meldt je ziek",
-            "schrijft je uit"
+            "Mag niet",
+            "Mag wel"
           ],
           "a": 0,
           "why": {
-            "nl": "beter melden.",
-            "en": "report back."
+            "nl": "Naar de oorzaak vragen mag niet.",
+            "en": "Asking the cause isn't allowed."
+          }
+        },
+        {
+          "q": "Je baas vraagt: 'Wie kan jouw afspraken overnemen?'",
+          "options": [
+            "Mag wel",
+            "Mag niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Over het werk mag hij vragen.",
+            "en": "Work arrangements are fine."
+          }
+        },
+        {
+          "q": "Je baas vraagt: 'Welke medicijnen gebruik je?'",
+          "options": [
+            "Mag niet",
+            "Mag wel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Medische vragen mogen niet.",
+            "en": "Medical questions aren't allowed."
+          }
+        },
+        {
+          "q": "Wie mag wel vragen wat je hebt?",
+          "options": [
+            "de bedrijfsarts",
+            "je leidinggevende",
+            "je collega's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Alleen de bedrijfsarts.",
+            "en": "Only the company doctor."
+          }
+        },
+        {
+          "q": "Je baas vraagt toch naar je ziekte. Wat kun je zeggen?",
+          "options": [
+            "Dat wil ik liever niet zeggen.",
+            "Gefeliciteerd!",
+            "Ik meld me beter."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je hoeft niet te antwoorden.",
+            "en": "You don't have to answer."
           }
         }
       ]
     },
     {
       "type": "exercise",
-      "kind": "conjugate",
-      "title": "Vervoegen",
-      "en": "Conjugate",
-      "instruction": "Type the right form of the verb.",
+      "kind": "choice",
+      "title": "Loon bij ziekte",
+      "en": "Pay when you're sick",
       "items": [
         {
-          "q": "Ik ___ me vandaag ziek. (melden)",
-          "verb": "melden",
-          "a": [
-            "meld"
+          "q": "Hoe lang betaalt je werkgever maximaal je loon door?",
+          "options": [
+            "2 jaar",
+            "6 weken",
+            "10 dagen"
           ],
-          "en": "I'm calling in sick today.",
+          "a": 0,
           "why": {
-            "nl": "ik meld (d blijft)",
-            "en": "ik meld."
+            "nl": "Maximaal 2 jaar (104 weken).",
+            "en": "Up to 2 years."
           }
         },
         {
-          "q": "Ik heb me gisteren ziek ___. (melden)",
-          "verb": "melden",
-          "a": [
-            "gemeld"
+          "q": "Hoeveel krijg je minstens?",
+          "options": [
+            "70% van je loon",
+            "50% van je loon",
+            "niets"
           ],
-          "en": "I called in sick yesterday.",
+          "a": 0,
           "why": {
-            "nl": "ge + meld (geen extra d)",
-            "en": "gemeld."
+            "nl": "Minstens 70%.",
+            "en": "At least 70%."
           }
         },
         {
-          "q": "Mijn collega ___ mijn werk ___. (overnemen)",
-          "verb": "overnemen",
-          "a": [
-            "neemt over"
+          "q": "Waar staat of je meer krijgt (bijvoorbeeld 100%)?",
+          "options": [
+            "in je contract of cao",
+            "in de bijsluiter",
+            "op de afvalkalender"
           ],
-          "en": "My colleague takes over my work.",
+          "a": 0,
           "why": {
-            "nl": "hij neemt … over",
-            "en": "neemt … over."
+            "nl": "Contract of cao.",
+            "en": "Contract or cao."
+          }
+        },
+        {
+          "q": "Wat zijn wachtdagen?",
+          "options": [
+            "dagen zonder loon aan het begin",
+            "vrije dagen",
+            "dagen bij de huisarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De eerste 1–2 dagen geen loon (als het in je contract staat).",
+            "en": "Unpaid first days."
           }
         }
       ]
@@ -362,16 +477,16 @@
           }
         },
         {
-          "q": "Ik heb vannacht weinig ___. (13.5: slapen)",
+          "q": "Ben je bij de dokter ___? (13.5)",
           "options": [
-            "geslapen",
-            "geslaapt",
-            "slapen"
+            "geweest",
+            "gewest",
+            "zijn"
           ],
           "a": 0,
           "why": {
-            "nl": "slapen → geslapen.",
-            "en": "geslapen."
+            "nl": "zijn → geweest.",
+            "en": "geweest."
           }
         },
         {
@@ -388,29 +503,29 @@
           }
         },
         {
-          "q": "Ik ___ de slides naar Jeroen. (2.13)",
+          "q": "Ik meld ___ ziek. (13.2)",
           "options": [
-            "stuur",
-            "stuurt",
-            "sturen"
+            "me",
+            "zich",
+            "mij zelf"
           ],
           "a": 0,
           "why": {
-            "nl": "ik stuur.",
-            "en": "ik stuur."
+            "nl": "ik → me.",
+            "en": "me."
           }
         },
         {
-          "q": "Ze heeft ___. (5.9: pain in the stomach)",
+          "q": "Je ___ niet te antwoorden. (12.2: hoeven)",
           "options": [
-            "buikpijn",
-            "rugpijn",
-            "keelpijn"
+            "hoeft",
+            "moet",
+            "mag"
           ],
           "a": 0,
           "why": {
-            "nl": "buik = stomach.",
-            "en": "stomach."
+            "nl": "hoeven + niet + te.",
+            "en": "hoeven."
           }
         }
       ]
@@ -428,6 +543,10 @@
         {
           "prompt": "Say you'll probably be back in two days.",
           "nl": "Ik ben waarschijnlijk over twee dagen weer terug."
+        },
+        {
+          "prompt": "Your boss asks what you have. Answer politely that you'd rather not say.",
+          "nl": "Dat wil ik liever niet zeggen."
         },
         {
           "prompt": "Wish a colleague a quick recovery.",

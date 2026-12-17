@@ -434,55 +434,76 @@ lessons["t13-08"] = dict(number="13.8", nl="Omdat ik ziek ben", en="Giving reaso
   ])
 
 # ---------------------------------------------------------------- 13.9
-lessons["t13-09"] = dict(number="13.9", nl="Ik meld me ziek", en="Calling in sick at work or school",
-  goals=["Call in sick: zich ziek melden", "Say how long you think you'll be away", "Write a short sick message for school"],
+lessons["t13-09"] = dict(number="13.9", nl="Ik meld me ziek", en="Calling in sick — and your privacy",
+  goals=["Call in sick: zich ziek melden", "Know your rights: your employer may NOT ask what illness you have or what caused it (privacy law)", "Know that your employer keeps paying (part of) your salary for up to two years"],
   sections=[
     vocab([V("zich ziek melden", "to call in sick", "zikh ZEEK mel-duh"), V("zich beter melden", "to report back (well again)", "zikh BAY-tur mel-duh"), V("de leidinggevende", "the manager · supervisor", "duh LEY-ding-khuh-vun-duh"),
-           V("de bedrijfsarts", "the company doctor", "duh buh-DREIFS-ahrts"), V("verwachten", "to expect", "vur-VAHKH-tuh"), V("waarschijnlijk", "probably", "vaahr-SKHEIN-luk"),
-           V("de mentor", "the class teacher · mentor", "duh MEN-tor"), V("afwezig", "absent", "ahf-VAY-zukh"), V("de dienst", "the shift", "duh DEENST"),
-           V("overnemen", "to take over", "OH-vur-nay-muh"), V("beterschap!", "get well soon!", "BAY-tur-skhahp")]),
-    info("Ziek melden in Nederland", "Calling in sick in the Netherlands", paragraphs=[
-      "Sick? Call your leidinggevende (manager) yourself, early in the morning, before your work starts — most employers want a phone call, not just an app. Follow the rules of your own company.",
-      "Your employer may ask how long you expect to be away and which work needs to be taken over — but not what is wrong with you. That's private (the Autoriteit Persoonsgegevens rules on sick employees). You may tell them yourself, but you don't have to. If you're sick longer, you talk to the bedrijfsarts (company doctor).",
-      "Better again? You meld je beter (report back).",
-      "For a child: parents call or message the school before classes start.",
-      "Remember (13.2): zich ziek melden is reflexive, and ziek comes before the verb at the end: Ik meld me ziek. Ik heb me ziek gemeld. Omdat ik me ziek meld …"],
-      examples=[("Ik wil me ziek melden.", "I'd like to call in sick."), ("Ik verwacht dat ik morgen weer kom.", "I expect I'll be back tomorrow."), ("Mijn zoon is ziek, hij komt vandaag niet naar school.", "My son is sick, he's not coming to school today.")]),
+           V("de bedrijfsarts", "the company doctor", "duh buh-DREIFS-ahrts"), V("de privacy", "privacy", "duh pree-VAH-see"), V("de privacywet", "the privacy law (AVG/GDPR)", "duh pree-VAH-see-vet"),
+           V("Dat wil ik liever niet zeggen.", "I'd rather not say.", "daht vil ik LEE-vur neet ZEKH-khuh"), V("verwachten", "to expect", "vur-VAHKH-tuh"), V("waarschijnlijk", "probably", "vaahr-SKHEIN-luk"),
+           V("het loon", "the wage · salary", "ut LOHN"), V("doorbetalen", "to keep paying", "DOHR-buh-taah-luh"), V("beterschap!", "get well soon!", "BAY-tur-skhahp")]),
+    info("Privacy: dit mag je baas NIET vragen", "Privacy: what your boss may NOT ask", tableNl=True, table=[
+      ["mag WEL vragen", "mag NIET vragen"], ["Hoe lang denk je dat je ziek bent?", "Wat heb je? Welke ziekte?"],
+      ["Welk werk moet iemand overnemen? Welke afspraken lopen er?", "Waardoor komt het? Wat is de oorzaak?"], ["Op welk adres en telefoonnummer ben je bereikbaar?", "Ben je bij de dokter geweest? Welke medicijnen neem je?"],
+      ["Is het een ongeluk op het werk of in het verkeer?", "Heeft het met je werk te maken?"]], paragraphs=[
+      "IMPORTANT: in the Netherlands your employer is NOT allowed to ask what illness you have or what caused it. Your health is private — that's the privacy law (de AVG, the European GDPR). The Autoriteit Persoonsgegevens (the Dutch privacy authority) explains this in its rules 'De zieke werknemer' and can fine employers who ask or write it down.",
+      "Your employer MAY ask: how long you expect to be away, which work or appointments someone needs to take over, where you can be reached, and whether it was an accident (at work or in traffic).",
+      "Does your manager ask anyway? You don't have to answer. You can say: Dat wil ik liever niet zeggen. You may tell them yourself if you want — that's your choice.",
+      "Only the bedrijfsarts (company doctor) may ask about your illness. The bedrijfsarts tells your employer only what you can and can't do for work — not what you have.",
+      "This is stricter than in many US jobs, where an employer can often ask for a doctor's note."],
+      examples=[("Ik wil me ziek melden.", "I'd like to call in sick."), ("Dat wil ik liever niet zeggen.", "I'd rather not say."), ("Ik verwacht dat ik over drie dagen weer kom.", "I expect to be back in three days.")]),
     text("Aan de telefoon", "On the phone", [
       L("Goedemorgen, met Taylor. Ik bel om me ziek te melden.", "Good morning, it's Taylor. I'm calling in sick.", "Taylor"),
-      L("O, vervelend. Sterkte!", "Oh, that's a pity. Hang in there!", "leidinggevende"),
-      L("Dank je. Ik heb koorts en ik heb vannacht weinig geslapen.", "Thanks. I have a fever and I hardly slept last night.", "Taylor"),
-      L("Hoe lang denk je dat je weg bent?", "How long do you think you'll be away?", "leidinggevende"),
+      L("O, vervelend. Sterkte! Hoe lang denk je dat je weg bent?", "Oh, that's a pity. Hang in there! How long do you think you'll be away?", "leidinggevende"),
       L("Waarschijnlijk twee of drie dagen.", "Probably two or three days.", "Taylor"),
       L("Oké. Kan iemand je presentatie van donderdag overnemen?", "Okay. Can someone take over your Thursday presentation?", "leidinggevende"),
       L("Ja, Jeroen weet er alles van. Ik stuur hem de slides.", "Yes, Jeroen knows all about it. I'll send him the slides.", "Taylor"),
-      L("Prima. Beterschap!", "Great. Get well soon!", "leidinggevende")]),
+      L("Prima. Beterschap!", "Great. Get well soon!", "leidinggevende")],
+      "A good example: the manager asks only how long and who takes over the work — not what's wrong."),
+    text("Een andere baas", "A different boss", [
+      L("Wat heb je precies? Ben je bij de dokter geweest?", "What exactly do you have? Have you been to the doctor?", "baas"),
+      L("Dat wil ik liever niet zeggen. Ik verwacht dat ik vrijdag weer kom.", "I'd rather not say. I expect to be back on Friday.", "Melle"),
+      L("O, sorry. Dat mag ik ook niet vragen. Beterschap!", "Oh, sorry. I'm not allowed to ask that either. Get well soon!", "baas")],
+      "This boss asks two things that aren't allowed. Melle answers politely and only gives what the employer may know."),
+    info("Loon bij ziekte", "Pay when you're sick", paragraphs=[
+      "When you're an employee and get sick, your employer keeps paying your salary (loondoorbetaling) for up to 2 years (104 weeks) — with a permanent or a temporary contract (a temporary contract stops paying when it ends).",
+      "By law you get at least 70% of your wage. In the first year it may not be lower than the minimum wage. Many cao's (collective labor agreements) give 100% in the first year — check your contract or cao.",
+      "In the second year it's still at least 70%, but the employer no longer has to top it up to the minimum wage. If your household income drops too low, you can ask UWV for a supplement.",
+      "Some contracts have 1 or 2 wachtdagen (waiting days): no pay for the first day or two.",
+      "During those two years you and your employer work together on getting back to work (re-integratie), with help from the bedrijfsarts. Compare: the US has no federal law for paid sick leave — it depends on the state and the employer."],
+      examples=[("Mijn werkgever betaalt mijn loon door.", "My employer keeps paying my salary."), ("Ik krijg minstens zeventig procent.", "I get at least seventy percent.")]),
     text("Een bericht aan school", "A message to school", [
-      L("Beste meneer De Groot,", "Dear Mr. De Groot,"), L("Mijn dochter Lisa (groep 5) is vandaag ziek. Ze heeft buikpijn en koorts.", "My daughter Lisa (grade 3, 'groep 5') is sick today. She has a stomachache and a fever."),
-      L("Ze komt waarschijnlijk morgen weer naar school.", "She'll probably be back at school tomorrow."), L("Met vriendelijke groet,", "Kind regards,"), L("Nadia Bakker", "Nadia Bakker")],
+      L("Beste meneer De Groot,", "Dear Mr. De Groot,"), L("Mijn dochter Lisa (groep 5) is vandaag ziek. Ze komt waarschijnlijk morgen weer naar school.", "My daughter Lisa (grade 3, 'groep 5') is sick today. She'll probably be back at school tomorrow."),
+      L("Met vriendelijke groet,", "Kind regards,"), L("Nadia Bakker", "Nadia Bakker")],
       "Groep 5 in a Dutch primary school is about 8 years old — more about school in Thema 16."),
     tf("Waar of niet waar?", "True or not true?", [
-      TF("Taylor stuurt een appje naar de leidinggevende.", False, "Taylor sends a text to the manager.", "Nee, Taylor belt.", "No, Taylor calls."),
-      TF("Taylor vertelt zelf dat het koorts is.", True, "Taylor says it's a fever, without being asked.", "Ja. Dat mag, maar het hoeft niet.", "Yes — allowed, but not required."),
-      TF("Taylor is waarschijnlijk een week weg.", False, "Taylor will probably be away a week.", "Nee, twee of drie dagen.", "No, 2–3 days."),
-      TF("Jeroen neemt de presentatie over.", True, "Jeroen takes over the presentation.", "Ja.", "Yes."),
-      TF("Lisa heeft hoofdpijn.", False, "Lisa has a headache.", "Nee, buikpijn en koorts.", "No, stomachache and fever.")]),
-    choice("Wat zeg of schrijf je?", "What do you say or write?", [
-      CH("Je belt je werk. Je bent ziek.", ["Ik wil me ziek melden.", "Ik wil me beter melden.", "Ik wil me inschrijven."], 0, None, ("ziek melden.", "call in sick.")),
-      CH("Je collega is ziek. Je zegt:", ["Beterschap!", "Gefeliciteerd!", "Eet smakelijk!"], 0, None, ("Beterschap = get well.", "Get well soon.")),
-      CH("Mag je werkgever vragen welke ziekte je hebt?", ["Nee, dat is privé.", "Ja, altijd."], 0, None, ("Nee. Wel: hoe lang je weg bent en welk werk iemand moet overnemen.", "No. Only how long and which work.")),
-      CH("Wat mag je werkgever wel vragen?", ["Hoe lang denk je dat je weg bent?", "Wat zei de dokter?", "Welke medicijnen neem je?"], 0, None, ("De verwachte duur mag hij vragen.", "Expected duration.")),
-      CH("Je bent weer gezond en je gaat weer werken. Je …", ["meldt je beter", "meldt je ziek", "schrijft je uit"], 0, None, ("beter melden.", "report back."))]),
-    conj([("Ik ___ me vandaag ziek. (melden)", "melden", "meld", "I'm calling in sick today.", "ik meld (d blijft)", "ik meld."),
-          ("Ik heb me gisteren ziek ___. (melden)", "melden", "gemeld", "I called in sick yesterday.", "ge + meld (geen extra d)", "gemeld."),
-          ("Mijn collega ___ mijn werk ___. (overnemen)", "overnemen", "neemt over", "My colleague takes over my work.", "hij neemt … over", "neemt … over.")]),
+      TF("Taylor belt de leidinggevende.", True, "Taylor calls the manager.", "Ja, Taylor belt om zich ziek te melden.", "Yes."),
+      TF("De leidinggevende van Taylor vraagt wat Taylor heeft.", False, "Taylor's manager asks what Taylor has.", "Nee, en dat mag ook niet (privacywet).", "No — and that's not allowed."),
+      TF("Je werkgever mag vragen hoe lang je ziek bent.", True, "Your employer may ask how long you'll be sick.", "Ja, de verwachte duur mag hij vragen.", "Yes, the expected duration."),
+      TF("Je werkgever mag vragen wat de oorzaak van je ziekte is.", False, "Your employer may ask what caused your illness.", "Nee! Ziekte en oorzaak zijn privé.", "No! Illness and cause are private."),
+      TF("De baas van Melle mag vragen of Melle bij de dokter is geweest.", False, "Melle's boss may ask if Melle saw a doctor.", "Nee, dat mag niet.", "No, that's not allowed."),
+      TF("Je werkgever betaalt maximaal twee jaar je loon door.", True, "Your employer keeps paying your wage for up to two years.", "Ja, minstens 70%.", "Yes, at least 70%."),
+      TF("In het eerste ziektejaar krijg je minder dan het minimumloon.", False, "In the first year of sickness you get less than the minimum wage.", "Nee, in het eerste jaar minstens het minimumloon.", "No — at least minimum wage in year 1.")]),
+    choice("Mag dat?", "Is that allowed?", [
+      CH("Je baas vraagt: 'Wat heb je?'", ["Mag niet", "Mag wel"], 0, None, ("De ziekte is privé.", "Your illness is private.")),
+      CH("Je baas vraagt: 'Hoe lang denk je dat je weg bent?'", ["Mag wel", "Mag niet"], 0, None, ("De verwachte duur mag hij vragen.", "Expected duration is allowed.")),
+      CH("Je baas vraagt: 'Komt het door de stress op je werk?'", ["Mag niet", "Mag wel"], 0, None, ("Naar de oorzaak vragen mag niet.", "Asking the cause isn't allowed.")),
+      CH("Je baas vraagt: 'Wie kan jouw afspraken overnemen?'", ["Mag wel", "Mag niet"], 0, None, ("Over het werk mag hij vragen.", "Work arrangements are fine.")),
+      CH("Je baas vraagt: 'Welke medicijnen gebruik je?'", ["Mag niet", "Mag wel"], 0, None, ("Medische vragen mogen niet.", "Medical questions aren't allowed.")),
+      CH("Wie mag wel vragen wat je hebt?", ["de bedrijfsarts", "je leidinggevende", "je collega's"], 0, None, ("Alleen de bedrijfsarts.", "Only the company doctor.")),
+      CH("Je baas vraagt toch naar je ziekte. Wat kun je zeggen?", ["Dat wil ik liever niet zeggen.", "Gefeliciteerd!", "Ik meld me beter."], 0, None, ("Je hoeft niet te antwoorden.", "You don't have to answer."))]),
+    choice("Loon bij ziekte", "Pay when you're sick", [
+      CH("Hoe lang betaalt je werkgever maximaal je loon door?", ["2 jaar", "6 weken", "10 dagen"], 0, None, ("Maximaal 2 jaar (104 weken).", "Up to 2 years.")),
+      CH("Hoeveel krijg je minstens?", ["70% van je loon", "50% van je loon", "niets"], 0, None, ("Minstens 70%.", "At least 70%.")),
+      CH("Waar staat of je meer krijgt (bijvoorbeeld 100%)?", ["in je contract of cao", "in de bijsluiter", "op de afvalkalender"], 0, None, ("Contract of cao.", "Contract or cao.")),
+      CH("Wat zijn wachtdagen?", ["dagen zonder loon aan het begin", "vrije dagen", "dagen bij de huisarts"], 0, None, ("De eerste 1–2 dagen geen loon (als het in je contract staat).", "Unpaid first days."))]),
     review([
       CH("Ik bel, omdat ik ziek ___. (13.8)", ["ben", "is"], 0, None, ("Werkwoord aan het eind: ben.", "ben at the end.")),
-      CH("Ik heb vannacht weinig ___. (13.5: slapen)", ["geslapen", "geslaapt", "slapen"], 0, None, ("slapen → geslapen.", "geslapen.")),
+      CH("Ben je bij de dokter ___? (13.5)", ["geweest", "gewest", "zijn"], 0, None, ("zijn → geweest.", "geweest.")),
       CH("Met vriendelijke groet = … (11.10)", ["Kind regards", "See you soon", "Love"], 0, None, ("Formele afsluiting.", "Formal closing.")),
-      CH("Ik ___ de slides naar Jeroen. (2.13)", ["stuur", "stuurt", "sturen"], 0, None, ("ik stuur.", "ik stuur.")),
-      CH("Ze heeft ___. (5.9: pain in the stomach)", ["buikpijn", "rugpijn", "keelpijn"], 0, None, ("buik = stomach.", "stomach."))]),
-    say([("Call in sick.", "Goedemorgen, met … Ik wil me ziek melden."), ("Say you'll probably be back in two days.", "Ik ben waarschijnlijk over twee dagen weer terug."), ("Wish a colleague a quick recovery.", "Beterschap!")]),
+      CH("Ik meld ___ ziek. (13.2)", ["me", "zich", "mij zelf"], 0, None, ("ik → me.", "me.")),
+      CH("Je ___ niet te antwoorden. (12.2: hoeven)", ["hoeft", "moet", "mag"], 0, None, ("hoeven + niet + te.", "hoeven."))]),
+    say([("Call in sick.", "Goedemorgen, met … Ik wil me ziek melden."), ("Say you'll probably be back in two days.", "Ik ben waarschijnlijk over twee dagen weer terug."),
+         ("Your boss asks what you have. Answer politely that you'd rather not say.", "Dat wil ik liever niet zeggen."), ("Wish a colleague a quick recovery.", "Beterschap!")]),
   ])
 
 # ---------------------------------------------------------------- 13.10
@@ -641,6 +662,9 @@ lessons["t13-13"] = dict(number="13.13", nl="Luisteren: bij de dokter", en="List
       CH("Fietsen is ___ dan de auto. (13.11)", ["gezonder", "gezondst", "meer gezond"], 0, None, ("-er + dan.", "-er."))], title="Herhaling Thema 13", en="Review of Theme 13"),
     say([("Tell the doctor what happened to your ankle.", "Ik ben verkeerd neergekomen en mijn enkel is dik."), ("Ask what you should do.", "Wat moet ik doen?"), ("Ask when you should come back.", "Wanneer moet ik terugkomen?")]),
   ])
+
+# 13.9: the privacy rules come first, before the word list (Karst: make it very obvious)
+sec = lessons["t13-09"]["sections"]; sec[0], sec[1] = sec[1], sec[0]
 
 for lid, l in lessons.items():
     doc = {"id": lid, "number": l["number"], "nl": l["nl"], "en": l["en"]}
