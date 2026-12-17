@@ -1,0 +1,255 @@
+{
+  "id": "t15-12",
+  "number": "15.12",
+  "nl": "Lange woorden lezen",
+  "en": "Reading long official words",
+  "goals": [
+    "Split long compound words into parts",
+    "Know linking letters -s- and -en- in compounds",
+    "Read official words like betalingsregeling and inkomstenbelasting quickly"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Lange woorden in stukjes",
+      "en": "Long words in pieces",
+      "paragraphs": [
+        "Official Dutch loves long words. Don't panic: look for words you know inside. The LAST part tells you what it is: a betalingsregeling is a kind of regeling (arrangement).",
+        "Linking letters: often an -s- (betaling-s-regeling, verzekering-s-maatschappij) or -en- (huisarts-en-praktijk) between the parts. They don't change the meaning.",
+        "Stress (13.12): compounds stress the first PART. Inside that part the normal rules still count, so be- stays unstressed: beTAlingsregeling, INkomstenbelasting, HUISartsenpraktijk.",
+        "Dictionary tip (7.9): can't find the whole word? Look up the pieces."
+      ],
+      "table": [
+        [
+          "woord",
+          "stukjes",
+          "betekenis"
+        ],
+        [
+          "betalingsregeling",
+          "betaling · s · regeling",
+          "payment plan"
+        ],
+        [
+          "inkomstenbelasting",
+          "inkomsten · belasting",
+          "income tax"
+        ],
+        [
+          "huisartsenpraktijk",
+          "huisarts · en · praktijk",
+          "GP practice"
+        ],
+        [
+          "rijbewijsaanvraag",
+          "rijbewijs · aanvraag",
+          "license application"
+        ],
+        [
+          "verzekeringsmaatschappij",
+          "verzekering · s · maatschappij",
+          "insurance company"
+        ],
+        [
+          "burgerservicenummer",
+          "burger · service · nummer",
+          "citizen service number"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het laatste stuk (het hoofdwoord)?",
+      "en": "What's the last part (the head word)?",
+      "items": [
+        {
+          "q": "zorgverzekeraar",
+          "options": [
+            "verzekeraar",
+            "zorg",
+            "verzeker"
+          ],
+          "a": 0,
+          "en": "health insurer",
+          "why": {
+            "nl": "Het laatste stuk zegt wat het is.",
+            "en": "Last part."
+          }
+        },
+        {
+          "q": "afvalkalender",
+          "options": [
+            "kalender",
+            "afval",
+            "val"
+          ],
+          "a": 0,
+          "en": "waste calendar",
+          "why": {
+            "nl": "kalender.",
+            "en": "calendar."
+          }
+        },
+        {
+          "q": "verhuisdoos",
+          "options": [
+            "doos",
+            "verhuis",
+            "huis"
+          ],
+          "a": 0,
+          "en": "moving box",
+          "why": {
+            "nl": "doos.",
+            "en": "box."
+          }
+        },
+        {
+          "q": "parkeervergunning",
+          "options": [
+            "vergunning",
+            "parkeer",
+            "gunning"
+          ],
+          "a": 0,
+          "en": "parking permit",
+          "why": {
+            "nl": "vergunning = permit.",
+            "en": "permit."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het?",
+      "en": "What does it mean?",
+      "items": [
+        {
+          "q": "de huurtoeslagaanvraag",
+          "options": [
+            "application for rent allowance",
+            "rent increase",
+            "allowance payment"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "huur · toeslag · aanvraag.",
+            "en": "rent · allowance · application."
+          }
+        },
+        {
+          "q": "de ziekmeldingsprocedure",
+          "options": [
+            "procedure for calling in sick",
+            "doctor's appointment",
+            "sick pay"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ziekmelding · s · procedure.",
+            "en": "sick report procedure."
+          }
+        },
+        {
+          "q": "de fietsenstalling",
+          "options": [
+            "bike parking",
+            "bike shop",
+            "bike theft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "fiets · en · stalling.",
+            "en": "bike parking."
+          }
+        },
+        {
+          "q": "de inschrijfdatum",
+          "options": [
+            "the registration date",
+            "the date of birth",
+            "the registration form"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "inschrijf · datum.",
+            "en": "register · date."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "betalingsregeling",
+          "en": "payment plan"
+        },
+        {
+          "nl": "inkomstenbelasting",
+          "en": "income tax"
+        },
+        {
+          "nl": "burgerservicenummer",
+          "en": "citizen service number"
+        },
+        {
+          "nl": "verzekeringsmaatschappij",
+          "en": "insurance company"
+        },
+        {
+          "nl": "huisartsenpraktijk",
+          "en": "GP practice"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Zet de letters goed",
+      "en": "Put the letters in order",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "aangifte",
+          "hint": "report · tax return"
+        },
+        {
+          "a": "toeslag",
+          "hint": "allowance"
+        },
+        {
+          "a": "rijbewijs",
+          "hint": "driver's license"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I want a payment plan.",
+          "nl": "Ik wil een betalingsregeling."
+        },
+        {
+          "prompt": "Say: Here is my citizen service number.",
+          "nl": "Hier is mijn burgerservicenummer."
+        },
+        {
+          "prompt": "Say: I'm calling the insurance company.",
+          "nl": "Ik bel de verzekeringsmaatschappij."
+        }
+      ]
+    }
+  ]
+}

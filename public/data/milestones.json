@@ -226,6 +226,14 @@
       "desc": "A 5.5 or higher on the test about Thema 11 to 13."
     },
     {
+      "id": "badge-toets-a2-2",
+      "test": "toets-a2-2",
+      "kind": "badge",
+      "nl": "Toets A2 · 2 gehaald",
+      "en": "A2 test 2 passed",
+      "desc": "A 5.5 or higher on the test about Thema 11 to 15."
+    },
+    {
       "id": "a2",
       "class": "A1",
       "kind": "mode",

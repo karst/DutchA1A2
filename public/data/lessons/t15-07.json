@@ -1,0 +1,354 @@
+{
+  "id": "t15-07",
+  "number": "15.7",
+  "nl": "Bij de bank",
+  "en": "Banking: account, payments and fraud",
+  "goals": [
+    "Talk about a bank account, debit card and paying (pinnen, iDEAL, Tikkie)",
+    "Recognize bank fraud: the bank never asks for your codes or to move money",
+    "Know what to do if something feels wrong"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de bankrekening",
+          "en": "the bank account",
+          "say": "duh BAHNK-ray-kuh-ning"
+        },
+        {
+          "nl": "het rekeningnummer (IBAN)",
+          "en": "the account number",
+          "say": "ut RAY-kuh-ning-nuhm-mur"
+        },
+        {
+          "nl": "de pinpas",
+          "en": "the debit card",
+          "say": "duh PIN-pahs"
+        },
+        {
+          "nl": "pinnen",
+          "en": "to pay by card · withdraw cash",
+          "say": "PIN-nuh"
+        },
+        {
+          "nl": "de pincode",
+          "en": "the PIN",
+          "say": "duh PIN-koh-duh"
+        },
+        {
+          "nl": "overmaken",
+          "en": "to transfer (money)",
+          "say": "OH-vur-maah-kuh"
+        },
+        {
+          "nl": "het betaalverzoek",
+          "en": "the payment request",
+          "say": "ut buh-TAAHL-vur-zook"
+        },
+        {
+          "nl": "de creditcard",
+          "en": "the credit card",
+          "say": "duh KRE-dit-kahrt"
+        },
+        {
+          "nl": "de oplichter",
+          "en": "the scammer",
+          "say": "duh OP-likh-tur"
+        },
+        {
+          "nl": "verdacht",
+          "en": "suspicious",
+          "say": "vur-DAHKHT"
+        },
+        {
+          "nl": "blokkeren",
+          "en": "to block",
+          "say": "blok-KAY-ruh"
+        },
+        {
+          "nl": "de fraude",
+          "en": "the fraud",
+          "say": "duh FROW-duh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Betalen in Nederland",
+      "en": "Paying in the Netherlands",
+      "paragraphs": [
+        "Almost everyone pays with a pinpas (debit card) or phone: pinnen. Credit cards are less common — some shops and supermarkets don't take them. Online you pay with iDEAL (from your own bank account).",
+        "Splitting a bill with friends? People send a betaalverzoek (payment request), often with Tikkie or the bank app. Very Dutch: even small amounts!",
+        "FRAUD — remember: your bank never calls, texts or e-mails to ask for your PIN or login codes, never asks you to move money to a 'safe account' (kluisrekening — it doesn't exist), and never sends someone to pick up your card. Scammers can even fake the bank's phone number (spoofing).",
+        "Doubt? Hang up and call your bank yourself on the official number. Report attempts to the Fraudehelpdesk, and if you lost money: tell your bank right away and report it to the police (15.10)."
+      ],
+      "examples": [
+        {
+          "nl": "Kan ik hier pinnen?",
+          "en": "Can I pay by card here?"
+        },
+        {
+          "nl": "Ik stuur je een betaalverzoek.",
+          "en": "I'll send you a payment request."
+        },
+        {
+          "nl": "Ik vertrouw dit niet.",
+          "en": "I don't trust this."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een vreemd telefoontje",
+      "en": "A strange phone call",
+      "lines": [
+        {
+          "who": "beller",
+          "nl": "Goedemiddag, u spreekt met de afdeling veiligheid van uw bank. Er is iets mis met uw rekening.",
+          "en": "Good afternoon, this is your bank's security department. There's something wrong with your account."
+        },
+        {
+          "who": "Taylor",
+          "nl": "O? Wat dan?",
+          "en": "Oh? What?"
+        },
+        {
+          "who": "beller",
+          "nl": "Criminelen proberen geld van u te stelen. U moet uw geld nu snel overmaken naar een veilige rekening.",
+          "en": "Criminals are trying to steal money from you. You need to transfer your money to a safe account quickly now."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Een veilige rekening? Dat vertrouw ik niet. Ik hang op en bel zelf mijn bank.",
+          "en": "A safe account? I don't trust that. I'm hanging up and calling my bank myself."
+        },
+        {
+          "who": "beller",
+          "nl": "Nee, wacht! U moet het nu doen, anders bent u alles kwijt!",
+          "en": "No, wait! You have to do it now, or you'll lose everything!"
+        },
+        {
+          "nl": "—",
+          "en": "—"
+        },
+        {
+          "who": "echte bank",
+          "nl": "Goed dat u heeft opgehangen. Dit was een oplichter. Wij vragen nooit om geld over te maken.",
+          "en": "Good that you hung up. That was a scammer. We never ask you to transfer money."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De beller was echt van de bank.",
+          "a": false,
+          "en": "The caller was really from the bank.",
+          "why": {
+            "nl": "Nee, een oplichter.",
+            "en": "No, a scammer."
+          }
+        },
+        {
+          "q": "De beller zegt dat Taylor snel moet zijn.",
+          "a": true,
+          "en": "The caller says Taylor must be quick.",
+          "why": {
+            "nl": "Ja — haast is een alarmsignaal.",
+            "en": "Yes — urgency is a red flag."
+          }
+        },
+        {
+          "q": "Taylor maakt het geld over.",
+          "a": false,
+          "en": "Taylor transfers the money.",
+          "why": {
+            "nl": "Nee, Taylor hangt op.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Een bank vraagt nooit om geld naar een 'veilige rekening' over te maken.",
+          "a": true,
+          "en": "A bank never asks you to move money to a 'safe account'.",
+          "why": {
+            "nl": "Ja, zo'n rekening bestaat niet.",
+            "en": "Right."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Echt of nep?",
+      "en": "Real or fake?",
+      "items": [
+        {
+          "q": "Een sms: 'Uw pas verloopt. Klik hier en vul uw pincode in.'",
+          "options": [
+            "nep",
+            "echt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een bank vraagt nooit je pincode.",
+            "en": "Never your PIN."
+          }
+        },
+        {
+          "q": "Een beller: 'Een koerier komt uw oude pinpas ophalen.'",
+          "options": [
+            "nep",
+            "echt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De bank haalt nooit je pas op.",
+            "en": "Never."
+          }
+        },
+        {
+          "q": "Een vriend stuurt een Tikkie van € 12,50 voor de pizza die jullie samen aten.",
+          "options": [
+            "echt (waarschijnlijk)",
+            "nep"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Normaal betaalverzoek.",
+            "en": "Normal request."
+          }
+        },
+        {
+          "q": "Je twijfelt over een telefoontje van 'de bank'. Wat doe je?",
+          "options": [
+            "ophangen en zelf het officiële nummer bellen",
+            "je codes geven",
+            "geld overmaken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zelf terugbellen.",
+            "en": "Call back yourself."
+          }
+        },
+        {
+          "q": "Je bent toch geld kwijt. Eerst …",
+          "options": [
+            "je bank bellen en aangifte doen",
+            "niets doen",
+            "nog meer geld overmaken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Bank + politie.",
+            "en": "Bank + police."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ op en bel zelf mijn bank. (11.3: ophangen)",
+          "options": [
+            "hang",
+            "ophang",
+            "hangt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hang … op.",
+            "en": "hang … op."
+          }
+        },
+        {
+          "q": "Goed dat u heeft ___. (14.4: ophangen)",
+          "options": [
+            "opgehangen",
+            "geophangen",
+            "opgehangd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "op + ge + hangen.",
+            "en": "opgehangen."
+          }
+        },
+        {
+          "q": "Ik vertrouw het niet, ___ ik bel de bank. (14.6)",
+          "options": [
+            "dus",
+            "of",
+            "maar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "€ 12,50 = … (4.10)",
+          "options": [
+            "twaalf euro vijftig",
+            "honderdvijfentwintig euro",
+            "twaalf vijftig cent"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "12,50.",
+            "en": "12.50."
+          }
+        },
+        {
+          "q": "Kan ik hier ___? (4.15: pay by card)",
+          "options": [
+            "pinnen",
+            "pinpas",
+            "pincode"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pinnen.",
+            "en": "pay by card."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you can pay by card.",
+          "nl": "Kan ik hier pinnen?"
+        },
+        {
+          "prompt": "Tell a caller you don't trust it and you'll call the bank yourself.",
+          "nl": "Dat vertrouw ik niet. Ik bel zelf mijn bank."
+        },
+        {
+          "prompt": "Say you'll send a payment request.",
+          "nl": "Ik stuur je een betaalverzoek."
+        }
+      ]
+    }
+  ]
+}

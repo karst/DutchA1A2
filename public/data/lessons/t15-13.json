@@ -1,0 +1,307 @@
+{
+  "id": "t15-13",
+  "number": "15.13",
+  "nl": "Luisteren: aan de balie",
+  "en": "Listening: at the counter",
+  "goals": [
+    "Follow a conversation at a government counter",
+    "Catch what you need to bring and the next step",
+    "Review all of Thema 15"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het nummertje",
+          "en": "the queue ticket",
+          "say": "ut NUHM-mur-tyuh"
+        },
+        {
+          "nl": "aan de beurt",
+          "en": "next (your turn)",
+          "say": "aahn duh BEURT"
+        },
+        {
+          "nl": "meenemen",
+          "en": "to bring",
+          "say": "MAY-nay-muh"
+        },
+        {
+          "nl": "ontbreken",
+          "en": "to be missing",
+          "say": "ont-BRAY-kuh"
+        },
+        {
+          "nl": "opnieuw",
+          "en": "again",
+          "say": "op-NEEW"
+        },
+        {
+          "nl": "de bevestiging",
+          "en": "the confirmation",
+          "say": "duh buh-VES-tuh-khing"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bij de gemeente",
+      "en": "At the municipality",
+      "lines": [
+        {
+          "who": "omroep",
+          "nl": "Nummer 47, balie 3 alstublieft.",
+          "en": "Number 47, counter 3 please."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goedemorgen. Ik kom mijn nieuwe ID-kaart aanvragen.",
+          "en": "Good morning. I'm here to apply for my new ID card."
+        },
+        {
+          "who": "medewerker",
+          "nl": "Goedemorgen. Heeft u een pasfoto meegenomen?",
+          "en": "Good morning. Did you bring a passport photo?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, hier. En mijn oude paspoort.",
+          "en": "Yes, here. And my old passport."
+        },
+        {
+          "who": "medewerker",
+          "nl": "Hm, deze foto is te oud. Hij mag maximaal zes maanden oud zijn. Er zit een fotograaf om de hoek.",
+          "en": "Hm, this photo is too old. It can be at most six months old. There's a photographer around the corner."
+        },
+        {
+          "who": "Taylor",
+          "nl": "O, dat wist ik niet. Moet ik dan een nieuwe afspraak maken?",
+          "en": "Oh, I didn't know that. Do I have to make a new appointment then?"
+        },
+        {
+          "who": "medewerker",
+          "nl": "Nee hoor. Als u binnen een uur terugkomt, help ik u meteen. U hoeft geen nieuw nummertje te trekken.",
+          "en": "No, no. If you come back within an hour, I'll help you right away. You don't need to take a new ticket."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Super, dank u wel! Tot zo.",
+          "en": "Great, thank you! See you soon."
+        }
+      ],
+      "instruction": "A made-up conversation."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor wil een nieuw paspoort.",
+          "a": false,
+          "en": "Taylor wants a new passport.",
+          "why": {
+            "nl": "Nee, een ID-kaart.",
+            "en": "No, an ID card."
+          }
+        },
+        {
+          "q": "De pasfoto is te oud.",
+          "a": true,
+          "en": "The photo is too old.",
+          "why": {
+            "nl": "Ja, maximaal zes maanden.",
+            "en": "Yes, max six months."
+          }
+        },
+        {
+          "q": "Taylor moet een nieuwe afspraak maken.",
+          "a": false,
+          "en": "Taylor must make a new appointment.",
+          "why": {
+            "nl": "Nee, binnen een uur terugkomen.",
+            "en": "No, come back within an hour."
+          }
+        },
+        {
+          "q": "Er zit een fotograaf om de hoek.",
+          "a": true,
+          "en": "There's a photographer around the corner.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Nummer 47, balie 3 alstublieft.",
+          "options": [
+            "Nummer 47, balie 3 alstublieft.",
+            "Nummer 74, balie 3 alstublieft.",
+            "Nummer 47, balie 13 alstublieft."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Hij mag maximaal zes maanden oud zijn.",
+          "options": [
+            "Hij mag maximaal zes maanden oud zijn.",
+            "Hij mag maximaal zes jaar oud zijn.",
+            "Hij moet zes maanden oud zijn."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "U hoeft geen nieuw nummertje te trekken.",
+          "options": [
+            "U hoeft geen nieuw nummertje te trekken.",
+            "U moet een nieuw nummertje trekken.",
+            "U hoeft geen nieuwe afspraak."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 15",
+      "en": "Review of Theme 15",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Een rijbewijs uit de VS mag je hier gebruiken voor … (15.1)",
+          "options": [
+            "185 dagen",
+            "5 jaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "185 dagen.",
+            "en": "185 days."
+          }
+        },
+        {
+          "q": "Wat is je BSN? (15.2)",
+          "options": [
+            "burgerservicenummer",
+            "bankrekening",
+            "betalingskenmerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "BSN.",
+            "en": "BSN."
+          }
+        },
+        {
+          "q": "Een boete niet op tijd betaald: eerste verhoging … (15.3)",
+          "options": [
+            "+50%",
+            "+5%",
+            "niets"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "+50%.",
+            "en": "+50%."
+          }
+        },
+        {
+          "q": "Vroeger ___ ik in Ohio. (15.5)",
+          "options": [
+            "woonde",
+            "woonte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "woonde.",
+            "en": "woonde."
+          }
+        },
+        {
+          "q": "Een bank vraagt nooit … (15.7)",
+          "options": [
+            "je pincode",
+            "je naam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pincode.",
+            "en": "PIN."
+          }
+        },
+        {
+          "q": "Gisteren ___ ik naar de gemeente. (15.8)",
+          "options": [
+            "ging",
+            "gaande",
+            "gegaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ging.",
+            "en": "ging."
+          }
+        },
+        {
+          "q": "Fiets gestolen, geen spoed. Je … (15.10)",
+          "options": [
+            "doet online aangifte / belt 0900-8844",
+            "belt 112"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geen spoed.",
+            "en": "No emergency."
+          }
+        },
+        {
+          "q": "Waar is de brief? — Ik heb ___ gelezen. (15.11)",
+          "options": [
+            "hem",
+            "het",
+            "ze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de brief → hem.",
+            "en": "hem."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're here to apply for an ID card.",
+          "nl": "Ik kom een ID-kaart aanvragen."
+        },
+        {
+          "prompt": "Ask if you need to make a new appointment.",
+          "nl": "Moet ik een nieuwe afspraak maken?"
+        },
+        {
+          "prompt": "Say you didn't know that.",
+          "nl": "Dat wist ik niet."
+        }
+      ]
+    }
+  ]
+}

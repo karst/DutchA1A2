@@ -1,0 +1,353 @@
+{
+  "id": "t15-01",
+  "number": "15.1",
+  "nl": "Aan de balie van de gemeente",
+  "en": "At the municipality: appointments, ID and your driver's license",
+  "goals": [
+    "Make an appointment at the gemeente and say what you need",
+    "Know what the gemeente does: BRP, passport/ID card, driver's license",
+    "Know the rule for a US driver's license: 185 days, then a Dutch one"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de balie",
+          "en": "the counter · desk",
+          "say": "duh BAAH-lee"
+        },
+        {
+          "nl": "het gemeentehuis",
+          "en": "the town hall",
+          "say": "ut khuh-MAYN-tuh-hows"
+        },
+        {
+          "nl": "de identiteitskaart (ID-kaart)",
+          "en": "the ID card",
+          "say": "duh ee-den-tee-TEITS-kaahrt"
+        },
+        {
+          "nl": "het paspoort",
+          "en": "the passport",
+          "say": "ut PAHS-pohrt"
+        },
+        {
+          "nl": "het rijbewijs",
+          "en": "the driver's license",
+          "say": "ut REI-buh-veis"
+        },
+        {
+          "nl": "aanvragen",
+          "en": "to apply for",
+          "say": "AAHN-vraah-khuh"
+        },
+        {
+          "nl": "ophalen",
+          "en": "to pick up",
+          "say": "OP-haah-luh"
+        },
+        {
+          "nl": "de pasfoto",
+          "en": "the passport photo",
+          "say": "duh PAHS-foh-toh"
+        },
+        {
+          "nl": "omwisselen",
+          "en": "to exchange",
+          "say": "OM-vis-suh-luh"
+        },
+        {
+          "nl": "het uittreksel",
+          "en": "the extract (official copy)",
+          "say": "ut OWT-trek-sul"
+        },
+        {
+          "nl": "geldig · verlopen",
+          "en": "valid · expired",
+          "say": "KHEL-dukh · vur-LOH-puh"
+        },
+        {
+          "nl": "legitimeren",
+          "en": "to show ID",
+          "say": "lay-khee-tee-MAY-ruh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wat regel je bij de gemeente?",
+      "en": "What do you arrange at the municipality?",
+      "paragraphs": [
+        "The gemeente (municipality) keeps the BRP — your registration and address (12.11). It also issues Dutch passports and ID cards, extracts from the BRP (uittreksel), and driver's licenses. For most things you make an afspraak (appointment) online first.",
+        "In the Netherlands everyone 14 and older must be able to show a valid ID when asked (legitimatieplicht) — a passport, ID card, residence permit or Dutch driver's license.",
+        "A driver's license from outside the EU/EFTA (like a US one) is valid for only 185 days after you start living here. After that you need a Dutch license. You can only exchange it without exams if your country is on the RDW's list (or with the 30% ruling for knowledge migrants); the US isn't on it, so most Americans take the CBR theory and practical exams. Tip: the theory page on this site helps with that!"
+      ],
+      "examples": [
+        {
+          "nl": "Ik wil een afspraak maken voor een uittreksel.",
+          "en": "I'd like to make an appointment for an extract."
+        },
+        {
+          "nl": "Is mijn rijbewijs nog geldig?",
+          "en": "Is my driver's license still valid?"
+        },
+        {
+          "nl": "Wanneer kan ik mijn paspoort ophalen?",
+          "en": "When can I pick up my passport?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de balie",
+      "en": "At the desk",
+      "lines": [
+        {
+          "who": "medewerker",
+          "nl": "Goedemorgen, waarmee kan ik u helpen?",
+          "en": "Good morning, how can I help you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goedemorgen. Ik heb een afspraak om tien over tien. Ik heb een uittreksel uit de BRP nodig voor mijn werk.",
+          "en": "Good morning. I have an appointment at ten past ten. I need an extract from the BRP for my job."
+        },
+        {
+          "who": "medewerker",
+          "nl": "Mag ik uw paspoort zien? … Dank u. Dat kost € 16,10. U kunt pinnen.",
+          "en": "May I see your passport? … Thank you. That's €16.10. You can pay by card."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En nog een vraag: ik heb een Amerikaans rijbewijs. Kan ik dat hier omwisselen?",
+          "en": "And another question: I have an American driver's license. Can I exchange it here?"
+        },
+        {
+          "who": "medewerker",
+          "nl": "Hoe lang woont u al in Nederland?",
+          "en": "How long have you lived in the Netherlands?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Een jaar.",
+          "en": "A year."
+        },
+        {
+          "who": "medewerker",
+          "nl": "Dan mag u er al een tijd niet meer mee rijden. Een Amerikaans rijbewijs kunt u meestal niet omwisselen. U moet dan examen doen bij het CBR.",
+          "en": "Then you haven't been allowed to drive with it for a while. You usually can't exchange an American license. You'll have to take the CBR exam."
+        }
+      ],
+      "instruction": "The price in this dialogue is made up — fees differ per gemeente and per year."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft geen afspraak.",
+          "a": false,
+          "en": "Taylor has no appointment.",
+          "why": {
+            "nl": "Nee, om tien over tien.",
+            "en": "No, at 10:10."
+          }
+        },
+        {
+          "q": "Taylor heeft een uittreksel nodig voor het werk.",
+          "a": true,
+          "en": "Taylor needs an extract for work.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor kan met de pinpas betalen.",
+          "a": true,
+          "en": "Taylor can pay by card.",
+          "why": {
+            "nl": "Ja: U kunt pinnen.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor mag nog met het Amerikaanse rijbewijs rijden.",
+          "a": false,
+          "en": "Taylor may still drive with the US license.",
+          "why": {
+            "nl": "Nee, na 185 dagen niet meer.",
+            "en": "No, not after 185 days."
+          }
+        },
+        {
+          "q": "Taylor moet waarschijnlijk examen doen bij het CBR.",
+          "a": true,
+          "en": "Taylor probably has to take the CBR exam.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Hoe lang mag je met een rijbewijs van buiten de EU rijden als je hier woont?",
+          "options": [
+            "185 dagen",
+            "10 jaar",
+            "altijd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "185 dagen.",
+            "en": "185 days."
+          }
+        },
+        {
+          "q": "Wie houdt je adres bij in de BRP?",
+          "options": [
+            "de gemeente",
+            "de bank",
+            "de huisarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De gemeente.",
+            "en": "The municipality."
+          }
+        },
+        {
+          "q": "Je paspoort is niet meer geldig. Het is …",
+          "options": [
+            "verlopen",
+            "verloren",
+            "verhuisd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "verlopen = expired.",
+            "en": "expired."
+          }
+        },
+        {
+          "q": "Iemand vraagt: 'Kunt u zich legitimeren?' Je laat zien:",
+          "options": [
+            "je paspoort of ID-kaart",
+            "je loonstrook",
+            "je pinpas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een geldig identiteitsbewijs.",
+            "en": "Valid ID."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Om tien over tien = … (6.12)",
+          "options": [
+            "10:10",
+            "9:50",
+            "10:50"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "tien over tien.",
+            "en": "10:10."
+          }
+        },
+        {
+          "q": "Hoe lang woont u ___ in Nederland? (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al.",
+            "en": "al."
+          }
+        },
+        {
+          "q": "Ik heb mijn verhuizing ___. (12.11)",
+          "options": [
+            "doorgegeven",
+            "doorgegeefd",
+            "gedoorgeven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "door + ge + geven.",
+            "en": "doorgegeven."
+          }
+        },
+        {
+          "q": "Ik wil een afspraak maken ___ een paspoort aan te vragen. (14.11)",
+          "options": [
+            "om",
+            "omdat",
+            "voor"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        },
+        {
+          "q": "Als je hier woont, ___ je een Nederlands rijbewijs nodig. (14.8)",
+          "options": [
+            "heb",
+            "je hebt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na als-bijzin: werkwoord.",
+            "en": "Verb first."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you have an appointment at 10:10.",
+          "nl": "Ik heb een afspraak om tien over tien."
+        },
+        {
+          "prompt": "Say you'd like to apply for an ID card.",
+          "nl": "Ik wil een ID-kaart aanvragen."
+        },
+        {
+          "prompt": "Ask if you can exchange your driver's license.",
+          "nl": "Kan ik mijn rijbewijs omwisselen?"
+        }
+      ]
+    }
+  ]
+}

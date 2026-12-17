@@ -1,0 +1,375 @@
+{
+  "id": "t15-09",
+  "number": "15.9",
+  "nl": "Goed verzekerd",
+  "en": "Insurance: what's required and what's smart",
+  "goals": [
+    "Know the difference between required and optional insurance",
+    "Know aansprakelijkheid (liability) and inboedel (contents)",
+    "Report damage to your insurer"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de verzekering",
+          "en": "the insurance",
+          "say": "duh vur-ZAY-kuh-ring"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "the insurer",
+          "say": "duh vur-ZAY-kuh-raahr"
+        },
+        {
+          "nl": "verplicht",
+          "en": "required · mandatory",
+          "say": "vur-PLIKHT"
+        },
+        {
+          "nl": "de aansprakelijkheidsverzekering (AVP)",
+          "en": "personal liability insurance",
+          "say": "duh aahn-SPRAAH-kuh-luk-heits-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de inboedelverzekering",
+          "en": "contents insurance",
+          "say": "duh IN-boo-dul-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de reisverzekering",
+          "en": "travel insurance",
+          "say": "duh REIS-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de autoverzekering (WA)",
+          "en": "car liability insurance",
+          "say": "duh OW-toh-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de schade",
+          "en": "the damage",
+          "say": "duh SKHAAH-duh"
+        },
+        {
+          "nl": "schade melden",
+          "en": "to report damage",
+          "say": "SKHAAH-duh MEL-duh"
+        },
+        {
+          "nl": "de dekking",
+          "en": "the coverage",
+          "say": "duh DEK-king"
+        },
+        {
+          "nl": "de inbraak",
+          "en": "the burglary",
+          "say": "duh IN-braahk"
+        },
+        {
+          "nl": "per ongeluk",
+          "en": "by accident",
+          "say": "pur ON-khuh-luhk"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Verplicht of verstandig?",
+      "en": "Required or smart?",
+      "paragraphs": [
+        "Health insurance is required (13.6), and if you own a car, car liability insurance (WA) is required too.",
+        "A personal liability insurance (AVP) isn't required, but most people have one: it pays when you accidentally damage someone else's things or hurt someone — your kid's football through the neighbor's window, coffee on a friend's laptop. Parents are liable for damage by young children.",
+        "Contents insurance (inboedel) covers your own things at home. Often you take AVP and inboedel together in a woonpakket.",
+        "Damage? Report it to your insurer quickly, with photos and receipts. Burglary or theft: report it to the police too (15.10)."
+      ],
+      "table": [
+        [
+          "verzekering",
+          "wat?",
+          "verplicht?"
+        ],
+        [
+          "zorgverzekering (basis)",
+          "doktersrekeningen (13.6)",
+          "ja"
+        ],
+        [
+          "autoverzekering (WA)",
+          "schade die je met je auto aan anderen doet",
+          "ja, als je een auto hebt"
+        ],
+        [
+          "aansprakelijkheid (AVP)",
+          "schade die jij per ongeluk aan anderen of hun spullen doet",
+          "nee, maar heel verstandig"
+        ],
+        [
+          "inboedel",
+          "jouw spullen thuis: brand, water, inbraak",
+          "nee"
+        ],
+        [
+          "reisverzekering",
+          "kosten op reis",
+          "nee"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik heb per ongeluk de telefoon van mijn vriend laten vallen.",
+          "en": "I accidentally dropped my friend's phone."
+        },
+        {
+          "nl": "Ben ik daarvoor verzekerd?",
+          "en": "Am I insured for that?"
+        },
+        {
+          "nl": "Ik wil schade melden.",
+          "en": "I want to report damage."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Oeps!",
+      "en": "Oops!",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Joke, het spijt me heel erg. Mijn fiets viel om en raakte je auto. Er zit een kras op de deur.",
+          "en": "Joke, I'm really sorry. My bike fell over and hit your car. There's a scratch on the door."
+        },
+        {
+          "who": "Joke",
+          "nl": "O nee … nou ja, het is een oude auto. Heb je een aansprakelijkheidsverzekering?",
+          "en": "Oh no … oh well, it's an old car. Do you have liability insurance?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, gelukkig wel. Ik maak foto's en ik meld het vandaag bij mijn verzekeraar.",
+          "en": "Yes, luckily I do. I'll take photos and report it to my insurer today."
+        },
+        {
+          "who": "Joke",
+          "nl": "Prima. Hier is mijn kenteken en mijn telefoonnummer.",
+          "en": "Fine. Here's my license plate and my phone number."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor reed tegen de auto van Joke.",
+          "a": false,
+          "en": "Taylor drove into Joke's car.",
+          "why": {
+            "nl": "Nee, de fiets viel om.",
+            "en": "No, the bike fell over."
+          }
+        },
+        {
+          "q": "Er zit een kras op de deur.",
+          "a": true,
+          "en": "There's a scratch on the door.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft een aansprakelijkheidsverzekering.",
+          "a": true,
+          "en": "Taylor has liability insurance.",
+          "why": {
+            "nl": "Ja, gelukkig.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Een aansprakelijkheidsverzekering is verplicht.",
+          "a": false,
+          "en": "Liability insurance is required.",
+          "why": {
+            "nl": "Nee, niet verplicht, wel verstandig.",
+            "en": "No, but smart."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke verzekering?",
+      "en": "Which insurance?",
+      "items": [
+        {
+          "q": "Er is ingebroken en je laptop is weg.",
+          "options": [
+            "inboedel",
+            "AVP",
+            "zorg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Jouw spullen thuis → inboedel.",
+            "en": "Contents."
+          }
+        },
+        {
+          "q": "Je kind gooit per ongeluk een bal door het raam van de buren.",
+          "options": [
+            "AVP (aansprakelijkheid)",
+            "inboedel",
+            "reis"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Schade aan anderen → AVP.",
+            "en": "Liability."
+          }
+        },
+        {
+          "q": "Je hebt een auto. Welke is verplicht?",
+          "options": [
+            "WA-autoverzekering",
+            "reisverzekering",
+            "inboedel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "WA is verplicht.",
+            "en": "WA is required."
+          }
+        },
+        {
+          "q": "Je breekt op vakantie in Spanje je arm. Extra kosten:",
+          "options": [
+            "reisverzekering (en zorgverzekering)",
+            "inboedel",
+            "AVP"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Op reis.",
+            "en": "Travel."
+          }
+        },
+        {
+          "q": "Welke is voor iedereen verplicht?",
+          "options": [
+            "de basis-zorgverzekering",
+            "de inboedelverzekering",
+            "de AVP"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zorg (13.6).",
+            "en": "Health."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Mijn fiets ___ om. (15.8: vallen)",
+          "options": [
+            "viel",
+            "valde",
+            "valt gehad"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vallen → viel.",
+            "en": "viel."
+          }
+        },
+        {
+          "q": "Het spijt me heel ___.",
+          "options": [
+            "erg",
+            "veel",
+            "graag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het spijt me erg.",
+            "en": "erg."
+          }
+        },
+        {
+          "q": "Ik meld het ___ ik thuis ben. (14.8)",
+          "options": [
+            "als",
+            "om",
+            "dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als.",
+            "en": "when."
+          }
+        },
+        {
+          "q": "Heb je ___ verzekering? (8.9: yes/no with een)",
+          "options": [
+            "een",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Heb je een …?",
+            "en": "een."
+          }
+        },
+        {
+          "q": "de verzekering → twee … (12.10)",
+          "options": [
+            "verzekeringen",
+            "verzekerings",
+            "verzekeringes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-en.",
+            "en": "-en."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're very sorry.",
+          "nl": "Het spijt me heel erg."
+        },
+        {
+          "prompt": "Ask if you're insured for it.",
+          "nl": "Ben ik daarvoor verzekerd?"
+        },
+        {
+          "prompt": "Say you want to report damage.",
+          "nl": "Ik wil schade melden."
+        }
+      ]
+    }
+  ]
+}

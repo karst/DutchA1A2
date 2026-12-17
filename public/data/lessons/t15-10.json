@@ -1,0 +1,372 @@
+{
+  "id": "t15-10",
+  "number": "15.10",
+  "nl": "Naar de politie",
+  "en": "The police: 112, 0900-8844 and filing a report",
+  "goals": [
+    "Know when to call 112 and when 0900-8844",
+    "Know the ways to make an aangifte (report): online, phone, at the station",
+    "Describe what was stolen and when"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de politie",
+          "en": "the police",
+          "say": "duh poh-LEET-see"
+        },
+        {
+          "nl": "de agent",
+          "en": "the police officer",
+          "say": "duh ah-KHENT"
+        },
+        {
+          "nl": "het politiebureau",
+          "en": "the police station",
+          "say": "ut poh-LEET-see-buu-roh"
+        },
+        {
+          "nl": "aangifte doen",
+          "en": "to file a (police) report",
+          "say": "AAHN-khif-tuh doon"
+        },
+        {
+          "nl": "stelen · gestolen",
+          "en": "to steal · stolen",
+          "say": "STAY-luh · khuh-STOH-luh"
+        },
+        {
+          "nl": "de diefstal",
+          "en": "the theft",
+          "say": "duh DEEF-stahl"
+        },
+        {
+          "nl": "de inbraak",
+          "en": "the burglary",
+          "say": "duh IN-braahk"
+        },
+        {
+          "nl": "de getuige",
+          "en": "the witness",
+          "say": "duh khuh-TOW-khuh"
+        },
+        {
+          "nl": "het framenummer",
+          "en": "the frame number (bike)",
+          "say": "ut FRAYM-nuhm-mur"
+        },
+        {
+          "nl": "verdacht",
+          "en": "suspicious",
+          "say": "vur-DAHKHT"
+        },
+        {
+          "nl": "melden",
+          "en": "to report",
+          "say": "MEL-duh"
+        },
+        {
+          "nl": "Geen spoed, wel politie",
+          "en": "No emergency, but police",
+          "say": "khayn SPOOT, vel poh-LEET-see"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "112 of 0900-8844?",
+      "en": "112 or 0900-8844?",
+      "paragraphs": [
+        "112 is for emergencies: when life is in danger or a crime is happening right now. See someone breaking into a car? Call 112.",
+        "0900-8844 is the police number for everything that isn't urgent: 'Geen spoed, wel politie'. (It costs a little per minute plus normal call costs.)",
+        "Aangifte doen = file an official report. For some crimes, like a stolen bike or online fraud, you can do it completely online on politie.nl (log in with DigiD). For more serious things you make an appointment and go to the station.",
+        "Stolen bike? Write down your framenummer and keep the receipt — that helps a lot. Want to report something anonymously? Meld Misdaad Anoniem: 0800-7000."
+      ],
+      "table": [
+        [
+          "situatie",
+          "wat doe je?"
+        ],
+        [
+          "levensgevaar of een misdrijf dat NU gebeurt (heterdaad)",
+          "112"
+        ],
+        [
+          "geen spoed, wel politie: vraag, melding, afspraak",
+          "0900-8844"
+        ],
+        [
+          "aangifte van bijvoorbeeld fietsdiefstal of online oplichting",
+          "online via politie.nl"
+        ],
+        [
+          "ernstigere zaken",
+          "afspraak via 0900-8844, aangifte op het bureau"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Mijn fiets is gestolen.",
+          "en": "My bike has been stolen."
+        },
+        {
+          "nl": "Ik wil aangifte doen.",
+          "en": "I want to file a report."
+        },
+        {
+          "nl": "Er wordt nu ingebroken bij de buren!",
+          "en": "Someone is breaking into the neighbors' house right now!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Fiets weg!",
+      "en": "Bike gone!",
+      "lines": [
+        {
+          "who": "politie (0900-8844)",
+          "nl": "Politie, goedemiddag. Waarmee kan ik u helpen?",
+          "en": "Police, good afternoon. How can I help you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Mijn fiets is gestolen bij het station. Ik wil aangifte doen.",
+          "en": "My bike was stolen at the station. I want to file a report."
+        },
+        {
+          "who": "politie (0900-8844)",
+          "nl": "Wanneer heeft u hem voor het laatst gezien?",
+          "en": "When did you last see it?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Vanochtend om half acht zette ik hem in de stalling. Om zes uur was hij weg.",
+          "en": "This morning at half past seven I put it in the bike parking. At six it was gone."
+        },
+        {
+          "who": "politie (0900-8844)",
+          "nl": "Weet u het framenummer?",
+          "en": "Do you know the frame number?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, ik heb een foto van de bon met het nummer.",
+          "en": "Yes, I have a photo of the receipt with the number."
+        },
+        {
+          "who": "politie (0900-8844)",
+          "nl": "Mooi. Dan kunt u het beste online aangifte doen op politie.nl. Log in met DigiD en vul het formulier in.",
+          "en": "Great. Then you'd best file the report online on politie.nl. Log in with DigiD and fill in the form."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor belt 112.",
+          "a": false,
+          "en": "Taylor calls 112.",
+          "why": {
+            "nl": "Nee, 0900-8844: geen spoed.",
+            "en": "No, no emergency."
+          }
+        },
+        {
+          "q": "De fiets stond in de stalling bij het station.",
+          "a": true,
+          "en": "The bike was in the parking at the station.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor zette de fiets om half negen neer.",
+          "a": false,
+          "en": "Taylor parked the bike at 8:30.",
+          "why": {
+            "nl": "Nee, om half acht.",
+            "en": "No, 7:30."
+          }
+        },
+        {
+          "q": "Taylor weet het framenummer.",
+          "a": true,
+          "en": "Taylor knows the frame number.",
+          "why": {
+            "nl": "Ja, op de foto van de bon.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor moet naar het politiebureau.",
+          "a": false,
+          "en": "Taylor must go to the station.",
+          "why": {
+            "nl": "Nee, online aangifte.",
+            "en": "No, online."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "112 of 0900-8844?",
+      "en": "112 or 0900-8844?",
+      "items": [
+        {
+          "q": "Je ziet nu iemand inbreken in een huis.",
+          "options": [
+            "112",
+            "0900-8844"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Heterdaad → 112.",
+            "en": "Happening now → 112."
+          }
+        },
+        {
+          "q": "Je fiets is vannacht gestolen.",
+          "options": [
+            "0900-8844 of online",
+            "112"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geen spoed.",
+            "en": "No emergency."
+          }
+        },
+        {
+          "q": "Er is een ernstig ongeluk met gewonden.",
+          "options": [
+            "112",
+            "0900-8844"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Levensgevaar → 112.",
+            "en": "112."
+          }
+        },
+        {
+          "q": "Je hebt een vraag aan je wijkagent.",
+          "options": [
+            "0900-8844",
+            "112"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geen spoed.",
+            "en": "Non-urgent."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Om zes uur ___ hij weg. (15.8)",
+          "options": [
+            "was",
+            "is geweest",
+            "waren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zijn → was.",
+            "en": "was."
+          }
+        },
+        {
+          "q": "Ik ___ hem in de stalling. (15.5: zetten)",
+          "options": [
+            "zette",
+            "zetde",
+            "zet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "t → -te: zet + te.",
+            "en": "zette."
+          }
+        },
+        {
+          "q": "Mijn fiets is ___. (14.4: stelen)",
+          "options": [
+            "gestolen",
+            "gesteeld",
+            "gestelen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stelen → gestolen.",
+            "en": "gestolen."
+          }
+        },
+        {
+          "q": "Wanneer belde je de huisartsenpost? (13.3)",
+          "options": [
+            "avond, nacht, weekend",
+            "levensgevaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Buiten kantoortijd.",
+            "en": "Out of hours."
+          }
+        },
+        {
+          "q": "Log in ___ DigiD. (15.2)",
+          "options": [
+            "met",
+            "op",
+            "van"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "met DigiD.",
+            "en": "with."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your bike has been stolen.",
+          "nl": "Mijn fiets is gestolen."
+        },
+        {
+          "prompt": "Say you want to file a report.",
+          "nl": "Ik wil aangifte doen."
+        },
+        {
+          "prompt": "Say when and where you last saw it.",
+          "nl": "Ik zag hem voor het laatst om … bij …"
+        }
+      ]
+    }
+  ]
+}

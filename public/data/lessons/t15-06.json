@@ -1,0 +1,361 @@
+{
+  "id": "t15-06",
+  "number": "15.6",
+  "nl": "De Belastingdienst",
+  "en": "Taxes and allowances (toeslagen)",
+  "goals": [
+    "Know what aangifte inkomstenbelasting is",
+    "Know the four toeslagen and that you report changes yourself",
+    "Understand that you may have to pay back toeslag"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de Belastingdienst",
+          "en": "the tax office",
+          "say": "duh buh-LAHS-ting-deenst"
+        },
+        {
+          "nl": "de belasting",
+          "en": "the tax",
+          "say": "duh buh-LAHS-ting"
+        },
+        {
+          "nl": "aangifte doen",
+          "en": "to file a return",
+          "say": "AAHN-khif-tuh doon"
+        },
+        {
+          "nl": "de inkomstenbelasting",
+          "en": "income tax",
+          "say": "duh IN-kom-stuh-buh-lahs-ting"
+        },
+        {
+          "nl": "de toeslag",
+          "en": "the allowance",
+          "say": "duh TOO-slahkh"
+        },
+        {
+          "nl": "de huurtoeslag",
+          "en": "rent allowance",
+          "say": "duh HUUR-too-slahkh"
+        },
+        {
+          "nl": "de zorgtoeslag",
+          "en": "health care allowance",
+          "say": "duh ZORKH-too-slahkh"
+        },
+        {
+          "nl": "het kindgebonden budget",
+          "en": "child budget (allowance)",
+          "say": "ut KINT-khuh-bon-duh buhd-ZHET"
+        },
+        {
+          "nl": "de kinderopvangtoeslag",
+          "en": "childcare allowance",
+          "say": "duh KIN-dur-op-vahng-too-slahkh"
+        },
+        {
+          "nl": "terugbetalen",
+          "en": "to pay back",
+          "say": "tuh-RUHKH-buh-taah-luh"
+        },
+        {
+          "nl": "terugkrijgen",
+          "en": "to get back",
+          "say": "tuh-RUHKH-krey-khuh"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "the income",
+          "say": "ut IN-koh-muh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Belasting en toeslagen",
+      "en": "Taxes and allowances",
+      "paragraphs": [
+        "Most employees pay income tax automatically through loonheffing (14.7). Once a year you may get a letter or Berichtenbox message asking you to file an aangifte inkomstenbelasting (often before May 1) — sometimes you get money back, sometimes you pay extra. The Belastingdienst fills in a lot for you already (vooraf ingevulde aangifte).",
+        "Toeslagen (allowances) help with costs if your income (and savings) aren't too high. There are four: zorgtoeslag (health insurance), huurtoeslag (rent, for an independent rental home), kinderopvangtoeslag (childcare) and kindgebonden budget (children under 18). You apply via Mijn toeslagen with DigiD.",
+        "Toeslag is an advance (voorschot) based on your expected income. Does your income or situation change? Report it yourself right away — otherwise you may have to pay a lot back later.",
+        "Watch out for fake websites that offer to apply for you for a fee; use the official toeslagen.nl."
+      ],
+      "examples": [
+        {
+          "nl": "Ik moet aangifte doen.",
+          "en": "I have to file a tax return."
+        },
+        {
+          "nl": "Heb ik recht op zorgtoeslag?",
+          "en": "Am I entitled to health care allowance?"
+        },
+        {
+          "nl": "Mijn inkomen is veranderd.",
+          "en": "My income has changed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Samen aan de keukentafel",
+      "en": "Together at the kitchen table",
+      "lines": [
+        {
+          "who": "Sam",
+          "nl": "Kijk, de aangifte is al bijna helemaal ingevuld.",
+          "en": "Look, the return is almost completely filled in already."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Echt? In Amerika deed ik dat altijd met een speciaal programma.",
+          "en": "Really? In America I always did it with special software."
+        },
+        {
+          "who": "Sam",
+          "nl": "Hier controleer je vooral of alles klopt. Je loon, je bankrekening …",
+          "en": "Here you mainly check that everything is right. Your wages, your bank account …"
+        },
+        {
+          "who": "Taylor",
+          "nl": "En krijg ik geld terug?",
+          "en": "And do I get money back?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Een klein beetje: € 84. En weet je dat je zorgtoeslag hebt gekregen? Je verdient nu meer, dus je moet dat doorgeven.",
+          "en": "A little bit: €84. And you know you received health care allowance? You earn more now, so you have to report that."
+        },
+        {
+          "who": "Taylor",
+          "nl": "O nee, anders moet ik het terugbetalen!",
+          "en": "Oh no, otherwise I'll have to pay it back!"
+        }
+      ],
+      "instruction": "The amount is made up."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De aangifte is al bijna ingevuld.",
+          "a": true,
+          "en": "The return is almost filled in.",
+          "why": {
+            "nl": "Ja, de vooraf ingevulde aangifte.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor deed in Amerika aangifte op papier.",
+          "a": false,
+          "en": "Taylor filed on paper in America.",
+          "why": {
+            "nl": "Nee, met een speciaal programma.",
+            "en": "No, software."
+          }
+        },
+        {
+          "q": "Taylor krijgt € 84 terug.",
+          "a": true,
+          "en": "Taylor gets €84 back.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor verdient minder dan vorig jaar.",
+          "a": false,
+          "en": "Taylor earns less than last year.",
+          "why": {
+            "nl": "Nee, meer.",
+            "en": "No, more."
+          }
+        },
+        {
+          "q": "Taylor moet de nieuwe situatie doorgeven.",
+          "a": true,
+          "en": "Taylor must report the new situation.",
+          "why": {
+            "nl": "Ja, anders terugbetalen.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke toeslag?",
+      "en": "Which allowance?",
+      "items": [
+        {
+          "q": "Hulp bij de kosten van je zorgverzekering:",
+          "options": [
+            "zorgtoeslag",
+            "huurtoeslag",
+            "kinderopvangtoeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zorg.",
+            "en": "health."
+          }
+        },
+        {
+          "q": "Hulp bij de huur van je appartement:",
+          "options": [
+            "huurtoeslag",
+            "zorgtoeslag",
+            "kindgebonden budget"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "huur.",
+            "en": "rent."
+          }
+        },
+        {
+          "q": "Hulp bij de kosten van de crèche:",
+          "options": [
+            "kinderopvangtoeslag",
+            "huurtoeslag",
+            "zorgtoeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "opvang.",
+            "en": "childcare."
+          }
+        },
+        {
+          "q": "Je gaat meer verdienen. Wat doe je?",
+          "options": [
+            "Het meteen doorgeven",
+            "Niets",
+            "Wachten tot volgend jaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Anders terugbetalen.",
+            "en": "Report it."
+          }
+        },
+        {
+          "q": "Waar vraag je toeslag aan?",
+          "options": [
+            "Mijn toeslagen (toeslagen.nl) met DigiD",
+            "een website die geld vraagt",
+            "de supermarkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Officiële site.",
+            "en": "Official site."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Vroeger ___ ik in Ohio. (15.5)",
+          "options": [
+            "woonde",
+            "woonte",
+            "woon"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "woon + de.",
+            "en": "woonde."
+          }
+        },
+        {
+          "q": "Je verdient meer, ___ je moet het doorgeven. (14.6)",
+          "options": [
+            "dus",
+            "of",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "Ik ___ zorgtoeslag gekregen. (14.4)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "krijgen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Het eigen risico is in 2027 … (13.6)",
+          "options": [
+            "€ 400",
+            "€ 84"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "€ 400.",
+            "en": "€400."
+          }
+        },
+        {
+          "q": "Log in met ___. (15.2)",
+          "options": [
+            "DigiD",
+            "je pincode",
+            "je BSN alleen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "DigiD.",
+            "en": "DigiD."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you have to file a tax return.",
+          "nl": "Ik moet aangifte doen."
+        },
+        {
+          "prompt": "Ask if you're entitled to rent allowance.",
+          "nl": "Heb ik recht op huurtoeslag?"
+        },
+        {
+          "prompt": "Say your income has changed.",
+          "nl": "Mijn inkomen is veranderd."
+        }
+      ]
+    }
+  ]
+}

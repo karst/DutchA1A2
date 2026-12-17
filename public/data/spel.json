@@ -2390,6 +2390,93 @@
       "en": "start",
       "lesson": "t14-12",
       "gloss": "begin"
+    },
+    {
+      "nl": "gemeente",
+      "en": "municipality",
+      "lesson": "t15-01",
+      "gloss": "town hall (municipality)"
+    },
+    {
+      "nl": "log",
+      "en": "log",
+      "lesson": "t15-02"
+    },
+    {
+      "nl": "met",
+      "en": "with",
+      "lesson": "t15-02"
+    },
+    {
+      "nl": "DigiD",
+      "en": "DigiD",
+      "lesson": "t15-02"
+    },
+    {
+      "nl": "eens",
+      "en": "agree",
+      "lesson": "t15-03",
+      "gloss": "(het) eens (zijn) = agree"
+    },
+    {
+      "nl": "boete",
+      "en": "fine",
+      "lesson": "t15-03"
+    },
+    {
+      "nl": "vroeger",
+      "en": "used to",
+      "lesson": "t15-05",
+      "gloss": "in the past"
+    },
+    {
+      "nl": "woonde",
+      "en": "lived",
+      "lesson": "t15-05"
+    },
+    {
+      "nl": "Amerika",
+      "en": "America",
+      "lesson": "t15-05"
+    },
+    {
+      "nl": "inkomen",
+      "en": "income",
+      "lesson": "t15-06"
+    },
+    {
+      "nl": "veranderd",
+      "en": "changed",
+      "lesson": "t15-06"
+    },
+    {
+      "nl": "gestolen",
+      "en": "stolen",
+      "lesson": "t15-10"
+    },
+    {
+      "nl": "aangifte",
+      "en": "report",
+      "lesson": "t15-10",
+      "gloss": "(police) report"
+    },
+    {
+      "nl": "doen",
+      "en": "do",
+      "lesson": "t15-10",
+      "gloss": "do (file)"
+    },
+    {
+      "nl": "hem",
+      "en": "it",
+      "lesson": "t15-11",
+      "gloss": "him / it"
+    },
+    {
+      "nl": "gelegd",
+      "en": "put",
+      "lesson": "t15-11",
+      "gloss": "laid (put flat)"
     }
   ],
   "templates": [
@@ -4096,6 +4183,82 @@
       "en": "I want to start my own business.",
       "alt": [
         "I want to work for myself."
+      ]
+    },
+    {
+      "nl": "Ik heb een afspraak bij de gemeente.",
+      "en": "I have an appointment at the municipality.",
+      "alt": [
+        "I have an appointment at the town hall."
+      ]
+    },
+    {
+      "nl": "Ik log in met DigiD.",
+      "en": "I log in with DigiD.",
+      "alt": [
+        "I am logging in with DigiD.",
+        "I'm logging in with DigiD."
+      ]
+    },
+    {
+      "nl": "Ik ben het niet eens met de boete.",
+      "en": "I don't agree with the fine.",
+      "alt": [
+        "I do not agree with the fine.",
+        "I disagree with the fine."
+      ]
+    },
+    {
+      "nl": "Vroeger woonde ik in Amerika.",
+      "en": "I used to live in America.",
+      "alt": [
+        "In the past I lived in America.",
+        "Before, I lived in America."
+      ]
+    },
+    {
+      "nl": "Mijn inkomen is veranderd.",
+      "en": "My income has changed.",
+      "alt": [
+        "My income changed."
+      ]
+    },
+    {
+      "nl": "Kan ik hier pinnen?",
+      "en": "Can I pay by card here?",
+      "alt": [
+        "Can I pay with my card here?"
+      ]
+    },
+    {
+      "nl": "Gisteren ging ik naar de bank.",
+      "en": "Yesterday I went to the bank.",
+      "alt": [
+        "I went to the bank yesterday."
+      ]
+    },
+    {
+      "nl": "Mijn fiets is gestolen.",
+      "en": "My bike has been stolen.",
+      "alt": [
+        "My bike was stolen.",
+        "My bicycle has been stolen."
+      ]
+    },
+    {
+      "nl": "Ik wil aangifte doen.",
+      "en": "I want to file a report.",
+      "alt": [
+        "I would like to file a report.",
+        "I'd like to report it."
+      ]
+    },
+    {
+      "nl": "Ik heb hem op tafel gelegd.",
+      "en": "I put it on the table.",
+      "alt": [
+        "I've put it on the table.",
+        "I have put it on the table."
       ]
     }
   ],

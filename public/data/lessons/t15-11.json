@@ -1,0 +1,321 @@
+{
+  "id": "t15-11",
+  "number": "15.11",
+  "nl": "Die, dat, daar, hem, ze",
+  "en": "Words that point back",
+  "goals": [
+    "Use hem, haar, ze, het to refer to people and things",
+    "Use die and dat at the start of a sentence: Die is te duur.",
+    "Use daar (there) and er for places and things"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Terugverwijzen",
+      "en": "Pointing back",
+      "paragraphs": [
+        "Dutch doesn't have 'it' for everything: a de-word thing is hem (or die), a het-word thing is het (or dat). Waar is de brief? — Ik heb hem op tafel gelegd. Waar is het formulier? — Ik heb het al ingevuld.",
+        "Very common in speech: start the answer with die or dat: Ken je die nieuwe bakker? — Ja, die is goed! Heb je het formulier? — Dat heb ik al gestuurd.",
+        "daar = there (stressed): Ben je bij de gemeente geweest? — Ja, daar was het druk. er = there (unstressed): Ik ben er gisteren geweest.",
+        "Things in the plural: ze. Heb je de sleutels? — Ja, ik heb ze."
+      ],
+      "table": [
+        [
+          "je bedoelt …",
+          "voorwerp (na het werkwoord)",
+          "begin van de zin"
+        ],
+        [
+          "een de-woord (de brief, de man)",
+          "hem (dingen ook: hem)",
+          "Die …"
+        ],
+        [
+          "een het-woord (het formulier)",
+          "het",
+          "Dat …"
+        ],
+        [
+          "meer dingen / mensen",
+          "ze (of hen/hun voor mensen)",
+          "Die …"
+        ],
+        [
+          "een vrouw",
+          "haar",
+          "Zij / Die …"
+        ],
+        [
+          "een plaats",
+          "daar / er",
+          "Daar …"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Waar is mijn paspoort? — Het ligt in de la.",
+          "en": "Where's my passport? — It's in the drawer."
+        },
+        {
+          "nl": "Ken je Ayoub? — Ja, die werkt bij mij.",
+          "en": "Do you know Ayoub? — Yes, he works with me."
+        },
+        {
+          "nl": "Heb je de brief gelezen? — Ja, ik heb hem gelezen.",
+          "en": "Did you read the letter? — Yes, I read it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Alles kwijt",
+      "en": "Lost everything",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Sam, waar is de brief van de Belastingdienst? Ik kan hem niet vinden.",
+          "en": "Sam, where's the letter from the tax office? I can't find it."
+        },
+        {
+          "who": "Sam",
+          "nl": "Die heb ik in de map gestopt. Daar zitten alle brieven.",
+          "en": "I put it in the folder. That's where all the letters are."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En het formulier van de bibliotheek?",
+          "en": "And the library form?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Dat heb je gisteren al ingevuld. Het ligt op je bureau.",
+          "en": "You filled it in yesterday. It's on your desk."
+        },
+        {
+          "who": "Taylor",
+          "nl": "O ja. En mijn sleutels?",
+          "en": "Oh right. And my keys?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Die heb je in je hand, Taylor!",
+          "en": "You're holding them, Taylor!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De brief zit in de map.",
+          "a": true,
+          "en": "The letter is in the folder.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft het formulier nog niet ingevuld.",
+          "a": false,
+          "en": "Taylor hasn't filled in the form yet.",
+          "why": {
+            "nl": "Nee, gisteren al.",
+            "en": "No, yesterday."
+          }
+        },
+        {
+          "q": "Taylor heeft de sleutels in de hand.",
+          "a": true,
+          "en": "Taylor has the keys in hand.",
+          "why": {
+            "nl": "Ja, haha.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Waar is de pinpas? — Ik heb ___ in mijn tas.",
+          "options": [
+            "hem",
+            "het",
+            "ze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de pinpas → hem.",
+            "en": "de → hem."
+          }
+        },
+        {
+          "q": "Heb je het paspoort? — Ja, ik heb ___.",
+          "options": [
+            "het",
+            "hem",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het paspoort → het.",
+            "en": "het → het."
+          }
+        },
+        {
+          "q": "Ken je die buren? — Ja, ___ zijn heel aardig.",
+          "options": [
+            "die",
+            "dat",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → die.",
+            "en": "Plural → die."
+          }
+        },
+        {
+          "q": "Was je bij het gemeentehuis? — Ja, ___ was het heel druk.",
+          "options": [
+            "daar",
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plaats → daar.",
+            "en": "Place → daar."
+          }
+        },
+        {
+          "q": "Heb je de brieven? — Ja, ik heb ___ gelezen.",
+          "options": [
+            "ze",
+            "hem",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → ze.",
+            "en": "Plural → ze."
+          }
+        },
+        {
+          "q": "Is het formulier klaar? — Ja, ___ heb ik gisteren gestuurd.",
+          "options": [
+            "dat",
+            "die",
+            "hem"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het-woord → dat.",
+            "en": "het → dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb ___ boek gelezen. (11.9: this, het-word)",
+          "options": [
+            "dit",
+            "deze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het → dit.",
+            "en": "dit."
+          }
+        },
+        {
+          "q": "Ik heb het formulier ___. (15.4: invullen)",
+          "options": [
+            "ingevuld",
+            "geinvuld",
+            "invulde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "in + ge + vuld.",
+            "en": "ingevuld."
+          }
+        },
+        {
+          "q": "Die ___ ik in de map gestopt. (13.5)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stoppen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Het ligt ___ je bureau. (12.8)",
+          "options": [
+            "op",
+            "in",
+            "onder"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "op.",
+            "en": "on."
+          }
+        },
+        {
+          "q": "Gisteren ___ ik de brief. (15.8: krijgen)",
+          "options": [
+            "kreeg",
+            "krijgde",
+            "krijg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "krijgen → kreeg.",
+            "en": "kreeg."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Answer: Where's the letter? (It's on the table.)",
+          "nl": "Hij ligt op tafel."
+        },
+        {
+          "prompt": "Answer: Do you know the new neighbor? (Yes, he's nice.)",
+          "nl": "Ja, die is aardig."
+        },
+        {
+          "prompt": "Answer: Have you filled in the form? (Yes, I did it yesterday.)",
+          "nl": "Ja, dat heb ik gisteren gedaan."
+        }
+      ]
+    }
+  ]
+}

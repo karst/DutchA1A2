@@ -1,0 +1,447 @@
+{
+  "id": "t15-08",
+  "number": "15.8",
+  "nl": "Ik ging, ik kwam, ik zag",
+  "en": "The simple past of irregular verbs",
+  "goals": [
+    "Learn the most common irregular past forms",
+    "Tell a short story in the past",
+    "Know the three forms: gaan – ging – gegaan"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Onregelmatige verleden tijd",
+      "en": "Irregular simple past",
+      "paragraphs": [
+        "The most-used Dutch verbs are irregular in the past. They often change the vowel and get no -te/-de: ik ging, ik kwam.",
+        "Plural: add -en (with spelling changes): kwam → kwamen, nam → namen, was → waren (!).",
+        "Learn the three forms together, like in English (go – went – gone): gaan – ging – gegaan. You know many participles already from 13.5 and 14.4.",
+        "You've seen was, had and moest since 13.8 — now you know them properly."
+      ],
+      "table": [
+        [
+          "infinitief",
+          "ik/hij (ev.)",
+          "wij/zij (mv.)",
+          "voltooid deelwoord"
+        ],
+        [
+          "zijn",
+          "was",
+          "waren",
+          "geweest"
+        ],
+        [
+          "hebben",
+          "had",
+          "hadden",
+          "gehad"
+        ],
+        [
+          "gaan",
+          "ging",
+          "gingen",
+          "gegaan"
+        ],
+        [
+          "komen",
+          "kwam",
+          "kwamen",
+          "gekomen"
+        ],
+        [
+          "zien",
+          "zag",
+          "zagen",
+          "gezien"
+        ],
+        [
+          "doen",
+          "deed",
+          "deden",
+          "gedaan"
+        ],
+        [
+          "krijgen",
+          "kreeg",
+          "kregen",
+          "gekregen"
+        ],
+        [
+          "eten · drinken",
+          "at · dronk",
+          "aten · dronken",
+          "gegeten · gedronken"
+        ],
+        [
+          "vallen · lopen",
+          "viel · liep",
+          "vielen · liepen",
+          "gevallen · gelopen"
+        ],
+        [
+          "nemen",
+          "nam",
+          "namen",
+          "genomen"
+        ],
+        [
+          "zeggen",
+          "zei",
+          "zeiden",
+          "gezegd"
+        ],
+        [
+          "kunnen · moeten · willen",
+          "kon · moest · wilde",
+          "konden · moesten · wilden",
+          "gekund · gemoeten · gewild"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Gisteren ging ik naar de gemeente.",
+          "en": "Yesterday I went to the municipality."
+        },
+        {
+          "nl": "Ik had geen afspraak, dus ik moest wachten.",
+          "en": "I didn't have an appointment, so I had to wait."
+        },
+        {
+          "nl": "Toen kwam er een vriendelijke man.",
+          "en": "Then a friendly man came."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een rare dag",
+      "en": "A strange day",
+      "lines": [
+        {
+          "nl": "Gisteren was een rare dag. Ik ging 's ochtends naar de bank, want ik had een nieuwe pinpas nodig.",
+          "en": "Yesterday was a strange day. In the morning I went to the bank, because I needed a new debit card."
+        },
+        {
+          "nl": "Maar de bank was dicht! Ik zag een bordje: 'Wij zijn verhuisd.'",
+          "en": "But the bank was closed! I saw a sign: 'We have moved.'"
+        },
+        {
+          "nl": "Ik nam de bus naar het nieuwe adres. Daar kreeg ik meteen een nieuwe pas.",
+          "en": "I took the bus to the new address. There I got a new card right away."
+        },
+        {
+          "nl": "Daarna kwam ik een oude collega tegen. We dronken koffie en zij zei: 'Je Nederlands is echt goed geworden!'",
+          "en": "After that I ran into an old colleague. We had coffee and she said: 'Your Dutch has gotten really good!'"
+        },
+        {
+          "nl": "Dus het was toch een goede dag.",
+          "en": "So it was a good day after all."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor ging naar de bank voor een nieuwe pinpas.",
+          "a": true,
+          "en": "Taylor went to the bank for a new card.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De bank was open.",
+          "a": false,
+          "en": "The bank was open.",
+          "why": {
+            "nl": "Nee, dicht — verhuisd.",
+            "en": "No, closed."
+          }
+        },
+        {
+          "q": "Taylor fietste naar het nieuwe adres.",
+          "a": false,
+          "en": "Taylor cycled to the new address.",
+          "why": {
+            "nl": "Nee, Taylor nam de bus.",
+            "en": "No, the bus."
+          }
+        },
+        {
+          "q": "De oude collega zei iets aardigs.",
+          "a": true,
+          "en": "The old colleague said something nice.",
+          "why": {
+            "nl": "Ja, over het Nederlands van Taylor.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Gisteren ___ ik naar de markt. (gaan)",
+          "verb": "gaan",
+          "a": [
+            "ging"
+          ],
+          "en": "Yesterday I went to the market.",
+          "why": {
+            "nl": "gaan → ging",
+            "en": "ging"
+          }
+        },
+        {
+          "q": "Wij ___ te laat. (komen)",
+          "verb": "komen",
+          "a": [
+            "kwamen"
+          ],
+          "en": "We came late.",
+          "why": {
+            "nl": "komen → kwamen",
+            "en": "kwamen"
+          }
+        },
+        {
+          "q": "Het ___ koud. (zijn)",
+          "verb": "zijn",
+          "a": [
+            "was"
+          ],
+          "en": "It was cold.",
+          "why": {
+            "nl": "zijn → was",
+            "en": "was"
+          }
+        },
+        {
+          "q": "Ze ___ een cadeau. (krijgen)",
+          "verb": "krijgen",
+          "a": [
+            "kreeg"
+          ],
+          "en": "She got a present.",
+          "why": {
+            "nl": "krijgen → kreeg",
+            "en": "kreeg"
+          }
+        },
+        {
+          "q": "Wat ___ je? (zeggen)",
+          "verb": "zeggen",
+          "a": [
+            "zei"
+          ],
+          "en": "What did you say?",
+          "why": {
+            "nl": "zeggen → zei",
+            "en": "zei"
+          }
+        },
+        {
+          "q": "Jullie ___ geen tijd. (hebben)",
+          "verb": "hebben",
+          "a": [
+            "hadden"
+          ],
+          "en": "You had no time.",
+          "why": {
+            "nl": "hebben → hadden",
+            "en": "hadden"
+          }
+        },
+        {
+          "q": "Ik ___ de trein van 8 uur. (nemen)",
+          "verb": "nemen",
+          "a": [
+            "nam"
+          ],
+          "en": "I took the 8 o'clock train.",
+          "why": {
+            "nl": "nemen → nam",
+            "en": "nam"
+          }
+        },
+        {
+          "q": "We ___ een film. (zien)",
+          "verb": "zien",
+          "a": [
+            "zagen"
+          ],
+          "en": "We saw a film.",
+          "why": {
+            "nl": "zien → zagen",
+            "en": "zagen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vorm?",
+      "en": "Which form?",
+      "items": [
+        {
+          "q": "Vroeger ___ ik geen fiets. (hebben)",
+          "options": [
+            "had",
+            "hebde",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hebben → had.",
+            "en": "had."
+          }
+        },
+        {
+          "q": "Wij ___ heel blij. (zijn)",
+          "options": [
+            "waren",
+            "wasen",
+            "zijnden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zijn → waren.",
+            "en": "waren."
+          }
+        },
+        {
+          "q": "Wat ___ jullie gisteren? (doen)",
+          "options": [
+            "deden",
+            "doeden",
+            "deed"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "doen → deden.",
+            "en": "deden."
+          }
+        },
+        {
+          "q": "Ik ___ niet komen, ik was ziek. (kunnen)",
+          "options": [
+            "kon",
+            "kunde",
+            "kan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kunnen → kon.",
+            "en": "kon."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ in Columbus. (15.5: wonen)",
+          "options": [
+            "woonde",
+            "won",
+            "woonte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "regelmatig: woonde.",
+            "en": "woonde."
+          }
+        },
+        {
+          "q": "Ik ben naar de bank ___. (13.5)",
+          "options": [
+            "gegaan",
+            "geging",
+            "gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaan → gegaan.",
+            "en": "gegaan."
+          }
+        },
+        {
+          "q": "De bank was dicht, ___ ik nam de bus. (14.6)",
+          "options": [
+            "dus",
+            "of",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "Toen ik binnenkwam, ___ ik een oude collega. (14.8: toen)",
+          "options": [
+            "zag",
+            "ik zag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Een bank vraagt nooit je … (15.7)",
+          "options": [
+            "pincode",
+            "naam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pincode.",
+            "en": "PIN."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you went yesterday.",
+          "nl": "Gisteren ging ik naar …"
+        },
+        {
+          "prompt": "Say what you had for dinner yesterday.",
+          "nl": "Gisteren at ik …"
+        },
+        {
+          "prompt": "Tell what you saw last weekend.",
+          "nl": "Vorig weekend zag ik …"
+        }
+      ]
+    }
+  ]
+}

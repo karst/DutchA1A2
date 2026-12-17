@@ -1,0 +1,336 @@
+{
+  "id": "t15-02",
+  "number": "15.2",
+  "nl": "DigiD en de Berichtenbox",
+  "en": "DigiD and MijnOverheid: your digital government",
+  "goals": [
+    "Know what DigiD is and that you keep it secret",
+    "Know that official mail often arrives in the Berichtenbox of MijnOverheid",
+    "Understand login words: inloggen, wachtwoord, sms-code, app"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "DigiD",
+          "en": "Dutch government login",
+          "say": "DEE-khee-DAY"
+        },
+        {
+          "nl": "inloggen",
+          "en": "to log in",
+          "say": "IN-lokh-khuh"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "the password",
+          "say": "ut VAHKHT-vohrt"
+        },
+        {
+          "nl": "de gebruikersnaam",
+          "en": "the username",
+          "say": "duh khuh-BROW-kurs-naahm"
+        },
+        {
+          "nl": "de code",
+          "en": "the code",
+          "say": "duh KOH-duh"
+        },
+        {
+          "nl": "MijnOverheid",
+          "en": "my government (portal)",
+          "say": "mein-OH-vur-heit"
+        },
+        {
+          "nl": "de Berichtenbox",
+          "en": "the (government) message box",
+          "say": "duh buh-RIKH-tuh-boks"
+        },
+        {
+          "nl": "de melding",
+          "en": "the notification",
+          "say": "duh MEL-ding"
+        },
+        {
+          "nl": "activeren",
+          "en": "to activate",
+          "say": "ahk-tee-VAY-ruh"
+        },
+        {
+          "nl": "het BSN",
+          "en": "citizen service number",
+          "say": "ut bay-es-EN",
+          "note": "burgerservicenummer"
+        },
+        {
+          "nl": "geheim",
+          "en": "secret",
+          "say": "khuh-HEIM"
+        },
+        {
+          "nl": "de machtiging",
+          "en": "the authorization",
+          "say": "duh MAHKH-tuh-khing"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Je digitale sleutel",
+      "en": "Your digital key",
+      "paragraphs": [
+        "DigiD is your personal login for the Dutch government and many organizations: the Belastingdienst, the gemeente, DUO, your health insurer, UWV. You apply for it on digid.nl; you need a BSN and an address in the BRP. Most people use the DigiD app.",
+        "Your BSN (burgerservicenummer) is your personal number for the government — like a US Social Security number. It's on your passport, ID card or residence permit. Only give it to organizations that really need it.",
+        "MijnOverheid is the government's website where you see your details and your Berichtenbox: many official letters arrive there instead of on paper. Turn on e-mail notifications so you don't miss them.",
+        "DigiD is personal: never let someone else log in for you and never give your codes to anyone. If someone needs to arrange things for you, they can ask for a machtiging (authorization)."
+      ],
+      "examples": [
+        {
+          "nl": "Log in met DigiD.",
+          "en": "Log in with DigiD."
+        },
+        {
+          "nl": "Ik heb een bericht in mijn Berichtenbox.",
+          "en": "I have a message in my Berichtenbox."
+        },
+        {
+          "nl": "Wat is uw BSN?",
+          "en": "What is your citizen service number?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een nieuw bericht",
+      "en": "A new message",
+      "lines": [
+        {
+          "who": "e-mail",
+          "nl": "Je hebt een nieuw bericht in de Berichtenbox van MijnOverheid. Log in om het te lezen.",
+          "en": "You have a new message in the MijnOverheid Berichtenbox. Log in to read it."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Hé, wat is dit? Moet ik op de link klikken?",
+          "en": "Hey, what's this? Should I click the link?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Liever niet. Ga zelf naar mijnoverheid.nl en log in met de DigiD-app. Dan weet je zeker dat het echt is.",
+          "en": "Better not. Go to mijnoverheid.nl yourself and log in with the DigiD app. Then you know for sure it's real."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Oké … ah, het is van de Belastingdienst. Ik moet aangifte doen voor 1 mei.",
+          "en": "Okay … ah, it's from the Belastingdienst. I have to file a tax return before May 1."
+        },
+        {
+          "who": "Sam",
+          "nl": "Dat doen we samen. Ik heb vorig jaar ook aangifte gedaan.",
+          "en": "We'll do it together. I filed a return last year too."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor krijgt een brief op papier.",
+          "a": false,
+          "en": "Taylor gets a paper letter.",
+          "why": {
+            "nl": "Nee, een bericht in de Berichtenbox.",
+            "en": "No, in the Berichtenbox."
+          }
+        },
+        {
+          "q": "Sam zegt: klik meteen op de link.",
+          "a": false,
+          "en": "Sam says: click the link right away.",
+          "why": {
+            "nl": "Nee: ga zelf naar de website.",
+            "en": "No, go to the site yourself."
+          }
+        },
+        {
+          "q": "Het bericht is van de Belastingdienst.",
+          "a": true,
+          "en": "The message is from the tax office.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je mag je DigiD-codes aan een vriend geven.",
+          "a": false,
+          "en": "You may give your DigiD codes to a friend.",
+          "why": {
+            "nl": "Nee, DigiD is persoonlijk en geheim.",
+            "en": "No, personal and secret."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Waar staat je BSN?",
+          "options": [
+            "op je paspoort of ID-kaart",
+            "op je pinpas",
+            "op je rijbewijs uit de VS"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Op je identiteitsbewijs.",
+            "en": "On your ID."
+          }
+        },
+        {
+          "q": "Met DigiD log je in bij …",
+          "options": [
+            "de Belastingdienst en de gemeente",
+            "Netflix",
+            "de supermarkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Overheid en zorg.",
+            "en": "Government."
+          }
+        },
+        {
+          "q": "Je partner moet iets voor jou regelen. Wat vraag je aan?",
+          "options": [
+            "een machtiging",
+            "jouw wachtwoord",
+            "een nieuwe DigiD op zijn naam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Machtiging.",
+            "en": "Authorization."
+          }
+        },
+        {
+          "q": "Je krijgt een mail met een link: 'Log nu in, anders blokkeren we uw DigiD!' Wat doe je?",
+          "options": [
+            "Niet klikken; zelf naar digid.nl gaan",
+            "Meteen klikken",
+            "Je codes terugmailen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Waarschijnlijk phishing.",
+            "en": "Probably phishing."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik moet aangifte doen ___ 1 mei. (2.10)",
+          "options": [
+            "voor",
+            "na",
+            "op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "voor = before.",
+            "en": "before."
+          }
+        },
+        {
+          "q": "Ik heb vorig jaar aangifte ___. (14.4: doen)",
+          "options": [
+            "gedaan",
+            "gedoet",
+            "gedoen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "doen → gedaan.",
+            "en": "gedaan."
+          }
+        },
+        {
+          "q": "Log in ___ het bericht te lezen. (14.11)",
+          "options": [
+            "om",
+            "omdat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        },
+        {
+          "q": "___ je twijfelt, klik dan niet. (14.8)",
+          "options": [
+            "Als",
+            "Om",
+            "Of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als = if.",
+            "en": "if."
+          }
+        },
+        {
+          "q": "Ik log ___ met de app. (11.3: inloggen)",
+          "options": [
+            "in",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "inloggen.",
+            "en": "in."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you have a new message in your Berichtenbox.",
+          "nl": "Ik heb een nieuw bericht in mijn Berichtenbox."
+        },
+        {
+          "prompt": "Say you log in with DigiD.",
+          "nl": "Ik log in met DigiD."
+        },
+        {
+          "prompt": "Tell a friend not to click the link.",
+          "nl": "Klik niet op de link!"
+        }
+      ]
+    }
+  ]
+}

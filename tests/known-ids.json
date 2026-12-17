@@ -185,7 +185,22 @@
   "t14-11",
   "t14-12",
   "t14-13",
-  "so-14"
+  "so-14",
+  "t15-01",
+  "t15-02",
+  "t15-03",
+  "t15-04",
+  "t15-05",
+  "t15-06",
+  "t15-07",
+  "t15-08",
+  "t15-09",
+  "t15-10",
+  "t15-11",
+  "t15-12",
+  "t15-13",
+  "so-15",
+  "toets-a2-2"
  ],
  "words": [
   "ik",
@@ -596,7 +611,23 @@
   "spaar",
   "voor",
   "mezelf",
-  "beginnen"
+  "beginnen",
+  "gemeente",
+  "log",
+  "met",
+  "digid",
+  "eens",
+  "boete",
+  "vroeger",
+  "woonde",
+  "amerika",
+  "inkomen",
+  "veranderd",
+  "gestolen",
+  "aangifte",
+  "doen",
+  "hem",
+  "gelegd"
  ],
  "milestones": [
   "badge-start",
@@ -624,6 +655,7 @@
   "a2",
   "badge-toets-a1-2",
   "badge-examen-a1",
-  "badge-toets-a2-1"
+  "badge-toets-a2-1",
+  "badge-toets-a2-2"
  ]
 }

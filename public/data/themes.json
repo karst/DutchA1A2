@@ -1475,6 +1475,135 @@
       ]
     },
     {
+      "id": 15,
+      "level": "A2",
+      "nl": "Instanties en geld",
+      "en": "Agencies and money — the gemeente, DigiD, official letters, forms, simple past, taxes and toeslagen, the bank and fraud, insurance, the police",
+      "lessons": [
+        {
+          "id": "t15-01",
+          "number": "15.1",
+          "nl": "Aan de balie van de gemeente",
+          "en": "At the municipality: appointments, ID and your driver's license",
+          "ready": true
+        },
+        {
+          "id": "t15-02",
+          "number": "15.2",
+          "nl": "DigiD en de Berichtenbox",
+          "en": "DigiD and MijnOverheid: your digital government",
+          "ready": true
+        },
+        {
+          "id": "t15-03",
+          "number": "15.3",
+          "nl": "Een brief van een instantie",
+          "en": "Reading an official letter: a traffic fine",
+          "ready": true
+        },
+        {
+          "id": "t15-04",
+          "number": "15.4",
+          "nl": "Een formulier invullen",
+          "en": "Filling in a form",
+          "ready": true
+        },
+        {
+          "id": "t15-05",
+          "number": "15.5",
+          "nl": "Ik werkte, ik woonde",
+          "en": "The simple past of regular verbs",
+          "ready": true
+        },
+        {
+          "id": "t15-06",
+          "number": "15.6",
+          "nl": "De Belastingdienst",
+          "en": "Taxes and allowances (toeslagen)",
+          "ready": true
+        },
+        {
+          "id": "t15-07",
+          "number": "15.7",
+          "nl": "Bij de bank",
+          "en": "Banking: account, payments and fraud",
+          "ready": true
+        },
+        {
+          "id": "t15-08",
+          "number": "15.8",
+          "nl": "Ik ging, ik kwam, ik zag",
+          "en": "The simple past of irregular verbs",
+          "ready": true
+        },
+        {
+          "id": "t15-09",
+          "number": "15.9",
+          "nl": "Goed verzekerd",
+          "en": "Insurance: what's required and what's smart",
+          "ready": true
+        },
+        {
+          "id": "t15-10",
+          "number": "15.10",
+          "nl": "Naar de politie",
+          "en": "The police: 112, 0900-8844 and filing a report",
+          "ready": true
+        },
+        {
+          "id": "t15-11",
+          "number": "15.11",
+          "nl": "Die, dat, daar, hem, ze",
+          "en": "Words that point back",
+          "ready": true
+        },
+        {
+          "id": "t15-12",
+          "number": "15.12",
+          "nl": "Lange woorden lezen",
+          "en": "Reading long official words",
+          "ready": true
+        },
+        {
+          "id": "t15-13",
+          "number": "15.13",
+          "nl": "Luisteren: aan de balie",
+          "en": "Listening: at the counter",
+          "ready": true
+        },
+        {
+          "id": "so-15",
+          "number": "SO",
+          "nl": "SO Thema 15",
+          "en": "Quiz — everything from A2 Thema 15 (Agencies and money)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            15
+          ],
+          "questions": 15,
+          "pass": 0.5
+        },
+        {
+          "id": "toets-a2-2",
+          "number": "T2",
+          "nl": "Toets A2 · 2",
+          "en": "Test 2 of A2 — Thema 11 to 15",
+          "ready": true,
+          "kind": "toets",
+          "covers": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "questions": 25,
+          "pass": 0.72
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

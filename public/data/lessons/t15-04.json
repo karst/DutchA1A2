@@ -1,0 +1,354 @@
+{
+  "id": "t15-04",
+  "number": "15.4",
+  "nl": "Een formulier invullen",
+  "en": "Filling in a form",
+  "goals": [
+    "Understand form fields: voornamen, achternaam, geboortedatum, BSN …",
+    "Write dates and names the Dutch way",
+    "Know common instructions: aankruisen, doorhalen, ondertekenen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de voornamen",
+          "en": "the first names",
+          "say": "duh VOHR-naah-muh"
+        },
+        {
+          "nl": "de achternaam",
+          "en": "the last name",
+          "say": "duh AHKH-tur-naahm"
+        },
+        {
+          "nl": "de geboortedatum",
+          "en": "the date of birth",
+          "say": "duh khuh-BOHR-tuh-daah-tuhm"
+        },
+        {
+          "nl": "de geboorteplaats",
+          "en": "the place of birth",
+          "say": "duh khuh-BOHR-tuh-plaahts"
+        },
+        {
+          "nl": "de nationaliteit",
+          "en": "the nationality",
+          "say": "duh nah-shoh-nah-lee-TEIT"
+        },
+        {
+          "nl": "de burgerlijke staat",
+          "en": "the marital status",
+          "say": "duh BUHR-khur-luh-kuh STAAHT"
+        },
+        {
+          "nl": "gehuwd · ongehuwd",
+          "en": "married · unmarried",
+          "say": "khuh-HUUWT · ON-khuh-huuwt"
+        },
+        {
+          "nl": "aankruisen",
+          "en": "to tick (a box)",
+          "say": "AAHN-krow-suh"
+        },
+        {
+          "nl": "doorhalen wat niet van toepassing is",
+          "en": "cross out what doesn't apply",
+          "say": "DOHR-haah-luh vaht neet vahn TOO-pah-sing is"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "the signature",
+          "say": "duh HAHNT-tay-kuh-ning"
+        },
+        {
+          "nl": "in blokletters",
+          "en": "in capital letters",
+          "say": "in BLOK-let-turs"
+        },
+        {
+          "nl": "het tussenvoegsel",
+          "en": "the name prefix (van, de …)",
+          "say": "ut TUHS-sun-vookh-sul"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Formulieren in Nederland",
+      "en": "Forms in the Netherlands",
+      "paragraphs": [
+        "Date of birth: day–month–year (2.10): 12-04-1997 = April 12, 1997. Many forms want DD-MM-JJJJ (J = jaar).",
+        "Names: Dutch forms often have a separate box for the tussenvoegsel — van, de, van der: Jan van den Berg → voornaam Jan, tussenvoegsel van den, achternaam Berg. In alphabetical lists he's under B!",
+        "Voornamen = ALL your first names, as on your passport (Taylor Morgan, not just Taylor). Roepnaam = the name people call you.",
+        "Instructions: Kruis aan = tick. Doorhalen wat niet van toepassing is = cross out what doesn't apply (ja/nee). Invullen in blokletters = CAPITALS. Ondertekenen = sign."
+      ],
+      "examples": [
+        {
+          "nl": "Vul uw voornamen in zoals in uw paspoort.",
+          "en": "Fill in your first names as in your passport."
+        },
+        {
+          "nl": "Kruis aan wat van toepassing is.",
+          "en": "Tick what applies."
+        },
+        {
+          "nl": "Datum en handtekening",
+          "en": "Date and signature"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een formulier van de bibliotheek",
+      "en": "A library form",
+      "lines": [
+        {
+          "who": "formulier",
+          "nl": "Voornamen: TAYLOR MORGAN — Achternaam: BROOKS",
+          "en": "First names: TAYLOR MORGAN — Last name: BROOKS"
+        },
+        {
+          "who": "formulier",
+          "nl": "Geboortedatum: 12-04-1997 — Geboorteplaats: Columbus (VS)",
+          "en": "Date of birth: 04-12-1997 — Place of birth: Columbus (US)"
+        },
+        {
+          "who": "formulier",
+          "nl": "Adres: Van Lieflandlaan 8, 3571 AB Utrecht",
+          "en": "Address: Van Lieflandlaan 8, 3571 AB Utrecht"
+        },
+        {
+          "who": "formulier",
+          "nl": "Ik wil een abonnement: ☒ volwassene ☐ jongere (tot 18 jaar)",
+          "en": "I want a membership: ☒ adult ☐ youth (under 18)"
+        },
+        {
+          "who": "formulier",
+          "nl": "Nieuwsbrief per e-mail: ja / nee (doorhalen wat niet van toepassing is)",
+          "en": "Newsletter by e-mail: yes / no (cross out what doesn't apply)"
+        },
+        {
+          "who": "formulier",
+          "nl": "Datum: 20-01 — Handtekening: T. Brooks",
+          "en": "Date: 01-20 — Signature: T. Brooks"
+        }
+      ],
+      "instruction": "Made-up details (the postcode too)."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft twee voornamen.",
+          "a": true,
+          "en": "Taylor has two first names.",
+          "why": {
+            "nl": "Ja: Taylor Morgan.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor is geboren op 4 december.",
+          "a": false,
+          "en": "Taylor was born on December 4.",
+          "why": {
+            "nl": "Nee: 12-04 = 12 april.",
+            "en": "No: April 12."
+          }
+        },
+        {
+          "q": "Taylor kiest een abonnement voor jongeren.",
+          "a": false,
+          "en": "Taylor chooses a youth membership.",
+          "why": {
+            "nl": "Nee, volwassene is aangekruist.",
+            "en": "No, adult."
+          }
+        },
+        {
+          "q": "Je schrijft de naam in blokletters.",
+          "a": true,
+          "en": "You write the name in capitals.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat vul je in?",
+      "en": "What do you fill in?",
+      "items": [
+        {
+          "q": "Lisa van der Meer — achternaam (zonder tussenvoegsel):",
+          "options": [
+            "Meer",
+            "van der Meer",
+            "Lisa"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Tussenvoegsel apart: van der.",
+            "en": "Prefix separate."
+          }
+        },
+        {
+          "q": "Geboren op 3 juli 1990. Geboortedatum:",
+          "options": [
+            "03-07-1990",
+            "07-03-1990",
+            "1990-03-07"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag-maand-jaar.",
+            "en": "Day-month-year."
+          }
+        },
+        {
+          "q": "Burgerlijke staat — je bent getrouwd:",
+          "options": [
+            "gehuwd",
+            "ongehuwd",
+            "gescheiden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "getrouwd = gehuwd.",
+            "en": "married."
+          }
+        },
+        {
+          "q": "'Kruis aan' betekent:",
+          "options": [
+            "zet een kruisje (☒)",
+            "streep door",
+            "teken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aankruisen = tick (2.9).",
+            "en": "tick."
+          }
+        },
+        {
+          "q": "'Ondertekenen' betekent:",
+          "options": [
+            "je handtekening zetten",
+            "je naam in blokletters",
+            "de datum schrijven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sign.",
+            "en": "sign."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Kruisje, rondje, streep — dat leerde je in … (2.9)",
+          "options": [
+            "2.9",
+            "5.5",
+            "7.3"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "2.9 Kruisje, rondje, streep.",
+            "en": "2.9."
+          }
+        },
+        {
+          "q": "Ik schrijf me ___ bij de bibliotheek. (13.2)",
+          "options": [
+            "in",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zich inschrijven.",
+            "en": "in."
+          }
+        },
+        {
+          "q": "Wat is uw ___? (15.2: citizen number)",
+          "options": [
+            "BSN",
+            "btw",
+            "cao"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "burgerservicenummer.",
+            "en": "BSN."
+          }
+        },
+        {
+          "q": "Ik ben ___ in Columbus. (13.5: geboren)",
+          "options": [
+            "geboren",
+            "gebaard",
+            "geboorde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik ben geboren.",
+            "en": "I was born."
+          }
+        },
+        {
+          "q": "Ik wil een abonnement ___ boeken te lenen. (14.11)",
+          "options": [
+            "om",
+            "omdat",
+            "voor"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Spell your last name in Dutch.",
+          "nl": "Mijn achternaam is … : B-R-O-O-K-S."
+        },
+        {
+          "prompt": "Say your date of birth.",
+          "nl": "Ik ben geboren op …"
+        },
+        {
+          "prompt": "Ask where you have to sign.",
+          "nl": "Waar moet ik tekenen?"
+        }
+      ]
+    }
+  ]
+}

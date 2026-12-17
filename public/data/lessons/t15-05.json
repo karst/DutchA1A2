@@ -1,0 +1,372 @@
+{
+  "id": "t15-05",
+  "number": "15.5",
+  "nl": "Ik werkte, ik woonde",
+  "en": "The simple past of regular verbs",
+  "goals": [
+    "Make the simple past: stem + -te(n) or -de(n)",
+    "Use 't kofschip again to choose t or d",
+    "Know when Dutch uses the simple past (telling a story) vs. the perfect tense"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "De verleden tijd (regelmatig)",
+      "en": "The simple past (regular)",
+      "paragraphs": [
+        "Take the stem (ik-form) and add -te or -de. Plural: -ten or -den.",
+        "Which one? The same 't kofschip rule as the participle (11.11): if the stem ends in t, k, f, s, ch or p (the consonants in 't kofschip) → -te. Otherwise → -de. werk → werkte, maak → maakte, fiets → fietste; woon → woonde, speel → speelde, regel → regelde.",
+        "Careful with v/z verbs (3.11): verhuizen → stem verhuis but the infinitive has z → verhuisde (z isn't in 't kofschip). leven → leefde.",
+        "Stem already ends in t or d? Then you get double: wachten → wachtte, antwoorden → antwoordde (you hear just one).",
+        "When? In speech Dutch mostly uses the perfect tense (Ik heb gewerkt). The simple past is used to tell a story or describe how things were: Vroeger woonde ik in Ohio. Ik werkte toen in een café."
+      ],
+      "table": [
+        [
+          "",
+          "werken (k → -te)",
+          "wonen (n → -de)"
+        ],
+        [
+          "ik / jij / hij / zij / u",
+          "werkte",
+          "woonde"
+        ],
+        [
+          "wij / jullie / zij",
+          "werkten",
+          "woonden"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Vroeger woonde ik in Amerika.",
+          "en": "I used to live in America."
+        },
+        {
+          "nl": "Gisteren werkte ik tot zes uur.",
+          "en": "Yesterday I worked until six."
+        },
+        {
+          "nl": "We verhuisden in maart.",
+          "en": "We moved in March."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Vroeger en nu",
+      "en": "Then and now",
+      "lines": [
+        {
+          "nl": "Vroeger woonde ik in Columbus, Ohio. Ik werkte als ontwerper bij een groot bedrijf.",
+          "en": "I used to live in Columbus, Ohio. I worked as a designer at a big company."
+        },
+        {
+          "nl": "Ik reisde elke dag met de auto naar mijn werk. Dat duurde vijftig minuten!",
+          "en": "I traveled to work by car every day. That took fifty minutes!"
+        },
+        {
+          "nl": "In het weekend speelde ik basketbal en kookte ik met vrienden.",
+          "en": "On weekends I played basketball and cooked with friends."
+        },
+        {
+          "nl": "Toen ontmoette ik mijn partner. Twee jaar later verhuisden we naar Utrecht.",
+          "en": "Then I met my partner. Two years later we moved to Utrecht."
+        },
+        {
+          "nl": "Nu fiets ik in tien minuten naar mijn werk. Wat een verschil!",
+          "en": "Now I cycle to work in ten minutes. What a difference!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor woonde vroeger in Ohio.",
+          "a": true,
+          "en": "Taylor used to live in Ohio.",
+          "why": {
+            "nl": "Ja, in Columbus.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor ging met de fiets naar het werk in Amerika.",
+          "a": false,
+          "en": "Taylor cycled to work in America.",
+          "why": {
+            "nl": "Nee, met de auto.",
+            "en": "No, by car."
+          }
+        },
+        {
+          "q": "De reis duurde vijftig minuten.",
+          "a": true,
+          "en": "The trip took fifty minutes.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor speelde voetbal.",
+          "a": false,
+          "en": "Taylor played soccer.",
+          "why": {
+            "nl": "Nee, basketbal.",
+            "en": "No, basketball."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "-te of -de?",
+      "en": "-te or -de?",
+      "items": [
+        {
+          "q": "Ik maak___ eten. (maken)",
+          "options": [
+            "maakte",
+            "maakde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "k in 't kofschip → -te.",
+            "en": "k → -te."
+          }
+        },
+        {
+          "q": "Wij speel___ buiten. (spelen)",
+          "options": [
+            "speelden",
+            "speelten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "l niet in 't kofschip → -den.",
+            "en": "l → -den."
+          }
+        },
+        {
+          "q": "Hij fiets___ naar huis. (fietsen)",
+          "options": [
+            "fietste",
+            "fietsde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "s → -te.",
+            "en": "s → -te."
+          }
+        },
+        {
+          "q": "Ze verhuis___ in mei. (verhuizen)",
+          "options": [
+            "verhuisde",
+            "verhuiste"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Infinitief met z → -de.",
+            "en": "z → -de."
+          }
+        },
+        {
+          "q": "Ik wacht___ op de bus. (wachten)",
+          "options": [
+            "wachtte",
+            "wachte",
+            "wachtde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "t + te = tte.",
+            "en": "tte."
+          }
+        },
+        {
+          "q": "Jullie woon___ in Groningen. (wonen)",
+          "options": [
+            "woonden",
+            "woonten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "n → -den.",
+            "en": "n → -den."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Vroeger ___ ik in een café. (werken)",
+          "verb": "werken",
+          "a": [
+            "werkte"
+          ],
+          "en": "I used to work in a café.",
+          "why": {
+            "nl": "werk + te",
+            "en": "werk + te"
+          }
+        },
+        {
+          "q": "We ___ elke zaterdag tennis. (spelen)",
+          "verb": "spelen",
+          "a": [
+            "speelden"
+          ],
+          "en": "We played tennis every Saturday.",
+          "why": {
+            "nl": "speel + den",
+            "en": "speel + den"
+          }
+        },
+        {
+          "q": "Hij ___ me gisteren. (bellen)",
+          "verb": "bellen",
+          "a": [
+            "belde"
+          ],
+          "en": "He called me yesterday.",
+          "why": {
+            "nl": "bel + de",
+            "en": "bel + de"
+          }
+        },
+        {
+          "q": "Ze ___ vijf jaar in Spanje. (wonen)",
+          "verb": "wonen",
+          "a": [
+            "woonde"
+          ],
+          "en": "She lived in Spain for five years.",
+          "why": {
+            "nl": "woon + de",
+            "en": "woon + de"
+          }
+        },
+        {
+          "q": "Ik ___ de rekening. (betalen)",
+          "verb": "betalen",
+          "a": [
+            "betaalde"
+          ],
+          "en": "I paid the bill.",
+          "why": {
+            "nl": "betaal + de",
+            "en": "betaal + de"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb gewerkt = ik ___ (perfectum vs. verleden tijd)",
+          "options": [
+            "werkte",
+            "werkt",
+            "werken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Twee vormen voor het verleden.",
+            "en": "Two past forms."
+          }
+        },
+        {
+          "q": "'t kofschip: welke letters geven -t/-te? (11.11)",
+          "options": [
+            "t k f s ch p",
+            "b d g l m n"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'t kofschip.",
+            "en": "t k f s ch p."
+          }
+        },
+        {
+          "q": "v wordt f: leven → ik leef. Verleden tijd: (3.11)",
+          "options": [
+            "leefde",
+            "leefte",
+            "leevde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Infinitief met v → -de.",
+            "en": "-de."
+          }
+        },
+        {
+          "q": "Twee jaar ___ verhuisden we. (11.1: later)",
+          "options": [
+            "later",
+            "geleden",
+            "sinds"
+          ],
+          "a": 0,
+          "en": "Two years later we moved.",
+          "why": {
+            "nl": "later = later.",
+            "en": "later."
+          }
+        },
+        {
+          "q": "Nu fiets ik naar mijn werk, ___ dat is sneller. (14.6)",
+          "options": [
+            "want",
+            "omdat",
+            "dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone volgorde.",
+            "en": "want."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you used to live.",
+          "nl": "Vroeger woonde ik in …"
+        },
+        {
+          "prompt": "Say what work you used to do.",
+          "nl": "Vroeger werkte ik als …"
+        },
+        {
+          "prompt": "Say what you played as a child.",
+          "nl": "Als kind speelde ik …"
+        }
+      ]
+    }
+  ]
+}

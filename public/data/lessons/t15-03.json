@@ -1,0 +1,377 @@
+{
+  "id": "t15-03",
+  "number": "15.3",
+  "nl": "Een brief van een instantie",
+  "en": "Reading an official letter: a traffic fine",
+  "goals": [
+    "Find the key facts in an official letter: who, what, how much, before when",
+    "Know the parts: kenmerk, betalingskenmerk, datum, onderwerp",
+    "Know what to do if you disagree (in time!)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de afzender",
+          "en": "the sender",
+          "say": "duh AHF-zen-dur"
+        },
+        {
+          "nl": "het onderwerp",
+          "en": "the subject",
+          "say": "ut ON-dur-verp"
+        },
+        {
+          "nl": "het kenmerk",
+          "en": "the reference",
+          "say": "ut KEN-merk"
+        },
+        {
+          "nl": "het betalingskenmerk",
+          "en": "the payment reference",
+          "say": "ut buh-TAAH-lings-ken-merk"
+        },
+        {
+          "nl": "de boete",
+          "en": "the fine",
+          "say": "duh BOO-tuh"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "the violation",
+          "say": "duh oh-vur-TRAY-ding"
+        },
+        {
+          "nl": "de administratiekosten",
+          "en": "the administration fee",
+          "say": "duh aht-mee-nee-STRAAH-see-kos-tuh"
+        },
+        {
+          "nl": "de verhoging",
+          "en": "the increase",
+          "say": "duh vur-HOH-khing"
+        },
+        {
+          "nl": "betalen vóór",
+          "en": "pay before",
+          "say": "buh-TAAH-luh VOHR"
+        },
+        {
+          "nl": "in beroep gaan",
+          "en": "to appeal",
+          "say": "in buh-ROOP khaahn"
+        },
+        {
+          "nl": "de betalingsregeling",
+          "en": "the payment plan",
+          "say": "duh buh-TAAH-lings-ray-khuh-ling"
+        },
+        {
+          "nl": "de aanmaning",
+          "en": "the reminder (demand)",
+          "say": "duh AAHN-maah-ning"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De brief (voorbeeld)",
+      "en": "The letter (example)",
+      "lines": [
+        {
+          "who": "brief",
+          "nl": "Afzender: Centraal Boetebureau (voorbeeld)",
+          "en": "Sender: Central Fines Office (example)"
+        },
+        {
+          "who": "brief",
+          "nl": "Onderwerp: verkeersboete — Datum: 3 maart",
+          "en": "Subject: traffic fine — Date: March 3"
+        },
+        {
+          "who": "brief",
+          "nl": "Overtreding: fietsen zonder licht, op 12 februari om 22.40 uur, Groningen.",
+          "en": "Violation: cycling without lights, on February 12 at 10:40 p.m., Groningen."
+        },
+        {
+          "who": "brief",
+          "nl": "Door u te betalen: € 74,00 (inclusief € 9,00 administratiekosten).",
+          "en": "Amount due: €74.00 (including €9.00 administration fee)."
+        },
+        {
+          "who": "brief",
+          "nl": "Betaal vóór 28 april op rekening NL00 BANK 0000 0000 00 met betalingskenmerk 1234 5678 9012 3456.",
+          "en": "Pay before April 28 to account NL00 BANK 0000 0000 00 with payment reference 1234 5678 9012 3456."
+        },
+        {
+          "who": "brief",
+          "nl": "Betaalt u niet op tijd? Dan wordt het bedrag hoger.",
+          "en": "Don't pay on time? Then the amount goes up."
+        },
+        {
+          "who": "brief",
+          "nl": "Niet eens met de boete? Betaal dan nog niet. Ga binnen zes weken in beroep bij de officier van justitie.",
+          "en": "Disagree with the fine? Then don't pay yet. Appeal to the public prosecutor within six weeks."
+        }
+      ],
+      "instruction": "A made-up example letter with fake numbers. The amount is invented — real fine amounts change every year."
+    },
+    {
+      "type": "info",
+      "title": "Zo lees je een officiële brief",
+      "en": "How to read an official letter",
+      "paragraphs": [
+        "Look for four things first: WHO sends it (afzender), WHAT it's about (onderwerp), HOW MUCH (bedrag), BEFORE WHEN (vóór … / uiterlijk …). Then: what do they want you to do?",
+        "Kenmerk = their reference for your case — mention it if you call or write. Betalingskenmerk = the number you MUST type with your bank transfer, otherwise they can't match your payment.",
+        "Real traffic fines come from the CJIB (Centraal Justitieel Incassobureau). Usually you have 8 weeks to pay. If you pay late, the law adds 50% (first reminder) and then 100% more (second reminder) — a € 100 fine can become € 300. Can't pay at once? Ask for a betalingsregeling (payment plan).",
+        "Disagree? You can appeal to the officier van justitie (public prosecutor) within 6 weeks of the date on the letter. During the appeal you don't have to pay yet. Do it in time!",
+        "Watch out for fake letters and e-mails: check the account and the sender, and log in via the official website yourself (15.2)."
+      ],
+      "examples": [
+        {
+          "nl": "Vóór welke datum moet ik betalen?",
+          "en": "Before what date do I have to pay?"
+        },
+        {
+          "nl": "Wat is het betalingskenmerk?",
+          "en": "What's the payment reference?"
+        },
+        {
+          "nl": "Ik ben het niet eens met de boete.",
+          "en": "I don't agree with the fine."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De boete is voor fietsen zonder licht.",
+          "a": true,
+          "en": "The fine is for cycling without lights.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De overtreding was 's middags.",
+          "a": false,
+          "en": "The violation was in the afternoon.",
+          "why": {
+            "nl": "Nee, om 22.40 uur: 's avonds.",
+            "en": "No, 10:40 p.m."
+          }
+        },
+        {
+          "q": "De administratiekosten zitten in het bedrag.",
+          "a": true,
+          "en": "The admin fee is included.",
+          "why": {
+            "nl": "Ja: inclusief € 9,00.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je moet betalen vóór 28 april.",
+          "a": true,
+          "en": "You must pay before April 28.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Als je in beroep gaat, moet je eerst betalen.",
+          "a": false,
+          "en": "If you appeal, you must pay first.",
+          "why": {
+            "nl": "Nee: betaal dan nog niet.",
+            "en": "No, don't pay yet."
+          }
+        },
+        {
+          "q": "Als je te laat betaalt, wordt de boete lager.",
+          "a": false,
+          "en": "If you pay late, the fine gets lower.",
+          "why": {
+            "nl": "Nee, hoger.",
+            "en": "No, higher."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het?",
+      "en": "What is it?",
+      "items": [
+        {
+          "q": "Het nummer dat je bij je betaling moet zetten:",
+          "options": [
+            "het betalingskenmerk",
+            "je BSN",
+            "je pincode"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "betalingskenmerk.",
+            "en": "payment reference."
+          }
+        },
+        {
+          "q": "Wie stuurt in het echt verkeersboetes?",
+          "options": [
+            "het CJIB",
+            "de gemeente",
+            "de RDW"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "CJIB.",
+            "en": "CJIB."
+          }
+        },
+        {
+          "q": "Een boete van € 100 niet betaald na twee aanmaningen. Hoeveel kan het worden?",
+          "options": [
+            "€ 300",
+            "€ 110",
+            "€ 100"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "+50%, daarna +100%.",
+            "en": "+50% then +100%."
+          }
+        },
+        {
+          "q": "Je kunt niet alles in één keer betalen. Je vraagt …",
+          "options": [
+            "een betalingsregeling",
+            "een aanmaning",
+            "een kenmerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "betalingsregeling.",
+            "en": "payment plan."
+          }
+        },
+        {
+          "q": "Binnen hoeveel weken ga je in beroep?",
+          "options": [
+            "6 weken",
+            "6 dagen",
+            "6 maanden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "6 weken.",
+            "en": "6 weeks."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "22.40 uur = … (6.15)",
+          "options": [
+            "10:40 p.m.",
+            "10:40 a.m.",
+            "8:40 p.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "22 = 10 's avonds.",
+            "en": "10:40 p.m."
+          }
+        },
+        {
+          "q": "Ik ben het niet eens, ___ betaal ik nog niet. (14.6)",
+          "options": [
+            "dus",
+            "maar",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus + inversie.",
+            "en": "dus."
+          }
+        },
+        {
+          "q": "Als je te laat betaalt, ___ de boete hoger. (14.8)",
+          "options": [
+            "wordt",
+            "de boete wordt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "€ 74,00 = … (4.10)",
+          "options": [
+            "vierenzeventig euro",
+            "zevenenveertig euro",
+            "zeventig euro vier"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "74.",
+            "en": "74."
+          }
+        },
+        {
+          "q": "De brief is ___ de gemeente. (7.12: from)",
+          "options": [
+            "van",
+            "voor",
+            "bij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "van = from.",
+            "en": "from."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask before what date you have to pay.",
+          "nl": "Vóór welke datum moet ik betalen?"
+        },
+        {
+          "prompt": "Say you don't agree with the fine.",
+          "nl": "Ik ben het niet eens met de boete."
+        },
+        {
+          "prompt": "Ask if you can pay in installments.",
+          "nl": "Kan ik een betalingsregeling krijgen?"
+        }
+      ]
+    }
+  ]
+}
