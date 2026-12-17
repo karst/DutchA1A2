@@ -1,0 +1,405 @@
+{
+  "id": "t13-06",
+  "number": "13.6",
+  "nl": "De zorgverzekering",
+  "en": "Health insurance: basisverzekering and eigen risico",
+  "goals": [
+    "Know that a basic health insurance is required for everyone who lives or works here",
+    "Understand premie, eigen risico and aanvullende verzekering",
+    "Compare it with health insurance in the US"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de zorgverzekering",
+          "en": "the health insurance",
+          "say": "duh ZORKH-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de zorgverzekeraar",
+          "en": "the health insurer",
+          "say": "duh ZORKH-vur-zay-kuh-raahr"
+        },
+        {
+          "nl": "de basisverzekering",
+          "en": "the basic insurance",
+          "say": "duh BAAH-sis-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de aanvullende verzekering",
+          "en": "the supplementary insurance",
+          "say": "duh AAHN-vuhl-lun-duh vur-zay-kuh-ring"
+        },
+        {
+          "nl": "de premie",
+          "en": "the premium",
+          "say": "duh PRAY-mee"
+        },
+        {
+          "nl": "het eigen risico",
+          "en": "the deductible",
+          "say": "ut EY-khun ree-ZEE-koh"
+        },
+        {
+          "nl": "vergoeden",
+          "en": "to reimburse · to cover",
+          "say": "vur-KHOO-duh"
+        },
+        {
+          "nl": "verplicht",
+          "en": "required",
+          "say": "vur-PLIKHT"
+        },
+        {
+          "nl": "de zorgtoeslag",
+          "en": "the health care allowance",
+          "say": "duh ZORKH-too-slahkh"
+        },
+        {
+          "nl": "de polis",
+          "en": "the policy",
+          "say": "duh POH-lis"
+        },
+        {
+          "nl": "overstappen",
+          "en": "to switch",
+          "say": "OH-vur-stahp-puh"
+        },
+        {
+          "nl": "de rekening",
+          "en": "the bill",
+          "say": "duh RAY-kuh-ning"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Zo werkt het",
+      "en": "How it works",
+      "paragraphs": [
+        "Everyone who lives or works in the Netherlands must have a basisverzekering. If you start working here, you have to take one out within 4 months. You choose the insurer yourself; insurers must accept everyone for the basic package, and everyone with the same policy pays the same premium, whatever their age or health.",
+        "You pay a premie every month — also when you weren't sick. Low income? You can apply for zorgtoeslag (an allowance) from the Belastingdienst.",
+        "Eigen risico (deductible): adults pay the first part of their care costs themselves. The government sets the amount every year: € 385 in 2026, € 400 from 2027.",
+        "No eigen risico for: the huisarts and the huisartsenpost, midwife and maternity care, and some other care. Children under 18 are insured for free and pay no eigen risico.",
+        "Aanvullende verzekering (supplementary): optional, for things the basic package doesn't cover, like the dentist for adults (13.7) or extra physiotherapy.",
+        "Compared with the US: no network of 'in-network' plans through your employer — you buy your own policy, and you can switch insurer once a year (cancel before January 1, choose a new one before February 1)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik betaal elke maand premie.",
+          "en": "I pay a premium every month."
+        },
+        {
+          "nl": "De huisarts valt niet onder het eigen risico.",
+          "en": "The GP doesn't count toward the deductible."
+        },
+        {
+          "nl": "Wordt dit vergoed?",
+          "en": "Is this covered?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een vraag aan Romy",
+      "en": "A question for Romy",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Romy, ik heb een rekening gekregen van het ziekenhuis. € 230! Maar ik heb toch een zorgverzekering?",
+          "en": "Romy, I got a bill from the hospital. €230! But I have health insurance, right?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Dat is je eigen risico. Het eerste deel betaal je zelf.",
+          "en": "That's your deductible. You pay the first part yourself."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ook voor de huisarts?",
+          "en": "For the GP too?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Nee, de huisarts is gratis. Maar je bent bij de specialist geweest, en die valt er wel onder.",
+          "en": "No, the GP is free. But you went to the specialist, and that does count."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En als ik dit jaar nog een keer moet?",
+          "en": "And if I have to go again this year?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Dan betaal je nog maximaal het bedrag dat over is van je eigen risico. Daarna vergoedt je verzekeraar alles uit het basispakket.",
+          "en": "Then you pay at most what's left of your deductible. After that your insurer covers everything in the basic package."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Een basisverzekering is verplicht.",
+          "a": true,
+          "en": "Basic insurance is required.",
+          "why": {
+            "nl": "Ja, voor iedereen die hier woont of werkt.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Voor de huisarts betaal je eigen risico.",
+          "a": false,
+          "en": "You pay deductible for the GP.",
+          "why": {
+            "nl": "Nee, de huisarts valt er niet onder.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Kinderen onder de 18 betalen geen eigen risico.",
+          "a": true,
+          "en": "Children under 18 pay no deductible.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Een aanvullende verzekering is verplicht.",
+          "a": false,
+          "en": "Supplementary insurance is required.",
+          "why": {
+            "nl": "Nee, die is niet verplicht.",
+            "en": "No, optional."
+          }
+        },
+        {
+          "q": "Taylor betaalt de rekening omdat het eigen risico nog niet op is.",
+          "a": true,
+          "en": "Taylor pays the bill because the deductible isn't used up yet.",
+          "why": {
+            "nl": "Ja, het eerste deel betaal je zelf.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het verplichte eigen risico is in 2027 € 400.",
+          "a": true,
+          "en": "The mandatory deductible is €400 in 2027.",
+          "why": {
+            "nl": "Ja, vanaf 2027 € 400 (2026: € 385).",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Het bedrag dat je elke maand betaalt:",
+          "options": [
+            "de premie",
+            "het eigen risico",
+            "de polis"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "premie = monthly payment.",
+            "en": "premium."
+          }
+        },
+        {
+          "q": "Het deel van de zorgkosten dat je eerst zelf betaalt:",
+          "options": [
+            "het eigen risico",
+            "de premie",
+            "de toeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eigen risico = deductible.",
+            "en": "deductible."
+          }
+        },
+        {
+          "q": "Extra verzekering voor bijvoorbeeld de tandarts:",
+          "options": [
+            "aanvullende verzekering",
+            "basisverzekering",
+            "zorgtoeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aanvullend = extra.",
+            "en": "supplementary."
+          }
+        },
+        {
+          "q": "Geld van de Belastingdienst als je een laag inkomen hebt:",
+          "options": [
+            "zorgtoeslag",
+            "premie",
+            "eigen risico"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "toeslag = allowance.",
+            "en": "allowance."
+          }
+        },
+        {
+          "q": "Je wilt een andere verzekeraar. Je wilt …",
+          "options": [
+            "overstappen",
+            "opzeggen en niets nemen",
+            "vergoeden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "overstappen = switch (12.3).",
+            "en": "switch."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "wordt",
+            "dit",
+            "vergoed"
+          ],
+          "a": [
+            "Wordt dit vergoed?"
+          ],
+          "en": "Is this covered?"
+        },
+        {
+          "words": [
+            "ik",
+            "betaal",
+            "elke",
+            "maand",
+            "premie"
+          ],
+          "a": [
+            "Ik betaal elke maand premie."
+          ],
+          "en": "I pay a premium every month."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ bij de specialist geweest. (13.5)",
+          "options": [
+            "ben",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zijn → ben geweest.",
+            "en": "ben geweest."
+          }
+        },
+        {
+          "q": "Je ___ geen aanvullende verzekering te nemen. (12.2: hoeven)",
+          "options": [
+            "hoeft",
+            "moet",
+            "mag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hoeven + geen + te.",
+            "en": "hoeven."
+          }
+        },
+        {
+          "q": "€ 230 = … (3.10)",
+          "options": [
+            "tweehonderddertig euro",
+            "tweeëndertig euro",
+            "twaalfhonderddertig euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "230.",
+            "en": "230."
+          }
+        },
+        {
+          "q": "Ik stap ___ naar een andere verzekeraar. (12.3)",
+          "options": [
+            "over",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "overstappen.",
+            "en": "over."
+          }
+        },
+        {
+          "q": "Je hebt een verwijzing nodig voor … (13.1)",
+          "options": [
+            "de specialist",
+            "de huisarts",
+            "de apotheek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Specialist → verwijzing.",
+            "en": "Specialist."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if something is covered.",
+          "nl": "Wordt dit vergoed?"
+        },
+        {
+          "prompt": "Say you have a supplementary insurance for the dentist.",
+          "nl": "Ik heb een aanvullende verzekering voor de tandarts."
+        },
+        {
+          "prompt": "Say the GP is free.",
+          "nl": "De huisarts is gratis."
+        }
+      ]
+    }
+  ]
+}

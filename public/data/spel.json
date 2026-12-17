@@ -2169,6 +2169,101 @@
       "nl": "rustig",
       "en": "quiet",
       "lesson": "t12-12"
+    },
+    {
+      "nl": "inschrijven",
+      "en": "register",
+      "lesson": "t13-01"
+    },
+    {
+      "nl": "week",
+      "en": "week",
+      "lesson": "t13-01"
+    },
+    {
+      "nl": "keelpijn",
+      "en": "sore throat",
+      "lesson": "t13-01"
+    },
+    {
+      "nl": "voel",
+      "en": "feel",
+      "lesson": "t13-02"
+    },
+    {
+      "nl": "me",
+      "en": "myself",
+      "lesson": "t13-02",
+      "gloss": "me (myself)"
+    },
+    {
+      "nl": "maak",
+      "en": "make",
+      "lesson": "t13-02"
+    },
+    {
+      "nl": "zorgen",
+      "en": "worries",
+      "lesson": "t13-02"
+    },
+    {
+      "nl": "recept",
+      "en": "prescription",
+      "lesson": "t13-04"
+    },
+    {
+      "nl": "ophalen",
+      "en": "pick up",
+      "lesson": "t13-04"
+    },
+    {
+      "nl": "wordt",
+      "en": "is",
+      "lesson": "t13-06",
+      "gloss": "becomes (is)"
+    },
+    {
+      "nl": "vergoed",
+      "en": "covered",
+      "lesson": "t13-06",
+      "gloss": "reimbursed"
+    },
+    {
+      "nl": "gaatje",
+      "en": "cavity",
+      "lesson": "t13-07",
+      "gloss": "little hole"
+    },
+    {
+      "nl": "kies",
+      "en": "molar",
+      "lesson": "t13-07"
+    },
+    {
+      "nl": "omdat",
+      "en": "because",
+      "lesson": "t13-08"
+    },
+    {
+      "nl": "meld",
+      "en": "report",
+      "lesson": "t13-09",
+      "gloss": "report (call in)"
+    },
+    {
+      "nl": "enkel",
+      "en": "ankle",
+      "lesson": "t13-10"
+    },
+    {
+      "nl": "gezonder",
+      "en": "healthier",
+      "lesson": "t13-11"
+    },
+    {
+      "nl": "dan",
+      "en": "than",
+      "lesson": "t13-11"
     }
   ],
   "templates": [
@@ -3697,6 +3792,102 @@
       "nl": "Mijn buurt is rustig en gezellig.",
       "en": "My neighborhood is quiet and cozy.",
       "alt": []
+    },
+    {
+      "nl": "Ik wil me graag inschrijven.",
+      "en": "I would like to register.",
+      "alt": [
+        "I'd like to register."
+      ]
+    },
+    {
+      "nl": "Ik heb al een week keelpijn.",
+      "en": "I have had a sore throat for a week.",
+      "alt": [
+        "I've had a sore throat for a week."
+      ]
+    },
+    {
+      "nl": "Ik voel me niet lekker.",
+      "en": "I don't feel well.",
+      "alt": [
+        "I do not feel well.",
+        "I'm not feeling well."
+      ]
+    },
+    {
+      "nl": "Maak je geen zorgen.",
+      "en": "Don't worry.",
+      "alt": [
+        "Do not worry."
+      ]
+    },
+    {
+      "nl": "Ik kom een recept ophalen.",
+      "en": "I am here to pick up a prescription.",
+      "alt": [
+        "I'm here to pick up a prescription.",
+        "I come to pick up a prescription."
+      ]
+    },
+    {
+      "nl": "Ik ben naar de dokter gegaan.",
+      "en": "I went to the doctor.",
+      "alt": [
+        "I have been to the doctor.",
+        "I've gone to the doctor."
+      ]
+    },
+    {
+      "nl": "Ik ben thuis gebleven.",
+      "en": "I stayed home.",
+      "alt": [
+        "I stayed at home.",
+        "I have stayed home."
+      ]
+    },
+    {
+      "nl": "Wordt dit vergoed?",
+      "en": "Is this covered?",
+      "alt": [
+        "Is this reimbursed?"
+      ]
+    },
+    {
+      "nl": "Ik heb een gaatje in mijn kies.",
+      "en": "I have a cavity in my molar.",
+      "alt": [
+        "I have a cavity in my tooth."
+      ]
+    },
+    {
+      "nl": "Ik blijf thuis, omdat ik ziek ben.",
+      "en": "I am staying home because I am sick.",
+      "alt": [
+        "I'm staying home because I'm sick.",
+        "I stay home because I am sick."
+      ]
+    },
+    {
+      "nl": "Ik meld me ziek.",
+      "en": "I am calling in sick.",
+      "alt": [
+        "I'm calling in sick.",
+        "I call in sick."
+      ],
+      "note": "zich ziek melden is reflexive: ik meld me ziek."
+    },
+    {
+      "nl": "Mijn enkel doet pijn.",
+      "en": "My ankle hurts.",
+      "alt": []
+    },
+    {
+      "nl": "Fietsen is gezonder dan de bus.",
+      "en": "Cycling is healthier than the bus.",
+      "alt": [
+        "Biking is healthier than the bus."
+      ]
     }
   ],
   "profile": {

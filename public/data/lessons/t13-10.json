@@ -1,0 +1,372 @@
+{
+  "id": "t13-10",
+  "number": "13.10",
+  "nl": "Waar doet het pijn?",
+  "en": "The body and symptoms — more words",
+  "goals": [
+    "Name more body parts and symptoms",
+    "Describe pain: waar, hoe lang, hoe erg",
+    "Use pijn doen, last hebben van, -pijn words"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de schouder",
+          "en": "the shoulder",
+          "say": "duh SKHOW-dur"
+        },
+        {
+          "nl": "de pols",
+          "en": "the wrist",
+          "say": "duh POLS"
+        },
+        {
+          "nl": "de enkel",
+          "en": "the ankle",
+          "say": "duh EN-kul"
+        },
+        {
+          "nl": "de borst",
+          "en": "the chest",
+          "say": "duh BORST"
+        },
+        {
+          "nl": "de huid",
+          "en": "the skin",
+          "say": "duh HOWT"
+        },
+        {
+          "nl": "hoesten",
+          "en": "to cough",
+          "say": "HOOS-tuh"
+        },
+        {
+          "nl": "niezen",
+          "en": "to sneeze",
+          "say": "NEE-zuh"
+        },
+        {
+          "nl": "misselijk",
+          "en": "nauseous",
+          "say": "MIS-suh-luk"
+        },
+        {
+          "nl": "duizelig",
+          "en": "dizzy",
+          "say": "DOW-zuh-lukh"
+        },
+        {
+          "nl": "de uitslag",
+          "en": "the rash",
+          "say": "duh OWT-slahkh"
+        },
+        {
+          "nl": "verstuikt",
+          "en": "sprained",
+          "say": "vur-STOWKT"
+        },
+        {
+          "nl": "jeuken",
+          "en": "to itch",
+          "say": "YEU-kuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Pijn beschrijven",
+      "en": "Describing pain",
+      "paragraphs": [
+        "Three ways to say it hurts: Mijn enkel doet pijn. · Ik heb pijn in mijn enkel. · Ik heb last van mijn enkel (5.9).",
+        "Compounds with -pijn: hoofdpijn, keelpijn, buikpijn, rugpijn, kiespijn, oorpijn (all de-words; you say Ik heb hoofdpijn — no een!).",
+        "The doctor wants to know: Waar? (where) · Sinds wanneer? (since when) · Hoe erg, van 1 tot 10? (how bad) · Wordt het erger of beter?",
+        "Adjectives for how you feel (12.12 -ig/-lijk!): misselijk, duizelig, moe, benauwd (short of breath)."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb sinds gisteren pijn in mijn borst.",
+          "en": "I've had chest pain since yesterday."
+        },
+        {
+          "nl": "Mijn huid jeukt.",
+          "en": "My skin itches."
+        },
+        {
+          "nl": "Ik ben gevallen en mijn pols is dik.",
+          "en": "I fell and my wrist is swollen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Drie patiënten",
+      "en": "Three patients",
+      "lines": [
+        {
+          "who": "patiënt 1",
+          "nl": "Ik ben gisteren gevallen met de fiets. Mijn pols is dik en blauw en ik kan hem niet goed bewegen.",
+          "en": "I fell off my bike yesterday. My wrist is swollen and blue and I can't move it well."
+        },
+        {
+          "who": "patiënt 2",
+          "nl": "Ik hoest al twee weken en 's nachts ben ik soms benauwd.",
+          "en": "I've been coughing for two weeks and at night I'm sometimes short of breath."
+        },
+        {
+          "who": "patiënt 3",
+          "nl": "Ik heb rode uitslag op mijn armen. Het jeukt heel erg, vooral 's avonds.",
+          "en": "I have a red rash on my arms. It itches a lot, especially in the evening."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Patiënt 1 heeft een probleem met de pols.",
+          "a": true,
+          "en": "Patient 1 has a wrist problem.",
+          "why": {
+            "nl": "Ja, dik en blauw.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Patiënt 2 hoest sinds gisteren.",
+          "a": false,
+          "en": "Patient 2 has been coughing since yesterday.",
+          "why": {
+            "nl": "Nee, al twee weken.",
+            "en": "No, two weeks."
+          }
+        },
+        {
+          "q": "Patiënt 3 heeft uitslag op de benen.",
+          "a": false,
+          "en": "Patient 3 has a rash on the legs.",
+          "why": {
+            "nl": "Nee, op de armen.",
+            "en": "No, the arms."
+          }
+        },
+        {
+          "q": "De uitslag jeukt vooral 's ochtends.",
+          "a": false,
+          "en": "The rash itches mostly in the morning.",
+          "why": {
+            "nl": "Nee, vooral 's avonds.",
+            "en": "No, in the evening."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Je wilt overgeven. Je bent …",
+          "options": [
+            "misselijk",
+            "duizelig",
+            "benauwd"
+          ],
+          "a": 0,
+          "en": "You feel like throwing up.",
+          "why": {
+            "nl": "misselijk = nauseous.",
+            "en": "nauseous."
+          }
+        },
+        {
+          "q": "Alles draait. Je bent …",
+          "options": [
+            "duizelig",
+            "misselijk",
+            "moe"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "duizelig = dizzy.",
+            "en": "dizzy."
+          }
+        },
+        {
+          "q": "Je voet is verkeerd neergekomen. Je enkel is …",
+          "options": [
+            "verstuikt",
+            "verkouden",
+            "gevoelig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "verstuikt = sprained.",
+            "en": "sprained."
+          }
+        },
+        {
+          "q": "Ik heb ___ hoofdpijn.",
+          "options": [
+            "(niets)",
+            "een",
+            "de"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik heb hoofdpijn — zonder een (8.7).",
+            "en": "No article."
+          }
+        },
+        {
+          "q": "Mijn knie ___ pijn.",
+          "options": [
+            "doet",
+            "heeft",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pijn doen.",
+            "en": "doet pijn."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de schouder",
+          "the shoulder"
+        ],
+        [
+          "de pols",
+          "the wrist"
+        ],
+        [
+          "de enkel",
+          "the ankle"
+        ],
+        [
+          "de borst",
+          "the chest"
+        ],
+        [
+          "de huid",
+          "the skin"
+        ],
+        [
+          "hoesten",
+          "to cough"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Mijn ___ doet pijn. (5.1: between hand and shoulder)",
+          "options": [
+            "arm",
+            "been",
+            "nek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "arm.",
+            "en": "arm."
+          }
+        },
+        {
+          "q": "Ik ben gevallen = I … (13.5)",
+          "options": [
+            "fell",
+            "will fall",
+            "am falling"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "perfectum.",
+            "en": "past."
+          }
+        },
+        {
+          "q": "Ik heb ___ twee weken last van mijn rug. (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al + periode.",
+            "en": "al."
+          }
+        },
+        {
+          "q": "de schouder → twee … (12.10)",
+          "options": [
+            "schouders",
+            "schouderen",
+            "schouder's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er → -s.",
+            "en": "-s."
+          }
+        },
+        {
+          "q": "Ik voel ___ duizelig. (13.2)",
+          "options": [
+            "me",
+            "mij zelf",
+            "zich"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "me."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your wrist hurts.",
+          "nl": "Mijn pols doet pijn."
+        },
+        {
+          "prompt": "Say you've been coughing for a week.",
+          "nl": "Ik hoest al een week."
+        },
+        {
+          "prompt": "Say you feel nauseous and dizzy.",
+          "nl": "Ik ben misselijk en duizelig."
+        }
+      ]
+    }
+  ]
+}

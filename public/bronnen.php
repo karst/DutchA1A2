@@ -67,6 +67,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For A2 Thema 12: the maximum deposit (two months' basic rent since July 2023) and when it's paid back, the tenant's notice period (usually one month), reporting a move to the municipality (4 weeks before to 5 days after; BRP; fine up to €325), and waste sorting as done in the gemeente Groningen (pmd goes with the general waste and is sorted out later; kca separately).</span>
           </li>
           <li class="card">
+            <b class="title-medium">Rijksoverheid and Autoriteit Persoonsgegevens — health care and insurance</b>
+            <span class="body-medium"><a href="https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering" rel="noopener">eigen risico</a> · <a href="https://www.rijksoverheid.nl/wetten-en-regelingen/productbeschrijvingen/verzekeringsplicht-zorgverzekering" rel="noopener">insurance obligation</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/misverstanden-zorgverzekering" rel="noopener">common misunderstandings</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/eerstelijnszorg/huisartsenpost-spoedeisende-hulp" rel="noopener">huisartsenpost and ER</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/krijg-ik-tandartskosten-vergoed" rel="noopener">dentist costs</a> · <a href="https://zoek.officielebekendmakingen.nl/stcrt-2016-21703.pdf" rel="noopener">De zieke werknemer (AP)</a></span>
+            <span class="body-medium en">For A2 Thema 13: the required basic insurance (within 4 months when you start working here), the eigen risico (€ 385 in 2026, € 400 from 2027) and what it doesn't apply to, when to call 112, your GP or the huisartsenpost, why to call before going to the ER, what the basic insurance pays at the dentist for adults, and what an employer may ask when you call in sick.</span>
+          </li>
+          <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
             <span class="body-medium en">An in-person A1 course (2025). The review track "Herhaling" (H1–H5) goes over the same grammar topics as classes 1–5, with our own sentences and exercises.</span>
           </li>

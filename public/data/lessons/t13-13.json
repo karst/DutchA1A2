@@ -1,0 +1,334 @@
+{
+  "id": "t13-13",
+  "number": "13.13",
+  "nl": "Luisteren: bij de dokter",
+  "en": "Listening: a visit to the doctor",
+  "goals": [
+    "Follow a conversation with the doctor",
+    "Catch the advice: what to do, how long, when to come back",
+    "Review all of Thema 13"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het advies",
+          "en": "the advice",
+          "say": "ut aht-VEES"
+        },
+        {
+          "nl": "terugkomen",
+          "en": "to come back",
+          "say": "tuh-RUHKH-koh-muh"
+        },
+        {
+          "nl": "de pijnstiller",
+          "en": "the painkiller",
+          "say": "duh PEIN-stil-lur"
+        },
+        {
+          "nl": "rust nemen",
+          "en": "to rest",
+          "say": "RUHST nay-muh"
+        },
+        {
+          "nl": "ijs",
+          "en": "ice",
+          "say": "EIS"
+        },
+        {
+          "nl": "omhoog leggen",
+          "en": "to put up (raise)",
+          "say": "om-HOHKH lekh-khuh"
+        },
+        {
+          "nl": "de röntgenfoto",
+          "en": "the X-ray",
+          "say": "duh RUNT-khun-foh-toh"
+        },
+        {
+          "nl": "gebroken",
+          "en": "broken",
+          "say": "khuh-BROH-kuh"
+        },
+        {
+          "nl": "erger worden",
+          "en": "to get worse",
+          "say": "ER-khur vor-duh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de spreekkamer",
+      "en": "In the consulting room",
+      "lines": [
+        {
+          "who": "dokter Visser",
+          "nl": "Goedemorgen. Gaat u zitten. Wat kan ik voor u doen?",
+          "en": "Good morning. Please sit down. What can I do for you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik ben zaterdag verkeerd neergekomen bij het hardlopen. Mijn enkel is dik en het doet pijn als ik loop.",
+          "en": "I landed wrong while running on Saturday. My ankle is swollen and it hurts when I walk."
+        },
+        {
+          "who": "dokter Visser",
+          "nl": "Mag ik even kijken? … Kunt u uw voet zo bewegen?",
+          "en": "May I have a look? … Can you move your foot like this?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, maar het doet wel pijn.",
+          "en": "Yes, but it does hurt."
+        },
+        {
+          "who": "dokter Visser",
+          "nl": "Ik denk niet dat hij gebroken is. U heeft hem verstuikt. Een röntgenfoto is niet nodig.",
+          "en": "I don't think it's broken. You've sprained it. An X-ray isn't necessary."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Wat moet ik doen?",
+          "en": "What should I do?"
+        },
+        {
+          "who": "dokter Visser",
+          "nl": "Een paar dagen rustig aan doen en uw voet omhoog leggen. Twee weken niet hardlopen.",
+          "en": "Take it easy for a few days and put your foot up. No running for two weeks."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En als het niet beter wordt?",
+          "en": "And if it doesn't get better?"
+        },
+        {
+          "who": "dokter Visser",
+          "nl": "Wordt het erger, of loopt u over een week nog steeds slecht? Dan komt u terug.",
+          "en": "If it gets worse, or you're still walking badly in a week, come back."
+        }
+      ],
+      "instruction": "A made-up conversation for practice — not medical advice."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor is gevallen met de fiets.",
+          "a": false,
+          "en": "Taylor fell off the bike.",
+          "why": {
+            "nl": "Nee, bij het hardlopen.",
+            "en": "No, while running."
+          }
+        },
+        {
+          "q": "De enkel is gebroken.",
+          "a": false,
+          "en": "The ankle is broken.",
+          "why": {
+            "nl": "Nee, verstuikt.",
+            "en": "No, sprained."
+          }
+        },
+        {
+          "q": "Taylor krijgt een röntgenfoto.",
+          "a": false,
+          "en": "Taylor gets an X-ray.",
+          "why": {
+            "nl": "Nee, die is niet nodig.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Taylor mag twee weken niet hardlopen.",
+          "a": true,
+          "en": "Taylor may not run for two weeks.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Als het na een week niet beter is, komt Taylor terug.",
+          "a": true,
+          "en": "If it's not better after a week, Taylor comes back.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Mijn enkel is dik.",
+          "options": [
+            "Mijn enkel is dik.",
+            "Mijn enkel is dun.",
+            "Mijn knie is dik."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Ik denk niet dat hij gebroken is.",
+          "options": [
+            "Ik denk niet dat hij gebroken is.",
+            "Ik denk dat hij gebroken is.",
+            "Ik weet dat hij gebroken is."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Twee weken niet hardlopen.",
+          "options": [
+            "Twee weken niet hardlopen.",
+            "Twee weken wel hardlopen.",
+            "Twee dagen niet lopen."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Dan komt u terug.",
+          "options": [
+            "Dan komt u terug.",
+            "Dan belt u ons.",
+            "Dan gaat u naar huis."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 13",
+      "en": "Review of Theme 13",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Je hebt een verwijzing nodig voor … (13.1)",
+          "options": [
+            "de specialist",
+            "de huisarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Specialist → verwijzing.",
+            "en": "Specialist."
+          }
+        },
+        {
+          "q": "Zondagavond, je kind heeft hoge koorts. Je belt … (13.3)",
+          "options": [
+            "de huisartsenpost",
+            "112",
+            "de tandarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Avond/weekend → huisartsenpost.",
+            "en": "Out-of-hours GP."
+          }
+        },
+        {
+          "q": "Het verplichte eigen risico in 2027 is … (13.6)",
+          "options": [
+            "€ 400",
+            "€ 40",
+            "€ 4.000"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "€ 400 (2026: € 385).",
+            "en": "€400."
+          }
+        },
+        {
+          "q": "Ik ben thuis ___. (13.5)",
+          "options": [
+            "gebleven",
+            "geblijft",
+            "blijven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "blijven → gebleven.",
+            "en": "gebleven."
+          }
+        },
+        {
+          "q": "Ik kom niet, omdat ik ziek ___. (13.8)",
+          "options": [
+            "ben",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik ben, aan het eind.",
+            "en": "ben at the end."
+          }
+        },
+        {
+          "q": "Hij voelt ___ beter. (13.2)",
+          "options": [
+            "zich",
+            "hem",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hij → zich.",
+            "en": "zich."
+          }
+        },
+        {
+          "q": "Fietsen is ___ dan de auto. (13.11)",
+          "options": [
+            "gezonder",
+            "gezondst",
+            "meer gezond"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "-er."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Tell the doctor what happened to your ankle.",
+          "nl": "Ik ben verkeerd neergekomen en mijn enkel is dik."
+        },
+        {
+          "prompt": "Ask what you should do.",
+          "nl": "Wat moet ik doen?"
+        },
+        {
+          "prompt": "Ask when you should come back.",
+          "nl": "Wanneer moet ik terugkomen?"
+        }
+      ]
+    }
+  ]
+}

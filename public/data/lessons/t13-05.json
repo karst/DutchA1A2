@@ -1,0 +1,420 @@
+{
+  "id": "t13-05",
+  "number": "13.5",
+  "nl": "Ik ben naar de dokter geweest",
+  "en": "Perfect tense with hebben and zijn",
+  "goals": [
+    "Use the perfect tense with zijn for movement to a place and change: Ik ben gegaan, Hij is beter geworden",
+    "Use hebben for (almost) everything else",
+    "Learn some irregular past participles"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Hebben of zijn?",
+      "en": "Hebben or zijn?",
+      "paragraphs": [
+        "In 11.11 you learned the perfect tense with hebben: Ik heb gewerkt. Most verbs use hebben.",
+        "Some verbs use zijn: going somewhere (gaan, komen, fietsen/lopen + naar …), changing (worden, vallen, beginnen, sterven), and zijn + blijven themselves.",
+        "Many common verbs are irregular — learn the participle with the verb: gaan → gegaan, komen → gekomen, zijn → geweest, worden → geworden, blijven → gebleven, drinken → gedronken, eten → gegeten, nemen → genomen, slapen → geslapen, doen → gedaan.",
+        "Word order (11.5 rule!): the participle goes to the END: Ik ben gisteren naar de dokter gegaan."
+      ],
+      "table": [
+        [
+          "hulpwerkwoord",
+          "wanneer?",
+          "voorbeeld"
+        ],
+        [
+          "hebben",
+          "bijna altijd",
+          "Ik heb gewerkt. Ik heb thee gedronken."
+        ],
+        [
+          "zijn",
+          "beweging naar een plaats",
+          "Ik ben naar de dokter gegaan. Ze is naar huis gefietst."
+        ],
+        [
+          "zijn",
+          "verandering",
+          "Hij is ziek geworden. Ze is gevallen."
+        ],
+        [
+          "zijn",
+          "zijn en blijven",
+          "Ik ben thuis geweest. We zijn thuis gebleven."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik ben gisteren naar de huisarts gegaan.",
+          "en": "I went to the GP yesterday."
+        },
+        {
+          "nl": "Ik heb slecht geslapen.",
+          "en": "I slept badly."
+        },
+        {
+          "nl": "Ze is gelukkig snel beter geworden.",
+          "en": "Fortunately she got better quickly."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een berichtje aan een vriend",
+      "en": "A message to a friend",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Hoi Melle! Sorry dat ik niet ben gekomen gisteren.",
+          "en": "Hi Melle! Sorry I didn't come yesterday."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik ben ziek geworden: koorts en keelpijn. Ik ben de hele dag in bed gebleven.",
+          "en": "I got sick: fever and a sore throat. I stayed in bed all day."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Vanochtend ben ik naar de huisarts gegaan. Zij heeft in mijn keel gekeken.",
+          "en": "This morning I went to the GP. She looked in my throat."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Het is een virus, dus ik heb geen medicijnen gekregen. Ik moet veel drinken en rusten.",
+          "en": "It's a virus, so I didn't get any medicine. I have to drink a lot and rest."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik heb al twee liter thee gedronken, haha. Volgende week kom ik wel!",
+          "en": "I've already drunk two liters of tea, haha. I'll come next week!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor is gisteren naar Melle gekomen.",
+          "a": false,
+          "en": "Taylor came to Melle's yesterday.",
+          "why": {
+            "nl": "Nee, Taylor is niet gekomen.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Taylor is in bed gebleven.",
+          "a": true,
+          "en": "Taylor stayed in bed.",
+          "why": {
+            "nl": "Ja, de hele dag.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De huisarts heeft antibiotica gegeven.",
+          "a": false,
+          "en": "The GP gave antibiotics.",
+          "why": {
+            "nl": "Nee, geen medicijnen: het is een virus.",
+            "en": "No medicine."
+          }
+        },
+        {
+          "q": "Taylor heeft veel thee gedronken.",
+          "a": true,
+          "en": "Taylor drank a lot of tea.",
+          "why": {
+            "nl": "Ja, twee liter.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Heb of ben?",
+      "en": "Heb or ben?",
+      "items": [
+        {
+          "q": "Ik ___ naar de apotheek gefietst.",
+          "options": [
+            "ben",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Naar een plaats → zijn.",
+            "en": "To a place → zijn."
+          }
+        },
+        {
+          "q": "Ik ___ de hele dag gewerkt.",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werken → hebben.",
+            "en": "hebben."
+          }
+        },
+        {
+          "q": "Mijn zoon ___ ziek geworden.",
+          "options": [
+            "is",
+            "heeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "worden → zijn.",
+            "en": "zijn."
+          }
+        },
+        {
+          "q": "Wij ___ thuis gebleven.",
+          "options": [
+            "zijn",
+            "hebben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "blijven → zijn.",
+            "en": "zijn."
+          }
+        },
+        {
+          "q": "Ze ___ een tablet genomen.",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nemen → hebben.",
+            "en": "hebben."
+          }
+        },
+        {
+          "q": "___ je goed geslapen?",
+          "options": [
+            "Heb",
+            "Ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "slapen → hebben.",
+            "en": "hebben."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Het voltooid deelwoord",
+      "en": "The past participle",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ben naar de dokter ___. (gaan)",
+          "verb": "gaan",
+          "a": [
+            "gegaan"
+          ],
+          "en": "I went to the doctor.",
+          "why": {
+            "nl": "gaan → gegaan",
+            "en": "gaan → gegaan"
+          }
+        },
+        {
+          "q": "Hij is ziek ___. (worden)",
+          "verb": "worden",
+          "a": [
+            "geworden"
+          ],
+          "en": "He got sick.",
+          "why": {
+            "nl": "worden → geworden",
+            "en": "worden → geworden"
+          }
+        },
+        {
+          "q": "We hebben soep ___. (eten)",
+          "verb": "eten",
+          "a": [
+            "gegeten"
+          ],
+          "en": "We ate soup.",
+          "why": {
+            "nl": "eten → gegeten",
+            "en": "eten → gegeten"
+          }
+        },
+        {
+          "q": "Ik ben thuis ___. (blijven)",
+          "verb": "blijven",
+          "a": [
+            "gebleven"
+          ],
+          "en": "I stayed home.",
+          "why": {
+            "nl": "blijven → gebleven",
+            "en": "blijven → gebleven"
+          }
+        },
+        {
+          "q": "Heb je veel water ___? (drinken)",
+          "verb": "drinken",
+          "a": [
+            "gedronken"
+          ],
+          "en": "Did you drink a lot of water?",
+          "why": {
+            "nl": "drinken → gedronken",
+            "en": "drinken → gedronken"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ben",
+            "gisteren",
+            "naar",
+            "de",
+            "huisarts",
+            "gegaan"
+          ],
+          "a": [
+            "Ik ben gisteren naar de huisarts gegaan."
+          ],
+          "en": "I went to the GP yesterday."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "slecht",
+            "geslapen"
+          ],
+          "a": [
+            "Ik heb slecht geslapen."
+          ],
+          "en": "I slept badly."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb de hele dag ___. (11.11: werken)",
+          "options": [
+            "gewerkt",
+            "gewerkd",
+            "werkte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'t kofschip: k → -t.",
+            "en": "k → t."
+          }
+        },
+        {
+          "q": "Ik ___ hoofdpijn. (1.15)",
+          "options": [
+            "heb",
+            "ben",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik heb.",
+            "en": "ik heb."
+          }
+        },
+        {
+          "q": "Ik moet veel ___. (11.5)",
+          "options": [
+            "drinken",
+            "drink",
+            "gedronken"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "moet + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Ik heb ___ medicijnen gekregen. (8.9)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen + zelfstandig naamwoord.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "Sorry dat ik niet ben ___. (komen)",
+          "options": [
+            "gekomen",
+            "gekomt",
+            "komen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "komen → gekomen.",
+            "en": "gekomen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you went to the doctor yesterday.",
+          "nl": "Ik ben gisteren naar de dokter gegaan."
+        },
+        {
+          "prompt": "Say you stayed home.",
+          "nl": "Ik ben thuis gebleven."
+        },
+        {
+          "prompt": "Say what you ate yesterday.",
+          "nl": "Gisteren heb ik … gegeten."
+        }
+      ]
+    }
+  ]
+}

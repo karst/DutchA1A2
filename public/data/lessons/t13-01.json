@@ -1,0 +1,406 @@
+{
+  "id": "t13-01",
+  "number": "13.1",
+  "nl": "Een eigen huisarts",
+  "en": "Registering with a GP and making an appointment",
+  "goals": [
+    "Register with a huisarts (GP) in your neighborhood",
+    "Understand that the assistant asks questions first (triage)",
+    "Make an appointment and say what's wrong"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de huisarts",
+          "en": "the family doctor · GP",
+          "say": "duh HOWS-ahrts"
+        },
+        {
+          "nl": "de doktersassistent",
+          "en": "the doctor's assistant",
+          "say": "duh DOK-turs-ahs-sis-tent"
+        },
+        {
+          "nl": "de praktijk",
+          "en": "the practice",
+          "say": "duh prahk-TEIK"
+        },
+        {
+          "nl": "zich inschrijven bij",
+          "en": "to register with",
+          "say": "zikh IN-skhrey-vuh bey"
+        },
+        {
+          "nl": "het inschrijfformulier",
+          "en": "the registration form",
+          "say": "ut IN-skhreyf-for-muu-leer"
+        },
+        {
+          "nl": "de klacht",
+          "en": "the complaint · symptom",
+          "say": "duh KLAHKHT"
+        },
+        {
+          "nl": "Wat zijn uw klachten?",
+          "en": "What are your symptoms?",
+          "say": "VAHT zein uu KLAHKH-tuh"
+        },
+        {
+          "nl": "Sinds wanneer?",
+          "en": "Since when?",
+          "say": "SINTS vahn-AYR"
+        },
+        {
+          "nl": "het spreekuur",
+          "en": "the consulting hours",
+          "say": "ut SPRAYK-uur"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "the referral",
+          "say": "duh vur-VEI-zing"
+        },
+        {
+          "nl": "de specialist",
+          "en": "the specialist",
+          "say": "duh spay-shah-LIST"
+        },
+        {
+          "nl": "het ziekenhuis",
+          "en": "the hospital",
+          "say": "ut ZEE-kun-hows"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De huisarts in Nederland",
+      "en": "The GP in the Netherlands",
+      "paragraphs": [
+        "In the Netherlands you register with ONE huisarts near your home (often within about 15 minutes). New neighborhood (12.11)? Register with a new practice there. Some practices are full — then ask the next one.",
+        "The huisarts is your first stop for almost everything. You can't just walk into a hospital specialist: you need a verwijzing (referral) from your GP. That's different from the US, where you often pick a specialist yourself.",
+        "When you call, the doktersassistent asks about your symptoms first. That's normal (triage): they decide if you need an appointment today, later, or just advice on the phone.",
+        "A visit to the huisarts doesn't count toward your eigen risico (deductible) — more about that in 13.6."
+      ],
+      "examples": [
+        {
+          "nl": "Ik wil me graag inschrijven bij deze praktijk.",
+          "en": "I'd like to register with this practice."
+        },
+        {
+          "nl": "Ik heb al drie dagen keelpijn.",
+          "en": "I've had a sore throat for three days."
+        },
+        {
+          "nl": "Kan ik vandaag nog komen?",
+          "en": "Can I still come today?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de telefoon met de praktijk",
+      "en": "On the phone with the practice",
+      "lines": [
+        {
+          "who": "Anouk",
+          "nl": "Huisartsenpraktijk De Linde, u spreekt met Anouk.",
+          "en": "De Linde GP practice, Anouk speaking."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goedemorgen, met Taylor Brooks. Ik ben nieuw in de buurt. Kan ik me bij jullie inschrijven?",
+          "en": "Good morning, Taylor Brooks. I'm new in the area. Can I register with you?"
+        },
+        {
+          "who": "Anouk",
+          "nl": "Ja, dat kan. U kunt het inschrijfformulier op onze website invullen. Neem bij uw eerste afspraak uw ID-kaart mee.",
+          "en": "Yes, you can. You can fill in the registration form on our website. Bring your ID card to your first appointment."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Prima. En ik wil ook graag een afspraak maken. Ik heb al een week last van mijn rug.",
+          "en": "Fine. And I'd also like to make an appointment. My back has been bothering me for a week."
+        },
+        {
+          "who": "Anouk",
+          "nl": "Wat zijn uw klachten precies? Heeft u veel pijn?",
+          "en": "What exactly are your symptoms? Are you in a lot of pain?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Het doet pijn als ik lang zit. Ik kan wel gewoon lopen.",
+          "en": "It hurts when I sit for a long time. I can walk normally."
+        },
+        {
+          "who": "Anouk",
+          "nl": "Dan maak ik een afspraak voor donderdag om tien over half negen bij dokter Visser.",
+          "en": "Then I'll make an appointment for Thursday at twenty to nine with Dr. Visser."
+        }
+      ],
+      "instruction": "The practice and the people are made up."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor woont al lang in de buurt.",
+          "a": false,
+          "en": "Taylor has lived in the area for a long time.",
+          "why": {
+            "nl": "Nee, Taylor is nieuw in de buurt.",
+            "en": "No, Taylor is new."
+          }
+        },
+        {
+          "q": "Het inschrijfformulier staat op de website.",
+          "a": true,
+          "en": "The registration form is on the website.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft last van de rug.",
+          "a": true,
+          "en": "Taylor has back trouble.",
+          "why": {
+            "nl": "Ja, al een week.",
+            "en": "Yes, for a week."
+          }
+        },
+        {
+          "q": "Taylor kan niet lopen.",
+          "a": false,
+          "en": "Taylor can't walk.",
+          "why": {
+            "nl": "Nee, lopen gaat gewoon.",
+            "en": "No, walking is fine."
+          }
+        },
+        {
+          "q": "De afspraak is om 8:40.",
+          "a": true,
+          "en": "The appointment is at 8:40.",
+          "why": {
+            "nl": "Ja, tien over half negen = 8:40.",
+            "en": "Yes: 8:40 a.m."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je wilt een nieuwe huisarts.",
+          "options": [
+            "Kan ik me bij jullie inschrijven?",
+            "Kan ik een recept halen?",
+            "Waar is het ziekenhuis?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "inschrijven = register.",
+            "en": "register."
+          }
+        },
+        {
+          "q": "De assistent vraagt: Sinds wanneer heeft u dit?",
+          "options": [
+            "Sinds maandag.",
+            "Om tien uur.",
+            "Bij de apotheek."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Sinds wanneer → sinds + moment.",
+            "en": "since + moment."
+          }
+        },
+        {
+          "q": "Je wilt naar een specialist in het ziekenhuis. Wat heb je nodig?",
+          "options": [
+            "een verwijzing van de huisarts",
+            "een paspoort",
+            "een afspraak bij de tandarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst de huisarts, dan een verwijzing.",
+            "en": "Referral first."
+          }
+        },
+        {
+          "q": "Waarom vraagt de assistent naar je klachten?",
+          "options": [
+            "Ze bepaalt hoe snel je moet komen.",
+            "Ze is nieuwsgierig.",
+            "Ze wil je niet helpen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Triage: hoe snel is hulp nodig?",
+            "en": "Triage."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "me",
+            "graag",
+            "inschrijven"
+          ],
+          "a": [
+            "Ik wil me graag inschrijven."
+          ],
+          "en": "I'd like to register."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "al",
+            "een",
+            "week",
+            "last",
+            "van",
+            "mijn",
+            "rug"
+          ],
+          "a": [
+            "Ik heb al een week last van mijn rug."
+          ],
+          "en": "My back has been bothering me for a week."
+        },
+        {
+          "words": [
+            "kan",
+            "ik",
+            "vandaag",
+            "nog",
+            "komen"
+          ],
+          "a": [
+            "Kan ik vandaag nog komen?"
+          ],
+          "en": "Can I still come today?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb last ___ mijn knie. (5.9)",
+          "options": [
+            "van",
+            "met",
+            "op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "last hebben van.",
+            "en": "last van."
+          }
+        },
+        {
+          "q": "Tien over half negen = … (6.15)",
+          "options": [
+            "8:40",
+            "9:10",
+            "8:20"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "half negen + tien minuten = 8:40.",
+            "en": "8:30 + 10."
+          }
+        },
+        {
+          "q": "Ik heb ___ een week keelpijn. (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al + periode.",
+            "en": "al + period."
+          }
+        },
+        {
+          "q": "Je belt de praktijk. Je zegt: (11.13)",
+          "options": [
+            "Goedemorgen, met Taylor.",
+            "Hé, ik ben het."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "met + naam.",
+            "en": "met + name."
+          }
+        },
+        {
+          "q": "Ik heb een afspraak ___ donderdag. (7.10)",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "op + dag.",
+            "en": "op + day."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you can register with the practice.",
+          "nl": "Kan ik me bij jullie inschrijven?"
+        },
+        {
+          "prompt": "Say you've had a headache for two days.",
+          "nl": "Ik heb al twee dagen hoofdpijn."
+        },
+        {
+          "prompt": "Ask if you can still come today.",
+          "nl": "Kan ik vandaag nog komen?"
+        }
+      ]
+    }
+  ]
+}

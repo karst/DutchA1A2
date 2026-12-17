@@ -1,0 +1,422 @@
+{
+  "id": "t13-03",
+  "number": "13.3",
+  "nl": "Spoed!",
+  "en": "Emergencies: 112, the huisartsenpost and the ER",
+  "goals": [
+    "Know when to call 112, your huisarts or the huisartsenpost",
+    "Give the key information on the phone: what, where, who",
+    "Know that the ER (SEH) usually needs a referral first"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de spoed",
+          "en": "the urgency · emergency",
+          "say": "duh SPOOT"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "the ambulance",
+          "say": "duh ahm-buu-LAHN-suh"
+        },
+        {
+          "nl": "de huisartsenpost",
+          "en": "the out-of-hours GP service",
+          "say": "duh hows-AHRT-suh-post"
+        },
+        {
+          "nl": "de spoedeisende hulp (SEH)",
+          "en": "the emergency room",
+          "say": "duh spoot-EY-sun-duh HUHLP"
+        },
+        {
+          "nl": "levensgevaarlijk",
+          "en": "life-threatening",
+          "say": "LAY-vuns-khuh-vaahr-luk"
+        },
+        {
+          "nl": "bewusteloos",
+          "en": "unconscious",
+          "say": "buh-VUHS-tuh-lohs"
+        },
+        {
+          "nl": "ademen",
+          "en": "to breathe",
+          "say": "AAH-duh-muh"
+        },
+        {
+          "nl": "bloeden",
+          "en": "to bleed",
+          "say": "BLOO-duh"
+        },
+        {
+          "nl": "gevallen",
+          "en": "fallen",
+          "say": "khuh-VAHL-luh"
+        },
+        {
+          "nl": "het ongeluk",
+          "en": "the accident",
+          "say": "ut ON-khuh-luhk"
+        },
+        {
+          "nl": "de EHBO",
+          "en": "first aid",
+          "say": "duh ay-haah-bay-OH",
+          "note": "Eerste Hulp Bij Ongelukken"
+        },
+        {
+          "nl": "Blijf aan de lijn.",
+          "en": "Stay on the line.",
+          "say": "BLEYF aahn duh LEYN"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wie bel je?",
+      "en": "Who do you call?",
+      "paragraphs": [
+        "112 is the emergency number for ambulance, police and fire (like 911 in the US). It works 24 hours a day.",
+        "Not life-threatening but it can't wait? On weekdays during office hours, call your own GP. In the evening, at night, on weekends and holidays: the huisartsenpost. You find its number on your GP's website or answering machine.",
+        "Don't go straight to the hospital's emergency room (SEH) — call the huisartsenpost first, except in a life-threatening situation. The huisartsenpost is free; the SEH counts toward your eigen risico (13.6), and without need or referral you may have to pay all of it yourself.",
+        "On the phone with 112, say: what happened (Er is een ongeluk), where (the address!), and how the person is (Hij ademt wel / Ze is bewusteloos). Then stay on the line."
+      ],
+      "table": [
+        [
+          "situatie",
+          "wie bel je?"
+        ],
+        [
+          "levensgevaar: iemand ademt niet, is bewusteloos, bloedt heel erg",
+          "112 (ambulance, politie, brandweer)"
+        ],
+        [
+          "dringend, maar niet levensgevaarlijk — op een werkdag overdag",
+          "je eigen huisarts"
+        ],
+        [
+          "dringend, 's avonds, 's nachts, in het weekend of op een feestdag",
+          "de huisartsenpost"
+        ],
+        [
+          "niet dringend",
+          "een gewone afspraak bij de huisarts"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Er is iemand gevallen en hij is bewusteloos.",
+          "en": "Someone fell and he's unconscious."
+        },
+        {
+          "nl": "Het adres is Van Lieflandlaan 8 in Utrecht.",
+          "en": "The address is Van Lieflandlaan 8 in Utrecht."
+        },
+        {
+          "nl": "Mijn kind heeft hoge koorts en het is zaterdag.",
+          "en": "My child has a high fever and it's Saturday."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Zaterdagavond",
+      "en": "Saturday evening",
+      "lines": [
+        {
+          "who": "assistent",
+          "nl": "Huisartsenpost, goedenavond. Wat is er aan de hand?",
+          "en": "Out-of-hours GP, good evening. What's the matter?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goedenavond. Mijn vriend heeft zich gesneden in zijn hand. Het bloedt veel.",
+          "en": "Good evening. My friend has cut his hand. It's bleeding a lot."
+        },
+        {
+          "who": "assistent",
+          "nl": "Is hij wakker en kan hij gewoon praten?",
+          "en": "Is he awake and can he talk normally?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, hij is wakker. Hij houdt een handdoek op de wond.",
+          "en": "Yes, he's awake. He's holding a towel on the wound."
+        },
+        {
+          "who": "assistent",
+          "nl": "Goed zo. Blijf drukken. Kunnen jullie over een half uur hier zijn? Dan kijkt de dokter ernaar.",
+          "en": "Good. Keep pressing. Can you be here in half an hour? Then the doctor will look at it."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, we komen meteen. Wat is het adres?",
+          "en": "Yes, we're coming right away. What's the address?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor belt 112.",
+          "a": false,
+          "en": "Taylor calls 112.",
+          "why": {
+            "nl": "Nee, de huisartsenpost: het is niet levensgevaarlijk.",
+            "en": "No, the out-of-hours GP."
+          }
+        },
+        {
+          "q": "De vriend heeft zich gesneden.",
+          "a": true,
+          "en": "The friend cut himself.",
+          "why": {
+            "nl": "Ja, in zijn hand.",
+            "en": "Yes, his hand."
+          }
+        },
+        {
+          "q": "De vriend is bewusteloos.",
+          "a": false,
+          "en": "The friend is unconscious.",
+          "why": {
+            "nl": "Nee, hij is wakker.",
+            "en": "No, he's awake."
+          }
+        },
+        {
+          "q": "Ze moeten naar de huisartsenpost komen.",
+          "a": true,
+          "en": "They have to come to the out-of-hours GP.",
+          "why": {
+            "nl": "Ja, over een half uur.",
+            "en": "Yes, in half an hour."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wie bel je?",
+      "en": "Who do you call?",
+      "items": [
+        {
+          "q": "Iemand ligt op straat en ademt niet.",
+          "options": [
+            "112",
+            "de huisartsenpost",
+            "de apotheek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Levensgevaar → 112.",
+            "en": "Life-threatening → 112."
+          }
+        },
+        {
+          "q": "Dinsdagochtend. Je hebt al drie dagen oorpijn.",
+          "options": [
+            "je huisarts",
+            "112",
+            "de SEH"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkdag, niet levensgevaarlijk → huisarts.",
+            "en": "Weekday → your GP."
+          }
+        },
+        {
+          "q": "Zondag. Je kind heeft hoge koorts en wordt niet beter.",
+          "options": [
+            "de huisartsenpost",
+            "je huisarts (de praktijk is dicht)",
+            "de tandarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Weekend + dringend → huisartsenpost.",
+            "en": "Weekend → huisartsenpost."
+          }
+        },
+        {
+          "q": "Er is brand in je keuken.",
+          "options": [
+            "112",
+            "de huisartsenpost",
+            "de verhuurder"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "112 = ook de brandweer.",
+            "en": "112 is also the fire brigade."
+          }
+        },
+        {
+          "q": "Moet je eerst bellen voordat je naar de SEH gaat (geen levensgevaar)?",
+          "options": [
+            "Ja, de huisarts of de huisartsenpost",
+            "Nee, gewoon gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst bellen, behalve bij levensgevaar.",
+            "en": "Call first."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "er",
+            "is",
+            "een",
+            "ongeluk",
+            "gebeurd"
+          ],
+          "a": [
+            "Er is een ongeluk gebeurd."
+          ],
+          "en": "There's been an accident."
+        },
+        {
+          "words": [
+            "hij",
+            "ademt",
+            "wel"
+          ],
+          "a": [
+            "Hij ademt wel."
+          ],
+          "en": "He is breathing."
+        },
+        {
+          "words": [
+            "het",
+            "adres",
+            "is",
+            "Lindestraat",
+            "vijf"
+          ],
+          "a": [
+            "Het adres is Lindestraat vijf."
+          ],
+          "en": "The address is Lindestraat five."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Hij heeft ___ gesneden. (13.2)",
+          "options": [
+            "zich",
+            "hem",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hij → zich.",
+            "en": "hij → zich."
+          }
+        },
+        {
+          "q": "Er ___ iemand gevallen. (13.5 preview)",
+          "options": [
+            "is",
+            "heeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vallen → is gevallen.",
+            "en": "is gevallen."
+          }
+        },
+        {
+          "q": "Blijf ___! (11.6)",
+          "options": [
+            "drukken",
+            "drukt",
+            "gedrukt"
+          ],
+          "a": 0,
+          "en": "Keep pressing!",
+          "why": {
+            "nl": "blijven + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "De praktijk is ___ in het weekend. (6.11)",
+          "options": [
+            "dicht",
+            "open",
+            "vol"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dicht = closed.",
+            "en": "closed."
+          }
+        },
+        {
+          "q": "Over een half uur = … (6.15)",
+          "options": [
+            "in 30 minutes",
+            "at half past",
+            "30 minutes ago"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "over + tijd = in.",
+            "en": "in."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say there's been an accident.",
+          "nl": "Er is een ongeluk gebeurd."
+        },
+        {
+          "prompt": "Give your address on the phone.",
+          "nl": "Het adres is …"
+        },
+        {
+          "prompt": "Say the person is awake but bleeding a lot.",
+          "nl": "Hij is wakker, maar hij bloedt veel."
+        }
+      ]
+    }
+  ]
+}

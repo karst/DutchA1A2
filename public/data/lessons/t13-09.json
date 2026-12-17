@@ -1,0 +1,439 @@
+{
+  "id": "t13-09",
+  "number": "13.9",
+  "nl": "Ik meld me ziek",
+  "en": "Calling in sick at work or school",
+  "goals": [
+    "Call in sick: zich ziek melden",
+    "Say how long you think you'll be away",
+    "Write a short sick message for school"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "zich ziek melden",
+          "en": "to call in sick",
+          "say": "zikh ZEEK mel-duh"
+        },
+        {
+          "nl": "zich beter melden",
+          "en": "to report back (well again)",
+          "say": "zikh BAY-tur mel-duh"
+        },
+        {
+          "nl": "de leidinggevende",
+          "en": "the manager · supervisor",
+          "say": "duh LEY-ding-khuh-vun-duh"
+        },
+        {
+          "nl": "de bedrijfsarts",
+          "en": "the company doctor",
+          "say": "duh buh-DREIFS-ahrts"
+        },
+        {
+          "nl": "verwachten",
+          "en": "to expect",
+          "say": "vur-VAHKH-tuh"
+        },
+        {
+          "nl": "waarschijnlijk",
+          "en": "probably",
+          "say": "vaahr-SKHEIN-luk"
+        },
+        {
+          "nl": "de mentor",
+          "en": "the class teacher · mentor",
+          "say": "duh MEN-tor"
+        },
+        {
+          "nl": "afwezig",
+          "en": "absent",
+          "say": "ahf-VAY-zukh"
+        },
+        {
+          "nl": "de dienst",
+          "en": "the shift",
+          "say": "duh DEENST"
+        },
+        {
+          "nl": "overnemen",
+          "en": "to take over",
+          "say": "OH-vur-nay-muh"
+        },
+        {
+          "nl": "beterschap!",
+          "en": "get well soon!",
+          "say": "BAY-tur-skhahp"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ziek melden in Nederland",
+      "en": "Calling in sick in the Netherlands",
+      "paragraphs": [
+        "Sick? Call your leidinggevende (manager) yourself, early in the morning, before your work starts — most employers want a phone call, not just an app. Follow the rules of your own company.",
+        "Your employer may ask how long you expect to be away and which work needs to be taken over — but not what is wrong with you. That's private (the Autoriteit Persoonsgegevens rules on sick employees). You may tell them yourself, but you don't have to. If you're sick longer, you talk to the bedrijfsarts (company doctor).",
+        "Better again? You meld je beter (report back).",
+        "For a child: parents call or message the school before classes start.",
+        "Remember (13.2): zich ziek melden is reflexive, and ziek comes before the verb at the end: Ik meld me ziek. Ik heb me ziek gemeld. Omdat ik me ziek meld …"
+      ],
+      "examples": [
+        {
+          "nl": "Ik wil me ziek melden.",
+          "en": "I'd like to call in sick."
+        },
+        {
+          "nl": "Ik verwacht dat ik morgen weer kom.",
+          "en": "I expect I'll be back tomorrow."
+        },
+        {
+          "nl": "Mijn zoon is ziek, hij komt vandaag niet naar school.",
+          "en": "My son is sick, he's not coming to school today."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Aan de telefoon",
+      "en": "On the phone",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Goedemorgen, met Taylor. Ik bel om me ziek te melden.",
+          "en": "Good morning, it's Taylor. I'm calling in sick."
+        },
+        {
+          "who": "leidinggevende",
+          "nl": "O, vervelend. Sterkte!",
+          "en": "Oh, that's a pity. Hang in there!"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dank je. Ik heb koorts en ik heb vannacht weinig geslapen.",
+          "en": "Thanks. I have a fever and I hardly slept last night."
+        },
+        {
+          "who": "leidinggevende",
+          "nl": "Hoe lang denk je dat je weg bent?",
+          "en": "How long do you think you'll be away?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Waarschijnlijk twee of drie dagen.",
+          "en": "Probably two or three days."
+        },
+        {
+          "who": "leidinggevende",
+          "nl": "Oké. Kan iemand je presentatie van donderdag overnemen?",
+          "en": "Okay. Can someone take over your Thursday presentation?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, Jeroen weet er alles van. Ik stuur hem de slides.",
+          "en": "Yes, Jeroen knows all about it. I'll send him the slides."
+        },
+        {
+          "who": "leidinggevende",
+          "nl": "Prima. Beterschap!",
+          "en": "Great. Get well soon!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een bericht aan school",
+      "en": "A message to school",
+      "lines": [
+        {
+          "nl": "Beste meneer De Groot,",
+          "en": "Dear Mr. De Groot,"
+        },
+        {
+          "nl": "Mijn dochter Lisa (groep 5) is vandaag ziek. Ze heeft buikpijn en koorts.",
+          "en": "My daughter Lisa (grade 3, 'groep 5') is sick today. She has a stomachache and a fever."
+        },
+        {
+          "nl": "Ze komt waarschijnlijk morgen weer naar school.",
+          "en": "She'll probably be back at school tomorrow."
+        },
+        {
+          "nl": "Met vriendelijke groet,",
+          "en": "Kind regards,"
+        },
+        {
+          "nl": "Nadia Bakker",
+          "en": "Nadia Bakker"
+        }
+      ],
+      "instruction": "Groep 5 in a Dutch primary school is about 8 years old — more about school in Thema 16."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor stuurt een appje naar de leidinggevende.",
+          "a": false,
+          "en": "Taylor sends a text to the manager.",
+          "why": {
+            "nl": "Nee, Taylor belt.",
+            "en": "No, Taylor calls."
+          }
+        },
+        {
+          "q": "Taylor vertelt zelf dat het koorts is.",
+          "a": true,
+          "en": "Taylor says it's a fever, without being asked.",
+          "why": {
+            "nl": "Ja. Dat mag, maar het hoeft niet.",
+            "en": "Yes — allowed, but not required."
+          }
+        },
+        {
+          "q": "Taylor is waarschijnlijk een week weg.",
+          "a": false,
+          "en": "Taylor will probably be away a week.",
+          "why": {
+            "nl": "Nee, twee of drie dagen.",
+            "en": "No, 2–3 days."
+          }
+        },
+        {
+          "q": "Jeroen neemt de presentatie over.",
+          "a": true,
+          "en": "Jeroen takes over the presentation.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Lisa heeft hoofdpijn.",
+          "a": false,
+          "en": "Lisa has a headache.",
+          "why": {
+            "nl": "Nee, buikpijn en koorts.",
+            "en": "No, stomachache and fever."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg of schrijf je?",
+      "en": "What do you say or write?",
+      "items": [
+        {
+          "q": "Je belt je werk. Je bent ziek.",
+          "options": [
+            "Ik wil me ziek melden.",
+            "Ik wil me beter melden.",
+            "Ik wil me inschrijven."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ziek melden.",
+            "en": "call in sick."
+          }
+        },
+        {
+          "q": "Je collega is ziek. Je zegt:",
+          "options": [
+            "Beterschap!",
+            "Gefeliciteerd!",
+            "Eet smakelijk!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Beterschap = get well.",
+            "en": "Get well soon."
+          }
+        },
+        {
+          "q": "Mag je werkgever vragen welke ziekte je hebt?",
+          "options": [
+            "Nee, dat is privé.",
+            "Ja, altijd."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nee. Wel: hoe lang je weg bent en welk werk iemand moet overnemen.",
+            "en": "No. Only how long and which work."
+          }
+        },
+        {
+          "q": "Wat mag je werkgever wel vragen?",
+          "options": [
+            "Hoe lang denk je dat je weg bent?",
+            "Wat zei de dokter?",
+            "Welke medicijnen neem je?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De verwachte duur mag hij vragen.",
+            "en": "Expected duration."
+          }
+        },
+        {
+          "q": "Je bent weer gezond en je gaat weer werken. Je …",
+          "options": [
+            "meldt je beter",
+            "meldt je ziek",
+            "schrijft je uit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "beter melden.",
+            "en": "report back."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ me vandaag ziek. (melden)",
+          "verb": "melden",
+          "a": [
+            "meld"
+          ],
+          "en": "I'm calling in sick today.",
+          "why": {
+            "nl": "ik meld (d blijft)",
+            "en": "ik meld."
+          }
+        },
+        {
+          "q": "Ik heb me gisteren ziek ___. (melden)",
+          "verb": "melden",
+          "a": [
+            "gemeld"
+          ],
+          "en": "I called in sick yesterday.",
+          "why": {
+            "nl": "ge + meld (geen extra d)",
+            "en": "gemeld."
+          }
+        },
+        {
+          "q": "Mijn collega ___ mijn werk ___. (overnemen)",
+          "verb": "overnemen",
+          "a": [
+            "neemt over"
+          ],
+          "en": "My colleague takes over my work.",
+          "why": {
+            "nl": "hij neemt … over",
+            "en": "neemt … over."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik bel, omdat ik ziek ___. (13.8)",
+          "options": [
+            "ben",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord aan het eind: ben.",
+            "en": "ben at the end."
+          }
+        },
+        {
+          "q": "Ik heb vannacht weinig ___. (13.5: slapen)",
+          "options": [
+            "geslapen",
+            "geslaapt",
+            "slapen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "slapen → geslapen.",
+            "en": "geslapen."
+          }
+        },
+        {
+          "q": "Met vriendelijke groet = … (11.10)",
+          "options": [
+            "Kind regards",
+            "See you soon",
+            "Love"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Formele afsluiting.",
+            "en": "Formal closing."
+          }
+        },
+        {
+          "q": "Ik ___ de slides naar Jeroen. (2.13)",
+          "options": [
+            "stuur",
+            "stuurt",
+            "sturen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik stuur.",
+            "en": "ik stuur."
+          }
+        },
+        {
+          "q": "Ze heeft ___. (5.9: pain in the stomach)",
+          "options": [
+            "buikpijn",
+            "rugpijn",
+            "keelpijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "buik = stomach.",
+            "en": "stomach."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Call in sick.",
+          "nl": "Goedemorgen, met … Ik wil me ziek melden."
+        },
+        {
+          "prompt": "Say you'll probably be back in two days.",
+          "nl": "Ik ben waarschijnlijk over twee dagen weer terug."
+        },
+        {
+          "prompt": "Wish a colleague a quick recovery.",
+          "nl": "Beterschap!"
+        }
+      ]
+    }
+  ]
+}

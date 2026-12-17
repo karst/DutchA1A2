@@ -1,0 +1,349 @@
+{
+  "id": "t13-08",
+  "number": "13.8",
+  "nl": "Omdat ik ziek ben",
+  "en": "Giving reasons: omdat + verb at the end (vs. want)",
+  "goals": [
+    "Use omdat: the verb goes to the END of the clause",
+    "Compare with want (5.13): normal word order",
+    "Start a sentence with Omdat …, then verb–subject"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Want of omdat?",
+      "en": "Want or omdat?",
+      "paragraphs": [
+        "Both mean 'because'. After want (5.13) the word order stays normal: ik ben ziek.",
+        "After omdat the verb jumps to the END: omdat ik ziek BEN. This is your first bijzin (subordinate clause) — you'll see the same rule with als (14.8) and dat (16.5).",
+        "Two verbs? Both at the end: omdat ik naar de dokter moet gaan. Separable verbs (11.3) join up again at the end: omdat ik vroeg opsta (not 'sta … op').",
+        "Start with Omdat …? Then the whole clause is place 1, and the main verb comes right after the comma (11.2): Omdat ik ziek ben, BLIJF ik thuis.",
+        "Waarom? (why?) is answered with omdat or want.",
+        "In the dialogue you'll see was, had and moest: the simple past of zijn, hebben and moeten (ik was ziek = I was sick). You'll learn the past tense properly in Thema 15."
+      ],
+      "table": [
+        [
+          "",
+          "zin 1",
+          "voegwoord",
+          "zin 2"
+        ],
+        [
+          "want",
+          "Ik blijf thuis,",
+          "want",
+          "ik ben ziek."
+        ],
+        [
+          "omdat",
+          "Ik blijf thuis,",
+          "omdat",
+          "ik ziek ben."
+        ],
+        [
+          "omdat eerst",
+          "Omdat ik ziek ben,",
+          "blijf ik thuis.",
+          ""
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik kom niet, omdat ik koorts heb.",
+          "en": "I'm not coming because I have a fever."
+        },
+        {
+          "nl": "Omdat het regent, neem ik de bus.",
+          "en": "Because it's raining, I'm taking the bus."
+        },
+        {
+          "nl": "Ze is moe, omdat ze slecht heeft geslapen.",
+          "en": "She's tired because she slept badly."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waarom?",
+      "en": "Why?",
+      "lines": [
+        {
+          "who": "docent",
+          "nl": "Waarom ben je gisteren niet naar de les gekomen?",
+          "en": "Why didn't you come to class yesterday?"
+        },
+        {
+          "who": "Priya",
+          "nl": "Omdat ik ziek was. Ik had hoge koorts.",
+          "en": "Because I was sick. I had a high fever."
+        },
+        {
+          "who": "docent",
+          "nl": "Gaat het nu beter?",
+          "en": "Is it better now?"
+        },
+        {
+          "who": "Priya",
+          "nl": "Ja, maar ik ben nog moe, omdat ik slecht heb geslapen.",
+          "en": "Yes, but I'm still tired because I slept badly."
+        },
+        {
+          "who": "docent",
+          "nl": "En jij, Taylor? Je was ook weg.",
+          "en": "And you, Taylor? You were away too."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik moest naar de tandarts, want ik had een gaatje.",
+          "en": "I had to go to the dentist, because I had a cavity."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Priya was ziek.",
+          "a": true,
+          "en": "Priya was sick.",
+          "why": {
+            "nl": "Ja, ze had hoge koorts.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Priya is moe omdat ze lang heeft gewerkt.",
+          "a": false,
+          "en": "Priya is tired because she worked long.",
+          "why": {
+            "nl": "Nee, omdat ze slecht heeft geslapen.",
+            "en": "No, she slept badly."
+          }
+        },
+        {
+          "q": "Taylor was bij de huisarts.",
+          "a": false,
+          "en": "Taylor was at the GP.",
+          "why": {
+            "nl": "Nee, bij de tandarts.",
+            "en": "No, the dentist."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik blijf thuis, omdat ik ziek ben.",
+            "Ik blijf thuis, omdat ik ben ziek."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "omdat → werkwoord aan het eind.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik blijf thuis, want ik ben ziek.",
+            "Ik blijf thuis, want ik ziek ben."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want → gewone volgorde.",
+            "en": "want: normal order."
+          }
+        },
+        {
+          "options": [
+            "Omdat het regent, ik neem de bus.",
+            "Omdat het regent, neem ik de bus."
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Na de bijzin: eerst het werkwoord.",
+            "en": "Verb first after the clause."
+          }
+        },
+        {
+          "options": [
+            "…, omdat ik naar de dokter moet.",
+            "…, omdat ik moet naar de dokter."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "moet aan het eind.",
+            "en": "moet at the end."
+          }
+        },
+        {
+          "options": [
+            "…, omdat ik om zes uur opsta.",
+            "…, omdat ik sta om zes uur op."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Scheidbaar werkwoord weer samen aan het eind.",
+            "en": "Separable verb rejoins at the end."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "kom",
+            "niet",
+            "omdat",
+            "ik",
+            "koorts",
+            "heb"
+          ],
+          "a": [
+            "Ik kom niet omdat ik koorts heb."
+          ],
+          "en": "I'm not coming because I have a fever."
+        },
+        {
+          "words": [
+            "omdat",
+            "het",
+            "regent",
+            "neem",
+            "ik",
+            "de",
+            "bus"
+          ],
+          "a": [
+            "Omdat het regent neem ik de bus."
+          ],
+          "en": "Because it's raining, I take the bus."
+        },
+        {
+          "words": [
+            "ze",
+            "is",
+            "moe",
+            "omdat",
+            "ze",
+            "slecht",
+            "heeft",
+            "geslapen"
+          ],
+          "a": [
+            "Ze is moe omdat ze slecht heeft geslapen.",
+            "Ze is moe omdat ze slecht geslapen heeft."
+          ],
+          "en": "She's tired because she slept badly."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Waarom ben je moe? — ___ ik slecht heb geslapen. (5.13 / 13.8)",
+          "options": [
+            "Omdat",
+            "Want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord aan het eind → omdat.",
+            "en": "omdat."
+          }
+        },
+        {
+          "q": "Ik meld ___ ziek. (13.2)",
+          "options": [
+            "me",
+            "zich",
+            "mij zelf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "ik → me."
+          }
+        },
+        {
+          "q": "Ik ___ naar de tandarts gegaan. (13.5)",
+          "options": [
+            "ben",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaan → ben.",
+            "en": "ben."
+          }
+        },
+        {
+          "q": "Morgen ___ ik naar school. (11.2)",
+          "options": [
+            "ga",
+            "ik ga"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Hoe voel je ___? (13.2)",
+          "options": [
+            "je",
+            "zich",
+            "jou"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "jij → je.",
+            "en": "je."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're staying home because you're sick (use omdat).",
+          "nl": "Ik blijf thuis, omdat ik ziek ben."
+        },
+        {
+          "prompt": "Say: Because it's raining, I'm taking the bus.",
+          "nl": "Omdat het regent, neem ik de bus."
+        },
+        {
+          "prompt": "Answer: Why are you tired?",
+          "nl": "Omdat ik slecht heb geslapen."
+        }
+      ]
+    }
+  ]
+}

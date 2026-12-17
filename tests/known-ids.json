@@ -156,7 +156,22 @@
   "t12-11",
   "t12-12",
   "t12-13",
-  "so-12"
+  "so-12",
+  "t13-01",
+  "t13-02",
+  "t13-03",
+  "t13-04",
+  "t13-05",
+  "t13-06",
+  "t13-07",
+  "t13-08",
+  "t13-09",
+  "t13-10",
+  "t13-11",
+  "t13-12",
+  "t13-13",
+  "so-13",
+  "toets-a2-1"
  ],
  "words": [
   "ik",
@@ -525,7 +540,25 @@
   "zetten",
   "verhuizing",
   "doorgegeven",
-  "rustig"
+  "rustig",
+  "inschrijven",
+  "week",
+  "keelpijn",
+  "voel",
+  "me",
+  "maak",
+  "zorgen",
+  "recept",
+  "ophalen",
+  "wordt",
+  "vergoed",
+  "gaatje",
+  "kies",
+  "omdat",
+  "meld",
+  "enkel",
+  "gezonder",
+  "dan"
  ],
  "milestones": [
   "badge-start",
@@ -552,6 +585,7 @@
   "badge-toets-a1-1",
   "a2",
   "badge-toets-a1-2",
-  "badge-examen-a1"
+  "badge-examen-a1",
+  "badge-toets-a2-1"
  ]
 }

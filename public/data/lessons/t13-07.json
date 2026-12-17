@@ -1,0 +1,390 @@
+{
+  "id": "t13-07",
+  "number": "13.7",
+  "nl": "Naar de tandarts",
+  "en": "The dentist: check-ups and costs",
+  "goals": [
+    "Make a dentist appointment and understand the check-up",
+    "Know that for adults most dental care isn't in the basic insurance",
+    "Describe tooth problems"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de tandarts",
+          "en": "the dentist",
+          "say": "duh TAHNT-ahrts"
+        },
+        {
+          "nl": "de controle",
+          "en": "the check-up",
+          "say": "duh kon-TROH-luh"
+        },
+        {
+          "nl": "de mondhygiënist",
+          "en": "the dental hygienist",
+          "say": "duh MONT-hee-khee-yay-nist"
+        },
+        {
+          "nl": "de vulling",
+          "en": "the filling",
+          "say": "duh VUHL-ling"
+        },
+        {
+          "nl": "het gaatje",
+          "en": "the cavity",
+          "say": "ut KHAAHT-yuh"
+        },
+        {
+          "nl": "de kies · de kiezen",
+          "en": "the molar · molars",
+          "say": "duh KEES"
+        },
+        {
+          "nl": "het tandvlees",
+          "en": "the gums",
+          "say": "ut TAHNT-vlays"
+        },
+        {
+          "nl": "gevoelig",
+          "en": "sensitive",
+          "say": "khuh-VOO-lukh"
+        },
+        {
+          "nl": "poetsen",
+          "en": "to brush",
+          "say": "POOT-suh"
+        },
+        {
+          "nl": "de verdoving",
+          "en": "the anesthetic",
+          "say": "duh vur-DOH-ving"
+        },
+        {
+          "nl": "de offerte",
+          "en": "the cost estimate · quote",
+          "say": "duh of-FER-tuh"
+        },
+        {
+          "nl": "halfjaarlijks",
+          "en": "every six months",
+          "say": "hahlf-YAAHR-luks"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Tandarts en verzekering",
+      "en": "Dentist and insurance",
+      "paragraphs": [
+        "Children under 18: most dental care is covered by the basic insurance.",
+        "Adults (18+): the basic insurance covers only a few things, such as dental surgery, X-rays and removable dentures. The regular check-up, cleaning and fillings are NOT in it. Many people take an aanvullende tandartsverzekering — what it pays differs per insurer.",
+        "Bigger treatment? Ask for an offerte (cost estimate) first, and check with your insurer what they pay.",
+        "Like the huisarts, you register with a dentist. Most people go for a check-up once or twice a year."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb een gaatje in mijn kies.",
+          "en": "I have a cavity in my molar."
+        },
+        {
+          "nl": "Mijn tandvlees bloedt als ik poets.",
+          "en": "My gums bleed when I brush."
+        },
+        {
+          "nl": "Hoeveel kost een vulling?",
+          "en": "How much does a filling cost?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In de stoel",
+      "en": "In the chair",
+      "lines": [
+        {
+          "who": "tandarts",
+          "nl": "Zo, doe uw mond maar wijd open. Heeft u ergens last van?",
+          "en": "Right, open your mouth wide. Is anything bothering you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, linksonder. Die kies is gevoelig als ik iets kouds drink.",
+          "en": "Yes, bottom left. That molar is sensitive when I drink something cold."
+        },
+        {
+          "who": "tandarts",
+          "nl": "Ik zie het: een klein gaatje. Dat maak ik vandaag dicht met een vulling.",
+          "en": "I see it: a small cavity. I'll fill it today."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Doet het pijn?",
+          "en": "Does it hurt?"
+        },
+        {
+          "who": "tandarts",
+          "nl": "Nee, u krijgt een verdoving. En uw tandvlees bloedt een beetje. Poetst u twee keer per dag?",
+          "en": "No, you'll get an anesthetic. And your gums are bleeding a bit. Do you brush twice a day?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Eh … meestal één keer.",
+          "en": "Uh … usually once."
+        },
+        {
+          "who": "tandarts",
+          "nl": "Twee keer is beter. Ik maak ook een afspraak bij de mondhygiënist voor u.",
+          "en": "Twice is better. I'll also make an appointment with the hygienist for you."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft last van een kies rechtsboven.",
+          "a": false,
+          "en": "Taylor has trouble with an upper-right molar.",
+          "why": {
+            "nl": "Nee, linksonder.",
+            "en": "No, bottom left."
+          }
+        },
+        {
+          "q": "Taylor krijgt vandaag een vulling.",
+          "a": true,
+          "en": "Taylor gets a filling today.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De vulling doet pijn.",
+          "a": false,
+          "en": "The filling hurts.",
+          "why": {
+            "nl": "Nee, Taylor krijgt een verdoving.",
+            "en": "No, anesthetic."
+          }
+        },
+        {
+          "q": "Taylor poetst twee keer per dag.",
+          "a": false,
+          "en": "Taylor brushes twice a day.",
+          "why": {
+            "nl": "Nee, meestal één keer.",
+            "en": "No, usually once."
+          }
+        },
+        {
+          "q": "Voor volwassenen zit de controle in de basisverzekering.",
+          "a": false,
+          "en": "For adults the check-up is in the basic insurance.",
+          "why": {
+            "nl": "Nee, alleen met een aanvullende verzekering.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Een gat in je tand heet een …",
+          "options": [
+            "gaatje",
+            "vulling",
+            "kies"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaatje = cavity.",
+            "en": "cavity."
+          }
+        },
+        {
+          "q": "Wat dekt de basisverzekering voor een volwassene?",
+          "options": [
+            "chirurgische hulp en röntgenfoto's",
+            "de halfjaarlijkse controle",
+            "elke vulling"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Alleen een paar dingen.",
+            "en": "Only a few things."
+          }
+        },
+        {
+          "q": "Een grote behandeling: wat vraag je eerst?",
+          "options": [
+            "een offerte",
+            "een recept",
+            "een verwijzing naar de apotheek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "offerte = estimate.",
+            "en": "estimate."
+          }
+        },
+        {
+          "q": "Je tandvlees bloedt. De tandarts stuurt je naar de …",
+          "options": [
+            "mondhygiënist",
+            "huisartsenpost",
+            "drogist"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mondhygiënist.",
+            "en": "hygienist."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "een",
+            "gaatje",
+            "in",
+            "mijn",
+            "kies"
+          ],
+          "a": [
+            "Ik heb een gaatje in mijn kies."
+          ],
+          "en": "I have a cavity in my molar."
+        },
+        {
+          "words": [
+            "hoeveel",
+            "kost",
+            "een",
+            "vulling"
+          ],
+          "a": [
+            "Hoeveel kost een vulling?"
+          ],
+          "en": "How much does a filling cost?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Au, mijn ___! (5.14)",
+          "options": [
+            "kies",
+            "knie",
+            "keel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kies = molar.",
+            "en": "molar."
+          }
+        },
+        {
+          "q": "Doe uw mond ___ open. (11.6)",
+          "options": [
+            "maar",
+            "geen",
+            "al"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "maar = softener.",
+            "en": "softener."
+          }
+        },
+        {
+          "q": "Ik poets ___ per dag. (7.2)",
+          "options": [
+            "twee keer",
+            "twee uur",
+            "twee dagen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "keer = times.",
+            "en": "times."
+          }
+        },
+        {
+          "q": "Wordt dit ___? (13.6)",
+          "options": [
+            "vergoed",
+            "vergoeden",
+            "vergoedt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "worden + vergoed.",
+            "en": "vergoed."
+          }
+        },
+        {
+          "q": "Ik ben ___ de tandarts geweest. (13.5)",
+          "options": [
+            "bij",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bij de tandarts.",
+            "en": "bij."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you have a cavity.",
+          "nl": "Ik heb een gaatje."
+        },
+        {
+          "prompt": "Say your molar is sensitive to cold.",
+          "nl": "Mijn kies is gevoelig voor kou."
+        },
+        {
+          "prompt": "Ask how much a treatment costs.",
+          "nl": "Hoeveel kost de behandeling?"
+        }
+      ]
+    }
+  ]
+}

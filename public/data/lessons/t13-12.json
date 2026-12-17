@@ -1,0 +1,310 @@
+{
+  "id": "t13-12",
+  "number": "13.12",
+  "nl": "HUISarts en ZIEkenhuis",
+  "en": "Stress in compound words",
+  "uitspraak": "klinkers",
+  "goals": [
+    "Find the stress in compound words: usually the FIRST part",
+    "Know the exceptions with be-, ge-, ver-, ont- inside a word",
+    "Read long health words without getting lost"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Klemtoon in samenstellingen",
+      "en": "Stress in compounds",
+      "paragraphs": [
+        "Dutch glues words together: huis + arts = huisarts. The stress goes on the FIRST part (you saw this in 11.8: SPORTschool).",
+        "Inside the parts the normal rules stay: be-, ge-, ver-, ont- are never stressed (11.8) — verZEKering, but as a compound: ZORGverzekering.",
+        "Long words get easier when you find the parts first: zorg|verzekeraar, spoed|eisende hulp, inschrijf|formulier.",
+        "Some exceptions put the stress at the end, often in place names or fixed words: burgeMEESter, AmsterDAM. Just learn those when you meet them."
+      ],
+      "table": [
+        [
+          "woord",
+          "delen",
+          "klemtoon"
+        ],
+        [
+          "huisarts",
+          "huis + arts",
+          "HUISarts"
+        ],
+        [
+          "ziekenhuis",
+          "zieken + huis",
+          "ZIEkenhuis"
+        ],
+        [
+          "tandarts",
+          "tand + arts",
+          "TANDarts"
+        ],
+        [
+          "zorgverzekering",
+          "zorg + verzekering",
+          "ZORGverzekering"
+        ],
+        [
+          "huisartsenpost",
+          "huisartsen + post",
+          "HUISartsenpost"
+        ],
+        [
+          "bijsluiter",
+          "bij + sluiter",
+          "BIJsluiter"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "huisarts",
+          "en": "GP"
+        },
+        {
+          "nl": "ziekenhuis",
+          "en": "hospital"
+        },
+        {
+          "nl": "tandarts",
+          "en": "dentist"
+        },
+        {
+          "nl": "zorgverzekering",
+          "en": "health insurance"
+        },
+        {
+          "nl": "huisartsenpost",
+          "en": "out-of-hours GP"
+        },
+        {
+          "nl": "bijsluiter",
+          "en": "leaflet"
+        },
+        {
+          "nl": "keelpijn",
+          "en": "sore throat"
+        },
+        {
+          "nl": "inschrijfformulier",
+          "en": "registration form"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar is de klemtoon?",
+      "en": "Where's the stress?",
+      "items": [
+        {
+          "q": "ziekenhuis",
+          "options": [
+            "ZIEkenhuis",
+            "zieKENhuis",
+            "ziekenHUIS"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerste deel: ZIEken.",
+            "en": "First part."
+          }
+        },
+        {
+          "q": "tandarts",
+          "options": [
+            "TANDarts",
+            "tandARTS"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "TAND + arts.",
+            "en": "First part."
+          }
+        },
+        {
+          "q": "verzekering",
+          "options": [
+            "VERzekering",
+            "verZEkering",
+            "verzeKEring"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "ver- krijgt geen klemtoon.",
+            "en": "ver- is unstressed."
+          }
+        },
+        {
+          "q": "zorgverzekering",
+          "options": [
+            "ZORGverzekering",
+            "zorgverZEkering"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Samenstelling: eerste deel.",
+            "en": "Compound: first part."
+          }
+        },
+        {
+          "q": "apotheek",
+          "options": [
+            "aPOtheek",
+            "apoTHEEK",
+            "Apotheek"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Uitzondering: apoTHEEK (geen samenstelling).",
+            "en": "Not a compound; stress at the end."
+          }
+        },
+        {
+          "q": "keelpijn",
+          "options": [
+            "KEELpijn",
+            "keelPIJN"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "KEEL + pijn.",
+            "en": "First part."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zijn de delen?",
+      "en": "What are the parts?",
+      "items": [
+        {
+          "q": "spoedeisende hulp",
+          "options": [
+            "spoed + eisende hulp",
+            "spoede + isende hulp"
+          ],
+          "a": 0,
+          "en": "emergency care (urgent + requiring + help)",
+          "why": {
+            "nl": "spoed = urgency.",
+            "en": "spoed."
+          }
+        },
+        {
+          "q": "inschrijfformulier",
+          "options": [
+            "inschrijf + formulier",
+            "in + schrijfform + ulier"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "inschrijven + formulier.",
+            "en": "register + form."
+          }
+        },
+        {
+          "q": "tandvlees",
+          "options": [
+            "tand + vlees",
+            "tandv + lees"
+          ],
+          "a": 0,
+          "en": "gums (tooth + flesh)",
+          "why": {
+            "nl": "tand + vlees.",
+            "en": "tooth + flesh."
+          }
+        },
+        {
+          "q": "leidinggevende",
+          "options": [
+            "leiding + gevende",
+            "leid + inggevende"
+          ],
+          "a": 0,
+          "en": "manager (leadership + giving)",
+          "why": {
+            "nl": "leiding + gevende.",
+            "en": "leiding."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "huisartsenpost",
+          "options": [
+            "huisartsenpost",
+            "huisartspraktijk",
+            "huisarts"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "zorgverzekeraar",
+          "options": [
+            "zorgverzekering",
+            "zorgverzekeraar",
+            "zorgtoeslag"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "bijsluiter",
+          "options": [
+            "bijsluiter",
+            "bijwerking",
+            "bijbaan"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "ziekenhuis",
+          "options": [
+            "ziekenhuis",
+            "ziek melden",
+            "zieke huis"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: I'm going to the hospital.",
+          "nl": "Ik ga naar het ziekenhuis."
+        },
+        {
+          "prompt": "Say: I'm calling the out-of-hours GP.",
+          "nl": "Ik bel de huisartsenpost."
+        },
+        {
+          "prompt": "Say: I have a supplementary health insurance.",
+          "nl": "Ik heb een aanvullende zorgverzekering."
+        }
+      ]
+    }
+  ]
+}

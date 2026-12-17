@@ -1,0 +1,433 @@
+{
+  "id": "t13-02",
+  "number": "13.2",
+  "nl": "Ik voel me niet lekker",
+  "en": "Reflexive verbs: zich voelen, zich vergissen, zich haasten",
+  "goals": [
+    "Use reflexive verbs with me, je, zich, ons, jullie, zich",
+    "Say how you feel: Ik voel me …",
+    "Know some common reflexive verbs"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Werkwoorden met zich",
+      "en": "Verbs with zich",
+      "paragraphs": [
+        "Some Dutch verbs need a little extra word that points back to the subject: Ik voel ME niet lekker. English does this only sometimes ('I hurt myself'); Dutch does it more.",
+        "You already know one from 8.6 and 12.11: zich inschrijven (Ik schrijf me in).",
+        "Common ones: zich voelen (to feel), zich vergissen (to be mistaken), zich haasten (to hurry), zich verslapen (to oversleep), zich aankleden (to get dressed), zich zorgen maken (to worry), zich ziek melden (to call in sick — 13.9).",
+        "Inversion (11.2): Vandaag voel ik me beter. In a question: Voel je je beter? (yes — je je!)"
+      ],
+      "table": [
+        [
+          "",
+          "zich voelen",
+          "zich haasten"
+        ],
+        [
+          "ik",
+          "voel me",
+          "haast me"
+        ],
+        [
+          "jij / je",
+          "voelt je",
+          "haast je"
+        ],
+        [
+          "u",
+          "voelt u (of zich)",
+          "haast u (of zich)"
+        ],
+        [
+          "hij / zij / het",
+          "voelt zich",
+          "haast zich"
+        ],
+        [
+          "wij",
+          "voelen ons",
+          "haasten ons"
+        ],
+        [
+          "jullie",
+          "voelen je",
+          "haasten je"
+        ],
+        [
+          "zij (mv.)",
+          "voelen zich",
+          "haasten zich"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik voel me niet lekker.",
+          "en": "I don't feel well."
+        },
+        {
+          "nl": "Sorry, ik vergis me.",
+          "en": "Sorry, I'm mistaken."
+        },
+        {
+          "nl": "Maak je geen zorgen.",
+          "en": "Don't worry."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een slechte ochtend",
+      "en": "A bad morning",
+      "lines": [
+        {
+          "who": "Jeroen",
+          "nl": "Hé, voel je je wel goed? Je ziet een beetje bleek.",
+          "en": "Hey, are you feeling okay? You look a bit pale."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Niet echt. Ik heb me verslapen, ik heb me gehaast en nu voel ik me duizelig.",
+          "en": "Not really. I overslept, I rushed, and now I feel dizzy."
+        },
+        {
+          "who": "Jeroen",
+          "nl": "Heb je wel ontbeten?",
+          "en": "Did you have breakfast?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee … geen tijd.",
+          "en": "No … no time."
+        },
+        {
+          "who": "Jeroen",
+          "nl": "Ga even zitten. Ik haal een kop thee en een broodje voor je.",
+          "en": "Sit down for a bit. I'll get you a cup of tea and a roll."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dank je. Maak je geen zorgen, het gaat zo wel weer.",
+          "en": "Thanks. Don't worry, it'll be fine in a minute."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor ziet bleek.",
+          "a": true,
+          "en": "Taylor looks pale.",
+          "why": {
+            "nl": "Ja, een beetje bleek.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor was vroeg wakker.",
+          "a": false,
+          "en": "Taylor woke up early.",
+          "why": {
+            "nl": "Nee, Taylor heeft zich verslapen.",
+            "en": "No, Taylor overslept."
+          }
+        },
+        {
+          "q": "Taylor heeft ontbeten.",
+          "a": false,
+          "en": "Taylor had breakfast.",
+          "why": {
+            "nl": "Nee, geen tijd.",
+            "en": "No time."
+          }
+        },
+        {
+          "q": "Jeroen haalt koffie.",
+          "a": false,
+          "en": "Jeroen gets coffee.",
+          "why": {
+            "nl": "Nee, thee en een broodje.",
+            "en": "No, tea and a roll."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Me, je, zich of ons?",
+      "en": "Me, je, zich or ons?",
+      "items": [
+        {
+          "q": "Ik voel ___ niet lekker.",
+          "options": [
+            "me",
+            "zich",
+            "je"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "ik → me."
+          }
+        },
+        {
+          "q": "Hij haast ___ naar het station.",
+          "options": [
+            "zich",
+            "hem",
+            "me"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hij → zich.",
+            "en": "hij → zich."
+          }
+        },
+        {
+          "q": "Wij vergissen ___ niet!",
+          "options": [
+            "ons",
+            "zich",
+            "onze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wij → ons.",
+            "en": "wij → ons."
+          }
+        },
+        {
+          "q": "Voel jij ___ beter?",
+          "options": [
+            "je",
+            "zich",
+            "jou"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "jij → je.",
+            "en": "jij → je."
+          }
+        },
+        {
+          "q": "Mijn ouders maken ___ zorgen.",
+          "options": [
+            "zich",
+            "hun",
+            "ons"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zij (mv.) → zich.",
+            "en": "they → zich."
+          }
+        },
+        {
+          "q": "Hoe voelt u ___?",
+          "options": [
+            "zich",
+            "me",
+            "ons"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "u → zich (of u).",
+            "en": "u → zich."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ me snel. (zich aankleden)",
+          "verb": "aankleden",
+          "a": [
+            "kleed aan"
+          ],
+          "en": "I get dressed quickly.",
+          "why": {
+            "nl": "Scheidbaar: ik kleed me … aan",
+            "en": "Separable too: kleed … aan."
+          }
+        },
+        {
+          "q": "Zij ___ zich vaak. (zich verslapen)",
+          "verb": "verslapen",
+          "a": [
+            "verslaapt"
+          ],
+          "en": "She often oversleeps.",
+          "why": {
+            "nl": "zij (enkelvoud) → verslaapt",
+            "en": "she → verslaapt"
+          }
+        },
+        {
+          "q": "Jullie ___ je. (zich vergissen)",
+          "verb": "vergissen",
+          "a": [
+            "vergissen"
+          ],
+          "en": "You're mistaken.",
+          "why": {
+            "nl": "jullie → vergissen",
+            "en": "jullie → vergissen"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "voel",
+            "me",
+            "niet",
+            "lekker"
+          ],
+          "a": [
+            "Ik voel me niet lekker."
+          ],
+          "en": "I don't feel well."
+        },
+        {
+          "words": [
+            "vandaag",
+            "voel",
+            "ik",
+            "me",
+            "beter"
+          ],
+          "a": [
+            "Vandaag voel ik me beter."
+          ],
+          "en": "Today I feel better."
+        },
+        {
+          "words": [
+            "maak",
+            "je",
+            "geen",
+            "zorgen"
+          ],
+          "a": [
+            "Maak je geen zorgen."
+          ],
+          "en": "Don't worry."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ga even ___. (11.6: imperative of zitten)",
+          "options": [
+            "zitten",
+            "zit",
+            "zat"
+          ],
+          "a": 0,
+          "en": "Sit down for a bit.",
+          "why": {
+            "nl": "Ga + heel werkwoord.",
+            "en": "Ga + infinitive."
+          }
+        },
+        {
+          "q": "Ik ___ hoofdpijn. (5.7)",
+          "options": [
+            "heb",
+            "ben",
+            "voel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hoofdpijn hebben.",
+            "en": "hebben."
+          }
+        },
+        {
+          "q": "Hoe gaat het? — ___ goed. (1.8)",
+          "options": [
+            "Niet zo",
+            "Geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet zo goed.",
+            "en": "not so good."
+          }
+        },
+        {
+          "q": "Ik schrijf ___ in bij de huisarts. (13.1)",
+          "options": [
+            "me",
+            "mij zelf",
+            "zich"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "ik → me."
+          }
+        },
+        {
+          "q": "Heb je ontbeten? — Nee, ___ tijd. (8.9)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen + zelfstandig naamwoord.",
+            "en": "geen + noun."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't feel well.",
+          "nl": "Ik voel me niet lekker."
+        },
+        {
+          "prompt": "Tell a friend not to worry.",
+          "nl": "Maak je geen zorgen."
+        },
+        {
+          "prompt": "Say you overslept.",
+          "nl": "Ik heb me verslapen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "t13-11",
+  "number": "13.11",
+  "nl": "Gezonder leven",
+  "en": "Healthy living — and comparing: gezond, gezonder, het gezondst",
+  "goals": [
+    "Talk about sleep, food, exercise and stress",
+    "Compare: -er (more) and -st (most)",
+    "Know a few irregular ones: goed–beter–best, veel–meer–meest"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "gezond",
+          "en": "healthy",
+          "say": "khuh-ZONT"
+        },
+        {
+          "nl": "ongezond",
+          "en": "unhealthy",
+          "say": "ON-khuh-zont"
+        },
+        {
+          "nl": "bewegen",
+          "en": "to move · exercise",
+          "say": "buh-VAY-khuh"
+        },
+        {
+          "nl": "de groente",
+          "en": "the vegetables",
+          "say": "duh KHROON-tuh"
+        },
+        {
+          "nl": "de suiker",
+          "en": "the sugar",
+          "say": "duh SOW-kur"
+        },
+        {
+          "nl": "de stress",
+          "en": "the stress",
+          "say": "duh STRES"
+        },
+        {
+          "nl": "ontspannen",
+          "en": "to relax",
+          "say": "ont-SPAHN-nuh"
+        },
+        {
+          "nl": "stoppen met roken",
+          "en": "to quit smoking",
+          "say": "STOP-puh met ROH-kuh"
+        },
+        {
+          "nl": "de stappen",
+          "en": "the steps",
+          "say": "duh STAHP-puh"
+        },
+        {
+          "nl": "vaker",
+          "en": "more often",
+          "say": "VAAH-kur"
+        },
+        {
+          "nl": "minder",
+          "en": "less",
+          "say": "MIN-dur"
+        },
+        {
+          "nl": "meer",
+          "en": "more",
+          "say": "MAYR"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vergelijken",
+      "en": "Comparing",
+      "paragraphs": [
+        "Comparative: add -er. Fietsen is gezonder dan autorijden (than = dan).",
+        "Superlative: het + -st. Water is het gezondst.",
+        "Spelling (12.10 rules): snel → sneller (short vowel: double l), laat → later (open syllable: one a).",
+        "Words ending in -r get -der: duur → duurder, ver → verder.",
+        "Irregular: goed → beter → best; veel → meer → meest; weinig → minder → minst."
+      ],
+      "table": [
+        [
+          "",
+          "+er (meer)",
+          "het … +st (meest)"
+        ],
+        [
+          "gezond",
+          "gezonder",
+          "het gezondst"
+        ],
+        [
+          "snel",
+          "sneller",
+          "het snelst"
+        ],
+        [
+          "lang",
+          "langer",
+          "het langst"
+        ],
+        [
+          "duur (r!)",
+          "duurder",
+          "het duurst"
+        ],
+        [
+          "goed",
+          "beter",
+          "het best"
+        ],
+        [
+          "veel",
+          "meer",
+          "het meest"
+        ],
+        [
+          "weinig",
+          "minder",
+          "het minst"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik wil gezonder eten.",
+          "en": "I want to eat healthier."
+        },
+        {
+          "nl": "Fietsen is beter dan de auto.",
+          "en": "Cycling is better than the car."
+        },
+        {
+          "nl": "Slapen is het belangrijkst.",
+          "en": "Sleeping is the most important."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Goede voornemens",
+      "en": "Good resolutions",
+      "lines": [
+        {
+          "who": "Romy",
+          "nl": "Wat zijn jouw goede voornemens voor het nieuwe jaar?",
+          "en": "What are your New Year's resolutions?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik wil meer bewegen. Ik zit te veel achter de computer.",
+          "en": "I want to exercise more. I sit behind the computer too much."
+        },
+        {
+          "who": "Romy",
+          "nl": "Ga vaker fietsen! Dat is gezonder en sneller dan de bus.",
+          "en": "Cycle more often! That's healthier and faster than the bus."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Klopt. En ik wil minder suiker eten en eerder naar bed.",
+          "en": "True. And I want to eat less sugar and go to bed earlier."
+        },
+        {
+          "who": "Romy",
+          "nl": "Slapen is het belangrijkst, zegt mijn huisarts altijd.",
+          "en": "Sleep is the most important thing, my GP always says."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En jij? Wat is jouw voornemen?",
+          "en": "And you? What's your resolution?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Ik stop met roken. Voor de derde keer, haha.",
+          "en": "I'm quitting smoking. For the third time, haha."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor wil meer bewegen.",
+          "a": true,
+          "en": "Taylor wants to exercise more.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Romy zegt: de bus is sneller dan de fiets.",
+          "a": false,
+          "en": "Romy says the bus is faster than the bike.",
+          "why": {
+            "nl": "Nee, fietsen is sneller.",
+            "en": "No, the bike."
+          }
+        },
+        {
+          "q": "Taylor wil meer suiker eten.",
+          "a": false,
+          "en": "Taylor wants to eat more sugar.",
+          "why": {
+            "nl": "Nee, minder suiker.",
+            "en": "No, less."
+          }
+        },
+        {
+          "q": "Romy stopt voor de eerste keer met roken.",
+          "a": false,
+          "en": "Romy quits smoking for the first time.",
+          "why": {
+            "nl": "Nee, voor de derde keer.",
+            "en": "No, the third time."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vorm past?",
+      "en": "Which form fits?",
+      "items": [
+        {
+          "q": "Fietsen is ___ dan autorijden. (gezond)",
+          "options": [
+            "gezonder",
+            "gezondst",
+            "gezond"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vergelijken met dan → -er.",
+            "en": "-er + dan."
+          }
+        },
+        {
+          "q": "Wat is ___? (goed)",
+          "options": [
+            "het best",
+            "het goedst",
+            "beter"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "goed → best.",
+            "en": "best."
+          }
+        },
+        {
+          "q": "Ik wil ___ bewegen. (veel)",
+          "options": [
+            "meer",
+            "veeler",
+            "meest"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "veel → meer.",
+            "en": "meer."
+          }
+        },
+        {
+          "q": "Deze tandarts is ___ dan mijn oude. (duur)",
+          "options": [
+            "duurder",
+            "duurer",
+            "duurst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-r → -der.",
+            "en": "-der."
+          }
+        },
+        {
+          "q": "Hij fietst het ___. (snel)",
+          "options": [
+            "snelst",
+            "snellst",
+            "sneller"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het snelst.",
+            "en": "snelst."
+          }
+        },
+        {
+          "q": "Ik eet ___ suiker dan vroeger. (weinig)",
+          "options": [
+            "minder",
+            "weiniger",
+            "minst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "weinig → minder.",
+            "en": "minder."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "wil",
+            "gezonder",
+            "eten"
+          ],
+          "a": [
+            "Ik wil gezonder eten."
+          ],
+          "en": "I want to eat healthier."
+        },
+        {
+          "words": [
+            "fietsen",
+            "is",
+            "beter",
+            "dan",
+            "de",
+            "auto"
+          ],
+          "a": [
+            "Fietsen is beter dan de auto."
+          ],
+          "en": "Cycling is better than the car."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik zit te veel ___ de computer. (12.8)",
+          "options": [
+            "achter",
+            "onder",
+            "tussen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "achter de computer.",
+            "en": "achter."
+          }
+        },
+        {
+          "q": "Ik ga ___ fietsen. (11.7)",
+          "options": [
+            "vaker",
+            "vaak er",
+            "meest"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vaker = more often.",
+            "en": "more often."
+          }
+        },
+        {
+          "q": "Ik wil ___ bed.",
+          "options": [
+            "eerder naar",
+            "vroeg in",
+            "laat op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eerder naar bed.",
+            "en": "earlier to bed."
+          }
+        },
+        {
+          "q": "Ik stop met roken, ___ het ongezond is. (13.8)",
+          "options": [
+            "omdat",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord aan het eind → omdat.",
+            "en": "omdat."
+          }
+        },
+        {
+          "q": "Gezellig, gezond, gezondheid: -heid maakt een … (12.12)",
+          "options": [
+            "zelfstandig naamwoord",
+            "werkwoord"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-heid = noun.",
+            "en": "noun."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you want to exercise more.",
+          "nl": "Ik wil meer bewegen."
+        },
+        {
+          "prompt": "Say cycling is healthier than the bus.",
+          "nl": "Fietsen is gezonder dan de bus."
+        },
+        {
+          "prompt": "Name your New Year's resolution.",
+          "nl": "Mijn voornemen is …"
+        }
+      ]
+    }
+  ]
+}

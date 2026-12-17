@@ -1,0 +1,436 @@
+{
+  "id": "t13-04",
+  "number": "13.4",
+  "nl": "Bij de apotheek",
+  "en": "At the pharmacy: prescriptions and the label",
+  "goals": [
+    "Pick up medicine with a recept (prescription)",
+    "Read the label: how often, when, how much",
+    "Know what a bijsluiter (leaflet) is"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de apotheek",
+          "en": "the pharmacy",
+          "say": "duh ah-poh-TAYK"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "the pharmacist",
+          "say": "duh ah-poh-TAY-kur"
+        },
+        {
+          "nl": "het recept",
+          "en": "the prescription",
+          "say": "ut ruh-SEPT"
+        },
+        {
+          "nl": "de bijsluiter",
+          "en": "the leaflet (in the box)",
+          "say": "duh BEY-slow-tur"
+        },
+        {
+          "nl": "het etiket",
+          "en": "the label",
+          "say": "ut ay-tee-KET"
+        },
+        {
+          "nl": "de tablet",
+          "en": "the tablet · pill",
+          "say": "duh tah-BLET"
+        },
+        {
+          "nl": "innemen",
+          "en": "to take (medicine)",
+          "say": "IN-nay-muh"
+        },
+        {
+          "nl": "voor het eten",
+          "en": "before meals",
+          "say": "vohr ut AY-tuh"
+        },
+        {
+          "nl": "na het eten",
+          "en": "after meals",
+          "say": "naah ut AY-tuh"
+        },
+        {
+          "nl": "de bijwerking",
+          "en": "the side effect",
+          "say": "duh BEY-ver-king"
+        },
+        {
+          "nl": "de drogist",
+          "en": "the drugstore",
+          "say": "duh droh-KHIST"
+        },
+        {
+          "nl": "zonder recept",
+          "en": "over the counter",
+          "say": "ZON-dur ruh-SEPT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Recept, etiket en bijsluiter",
+      "en": "Prescription, label and leaflet",
+      "paragraphs": [
+        "Medicine with a prescription (recept) you only get at the apotheek. The GP usually sends the prescription digitally — you just pick it up. Simple things like painkillers in small packs you can also buy without a prescription at the drogist or supermarket.",
+        "The pharmacy puts an etiket (label) on the box with YOUR instructions. Read it carefully: 3 × per dag 1 tablet = 1 tablet, 3 times a day.",
+        "In every box there's a bijsluiter: what the medicine is for, how to take it, side effects (bijwerkingen). Questions? Ask the apotheker — that's free.",
+        "This lesson is about reading Dutch, not medical advice. Always follow your own label and ask your doctor or pharmacist."
+      ],
+      "examples": [
+        {
+          "nl": "Ik kom een recept ophalen.",
+          "en": "I'm here to pick up a prescription."
+        },
+        {
+          "nl": "Hoe vaak moet ik dit innemen?",
+          "en": "How often do I have to take this?"
+        },
+        {
+          "nl": "Mag ik dit met alcohol gebruiken?",
+          "en": "Can I use this with alcohol?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het etiket",
+      "en": "The label",
+      "lines": [
+        {
+          "who": "etiket",
+          "nl": "Apotheek De Brug — Utrecht",
+          "en": "De Brug Pharmacy — Utrecht"
+        },
+        {
+          "who": "etiket",
+          "nl": "Voor: T. Brooks",
+          "en": "For: T. Brooks"
+        },
+        {
+          "who": "etiket",
+          "nl": "Rugzalf, 1 tube",
+          "en": "Back ointment, 1 tube"
+        },
+        {
+          "who": "etiket",
+          "nl": "2 × per dag dun insmeren op de pijnlijke plek.",
+          "en": "Apply a thin layer to the painful spot twice a day."
+        },
+        {
+          "who": "etiket",
+          "nl": "Niet op een wond gebruiken. Na gebruik de handen wassen.",
+          "en": "Don't use on a wound. Wash your hands after use."
+        },
+        {
+          "who": "etiket",
+          "nl": "Lees voor gebruik de bijsluiter.",
+          "en": "Read the leaflet before use."
+        }
+      ],
+      "instruction": "A made-up label for practice. Always follow the label on your own medicine."
+    },
+    {
+      "type": "text",
+      "title": "Aan de balie",
+      "en": "At the counter",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Goedemiddag, ik kom een recept ophalen voor Brooks.",
+          "en": "Good afternoon, I'm here to pick up a prescription for Brooks."
+        },
+        {
+          "who": "apotheker",
+          "nl": "Wat is uw geboortedatum?",
+          "en": "What's your date of birth?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Twaalf april negentienhonderd zevenennegentig.",
+          "en": "April twelfth, nineteen ninety-seven."
+        },
+        {
+          "who": "apotheker",
+          "nl": "Alstublieft, een rugzalf. Twee keer per dag insmeren. Heeft u nog vragen?",
+          "en": "Here you are, a back ointment. Apply twice a day. Any questions?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, mag ik daarna gewoon douchen?",
+          "en": "Yes, can I shower normally afterwards?"
+        },
+        {
+          "who": "apotheker",
+          "nl": "Liever niet meteen. Wacht minstens een uur.",
+          "en": "Preferably not right away. Wait at least an hour."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor krijgt tabletten.",
+          "a": false,
+          "en": "Taylor gets tablets.",
+          "why": {
+            "nl": "Nee, een zalf.",
+            "en": "No, an ointment."
+          }
+        },
+        {
+          "q": "Taylor smeert de zalf twee keer per dag.",
+          "a": true,
+          "en": "Taylor applies it twice a day.",
+          "why": {
+            "nl": "Ja: 2 × per dag.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je mag de zalf op een wond doen.",
+          "a": false,
+          "en": "You may put it on a wound.",
+          "why": {
+            "nl": "Nee: niet op een wond gebruiken.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "De apotheker vraagt naar het adres.",
+          "a": false,
+          "en": "The pharmacist asks for the address.",
+          "why": {
+            "nl": "Nee, naar de geboortedatum.",
+            "en": "No, the date of birth."
+          }
+        },
+        {
+          "q": "Taylor mag meteen douchen.",
+          "a": false,
+          "en": "Taylor may shower right away.",
+          "why": {
+            "nl": "Nee, minstens een uur wachten.",
+            "en": "No, wait an hour."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het etiket?",
+      "en": "What does the label mean?",
+      "items": [
+        {
+          "q": "3 × per dag 1 tablet",
+          "options": [
+            "1 tablet, three times a day",
+            "3 tablets once a day",
+            "1 tablet every 3 days"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "3 × per dag = drie keer per dag.",
+            "en": "three times a day."
+          }
+        },
+        {
+          "q": "Innemen na het eten",
+          "options": [
+            "take after meals",
+            "take before meals",
+            "don't eat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "na = after.",
+            "en": "after."
+          }
+        },
+        {
+          "q": "Niet gebruiken met alcohol",
+          "options": [
+            "don't drink alcohol with it",
+            "take it with a drink",
+            "no water"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet met alcohol.",
+            "en": "No alcohol."
+          }
+        },
+        {
+          "q": "Waar staat informatie over bijwerkingen?",
+          "options": [
+            "in de bijsluiter",
+            "op de kassabon",
+            "in de agenda"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bijsluiter = leaflet.",
+            "en": "leaflet."
+          }
+        },
+        {
+          "q": "Medicijnen met een recept koop je …",
+          "options": [
+            "bij de apotheek",
+            "bij de drogist",
+            "in de supermarkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Met recept → apotheek.",
+            "en": "Prescription → pharmacy."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "kom",
+            "een",
+            "recept",
+            "ophalen"
+          ],
+          "a": [
+            "Ik kom een recept ophalen."
+          ],
+          "en": "I'm here to pick up a prescription."
+        },
+        {
+          "words": [
+            "hoe",
+            "vaak",
+            "moet",
+            "ik",
+            "dit",
+            "innemen"
+          ],
+          "a": [
+            "Hoe vaak moet ik dit innemen?"
+          ],
+          "en": "How often do I have to take this?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik kom een recept ___. (11.3: ophalen)",
+          "options": [
+            "ophalen",
+            "haal op",
+            "opgehaald"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kom + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "12-4-1997 = … (2.10, US)",
+          "options": [
+            "April 12, 1997",
+            "December 4, 1997",
+            "April 1997, the 4th"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag-maand-jaar.",
+            "en": "Day-month-year."
+          }
+        },
+        {
+          "q": "Medicijnen halen bij de … (5.12)",
+          "options": [
+            "apotheek",
+            "bakker",
+            "gemeente"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "apotheek.",
+            "en": "pharmacy."
+          }
+        },
+        {
+          "q": "___ keer per dag? (7.2)",
+          "options": [
+            "Hoe vaak",
+            "Hoe laat",
+            "Hoelang"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hoe vaak = how often.",
+            "en": "how often."
+          }
+        },
+        {
+          "q": "Wacht ___ een uur. (6.10)",
+          "options": [
+            "minstens",
+            "geleden",
+            "sinds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "minstens = at least.",
+            "en": "at least."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you've come to pick up a prescription.",
+          "nl": "Ik kom een recept ophalen."
+        },
+        {
+          "prompt": "Ask how often you have to take it.",
+          "nl": "Hoe vaak moet ik dit innemen?"
+        },
+        {
+          "prompt": "Ask if you can take it with food.",
+          "nl": "Mag ik dit met eten innemen?"
+        }
+      ]
+    }
+  ]
+}

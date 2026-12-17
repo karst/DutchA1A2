@@ -1236,6 +1236,133 @@
       ]
     },
     {
+      "id": 13,
+      "level": "A2",
+      "nl": "Gezondheid",
+      "en": "Health — the GP, emergencies, pharmacy, insurance, dentist, perfect tense with zijn, omdat, calling in sick, comparing",
+      "lessons": [
+        {
+          "id": "t13-01",
+          "number": "13.1",
+          "nl": "Een eigen huisarts",
+          "en": "Registering with a GP and making an appointment",
+          "ready": true
+        },
+        {
+          "id": "t13-02",
+          "number": "13.2",
+          "nl": "Ik voel me niet lekker",
+          "en": "Reflexive verbs: zich voelen, zich vergissen, zich haasten",
+          "ready": true
+        },
+        {
+          "id": "t13-03",
+          "number": "13.3",
+          "nl": "Spoed!",
+          "en": "Emergencies: 112, the huisartsenpost and the ER",
+          "ready": true
+        },
+        {
+          "id": "t13-04",
+          "number": "13.4",
+          "nl": "Bij de apotheek",
+          "en": "At the pharmacy: prescriptions and the label",
+          "ready": true
+        },
+        {
+          "id": "t13-05",
+          "number": "13.5",
+          "nl": "Ik ben naar de dokter geweest",
+          "en": "Perfect tense with hebben and zijn",
+          "ready": true
+        },
+        {
+          "id": "t13-06",
+          "number": "13.6",
+          "nl": "De zorgverzekering",
+          "en": "Health insurance: basisverzekering and eigen risico",
+          "ready": true
+        },
+        {
+          "id": "t13-07",
+          "number": "13.7",
+          "nl": "Naar de tandarts",
+          "en": "The dentist: check-ups and costs",
+          "ready": true
+        },
+        {
+          "id": "t13-08",
+          "number": "13.8",
+          "nl": "Omdat ik ziek ben",
+          "en": "Giving reasons: omdat + verb at the end (vs. want)",
+          "ready": true
+        },
+        {
+          "id": "t13-09",
+          "number": "13.9",
+          "nl": "Ik meld me ziek",
+          "en": "Calling in sick at work or school",
+          "ready": true
+        },
+        {
+          "id": "t13-10",
+          "number": "13.10",
+          "nl": "Waar doet het pijn?",
+          "en": "The body and symptoms — more words",
+          "ready": true
+        },
+        {
+          "id": "t13-11",
+          "number": "13.11",
+          "nl": "Gezonder leven",
+          "en": "Healthy living — and comparing: gezond, gezonder, het gezondst",
+          "ready": true
+        },
+        {
+          "id": "t13-12",
+          "number": "13.12",
+          "nl": "HUISarts en ZIEkenhuis",
+          "en": "Stress in compound words",
+          "ready": true
+        },
+        {
+          "id": "t13-13",
+          "number": "13.13",
+          "nl": "Luisteren: bij de dokter",
+          "en": "Listening: a visit to the doctor",
+          "ready": true
+        },
+        {
+          "id": "so-13",
+          "number": "SO",
+          "nl": "SO Thema 13",
+          "en": "Quiz — everything from A2 Thema 13 (Health)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            13
+          ],
+          "questions": 15,
+          "pass": 0.5
+        },
+        {
+          "id": "toets-a2-1",
+          "number": "T1",
+          "nl": "Toets A2 · 1",
+          "en": "Test 1 of A2 — Thema 11 to 13",
+          "ready": true,
+          "kind": "toets",
+          "covers": [
+            11,
+            12,
+            13
+          ],
+          "questions": 25,
+          "pass": 0.72
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",
