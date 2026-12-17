@@ -51,7 +51,7 @@
   const en = (text, cls = "") => el("span", { class: `en ${cls}`, text });
   const put = (node, ...kids) => node.append(...kids.filter(Boolean));   // append, skipping null
   const shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const audioBtn = (src, label) => el("button", { type: "button", class: "icon-btn icon-btn--tonal icon-btn--lg audio-btn state-layer", "data-audio": src,
+  const audioBtn = (src, label) => el("button", { type: "button", class: "icon-btn icon-btn--tonal audio-btn--native icon-btn--lg audio-btn state-layer", "data-audio": src,
     "aria-label": `Luister · Listen: ${label}`, title: "Luister · Listen" }, icon("volume_up", "icon icon--speaker"), icon("graphic_eq", "icon icon--eq"));
   const norm = (x) => x.toLowerCase().replace(/[.,!?¿]/g, "").replace(/\s+/g, " ").trim();
   // Same forgiving check as lesson.js: one slip in the middle of a word of 5+ letters is a typo, not wrong.

@@ -119,6 +119,17 @@ h1, h2, h3, p { margin: 0; }
 .audio-btn .icon--eq { display: none; }
 .audio-btn.is-playing .icon--speaker { display: none; }
 .audio-btn.is-playing .icon--eq { display: block; animation: eq-pulse .8s ease-in-out infinite alternate; }
+/* Every button that plays sound shares the Delft-blue (tertiary) family, so they read as one kind of button:
+   Dutch speaker = filled blue, English-accent "repeat after me" = light blue. Recording (mic) stays its own color. */
+.audio-btn--native { background: var(--md-sys-color-tertiary); color: var(--md-sys-color-on-tertiary); }
+.audio-btn--accent { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+/* A small copy of a button inside running text (instructions, legends) — instead of emojis */
+.btn-glyph {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; margin: 0 2px; vertical-align: -8px;
+  border-radius: var(--md-sys-shape-corner-full); flex: none;
+}
+.btn-glyph .icon { width: 18px; height: 18px; }
+.btn-glyph.audio-btn--record { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
 @keyframes eq-pulse { from { transform: scaleY(.7); } to { transform: scaleY(1.1); } }
 
 /* ---------- Top app bar ---------- */

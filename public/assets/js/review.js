@@ -62,7 +62,7 @@
       : DATA.updated ? `Gemeten · Measured: ${DATA.updated}. Alles verstuurd · Everything sent.` : "";
     const shown = ITEMS.filter((it) => effective(it) === filter);
     if (!shown.length) {
-      list.innerHTML = `<li class="review-empty body-large">${filter === "check" ? "Niets meer te controleren · Nothing left to check. 🎉" : "Leeg · Empty."}</li>`;
+      list.innerHTML = `<li class="review-empty body-large">${filter === "check" ? "Niets meer te controleren · Nothing left to check." : "Leeg · Empty."}</li>`;
       return;
     }
     list.innerHTML = shown.map((it) => {
