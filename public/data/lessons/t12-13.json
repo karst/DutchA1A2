@@ -200,16 +200,16 @@
       "instruction": "These come from earlier lessons. Can you still do them?",
       "items": [
         {
-          "q": "Waar gaat het lege pak melk heen? (12.6)",
+          "q": "Waar gaat een lege batterij heen? (12.6)",
           "options": [
-            "pmd (of restafval, verschilt per gemeente)",
-            "glasbak",
-            "textiel"
+            "kca",
+            "restafval",
+            "glasbak"
           ],
           "a": 0,
           "why": {
-            "nl": "Drankkarton → pmd.",
-            "en": "Drink carton → pmd."
+            "nl": "Batterij = klein chemisch afval.",
+            "en": "Small chemical waste."
           }
         },
         {

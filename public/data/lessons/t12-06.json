@@ -4,7 +4,7 @@
   "nl": "Afval scheiden",
   "en": "Sorting your trash",
   "goals": [
-    "Know the main kinds of waste: gft, papier, glas, pmd, textiel, restafval",
+    "Know the main kinds of waste: gft (bio), papier, glas, kca, textiel, restafval — and where pmd goes",
     "Read a simple waste calendar",
     "Use mogen/moeten for rules: Dat mag in de papierbak"
   ],
@@ -51,6 +51,12 @@
           "say": "ut OWT pah-PEER"
         },
         {
+          "nl": "het kca",
+          "en": "small chemical waste (batteries, paint …)",
+          "say": "ut kah-say-AH",
+          "note": "klein chemisch afval"
+        },
+        {
           "nl": "het textiel",
           "en": "textiles · old clothes",
           "say": "ut tek-STEEL"
@@ -83,7 +89,9 @@
       "title": "Wat gaat waar?",
       "en": "What goes where?",
       "paragraphs": [
-        "Every gemeente (municipality) has its own rules — even the colors of the bins differ. In some cities you put pmd simply in with the restafval, because a machine sorts it out later (e.g. parts of Den Haag). Check the website or app of your gemeente: the afvalkalender shows which bin is collected on which day.",
+        "Every gemeente (municipality) has its own rules — even the colors of the bins differ. This table follows the gemeente Groningen: you separate gft (people often say bio), paper, glass, kca and the rest.",
+        "pmd = plastic, metal packaging and drink cartons (pak melk, blikje). Some cities collect it separately. In Groningen it goes in with the restafval: a sorting factory takes it out later (nascheiding). Check the website or app of your gemeente — the afvalkalender also shows which bin is collected on which day.",
+        "kca = klein chemisch afval (small chemical waste): batteries, paint, spray cans, old medicine. It's dangerous for the environment, so it never goes in the restafval. Batteries can also go in the battery box at the supermarket.",
         "Bulky waste (grofvuil) like an old couch: bring it to the milieustraat (recycling center) or make an appointment to have it collected.",
         "Rules with mogen/moeten (11.5): Glas mag niet bij het restafval. Dozen moet je plat maken."
       ],
@@ -109,9 +117,9 @@
           "glasbak in de straat"
         ],
         [
-          "pmd",
-          "plastic flessen, blikjes, pakken melk",
-          "zak of container — verschilt per gemeente"
+          "kca (klein chemisch afval)",
+          "batterijen, verf, spuitbussen, oude medicijnen",
+          "kca-box of milieustraat — nooit bij het restafval"
         ],
         [
           "textiel",
@@ -120,7 +128,7 @@
         ],
         [
           "restafval",
-          "wat overblijft: luiers, stofzuigerzak",
+          "wat overblijft: luiers, kauwgom; in Groningen ook plastic, blik en pakken",
           "grijze container of ondergrondse container"
         ]
       ],
@@ -319,6 +327,34 @@
           "why": {
             "nl": "Luiers → restafval.",
             "en": "General waste."
+          }
+        },
+        {
+          "q": "een lege batterij",
+          "options": [
+            "kca",
+            "restafval",
+            "glasbak"
+          ],
+          "a": 0,
+          "en": "a dead battery",
+          "why": {
+            "nl": "Batterijen = klein chemisch afval.",
+            "en": "Small chemical waste."
+          }
+        },
+        {
+          "q": "een leeg pak melk, in Groningen",
+          "options": [
+            "restafval",
+            "papier",
+            "gft"
+          ],
+          "a": 0,
+          "en": "an empty milk carton, in Groningen",
+          "why": {
+            "nl": "In Groningen: pmd bij het restafval (nascheiding).",
+            "en": "In Groningen pmd goes with the rest."
           }
         }
       ]

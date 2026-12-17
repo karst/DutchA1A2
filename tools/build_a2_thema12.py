@@ -298,18 +298,21 @@ lessons["t12-05"] = dict(number="12.5", nl="Er is een bakker om de hoek", en="Er
 
 # ---------------------------------------------------------------- 12.6
 lessons["t12-06"] = dict(number="12.6", nl="Afval scheiden", en="Sorting your trash",
-  goals=["Know the main kinds of waste: gft, papier, glas, pmd, textiel, restafval", "Read a simple waste calendar", "Use mogen/moeten for rules: Dat mag in de papierbak"],
+  goals=["Know the main kinds of waste: gft (bio), papier, glas, kca, textiel, restafval — and where pmd goes", "Read a simple waste calendar", "Use mogen/moeten for rules: Dat mag in de papierbak"],
   sections=[
     vocab([V("het afval", "the trash · waste", "ut AH-fahl"), V("scheiden", "to separate", "SKHEY-duh"), V("het gft", "vegetable, fruit and garden waste", "ut khay-ef-TAY", "groente-, fruit- en tuinafval"),
            V("het pmd", "plastic, metal packaging and drink cartons", "ut pay-em-DAY"), V("het restafval", "the rest (general waste)", "ut REST-ah-fahl"), V("de glasbak", "the bottle bank", "duh KHLAHS-bahk"),
-           V("het oud papier", "waste paper", "ut OWT pah-PEER"), V("het textiel", "textiles · old clothes", "ut tek-STEEL"), V("de container", "the (wheelie) bin · container", "duh kon-TAY-nur"),
+           V("het oud papier", "waste paper", "ut OWT pah-PEER"), V("het kca", "small chemical waste (batteries, paint …)", "ut kah-say-AH", "klein chemisch afval"), V("het textiel", "textiles · old clothes", "ut tek-STEEL"), V("de container", "the (wheelie) bin · container", "duh kon-TAY-nur"),
            V("de afvalkalender", "the waste calendar", "duh AH-fahl-kah-len-dur"), V("ophalen", "to collect · to pick up", "OP-haah-luh"), V("het grofvuil", "bulky waste", "ut KHROF-vowl", "old furniture, a mattress …")]),
     info("Wat gaat waar?", "What goes where?", tableNl=True, table=[
       ["afval", "voorbeelden", "waar?"], ["gft", "schillen, koffiedik, theezakjes, gras", "groene container"],
       ["papier en karton", "kranten, dozen (plat!)", "papiercontainer"], ["glas", "potten en flessen (geen statiegeld)", "glasbak in de straat"],
-      ["pmd", "plastic flessen, blikjes, pakken melk", "zak of container — verschilt per gemeente"], ["textiel", "oude kleren, schoenen", "textielcontainer"],
-      ["restafval", "wat overblijft: luiers, stofzuigerzak", "grijze container of ondergrondse container"]], paragraphs=[
-      "Every gemeente (municipality) has its own rules — even the colors of the bins differ. In some cities you put pmd simply in with the restafval, because a machine sorts it out later (e.g. parts of Den Haag). Check the website or app of your gemeente: the afvalkalender shows which bin is collected on which day.",
+      ["kca (klein chemisch afval)", "batterijen, verf, spuitbussen, oude medicijnen", "kca-box of milieustraat — nooit bij het restafval"],
+      ["textiel", "oude kleren, schoenen", "textielcontainer"],
+      ["restafval", "wat overblijft: luiers, kauwgom; in Groningen ook plastic, blik en pakken", "grijze container of ondergrondse container"]], paragraphs=[
+      "Every gemeente (municipality) has its own rules — even the colors of the bins differ. This table follows the gemeente Groningen: you separate gft (people often say bio), paper, glass, kca and the rest.",
+      "pmd = plastic, metal packaging and drink cartons (pak melk, blikje). Some cities collect it separately. In Groningen it goes in with the restafval: a sorting factory takes it out later (nascheiding). Check the website or app of your gemeente — the afvalkalender also shows which bin is collected on which day.",
+      "kca = klein chemisch afval (small chemical waste): batteries, paint, spray cans, old medicine. It's dangerous for the environment, so it never goes in the restafval. Batteries can also go in the battery box at the supermarket.",
       "Bulky waste (grofvuil) like an old couch: bring it to the milieustraat (recycling center) or make an appointment to have it collected.",
       "Rules with mogen/moeten (11.5): Glas mag niet bij het restafval. Dozen moet je plat maken."],
       examples=[("Waar moet dit pak melk heen?", "Where does this milk carton go?"), ("Dat mag bij het pmd.", "That can go with the pmd."), ("Dinsdag halen ze het papier op.", "On Tuesday they collect the paper.")]),
@@ -333,7 +336,9 @@ lessons["t12-06"] = dict(number="12.6", nl="Afval scheiden", en="Sorting your tr
       CH("een oude krant", ["papier", "pmd", "restafval"], 0, "an old newspaper", ("Krant → papier.", "Paper.")),
       CH("een oude trui", ["textiel", "gft", "glasbak"], 0, "an old sweater", ("Kleren → textiel.", "Clothes → textiel.")),
       CH("een oude bank (meubel)", ["grofvuil", "restafval", "papier"], 0, "an old couch", ("Groot → grofvuil / milieustraat.", "Bulky waste.")),
-      CH("een luier", ["restafval", "gft", "papier"], 0, "a diaper", ("Luiers → restafval.", "General waste."))]),
+      CH("een luier", ["restafval", "gft", "papier"], 0, "a diaper", ("Luiers → restafval.", "General waste.")),
+      CH("een lege batterij", ["kca", "restafval", "glasbak"], 0, "a dead battery", ("Batterijen = klein chemisch afval.", "Small chemical waste.")),
+      CH("een leeg pak melk, in Groningen", ["restafval", "papier", "gft"], 0, "an empty milk carton, in Groningen", ("In Groningen: pmd bij het restafval (nascheiding).", "In Groningen pmd goes with the rest."))]),
     order([(["glas", "mag", "niet", "bij", "het", "restafval"], "Glas mag niet bij het restafval.", "Glass can't go with general waste."),
            (["dozen", "moet", "je", "plat", "maken"], "Dozen moet je plat maken.", "You have to flatten boxes."),
            (["wanneer", "halen", "ze", "het", "papier", "op"], "Wanneer halen ze het papier op?", "When do they collect the paper?")]),
@@ -632,7 +637,7 @@ lessons["t12-13"] = dict(number="12.13", nl="Luisteren: in de buurt", en="Listen
       ("nul zes, eenenveertig, tweeëntwintig, zevenentachtig, dertig", ["06 41 22 87 30", "06 14 22 78 30", "06 41 32 87 20"], 0),
       ("Hebt u hem gezien?", ["Hebt u hem gezien?", "Hebt u hem gehoord?", "Bent u hem kwijt?"], 0)]),
     review([
-      CH("Waar gaat het lege pak melk heen? (12.6)", ["pmd (of restafval, verschilt per gemeente)", "glasbak", "textiel"], 0, None, ("Drankkarton → pmd.", "Drink carton → pmd.")),
+      CH("Waar gaat een lege batterij heen? (12.6)", ["kca", "restafval", "glasbak"], 0, None, ("Batterij = klein chemisch afval.", "Small chemical waste.")),
       CH("De kraan lekt. Je belt … (12.7)", ["de verhuurder", "de gemeente", "de buren"], 0, None, ("Problemen in huis → de verhuurder.", "The landlord.")),
       CH("Je verhuist. Je geeft het door aan … (12.11)", ["de nieuwe gemeente", "de oude buren", "de supermarkt"], 0, None, ("De gemeente waar je gaat wonen.", "The new municipality.")),
       CH("De borg mag maximaal … zijn. (12.2)", ["twee maanden kale huur", "een jaar huur", "drie weken huur"], 0, None, ("Sinds 1 juli 2023: max twee maanden.", "Max two months.")),
