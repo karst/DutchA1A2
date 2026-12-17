@@ -125,7 +125,7 @@ h1, h2, h3, p { margin: 0; }
 .audio-btn--accent { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
 /* A small copy of a button inside running text (instructions, legends) — instead of emojis */
 .btn-glyph {
-  display: inline-grid; place-items: center; width: 28px; height: 28px; margin: 0 2px; vertical-align: -8px;
+  display: inline-grid; place-items: center; width: 28px; height: 28px; margin: -4px 2px 0; vertical-align: middle;
   border-radius: var(--md-sys-shape-corner-full); flex: none;
 }
 .btn-glyph .icon { width: 18px; height: 18px; }

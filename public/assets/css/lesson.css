@@ -360,6 +360,9 @@
 /* ---------- Record yourself (Zinnenmixer words) ---------- */
 .rec-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; }
 .rec-row--chip { margin: 0 0 0 4px; }
+/* on word cards the record row sits at the bottom of the card (cards in a row share one height) */
+.vocab-card:has(> .rec-row) { grid-template-rows: auto auto 1fr; }
+.vocab-card > .rec-row { align-self: end; padding-top: 10px; margin-top: 0; }
 .rec-row__say { flex: 1 1 0; min-width: 7em; color: var(--md-sys-color-on-surface-variant); }
 .rec-row__say b { color: var(--md-sys-color-on-surface); }
 .rec-compare { gap: 4px; padding-inline: 10px 6px; }
