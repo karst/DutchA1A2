@@ -131,13 +131,14 @@
     btn.setAttribute("aria-pressed", "true");
     const m = btn.dataset.morph && document.querySelector(btn.dataset.morph);
     if (m) { m._busy = true; morph(m, "flower", 500); }
-    player.playbackRate = rate();
-    player.preservesPitch = true;
     // data-audio may list fallbacks: "a.nl.mp3|a.mp3" — the first file that exists plays.
     const sources = src.split("|");
     for (let i = 0; i < sources.length; i++) {
       try {
         player.src = sources[i];
+        // a new src resets playbackRate to defaultPlaybackRate — so set both, after the src
+        player.defaultPlaybackRate = player.playbackRate = rate();
+        player.preservesPitch = true;
         await player.play();
         return;
       } catch (err) {
@@ -162,7 +163,7 @@
       const on = document.documentElement.dataset.slow !== "on";
       document.documentElement.dataset.slow = on ? "on" : "off";
       document.querySelectorAll(".slow-toggle").forEach((x) => x.setAttribute("aria-pressed", String(on)));
-      player.playbackRate = rate();
+      player.defaultPlaybackRate = player.playbackRate = rate();
       toast(on ? "Langzaam aan · Slow playback on (75%)" : "Normale snelheid · Normal speed");
     });
   });

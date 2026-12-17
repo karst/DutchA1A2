@@ -89,7 +89,7 @@ window.LeerNLStem = (() => {
       player.onended = () => resolve(me === playId);
       player.onerror = () => (rejectMissing ? reject(new Error("missing")) : resolve(false));
       player.src = url;
-      player.playbackRate = api().rate();
+      player.defaultPlaybackRate = player.playbackRate = api().rate();
       player.preservesPitch = true;
       player.play().catch((e) => {
         if (me !== playId) return resolve(false);

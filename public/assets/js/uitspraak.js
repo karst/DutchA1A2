@@ -16,7 +16,7 @@
       api.stop();
       player.pause();
       player.src = url;
-      player.playbackRate = api.rate();
+      player.defaultPlaybackRate = player.playbackRate = api.rate();
       player.preservesPitch = true;
       player.onended = () => resolve(true);
       player.onerror = () => reject(new Error("missing"));
