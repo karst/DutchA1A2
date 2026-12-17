@@ -2033,6 +2033,142 @@
       "nl": "blijf",
       "en": "stay",
       "lesson": "t7-13"
+    },
+    {
+      "nl": "maand",
+      "en": "month",
+      "lesson": "t12-01"
+    },
+    {
+      "nl": "per",
+      "en": "per",
+      "lesson": "t12-01"
+    },
+    {
+      "nl": "nog",
+      "en": "still",
+      "lesson": "t12-01"
+    },
+    {
+      "nl": "beschikbaar",
+      "en": "available",
+      "lesson": "t12-01"
+    },
+    {
+      "nl": "borg",
+      "en": "deposit",
+      "lesson": "t12-02"
+    },
+    {
+      "nl": "maanden",
+      "en": "months",
+      "lesson": "t12-02"
+    },
+    {
+      "nl": "meterstand",
+      "en": "meter reading",
+      "lesson": "t12-03"
+    },
+    {
+      "nl": "door",
+      "en": "through",
+      "lesson": "t12-03",
+      "gloss": "on (report)"
+    },
+    {
+      "nl": "zitten",
+      "en": "are",
+      "lesson": "t12-04",
+      "gloss": "sit (be inside)"
+    },
+    {
+      "nl": "sleutels",
+      "en": "keys",
+      "lesson": "t12-04"
+    },
+    {
+      "nl": "er",
+      "en": "there",
+      "lesson": "t12-05"
+    },
+    {
+      "nl": "hoek",
+      "en": "corner",
+      "lesson": "t12-05"
+    },
+    {
+      "nl": "speeltuinen",
+      "en": "playgrounds",
+      "lesson": "t12-05"
+    },
+    {
+      "nl": "buurt",
+      "en": "neighborhood",
+      "lesson": "t12-05"
+    },
+    {
+      "nl": "restafval",
+      "en": "general waste",
+      "lesson": "t12-06"
+    },
+    {
+      "nl": "verwarming",
+      "en": "heating",
+      "lesson": "t12-07"
+    },
+    {
+      "nl": "kraan",
+      "en": "faucet",
+      "lesson": "t12-07"
+    },
+    {
+      "nl": "lekt",
+      "en": "leaks",
+      "lesson": "t12-07"
+    },
+    {
+      "nl": "mat",
+      "en": "mat",
+      "lesson": "t12-08"
+    },
+    {
+      "nl": "zou",
+      "en": "would",
+      "lesson": "t12-09",
+      "gloss": "could (would)"
+    },
+    {
+      "nl": "zachter",
+      "en": "softer",
+      "lesson": "t12-09",
+      "gloss": "quieter"
+    },
+    {
+      "nl": "kunnen",
+      "en": "can",
+      "lesson": "t12-09",
+      "gloss": "could"
+    },
+    {
+      "nl": "zetten",
+      "en": "put",
+      "lesson": "t12-09",
+      "gloss": "turn (put)"
+    },
+    {
+      "nl": "verhuizing",
+      "en": "move",
+      "lesson": "t12-11"
+    },
+    {
+      "nl": "doorgegeven",
+      "en": "reported",
+      "lesson": "t12-11"
+    },
+    {
+      "nl": "rustig",
+      "en": "quiet",
+      "lesson": "t12-12"
     }
   ],
   "templates": [
@@ -3435,6 +3571,132 @@
         "We're eating together.",
         "We are eating together."
       ]
+    },
+    {
+      "nl": "Hoeveel is de huur per maand?",
+      "en": "How much is the rent per month?",
+      "alt": [
+        "How much is the rent a month?"
+      ]
+    },
+    {
+      "nl": "Is het huis nog beschikbaar?",
+      "en": "Is the house still available?",
+      "alt": []
+    },
+    {
+      "nl": "De borg is twee maanden huur.",
+      "en": "The deposit is two months of rent.",
+      "alt": [
+        "The deposit is two months' rent."
+      ]
+    },
+    {
+      "nl": "Ik zeg de huur op.",
+      "en": "I am giving notice on the rent.",
+      "alt": [
+        "I'm giving notice.",
+        "I give notice on the rent."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "opzeggen",
+          "to give notice"
+        ]
+      ],
+      "note": "opzeggen is a separable verb: zeg … op."
+    },
+    {
+      "nl": "Ik geef de meterstand door.",
+      "en": "I am reporting the meter reading.",
+      "alt": [
+        "I report the meter reading.",
+        "I'm reporting the meter reading."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "doorgeven",
+          "to pass on, to report"
+        ]
+      ],
+      "note": "doorgeven is a separable verb: geef … door."
+    },
+    {
+      "nl": "De lamp staat op de tafel.",
+      "en": "The lamp is on the table.",
+      "alt": []
+    },
+    {
+      "nl": "Mijn sleutels zitten in mijn tas.",
+      "en": "My keys are in my bag.",
+      "alt": []
+    },
+    {
+      "nl": "Er is een bakker om de hoek.",
+      "en": "There is a bakery around the corner.",
+      "alt": [
+        "There's a bakery around the corner."
+      ]
+    },
+    {
+      "nl": "Er zijn twee speeltuinen in de buurt.",
+      "en": "There are two playgrounds in the neighborhood.",
+      "alt": [
+        "There are two playgrounds nearby."
+      ]
+    },
+    {
+      "nl": "Glas mag niet bij het restafval.",
+      "en": "Glass can't go with the general waste.",
+      "alt": [
+        "Glass is not allowed in the general waste.",
+        "Glass may not go with the general waste."
+      ]
+    },
+    {
+      "nl": "De verwarming doet het niet.",
+      "en": "The heating doesn't work.",
+      "alt": [
+        "The heating does not work.",
+        "The heating isn't working."
+      ]
+    },
+    {
+      "nl": "De kraan lekt.",
+      "en": "The faucet is leaking.",
+      "alt": [
+        "The faucet leaks.",
+        "The tap is leaking."
+      ]
+    },
+    {
+      "nl": "De sleutel ligt onder de mat.",
+      "en": "The key is under the mat.",
+      "alt": []
+    },
+    {
+      "nl": "Zou je de muziek zachter kunnen zetten?",
+      "en": "Could you turn the music down?",
+      "alt": [
+        "Could you turn down the music?",
+        "Could you put the music softer?"
+      ]
+    },
+    {
+      "nl": "Ik heb mijn verhuizing doorgegeven.",
+      "en": "I have reported my move.",
+      "alt": [
+        "I've reported my move."
+      ]
+    },
+    {
+      "nl": "Mijn buurt is rustig en gezellig.",
+      "en": "My neighborhood is quiet and cozy.",
+      "alt": []
     }
   ],
   "profile": {

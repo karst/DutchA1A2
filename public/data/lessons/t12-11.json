@@ -1,0 +1,346 @@
+{
+  "id": "t12-11",
+  "number": "12.11",
+  "nl": "Verhuizen",
+  "en": "Moving: registering at the municipality",
+  "goals": [
+    "Know you must report a move to the gemeente: from 4 weeks before to 5 days after",
+    "Know what the BRP is and who gets your new address automatically",
+    "Make a moving checklist with the perfect tense"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "verhuizen",
+          "en": "to move (house)",
+          "say": "vur-HOW-zuh"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "the move",
+          "say": "duh vur-HOW-zing"
+        },
+        {
+          "nl": "doorgeven",
+          "en": "to pass on · to report",
+          "say": "DOHR-khay-vuh"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "the municipality",
+          "say": "duh khuh-MAYN-tuh"
+        },
+        {
+          "nl": "zich inschrijven",
+          "en": "to register",
+          "say": "zikh IN-skhrey-vuh"
+        },
+        {
+          "nl": "de adreswijziging",
+          "en": "the change of address",
+          "say": "duh ah-DRES-vey-zi-khing"
+        },
+        {
+          "nl": "de BRP",
+          "en": "the Personal Records Database",
+          "say": "duh bay-er-PAY",
+          "note": "Basisregistratie Personen"
+        },
+        {
+          "nl": "DigiD",
+          "en": "Dutch government login",
+          "say": "DEE-khee-DAY"
+        },
+        {
+          "nl": "uiterlijk",
+          "en": "at the latest",
+          "say": "OW-tur-luk"
+        },
+        {
+          "nl": "de boete",
+          "en": "the fine",
+          "say": "duh BOO-tuh"
+        },
+        {
+          "nl": "de doorstuurservice",
+          "en": "mail forwarding",
+          "say": "duh DOHR-stuur-sur-vis"
+        },
+        {
+          "nl": "regelen",
+          "en": "to arrange",
+          "say": "RAY-khuh-luh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Je verhuizing doorgeven",
+      "en": "Reporting your move",
+      "paragraphs": [
+        "When you move, you report it to the gemeente where you're GOING to live — also if you move inside the same city. You can do that from 4 weeks before the move until 5 days after it.",
+        "How: online with DigiD, by mail, or at the desk (balie). The gemeente then changes your address in the BRP (Basisregistratie Personen).",
+        "Many organizations get the new address from the BRP automatically — like the Belastingdienst, your health insurer, and the IND if you have a residence permit. Others you tell yourself: your bank, your employer, your energy company, subscriptions.",
+        "Too late? The gemeente can give a fine (up to €325 according to rijksoverheid.nl).",
+        "Coming from abroad to live here? Then you register in person within 5 days of arrival."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb mijn verhuizing doorgegeven.",
+          "en": "I've reported my move."
+        },
+        {
+          "nl": "Ik moet me inschrijven bij de gemeente.",
+          "en": "I have to register with the municipality."
+        },
+        {
+          "nl": "Dat kan uiterlijk vijf dagen na de verhuizing.",
+          "en": "You can do that up to five days after the move at the latest."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De lijst van Taylor",
+      "en": "Taylor's list",
+      "lines": [
+        {
+          "nl": "Verhuizing doorgegeven aan de gemeente (met DigiD) ✓",
+          "en": "Move reported to the municipality (with DigiD) ✓"
+        },
+        {
+          "nl": "Meterstanden doorgegeven ✓",
+          "en": "Meter readings reported ✓"
+        },
+        {
+          "nl": "Internet aangevraagd — de monteur komt op 3 maart ✓",
+          "en": "Internet requested — the technician comes on March 3 ✓"
+        },
+        {
+          "nl": "Nieuw adres aan de bank en het werk gemaild ✓",
+          "en": "New address e-mailed to the bank and work ✓"
+        },
+        {
+          "nl": "Doorstuurservice bij de post geregeld ✓",
+          "en": "Mail forwarding arranged ✓"
+        },
+        {
+          "nl": "Ingeschreven bij de huisarts in de nieuwe buurt — nog doen!",
+          "en": "Registered with the GP in the new neighborhood — still to do!"
+        },
+        {
+          "nl": "Verhuisdozen weggebracht — nog doen!",
+          "en": "Moving boxes taken away — still to do!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Je geeft je verhuizing door aan de gemeente waar je gaat wonen.",
+          "a": true,
+          "en": "You report your move to the municipality where you're going to live.",
+          "why": {
+            "nl": "Ja, de nieuwe gemeente.",
+            "en": "Yes, the new one."
+          }
+        },
+        {
+          "q": "Je mag het tot twee maanden na de verhuizing doen.",
+          "a": false,
+          "en": "You may do it up to two months after the move.",
+          "why": {
+            "nl": "Nee, uiterlijk 5 dagen erna.",
+            "en": "No, 5 days at the latest."
+          }
+        },
+        {
+          "q": "De Belastingdienst krijgt je nieuwe adres via de BRP.",
+          "a": true,
+          "en": "The tax office gets your new address via the BRP.",
+          "why": {
+            "nl": "Ja, automatisch.",
+            "en": "Yes, automatically."
+          }
+        },
+        {
+          "q": "Taylor heeft de verhuizing al doorgegeven.",
+          "a": true,
+          "en": "Taylor has already reported the move.",
+          "why": {
+            "nl": "Ja, met DigiD ✓.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor staat al ingeschreven bij een nieuwe huisarts.",
+          "a": false,
+          "en": "Taylor is already registered with a new GP.",
+          "why": {
+            "nl": "Nee, dat moet nog.",
+            "en": "No, still to do."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Wat heeft Taylor gedaan?",
+      "en": "What has Taylor done?",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik heb de meterstanden ___. (doorgeven)",
+          "verb": "doorgeven",
+          "a": [
+            "doorgegeven"
+          ],
+          "en": "I've reported the meter readings.",
+          "why": {
+            "nl": "door + ge + geven",
+            "en": "ge goes after door."
+          }
+        },
+        {
+          "q": "Taylor heeft het internet ___. (aanvragen)",
+          "verb": "aanvragen",
+          "a": [
+            "aangevraagd"
+          ],
+          "en": "Taylor has requested internet.",
+          "why": {
+            "nl": "aan + ge + vraagd",
+            "en": "ge goes after aan."
+          }
+        },
+        {
+          "q": "We hebben de post ___. (regelen)",
+          "verb": "regelen",
+          "a": [
+            "geregeld"
+          ],
+          "en": "We've arranged the mail.",
+          "why": {
+            "nl": "ge + regel + d (11.11: 't kofschip)",
+            "en": "ge-…-d."
+          }
+        },
+        {
+          "q": "Heb je je adres al ___? (mailen)",
+          "verb": "mailen",
+          "a": [
+            "gemaild"
+          ],
+          "en": "Have you e-mailed your address yet?",
+          "why": {
+            "nl": "ge + mail + d",
+            "en": "ge-…-d."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "De meterstand ___ je door. (12.3)",
+          "options": [
+            "geef",
+            "doorgeef",
+            "geeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "je geef … door (inversie zonder t).",
+            "en": "geef … door."
+          }
+        },
+        {
+          "q": "Ik woon ___ 1 maart in Utrecht-Oost. (11.1)",
+          "options": [
+            "sinds",
+            "al",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sinds + moment.",
+            "en": "sinds."
+          }
+        },
+        {
+          "q": "Wie betaalt de borg terug? (12.2)",
+          "options": [
+            "de verhuurder",
+            "de gemeente",
+            "de huurder"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De verhuurder.",
+            "en": "The landlord."
+          }
+        },
+        {
+          "q": "Ik ___ me nog inschrijven bij de huisarts. (11.5)",
+          "options": [
+            "moet",
+            "mag",
+            "hoef"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nog doen → moeten.",
+            "en": "moeten."
+          }
+        },
+        {
+          "q": "3 maart = … (2.10, US)",
+          "options": [
+            "March 3",
+            "3 March 2",
+            "March 30"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dag, maand → March 3.",
+            "en": "March 3."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you've reported your move.",
+          "nl": "Ik heb mijn verhuizing doorgegeven."
+        },
+        {
+          "prompt": "Say you still have to register with the GP.",
+          "nl": "Ik moet me nog inschrijven bij de huisarts."
+        },
+        {
+          "prompt": "Ask when you have to report the move.",
+          "nl": "Wanneer moet ik de verhuizing doorgeven?"
+        }
+      ]
+    }
+  ]
+}

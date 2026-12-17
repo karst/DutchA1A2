@@ -1,0 +1,400 @@
+{
+  "id": "t12-03",
+  "number": "12.3",
+  "nl": "Gas, water, licht en internet",
+  "en": "Setting up energy, water and internet",
+  "goals": [
+    "Arrange energy, water and internet for a new home",
+    "Give a meter reading: de meterstand doorgeven",
+    "Use separable verbs: aansluiten, doorgeven, overstappen, aanvragen"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de energie",
+          "en": "energy · power",
+          "say": "duh ay-nur-KHEE"
+        },
+        {
+          "nl": "de stroom",
+          "en": "electricity",
+          "say": "duh STROHM",
+          "note": "also: elektriciteit"
+        },
+        {
+          "nl": "het gas",
+          "en": "gas (for heating/cooking)",
+          "say": "ut KHAHS"
+        },
+        {
+          "nl": "de energieleverancier",
+          "en": "the energy company",
+          "say": "duh ay-nur-KHEE-lay-vuh-rahn-seer"
+        },
+        {
+          "nl": "de meterstand",
+          "en": "the meter reading",
+          "say": "duh MAY-tur-stahnt"
+        },
+        {
+          "nl": "doorgeven",
+          "en": "to pass on · to report",
+          "say": "DOHR-khay-vuh"
+        },
+        {
+          "nl": "aansluiten",
+          "en": "to connect",
+          "say": "AAHN-slow-tuh"
+        },
+        {
+          "nl": "overstappen",
+          "en": "to switch (supplier)",
+          "say": "OH-vur-stahp-puh"
+        },
+        {
+          "nl": "aanvragen",
+          "en": "to apply for",
+          "say": "AAHN-vraah-khuh"
+        },
+        {
+          "nl": "de rekening",
+          "en": "the bill",
+          "say": "duh RAY-kuh-ning"
+        },
+        {
+          "nl": "het voorschot",
+          "en": "the advance payment",
+          "say": "ut VOHR-skhot"
+        },
+        {
+          "nl": "de jaarafrekening",
+          "en": "the annual bill",
+          "say": "duh YAAHR-ahf-ray-kuh-ning"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bellen met de energieleverancier",
+      "en": "Calling the energy company",
+      "lines": [
+        {
+          "who": "Mila",
+          "nl": "Goedemorgen, u spreekt met Mila van Stroom & Co.",
+          "en": "Good morning, Mila from Stroom & Co speaking."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Hallo, ik ga verhuizen en ik wil stroom en gas aanvragen voor mijn nieuwe adres.",
+          "en": "Hello, I'm moving and I'd like to apply for electricity and gas at my new address."
+        },
+        {
+          "who": "Mila",
+          "nl": "Prima. Wat is uw nieuwe adres en wanneer gaat u verhuizen?",
+          "en": "Fine. What's your new address and when are you moving?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Van Lieflandlaan 8 in Utrecht. Ik krijg de sleutel op 1 maart.",
+          "en": "Van Lieflandlaan 8 in Utrecht. I get the key on March 1."
+        },
+        {
+          "who": "Mila",
+          "nl": "Geeft u op die dag de meterstanden door? Dan rekenen we alles goed af.",
+          "en": "Will you report the meter readings on that day? Then we'll settle everything correctly."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, dat doe ik. Hoeveel is het voorschot per maand?",
+          "en": "Yes, I will. How much is the advance payment per month?"
+        },
+        {
+          "who": "Mila",
+          "nl": "Ongeveer 120 euro. Aan het eind van het jaar krijgt u een jaarafrekening.",
+          "en": "About 120 euros. At the end of the year you get an annual bill."
+        }
+      ],
+      "instruction": "The company name and amount are made up — prices change a lot. Water usually comes from the regional water company; you don't choose it."
+    },
+    {
+      "type": "info",
+      "title": "Wat moet je regelen?",
+      "en": "What do you need to arrange?",
+      "paragraphs": [
+        "Energie (stroom en gas): you choose a supplier yourself and can switch (overstappen). Some new homes have no gas, only electricity.",
+        "Water: comes from the waterbedrijf of your region — you can't choose. Internet and TV: you choose a provider and book an installation (aansluiten).",
+        "You usually pay a monthly voorschot (advance). Once a year you get a jaarafrekening: you get money back, or you pay extra.",
+        "On moving day, write down or photograph the meter readings and doorgeven (report) them — then you only pay for what you used.",
+        "Separable verbs (11.3): Ik geef de meterstand door. Ik sluit het internet aan. Ik stap over naar een andere leverancier."
+      ],
+      "examples": [
+        {
+          "nl": "Ik geef de meterstand door.",
+          "en": "I'm reporting the meter reading."
+        },
+        {
+          "nl": "Wanneer sluiten jullie het internet aan?",
+          "en": "When will you connect the internet?"
+        },
+        {
+          "nl": "Wij stappen over naar een andere leverancier.",
+          "en": "We're switching to another supplier."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor belt de energieleverancier.",
+          "a": true,
+          "en": "Taylor calls the energy company.",
+          "why": {
+            "nl": "Ja, Taylor wil stroom en gas aanvragen.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor krijgt de sleutel op 1 april.",
+          "a": false,
+          "en": "Taylor gets the key on April 1.",
+          "why": {
+            "nl": "Nee, op 1 maart.",
+            "en": "No, March 1."
+          }
+        },
+        {
+          "q": "Taylor moet de meterstanden doorgeven.",
+          "a": true,
+          "en": "Taylor has to report the meter readings.",
+          "why": {
+            "nl": "Ja, op de dag van de verhuizing.",
+            "en": "Yes, on moving day."
+          }
+        },
+        {
+          "q": "Het voorschot is ongeveer 120 euro per maand.",
+          "a": true,
+          "en": "The advance is about 120 euros a month.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je kunt zelf je waterbedrijf kiezen.",
+          "a": false,
+          "en": "You can choose your water company yourself.",
+          "why": {
+            "nl": "Nee, water komt van het waterbedrijf in je regio.",
+            "en": "No, it's regional."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat het stukje?",
+      "en": "Where does the little part go?",
+      "items": [
+        {
+          "options": [
+            "Ik geef morgen de meterstand door.",
+            "Ik doorgeef morgen de meterstand.",
+            "Ik geef door morgen de meterstand."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "door gaat naar het eind.",
+            "en": "door goes to the end."
+          }
+        },
+        {
+          "options": [
+            "De monteur sluit het internet aan.",
+            "De monteur aansluit het internet.",
+            "De monteur sluit aan het internet."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aan gaat naar het eind.",
+            "en": "aan goes to the end."
+          }
+        },
+        {
+          "options": [
+            "Wij stappen in juni over.",
+            "Wij overstappen in juni.",
+            "Wij stappen over in juni."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "over aan het eind.",
+            "en": "over at the end."
+          }
+        },
+        {
+          "options": [
+            "Vraag jij de stroom aan?",
+            "Aanvraag jij de stroom?",
+            "Vraag aan jij de stroom?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraag … aan, ook in een vraag.",
+            "en": "Also in a question."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de meterstand ___. (doorgeven)",
+          "verb": "doorgeven",
+          "a": [
+            "geef door"
+          ],
+          "en": "I report the meter reading.",
+          "why": {
+            "nl": "ik geef … door",
+            "en": "geef … door"
+          }
+        },
+        {
+          "q": "Wanneer ___ jullie ons ___? (aansluiten)",
+          "verb": "aansluiten",
+          "a": [
+            "sluiten aan"
+          ],
+          "en": "When are you connecting us?",
+          "why": {
+            "nl": "jullie sluiten … aan",
+            "en": "sluiten … aan"
+          }
+        },
+        {
+          "q": "Mijn buren ___ volgende maand ___. (overstappen)",
+          "verb": "overstappen",
+          "a": [
+            "stappen over"
+          ],
+          "en": "My neighbors are switching next month.",
+          "why": {
+            "nl": "zij stappen … over",
+            "en": "stappen … over"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik krijg de sleutel ___ 1 maart. (7.10)",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "en": "I get the key on March 1.",
+          "why": {
+            "nl": "Een datum: op.",
+            "en": "A date: op."
+          }
+        },
+        {
+          "q": "Hoeveel kost het ___ maand? (3.10)",
+          "options": [
+            "per",
+            "op",
+            "voor"
+          ],
+          "a": 0,
+          "en": "How much is it per month?",
+          "why": {
+            "nl": "per maand.",
+            "en": "per month."
+          }
+        },
+        {
+          "q": "Goedemorgen, u ___ met Mila. (11.13)",
+          "options": [
+            "spreekt",
+            "spreek",
+            "spreken"
+          ],
+          "a": 0,
+          "en": "Good morning, Mila speaking.",
+          "why": {
+            "nl": "u spreekt.",
+            "en": "u spreekt."
+          }
+        },
+        {
+          "q": "Je belt een bedrijf. Je zegt: (5.8)",
+          "options": [
+            "Kunt u mij helpen?",
+            "Kun jij mij helpen, joh?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Netjes: u.",
+            "en": "Polite: u."
+          }
+        },
+        {
+          "q": "De rekening is € 120,50. Je zegt: (4.10)",
+          "options": [
+            "honderdtwintig euro vijftig",
+            "twaalf euro vijftig",
+            "honderdtwintig komma vijftig cent"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "€ 120,50 = honderdtwintig euro vijftig.",
+            "en": "€120.50."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you'd like to apply for electricity and gas.",
+          "nl": "Ik wil stroom en gas aanvragen."
+        },
+        {
+          "prompt": "Say you'll report the meter reading.",
+          "nl": "Ik geef de meterstand door."
+        },
+        {
+          "prompt": "Ask how much the advance payment is.",
+          "nl": "Hoeveel is het voorschot per maand?"
+        }
+      ]
+    }
+  ]
+}

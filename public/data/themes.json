@@ -1124,6 +1124,118 @@
       ]
     },
     {
+      "id": 12,
+      "level": "A2",
+      "nl": "Wonen en de buurt",
+      "en": "Home and the neighborhood — renting, contracts, utilities, position verbs, er is/er zijn, trash, repairs, neighbors, plurals, moving",
+      "lessons": [
+        {
+          "id": "t12-01",
+          "number": "12.1",
+          "nl": "Een huis zoeken",
+          "en": "Looking for a place to live",
+          "ready": true
+        },
+        {
+          "id": "t12-02",
+          "number": "12.2",
+          "nl": "Het huurcontract",
+          "en": "The rental contract",
+          "ready": true
+        },
+        {
+          "id": "t12-03",
+          "number": "12.3",
+          "nl": "Gas, water, licht en internet",
+          "en": "Setting up energy, water and internet",
+          "ready": true
+        },
+        {
+          "id": "t12-04",
+          "number": "12.4",
+          "nl": "Staan, liggen, zitten, hangen",
+          "en": "Position verbs: where things are and where you put them",
+          "ready": true
+        },
+        {
+          "id": "t12-05",
+          "number": "12.5",
+          "nl": "Er is een bakker om de hoek",
+          "en": "Er is / er zijn: what's in the neighborhood",
+          "ready": true
+        },
+        {
+          "id": "t12-06",
+          "number": "12.6",
+          "nl": "Afval scheiden",
+          "en": "Sorting your trash",
+          "ready": true
+        },
+        {
+          "id": "t12-07",
+          "number": "12.7",
+          "nl": "Er is iets kapot",
+          "en": "Something is broken — calling the landlord",
+          "ready": true
+        },
+        {
+          "id": "t12-08",
+          "number": "12.8",
+          "nl": "Waar is mijn fietssleutel?",
+          "en": "Prepositions of place",
+          "ready": true
+        },
+        {
+          "id": "t12-09",
+          "number": "12.9",
+          "nl": "De buren",
+          "en": "The neighbors",
+          "ready": true
+        },
+        {
+          "id": "t12-10",
+          "number": "12.10",
+          "nl": "Huizen, kamers en foto's",
+          "en": "de/het/een and plurals: -en, -s, -'s",
+          "ready": true
+        },
+        {
+          "id": "t12-11",
+          "number": "12.11",
+          "nl": "Verhuizen",
+          "en": "Moving: registering at the municipality",
+          "ready": true
+        },
+        {
+          "id": "t12-12",
+          "number": "12.12",
+          "nl": "Gezellig, eerlijk, veiligheid",
+          "en": "Sounds and spelling: -ig, -lijk, -heid",
+          "ready": true
+        },
+        {
+          "id": "t12-13",
+          "number": "12.13",
+          "nl": "Luisteren: in de buurt",
+          "en": "Listening: around the neighborhood",
+          "ready": true
+        },
+        {
+          "id": "so-12",
+          "number": "SO",
+          "nl": "SO Thema 12",
+          "en": "Quiz — everything from A2 Thema 12 (Home and the neighborhood)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            12
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

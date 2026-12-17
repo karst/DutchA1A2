@@ -62,6 +62,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For Thema 6: the Winkeltijdenwet (shops may open 6:00–22:00 on weekdays and Saturday; Sunday opening is decided by each municipality).</span>
           </li>
           <li class="card">
+            <b class="title-medium">Rijksoverheid, Het Juridisch Loket and municipalities — housing</b>
+            <span class="body-medium"><a href="https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom" rel="noopener">deposit</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/huur-opzeggen-woning" rel="noopener">giving notice</a> · <a href="https://www.juridischloket.nl/wonen-en-buren/huurwoning/huur-opzeggen/" rel="noopener">juridischloket.nl</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/gemeenten/hoe-kan-ik-mijn-verhuizing-doorgeven-aan-de-gemeente" rel="noopener">reporting a move</a> · <a href="https://www.denhaag.nl/nl/in-de-stad/natuur-en-milieu/afval-scheiden-en-hergebruik/afval-scheiden-plastic-verpakkingen-blik-en-drinkpakken.htm" rel="noopener">denhaag.nl</a> · <a href="https://www.utrecht.nl/wonen-en-leven/afval/welk-afval-in-welke-bak" rel="noopener">utrecht.nl</a></span>
+            <span class="body-medium en">For A2 Thema 12: the maximum deposit (two months' basic rent since July 2023) and when it's paid back, the tenant's notice period (usually one month), reporting a move to the municipality (4 weeks before to 5 days after; BRP; fine up to €325), and how waste sorting differs per municipality.</span>
+          </li>
+          <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
             <span class="body-medium en">An in-person A1 course (2025). The review track "Herhaling" (H1–H5) goes over the same grammar topics as classes 1–5, with our own sentences and exercises.</span>
           </li>

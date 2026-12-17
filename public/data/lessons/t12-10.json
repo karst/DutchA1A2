@@ -1,0 +1,411 @@
+{
+  "id": "t12-10",
+  "number": "12.10",
+  "nl": "Huizen, kamers en foto's",
+  "en": "de/het/een and plurals: -en, -s, -'s",
+  "goals": [
+    "Choose de or het; know that all plurals take de",
+    "Make plurals with -en, -s or -'s",
+    "Spot spelling changes: huis → huizen, kamer → kamers, foto → foto's"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "De en het",
+      "en": "De and het",
+      "paragraphs": [
+        "About two-thirds of Dutch nouns are de-words; the rest are het-words. Learn the article with the word (de kamer, het huis).",
+        "Some rules help: little words with -je are always het (het huisje, het pakketje). Words for people are mostly de (de buurman, de huurder). And ALL plurals are de: het huis → de huizen.",
+        "een works for both: een kamer, een huis. In the plural there's no een: twee kamers, huizen."
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Meervoud",
+      "en": "Plural",
+      "paragraphs": [
+        "You learned plurals in 5.4, 5.6 and 5.10. Here they're all together, plus -'s for words ending in a, i, o, u or y.",
+        "Spelling (A1 sounds lesson): open syllables don't need double vowels: raam → ra-men, buur → bu-ren. Short vowels need a double consonant to stay short: bak → bak-ken.",
+        "Some odd ones: het kind → de kinderen, het ei → de eieren, de stad → de steden."
+      ],
+      "table": [
+        [
+          "regel",
+          "enkelvoud",
+          "meervoud"
+        ],
+        [
+          "meestal -en",
+          "de kast · het raam",
+          "de kasten · de ramen"
+        ],
+        [
+          "-el, -em, -en, -er, -je → -s",
+          "de kamer · de tafel · het pakketje",
+          "de kamers · de tafels · de pakketjes"
+        ],
+        [
+          "a, i, o, u, y aan het eind → -'s",
+          "de foto · de auto · de hobby",
+          "de foto's · de auto's · de hobby's"
+        ],
+        [
+          "f → v, s → z",
+          "de brief · het huis",
+          "de brieven · de huizen"
+        ],
+        [
+          "lange klank blijft lang",
+          "de deur · het raam · de buur",
+          "de deuren · de ramen · de buren"
+        ],
+        [
+          "korte klank: dubbele letter",
+          "de bak · de pot",
+          "de bakken · de potten"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "De of het?",
+      "en": "De or het?",
+      "items": [
+        {
+          "q": "___ pakketje ligt bij de buren.",
+          "options": [
+            "Het",
+            "De"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-je → het.",
+            "en": "-je → het."
+          }
+        },
+        {
+          "q": "___ huurder betaalt de huur.",
+          "options": [
+            "De",
+            "Het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een persoon → meestal de.",
+            "en": "People → usually de."
+          }
+        },
+        {
+          "q": "___ huizen in deze straat zijn oud.",
+          "options": [
+            "De",
+            "Het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → altijd de.",
+            "en": "Plural → de."
+          }
+        },
+        {
+          "q": "___ contract is klaar. (12.2)",
+          "options": [
+            "Het",
+            "De"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het contract (leer het lidwoord).",
+            "en": "het-word."
+          }
+        },
+        {
+          "q": "___ buurt is rustig. (12.5)",
+          "options": [
+            "De",
+            "Het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de buurt.",
+            "en": "de-word."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het meervoud?",
+      "en": "What's the plural?",
+      "items": [
+        {
+          "q": "de kamer",
+          "options": [
+            "de kamers",
+            "de kameren",
+            "de kamer's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er → -s.",
+            "en": "-er → -s."
+          }
+        },
+        {
+          "q": "de foto",
+          "options": [
+            "de foto's",
+            "de fotos",
+            "de fotoen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-o → -'s.",
+            "en": "-o → -'s."
+          }
+        },
+        {
+          "q": "het huis",
+          "options": [
+            "de huizen",
+            "de huisen",
+            "de huizes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "s → z: huizen.",
+            "en": "s → z."
+          }
+        },
+        {
+          "q": "de straat",
+          "options": [
+            "de straten",
+            "de straaten",
+            "de straats"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Lange klank, open: stra-ten.",
+            "en": "Open syllable: one a."
+          }
+        },
+        {
+          "q": "de bus",
+          "options": [
+            "de bussen",
+            "de busen",
+            "de bus's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Korte klank: dubbele s.",
+            "en": "Short vowel: double s."
+          }
+        },
+        {
+          "q": "de brief",
+          "options": [
+            "de brieven",
+            "de briefen",
+            "de briefs"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "f → v.",
+            "en": "f → v."
+          }
+        },
+        {
+          "q": "het kind",
+          "options": [
+            "de kinderen",
+            "de kinden",
+            "de kinds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Uitzondering: kinderen.",
+            "en": "Exception."
+          }
+        },
+        {
+          "q": "de hobby",
+          "options": [
+            "de hobby's",
+            "de hobbies",
+            "de hobbyen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-y → -'s.",
+            "en": "-y → -'s."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Maak het meervoud",
+      "en": "Make the plural",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "twee ___ (de kast)",
+          "verb": "kast",
+          "a": [
+            "kasten"
+          ],
+          "en": "two cabinets",
+          "why": {
+            "nl": "meestal -en: kasten",
+            "en": "Usually -en."
+          }
+        },
+        {
+          "q": "drie ___ (de stoel)",
+          "verb": "stoel",
+          "a": [
+            "stoelen"
+          ],
+          "en": "three chairs",
+          "why": {
+            "nl": "-en: stoelen",
+            "en": "-en."
+          }
+        },
+        {
+          "q": "veel ___ (het pakketje)",
+          "verb": "pakketje",
+          "a": [
+            "pakketjes"
+          ],
+          "en": "many parcels",
+          "why": {
+            "nl": "-je → -s",
+            "en": "-je → -s."
+          }
+        },
+        {
+          "q": "de ___ (de buur)",
+          "verb": "buur",
+          "a": [
+            "buren"
+          ],
+          "en": "the neighbors",
+          "why": {
+            "nl": "bu-ren: één u",
+            "en": "Open syllable: one u."
+          }
+        },
+        {
+          "q": "twee ___ (de baby)",
+          "verb": "baby",
+          "a": [
+            "baby's"
+          ],
+          "en": "two babies",
+          "why": {
+            "nl": "-y → -'s",
+            "en": "-y → -'s."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Er ___ drie kamers. (12.5)",
+          "options": [
+            "zijn",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → er zijn.",
+            "en": "Plural."
+          }
+        },
+        {
+          "q": "___ ramen zijn schoon. (11.9: hier)",
+          "options": [
+            "Deze",
+            "Dit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → deze.",
+            "en": "Plural → deze."
+          }
+        },
+        {
+          "q": "Ik heb ___ auto. (8.9)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een auto → geen auto.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "De stoelen ___ om de tafel. (12.4)",
+          "options": [
+            "staan",
+            "liggen",
+            "hangen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Stoelen staan.",
+            "en": "Chairs stand."
+          }
+        },
+        {
+          "q": "het boek → twee … (5.4)",
+          "options": [
+            "boeken",
+            "boekken",
+            "boeks"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "boe-ken.",
+            "en": "boeken."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how many rooms your home has.",
+          "nl": "Mijn huis heeft … kamers."
+        },
+        {
+          "prompt": "Say how many windows the living room has.",
+          "nl": "De woonkamer heeft … ramen."
+        },
+        {
+          "prompt": "Say: The neighbors are nice.",
+          "nl": "De buren zijn aardig."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "id": "t12-05",
+  "number": "12.5",
+  "nl": "Er is een bakker om de hoek",
+  "en": "Er is / er zijn: what's in the neighborhood",
+  "goals": [
+    "Use er is / er zijn to say what there is",
+    "Use er staat / er ligt / er zit like a native",
+    "Describe your neighborhood"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de buurt",
+          "en": "the neighborhood",
+          "say": "duh BUURT"
+        },
+        {
+          "nl": "de wijk",
+          "en": "the district",
+          "say": "duh WEIK"
+        },
+        {
+          "nl": "om de hoek",
+          "en": "around the corner",
+          "say": "om duh HOOK"
+        },
+        {
+          "nl": "de bushalte",
+          "en": "the bus stop",
+          "say": "duh BUHS-hahl-tuh"
+        },
+        {
+          "nl": "de speeltuin",
+          "en": "the playground",
+          "say": "duh SPAYL-town"
+        },
+        {
+          "nl": "het winkelcentrum",
+          "en": "the shopping center",
+          "say": "ut VIN-kul-sen-truhm"
+        },
+        {
+          "nl": "de huisartsenpraktijk",
+          "en": "the GP practice",
+          "say": "duh hows-AHRT-suh-prahk-teik"
+        },
+        {
+          "nl": "de bibliotheek",
+          "en": "the library",
+          "say": "duh bee-blee-oh-TAYK"
+        },
+        {
+          "nl": "vlakbij",
+          "en": "nearby",
+          "say": "vlahk-BEY"
+        },
+        {
+          "nl": "ver weg",
+          "en": "far away",
+          "say": "VER WEKH"
+        },
+        {
+          "nl": "de fietsenstalling",
+          "en": "the bike parking",
+          "say": "duh FEET-suh-stahl-ling"
+        },
+        {
+          "nl": "rustig",
+          "en": "quiet",
+          "say": "RUHS-tukh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Er is, er zijn",
+      "en": "There is, there are",
+      "paragraphs": [
+        "er is + one thing, er zijn + more things: Er is een bakker om de hoek. Er zijn drie scholen in de wijk.",
+        "Dutch often uses the position verbs from 12.4 instead of is: Er staat een kerk op het plein. Er ligt een park achter de school. Er zit een kat in de boom.",
+        "In a question er moves behind the verb: Is er een supermarkt in de buurt? Zijn er veel winkels?",
+        "Starting with a place (11.2)? Verb second, er right after it: In onze straat is er een bakker — or shorter and more common: In onze straat zit een bakker."
+      ],
+      "examples": [
+        {
+          "nl": "Is er een apotheek in de buurt?",
+          "en": "Is there a pharmacy nearby?"
+        },
+        {
+          "nl": "Er zijn veel fietsenstallingen bij het station.",
+          "en": "There's lots of bike parking at the station."
+        },
+        {
+          "nl": "Er ligt een mooi park vlakbij.",
+          "en": "There's a nice park nearby."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een nieuwe buurt",
+      "en": "A new neighborhood",
+      "lines": [
+        {
+          "who": "Ravi",
+          "nl": "Hoe is je nieuwe buurt?",
+          "en": "How's your new neighborhood?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Heel fijn! Er is een bakker om de hoek en er zit een supermarkt in het winkelcentrum.",
+          "en": "Really nice! There's a bakery around the corner and a supermarket in the shopping center."
+        },
+        {
+          "who": "Ravi",
+          "nl": "Is er ook een huisarts?",
+          "en": "Is there a GP too?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, er is een huisartsenpraktijk vlakbij. Ik moet me daar nog inschrijven.",
+          "en": "Yes, there's a GP practice nearby. I still have to register there."
+        },
+        {
+          "who": "Ravi",
+          "nl": "En voor de kinderen van de buren?",
+          "en": "And for the neighbors' kids?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Er zijn twee speeltuinen en er ligt een groot park achter ons huis.",
+          "en": "There are two playgrounds and there's a big park behind our house."
+        },
+        {
+          "who": "Ravi",
+          "nl": "Is het druk?",
+          "en": "Is it busy?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee, het is rustig. Alleen bij de bushalte staan 's ochtends veel mensen.",
+          "en": "No, it's quiet. Only at the bus stop there are a lot of people in the morning."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Er is een bakker om de hoek.",
+          "a": true,
+          "en": "There's a bakery around the corner.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor staat al ingeschreven bij de huisarts.",
+          "a": false,
+          "en": "Taylor is already registered with the GP.",
+          "why": {
+            "nl": "Nee, dat moet nog.",
+            "en": "No, not yet."
+          }
+        },
+        {
+          "q": "Er is één speeltuin.",
+          "a": false,
+          "en": "There's one playground.",
+          "why": {
+            "nl": "Nee, er zijn er twee.",
+            "en": "No, two."
+          }
+        },
+        {
+          "q": "Achter het huis ligt een park.",
+          "a": true,
+          "en": "There's a park behind the house.",
+          "why": {
+            "nl": "Ja, een groot park.",
+            "en": "Yes, a big park."
+          }
+        },
+        {
+          "q": "De buurt is heel druk.",
+          "a": false,
+          "en": "The neighborhood is very busy.",
+          "why": {
+            "nl": "Nee, het is rustig.",
+            "en": "No, it's quiet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Is of zijn? Staat, ligt of zit?",
+      "en": "Is or are? Stands, lies or sits?",
+      "items": [
+        {
+          "q": "Er ___ een apotheek naast de bakker.",
+          "options": [
+            "is",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eén apotheek: er is.",
+            "en": "One: er is."
+          }
+        },
+        {
+          "q": "Er ___ veel fietsen bij het station.",
+          "options": [
+            "is",
+            "zijn"
+          ],
+          "a": 1,
+          "why": {
+            "nl": "Veel fietsen: er zijn.",
+            "en": "Many: er zijn."
+          }
+        },
+        {
+          "q": "Er ___ een grote kerk op het plein.",
+          "options": [
+            "staat",
+            "ligt",
+            "zit"
+          ],
+          "a": 0,
+          "en": "There's a big church on the square.",
+          "why": {
+            "nl": "Een gebouw staat.",
+            "en": "Buildings stand."
+          }
+        },
+        {
+          "q": "Er ___ een kat in de boom!",
+          "options": [
+            "zit",
+            "staat",
+            "ligt"
+          ],
+          "a": 0,
+          "en": "There's a cat in the tree!",
+          "why": {
+            "nl": "Een dier zit erin.",
+            "en": "zitten."
+          }
+        },
+        {
+          "q": "___ er een bushalte in de buurt?",
+          "options": [
+            "Is",
+            "Er is",
+            "Zijn"
+          ],
+          "a": 0,
+          "en": "Is there a bus stop nearby?",
+          "why": {
+            "nl": "Vraag: Is er …?",
+            "en": "Question: Is er …?"
+          }
+        },
+        {
+          "q": "Er ___ een park achter de school.",
+          "options": [
+            "ligt",
+            "zit",
+            "hangt"
+          ],
+          "a": 0,
+          "en": "There's a park behind the school.",
+          "why": {
+            "nl": "Een park ligt.",
+            "en": "Parks lie."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "is",
+            "er",
+            "een",
+            "supermarkt",
+            "in",
+            "de",
+            "buurt"
+          ],
+          "a": [
+            "Is er een supermarkt in de buurt?"
+          ],
+          "en": "Is there a supermarket nearby?"
+        },
+        {
+          "words": [
+            "er",
+            "zijn",
+            "twee",
+            "speeltuinen"
+          ],
+          "a": [
+            "Er zijn twee speeltuinen."
+          ],
+          "en": "There are two playgrounds."
+        },
+        {
+          "words": [
+            "om",
+            "de",
+            "hoek",
+            "is",
+            "een",
+            "bakker"
+          ],
+          "a": [
+            "Om de hoek is een bakker.",
+            "Om de hoek is er een bakker."
+          ],
+          "en": "There's a bakery around the corner."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Er is een bakker, ___ geen slager. (3.8)",
+          "options": [
+            "maar",
+            "want",
+            "dus"
+          ],
+          "a": 0,
+          "en": "There's a bakery, but no butcher.",
+          "why": {
+            "nl": "maar = but.",
+            "en": "but."
+          }
+        },
+        {
+          "q": "Is er een supermarkt? — Nee, er is ___ supermarkt. (8.9)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een → geen.",
+            "en": "een → geen."
+          }
+        },
+        {
+          "q": "Ik woon ___ de tweede verdieping. (3.9)",
+          "options": [
+            "op",
+            "in",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "op de verdieping.",
+            "en": "op."
+          }
+        },
+        {
+          "q": "Ik moet me nog ___. (8.6: zich inschrijven)",
+          "options": [
+            "inschrijven",
+            "inschrijf",
+            "schrijf in"
+          ],
+          "a": 0,
+          "en": "I still have to register.",
+          "why": {
+            "nl": "moet + heel werkwoord aan het eind.",
+            "en": "Infinitive at the end."
+          }
+        },
+        {
+          "q": "De buurt is niet druk. Hij is … (3.10)",
+          "options": [
+            "rustig",
+            "groot",
+            "duur"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "druk ↔ rustig.",
+            "en": "busy ↔ quiet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if there's a GP nearby.",
+          "nl": "Is er een huisarts in de buurt?"
+        },
+        {
+          "prompt": "Say there's a bakery around the corner.",
+          "nl": "Er is een bakker om de hoek."
+        },
+        {
+          "prompt": "Describe one thing in your street.",
+          "nl": "In mijn straat staat een grote boom."
+        }
+      ]
+    }
+  ]
+}

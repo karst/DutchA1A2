@@ -1,0 +1,461 @@
+{
+  "id": "t12-04",
+  "number": "12.4",
+  "nl": "Staan, liggen, zitten, hangen",
+  "en": "Position verbs: where things are and where you put them",
+  "goals": [
+    "Say where something is: staan (upright), liggen (flat), zitten (inside), hangen",
+    "Say where you put something: zetten, leggen, hangen, stoppen",
+    "Describe a room"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "staan",
+          "en": "to stand (upright things)",
+          "say": "STAAHN"
+        },
+        {
+          "nl": "liggen",
+          "en": "to lie (flat things)",
+          "say": "LIKH-khuh"
+        },
+        {
+          "nl": "zitten",
+          "en": "to sit · to be inside",
+          "say": "ZIT-tuh"
+        },
+        {
+          "nl": "hangen",
+          "en": "to hang",
+          "say": "HAHNG-uh"
+        },
+        {
+          "nl": "zetten",
+          "en": "to put (upright)",
+          "say": "ZET-tuh"
+        },
+        {
+          "nl": "leggen",
+          "en": "to put (flat)",
+          "say": "LEKH-khuh"
+        },
+        {
+          "nl": "stoppen in",
+          "en": "to put into",
+          "say": "STOP-puh in"
+        },
+        {
+          "nl": "de verhuisdoos",
+          "en": "the moving box",
+          "say": "duh vur-HOWS-dohs"
+        },
+        {
+          "nl": "het schilderij",
+          "en": "the painting",
+          "say": "ut skhil-duh-REY"
+        },
+        {
+          "nl": "de plank",
+          "en": "the shelf",
+          "say": "duh PLAHNK"
+        },
+        {
+          "nl": "het kussen",
+          "en": "the cushion · pillow",
+          "say": "ut KUHS-suh"
+        },
+        {
+          "nl": "de la",
+          "en": "the drawer",
+          "say": "duh LAAH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Staat het, ligt het of hangt het?",
+      "en": "Does it stand, lie or hang?",
+      "paragraphs": [
+        "English says 'is' almost everywhere: 'The book is on the couch.' Dutch chooses a verb by shape: tall/upright things staan (a bottle, a lamp, a chair, a house!), flat things liggen (a phone, a book flat on the table, a rug), things inside something zitten (keys in a bag, milk in the fridge), and things on a wall or hook hangen.",
+        "You already know staan and liggen from 3.12. New: the PUT verbs. zetten goes with staan, leggen with liggen. Don't mix them: Ik leg de fles neer? — no: Ik zet de fles neer.",
+        "Waar is …? is always fine to ASK. But in the answer, Dutch people almost always use staan/liggen/zitten/hangen."
+      ],
+      "table": [
+        [
+          "waar is het? (positie)",
+          "waar zet je het neer? (beweging)",
+          "voorbeeld"
+        ],
+        [
+          "staan",
+          "zetten",
+          "De lamp staat op de tafel. Ik zet de lamp op de tafel."
+        ],
+        [
+          "liggen",
+          "leggen",
+          "Het boek ligt op de bank. Ik leg het boek op de bank."
+        ],
+        [
+          "hangen",
+          "hangen",
+          "Het schilderij hangt aan de muur. Ik hang het aan de muur."
+        ],
+        [
+          "zitten",
+          "stoppen",
+          "De sleutels zitten in mijn tas. Ik stop ze in mijn tas."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "De verhuisdozen staan in de gang.",
+          "en": "The moving boxes are in the hall."
+        },
+        {
+          "nl": "Leg de kussens maar op de bank.",
+          "en": "Just put the cushions on the couch."
+        },
+        {
+          "nl": "Het geld zit in de la.",
+          "en": "The money is in the drawer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Uitpakken",
+      "en": "Unpacking",
+      "lines": [
+        {
+          "who": "Mirte",
+          "nl": "Waar moet deze lamp?",
+          "en": "Where does this lamp go?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Zet hem maar naast de bank.",
+          "en": "Just put it next to the couch."
+        },
+        {
+          "who": "Mirte",
+          "nl": "En het schilderij van je oma?",
+          "en": "And your grandma's painting?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dat hang ik morgen aan de muur. Leg het nu maar op het bed.",
+          "en": "I'll hang it on the wall tomorrow. Just put it on the bed for now."
+        },
+        {
+          "who": "Mirte",
+          "nl": "Er ligt een sleutel op de vloer!",
+          "en": "There's a key on the floor!"
+        },
+        {
+          "who": "Taylor",
+          "nl": "O, die is van de berging. Stop hem maar in de la.",
+          "en": "Oh, that's for the storage room. Just put it in the drawer."
+        },
+        {
+          "who": "Mirte",
+          "nl": "Waar staat de koffie eigenlijk?",
+          "en": "Where's the coffee, actually?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Die zit nog in een doos … ergens.",
+          "en": "It's still in a box … somewhere."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De lamp komt naast de bank.",
+          "a": true,
+          "en": "The lamp goes next to the couch.",
+          "why": {
+            "nl": "Ja: Zet hem naast de bank.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het schilderij hangt al aan de muur.",
+          "a": false,
+          "en": "The painting is already on the wall.",
+          "why": {
+            "nl": "Nee, het ligt op het bed. Morgen hangt Taylor het op.",
+            "en": "No, it's on the bed for now."
+          }
+        },
+        {
+          "q": "De sleutel is van de berging.",
+          "a": true,
+          "en": "The key is for the storage room.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De koffie staat in de keuken.",
+          "a": false,
+          "en": "The coffee is in the kitchen.",
+          "why": {
+            "nl": "Nee, de koffie zit nog in een doos.",
+            "en": "No, it's still in a box."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk werkwoord past?",
+      "en": "Which verb fits?",
+      "items": [
+        {
+          "q": "De fles melk ___ in de koelkast.",
+          "options": [
+            "staat",
+            "ligt",
+            "hangt"
+          ],
+          "a": 0,
+          "en": "The bottle of milk is in the fridge.",
+          "why": {
+            "nl": "Een fles staat (rechtop).",
+            "en": "A bottle stands."
+          }
+        },
+        {
+          "q": "Mijn telefoon ___ op de tafel.",
+          "options": [
+            "ligt",
+            "staat",
+            "zit"
+          ],
+          "a": 0,
+          "en": "My phone is on the table.",
+          "why": {
+            "nl": "Plat: liggen.",
+            "en": "Flat: liggen."
+          }
+        },
+        {
+          "q": "Mijn jas ___ aan de kapstok.",
+          "options": [
+            "hangt",
+            "ligt",
+            "staat"
+          ],
+          "a": 0,
+          "en": "My coat is on the coat rack.",
+          "why": {
+            "nl": "Aan een haak: hangen.",
+            "en": "On a hook: hangen."
+          }
+        },
+        {
+          "q": "De sleutels ___ in mijn broekzak.",
+          "options": [
+            "zitten",
+            "liggen",
+            "staan"
+          ],
+          "a": 0,
+          "en": "The keys are in my pocket.",
+          "why": {
+            "nl": "Erin: zitten.",
+            "en": "Inside: zitten."
+          }
+        },
+        {
+          "q": "Wil jij de borden op tafel ___?",
+          "options": [
+            "zetten",
+            "leggen",
+            "hangen"
+          ],
+          "a": 0,
+          "en": "Will you put the plates on the table?",
+          "why": {
+            "nl": "Borden zet je op tafel (zoals 4.5).",
+            "en": "You 'zetten' plates."
+          }
+        },
+        {
+          "q": "Ik ___ de krant op de bank.",
+          "options": [
+            "leg",
+            "zet",
+            "hang"
+          ],
+          "a": 0,
+          "en": "I put the newspaper on the couch.",
+          "why": {
+            "nl": "Plat neerleggen: leggen.",
+            "en": "Flat: leggen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "zet",
+            "de",
+            "lamp",
+            "naast",
+            "de",
+            "bank"
+          ],
+          "a": [
+            "Zet de lamp naast de bank."
+          ],
+          "en": "Put the lamp next to the couch."
+        },
+        {
+          "words": [
+            "het",
+            "boek",
+            "ligt",
+            "op",
+            "de",
+            "plank"
+          ],
+          "a": [
+            "Het boek ligt op de plank."
+          ],
+          "en": "The book is on the shelf."
+        },
+        {
+          "words": [
+            "de",
+            "foto",
+            "hangt",
+            "aan",
+            "de",
+            "muur"
+          ],
+          "a": [
+            "De foto hangt aan de muur."
+          ],
+          "en": "The photo is on the wall."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Zet de lamp ___ de bank. (7.6: next to)",
+          "options": [
+            "naast",
+            "onder",
+            "tussen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "naast = next to.",
+            "en": "next to."
+          }
+        },
+        {
+          "q": "De bank, de tafel en de kast zijn … (3.5)",
+          "options": [
+            "meubels",
+            "kamers",
+            "dozen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meubels = furniture.",
+            "en": "furniture."
+          }
+        },
+        {
+          "q": "___ lamp is mooi. (11.9: de lamp, hier)",
+          "options": [
+            "Deze",
+            "Dit",
+            "Die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de lamp hier → deze.",
+            "en": "deze."
+          }
+        },
+        {
+          "q": "Leg het boek ___ op het bed. (11.6: softens a command)",
+          "options": [
+            "maar",
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "en": "Just put the book on the bed.",
+          "why": {
+            "nl": "maar maakt een opdracht vriendelijker.",
+            "en": "maar softens it."
+          }
+        },
+        {
+          "q": "Het schilderij is van mijn oma. Het is … schilderij. (7.12)",
+          "options": [
+            "haar",
+            "zijn",
+            "hun"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "van oma → haar.",
+            "en": "her."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say the lamp is on the table.",
+          "nl": "De lamp staat op de tafel."
+        },
+        {
+          "prompt": "Tell someone to put the book on the shelf.",
+          "nl": "Leg het boek maar op de plank."
+        },
+        {
+          "prompt": "Say your keys are in your bag.",
+          "nl": "Mijn sleutels zitten in mijn tas."
+        }
+      ]
+    }
+  ]
+}

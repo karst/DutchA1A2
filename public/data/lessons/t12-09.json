@@ -1,0 +1,400 @@
+{
+  "id": "t12-09",
+  "number": "12.9",
+  "nl": "De buren",
+  "en": "The neighbors",
+  "goals": [
+    "Have small talk with neighbors and accept a parcel for them",
+    "Ask something friendly vs. make a complaint",
+    "Use zou je … kunnen? / Zou u … willen? for polite requests"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de buurman · de buurvrouw",
+          "en": "the neighbor (m · f)",
+          "say": "duh BUUR-mahn · duh BUUR-vrow"
+        },
+        {
+          "nl": "het pakketje",
+          "en": "the parcel",
+          "say": "ut pah-KET-yuh"
+        },
+        {
+          "nl": "aannemen",
+          "en": "to accept · to take in",
+          "say": "AAHN-nay-muh"
+        },
+        {
+          "nl": "de overlast",
+          "en": "the nuisance",
+          "say": "duh OH-vur-lahst"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "the noise",
+          "say": "ut lah-VAAHY"
+        },
+        {
+          "nl": "klagen",
+          "en": "to complain",
+          "say": "KLAAH-khuh"
+        },
+        {
+          "nl": "Zou je … kunnen?",
+          "en": "Could you …?",
+          "say": "ZOW yuh … KUHN-nuh"
+        },
+        {
+          "nl": "Zou u … willen?",
+          "en": "Would you …? (polite)",
+          "say": "ZOW uu … VIL-luh"
+        },
+        {
+          "nl": "zachter",
+          "en": "more quietly · softer",
+          "say": "ZAHKH-tur"
+        },
+        {
+          "nl": "het feestje",
+          "en": "the party",
+          "say": "ut FAYST-yuh"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "the birthday",
+          "say": "duh vur-YAAHR-dahkh"
+        },
+        {
+          "nl": "Gefeliciteerd!",
+          "en": "Congratulations! · Happy birthday!",
+          "say": "khuh-fay-lee-see-TAYRT"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Drie keer de buren",
+      "en": "The neighbors, three times",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Hoi, ik ben Taylor, uw nieuwe buur. Ik heb een pakketje voor u aangenomen.",
+          "en": "Hi, I'm Taylor, your new neighbor. I took in a parcel for you."
+        },
+        {
+          "who": "Joke",
+          "nl": "O, wat aardig! Zeg maar je, hoor. Ik ben Joke.",
+          "en": "Oh, how kind! Call me 'je'. I'm Joke."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Joke, zaterdag geef ik een feestje voor mijn verjaardag. Het kan iets later worden. Je bent ook welkom!",
+          "en": "Joke, on Saturday I'm having a party for my birthday. It may go a bit late. You're welcome too!"
+        },
+        {
+          "who": "Joke",
+          "nl": "Leuk! Gefeliciteerd alvast.",
+          "en": "Nice! Happy birthday in advance."
+        },
+        {
+          "nl": "—",
+          "en": "—"
+        },
+        {
+          "who": "buurman Henk",
+          "nl": "Goedenavond. Sorry dat ik stoor. Het is half één … zou je de muziek iets zachter kunnen zetten?",
+          "en": "Good evening. Sorry to bother you. It's half past twelve … could you turn the music down a bit?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "O, sorry! Natuurlijk, meteen.",
+          "en": "Oh, sorry! Of course, right away."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Vriendelijk vragen",
+      "en": "Asking nicely",
+      "paragraphs": [
+        "Polite requests with zou: Zou je … kunnen? (Could you …?) · Zou u … willen? (Would you …?). The second verb goes to the end: Zou je de muziek zachter kunnen zetten?",
+        "Dutch neighbors are direct, but friendly first: Sorry dat ik stoor (sorry to bother you), then the problem, then a request. Most people solve noise problems by talking first.",
+        "Common custom: having a party? Tell the neighbors (or put a note in their mailbox) and invite them. Taking in parcels for each other is very normal.",
+        "Review (3.4): Zeg maar je = you can call me je. Gefeliciteerd! is said to the birthday person — and in the Netherlands also to their family: Gefeliciteerd met je moeder!",
+        "Half één = 12:30 (half past twelve; one o'clock minus half an hour)."
+      ],
+      "examples": [
+        {
+          "nl": "Zou je het pakketje willen aannemen?",
+          "en": "Would you take in the parcel?"
+        },
+        {
+          "nl": "Zou u iets zachter kunnen praten?",
+          "en": "Could you talk a bit more quietly?"
+        },
+        {
+          "nl": "Sorry dat ik stoor.",
+          "en": "Sorry to bother you."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft een pakketje voor Joke.",
+          "a": true,
+          "en": "Taylor has a parcel for Joke.",
+          "why": {
+            "nl": "Ja, Taylor heeft het aangenomen.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Joke wil 'u' blijven zeggen.",
+          "a": false,
+          "en": "Joke wants to keep saying 'u'.",
+          "why": {
+            "nl": "Nee: Zeg maar je.",
+            "en": "No: 'Call me je.'"
+          }
+        },
+        {
+          "q": "Taylor nodigt Joke uit voor het feestje.",
+          "a": true,
+          "en": "Taylor invites Joke to the party.",
+          "why": {
+            "nl": "Ja: Je bent ook welkom!",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Henk komt om tien uur 's avonds.",
+          "a": false,
+          "en": "Henk comes at 10 p.m.",
+          "why": {
+            "nl": "Nee, om half één 's nachts.",
+            "en": "No, at 12:30 a.m."
+          }
+        },
+        {
+          "q": "Henk is heel boos en schreeuwt.",
+          "a": false,
+          "en": "Henk is very angry and shouts.",
+          "why": {
+            "nl": "Nee, hij vraagt het vriendelijk.",
+            "en": "No, he asks nicely."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het meest vriendelijk?",
+      "en": "What's the friendliest?",
+      "items": [
+        {
+          "options": [
+            "Zou je de muziek zachter kunnen zetten?",
+            "Muziek zachter!",
+            "Jij bent te luid."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zou je … kunnen? = beleefd.",
+            "en": "Polite."
+          }
+        },
+        {
+          "options": [
+            "Zou u mijn pakketje willen aannemen?",
+            "Neem mijn pakketje aan.",
+            "Pakketje. Aannemen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zou u … willen? = heel beleefd.",
+            "en": "Very polite."
+          }
+        },
+        {
+          "q": "Je wilt iets vragen en de buurman is bezig. Je begint met:",
+          "options": [
+            "Sorry dat ik stoor.",
+            "Hé, luister!",
+            "Doe dat niet."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Sorry dat ik stoor = netjes beginnen.",
+            "en": "Polite opener."
+          }
+        },
+        {
+          "q": "De buurvrouw is jarig. Je zegt:",
+          "options": [
+            "Gefeliciteerd!",
+            "Beterschap!",
+            "Sterkte!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Verjaardag → Gefeliciteerd!",
+            "en": "Birthday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "zou",
+            "je",
+            "de",
+            "muziek",
+            "zachter",
+            "kunnen",
+            "zetten"
+          ],
+          "a": [
+            "Zou je de muziek zachter kunnen zetten?"
+          ],
+          "en": "Could you turn the music down?"
+        },
+        {
+          "words": [
+            "sorry",
+            "dat",
+            "ik",
+            "stoor"
+          ],
+          "a": [
+            "Sorry dat ik stoor."
+          ],
+          "en": "Sorry to bother you."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "een",
+            "pakketje",
+            "voor",
+            "u"
+          ],
+          "a": [
+            "Ik heb een pakketje voor u."
+          ],
+          "en": "I have a parcel for you."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb een pakketje ___. (11.11: aannemen)",
+          "options": [
+            "aangenomen",
+            "geaannemen",
+            "aannemt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aannemen → aangenomen (ge in het midden).",
+            "en": "ge in the middle."
+          }
+        },
+        {
+          "q": "Half één = … (11.4)",
+          "options": [
+            "12:30",
+            "1:30",
+            "0:15"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "half één = een half uur voor één.",
+            "en": "half past twelve."
+          }
+        },
+        {
+          "q": "Zaterdag ___ ik een feestje. (11.2)",
+          "options": [
+            "geef",
+            "ik geef"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Wil je ook komen? Beleefd ja zeggen: (11.12)",
+          "options": [
+            "Ja, leuk! Graag.",
+            "Misschien niet.",
+            "Nee."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, leuk!",
+            "en": "Yes, nice!"
+          }
+        },
+        {
+          "q": "Joke is een vrouw. Ze is mijn … (3.4)",
+          "options": [
+            "buurvrouw",
+            "buurman"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vrouw → buurvrouw.",
+            "en": "buurvrouw."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce yourself to a new neighbor.",
+          "nl": "Hallo, ik ben …, uw nieuwe buur."
+        },
+        {
+          "prompt": "Ask a neighbor politely to take in a parcel for you.",
+          "nl": "Zou je een pakketje voor mij willen aannemen?"
+        },
+        {
+          "prompt": "Ask a neighbor politely to turn the music down.",
+          "nl": "Sorry dat ik stoor. Zou je de muziek iets zachter kunnen zetten?"
+        }
+      ]
+    }
+  ]
+}

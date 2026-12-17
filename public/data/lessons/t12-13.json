@@ -1,0 +1,303 @@
+{
+  "id": "t12-13",
+  "number": "12.13",
+  "nl": "Luisteren: in de buurt",
+  "en": "Listening: around the neighborhood",
+  "goals": [
+    "Understand short messages and announcements in the neighborhood",
+    "Pick out the key facts: what, when, where",
+    "Review the whole theme"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de bewonersvereniging",
+          "en": "the residents' association",
+          "say": "duh buh-VOH-nurs-vur-ay-nuh-khing"
+        },
+        {
+          "nl": "de bewoner",
+          "en": "the resident",
+          "say": "duh buh-VOH-nur"
+        },
+        {
+          "nl": "de werkzaamheden",
+          "en": "the (road) works",
+          "say": "duh VERK-zaahm-hay-duh"
+        },
+        {
+          "nl": "afgesloten",
+          "en": "closed off",
+          "say": "AHF-khuh-sloh-tuh"
+        },
+        {
+          "nl": "de opruimdag",
+          "en": "the clean-up day",
+          "say": "duh OP-rowm-dahkh"
+        },
+        {
+          "nl": "meedoen",
+          "en": "to join in · take part",
+          "say": "MAY-doon"
+        },
+        {
+          "nl": "de buurtapp",
+          "en": "the neighborhood app group",
+          "say": "duh BUURT-ep"
+        },
+        {
+          "nl": "de omleiding",
+          "en": "the detour",
+          "say": "duh OM-ley-ding"
+        },
+        {
+          "nl": "de stoep",
+          "en": "the sidewalk",
+          "say": "duh STOOP"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Luistertips",
+      "en": "Listening tips",
+      "paragraphs": [
+        "First read the questions — then you know what to listen for: a day, a time, a place?",
+        "You don't need every word. Listen for the key words: data (dates), tijden (times), plaatsen (places), and words like niet, geen, wel.",
+        "Times on announcements are often 24-hour: 19.30 uur = 7:30 p.m."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Drie berichten uit de buurt",
+      "en": "Three messages from the neighborhood",
+      "lines": [
+        {
+          "who": "gemeente",
+          "nl": "Bericht 1 — Beste bewoners, van maandag 10 tot en met vrijdag 14 maart is de Van Lieflandlaan afgesloten voor auto's. Er zijn werkzaamheden aan de riolering. Fietsers en voetgangers kunnen er wel langs. Volg de omleiding.",
+          "en": "Message 1 — Dear residents, from Monday the 10th through Friday the 14th of March the Van Lieflandlaan is closed to cars. There's work on the sewer system. Cyclists and pedestrians can still get through. Follow the detour."
+        },
+        {
+          "who": "buurtapp",
+          "nl": "Bericht 2 — Hoi buren! Zaterdag is de opruimdag van de bewonersvereniging. We beginnen om tien uur bij de speeltuin. Handschoenen en vuilniszakken zijn er. Na afloop is er koffie en appeltaart. Doe je mee?",
+          "en": "Message 2 — Hi neighbors! Saturday is the residents' association's clean-up day. We start at ten at the playground. Gloves and trash bags are provided. Afterwards there's coffee and apple pie. Will you join?"
+        },
+        {
+          "who": "buurvrouw",
+          "nl": "Bericht 3 — Hallo, ik ben mijn kat kwijt. Hij is grijs met een witte poot en heet Mister. Hebt u hem gezien? Bel 06 41 22 87 30. Bedankt!",
+          "en": "Message 3 — Hello, I've lost my cat. He's gray with a white paw and is called Mister. Have you seen him? Call 06 41 22 87 30. Thanks!"
+        }
+      ],
+      "instruction": "All names, streets and numbers in these messages are made up."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De straat is een week afgesloten voor auto's.",
+          "a": true,
+          "en": "The street is closed to cars for a week.",
+          "why": {
+            "nl": "Ja, van maandag tot en met vrijdag.",
+            "en": "Yes, Monday through Friday."
+          }
+        },
+        {
+          "q": "Fietsers mogen er ook niet langs.",
+          "a": false,
+          "en": "Cyclists can't get through either.",
+          "why": {
+            "nl": "Nee: fietsers kunnen er wel langs.",
+            "en": "No, cyclists can."
+          }
+        },
+        {
+          "q": "De opruimdag begint om tien uur bij de speeltuin.",
+          "a": true,
+          "en": "The clean-up starts at ten at the playground.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je moet zelf vuilniszakken meenemen.",
+          "a": false,
+          "en": "You must bring your own trash bags.",
+          "why": {
+            "nl": "Nee, die zijn er al.",
+            "en": "No, they're provided."
+          }
+        },
+        {
+          "q": "De kat is zwart.",
+          "a": false,
+          "en": "The cat is black.",
+          "why": {
+            "nl": "Nee, grijs met een witte poot.",
+            "en": "No, gray with a white paw."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "De straat is afgesloten voor auto's.",
+          "options": [
+            "De straat is afgesloten voor auto's.",
+            "De straat is open voor auto's.",
+            "De straat is afgesloten voor fietsers."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "We beginnen om tien uur bij de speeltuin.",
+          "options": [
+            "We beginnen om tien uur bij de speeltuin.",
+            "We beginnen om twee uur bij de school.",
+            "We beginnen om tien uur bij het station."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "nul zes, eenenveertig, tweeëntwintig, zevenentachtig, dertig",
+          "options": [
+            "06 41 22 87 30",
+            "06 14 22 78 30",
+            "06 41 32 87 20"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Hebt u hem gezien?",
+          "options": [
+            "Hebt u hem gezien?",
+            "Hebt u hem gehoord?",
+            "Bent u hem kwijt?"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 12",
+      "en": "Review of Theme 12",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Waar gaat het lege pak melk heen? (12.6)",
+          "options": [
+            "pmd (of restafval, verschilt per gemeente)",
+            "glasbak",
+            "textiel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Drankkarton → pmd.",
+            "en": "Drink carton → pmd."
+          }
+        },
+        {
+          "q": "De kraan lekt. Je belt … (12.7)",
+          "options": [
+            "de verhuurder",
+            "de gemeente",
+            "de buren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Problemen in huis → de verhuurder.",
+            "en": "The landlord."
+          }
+        },
+        {
+          "q": "Je verhuist. Je geeft het door aan … (12.11)",
+          "options": [
+            "de nieuwe gemeente",
+            "de oude buren",
+            "de supermarkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De gemeente waar je gaat wonen.",
+            "en": "The new municipality."
+          }
+        },
+        {
+          "q": "De borg mag maximaal … zijn. (12.2)",
+          "options": [
+            "twee maanden kale huur",
+            "een jaar huur",
+            "drie weken huur"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Sinds 1 juli 2023: max twee maanden.",
+            "en": "Max two months."
+          }
+        },
+        {
+          "q": "Het boek ___ op de plank. (12.4)",
+          "options": [
+            "ligt",
+            "zit",
+            "hangt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plat → ligt.",
+            "en": "Flat → ligt."
+          }
+        },
+        {
+          "q": "de foto → twee … (12.10)",
+          "options": [
+            "foto's",
+            "fotos",
+            "fotoën"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-o → -'s.",
+            "en": "-'s."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask a neighbor if they're joining the clean-up day.",
+          "nl": "Doe je mee met de opruimdag?"
+        },
+        {
+          "prompt": "Say the street is closed to cars.",
+          "nl": "De straat is afgesloten voor auto's."
+        },
+        {
+          "prompt": "Ask someone if they've seen your cat.",
+          "nl": "Hebt u mijn kat gezien?"
+        }
+      ]
+    }
+  ]
+}

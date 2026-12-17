@@ -1,0 +1,425 @@
+{
+  "id": "t12-07",
+  "number": "12.7",
+  "nl": "Er is iets kapot",
+  "en": "Something is broken — calling the landlord",
+  "goals": [
+    "Describe a problem in the house: lekken, doet het niet, kapot, verstopt",
+    "Call or e-mail the landlord politely",
+    "Who pays? Small repairs are often for the tenant, big ones for the landlord"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "kapot",
+          "en": "broken",
+          "say": "kah-POT"
+        },
+        {
+          "nl": "Het doet het niet.",
+          "en": "It doesn't work.",
+          "say": "ut DOOT ut NEET"
+        },
+        {
+          "nl": "lekken",
+          "en": "to leak",
+          "say": "LEK-kuh"
+        },
+        {
+          "nl": "verstopt",
+          "en": "blocked · clogged",
+          "say": "vur-STOPT"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "the heating",
+          "say": "duh vur-VAHR-ming"
+        },
+        {
+          "nl": "de cv-ketel",
+          "en": "the boiler (central heating)",
+          "say": "duh say-VAY-kay-tul"
+        },
+        {
+          "nl": "de kraan",
+          "en": "the faucet",
+          "say": "duh KRAAHN"
+        },
+        {
+          "nl": "de monteur",
+          "en": "the repair person · technician",
+          "say": "duh mon-TUR"
+        },
+        {
+          "nl": "repareren",
+          "en": "to repair",
+          "say": "ray-pah-RAY-ruh"
+        },
+        {
+          "nl": "de storing",
+          "en": "the malfunction · outage",
+          "say": "duh STOH-ring"
+        },
+        {
+          "nl": "het lampje",
+          "en": "the little light",
+          "say": "ut LAHMP-yuh"
+        },
+        {
+          "nl": "zo snel mogelijk",
+          "en": "as soon as possible",
+          "say": "zoh SNEL MOH-khuh-luk"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Geen warm water",
+      "en": "No hot water",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Goedemiddag, met Taylor Brooks van de Van Lieflandlaan 8.",
+          "en": "Good afternoon, Taylor Brooks from Van Lieflandlaan 8."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik bel omdat de cv-ketel het niet doet. Ik heb geen warm water en de verwarming is koud.",
+          "en": "I'm calling because the boiler isn't working. I have no hot water and the heating is cold."
+        },
+        {
+          "who": "verhuurder",
+          "nl": "Vervelend! Ziet u een lampje op de ketel?",
+          "en": "How annoying! Do you see a light on the boiler?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, er knippert een rood lampje.",
+          "en": "Yes, a red light is blinking."
+        },
+        {
+          "who": "verhuurder",
+          "nl": "Dan is er een storing. Ik stuur morgenochtend een monteur.",
+          "en": "Then there's a malfunction. I'll send a technician tomorrow morning."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Hoe laat komt de monteur ongeveer?",
+          "en": "About what time is the technician coming?"
+        },
+        {
+          "who": "verhuurder",
+          "nl": "Tussen acht en twaalf uur. U hoeft zelf niets te betalen, dat doen wij.",
+          "en": "Between eight and twelve. You don't pay anything yourself; we take care of that."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Fijn, dank u wel. En de kraan in de badkamer lekt ook een beetje.",
+          "en": "Great, thank you. And the faucet in the bathroom leaks a little too."
+        },
+        {
+          "who": "verhuurder",
+          "nl": "Dat is klein onderhoud. Een nieuw rubbertje kunt u zelf kopen.",
+          "en": "That's minor maintenance. You can buy a new washer yourself."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wie betaalt?",
+      "en": "Who pays?",
+      "paragraphs": [
+        "The landlord (verhuurder) pays for big repairs: the boiler, the roof, leaking pipes in the wall.",
+        "The tenant (huurder) pays for small, everyday repairs (klein onderhoud): a new washer in a faucet, a light bulb, a blocked sink you caused. Your contract or the landlord's list tells you exactly. The government's website rijksoverheid.nl has the full list.",
+        "Describing a problem: X doet het niet · X is kapot · X lekt · X is verstopt. Start with who you are and your address, then the problem, then ask: Wanneer kan iemand komen?",
+        "Review (11.4, 12-hour help): tussen acht en twaalf uur = between 8 a.m. and noon."
+      ],
+      "examples": [
+        {
+          "nl": "De wc is verstopt.",
+          "en": "The toilet is blocked."
+        },
+        {
+          "nl": "De douche lekt.",
+          "en": "The shower is leaking."
+        },
+        {
+          "nl": "Wanneer kan de monteur komen?",
+          "en": "When can the technician come?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft geen warm water.",
+          "a": true,
+          "en": "Taylor has no hot water.",
+          "why": {
+            "nl": "Ja, de cv-ketel doet het niet.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Er knippert een groen lampje.",
+          "a": false,
+          "en": "A green light is blinking.",
+          "why": {
+            "nl": "Nee, een rood lampje.",
+            "en": "No, a red one."
+          }
+        },
+        {
+          "q": "De monteur komt vanavond.",
+          "a": false,
+          "en": "The technician is coming tonight.",
+          "why": {
+            "nl": "Nee, morgenochtend tussen acht en twaalf.",
+            "en": "No, tomorrow morning."
+          }
+        },
+        {
+          "q": "Taylor moet de monteur betalen.",
+          "a": false,
+          "en": "Taylor has to pay the technician.",
+          "why": {
+            "nl": "Nee, de verhuurder betaalt.",
+            "en": "No, the landlord pays."
+          }
+        },
+        {
+          "q": "Een rubbertje voor de kraan koopt Taylor zelf.",
+          "a": true,
+          "en": "Taylor buys a washer for the faucet themselves.",
+          "why": {
+            "nl": "Ja, dat is klein onderhoud.",
+            "en": "Yes, minor maintenance."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het probleem?",
+      "en": "What's the problem?",
+      "items": [
+        {
+          "q": "Er komt water onder de wasmachine vandaan. De wasmachine …",
+          "options": [
+            "lekt",
+            "is verstopt",
+            "is koud"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Water eruit = lekken.",
+            "en": "Leaking."
+          }
+        },
+        {
+          "q": "Het water in de gootsteen gaat niet weg. De gootsteen is …",
+          "options": [
+            "verstopt",
+            "kapot",
+            "lek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Water blijft staan = verstopt.",
+            "en": "Clogged."
+          }
+        },
+        {
+          "q": "Je drukt op de knop, maar er gebeurt niets. De lamp …",
+          "options": [
+            "doet het niet",
+            "lekt",
+            "is verstopt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het doet het niet = it doesn't work.",
+            "en": "It doesn't work."
+          }
+        },
+        {
+          "q": "Wie betaalt een nieuw dak?",
+          "options": [
+            "de verhuurder",
+            "de huurder",
+            "de buren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Groot onderhoud: de verhuurder.",
+            "en": "Big repairs: landlord."
+          }
+        },
+        {
+          "q": "Wie betaalt een nieuwe lamp in de gang van je huis?",
+          "options": [
+            "de huurder",
+            "de verhuurder",
+            "de gemeente"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Klein onderhoud: de huurder.",
+            "en": "Small repairs: tenant."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "verwarming",
+            "doet",
+            "het",
+            "niet"
+          ],
+          "a": [
+            "De verwarming doet het niet."
+          ],
+          "en": "The heating doesn't work."
+        },
+        {
+          "words": [
+            "wanneer",
+            "kan",
+            "de",
+            "monteur",
+            "komen"
+          ],
+          "a": [
+            "Wanneer kan de monteur komen?"
+          ],
+          "en": "When can the technician come?"
+        },
+        {
+          "words": [
+            "ik",
+            "bel",
+            "over",
+            "de",
+            "cv-ketel"
+          ],
+          "a": [
+            "Ik bel over de cv-ketel."
+          ],
+          "en": "I'm calling about the boiler."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Goedemiddag, ___ Taylor. (1.1 / 11.13)",
+          "options": [
+            "met",
+            "van",
+            "ben"
+          ],
+          "a": 0,
+          "en": "Good afternoon, Taylor speaking.",
+          "why": {
+            "nl": "Aan de telefoon: met + naam.",
+            "en": "On the phone: met + name."
+          }
+        },
+        {
+          "q": "Tussen acht en twaalf uur = … (11.4)",
+          "options": [
+            "8 a.m. – noon",
+            "8 p.m. – midnight",
+            "8 – 12 minutes"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'s ochtends tot twaalf uur.",
+            "en": "Morning until noon."
+          }
+        },
+        {
+          "q": "De monteur ___ morgen. (11.2: Morgen …)",
+          "options": [
+            "Morgen komt de monteur.",
+            "Morgen de monteur komt."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Kunt u ___ zo snel mogelijk helpen? (5.8)",
+          "options": [
+            "mij",
+            "ik",
+            "mijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "helpen + mij.",
+            "en": "help me."
+          }
+        },
+        {
+          "q": "De kraan lekt ___ beetje.",
+          "options": [
+            "een",
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een beetje = a little.",
+            "en": "a little."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Introduce yourself on the phone with your name and address.",
+          "nl": "Goedemiddag, met … van de …straat …"
+        },
+        {
+          "prompt": "Say the heating doesn't work.",
+          "nl": "De verwarming doet het niet."
+        },
+        {
+          "prompt": "Ask when someone can come.",
+          "nl": "Wanneer kan er iemand komen?"
+        }
+      ]
+    }
+  ]
+}

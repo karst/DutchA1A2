@@ -1,0 +1,412 @@
+{
+  "id": "t12-01",
+  "number": "12.1",
+  "nl": "Een huis zoeken",
+  "en": "Looking for a place to live",
+  "goals": [
+    "Read a short rental ad: rooms, m², price per month",
+    "Know the difference between sociale huur and the vrije sector",
+    "Ask questions about a house: Hoeveel kost …? Is er …?"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de huurwoning",
+          "en": "the rental home",
+          "say": "duh HUUR-woh-ning"
+        },
+        {
+          "nl": "de koopwoning",
+          "en": "the owner-occupied home",
+          "say": "duh KOHP-woh-ning"
+        },
+        {
+          "nl": "de advertentie",
+          "en": "the ad",
+          "say": "duh aht-vur-TEN-see"
+        },
+        {
+          "nl": "de huur",
+          "en": "the rent",
+          "say": "duh HUUR"
+        },
+        {
+          "nl": "kale huur",
+          "en": "basic rent (without extra costs)",
+          "say": "KAAH-luh HUUR"
+        },
+        {
+          "nl": "de servicekosten",
+          "en": "the service charges",
+          "say": "duh SUR-vis-kos-tuh",
+          "note": "for things like cleaning the stairwell"
+        },
+        {
+          "nl": "de vierkante meter (m²)",
+          "en": "the square meter",
+          "say": "duh VEER-kahn-tuh MAY-tur",
+          "note": "1 m² ≈ 10.8 sq ft"
+        },
+        {
+          "nl": "de wachtlijst",
+          "en": "the waiting list",
+          "say": "duh VAHKHT-leyst"
+        },
+        {
+          "nl": "de makelaar",
+          "en": "the real-estate agent",
+          "say": "duh MAAH-kuh-laahr"
+        },
+        {
+          "nl": "de bezichtiging",
+          "en": "the viewing",
+          "say": "duh buh-ZIKH-tuh-khing"
+        },
+        {
+          "nl": "gemeubileerd",
+          "en": "furnished",
+          "say": "khuh-muh-bee-LAYRT"
+        },
+        {
+          "nl": "beschikbaar",
+          "en": "available",
+          "say": "buh-SKHIK-baahr"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Taylor zoekt een groter huis",
+      "en": "Taylor is looking for a bigger place",
+      "lines": [
+        {
+          "nl": "Taylor woont al een jaar in Utrecht, in een klein appartement.",
+          "en": "Taylor has lived in Utrecht for a year, in a small apartment."
+        },
+        {
+          "nl": "Het is te klein: er is geen werkkamer en geen balkon.",
+          "en": "It's too small: there's no study and no balcony."
+        },
+        {
+          "nl": "Op een website staat een advertentie:",
+          "en": "There's an ad on a website:"
+        },
+        {
+          "nl": "Te huur: appartement in Utrecht-Oost, 3 kamers, 72 m², met balkon.",
+          "en": "For rent: apartment in Utrecht-Oost, 3 rooms, 72 m², with balcony."
+        },
+        {
+          "nl": "Kale huur € 1.150 per maand, servicekosten € 45. Beschikbaar per 1 maart.",
+          "en": "Basic rent €1,150 a month, service charges €45. Available from March 1."
+        },
+        {
+          "nl": "Niet gemeubileerd. Bezichtiging op afspraak via de makelaar.",
+          "en": "Unfurnished. Viewing by appointment via the agent."
+        },
+        {
+          "nl": "Taylor belt meteen. De bezichtiging is zaterdag om elf uur.",
+          "en": "Taylor calls right away. The viewing is on Saturday at eleven."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Huren in Nederland",
+      "en": "Renting in the Netherlands",
+      "paragraphs": [
+        "There are two kinds of rental homes. Sociale huur: cheaper homes from a woningcorporatie (housing association), for people with a lower income. In most cities there's a long waiting list — often many years.",
+        "Vrije sector (private sector): higher rents, no waiting list, but you pay more. Many newcomers start here.",
+        "Kale huur = rent without extras. Servicekosten (cleaning the shared hall, a caretaker …) come on top. Gas, water and electricity are usually NOT included.",
+        "Size is given in m²: 72 m² is about 775 sq ft. Gemeubileerd = furnished; most Dutch rentals are unfurnished — sometimes even without floors or curtains!"
+      ],
+      "examples": [
+        {
+          "nl": "Hoeveel is de huur per maand?",
+          "en": "How much is the rent per month?"
+        },
+        {
+          "nl": "Is het appartement nog beschikbaar?",
+          "en": "Is the apartment still available?"
+        },
+        {
+          "nl": "Wanneer kan ik komen kijken?",
+          "en": "When can I come and have a look?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het appartement van Taylor is te groot.",
+          "a": false,
+          "en": "Taylor's apartment is too big.",
+          "why": {
+            "nl": "Nee, het is te klein.",
+            "en": "No, too small."
+          }
+        },
+        {
+          "q": "Het nieuwe appartement heeft drie kamers.",
+          "a": true,
+          "en": "The new apartment has three rooms.",
+          "why": {
+            "nl": "Ja, 3 kamers en 72 m².",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De servicekosten zitten in de kale huur.",
+          "a": false,
+          "en": "The service charges are included in the basic rent.",
+          "why": {
+            "nl": "Nee, die komen erbij: € 45.",
+            "en": "No, they come on top."
+          }
+        },
+        {
+          "q": "Er staan al meubels in het appartement.",
+          "a": false,
+          "en": "There's already furniture in the apartment.",
+          "why": {
+            "nl": "Nee, het is niet gemeubileerd.",
+            "en": "No, it's unfurnished."
+          }
+        },
+        {
+          "q": "De bezichtiging is op zaterdag.",
+          "a": true,
+          "en": "The viewing is on Saturday.",
+          "why": {
+            "nl": "Ja, om elf uur.",
+            "en": "Yes, at eleven."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Je hebt een laag inkomen. Je zoekt een goedkope woning van een woningcorporatie: …",
+          "options": [
+            "sociale huur",
+            "een koopwoning",
+            "de vrije sector"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Sociale huur is voor een lager inkomen.",
+            "en": "For a lower income."
+          }
+        },
+        {
+          "q": "Je wilt een woning eerst zien. Je maakt een afspraak voor een …",
+          "options": [
+            "bezichtiging",
+            "wachtlijst",
+            "advertentie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bezichtiging = viewing.",
+            "en": "viewing."
+          }
+        },
+        {
+          "q": "Er staan een bed en een bank in. Het is …",
+          "options": [
+            "gemeubileerd",
+            "beschikbaar",
+            "kaal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "met meubels = gemeubileerd.",
+            "en": "furnished."
+          }
+        },
+        {
+          "q": "De huur zonder extra kosten heet …",
+          "options": [
+            "kale huur",
+            "servicekosten",
+            "de borg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kale huur = basic rent.",
+            "en": "basic rent."
+          }
+        },
+        {
+          "q": "Je wacht al zes jaar op een sociale huurwoning. Je staat op de …",
+          "options": [
+            "wachtlijst",
+            "makelaar",
+            "bezichtiging"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wachtlijst = waiting list.",
+            "en": "waiting list."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "hoeveel",
+            "is",
+            "de",
+            "huur",
+            "per",
+            "maand"
+          ],
+          "a": [
+            "Hoeveel is de huur per maand?"
+          ],
+          "en": "How much is the rent per month?"
+        },
+        {
+          "words": [
+            "is",
+            "het",
+            "appartement",
+            "nog",
+            "beschikbaar"
+          ],
+          "a": [
+            "Is het appartement nog beschikbaar?"
+          ],
+          "en": "Is the apartment still available?"
+        },
+        {
+          "words": [
+            "zaterdag",
+            "is",
+            "de",
+            "bezichtiging"
+          ],
+          "a": [
+            "Zaterdag is de bezichtiging."
+          ],
+          "en": "The viewing is on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Taylor woont ___ een jaar in Utrecht. (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "en": "Taylor has lived in Utrecht for a year.",
+          "why": {
+            "nl": "al + een periode.",
+            "en": "al + a period."
+          }
+        },
+        {
+          "q": "Zaterdag ___ Taylor naar de bezichtiging. (11.2)",
+          "options": [
+            "gaat",
+            "Taylor gaat"
+          ],
+          "a": 0,
+          "en": "On Saturday Taylor goes to the viewing.",
+          "why": {
+            "nl": "Werkwoord op plaats 2: Zaterdag gaat Taylor.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Het appartement ___ een balkon. (1.15)",
+          "options": [
+            "heeft",
+            "is",
+            "hebben"
+          ],
+          "a": 0,
+          "en": "The apartment has a balcony.",
+          "why": {
+            "nl": "het appartement → heeft.",
+            "en": "heeft."
+          }
+        },
+        {
+          "q": "De eerste verdieping is in Amerika de … (3.9)",
+          "options": [
+            "second floor",
+            "first floor",
+            "ground floor"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eerste verdieping = US second floor.",
+            "en": "US second floor."
+          }
+        },
+        {
+          "q": "€ 1.150 zeg je als … (3.10)",
+          "options": [
+            "elfhonderdvijftig euro",
+            "honderdvijftig euro",
+            "elf euro vijftig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "1.150 = elfhonderdvijftig.",
+            "en": "1,150."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how much the rent is.",
+          "nl": "Hoeveel is de huur per maand?"
+        },
+        {
+          "prompt": "Ask if the apartment is still available.",
+          "nl": "Is het appartement nog beschikbaar?"
+        },
+        {
+          "prompt": "Ask when you can come and look.",
+          "nl": "Wanneer kan ik komen kijken?"
+        }
+      ]
+    }
+  ]
+}

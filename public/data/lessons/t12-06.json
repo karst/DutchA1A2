@@ -1,0 +1,470 @@
+{
+  "id": "t12-06",
+  "number": "12.6",
+  "nl": "Afval scheiden",
+  "en": "Sorting your trash",
+  "goals": [
+    "Know the main kinds of waste: gft, papier, glas, pmd, textiel, restafval",
+    "Read a simple waste calendar",
+    "Use mogen/moeten for rules: Dat mag in de papierbak"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het afval",
+          "en": "the trash · waste",
+          "say": "ut AH-fahl"
+        },
+        {
+          "nl": "scheiden",
+          "en": "to separate",
+          "say": "SKHEY-duh"
+        },
+        {
+          "nl": "het gft",
+          "en": "vegetable, fruit and garden waste",
+          "say": "ut khay-ef-TAY",
+          "note": "groente-, fruit- en tuinafval"
+        },
+        {
+          "nl": "het pmd",
+          "en": "plastic, metal packaging and drink cartons",
+          "say": "ut pay-em-DAY"
+        },
+        {
+          "nl": "het restafval",
+          "en": "the rest (general waste)",
+          "say": "ut REST-ah-fahl"
+        },
+        {
+          "nl": "de glasbak",
+          "en": "the bottle bank",
+          "say": "duh KHLAHS-bahk"
+        },
+        {
+          "nl": "het oud papier",
+          "en": "waste paper",
+          "say": "ut OWT pah-PEER"
+        },
+        {
+          "nl": "het textiel",
+          "en": "textiles · old clothes",
+          "say": "ut tek-STEEL"
+        },
+        {
+          "nl": "de container",
+          "en": "the (wheelie) bin · container",
+          "say": "duh kon-TAY-nur"
+        },
+        {
+          "nl": "de afvalkalender",
+          "en": "the waste calendar",
+          "say": "duh AH-fahl-kah-len-dur"
+        },
+        {
+          "nl": "ophalen",
+          "en": "to collect · to pick up",
+          "say": "OP-haah-luh"
+        },
+        {
+          "nl": "het grofvuil",
+          "en": "bulky waste",
+          "say": "ut KHROF-vowl",
+          "note": "old furniture, a mattress …"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wat gaat waar?",
+      "en": "What goes where?",
+      "paragraphs": [
+        "Every gemeente (municipality) has its own rules — even the colors of the bins differ. In some cities you put pmd simply in with the restafval, because a machine sorts it out later (e.g. parts of Den Haag). Check the website or app of your gemeente: the afvalkalender shows which bin is collected on which day.",
+        "Bulky waste (grofvuil) like an old couch: bring it to the milieustraat (recycling center) or make an appointment to have it collected.",
+        "Rules with mogen/moeten (11.5): Glas mag niet bij het restafval. Dozen moet je plat maken."
+      ],
+      "table": [
+        [
+          "afval",
+          "voorbeelden",
+          "waar?"
+        ],
+        [
+          "gft",
+          "schillen, koffiedik, theezakjes, gras",
+          "groene container"
+        ],
+        [
+          "papier en karton",
+          "kranten, dozen (plat!)",
+          "papiercontainer"
+        ],
+        [
+          "glas",
+          "potten en flessen (geen statiegeld)",
+          "glasbak in de straat"
+        ],
+        [
+          "pmd",
+          "plastic flessen, blikjes, pakken melk",
+          "zak of container — verschilt per gemeente"
+        ],
+        [
+          "textiel",
+          "oude kleren, schoenen",
+          "textielcontainer"
+        ],
+        [
+          "restafval",
+          "wat overblijft: luiers, stofzuigerzak",
+          "grijze container of ondergrondse container"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Waar moet dit pak melk heen?",
+          "en": "Where does this milk carton go?"
+        },
+        {
+          "nl": "Dat mag bij het pmd.",
+          "en": "That can go with the pmd."
+        },
+        {
+          "nl": "Dinsdag halen ze het papier op.",
+          "en": "On Tuesday they collect the paper."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Eerste week in het nieuwe huis",
+      "en": "First week in the new house",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Sorry, mag ik iets vragen? Wanneer halen ze de groene container op?",
+          "en": "Sorry, may I ask something? When do they collect the green bin?"
+        },
+        {
+          "who": "buurman Henk",
+          "nl": "Elke maandag. De grijze is om de week, op donderdag.",
+          "en": "Every Monday. The gray one every other week, on Thursday."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En waar laat ik deze flessen?",
+          "en": "And where do I put these bottles?"
+        },
+        {
+          "who": "buurman Henk",
+          "nl": "In de glasbak, bij de supermarkt. Maar statiegeldflessen breng je terug naar de winkel.",
+          "en": "In the bottle bank at the supermarket. But deposit bottles you take back to the store."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dank je! En de dozen van de verhuizing?",
+          "en": "Thanks! And the boxes from the move?"
+        },
+        {
+          "who": "buurman Henk",
+          "nl": "Plat maken en bij het papier. Of zet ze op Marktplaats, verhuisdozen zijn populair!",
+          "en": "Flatten them and put them with the paper. Or put them on Marktplaats — moving boxes are popular!"
+        }
+      ],
+      "instruction": "Collection days are made up — every street has its own calendar."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De groene container gaat elke maandag.",
+          "a": true,
+          "en": "The green bin goes every Monday.",
+          "why": {
+            "nl": "Ja, elke maandag.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De grijze container gaat elke week.",
+          "a": false,
+          "en": "The gray bin goes every week.",
+          "why": {
+            "nl": "Nee, om de week.",
+            "en": "No, every other week."
+          }
+        },
+        {
+          "q": "Glazen flessen gaan in de glasbak.",
+          "a": true,
+          "en": "Glass bottles go in the bottle bank.",
+          "why": {
+            "nl": "Ja, bij de supermarkt.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Statiegeldflessen gaan ook in de glasbak.",
+          "a": false,
+          "en": "Deposit bottles also go in the bottle bank.",
+          "why": {
+            "nl": "Nee, die breng je terug naar de winkel.",
+            "en": "No, back to the store."
+          }
+        },
+        {
+          "q": "Henk zegt: gooi de dozen bij het restafval.",
+          "a": false,
+          "en": "Henk says: throw the boxes in the general waste.",
+          "why": {
+            "nl": "Nee: plat maken en bij het papier.",
+            "en": "No: flatten them, paper."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar gaat het heen?",
+      "en": "Where does it go?",
+      "items": [
+        {
+          "q": "een bananenschil",
+          "options": [
+            "gft",
+            "papier",
+            "glas"
+          ],
+          "a": 0,
+          "en": "a banana peel",
+          "why": {
+            "nl": "Fruit → gft.",
+            "en": "Fruit → gft."
+          }
+        },
+        {
+          "q": "een lege pot pindakaas (glas)",
+          "options": [
+            "glasbak",
+            "gft",
+            "textiel"
+          ],
+          "a": 0,
+          "en": "an empty jar of peanut butter (glass)",
+          "why": {
+            "nl": "Glas → glasbak.",
+            "en": "Glass."
+          }
+        },
+        {
+          "q": "een oude krant",
+          "options": [
+            "papier",
+            "pmd",
+            "restafval"
+          ],
+          "a": 0,
+          "en": "an old newspaper",
+          "why": {
+            "nl": "Krant → papier.",
+            "en": "Paper."
+          }
+        },
+        {
+          "q": "een oude trui",
+          "options": [
+            "textiel",
+            "gft",
+            "glasbak"
+          ],
+          "a": 0,
+          "en": "an old sweater",
+          "why": {
+            "nl": "Kleren → textiel.",
+            "en": "Clothes → textiel."
+          }
+        },
+        {
+          "q": "een oude bank (meubel)",
+          "options": [
+            "grofvuil",
+            "restafval",
+            "papier"
+          ],
+          "a": 0,
+          "en": "an old couch",
+          "why": {
+            "nl": "Groot → grofvuil / milieustraat.",
+            "en": "Bulky waste."
+          }
+        },
+        {
+          "q": "een luier",
+          "options": [
+            "restafval",
+            "gft",
+            "papier"
+          ],
+          "a": 0,
+          "en": "a diaper",
+          "why": {
+            "nl": "Luiers → restafval.",
+            "en": "General waste."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "glas",
+            "mag",
+            "niet",
+            "bij",
+            "het",
+            "restafval"
+          ],
+          "a": [
+            "Glas mag niet bij het restafval."
+          ],
+          "en": "Glass can't go with general waste."
+        },
+        {
+          "words": [
+            "dozen",
+            "moet",
+            "je",
+            "plat",
+            "maken"
+          ],
+          "a": [
+            "Dozen moet je plat maken."
+          ],
+          "en": "You have to flatten boxes."
+        },
+        {
+          "words": [
+            "wanneer",
+            "halen",
+            "ze",
+            "het",
+            "papier",
+            "op"
+          ],
+          "a": [
+            "Wanneer halen ze het papier op?"
+          ],
+          "en": "When do they collect the paper?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Om de week = … (11.7)",
+          "options": [
+            "every other week",
+            "every week",
+            "once a month"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om de week = elke twee weken.",
+            "en": "every other week."
+          }
+        },
+        {
+          "q": "Ze ___ de container op. (11.3: ophalen)",
+          "options": [
+            "halen",
+            "ophalen",
+            "haalt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zij halen … op.",
+            "en": "halen … op."
+          }
+        },
+        {
+          "q": "Henk is de man naast Taylor. Hij is de … (3.4)",
+          "options": [
+            "buurman",
+            "buurvrouw",
+            "huisbaas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "man → buurman.",
+            "en": "neighbor (male)."
+          }
+        },
+        {
+          "q": "Mag ik iets ___? (2.7)",
+          "options": [
+            "vragen",
+            "vraag",
+            "vraagt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mag + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Elke maandag ___ de groene container. (11.2)",
+          "options": [
+            "gaat",
+            "de groene container gaat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask when the paper is collected.",
+          "nl": "Wanneer halen ze het papier op?"
+        },
+        {
+          "prompt": "Ask where this bottle goes.",
+          "nl": "Waar moet deze fles heen?"
+        },
+        {
+          "prompt": "Say glass can't go in the general waste.",
+          "nl": "Glas mag niet bij het restafval."
+        }
+      ]
+    }
+  ]
+}

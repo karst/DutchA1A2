@@ -1,0 +1,420 @@
+{
+  "id": "t12-02",
+  "number": "12.2",
+  "nl": "Het huurcontract",
+  "en": "The rental contract",
+  "goals": [
+    "Understand the main words in a rental contract: huurder, verhuurder, borg, opzegtermijn",
+    "Know two rules: the deposit is at most two months' basic rent; your notice period is usually one month",
+    "Review moeten, mogen and hoeven"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het huurcontract",
+          "en": "the lease · rental contract",
+          "say": "ut HUUR-kon-trahkt"
+        },
+        {
+          "nl": "de huurder",
+          "en": "the tenant",
+          "say": "duh HUUR-dur"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "the landlord",
+          "say": "duh vur-HUUR-dur"
+        },
+        {
+          "nl": "de borg",
+          "en": "the deposit",
+          "say": "duh BORKH",
+          "note": "officially: de waarborgsom"
+        },
+        {
+          "nl": "de opzegtermijn",
+          "en": "the notice period",
+          "say": "duh OP-zekh-ter-mein"
+        },
+        {
+          "nl": "opzeggen",
+          "en": "to give notice · to cancel",
+          "say": "OP-zekh-khuh"
+        },
+        {
+          "nl": "ondertekenen",
+          "en": "to sign",
+          "say": "on-dur-TAY-kuh-nuh"
+        },
+        {
+          "nl": "de huisdieren",
+          "en": "the pets",
+          "say": "duh HOWS-dee-ruh"
+        },
+        {
+          "nl": "onderhuren",
+          "en": "to sublet",
+          "say": "ON-dur-huu-ruh"
+        },
+        {
+          "nl": "de schade",
+          "en": "the damage",
+          "say": "duh SKHAAH-duh"
+        },
+        {
+          "nl": "terugkrijgen",
+          "en": "to get back",
+          "say": "tuh-RUHKH-krey-khuh"
+        },
+        {
+          "nl": "schriftelijk",
+          "en": "in writing",
+          "say": "SKHRIF-tuh-luk"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Taylor leest het contract",
+      "en": "Taylor reads the contract",
+      "lines": [
+        {
+          "who": "contract",
+          "nl": "De huur begint op 1 maart. De huur is € 1.150 per maand.",
+          "en": "The rental starts March 1. The rent is €1,150 a month."
+        },
+        {
+          "who": "contract",
+          "nl": "De huurder betaalt een borg van € 2.300.",
+          "en": "The tenant pays a deposit of €2,300."
+        },
+        {
+          "who": "contract",
+          "nl": "Huisdieren zijn toegestaan. Onderhuren mag niet.",
+          "en": "Pets are allowed. Subletting is not."
+        },
+        {
+          "who": "contract",
+          "nl": "De opzegtermijn voor de huurder is één maand.",
+          "en": "The tenant's notice period is one month."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dus mijn kat mag mee! Maar ik mag geen kamer verhuren.",
+          "en": "So my cat can come! But I'm not allowed to rent out a room."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En de borg krijg ik terug als ik vertrek, toch?",
+          "en": "And I get the deposit back when I leave, right?"
+        },
+        {
+          "who": "makelaar",
+          "nl": "Ja, als er geen schade is. Je hoeft nu alleen nog te ondertekenen.",
+          "en": "Yes, if there's no damage. All you need to do now is sign."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Twee regels om te onthouden",
+      "en": "Two rules to remember",
+      "paragraphs": [
+        "De borg (deposit): for contracts since July 1, 2023 the landlord may ask at most two months of basic rent (kale huur). Here: 2 × €1,150 = €2,300 — that's the maximum. The landlord has to pay it back within 14 days after the rental ends (if part is kept for damage or unpaid rent: the rest within 30 days).",
+        "De opzegtermijn (notice period) for a tenant is as long as the payment period — paying per month means one month's notice. It's never longer than three months for a tenant. Give notice in writing (letter or e-mail).",
+        "Grammar review (11.5): Je moet de huur betalen. Je mag een kat hebben. Je hoeft niet … = you don't have to: Je hoeft geen makelaar te betalen. (hoeven + niet/geen + te)",
+        "Rules change sometimes — check rijksoverheid.nl or the Juridisch Loket when you rent."
+      ],
+      "examples": [
+        {
+          "nl": "De borg is twee maanden kale huur.",
+          "en": "The deposit is two months of basic rent."
+        },
+        {
+          "nl": "Ik zeg de huur op.",
+          "en": "I'm giving notice on the rental."
+        },
+        {
+          "nl": "Je hoeft niet te betalen.",
+          "en": "You don't have to pay."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De borg is € 2.300.",
+          "a": true,
+          "en": "The deposit is €2,300.",
+          "why": {
+            "nl": "Ja, twee keer de kale huur.",
+            "en": "Yes, twice the basic rent."
+          }
+        },
+        {
+          "q": "Taylor mag de kat meenemen.",
+          "a": true,
+          "en": "Taylor may bring the cat.",
+          "why": {
+            "nl": "Ja, huisdieren zijn toegestaan.",
+            "en": "Yes, pets are allowed."
+          }
+        },
+        {
+          "q": "Taylor mag een kamer onderhuren.",
+          "a": false,
+          "en": "Taylor may sublet a room.",
+          "why": {
+            "nl": "Nee, onderhuren mag niet.",
+            "en": "No, subletting isn't allowed."
+          }
+        },
+        {
+          "q": "De opzegtermijn is drie maanden.",
+          "a": false,
+          "en": "The notice period is three months.",
+          "why": {
+            "nl": "Nee, één maand.",
+            "en": "No, one month."
+          }
+        },
+        {
+          "q": "Bij schade krijgt Taylor de hele borg terug.",
+          "a": false,
+          "en": "With damage Taylor gets the whole deposit back.",
+          "why": {
+            "nl": "Nee, alleen als er geen schade is.",
+            "en": "No, only without damage."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Moeten, mogen of hoeven?",
+      "en": "Must, may or need not?",
+      "items": [
+        {
+          "q": "Je ___ de huur elke maand betalen.",
+          "options": [
+            "moet",
+            "mag",
+            "hoeft"
+          ],
+          "a": 0,
+          "en": "You have to pay the rent every month.",
+          "why": {
+            "nl": "Verplicht: moeten.",
+            "en": "Required: moeten."
+          }
+        },
+        {
+          "q": "In dit huis ___ je een hond hebben.",
+          "options": [
+            "mag",
+            "hoeft",
+            "moet"
+          ],
+          "a": 0,
+          "en": "In this house you may have a dog.",
+          "why": {
+            "nl": "Toestemming: mogen.",
+            "en": "Permission: mogen."
+          }
+        },
+        {
+          "q": "Je ___ geen nieuwe vloer te kopen; die ligt er al.",
+          "options": [
+            "hoeft",
+            "mag",
+            "moet"
+          ],
+          "a": 0,
+          "en": "You don't need to buy a new floor; there's one already.",
+          "why": {
+            "nl": "Niet nodig: hoeven + geen + te.",
+            "en": "Not needed: hoeven."
+          }
+        },
+        {
+          "q": "Je ___ de huur schriftelijk opzeggen.",
+          "options": [
+            "moet",
+            "hoeft",
+            "mag niet"
+          ],
+          "a": 0,
+          "en": "You have to give notice in writing.",
+          "why": {
+            "nl": "Zo is de regel: moeten.",
+            "en": "That's the rule."
+          }
+        },
+        {
+          "q": "De verhuurder ___ niet meer dan twee maanden borg vragen.",
+          "options": [
+            "mag",
+            "moet",
+            "hoeft"
+          ],
+          "a": 0,
+          "en": "The landlord may not ask more than two months' deposit.",
+          "why": {
+            "nl": "mag niet = not allowed.",
+            "en": "not allowed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de huur vandaag. (betalen)",
+          "verb": "betalen",
+          "a": [
+            "betaal"
+          ],
+          "en": "I'm paying the rent today.",
+          "why": {
+            "nl": "ik → betaal",
+            "en": "ik → betaal"
+          }
+        },
+        {
+          "q": "Wij ___ het contract morgen. (ondertekenen)",
+          "verb": "ondertekenen",
+          "a": [
+            "ondertekenen"
+          ],
+          "en": "We're signing the contract tomorrow.",
+          "why": {
+            "nl": "wij → ondertekenen",
+            "en": "wij → ondertekenen"
+          }
+        },
+        {
+          "q": "De verhuurder ___ de borg terug. (geven)",
+          "verb": "geven",
+          "a": [
+            "geeft"
+          ],
+          "en": "The landlord gives the deposit back.",
+          "why": {
+            "nl": "hij → geeft (v wordt f, 3.11)",
+            "en": "he → geeft"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Taylor ___ de huur op. (11.3: opzeggen)",
+          "options": [
+            "zegt",
+            "opzegt",
+            "zeg"
+          ],
+          "a": 0,
+          "en": "Taylor gives notice.",
+          "why": {
+            "nl": "Scheidbaar: Taylor zegt de huur op.",
+            "en": "Separable: zegt … op."
+          }
+        },
+        {
+          "q": "Ik ___ mijn kat meenemen. (11.5)",
+          "options": [
+            "wil",
+            "wilt",
+            "willen"
+          ],
+          "a": 0,
+          "en": "I want to bring my cat.",
+          "why": {
+            "nl": "ik wil (zonder t).",
+            "en": "ik wil."
+          }
+        },
+        {
+          "q": "€ 2.300 = … (3.10)",
+          "options": [
+            "drieëntwintighonderd euro",
+            "tweeduizend drie euro",
+            "tweehonderddertig euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "2.300 = drieëntwintighonderd (of tweeduizend driehonderd).",
+            "en": "2,300."
+          }
+        },
+        {
+          "q": "Wanneer begint de huur? — Op 1 maart. Hoe zeg je 1-3? (2.10)",
+          "options": [
+            "een maart",
+            "januari drie",
+            "drie januari"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eerst de dag, dan de maand: 1 maart.",
+            "en": "Day, then month."
+          }
+        },
+        {
+          "q": "___ kat mag mee. (11.9: mijn kat, hier)",
+          "options": [
+            "Deze",
+            "Dit"
+          ],
+          "a": 0,
+          "en": "This cat can come.",
+          "why": {
+            "nl": "de kat → deze.",
+            "en": "de-word → deze."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how much the deposit is.",
+          "nl": "Hoe hoog is de borg?"
+        },
+        {
+          "prompt": "Ask if pets are allowed.",
+          "nl": "Mogen er huisdieren in het huis?"
+        },
+        {
+          "prompt": "Say you're giving notice on your rental.",
+          "nl": "Ik zeg de huur op."
+        }
+      ]
+    }
+  ]
+}

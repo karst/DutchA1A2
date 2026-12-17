@@ -1,0 +1,419 @@
+{
+  "id": "t12-08",
+  "number": "12.8",
+  "nl": "Waar is mijn fietssleutel?",
+  "en": "Prepositions of place",
+  "goals": [
+    "Use op, in, onder, naast, tussen, achter, voor, boven, bij, tegenover",
+    "Combine them with the position verbs from 12.4",
+    "Find things in a house and on the street"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "op",
+          "en": "on",
+          "say": "OP"
+        },
+        {
+          "nl": "in",
+          "en": "in",
+          "say": "IN"
+        },
+        {
+          "nl": "onder",
+          "en": "under",
+          "say": "ON-dur"
+        },
+        {
+          "nl": "boven",
+          "en": "above",
+          "say": "BOH-vuh"
+        },
+        {
+          "nl": "naast",
+          "en": "next to",
+          "say": "NAAHST"
+        },
+        {
+          "nl": "tussen",
+          "en": "between",
+          "say": "TUHS-suh"
+        },
+        {
+          "nl": "achter",
+          "en": "behind",
+          "say": "AHKH-tur"
+        },
+        {
+          "nl": "voor",
+          "en": "in front of",
+          "say": "VOHR"
+        },
+        {
+          "nl": "tegenover",
+          "en": "opposite · across from",
+          "say": "TAY-khun-oh-vur"
+        },
+        {
+          "nl": "bij",
+          "en": "at · near",
+          "say": "BEY"
+        },
+        {
+          "nl": "in de hoek",
+          "en": "in the corner",
+          "say": "in duh HOOK"
+        },
+        {
+          "nl": "de fietssleutel",
+          "en": "the bike key",
+          "say": "duh FEETS-sleu-tul"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op, in, onder …",
+      "en": "On, in, under …",
+      "paragraphs": [
+        "You met many of these in 7.6. Here they are all together, with the verbs from 12.4: De sleutel ligt ONDER de mat. De fiets staat ACHTER het huis. De klok hangt BOVEN de deur.",
+        "Watch out: voor = in front of (De auto staat voor het huis). Before a time it means 'before' or 'for' — context helps.",
+        "bij = at someone's place or near something: Ik ben bij de bakker. Ik woon bij het station.",
+        "tegenover = across from: De apotheek is tegenover de school.",
+        "A Dutch thing: the bike key! Most Dutch bikes have a ring lock (ringslot) with a little key — easy to lose."
+      ],
+      "examples": [
+        {
+          "nl": "De fietssleutel ligt onder de krant.",
+          "en": "The bike key is under the newspaper."
+        },
+        {
+          "nl": "De apotheek zit tegenover de school.",
+          "en": "The pharmacy is across from the school."
+        },
+        {
+          "nl": "De bank staat tussen de kast en het raam.",
+          "en": "The couch is between the cabinet and the window."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Kwijt!",
+      "en": "Lost!",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Ik ben mijn fietssleutel kwijt. Heb jij hem gezien?",
+          "en": "I've lost my bike key. Have you seen it?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Ligt hij niet op de tafel in de gang?",
+          "en": "Isn't it on the table in the hall?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee. Ook niet in mijn jas en niet in mijn tas.",
+          "en": "No. Not in my coat and not in my bag either."
+        },
+        {
+          "who": "Sam",
+          "nl": "Kijk eens onder de bank. Daar ligt altijd alles.",
+          "en": "Have a look under the couch. Everything always ends up there."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Niets … wacht! Hij ligt achter het kussen!",
+          "en": "Nothing … wait! It's behind the cushion!"
+        },
+        {
+          "who": "Sam",
+          "nl": "Hang hem voortaan aan het haakje naast de deur.",
+          "en": "From now on, hang it on the little hook next to the door."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor is de autosleutel kwijt.",
+          "a": false,
+          "en": "Taylor has lost the car key.",
+          "why": {
+            "nl": "Nee, de fietssleutel.",
+            "en": "No, the bike key."
+          }
+        },
+        {
+          "q": "De sleutel ligt op de tafel in de gang.",
+          "a": false,
+          "en": "The key is on the table in the hall.",
+          "why": {
+            "nl": "Nee, daar ligt hij niet.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "De sleutel ligt achter het kussen.",
+          "a": true,
+          "en": "The key is behind the cushion.",
+          "why": {
+            "nl": "Ja!",
+            "en": "Yes!"
+          }
+        },
+        {
+          "q": "Sam zegt: hang de sleutel naast de deur.",
+          "a": true,
+          "en": "Sam says: hang the key next to the door.",
+          "why": {
+            "nl": "Ja, aan het haakje.",
+            "en": "Yes, on the hook."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "De kat slaapt ___ het bed. (under)",
+          "options": [
+            "onder",
+            "boven",
+            "tussen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "under = onder.",
+            "en": "onder."
+          }
+        },
+        {
+          "q": "De lamp hangt ___ de tafel. (above)",
+          "options": [
+            "boven",
+            "onder",
+            "achter"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "above = boven.",
+            "en": "boven."
+          }
+        },
+        {
+          "q": "De supermarkt is ___ het station. (across from)",
+          "options": [
+            "tegenover",
+            "tussen",
+            "in"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "across from = tegenover.",
+            "en": "tegenover."
+          }
+        },
+        {
+          "q": "De fiets staat ___ het huis, in de tuin. (behind)",
+          "options": [
+            "achter",
+            "voor",
+            "op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "behind = achter.",
+            "en": "achter."
+          }
+        },
+        {
+          "q": "Ik ben vanavond ___ mijn vriendin. (at her place)",
+          "options": [
+            "bij",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bij iemand = at someone's place.",
+            "en": "bij."
+          }
+        },
+        {
+          "q": "De stoel staat ___ de tafel en de kast. (between)",
+          "options": [
+            "tussen",
+            "naast",
+            "boven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "between = tussen.",
+            "en": "tussen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "sleutel",
+            "ligt",
+            "onder",
+            "de",
+            "mat"
+          ],
+          "a": [
+            "De sleutel ligt onder de mat."
+          ],
+          "en": "The key is under the mat."
+        },
+        {
+          "words": [
+            "de",
+            "apotheek",
+            "is",
+            "tegenover",
+            "de",
+            "school"
+          ],
+          "a": [
+            "De apotheek is tegenover de school."
+          ],
+          "en": "The pharmacy is across from the school."
+        },
+        {
+          "words": [
+            "hang",
+            "je",
+            "jas",
+            "aan",
+            "de",
+            "kapstok"
+          ],
+          "a": [
+            "Hang je jas aan de kapstok."
+          ],
+          "en": "Hang your coat on the coat rack."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "De sleutel ___ achter het kussen. (12.4)",
+          "options": [
+            "ligt",
+            "staat",
+            "hangt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een sleutel ligt.",
+            "en": "A key lies."
+          }
+        },
+        {
+          "q": "Ik ben mijn sleutel ___. (3.12)",
+          "options": [
+            "kwijt",
+            "vergeten thuis",
+            "weg gaan"
+          ],
+          "a": 0,
+          "en": "I've lost my key.",
+          "why": {
+            "nl": "kwijt zijn = to have lost.",
+            "en": "kwijt."
+          }
+        },
+        {
+          "q": "Ligt hij niet in de gang? — Nee, ook ___ in mijn tas. (8.9)",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet + plaats.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "Kijk ___ onder de bank. (softener)",
+          "options": [
+            "eens",
+            "geen",
+            "al"
+          ],
+          "a": 0,
+          "en": "Have a look under the couch.",
+          "why": {
+            "nl": "eens maakt het vriendelijk.",
+            "en": "softener."
+          }
+        },
+        {
+          "q": "___ is de sleutel?",
+          "options": [
+            "Waar",
+            "Wie",
+            "Wat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plaats → waar.",
+            "en": "Where."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your bike key is under the newspaper.",
+          "nl": "Mijn fietssleutel ligt onder de krant."
+        },
+        {
+          "prompt": "Say what's across from your house.",
+          "nl": "Tegenover mijn huis is een …"
+        },
+        {
+          "prompt": "Ask where the keys are.",
+          "nl": "Waar liggen de sleutels?"
+        }
+      ]
+    }
+  ]
+}

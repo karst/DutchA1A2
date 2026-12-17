@@ -1,0 +1,322 @@
+{
+  "id": "t12-12",
+  "number": "12.12",
+  "nl": "Gezellig, eerlijk, veiligheid",
+  "en": "Sounds and spelling: -ig, -lijk, -heid",
+  "uitspraak": "klinkers",
+  "goals": [
+    "Say the endings -ig, -lijk and -heid the Dutch way (with the short 'uh' sound)",
+    "Spell them right: -ig, never -ich; -lijk, never -luk",
+    "Make nouns with -heid from adjectives"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Drie uitgangen",
+      "en": "Three endings",
+      "paragraphs": [
+        "The endings -ig and -lijk are unstressed, so the vowel becomes the short, lazy 'uh' sound (like the 'a' in English 'about'). gezellig = khuh-ZEL-lukh, makkelijk = MAHK-kuh-luk.",
+        "The spelling stays: write -ig (you practiced the sound in 4.6), and -lijk with ij — even though you hear 'luk'. Common mistake: makkeluk ✗ → makkelijk ✓.",
+        "-heid makes a noun from an adjective, and it is always a de-word: veilig → de veiligheid (safety), gezond → de gezondheid (health), vrij → de vrijheid (freedom). Plural: -heden (de mogelijkheden).",
+        "You know some already: rustig (12.5), eigenlijk (11.1), uiterlijk (12.11), mogelijk (12.7: zo snel mogelijk)."
+      ],
+      "table": [
+        [
+          "schrijf je",
+          "zeg je",
+          "voorbeelden"
+        ],
+        [
+          "-ig",
+          "-ukh (zachte g)",
+          "gezellig, rustig, nodig, prettig"
+        ],
+        [
+          "-lijk",
+          "-luk",
+          "eerlijk, makkelijk, moeilijk, vriendelijk"
+        ],
+        [
+          "-heid",
+          "-heit",
+          "veiligheid, gezondheid, vrijheid"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "gezellig",
+          "en": "cozy · fun"
+        },
+        {
+          "nl": "rustig",
+          "en": "quiet"
+        },
+        {
+          "nl": "nodig",
+          "en": "necessary"
+        },
+        {
+          "nl": "eerlijk",
+          "en": "honest · fair"
+        },
+        {
+          "nl": "makkelijk",
+          "en": "easy"
+        },
+        {
+          "nl": "moeilijk",
+          "en": "difficult"
+        },
+        {
+          "nl": "vriendelijk",
+          "en": "friendly"
+        },
+        {
+          "nl": "veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "gezondheid",
+          "en": "health"
+        },
+        {
+          "nl": "vrijheid",
+          "en": "freedom"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welke uitgang hoor je?",
+      "en": "Which ending do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "eerlijk",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "prettig",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "gezondheid",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 2
+        },
+        {
+          "audio": "vriendelijk",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 1
+        },
+        {
+          "audio": "nodig",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "veiligheid",
+          "options": [
+            "-ig",
+            "-lijk",
+            "-heid"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe schrijf je het?",
+      "en": "How do you spell it?",
+      "items": [
+        {
+          "q": "makk_ (easy)",
+          "options": [
+            "makkelijk",
+            "makkeluk",
+            "makkelik"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je hoort 'luk', je schrijft -lijk.",
+            "en": "-lijk."
+          }
+        },
+        {
+          "q": "gezel_ (cozy)",
+          "options": [
+            "gezellig",
+            "gezellich",
+            "gezelleg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-ig, nooit -ich.",
+            "en": "-ig."
+          }
+        },
+        {
+          "q": "de vei_ (safety)",
+          "options": [
+            "veiligheid",
+            "veiligheit",
+            "veilichheid"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-heid met d.",
+            "en": "-heid ends in d."
+          }
+        },
+        {
+          "q": "moei_ (difficult)",
+          "options": [
+            "moeilijk",
+            "moeiluk",
+            "moeilijck"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-lijk.",
+            "en": "-lijk."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Maak een woord met -heid",
+      "en": "Make a word with -heid",
+      "items": [
+        {
+          "q": "gezond → de …",
+          "options": [
+            "gezondheid",
+            "gezondigheid",
+            "gezondlijk"
+          ],
+          "a": 0,
+          "en": "health",
+          "why": {
+            "nl": "gezond + heid.",
+            "en": "+heid."
+          }
+        },
+        {
+          "q": "vrij → de …",
+          "options": [
+            "vrijheid",
+            "vrijigheid",
+            "vrijlijk"
+          ],
+          "a": 0,
+          "en": "freedom",
+          "why": {
+            "nl": "vrij + heid.",
+            "en": "+heid."
+          }
+        },
+        {
+          "q": "De ___ in de buurt is goed. (veilig)",
+          "options": [
+            "veiligheid",
+            "veilig",
+            "veilige"
+          ],
+          "a": 0,
+          "en": "Safety in the neighborhood is good.",
+          "why": {
+            "nl": "Een zelfstandig naamwoord: de veiligheid.",
+            "en": "Noun needed."
+          }
+        },
+        {
+          "q": "Is -heid een de-woord of een het-woord?",
+          "options": [
+            "de",
+            "het"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-heid is altijd de.",
+            "en": "Always de."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Zet de letters goed",
+      "en": "Put the letters in order",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "rustig",
+          "hint": "quiet"
+        },
+        {
+          "a": "eerlijk",
+          "hint": "honest"
+        },
+        {
+          "a": "vrijheid",
+          "hint": "freedom"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your neighborhood is quiet and cozy.",
+          "nl": "Mijn buurt is rustig en gezellig."
+        },
+        {
+          "prompt": "Say Dutch is difficult but fun.",
+          "nl": "Nederlands is moeilijk, maar leuk."
+        },
+        {
+          "prompt": "Say the neighbors are friendly.",
+          "nl": "De buren zijn vriendelijk."
+        }
+      ]
+    }
+  ]
+}
