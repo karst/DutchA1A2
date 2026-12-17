@@ -198,3 +198,6 @@
 @media (prefers-reduced-motion: reduce) { .review-btn.is-playing .icon { animation: none; } }
 .review-btn__en { opacity: .75; font-weight: 400; }
 .review-btn .label-large { white-space: nowrap; }
+.studio-takes li.is-onsite { opacity: .6; }
+.studio-onsite { color: var(--app-color-on-success-container); }
+.studio-cleanup[hidden] { display: none; }

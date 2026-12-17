@@ -292,7 +292,7 @@ played next to. Every file should sit within about ±1 dB of its neighbours, the
 `/debug` › **Controleren** with a control sample from the same set and voice. There you mark them *Goed* or
 *Opnieuw*; *Opnieuw* lines show up in the Opnamestudio as the set "Opnieuw opnemen". **Exporteer** gives a text file
 for `review.py apply <file>`, which stores the marks for good (`review.py ok <path>` = Claude checked it and it's fine).
-The studio also shows how many lines you've recorded that aren't on the site yet. The studio's **Download zip** also carries the marks
+The studio also shows how many lines you've recorded that aren't on the site yet. The zip only holds takes that aren't on the site yet (a take counts as on the site once it was exported and the site's file is newer than that export; **Ruim op** deletes those takes and unused silent takes from the browser). The studio's **Download zip** also carries the marks
 (`beoordeling.txt`), so one zip has both; `import_studio.py` applies them first, overwrites lines marked *Opnieuw*
 with their new take (no `--force` needed) and then runs `review.py rate` on what it wrote.
 

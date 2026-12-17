@@ -63,6 +63,12 @@
   const median = (a) => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)] || 0; };
   const fileOf = (variant, group, slug) => `audio/${group}/${slug}${variant === "native" ? ".nl" : ""}.wav`;
   const keyOf = (variant, group, slug) => `${variant}/${group}/${slug}`;
+  /* Is this take already on the site? Only when it was exported (sent to Claude) AND the site's file is newer than
+     that export — a take that was never exported always stays in the zip, also when the site was updated in
+     between (re-records, redo's). Takes from before this rule (no `exported` field) use their recording time. */
+  const onSite = (t, mtime) => !!mtime && (t.exported === undefined ? mtime * 1000 > t.at : !!t.exported && mtime * 1000 > t.exported);
+  // the site file's time for a take (0 = not on the site), from the studio's line list
+  const siteTime = (t) => { for (const g of GROUPS) { if (g.id === "redo") continue; if (g.id !== t.group) continue; const l = g.lines.find((x) => x[0] === t.variant && x[1] === t.slug); return l ? l[3] || 0 : 0; } return 0; };
   const msg = (text, kind = "") => { const m = $(".studio-msg"); m.textContent = text; m.dataset.kind = kind; };
 
   /* ---------------- playback: <audio> + WAV (works on phones and with the silent switch) ---------------- */
@@ -242,7 +248,7 @@
   // the Redo set ignores "only missing": its lines are on the site, that's the point
   const linesOf = (g) => g.lines.filter((l) => l[0] === variantSel.value && (g.id === "redo" || !missingBox.checked || !l[3]));
   // recorded in this browser but not on the site yet: a take for a missing line, or a take newer than the site's file
-  const pendingTake = (l, grp) => { const t = takes[keyOf(l[0], l[4] || grp, l[1])]; return !!t && (!l[3] || t.at / 1000 > l[3]); };
+  const pendingTake = (l, grp) => { const t = takes[keyOf(l[0], l[4] || grp, l[1])]; return !!t && !onSite(t, l[3]); };
   // start: undefined = first line without a take · "first" · "last"
   function buildList(start) {
     const g = GROUPS.find((x) => x.id === groupSel.value);
@@ -366,7 +372,7 @@
       b.classList.toggle("is-warn", !!(t && t.warnings.length));
       b.tabIndex = Math.abs(i - pos) <= 1 ? 0 : -1;
       b.setAttribute("aria-current", i === pos ? "true" : "false");
-      const pend = t && (!l.mtime || t.at / 1000 > l.mtime);
+      const pend = t && !onSite(t, l.mtime);
       b.classList.toggle("is-pending", !!pend);
       b.querySelector(".studio-reel__state").textContent = t ? (t.warnings.length ? "⚠ opgenomen, controleer · recorded, check it" : pend ? "opgenomen, nog niet op de site · recorded, not on the site yet" : "opgenomen · recorded")
         : l.exists ? "staat al op de site · already on the site" : "";
@@ -458,7 +464,7 @@
     const res = trim(raw);
     if (!res) { msg("Ik hoorde niets · I didn't hear anything — try again.", "bad"); return; }
     const l = t.line, key = keyOf(l.variant, l.group, l.slug);
-    const v = { group: l.group, variant: l.variant, slug: l.slug, text: l.text, session: session.id, at: Date.now(), clip: res.clip, warnings: res.warnings };
+    const v = { group: l.group, variant: l.variant, slug: l.slug, text: l.text, session: session.id, at: Date.now(), exported: 0, clip: res.clip, warnings: res.warnings };
     takes[key] = v;
     await put("takes", key, v);
     show(); renderTakes();
@@ -498,9 +504,14 @@
   function renderTakes() {
     if (typeof syncBubbles === "function") syncBubbles();
     const keys = Object.keys(takes).sort();
-    $(".studio-count").textContent = keys.length ? `${keys.length} opname${keys.length === 1 ? "" : "s"} in deze browser · take${keys.length === 1 ? "" : "s"} in this browser, ready to export.` : "Nog geen opnames · No takes yet.";
+    const done = keys.filter((k) => onSite(takes[k], siteTime(takes[k]))), todo = keys.length - done.length;
+    $(".studio-count").textContent = !keys.length ? "Nog geen opnames · No takes yet."
+      : `${todo} opname${todo === 1 ? "" : "s"} klaar om te exporteren · take${todo === 1 ? "" : "s"} ready to export` +
+        (done.length ? ` — ${done.length} ${done.length === 1 ? "staat" : "staan"} al op de site en ${done.length === 1 ? "gaat" : "gaan"} niet mee · ${done.length} already on the site, left out of the zip.` : ".");
+    const cl = $(".studio-cleanup");
+    if (cl) { cl.hidden = !done.length; cl.querySelector("span").textContent = `Ruim op · Clean up (${done.length})`; }
     const rev = window.LeerNLReview && window.LeerNLReview.exportText();
-    $(".studio-export-go").disabled = !keys.length && !rev;
+    $(".studio-export-go").disabled = !todo && !rev;
     const rn = $(".studio-export-review");
     if (rn) { rn.hidden = !rev; rn.textContent = rev ? `+ ${rev.count} beoordeling${rev.count === 1 ? "" : "en"} van Controleren · + ${rev.count} mark${rev.count === 1 ? "" : "s"} from Check` : ""; }
     $(".studio-takes").replaceChildren(...keys.map((k) => {
@@ -508,6 +519,7 @@
       li.innerHTML = `<span><b lang="nl"></b> <code></code></span>`;
       li.querySelector("b").textContent = t.text;
       li.querySelector("code").textContent = fileOf(t.variant, t.group, t.slug);
+      if (onSite(t, siteTime(t))) { li.classList.add("is-onsite"); li.append(Object.assign(document.createElement("span"), { className: "studio-onsite label-small", textContent: " ✓ op de site · on the site" })); }
       if (t.warnings.length) li.append(Object.assign(document.createElement("span"), { className: "studio-warn", textContent: " ⚠ " + t.warnings[0] }));
       const p = document.createElement("button"); p.type = "button"; p.className = "btn btn--text btn--sm state-layer"; p.textContent = "▶";
       p.setAttribute("aria-label", `Speel af · Play: ${t.text}`); p.addEventListener("click", () => play(t.clip));
@@ -520,7 +532,8 @@
   }
   $(".studio-export-go").addEventListener("click", async () => {
     const sessions = await all("sessions");
-    const keys = Object.keys(takes).sort();
+    // only takes that aren't on the site yet (and only the silent takes those need)
+    const keys = Object.keys(takes).sort().filter((k) => !onSite(takes[k], siteTime(takes[k])));
     const rev = window.LeerNLReview && window.LeerNLReview.exportText();   // marks from /debug › Controleren
     if (!keys.length && !rev) return;
     const used = [...new Set(keys.map((k) => takes[k].session))];
@@ -543,6 +556,21 @@
     a.download = name; document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 10000);
     api.toast(`${name} — stuur dit bestand in de chat · send this file in the chat.`);
+    // remember the export: once the site has a newer file, these takes count as "on the site"
+    const now = Date.now();
+    for (const k of keys) { takes[k].exported = now; await put("takes", k, takes[k]); }
+    renderTakes(); show();
+  });
+  // Clean up: delete takes that are on the site, and silent takes no remaining take needs.
+  const cleanBtn = $(".studio-cleanup");
+  if (cleanBtn) cleanBtn.addEventListener("click", async () => {
+    const gone = Object.keys(takes).filter((k) => onSite(takes[k], siteTime(takes[k])));
+    for (const k of gone) { delete takes[k]; await del("takes", k); }
+    const need = new Set(Object.values(takes).map((t) => t.session)), sessions = await all("sessions");
+    let n = 0;
+    for (const id of Object.keys(sessions)) if (!need.has(id) && (!session || session.id !== id)) { await del("sessions", id); n++; }
+    api.toast(`${gone.length} opname${gone.length === 1 ? "" : "s"} en ${n} stille opname${n === 1 ? "" : "s"} gewist · deleted (already on the site).`);
+    renderTakes(); show();
   });
   let armed = 0;
   $(".studio-clear").addEventListener("click", async (e) => {
