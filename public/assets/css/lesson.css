@@ -47,14 +47,18 @@
 /* ---------- Vocab ---------- */
 .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .vocab-card {
-  grid-template-columns: minmax(0, 1fr); align-content: start; gap: 2px; padding: 18px 16px 18px 20px;
+  min-width: 0; grid-template-columns: minmax(0, 1fr) auto; align-content: start; align-items: start; gap: 2px 12px; padding: 18px 16px 18px 20px;
   background: var(--md-sys-color-surface-container);
   border-radius: var(--md-sys-shape-corner-large-increased);
 }
+/* left: the word and what it means; right: Listen above Zeg na, in the same spot on every card */
+.vocab-card__main { grid-column: 1; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; min-width: 0; }
+.vocab-card > .audio-pair { grid-column: 2; grid-row: 1; flex-direction: column; }
 .vocab-card__text { display: grid; gap: 2px; }
-.vocab-card__head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 10px; }
-.vocab-card__nl { flex: 1 1 auto; min-width: min-content; padding-top: 6px; font-size: 1.375rem; line-height: 1.75rem; overflow-wrap: break-word; }
-.vocab-card__head .audio-pair { flex: none; margin-left: auto; }
+.vocab-card__nl { display: block; padding-top: 6px; font-size: 1.375rem; line-height: 1.75rem; hyphens: manual; overflow-wrap: normal; }
+.vocab-card__nl.is-hyphenated { hyphens: auto; line-height: 1.6rem; }
+.vocab-card__nl.is-broken { overflow-wrap: anywhere; }
+.hyphen-probe { position: absolute; visibility: hidden; width: 70px; font-size: 22px; hyphens: auto; overflow-wrap: normal; display: block; }
 .say-hint { color: var(--md-sys-color-on-surface-variant); margin-top: 6px; }
 .say-hint b { color: var(--md-sys-color-on-surface); }
 .vocab-card__note { color: var(--md-sys-color-tertiary); margin-top: 4px; }
@@ -361,8 +365,8 @@
 .rec-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; }
 .rec-row--chip { margin: 0 0 0 4px; }
 /* on word cards the record row sits at the bottom of the card (cards in a row share one height) */
-.vocab-card:has(> .rec-row) { grid-template-rows: auto auto 1fr; }
-.vocab-card > .rec-row { align-self: end; padding-top: 10px; margin-top: 0; }
+.vocab-card:has(> .rec-row) { grid-template-rows: auto 1fr; }
+.vocab-card > .rec-row { grid-column: 1 / -1; align-self: end; padding-top: 10px; margin-top: 0; }
 .rec-row__say { flex: 1 1 0; min-width: 7em; color: var(--md-sys-color-on-surface-variant); }
 .rec-row__say b { color: var(--md-sys-color-on-surface); }
 .rec-compare { gap: 4px; padding-inline: 10px 6px; }

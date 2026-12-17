@@ -226,18 +226,83 @@
     } };
   }
 
+  /* ---------------- long words on word cards ----------------
+     A word that doesn't fit next to the buttons first gets a little smaller (22 → 18 px); if it still
+     doesn't fit it is split over lines with a hyphen, the Dutch way (hottentot-ten-ten…). Browsers that
+     know Dutch hyphenation (Safari, Firefox, Chrome on Mac/Android) do that themselves; elsewhere we add
+     soft hyphens from a small syllable rule: one consonant goes to the next syllable (ka-mer), of two
+     or more the longest Dutch onset that leaves one behind (kat-ten, toon-stel-ling, ven-ster). */
+  const nativeHyphens = (() => {
+    const t = el("span", { lang: "nl", text: "tentoonstellingsruimte", class: "hyphen-probe" });
+    document.body.append(t);
+    const ok = t.scrollWidth <= t.clientWidth + 1;
+    t.remove();
+    return ok;
+  })();
+  const V = /^(ieu|eeu|oei|aai|ooi|aa|ee|oo|uu|ie|oe|eu|ui|ij|ei|ou|au|[aeiouyàáâäèéêëìíîïòóôöùúûü])/;
+  const ONSETS = new Set(["bl", "br", "chr", "dr", "dw", "fl", "fr", "gl", "gn", "gr", "kl", "kn", "kr", "kw", "pl", "pr", "ps",
+    "sch", "schr", "th", "sj", "sk", "sl", "sm", "sn", "sp", "spl", "spr", "st", "str", "sw", "tj", "tr", "ts", "tw", "vl", "vr", "wr", "zw"]);
+  function syllables(word) {
+    if (word.length < 7) return word;
+    const lw = word.toLowerCase(), parts = [];     // [{v: bool, s}]
+    for (let i = 0; i < lw.length;) {
+      const m = lw.slice(i).match(V);
+      if (m) { parts.push({ v: true, s: word.substr(i, m[0].length) }); i += m[0].length; continue; }
+      const one = lw.startsWith("ch", i) || lw.startsWith("th", i) ? 2 : 1;   // ch, th are one sound
+      const last = parts[parts.length - 1];
+      if (last && !last.v) { last.s += word.substr(i, one); last.n++; } else parts.push({ v: false, s: word.substr(i, one), n: 1 });
+      i += one;
+    }
+    let out = "", done = 0;
+    parts.forEach((p, k) => {
+      const between = !p.v && k > 0 && parts[k + 1] && parts[k - 1].v && parts[k + 1].v;
+      if (!between) { out += p.s; done += p.s.length; return; }
+      let cut;                                        // characters of the cluster that stay behind
+      const c = p.s.toLowerCase();
+      if (p.n === 1) cut = 0;
+      else {
+        cut = c.length - (/(ch|th)$/.test(c) ? 2 : 1);  // default: last consonant goes to the next syllable
+        for (let j = 1; j < c.length; j++) if (ONSETS.has(c.slice(j))) { cut = j; break; }
+      }
+      const at = done + cut;
+      out += p.s.slice(0, cut) + (at >= 2 && word.length - at >= 3 ? "\u00AD" : "") + p.s.slice(cut);
+      done += p.s.length;
+    });
+    return out;
+  }
+  function fitWord(w) {
+    if (!w.dataset.text) w.dataset.text = w.textContent;
+    w.textContent = w.dataset.text;
+    w.classList.remove("is-hyphenated", "is-broken");
+    w.style.removeProperty("font-size");
+    if (!w.clientWidth) return;
+    const over = () => w.scrollWidth > w.clientWidth + 1;
+    for (let px = 21; over() && px >= 18; px--) w.style.setProperty("font-size", `${px}px`);
+    if (!over()) return;
+    w.style.setProperty("font-size", "20px");       // split it, at a size that stays easy to read
+    if (!nativeHyphens) w.textContent = w.dataset.text.replace(/\p{L}+/gu, syllables);
+    w.classList.add("is-hyphenated");
+    if (over()) w.classList.add("is-broken");       // one syllable still too wide: break anywhere
+  }
+  const fitAll = () => root.querySelectorAll(".vocab-card__nl").forEach(fitWord);
+  let fitWidth = 0;
+  new ResizeObserver(() => { if (root.clientWidth !== fitWidth) { fitWidth = root.clientWidth; fitAll(); } }).observe(root);
+  if (document.fonts) document.fonts.ready.then(fitAll);
+
   /* ---------------- section renderers ---------------- */
   const render = {
     vocab(s) {
       return el("section", { class: "lesson-section" }, sectionHead(s),
         el("div", { class: "vocab-grid" }, s.items.map((w) =>
           el("article", { class: "card vocab-card" },
-            // word + buttons share a row that wraps: a word too long to sit beside the buttons puts them on the next line
-            el("div", { class: "vocab-card__head" }, nl(w.nl, "vocab-card__nl"), audioPair(w.nl)),
-            el("div", { class: "vocab-card__text" },
-              en(w.en),
-              w.say ? el("span", { class: "say-hint body-medium" }, "Say: ", el("b", { text: w.say })) : null,
-              w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null),
+            // left: word + meaning; right: Listen above Zeg na, always in the same place; record row along the bottom
+            el("div", { class: "vocab-card__main" },
+              nl(w.nl, "vocab-card__nl"),
+              el("div", { class: "vocab-card__text" },
+                en(w.en),
+                w.say ? el("span", { class: "say-hint body-medium" }, "Say: ", el("b", { text: w.say })) : null,
+                w.note ? el("span", { class: "vocab-card__note body-medium", text: w.note }) : null)),
+            audioPair(w.nl),
             ((r) => r && el("div", { class: "rec-row" }, r.mic, r.say, r.cmp))(recControls(w.nl))))));
     },
 
@@ -664,6 +729,7 @@
         return render[s.type](s, s.type === "exercise" ? ++n : undefined);
       }));
       if (progress) root.append(finishCard(root.querySelectorAll(".exercise__foot").length));
+      fitAll();
       // Shapes inside rendered content (none yet), keep hook for future
     })
     .catch(() => {
