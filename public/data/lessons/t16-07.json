@@ -1,0 +1,361 @@
+{
+  "id": "t16-07",
+  "number": "16.7",
+  "nl": "Opvoeden",
+  "en": "Raising children: rules, screen time and help",
+  "goals": [
+    "Talk about rules at home: bedtijd, schermtijd, helpen in huis",
+    "Know that violence in raising children is against the law in the Netherlands",
+    "Know where parents can ask for advice (consultatiebureau, CJG)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "opvoeden",
+          "en": "to raise (children)",
+          "say": "OP-voo-duh"
+        },
+        {
+          "nl": "de opvoeding",
+          "en": "the upbringing",
+          "say": "duh OP-voo-ding"
+        },
+        {
+          "nl": "de regel",
+          "en": "the rule",
+          "say": "duh RAY-khul"
+        },
+        {
+          "nl": "de bedtijd",
+          "en": "the bedtime",
+          "say": "duh BET-teit"
+        },
+        {
+          "nl": "de schermtijd",
+          "en": "the screen time",
+          "say": "duh SKHERM-teit"
+        },
+        {
+          "nl": "mogen · niet mogen",
+          "en": "to be allowed · not allowed",
+          "say": "MOH-khuh"
+        },
+        {
+          "nl": "straffen",
+          "en": "to punish",
+          "say": "STRAHF-fuh"
+        },
+        {
+          "nl": "belonen",
+          "en": "to reward",
+          "say": "buh-LOH-nuh"
+        },
+        {
+          "nl": "zelfstandig",
+          "en": "independent",
+          "say": "zelf-STAHN-dukh"
+        },
+        {
+          "nl": "het consultatiebureau",
+          "en": "the baby and toddler clinic",
+          "say": "ut kon-suhl-TAAH-see-buu-roh"
+        },
+        {
+          "nl": "het CJG",
+          "en": "the youth and family center",
+          "say": "ut say-yay-KHAY",
+          "note": "Centrum voor Jeugd en Gezin"
+        },
+        {
+          "nl": "de ruzie",
+          "en": "the fight · argument",
+          "say": "duh RUU-zee"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Opvoeden in Nederland",
+      "en": "Raising children in the Netherlands",
+      "paragraphs": [
+        "Many Dutch parents give children a lot of freedom and expect them to be zelfstandig (independent) early: kids often cycle to school alone from about 9–10, and help in the house. Parents usually talk and explain instead of just giving orders — but there are clear rules too, like bedtime and screen time.",
+        "The law: since 2007 the Civil Code (article 1:247) says parents may not use physical or mental violence or any other humiliating treatment in raising their children. So no hitting, also not a 'small slap'.",
+        "Free advice: the consultatiebureau (for babies and toddlers up to 4: growth, vaccinations, sleep, food) and the CJG or wijkteam of your gemeente for questions about parenting.",
+        "Every family has its own rules — there's no single 'Dutch way'. In this lesson you just learn the words to talk about it."
+      ],
+      "examples": [
+        {
+          "nl": "Om acht uur moet ze naar bed.",
+          "en": "She has to go to bed at eight."
+        },
+        {
+          "nl": "Hij mag een uur per dag gamen.",
+          "en": "He's allowed to game for an hour a day."
+        },
+        {
+          "nl": "Na het eten helpen de kinderen met afruimen.",
+          "en": "After dinner the kids help clear the table."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Regels in huis",
+      "en": "Rules at home",
+      "lines": [
+        {
+          "who": "Nadia",
+          "nl": "Hoe doen jullie dat met schermtijd?",
+          "en": "How do you handle screen time?"
+        },
+        {
+          "who": "Erik",
+          "nl": "Op schooldagen mag Fenna een half uur op de tablet, in het weekend een uur.",
+          "en": "On school days Fenna may use the tablet for half an hour, on weekends an hour."
+        },
+        {
+          "who": "Nadia",
+          "nl": "En houdt ze zich daaraan?",
+          "en": "And does she stick to it?"
+        },
+        {
+          "who": "Erik",
+          "nl": "Meestal wel. We zetten een wekker. Als ze klaar is, gaat de tablet in de kast.",
+          "en": "Usually. We set an alarm. When she's done, the tablet goes in the cupboard."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Bij ons is bedtijd het grootste probleem. Lisa wil altijd nog één verhaaltje!",
+          "en": "With us, bedtime is the biggest problem. Lisa always wants one more story!"
+        },
+        {
+          "who": "Erik",
+          "nl": "Herkenbaar! Wij lezen samen tot half acht, dan is het licht uit.",
+          "en": "Sounds familiar! We read together until half past seven, then lights out."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Fenna mag op schooldagen een uur op de tablet.",
+          "a": false,
+          "en": "Fenna may use the tablet an hour on school days.",
+          "why": {
+            "nl": "Nee, een half uur.",
+            "en": "No, half an hour."
+          }
+        },
+        {
+          "q": "Erik zet een wekker.",
+          "a": true,
+          "en": "Erik sets an alarm.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Bij Nadia is bedtijd een probleem.",
+          "a": true,
+          "en": "At Nadia's, bedtime is a problem.",
+          "why": {
+            "nl": "Ja, Lisa wil nog een verhaaltje.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Bij Erik gaat het licht om half negen uit.",
+          "a": false,
+          "en": "At Erik's, lights go out at 8:30.",
+          "why": {
+            "nl": "Nee, om half acht.",
+            "en": "No, 7:30."
+          }
+        },
+        {
+          "q": "In Nederland mogen ouders hun kinderen slaan.",
+          "a": false,
+          "en": "In the Netherlands parents may hit their children.",
+          "why": {
+            "nl": "Nee, geweld in de opvoeding is verboden (sinds 2007).",
+            "en": "No, banned since 2007."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Vragen over je baby (groei, vaccinaties):",
+          "options": [
+            "het consultatiebureau",
+            "de bso",
+            "de politie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "consultatiebureau.",
+            "en": "baby clinic."
+          }
+        },
+        {
+          "q": "Vragen over opvoeding van je kind van 9:",
+          "options": [
+            "het CJG / wijkteam van de gemeente",
+            "de tandarts",
+            "de KvK"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "CJG.",
+            "en": "CJG."
+          }
+        },
+        {
+          "q": "Je kind doet iets goeds en krijgt een sticker. Je …",
+          "options": [
+            "beloont",
+            "straft",
+            "verbiedt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "belonen = reward.",
+            "en": "reward."
+          }
+        },
+        {
+          "q": "De tijd dat je kind naar bed moet:",
+          "options": [
+            "de bedtijd",
+            "de schermtijd",
+            "de speeltijd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bedtijd.",
+            "en": "bedtime."
+          }
+        },
+        {
+          "q": "Een kind van 10 fietst alleen naar school. Het is …",
+          "options": [
+            "zelfstandig",
+            "verlegen",
+            "verboden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zelfstandig.",
+            "en": "independent."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Fenna ___ een half uur op de tablet. (11.5)",
+          "options": [
+            "mag",
+            "magt",
+            "mogen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ze mag.",
+            "en": "mag."
+          }
+        },
+        {
+          "q": "Als ze klaar is, ___ de tablet in de kast. (14.8)",
+          "options": [
+            "gaat",
+            "de tablet gaat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Half acht = … (6.15)",
+          "options": [
+            "7:30",
+            "8:30",
+            "8:00"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een half uur voor acht.",
+            "en": "7:30."
+          }
+        },
+        {
+          "q": "De tablet ___ in de kast. (12.4: upright vs flat)",
+          "options": [
+            "ligt",
+            "hangt",
+            "zit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plat → ligt.",
+            "en": "ligt."
+          }
+        },
+        {
+          "q": "Ik denk ___ regels belangrijk zijn. (16.5)",
+          "options": [
+            "dat",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat.",
+            "en": "dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what time your child has to go to bed.",
+          "nl": "Mijn kind moet om … naar bed."
+        },
+        {
+          "prompt": "Say how much screen time is allowed.",
+          "nl": "Hij mag … per dag op de tablet."
+        },
+        {
+          "prompt": "Say where you can ask for parenting advice.",
+          "nl": "Ik kan advies vragen bij het CJG."
+        }
+      ]
+    }
+  ]
+}

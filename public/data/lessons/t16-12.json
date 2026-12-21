@@ -1,0 +1,366 @@
+{
+  "id": "t16-12",
+  "number": "16.12",
+  "nl": "Waar staat het werkwoord?",
+  "en": "Verb positions: an overview",
+  "goals": [
+    "Review all verb positions you know: place 2, inversion, two verbs, perfect tense",
+    "See the difference between main clauses and clauses with omdat/als/dat/of",
+    "Build longer sentences correctly"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Alle regels op een rij",
+      "en": "All the rules in a row",
+      "paragraphs": [
+        "Main clause: the conjugated verb is ALWAYS in place 2 (place 1 can be the subject, a time, a place, or a whole clause).",
+        "Other verbs (infinitive, participle, separable part) go to the end of the main clause.",
+        "In a subordinate clause (after omdat, als, dat, of, question words, toen …) the conjugated verb ALSO goes to the end — all verbs together.",
+        "en, maar, want, of (or) don't change anything; dus can cause inversion (14.6)."
+      ],
+      "table": [
+        [
+          "zin",
+          "regel",
+          "voorbeeld"
+        ],
+        [
+          "hoofdzin",
+          "werkwoord op plaats 2",
+          "Lisa gaat morgen naar school."
+        ],
+        [
+          "inversie (11.2)",
+          "iets anders op 1 → werkwoord 2, onderwerp 3",
+          "Morgen gaat Lisa naar school."
+        ],
+        [
+          "twee werkwoorden (11.5)",
+          "tweede werkwoord aan het eind",
+          "Lisa wil morgen naar school gaan."
+        ],
+        [
+          "voltooide tijd (11.11, 13.5)",
+          "deelwoord aan het eind",
+          "Lisa is gisteren naar school gegaan."
+        ],
+        [
+          "scheidbaar (11.3)",
+          "stukje aan het eind",
+          "Lisa staat om zeven uur op."
+        ],
+        [
+          "vraag",
+          "werkwoord op 1 (of na het vraagwoord)",
+          "Gaat Lisa morgen? · Wanneer gaat Lisa?"
+        ],
+        [
+          "bijzin: omdat, als, dat, of, wanneer … (13.8, 14.8, 16.5)",
+          "ALLE werkwoorden aan het eind",
+          "… omdat Lisa morgen naar school wil gaan."
+        ],
+        [
+          "bijzin eerst",
+          "dan werkwoord – onderwerp",
+          "Als het regent, gaat Lisa met de bus."
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Morgen ga ik naar de ouderavond.",
+            "Morgen ik ga naar de ouderavond."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Inversie.",
+            "en": "Inversion."
+          }
+        },
+        {
+          "options": [
+            "Ik ben gisteren naar school gefietst.",
+            "Ik ben gefietst gisteren naar school."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Deelwoord aan het eind.",
+            "en": "Participle at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik denk dat Lisa morgen wil komen.",
+            "Ik denk dat Lisa wil morgen komen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Bijzin: alles aan het eind.",
+            "en": "All verbs at the end."
+          }
+        },
+        {
+          "options": [
+            "Als ik klaar ben, bel ik je op.",
+            "Als ik ben klaar, ik bel je op."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als … ben, bel ik … op.",
+            "en": "Verb end + inversion."
+          }
+        },
+        {
+          "options": [
+            "Waarom ben je niet gekomen?",
+            "Waarom je bent niet gekomen?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraag: werkwoord na het vraagwoord.",
+            "en": "Verb after the question word."
+          }
+        },
+        {
+          "options": [
+            "Ik kom niet, want ik ben ziek.",
+            "Ik kom niet, want ben ik ziek."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want: gewone volgorde.",
+            "en": "Normal order after want."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "morgen",
+            "moet",
+            "Lisa",
+            "vroeg",
+            "opstaan"
+          ],
+          "a": [
+            "Morgen moet Lisa vroeg opstaan."
+          ],
+          "en": "Tomorrow Lisa has to get up early."
+        },
+        {
+          "words": [
+            "ik",
+            "weet",
+            "niet",
+            "of",
+            "de",
+            "juf",
+            "er",
+            "morgen",
+            "is"
+          ],
+          "a": [
+            "Ik weet niet of de juf er morgen is."
+          ],
+          "en": "I don't know if the teacher is there tomorrow."
+        },
+        {
+          "words": [
+            "omdat",
+            "het",
+            "regende",
+            "zijn",
+            "we",
+            "thuisgebleven"
+          ],
+          "a": [
+            "Omdat het regende zijn we thuisgebleven."
+          ],
+          "en": "Because it rained, we stayed home."
+        },
+        {
+          "words": [
+            "gisteren",
+            "heb",
+            "ik",
+            "de",
+            "juf",
+            "gebeld"
+          ],
+          "a": [
+            "Gisteren heb ik de juf gebeld."
+          ],
+          "en": "Yesterday I called the teacher."
+        },
+        {
+          "words": [
+            "als",
+            "je",
+            "vragen",
+            "hebt",
+            "kun",
+            "je",
+            "het",
+            "Taalhuis",
+            "bellen"
+          ],
+          "a": [
+            "Als je vragen hebt kun je het Taalhuis bellen."
+          ],
+          "en": "If you have questions, you can call the Taalhuis."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vul in",
+      "en": "Fill in",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Gisteren ___ ik naar de ouderavond ___. (gaan, voltooid)",
+          "verb": "gaan",
+          "a": [
+            "ben gegaan"
+          ],
+          "en": "Yesterday I went to the parents' evening.",
+          "why": {
+            "nl": "ben … gegaan",
+            "en": "ben … gegaan"
+          }
+        },
+        {
+          "q": "Ik denk dat Lisa morgen ___. (meegaan)",
+          "verb": "meegaan",
+          "a": [
+            "meegaat"
+          ],
+          "en": "I think Lisa is coming along tomorrow.",
+          "why": {
+            "nl": "Bijzin: meegaat aan het eind, samen",
+            "en": "Rejoins at the end."
+          }
+        },
+        {
+          "q": "Morgen ___ Sami om zeven uur ___. (opstaan)",
+          "verb": "opstaan",
+          "a": [
+            "staat op"
+          ],
+          "en": "Tomorrow Sami gets up at seven.",
+          "why": {
+            "nl": "staat … op",
+            "en": "staat … op."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "En, maar, want, of: verandert de volgorde? (14.6)",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nee.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Na dus: … (14.6)",
+          "options": [
+            "vaak inversie",
+            "werkwoord aan het eind"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus + inversie.",
+            "en": "Inversion."
+          }
+        },
+        {
+          "q": "om … te + infinitief aan het eind (14.11):",
+          "options": [
+            "Ik spaar om een fiets te kopen.",
+            "Ik spaar om te kopen een fiets."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "te kopen aan het eind.",
+            "en": "At the end."
+          }
+        },
+        {
+          "q": "Toen ik klein ___, … (15.8: zijn)",
+          "options": [
+            "was",
+            "ben",
+            "waren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik was.",
+            "en": "was."
+          }
+        },
+        {
+          "q": "Ik zie ___ morgen. (15.11: him)",
+          "options": [
+            "hem",
+            "het",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hem = him.",
+            "en": "hem."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you did yesterday, starting with Gisteren.",
+          "nl": "Gisteren heb ik …"
+        },
+        {
+          "prompt": "Say why you're learning Dutch with omdat.",
+          "nl": "Ik leer Nederlands, omdat …"
+        },
+        {
+          "prompt": "Say what you'll do if it rains, starting with Als.",
+          "nl": "Als het regent, …"
+        }
+      ]
+    }
+  ]
+}

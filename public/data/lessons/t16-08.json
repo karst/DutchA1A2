@@ -1,0 +1,389 @@
+{
+  "id": "t16-08",
+  "number": "16.8",
+  "nl": "Een nieuwe tas, een groot huis",
+  "en": "Adjectives: with or without -e",
+  "goals": [
+    "Know the full rule for adding -e to an adjective",
+    "No -e only with: een + het-word (singular), or an adjective after the noun",
+    "Spell the -e forms right (groot → grote, wit → witte)"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Wanneer -e?",
+      "en": "When -e?",
+      "paragraphs": [
+        "You met this in 3.7 and 6.5. Here's the full rule: an adjective BEFORE a noun gets -e … except with een (or geen, elk, veel) + a singular het-word: een groot huis, geen warm water.",
+        "Without an article in the singular: de-words get -e (lekkere koffie), het-words don't (lekker brood).",
+        "AFTER the noun (with zijn, worden, blijven, lijken) there's never an -e: Het huis is groot. Mijn tas wordt oud.",
+        "Spelling (12.10 rules): groot → grote (open syllable, one o), wit → witte (short vowel: double t), lief → lieve (f → v), grijs → grijze (s → z). Words ending in -en don't change: open → een open deur. Materials ending in -en neither: een houten stoel."
+      ],
+      "table": [
+        [
+          "",
+          "de-woord",
+          "het-woord"
+        ],
+        [
+          "de / het / deze / die / mijn …",
+          "de nieuwe tas",
+          "het nieuwe huis"
+        ],
+        [
+          "een",
+          "een nieuwe tas",
+          "een nieuw huis (geen -e!)"
+        ],
+        [
+          "geen lidwoord, meervoud",
+          "nieuwe tassen",
+          "nieuwe huizen"
+        ],
+        [
+          "na het werkwoord",
+          "De tas is nieuw.",
+          "Het huis is nieuw."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "een nieuwe schooltas",
+          "en": "a new school bag"
+        },
+        {
+          "nl": "een groot schoolplein",
+          "en": "a big schoolyard"
+        },
+        {
+          "nl": "De kinderen zijn blij.",
+          "en": "The children are happy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Spullen voor het nieuwe schooljaar",
+      "en": "Things for the new school year",
+      "lines": [
+        {
+          "nl": "Lisa heeft een nieuwe tas nodig. Haar oude tas is kapot.",
+          "en": "Lisa needs a new bag. Her old bag is broken."
+        },
+        {
+          "nl": "Ze wil een blauwe tas met een groot vak voor haar boeken.",
+          "en": "She wants a blue bag with a big compartment for her books."
+        },
+        {
+          "nl": "Sami heeft een klein bekertje en een rood broodtrommeltje gekregen.",
+          "en": "Sami got a small cup and a red lunchbox."
+        },
+        {
+          "nl": "Op het nieuwe schoolplein staat een hoog klimrek. De kinderen zijn er heel blij mee.",
+          "en": "On the new schoolyard there's a tall climbing frame. The children are very happy with it."
+        },
+        {
+          "nl": "Het lokaal van groep 5 is licht en ruim, met grote ramen.",
+          "en": "The groep 5 classroom is light and spacious, with big windows."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lisa's oude tas is kapot.",
+          "a": true,
+          "en": "Lisa's old bag is broken.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Lisa wil een rode tas.",
+          "a": false,
+          "en": "Lisa wants a red bag.",
+          "why": {
+            "nl": "Nee, een blauwe.",
+            "en": "No, a blue one."
+          }
+        },
+        {
+          "q": "Het klimrek is hoog.",
+          "a": true,
+          "en": "The climbing frame is tall.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het lokaal heeft kleine ramen.",
+          "a": false,
+          "en": "The classroom has small windows.",
+          "why": {
+            "nl": "Nee, grote ramen.",
+            "en": "No, big ones."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Met of zonder -e?",
+      "en": "With or without -e?",
+      "items": [
+        {
+          "q": "een ___ huis (groot)",
+          "options": [
+            "groot",
+            "grote"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een + het-woord → geen -e.",
+            "en": "een + het → no -e."
+          }
+        },
+        {
+          "q": "de ___ juf (nieuw)",
+          "options": [
+            "nieuwe",
+            "nieuw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de → -e.",
+            "en": "de → -e."
+          }
+        },
+        {
+          "q": "een ___ fiets (zwart)",
+          "options": [
+            "zwarte",
+            "zwart"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de fiets → een zwarte fiets.",
+            "en": "de-word → -e."
+          }
+        },
+        {
+          "q": "Het boek is ___. (dik)",
+          "options": [
+            "dik",
+            "dikke"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na het werkwoord → geen -e.",
+            "en": "After the verb → no -e."
+          }
+        },
+        {
+          "q": "___ kinderen (blij)",
+          "options": [
+            "blije",
+            "blij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Meervoud → -e.",
+            "en": "Plural → -e."
+          }
+        },
+        {
+          "q": "het ___ lokaal (licht)",
+          "options": [
+            "lichte",
+            "licht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het → -e.",
+            "en": "het → -e."
+          }
+        },
+        {
+          "q": "een ___ meisje (lief)",
+          "options": [
+            "lief",
+            "lieve"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het meisje (-je = het) → geen -e.",
+            "en": "-je = het → no -e."
+          }
+        },
+        {
+          "q": "___ koffie (warm)",
+          "options": [
+            "warme",
+            "warm"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de koffie, zonder lidwoord → -e.",
+            "en": "de-word → -e."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Schrijf het goed",
+      "en": "Spell it right",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "een ___ tas (wit)",
+          "verb": "wit",
+          "a": [
+            "witte"
+          ],
+          "en": "a white bag",
+          "why": {
+            "nl": "korte klank: dubbele t",
+            "en": "Double t."
+          }
+        },
+        {
+          "q": "de ___ jongen (lief)",
+          "verb": "lief",
+          "a": [
+            "lieve"
+          ],
+          "en": "the sweet boy",
+          "why": {
+            "nl": "f → v",
+            "en": "f → v."
+          }
+        },
+        {
+          "q": "een ___ jas (grijs)",
+          "verb": "grijs",
+          "a": [
+            "grijze"
+          ],
+          "en": "a gray coat",
+          "why": {
+            "nl": "s → z",
+            "en": "s → z."
+          }
+        },
+        {
+          "q": "het ___ raam (groot)",
+          "verb": "groot",
+          "a": [
+            "grote"
+          ],
+          "en": "the big window",
+          "why": {
+            "nl": "open lettergreep: één o",
+            "en": "One o."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Lisa zit in groep 5. Dat is ongeveer … (16.1)",
+          "options": [
+            "US 3rd grade",
+            "US 5th grade",
+            "kindergarten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Groep 3 ≈ first grade, dus groep 5 ≈ third grade.",
+            "en": "About 3rd grade."
+          }
+        },
+        {
+          "q": "Is het kind een de- of een het-woord? (12.10)",
+          "options": [
+            "het",
+            "de"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het kind.",
+            "en": "het."
+          }
+        },
+        {
+          "q": "Het lokaal is ___ dan vorig jaar. (13.11: groot)",
+          "options": [
+            "groter",
+            "grootter",
+            "grotest"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "groot → groter.",
+            "en": "groter."
+          }
+        },
+        {
+          "q": "Sami ___ een beker gekregen. (14.4)",
+          "options": [
+            "heeft",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "krijgen → hebben.",
+            "en": "heeft."
+          }
+        },
+        {
+          "q": "___ tas is van Lisa. (11.9: this, de-word)",
+          "options": [
+            "Deze",
+            "Dit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de tas → deze.",
+            "en": "deze."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Describe your bag.",
+          "nl": "Ik heb een … tas."
+        },
+        {
+          "prompt": "Describe your house with een.",
+          "nl": "Ik woon in een … huis."
+        },
+        {
+          "prompt": "Say: The children are happy.",
+          "nl": "De kinderen zijn blij."
+        }
+      ]
+    }
+  ]
+}

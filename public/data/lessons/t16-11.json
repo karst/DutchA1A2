@@ -1,0 +1,306 @@
+{
+  "id": "t16-11",
+  "number": "16.11",
+  "nl": "Informatie, situatie, universiteit",
+  "en": "Sounds and spelling: -tie, -sie, -teit",
+  "uitspraak": "medeklinkers",
+  "goals": [
+    "Say -tie as 'see' (or 'tsee'): informatie",
+    "Say -sie as 'see' and -teit as 'teit'",
+    "Know that these words come from French/Latin and are often like English"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "-tie, -sie, -teit",
+      "en": "-tie, -sie, -teit",
+      "paragraphs": [
+        "Many words with -tion/-sion/-ty in English have -tie/-sie/-teit in Dutch: information → informatie, version → versie, university → universiteit.",
+        "-tie usually sounds like 'tsee' or 'see': informatie = in-for-MAAH-tsee. After s it's a clear 'tie': kwestie = KWES-tee.",
+        "-teit always gets the stress: uu-nee-ver-see-TEIT, kwah-lee-TEIT. It's a de-word: de universiteit.",
+        "-tie and -sie words are de-words too, with plural -s: de situatie → de situaties, de versie → de versies."
+      ],
+      "table": [
+        [
+          "schrijf je",
+          "zeg je",
+          "voorbeelden",
+          "Engels"
+        ],
+        [
+          "-tie",
+          "-(t)see",
+          "informatie, situatie, politie, traktatie",
+          "-tion"
+        ],
+        [
+          "-sie",
+          "-see",
+          "televisie, versie, discussie",
+          "-sion"
+        ],
+        [
+          "-teit",
+          "-teit (klemtoon!)",
+          "universiteit, kwaliteit, activiteit, nationaliteit",
+          "-ty"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "informatie",
+          "en": "information"
+        },
+        {
+          "nl": "situatie",
+          "en": "situation"
+        },
+        {
+          "nl": "politie",
+          "en": "police"
+        },
+        {
+          "nl": "traktatie",
+          "en": "treat"
+        },
+        {
+          "nl": "televisie",
+          "en": "television"
+        },
+        {
+          "nl": "discussie",
+          "en": "discussion"
+        },
+        {
+          "nl": "universiteit",
+          "en": "university"
+        },
+        {
+          "nl": "kwaliteit",
+          "en": "quality"
+        },
+        {
+          "nl": "activiteit",
+          "en": "activity"
+        },
+        {
+          "nl": "nationaliteit",
+          "en": "nationality"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het Nederlandse woord?",
+      "en": "What's the Dutch word?",
+      "items": [
+        {
+          "q": "information",
+          "options": [
+            "informatie",
+            "informasie",
+            "informatiet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-tion → -tie.",
+            "en": "-tie."
+          }
+        },
+        {
+          "q": "television",
+          "options": [
+            "televisie",
+            "televitie",
+            "televisjon"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-sion → -sie.",
+            "en": "-sie."
+          }
+        },
+        {
+          "q": "quality",
+          "options": [
+            "kwaliteit",
+            "kwalitie",
+            "qualiteit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-ty → -teit, qu → kw.",
+            "en": "-teit."
+          }
+        },
+        {
+          "q": "activity",
+          "options": [
+            "activiteit",
+            "activitie",
+            "aktiviteit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "activiteit.",
+            "en": "activiteit."
+          }
+        },
+        {
+          "q": "Waar is de klemtoon in 'universiteit'?",
+          "options": [
+            "op -teit",
+            "op uni-",
+            "op -ver-"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-teit krijgt altijd klemtoon.",
+            "en": "On -teit."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Meervoud",
+      "en": "Plural",
+      "items": [
+        {
+          "q": "de situatie → twee …",
+          "options": [
+            "situaties",
+            "situatien",
+            "situatie's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-ie → -s.",
+            "en": "-s."
+          }
+        },
+        {
+          "q": "de universiteit → twee …",
+          "options": [
+            "universiteiten",
+            "universiteits",
+            "universiteit's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-teit → -en.",
+            "en": "-en."
+          }
+        },
+        {
+          "q": "de versie → twee …",
+          "options": [
+            "versies",
+            "versien",
+            "versie's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-s.",
+            "en": "-s."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Welk woord hoor je?",
+      "en": "Which word do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "activiteit",
+          "options": [
+            "activiteit",
+            "actie",
+            "actief"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "informatie",
+          "options": [
+            "informatie",
+            "formulier",
+            "informeel"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "nationaliteit",
+          "options": [
+            "nationaliteit",
+            "nationaal",
+            "natie"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "discussie",
+          "options": [
+            "discussie",
+            "dictee",
+            "diploma"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Zet de letters goed",
+      "en": "Put the letters in order",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "politie",
+          "hint": "police"
+        },
+        {
+          "a": "televisie",
+          "hint": "television"
+        },
+        {
+          "a": "kwaliteit",
+          "hint": "quality"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say your nationality.",
+          "nl": "Mijn nationaliteit is Amerikaans."
+        },
+        {
+          "prompt": "Ask for information.",
+          "nl": "Mag ik wat informatie?"
+        },
+        {
+          "prompt": "Say where you studied (university).",
+          "nl": "Ik heb aan de universiteit gestudeerd."
+        }
+      ]
+    }
+  ]
+}

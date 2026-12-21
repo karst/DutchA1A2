@@ -1,0 +1,399 @@
+{
+  "id": "t16-01",
+  "number": "16.1",
+  "nl": "Naar school in Nederland",
+  "en": "The Dutch school system",
+  "goals": [
+    "Know the steps: basisschool (groep 1–8), middelbare school (vmbo, havo, vwo), then mbo, hbo or universiteit",
+    "Compare Dutch 'groepen' with US grades",
+    "Talk about which school someone goes to"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de basisschool",
+          "en": "the primary school",
+          "say": "duh BAAH-sis-skhohl"
+        },
+        {
+          "nl": "de groep",
+          "en": "the year (in primary school)",
+          "say": "duh KHROOP",
+          "note": "groep 3 ≈ US first grade"
+        },
+        {
+          "nl": "de juf · de meester",
+          "en": "the teacher (f · m), primary school",
+          "say": "duh YUHF · duh MAY-stur"
+        },
+        {
+          "nl": "de middelbare school",
+          "en": "the secondary school",
+          "say": "duh MID-dul-baah-ruh SKHOHL"
+        },
+        {
+          "nl": "het vmbo",
+          "en": "pre-vocational secondary education (4 years)",
+          "say": "ut vay-em-bay-OH"
+        },
+        {
+          "nl": "de havo",
+          "en": "senior general secondary (5 years)",
+          "say": "duh HAAH-voh"
+        },
+        {
+          "nl": "het vwo",
+          "en": "pre-university secondary (6 years)",
+          "say": "ut vay-way-OH"
+        },
+        {
+          "nl": "het mbo",
+          "en": "vocational college",
+          "say": "ut em-bay-OH"
+        },
+        {
+          "nl": "het hbo",
+          "en": "university of applied sciences",
+          "say": "ut haah-bay-OH"
+        },
+        {
+          "nl": "de universiteit",
+          "en": "the university",
+          "say": "duh uu-nee-ver-see-TEIT"
+        },
+        {
+          "nl": "het schooladvies",
+          "en": "the school recommendation",
+          "say": "ut SKHOHL-aht-vees"
+        },
+        {
+          "nl": "de brugklas",
+          "en": "the first year of secondary school",
+          "say": "duh BRUHKH-klahs"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Van groep 1 tot de universiteit",
+      "en": "From year 1 to university",
+      "paragraphs": [
+        "Most children start at the basisschool on their 4th birthday — in groep 1. Groep 3 is when they learn to read: that's roughly US first grade. Teachers are called juf (f) or meester (m), with their first name: juf Annemiek.",
+        "In groep 8 (age 11–12) the school gives a schooladvies (recommendation) for the level of secondary school, and children take a national test (the doorstroomtoets). Then they choose a middelbare school: vmbo (practical, 4 years), havo (5 years → hbo) or vwo (6 years → university). The first year is the brugklas.",
+        "After vmbo many go to mbo (vocational college); havo leads to hbo; vwo leads to the universiteit. You can switch levels later — the routes connect.",
+        "Big difference with the US: children choose a level at about 12, and secondary schools often only offer some levels."
+      ],
+      "table": [
+        [
+          "leeftijd",
+          "school",
+          "VS (ongeveer)"
+        ],
+        [
+          "4–12",
+          "basisschool, groep 1–8",
+          "pre-K – 6th grade"
+        ],
+        [
+          "12–16/18",
+          "middelbare school: vmbo (4 jaar), havo (5 jaar), vwo (6 jaar)",
+          "7th – 12th grade"
+        ],
+        [
+          "16+ / 17+ / 18+",
+          "mbo · hbo · universiteit (wo)",
+          "community college · college · university"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Mijn dochter zit in groep 5.",
+          "en": "My daughter is in 'groep 5' (about 3rd grade)."
+        },
+        {
+          "nl": "Hij gaat naar de havo.",
+          "en": "He goes to havo."
+        },
+        {
+          "nl": "Welk advies heeft ze gekregen?",
+          "en": "What recommendation did she get?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op het schoolplein",
+      "en": "In the schoolyard",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Hoi Nadia! Welke klas zit Lisa nu in?",
+          "en": "Hi Nadia! What class is Lisa in now?"
+        },
+        {
+          "who": "Nadia",
+          "nl": "Groep 5, bij juf Annemiek. En Sami is net vier geworden. Hij zit in groep 1!",
+          "en": "Groep 5, with juf Annemiek. And Sami just turned four. He's in groep 1!"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Al naar school met vier? In Amerika begint de first grade pas met zes.",
+          "en": "School at four already? In America first grade only starts at six."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Groep 1 en 2 zijn vooral spelen en leren in de kring. Lezen leren ze in groep 3.",
+          "en": "Groep 1 and 2 are mostly playing and learning in a circle. They learn to read in groep 3."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En daarna? Wanneer gaan ze naar de middelbare school?",
+          "en": "And after that? When do they go to secondary school?"
+        },
+        {
+          "who": "Nadia",
+          "nl": "Na groep 8, dus rond hun twaalfde. Dan kiezen ze vmbo, havo of vwo. Best jong eigenlijk!",
+          "en": "After groep 8, so around twelve. Then they choose vmbo, havo or vwo. Pretty young, actually!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lisa zit in groep 5.",
+          "a": true,
+          "en": "Lisa is in groep 5.",
+          "why": {
+            "nl": "Ja, bij juf Annemiek.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Sami is zes jaar.",
+          "a": false,
+          "en": "Sami is six.",
+          "why": {
+            "nl": "Nee, net vier.",
+            "en": "No, just four."
+          }
+        },
+        {
+          "q": "In groep 3 leren kinderen lezen.",
+          "a": true,
+          "en": "In groep 3 children learn to read.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Kinderen gaan met 15 naar de middelbare school.",
+          "a": false,
+          "en": "Children go to secondary school at 15.",
+          "why": {
+            "nl": "Nee, rond hun twaalfde, na groep 8.",
+            "en": "No, around 12."
+          }
+        },
+        {
+          "q": "Na het vwo kun je naar de universiteit.",
+          "a": true,
+          "en": "After vwo you can go to university.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke school?",
+      "en": "Which school?",
+      "items": [
+        {
+          "q": "Een kind van 7 gaat naar de …",
+          "options": [
+            "basisschool",
+            "havo",
+            "universiteit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "4–12 jaar: basisschool.",
+            "en": "Primary school."
+          }
+        },
+        {
+          "q": "Zes jaar middelbare school, daarna de universiteit:",
+          "options": [
+            "vwo",
+            "vmbo",
+            "mbo"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vwo = 6 jaar.",
+            "en": "vwo."
+          }
+        },
+        {
+          "q": "Een praktische middelbare school van vier jaar:",
+          "options": [
+            "vmbo",
+            "vwo",
+            "hbo"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vmbo.",
+            "en": "vmbo."
+          }
+        },
+        {
+          "q": "Het eerste jaar van de middelbare school heet de …",
+          "options": [
+            "brugklas",
+            "kring",
+            "groep 1"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "brugklas.",
+            "en": "first year."
+          }
+        },
+        {
+          "q": "Wie geeft het schooladvies?",
+          "options": [
+            "de basisschool, in groep 8",
+            "de gemeente",
+            "de ouders alleen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De school, in groep 8.",
+            "en": "The school."
+          }
+        },
+        {
+          "q": "De leraar van groep 5 is een man. Je zegt:",
+          "options": [
+            "meester + voornaam",
+            "juf + voornaam",
+            "professor"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meester = male teacher.",
+            "en": "meester."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Lisa is acht. Lisa is jarig: ze ___ negen. (13.5: worden)",
+          "options": [
+            "wordt",
+            "is",
+            "heeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "worden: ze wordt negen.",
+            "en": "wordt."
+          }
+        },
+        {
+          "q": "Sami is net vier ___. (13.5)",
+          "options": [
+            "geworden",
+            "gewordt",
+            "gewerd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "worden → geworden.",
+            "en": "geworden."
+          }
+        },
+        {
+          "q": "De havo is ___ dan het vmbo. (13.11: lang)",
+          "options": [
+            "langer",
+            "langst",
+            "meer lang"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "langer."
+          }
+        },
+        {
+          "q": "Ze kiezen een school ___ ze twaalf zijn. (14.8)",
+          "options": [
+            "als",
+            "om",
+            "dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "als = when.",
+            "en": "als."
+          }
+        },
+        {
+          "q": "Vroeger ___ ik in Ohio naar school. (15.8: gaan)",
+          "options": [
+            "ging",
+            "gaande",
+            "gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaan → ging.",
+            "en": "ging."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say which groep a child is in.",
+          "nl": "Mijn zoon zit in groep …"
+        },
+        {
+          "prompt": "Say when Dutch children start school.",
+          "nl": "Kinderen gaan met vier jaar naar school."
+        },
+        {
+          "prompt": "Ask which secondary school someone goes to.",
+          "nl": "Naar welke middelbare school gaat hij?"
+        }
+      ]
+    }
+  ]
+}

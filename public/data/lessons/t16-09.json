@@ -1,0 +1,351 @@
+{
+  "id": "t16-09",
+  "number": "16.9",
+  "nl": "Feest op school",
+  "en": "Celebrations at school: birthdays and Sinterklaas",
+  "goals": [
+    "Know the Dutch custom of trakteren (treating the class) on a birthday",
+    "Know the basics of Sinterklaas (December 5) at school",
+    "Talk about celebrations and compare with the US"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "jarig zijn",
+          "en": "to have your birthday",
+          "say": "YAAH-rukh zein"
+        },
+        {
+          "nl": "trakteren",
+          "en": "to treat (others)",
+          "say": "trahk-TAY-ruh"
+        },
+        {
+          "nl": "de traktatie",
+          "en": "the treat",
+          "say": "duh trahk-TAAH-see"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "the birthday",
+          "say": "duh vur-YAAHR-dahkh"
+        },
+        {
+          "nl": "zingen",
+          "en": "to sing",
+          "say": "ZING-uh"
+        },
+        {
+          "nl": "Sinterklaas",
+          "en": "Saint Nicholas",
+          "say": "sin-tur-KLAAHS"
+        },
+        {
+          "nl": "pakjesavond",
+          "en": "gift evening (Dec. 5)",
+          "say": "PAHK-yus-aah-vont"
+        },
+        {
+          "nl": "de schoen zetten",
+          "en": "to put out your shoe",
+          "say": "duh SKHOON ZET-tuh"
+        },
+        {
+          "nl": "het surprise",
+          "en": "the crafted gift with a poem",
+          "say": "ut suhr-PREE-zuh"
+        },
+        {
+          "nl": "het gedicht",
+          "en": "the poem",
+          "say": "ut khuh-DIKHT"
+        },
+        {
+          "nl": "de pepernoten",
+          "en": "small spiced cookies",
+          "say": "duh PAY-pur-noh-tuh"
+        },
+        {
+          "nl": "de lootjes trekken",
+          "en": "to draw names (secret gift)",
+          "say": "duh LOHT-yus TREK-kuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Feesten op school",
+      "en": "Celebrations at school",
+      "paragraphs": [
+        "Birthdays: in the Netherlands the birthday child brings a treat for the class (trakteren) — often something small and healthy-ish: fruit, crackers, a little toy. The class sings, and the child gets to wear a crown. Check the school's rules (many schools prefer healthy treats).",
+        "Sinterklaas: the most important children's celebration. In mid-November Sinterklaas 'arrives' by boat; children put out their shoe (de schoen zetten) and find small gifts or sweets. On December 5 (pakjesavond) there are presents. At school there's a party; older children draw names (lootjes trekken) and make a surprise with a poem.",
+        "Christmas comes after that, separately — so December has two celebrations!",
+        "Compare: US kids also bring birthday treats sometimes, but Dutch trakteren is almost a rule. Sinterklaas is a bit like Santa, but on December 5 and with poems."
+      ],
+      "examples": [
+        {
+          "nl": "Lisa is morgen jarig. Ze trakteert op fruitspiesjes.",
+          "en": "Lisa's birthday is tomorrow. She's treating the class to fruit skewers."
+        },
+        {
+          "nl": "Gefeliciteerd met je verjaardag!",
+          "en": "Happy birthday!"
+        },
+        {
+          "nl": "Wij hebben lootjes getrokken.",
+          "en": "We drew names."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een berichtje van school",
+      "en": "A message from school",
+      "lines": [
+        {
+          "nl": "Beste ouders,",
+          "en": "Dear parents,"
+        },
+        {
+          "nl": "Is uw kind binnenkort jarig? Dan mag het trakteren. Wij vragen u om een kleine, gezonde traktatie, bijvoorbeeld fruit of rozijntjes.",
+          "en": "Is your child's birthday coming up? Then they may treat the class. We ask for a small, healthy treat, for example fruit or raisins."
+        },
+        {
+          "nl": "Op 4 december vieren we Sinterklaas op school. De groepen 1 tot en met 4 krijgen bezoek van de Sint.",
+          "en": "On December 4 we celebrate Sinterklaas at school. Groepen 1 through 4 get a visit from the Sint."
+        },
+        {
+          "nl": "De groepen 5 tot en met 8 hebben lootjes getrokken. Het cadeautje mag maximaal € 5 kosten. Vergeet het gedicht niet!",
+          "en": "Groepen 5 through 8 have drawn names. The gift may cost at most €5. Don't forget the poem!"
+        },
+        {
+          "nl": "Die dag is school om 12.00 uur uit.",
+          "en": "That day school ends at noon."
+        }
+      ],
+      "instruction": "A made-up message."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De school vraagt een gezonde traktatie.",
+          "a": true,
+          "en": "The school asks for a healthy treat.",
+          "why": {
+            "nl": "Ja, bijvoorbeeld fruit.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het Sinterklaasfeest op school is op 5 december.",
+          "a": false,
+          "en": "The school's Sinterklaas party is on December 5.",
+          "why": {
+            "nl": "Nee, op 4 december.",
+            "en": "No, the 4th."
+          }
+        },
+        {
+          "q": "Groep 6 krijgt bezoek van de Sint.",
+          "a": false,
+          "en": "Groep 6 gets a visit from the Sint.",
+          "why": {
+            "nl": "Nee, groep 1 tot en met 4.",
+            "en": "No, groepen 1–4."
+          }
+        },
+        {
+          "q": "Het cadeautje mag € 10 kosten.",
+          "a": false,
+          "en": "The gift may cost €10.",
+          "why": {
+            "nl": "Nee, maximaal € 5.",
+            "en": "No, max €5."
+          }
+        },
+        {
+          "q": "Die dag is school om 12 uur uit.",
+          "a": true,
+          "en": "That day school ends at noon.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Je kind is jarig en neemt iets lekkers mee voor de klas. Het …",
+          "options": [
+            "trakteert",
+            "trekt lootjes",
+            "zet de schoen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "trakteren.",
+            "en": "treat."
+          }
+        },
+        {
+          "q": "Pakjesavond is op …",
+          "options": [
+            "5 december",
+            "25 december",
+            "31 december"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 december.",
+            "en": "December 5."
+          }
+        },
+        {
+          "q": "Een zelfgemaakt cadeau met een gedicht:",
+          "options": [
+            "een surprise",
+            "een traktatie",
+            "een rapport"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "surprise.",
+            "en": "surprise."
+          }
+        },
+        {
+          "q": "Iedereen trekt een naam en koopt een cadeautje voor die persoon:",
+          "options": [
+            "lootjes trekken",
+            "trakteren",
+            "zingen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "lootjes trekken.",
+            "en": "draw names."
+          }
+        },
+        {
+          "q": "Wat zeg je tegen een jarige?",
+          "options": [
+            "Gefeliciteerd!",
+            "Beterschap!",
+            "Sterkte!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gefeliciteerd.",
+            "en": "Congratulations."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Lisa is morgen ___. (12.9)",
+          "options": [
+            "jarig",
+            "verjaardag",
+            "feest"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "jarig zijn.",
+            "en": "jarig."
+          }
+        },
+        {
+          "q": "Wij ___ lootjes getrokken. (14.4)",
+          "options": [
+            "hebben",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "trekken → hebben.",
+            "en": "hebben."
+          }
+        },
+        {
+          "q": "een ___ traktatie (gezond, de-woord) (16.8)",
+          "options": [
+            "gezonde",
+            "gezond"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de-woord → -e.",
+            "en": "-e."
+          }
+        },
+        {
+          "q": "12.00 uur = … (6.15)",
+          "options": [
+            "noon",
+            "midnight",
+            "2 p.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "12.00 = 12 uur 's middags.",
+            "en": "noon."
+          }
+        },
+        {
+          "q": "Ik denk ___ ze het cadeau leuk vindt. (16.5)",
+          "options": [
+            "dat",
+            "of",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat.",
+            "en": "dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Wish someone a happy birthday.",
+          "nl": "Gefeliciteerd met je verjaardag!"
+        },
+        {
+          "prompt": "Say what your child is bringing as a treat.",
+          "nl": "Mijn kind trakteert op …"
+        },
+        {
+          "prompt": "Say when pakjesavond is.",
+          "nl": "Pakjesavond is op 5 december."
+        }
+      ]
+    }
+  ]
+}

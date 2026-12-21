@@ -1,0 +1,365 @@
+{
+  "id": "t16-06",
+  "number": "16.6",
+  "nl": "Nederlands leren",
+  "en": "Learning Dutch: courses, inburgering and the library",
+  "goals": [
+    "Know where you can learn Dutch: taalschool, taalcafé, bibliotheek (Taalhuis), online",
+    "Know the basics of inburgering since 2022 (Wet inburgering 2021)",
+    "Talk about your own learning"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de taalschool",
+          "en": "the language school",
+          "say": "duh TAAHL-skhohl"
+        },
+        {
+          "nl": "de cursus",
+          "en": "the course",
+          "say": "duh KUHR-zuhs"
+        },
+        {
+          "nl": "het taalcafé",
+          "en": "the language café",
+          "say": "ut TAAHL-kah-fay"
+        },
+        {
+          "nl": "de bibliotheek",
+          "en": "the library",
+          "say": "duh bee-blee-oh-TAYK"
+        },
+        {
+          "nl": "het Taalhuis",
+          "en": "the library's language help desk",
+          "say": "ut TAAHL-hows"
+        },
+        {
+          "nl": "de vrijwilliger",
+          "en": "the volunteer",
+          "say": "duh vrei-VIL-luh-khur"
+        },
+        {
+          "nl": "inburgeren",
+          "en": "to integrate (civic integration)",
+          "say": "IN-buhr-khuh-ruh"
+        },
+        {
+          "nl": "inburgeringsplichtig",
+          "en": "required to integrate",
+          "say": "IN-buhr-khuh-rings-plikh-tukh"
+        },
+        {
+          "nl": "het niveau",
+          "en": "the level",
+          "say": "ut nee-VOH"
+        },
+        {
+          "nl": "het examen",
+          "en": "the exam",
+          "say": "ut ek-SAAH-muh"
+        },
+        {
+          "nl": "slagen · zakken",
+          "en": "to pass · to fail (an exam)",
+          "say": "SLAAH-khuh · ZAHK-kuh"
+        },
+        {
+          "nl": "de oefening",
+          "en": "the exercise",
+          "say": "duh OO-fuh-ning"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Waar leer je Nederlands?",
+      "en": "Where do you learn Dutch?",
+      "paragraphs": [
+        "Taalschool: a paid course in a group, often with a certificate. Taalcafé: informal — you practice speaking with volunteers, often free. Bibliotheek: many libraries have a Taalhuis where volunteers help you with Dutch, forms and computers, and you can borrow easy books. Plus apps and websites — like this one!",
+        "Inburgering: some newcomers must take integration exams (inburgeringsplichtig) — it depends on your nationality and residence permit. DUO sends you a letter if it applies to you. Under the Wet inburgering 2021 (for people who became inburgeringsplichtig from January 1, 2022) the gemeente makes a personal plan with you (PIP), and the main goal is Dutch at level B1 within 3 years, combined with work or volunteering. If B1 really isn't possible after enough effort, it can be A2.",
+        "Levels go A1 → A2 → B1 → B2 → C1 → C2. This site covers A1 and A2; B1 is the next step.",
+        "Tip: speak Dutch even if people switch to English. Say: Mag het in het Nederlands? Ik wil oefenen."
+      ],
+      "examples": [
+        {
+          "nl": "Ik volg een cursus Nederlands.",
+          "en": "I'm taking a Dutch course."
+        },
+        {
+          "nl": "Mag het in het Nederlands? Ik wil oefenen.",
+          "en": "Can we speak Dutch? I want to practice."
+        },
+        {
+          "nl": "Ik ben geslaagd!",
+          "en": "I passed!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In het taalcafé",
+      "en": "At the language café",
+      "lines": [
+        {
+          "who": "vrijwilliger Gerda",
+          "nl": "Welkom! Hoe lang leer je al Nederlands?",
+          "en": "Welcome! How long have you been learning Dutch?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ongeveer anderhalf jaar. Ik heb een cursus gedaan en nu oefen ik veel met een website.",
+          "en": "About a year and a half. I took a course and now I practice a lot with a website."
+        },
+        {
+          "who": "vrijwilliger Gerda",
+          "nl": "Wat vind je het moeilijkst?",
+          "en": "What do you find hardest?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Spreken. Als ik Nederlands praat, gaan mensen vaak over op Engels.",
+          "en": "Speaking. When I speak Dutch, people often switch to English."
+        },
+        {
+          "who": "vrijwilliger Gerda",
+          "nl": "Dat hoor ik vaak! Zeg dan gewoon: 'Ik wil graag Nederlands oefenen.' Dat vinden de meeste mensen leuk.",
+          "en": "I hear that a lot! Then just say: 'I'd like to practice Dutch.' Most people like that."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goed idee. Ik wil volgend jaar het A2-examen doen.",
+          "en": "Good idea. I want to take the A2 exam next year."
+        },
+        {
+          "who": "vrijwilliger Gerda",
+          "nl": "Dan zie ik je hier elke dinsdag, hoop ik!",
+          "en": "Then I hope to see you here every Tuesday!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor leert al anderhalf jaar Nederlands.",
+          "a": true,
+          "en": "Taylor has been learning Dutch for a year and a half.",
+          "why": {
+            "nl": "Ja, ongeveer.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor vindt lezen het moeilijkst.",
+          "a": false,
+          "en": "Taylor finds reading hardest.",
+          "why": {
+            "nl": "Nee, spreken.",
+            "en": "No, speaking."
+          }
+        },
+        {
+          "q": "Mensen gaan vaak over op Engels.",
+          "a": true,
+          "en": "People often switch to English.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het taalcafé is elke donderdag.",
+          "a": false,
+          "en": "The language café is every Thursday.",
+          "why": {
+            "nl": "Nee, dinsdag.",
+            "en": "No, Tuesday."
+          }
+        },
+        {
+          "q": "Onder de Wet inburgering 2021 is het doel meestal niveau B1.",
+          "a": true,
+          "en": "Under the 2021 law the goal is usually B1.",
+          "why": {
+            "nl": "Ja, binnen 3 jaar.",
+            "en": "Yes, within 3 years."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Gratis Nederlands praten met vrijwilligers:",
+          "options": [
+            "een taalcafé",
+            "een examen",
+            "een taalschool (betaald)"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "taalcafé.",
+            "en": "language café."
+          }
+        },
+        {
+          "q": "Hulp bij taal en formulieren in de bibliotheek:",
+          "options": [
+            "het Taalhuis",
+            "de bso",
+            "de huisarts"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Taalhuis.",
+            "en": "Taalhuis."
+          }
+        },
+        {
+          "q": "Wie stuurt je een brief als je moet inburgeren?",
+          "options": [
+            "DUO",
+            "de bank",
+            "de school"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "DUO.",
+            "en": "DUO."
+          }
+        },
+        {
+          "q": "Welk niveau komt na A2?",
+          "options": [
+            "B1",
+            "A3",
+            "C1"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "A1, A2, B1, B2, C1, C2.",
+            "en": "B1."
+          }
+        },
+        {
+          "q": "Je bent niet geslaagd. Je bent …",
+          "options": [
+            "gezakt",
+            "gestopt",
+            "verloren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zakken = fail.",
+            "en": "failed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Hoe lang leer je ___ Nederlands? (11.1)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al.",
+            "en": "al."
+          }
+        },
+        {
+          "q": "Ik ___ een cursus gedaan. (14.4)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "doen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Spreken vind ik het ___. (13.11: moeilijk)",
+          "options": [
+            "moeilijkst",
+            "moeilijker",
+            "meest moeilijk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het + -st.",
+            "en": "moeilijkst."
+          }
+        },
+        {
+          "q": "Als ik Nederlands praat, ___ mensen over op Engels. (14.8)",
+          "options": [
+            "gaan",
+            "mensen gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Ik denk ___ ik volgend jaar examen doe. (16.5)",
+          "options": [
+            "dat",
+            "of",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "denken dat.",
+            "en": "dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how long you've been learning Dutch.",
+          "nl": "Ik leer al … Nederlands."
+        },
+        {
+          "prompt": "Ask someone to keep speaking Dutch with you.",
+          "nl": "Mag het in het Nederlands? Ik wil oefenen."
+        },
+        {
+          "prompt": "Say what you find hardest.",
+          "nl": "Ik vind … het moeilijkst."
+        }
+      ]
+    }
+  ]
+}

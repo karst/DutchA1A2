@@ -1,0 +1,352 @@
+{
+  "id": "t16-04",
+  "number": "16.4",
+  "nl": "Het tienminutengesprek",
+  "en": "The parent–teacher meeting",
+  "goals": [
+    "Understand what the teacher says about your child",
+    "Ask questions about progress, behavior and friends",
+    "Use words like goed meedoen, moeite hebben met, vooruitgaan"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het tienminutengesprek",
+          "en": "the (ten-minute) parent–teacher meeting",
+          "say": "ut teen-mee-NUU-tuh-khuh-sprek"
+        },
+        {
+          "nl": "het rapport",
+          "en": "the report card",
+          "say": "ut rah-PORT"
+        },
+        {
+          "nl": "vooruitgaan",
+          "en": "to make progress",
+          "say": "vohr-OWT-khaahn"
+        },
+        {
+          "nl": "moeite hebben met",
+          "en": "to have trouble with",
+          "say": "MOO-ee-tuh HEB-buh met"
+        },
+        {
+          "nl": "goed meedoen",
+          "en": "to participate well",
+          "say": "KHOOT MAY-doon"
+        },
+        {
+          "nl": "de rekenles",
+          "en": "the math class",
+          "say": "duh RAY-kun-les"
+        },
+        {
+          "nl": "het begrijpend lezen",
+          "en": "reading comprehension",
+          "say": "ut buh-KHREI-punt LAY-zuh"
+        },
+        {
+          "nl": "zich concentreren",
+          "en": "to concentrate",
+          "say": "zikh kon-sen-TRAY-ruh"
+        },
+        {
+          "nl": "verlegen",
+          "en": "shy",
+          "say": "vur-LAY-khuh"
+        },
+        {
+          "nl": "de toets",
+          "en": "the test",
+          "say": "duh TOOTS"
+        },
+        {
+          "nl": "oefenen",
+          "en": "to practice",
+          "say": "OO-fuh-nuh"
+        },
+        {
+          "nl": "de bijles",
+          "en": "the tutoring",
+          "say": "duh BEI-les"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bij juf Annemiek",
+      "en": "With juf Annemiek",
+      "lines": [
+        {
+          "who": "juf Annemiek",
+          "nl": "Fijn dat u er bent. Lisa doet het goed. Ze is vrolijk en ze doet goed mee in de klas.",
+          "en": "Glad you're here. Lisa is doing well. She's cheerful and participates well in class."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Wat fijn om te horen! En hoe gaat het met rekenen?",
+          "en": "Great to hear! And how's math going?"
+        },
+        {
+          "who": "juf Annemiek",
+          "nl": "Rekenen gaat prima. Ze heeft wel moeite met begrijpend lezen. Ze leest snel, maar ze begrijpt niet altijd wat er staat.",
+          "en": "Math is fine. She does have trouble with reading comprehension. She reads fast, but doesn't always understand what it says."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Wat kunnen we thuis doen?",
+          "en": "What can we do at home?"
+        },
+        {
+          "who": "juf Annemiek",
+          "nl": "Elke dag een kwartier samen lezen. Stel vragen over het verhaal: wie, wat, waarom?",
+          "en": "Read together for fifteen minutes every day. Ask questions about the story: who, what, why?"
+        },
+        {
+          "who": "Nadia",
+          "nl": "Dat doen we. Heeft ze ook vriendinnen in de klas?",
+          "en": "We'll do that. Does she have friends in class too?"
+        },
+        {
+          "who": "juf Annemiek",
+          "nl": "Ja, ze speelt vaak met Fenna en Zoë. Over drie maanden zie ik u weer, dan bespreken we het rapport.",
+          "en": "Yes, she often plays with Fenna and Zoë. I'll see you again in three months; then we'll go over the report card."
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op school praten over je kind",
+      "en": "Talking with school about your child",
+      "paragraphs": [
+        "A tienminutengesprek is a short meeting (about 10 minutes!) with the teacher, a few times a year, often around the rapport (report card). Dutch teachers are usually direct and practical: what goes well, what's difficult, what you can do at home.",
+        "Useful phrases: Hoe gaat het met …? · Waar heeft hij moeite mee? · Wat kunnen wij thuis doen? · Heeft ze vriendjes/vriendinnetjes? · Kunnen we een langer gesprek plannen?",
+        "Secondary school: the contact person is the mentor (13.9). Dutch grades go from 1 to 10; 5.5 and up is a pass — just like your grades on this site!"
+      ],
+      "examples": [
+        {
+          "nl": "Hoe gaat het met lezen?",
+          "en": "How is reading going?"
+        },
+        {
+          "nl": "Waar heeft hij moeite mee?",
+          "en": "What does he struggle with?"
+        },
+        {
+          "nl": "Wat kunnen wij thuis doen?",
+          "en": "What can we do at home?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lisa doet goed mee in de klas.",
+          "a": true,
+          "en": "Lisa participates well.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Lisa heeft moeite met rekenen.",
+          "a": false,
+          "en": "Lisa struggles with math.",
+          "why": {
+            "nl": "Nee, rekenen gaat prima.",
+            "en": "No, math is fine."
+          }
+        },
+        {
+          "q": "Lisa begrijpt niet altijd wat ze leest.",
+          "a": true,
+          "en": "Lisa doesn't always understand what she reads.",
+          "why": {
+            "nl": "Ja, begrijpend lezen is moeilijk.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De juf zegt: elke dag een uur lezen.",
+          "a": false,
+          "en": "The teacher says: read an hour a day.",
+          "why": {
+            "nl": "Nee, een kwartier.",
+            "en": "No, fifteen minutes."
+          }
+        },
+        {
+          "q": "Lisa heeft geen vriendinnen.",
+          "a": false,
+          "en": "Lisa has no friends.",
+          "why": {
+            "nl": "Nee, ze speelt met Fenna en Zoë.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je wilt weten wat moeilijk is voor je zoon.",
+          "options": [
+            "Waar heeft hij moeite mee?",
+            "Wat eet hij?",
+            "Hoe laat is het?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "moeite hebben met.",
+            "en": "trouble with."
+          }
+        },
+        {
+          "q": "Je wilt thuis helpen.",
+          "options": [
+            "Wat kunnen wij thuis doen?",
+            "Dat is niet mijn probleem.",
+            "Wanneer is de vakantie?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Thuis helpen.",
+            "en": "Help at home."
+          }
+        },
+        {
+          "q": "Tien minuten is te kort.",
+          "options": [
+            "Kunnen we een langer gesprek plannen?",
+            "Ik ga weg.",
+            "Dag!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Een langer gesprek.",
+            "en": "Longer meeting."
+          }
+        },
+        {
+          "q": "Een cijfer 6 op een toets is …",
+          "options": [
+            "voldoende (genoeg)",
+            "onvoldoende",
+            "het hoogste cijfer"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5,5 en hoger = voldoende.",
+            "en": "A pass."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Lisa leest ___ dan vorig jaar. (13.11: goed)",
+          "options": [
+            "beter",
+            "goeder",
+            "best"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "goed → beter.",
+            "en": "beter."
+          }
+        },
+        {
+          "q": "Een kwartier = … (6.12)",
+          "options": [
+            "15 minuten",
+            "25 minuten",
+            "45 minuten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "15.",
+            "en": "15."
+          }
+        },
+        {
+          "q": "Ze leest snel, ___ ze begrijpt het niet altijd. (14.6)",
+          "options": [
+            "maar",
+            "dus",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "maar.",
+            "en": "but."
+          }
+        },
+        {
+          "q": "Ze ___ zich niet goed concentreren. (11.5)",
+          "options": [
+            "kan",
+            "kunnen",
+            "kun"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ze kan.",
+            "en": "kan."
+          }
+        },
+        {
+          "q": "Over drie maanden ___ ik u weer. (11.2: zien)",
+          "options": [
+            "zie",
+            "ik zie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how your child is doing in math.",
+          "nl": "Hoe gaat het met rekenen?"
+        },
+        {
+          "prompt": "Ask what you can do at home.",
+          "nl": "Wat kunnen wij thuis doen?"
+        },
+        {
+          "prompt": "Say your child is a bit shy.",
+          "nl": "Mijn kind is een beetje verlegen."
+        }
+      ]
+    }
+  ]
+}

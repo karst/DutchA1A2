@@ -1,0 +1,327 @@
+{
+  "id": "t16-10",
+  "number": "16.10",
+  "nl": "Mijn diploma",
+  "en": "Your education and getting a foreign diploma evaluated",
+  "goals": [
+    "Talk about your own education: what, where, which diploma",
+    "Know that IDW (Nuffic and SBB) compares foreign diplomas with Dutch ones",
+    "Know the difference between diplomawaardering and beroepserkenning"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de opleiding",
+          "en": "the education · program",
+          "say": "duh OP-ley-ding"
+        },
+        {
+          "nl": "studeren",
+          "en": "to study (at college/university)",
+          "say": "stuu-DAY-ruh"
+        },
+        {
+          "nl": "afstuderen",
+          "en": "to graduate",
+          "say": "AHF-stuu-day-ruh"
+        },
+        {
+          "nl": "het diploma",
+          "en": "the diploma",
+          "say": "ut dee-PLOH-mah"
+        },
+        {
+          "nl": "de bachelor · de master",
+          "en": "the bachelor's · master's",
+          "say": "duh BEH-tsuh-lur · duh MAHS-tur"
+        },
+        {
+          "nl": "de diplomawaardering",
+          "en": "the credential evaluation",
+          "say": "duh dee-PLOH-mah-vaahr-duh-ring"
+        },
+        {
+          "nl": "vergelijkbaar met",
+          "en": "comparable to",
+          "say": "vur-khuh-LEIK-baahr met"
+        },
+        {
+          "nl": "de beroepserkenning",
+          "en": "professional recognition",
+          "say": "duh buh-ROOPS-ur-ken-ning"
+        },
+        {
+          "nl": "het beroep",
+          "en": "the profession",
+          "say": "ut buh-ROOP"
+        },
+        {
+          "nl": "legaliseren",
+          "en": "to legalize (a document)",
+          "say": "lay-khah-lee-ZAY-ruh"
+        },
+        {
+          "nl": "aanvragen",
+          "en": "to apply for",
+          "say": "AAHN-vraah-khuh"
+        },
+        {
+          "nl": "het niveau",
+          "en": "the level",
+          "say": "ut nee-VOH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een buitenlands diploma",
+      "en": "A foreign diploma",
+      "paragraphs": [
+        "A diplomawaardering (credential evaluation) describes which Dutch diploma your foreign diploma is comparable to. Nuffic (secondary and higher education) and SBB (vmbo/mbo level) make them; you apply via IDW (Internationale Diplomawaardering). It usually takes at least 6 weeks.",
+        "Do you need one? For a job it's advice for the employer — only needed if the employer asks for it. For studying here, the school or university often arranges it for you.",
+        "Some professions are protected (gereglementeerd): doctors, nurses, teachers, lawyers … For those you need beroepserkenning (professional recognition) — a diplomawaardering isn't enough.",
+        "Sometimes you need a legalized diploma (an official stamp from the country that issued it) — check what the organization asks for."
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb in Amerika gestudeerd.",
+          "en": "I studied in America."
+        },
+        {
+          "nl": "Mijn diploma is vergelijkbaar met een hbo-bachelor.",
+          "en": "My diploma is comparable to an hbo bachelor's."
+        },
+        {
+          "nl": "Ik heb een diplomawaardering aangevraagd.",
+          "en": "I've applied for a credential evaluation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Taylor vertelt",
+      "en": "Taylor tells",
+      "lines": [
+        {
+          "nl": "Ik heb grafisch ontwerp gestudeerd aan een universiteit in Ohio. In 2018 ben ik afgestudeerd.",
+          "en": "I studied graphic design at a university in Ohio. I graduated in 2018."
+        },
+        {
+          "nl": "Toen ik in Nederland kwam, wist ik niet wat mijn diploma hier waard was.",
+          "en": "When I came to the Netherlands, I didn't know what my diploma was worth here."
+        },
+        {
+          "nl": "Ik heb via IDW een diplomawaardering aangevraagd. Na zeven weken kreeg ik de brief.",
+          "en": "I applied for a credential evaluation via IDW. After seven weeks I got the letter."
+        },
+        {
+          "nl": "Mijn bachelor is vergelijkbaar met een Nederlandse bachelor op universitair niveau.",
+          "en": "My bachelor's is comparable to a Dutch bachelor's at university level."
+        },
+        {
+          "nl": "Voor mijn werk als ontwerper heb ik geen beroepserkenning nodig. Dat is alleen voor beschermde beroepen.",
+          "en": "For my work as a designer I don't need professional recognition. That's only for protected professions."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft in Ohio gestudeerd.",
+          "a": true,
+          "en": "Taylor studied in Ohio.",
+          "why": {
+            "nl": "Ja, grafisch ontwerp.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor is in 2020 afgestudeerd.",
+          "a": false,
+          "en": "Taylor graduated in 2020.",
+          "why": {
+            "nl": "Nee, in 2018.",
+            "en": "No, 2018."
+          }
+        },
+        {
+          "q": "De diplomawaardering duurde zeven weken.",
+          "a": true,
+          "en": "The evaluation took seven weeks.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor heeft beroepserkenning nodig.",
+          "a": false,
+          "en": "Taylor needs professional recognition.",
+          "why": {
+            "nl": "Nee, ontwerper is geen beschermd beroep.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Waar vraag je een diplomawaardering aan?",
+          "options": [
+            "via IDW (Nuffic en SBB)",
+            "bij de huisarts",
+            "bij de KvK"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "IDW.",
+            "en": "IDW."
+          }
+        },
+        {
+          "q": "Een verpleegkundige uit het buitenland wil hier werken. Wat heeft zij nodig?",
+          "options": [
+            "beroepserkenning",
+            "alleen een cv",
+            "een rijbewijs"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Beschermd beroep → beroepserkenning.",
+            "en": "Protected profession."
+          }
+        },
+        {
+          "q": "Is een diplomawaardering voor een gewone baan verplicht?",
+          "options": [
+            "Nee, alleen als de werkgever erom vraagt",
+            "Ja, altijd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het is een advies.",
+            "en": "It's advice."
+          }
+        },
+        {
+          "q": "'Vergelijkbaar met' betekent:",
+          "options": [
+            "comparable to",
+            "better than",
+            "the same as"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vergelijkbaar = comparable.",
+            "en": "comparable."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "In 2018 ___ ik afgestudeerd. (13.5)",
+          "options": [
+            "ben",
+            "heb"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "afstuderen → zijn (verandering).",
+            "en": "ben."
+          }
+        },
+        {
+          "q": "Toen ik in Nederland ___, … (15.8: komen)",
+          "options": [
+            "kwam",
+            "komde",
+            "gekomen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "komen → kwam.",
+            "en": "kwam."
+          }
+        },
+        {
+          "q": "Ik wist niet ___ mijn diploma waard was. (16.5)",
+          "options": [
+            "wat",
+            "dat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraagwoord-bijzin.",
+            "en": "what."
+          }
+        },
+        {
+          "q": "Ik ___ via IDW een waardering aangevraagd. (14.4)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "aanvragen → hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Ik heb mijn diploma ___ voor mijn cv. (14.2: nodig)",
+          "options": [
+            "nodig",
+            "nodige",
+            "noodzakelijk is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nodig hebben.",
+            "en": "nodig."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you studied and where.",
+          "nl": "Ik heb … gestudeerd in …"
+        },
+        {
+          "prompt": "Say when you graduated.",
+          "nl": "Ik ben in … afgestudeerd."
+        },
+        {
+          "prompt": "Ask where you can get your diploma evaluated.",
+          "nl": "Waar kan ik mijn diploma laten waarderen?"
+        }
+      ]
+    }
+  ]
+}

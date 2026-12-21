@@ -1,0 +1,308 @@
+{
+  "id": "t16-13",
+  "number": "16.13",
+  "nl": "Luisteren: een gesprek op school",
+  "en": "Listening: a talk at school",
+  "goals": [
+    "Follow a conversation between a parent and a mentor",
+    "Catch the problem, the plan and the next appointment",
+    "Review all of Thema 16"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de mentor",
+          "en": "the class teacher (secondary)",
+          "say": "duh MEN-tor"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "the homework",
+          "say": "ut HOWS-verk"
+        },
+        {
+          "nl": "de planner",
+          "en": "the planner (agenda)",
+          "say": "duh PLEN-nur"
+        },
+        {
+          "nl": "achterlopen",
+          "en": "to fall behind",
+          "say": "AHKH-tur-loh-puh"
+        },
+        {
+          "nl": "de cijfers",
+          "en": "the grades",
+          "say": "duh SEI-furs"
+        },
+        {
+          "nl": "afspreken",
+          "en": "to agree · arrange",
+          "say": "AHF-spray-kuh"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Bij de mentor",
+      "en": "With the mentor",
+      "lines": [
+        {
+          "who": "mentor meneer Kramer",
+          "nl": "Goedemiddag, mevrouw Bakker. Fijn dat u kon komen. Het gaat over Yara, de nicht die bij u woont.",
+          "en": "Good afternoon, Mrs. Bakker. Glad you could come. It's about Yara, the niece who lives with you."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Ja, ik maak me een beetje zorgen. Ze is vaak moe.",
+          "en": "Yes, I'm a bit worried. She's often tired."
+        },
+        {
+          "who": "mentor meneer Kramer",
+          "nl": "Ik zie dat ook. Haar cijfers voor wiskunde en Engels zijn goed, maar ze loopt achter met huiswerk.",
+          "en": "I see that too. Her grades for math and English are good, but she's falling behind with homework."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Ze zegt dat ze te veel moet doen. Ze werkt ook twee avonden in de supermarkt.",
+          "en": "She says she has too much to do. She also works two evenings at the supermarket."
+        },
+        {
+          "who": "mentor meneer Kramer",
+          "nl": "Dat begrijp ik. Ik stel voor dat ze elke week haar planner met mij bespreekt. Dan maken we samen een planning.",
+          "en": "I understand. I suggest she goes over her planner with me every week. Then we make a schedule together."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Goed idee. En als het dan nog niet beter gaat?",
+          "en": "Good idea. And if it's still not better then?"
+        },
+        {
+          "who": "mentor meneer Kramer",
+          "nl": "Dan praten we over zes weken opnieuw. Ik stuur u een uitnodiging per mail.",
+          "en": "Then we'll talk again in six weeks. I'll send you an invitation by e-mail."
+        }
+      ],
+      "instruction": "A made-up conversation."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Yara is de dochter van Nadia.",
+          "a": false,
+          "en": "Yara is Nadia's daughter.",
+          "why": {
+            "nl": "Nee, haar nicht.",
+            "en": "No, her niece."
+          }
+        },
+        {
+          "q": "Yara is vaak moe.",
+          "a": true,
+          "en": "Yara is often tired.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Haar cijfers voor wiskunde zijn slecht.",
+          "a": false,
+          "en": "Her math grades are bad.",
+          "why": {
+            "nl": "Nee, goed.",
+            "en": "No, good."
+          }
+        },
+        {
+          "q": "Yara werkt twee avonden in de supermarkt.",
+          "a": true,
+          "en": "Yara works two evenings at the supermarket.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze praten over zes weken opnieuw.",
+          "a": true,
+          "en": "They'll talk again in six weeks.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Ik maak me een beetje zorgen.",
+          "options": [
+            "Ik maak me een beetje zorgen.",
+            "Ik maak me geen zorgen.",
+            "Ik maak het een beetje beter."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "ze loopt achter met huiswerk",
+          "options": [
+            "ze loopt achter met huiswerk",
+            "ze loopt voor met huiswerk",
+            "ze loopt naar huis"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Dan praten we over zes weken opnieuw.",
+          "options": [
+            "Dan praten we over zes weken opnieuw.",
+            "Dan praten we over zes dagen opnieuw.",
+            "Dan praten we niet meer."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 16",
+      "en": "Review of Theme 16",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Na groep 8 gaan kinderen naar de … (16.1)",
+          "options": [
+            "middelbare school",
+            "basisschool"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "middelbare school.",
+            "en": "secondary school."
+          }
+        },
+        {
+          "q": "Leerplicht: van … (16.2)",
+          "options": [
+            "5 tot 16 jaar",
+            "4 tot 12 jaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5–16.",
+            "en": "5–16."
+          }
+        },
+        {
+          "q": "De ouderbijdrage is … (16.3)",
+          "options": [
+            "vrijwillig",
+            "verplicht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vrijwillig.",
+            "en": "voluntary."
+          }
+        },
+        {
+          "q": "Ik denk dat ze te moe ___. (16.5)",
+          "options": [
+            "is",
+            "zijn",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ze is, aan het eind.",
+            "en": "is."
+          }
+        },
+        {
+          "q": "Geweld in de opvoeding is … (16.7)",
+          "options": [
+            "verboden",
+            "toegestaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "verboden sinds 2007.",
+            "en": "banned."
+          }
+        },
+        {
+          "q": "een ___ huis (groot) (16.8)",
+          "options": [
+            "groot",
+            "grote"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een + het → geen -e.",
+            "en": "no -e."
+          }
+        },
+        {
+          "q": "Pakjesavond is op … (16.9)",
+          "options": [
+            "5 december",
+            "25 december"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5 december.",
+            "en": "Dec 5."
+          }
+        },
+        {
+          "q": "de universiteit: waar is de klemtoon? (16.11)",
+          "options": [
+            "-teit",
+            "uni-"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-teit.",
+            "en": "-teit."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you're a bit worried about your child.",
+          "nl": "Ik maak me een beetje zorgen over mijn kind."
+        },
+        {
+          "prompt": "Ask what you can do together.",
+          "nl": "Wat kunnen we samen doen?"
+        },
+        {
+          "prompt": "Ask when you'll talk again.",
+          "nl": "Wanneer praten we weer?"
+        }
+      ]
+    }
+  ]
+}

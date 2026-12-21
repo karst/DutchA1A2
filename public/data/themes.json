@@ -1604,6 +1604,118 @@
       ]
     },
     {
+      "id": 16,
+      "level": "A2",
+      "nl": "School en opvoeding",
+      "en": "School and raising children — the school system, leerplicht and childcare, school letters, parent–teacher talks, dat/of clauses, learning Dutch, parenting, adjective -e, celebrations, diplomas",
+      "lessons": [
+        {
+          "id": "t16-01",
+          "number": "16.1",
+          "nl": "Naar school in Nederland",
+          "en": "The Dutch school system",
+          "ready": true
+        },
+        {
+          "id": "t16-02",
+          "number": "16.2",
+          "nl": "Leerplicht en opvang",
+          "en": "Compulsory education and childcare",
+          "ready": true
+        },
+        {
+          "id": "t16-03",
+          "number": "16.3",
+          "nl": "Een brief van school",
+          "en": "A letter from school: trips, parents' evening and the parent contribution",
+          "ready": true
+        },
+        {
+          "id": "t16-04",
+          "number": "16.4",
+          "nl": "Het tienminutengesprek",
+          "en": "The parent–teacher meeting",
+          "ready": true
+        },
+        {
+          "id": "t16-05",
+          "number": "16.5",
+          "nl": "Ik denk dat …",
+          "en": "Clauses with dat, of and wanneer",
+          "ready": true
+        },
+        {
+          "id": "t16-06",
+          "number": "16.6",
+          "nl": "Nederlands leren",
+          "en": "Learning Dutch: courses, inburgering and the library",
+          "ready": true
+        },
+        {
+          "id": "t16-07",
+          "number": "16.7",
+          "nl": "Opvoeden",
+          "en": "Raising children: rules, screen time and help",
+          "ready": true
+        },
+        {
+          "id": "t16-08",
+          "number": "16.8",
+          "nl": "Een nieuwe tas, een groot huis",
+          "en": "Adjectives: with or without -e",
+          "ready": true
+        },
+        {
+          "id": "t16-09",
+          "number": "16.9",
+          "nl": "Feest op school",
+          "en": "Celebrations at school: birthdays and Sinterklaas",
+          "ready": true
+        },
+        {
+          "id": "t16-10",
+          "number": "16.10",
+          "nl": "Mijn diploma",
+          "en": "Your education and getting a foreign diploma evaluated",
+          "ready": true
+        },
+        {
+          "id": "t16-11",
+          "number": "16.11",
+          "nl": "Informatie, situatie, universiteit",
+          "en": "Sounds and spelling: -tie, -sie, -teit",
+          "ready": true
+        },
+        {
+          "id": "t16-12",
+          "number": "16.12",
+          "nl": "Waar staat het werkwoord?",
+          "en": "Verb positions: an overview",
+          "ready": true
+        },
+        {
+          "id": "t16-13",
+          "number": "16.13",
+          "nl": "Luisteren: een gesprek op school",
+          "en": "Listening: a talk at school",
+          "ready": true
+        },
+        {
+          "id": "so-16",
+          "number": "SO",
+          "nl": "SO Thema 16",
+          "en": "Quiz — everything from A2 Thema 16 (School and raising children)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            16
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

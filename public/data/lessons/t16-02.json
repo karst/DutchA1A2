@@ -1,0 +1,367 @@
+{
+  "id": "t16-02",
+  "number": "16.2",
+  "nl": "Leerplicht en opvang",
+  "en": "Compulsory education and childcare",
+  "goals": [
+    "Know the rules: leerplicht from 5 to 16, kwalificatieplicht up to 18",
+    "Know that you can't take children out of school for a vacation",
+    "Know the kinds of kinderopvang: kinderdagverblijf, bso, gastouder"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de leerplicht",
+          "en": "compulsory education",
+          "say": "duh LAYR-plikht"
+        },
+        {
+          "nl": "leerplichtig",
+          "en": "of compulsory school age",
+          "say": "LAYR-plikh-tukh"
+        },
+        {
+          "nl": "de leerplichtambtenaar",
+          "en": "the school attendance officer",
+          "say": "duh LAYR-plikht-ahm-tuh-naahr"
+        },
+        {
+          "nl": "de schoolvakantie",
+          "en": "the school vacation",
+          "say": "duh SKHOHL-vah-kahn-see"
+        },
+        {
+          "nl": "verlof aanvragen",
+          "en": "to request leave",
+          "say": "vur-LOF AAHN-vraah-khuh"
+        },
+        {
+          "nl": "spijbelen",
+          "en": "to skip school",
+          "say": "SPEI-buh-luh"
+        },
+        {
+          "nl": "de kinderopvang",
+          "en": "childcare",
+          "say": "duh KIN-dur-op-vahng"
+        },
+        {
+          "nl": "het kinderdagverblijf",
+          "en": "the daycare center (0–4)",
+          "say": "ut KIN-dur-dahkh-vur-bleif",
+          "note": "also: de crèche"
+        },
+        {
+          "nl": "de bso",
+          "en": "after-school care (4–12)",
+          "say": "duh bay-es-OH",
+          "note": "buitenschoolse opvang"
+        },
+        {
+          "nl": "de gastouder",
+          "en": "the childminder",
+          "say": "duh KHAHST-ow-dur"
+        },
+        {
+          "nl": "brengen en halen",
+          "en": "to drop off and pick up",
+          "say": "BRENG-uh en HAAH-luh"
+        },
+        {
+          "nl": "de wachtlijst",
+          "en": "the waiting list",
+          "say": "duh VAHKHT-leist"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Leerplicht",
+      "en": "Compulsory education",
+      "paragraphs": [
+        "All children who live in the Netherlands must go to school from 5 to 16 (leerplicht) — also children with another nationality. It starts on the first day of the month after the 5th birthday; most kids start at 4 anyway. It lasts until the end of the school year in which they turn 16.",
+        "From 16 to 18, young people without a startkwalificatie (a havo, vwo or mbo level 2 diploma) must keep learning: kwalificatieplicht.",
+        "You may NOT take your child out of school for a vacation outside the school holidays, except in rare cases (e.g. a wedding, a funeral, or a job that makes holidays impossible) — you ask the school for verlof first. The leerplichtambtenaar of the gemeente checks attendance; parents can get a fine."
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Kinderopvang",
+      "en": "Childcare",
+      "paragraphs": [
+        "Kinderdagverblijf (also crèche): daycare for children aged 0–4, usually open about 7:00–19:00. Bso (buitenschoolse opvang): before and after school and in school vacations, for ages 4–12. Gastouder: a childminder who looks after a few children at home.",
+        "Childcare costs money. If the place is in the national register (LRK) and you work or study, you may get kinderopvangtoeslag (15.6). Popular places have a wachtlijst — register early, sometimes even before the baby is born!"
+      ],
+      "examples": [
+        {
+          "nl": "Mijn zoon gaat drie dagen naar het kinderdagverblijf.",
+          "en": "My son goes to daycare three days a week."
+        },
+        {
+          "nl": "Na school gaat ze naar de bso.",
+          "en": "After school she goes to after-school care."
+        },
+        {
+          "nl": "Ik wil verlof aanvragen voor een bruiloft.",
+          "en": "I'd like to request leave for a wedding."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een vraag aan de juf",
+      "en": "A question for the teacher",
+      "lines": [
+        {
+          "who": "Nadia",
+          "nl": "Juf, mag Lisa in mei een week vrij? Mijn broer gaat trouwen in Marokko.",
+          "en": "Juf, may Lisa have a week off in May? My brother is getting married in Morocco."
+        },
+        {
+          "who": "juf Annemiek",
+          "nl": "Voor een bruiloft kan dat soms. U moet wel een verlofformulier invullen, minstens acht weken van tevoren.",
+          "en": "For a wedding that's sometimes possible. But you have to fill in a leave form, at least eight weeks ahead."
+        },
+        {
+          "who": "Nadia",
+          "nl": "En als we een week langer blijven, voor vakantie?",
+          "en": "And if we stay one week longer, for a vacation?"
+        },
+        {
+          "who": "juf Annemiek",
+          "nl": "Nee, dat mag niet. Vakantie kan alleen in de schoolvakanties. Anders moet ik het melden bij de leerplichtambtenaar.",
+          "en": "No, that's not allowed. Vacation is only possible in the school holidays. Otherwise I have to report it to the attendance officer."
+        },
+        {
+          "who": "Nadia",
+          "nl": "Begrijpelijk. Dan vliegen we na de bruiloft meteen terug.",
+          "en": "Understood. Then we'll fly back right after the wedding."
+        }
+      ],
+      "instruction": "The eight weeks is this made-up school's rule; schools set their own deadline."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Nadia wil verlof voor een bruiloft.",
+          "a": true,
+          "en": "Nadia wants leave for a wedding.",
+          "why": {
+            "nl": "Ja, haar broer trouwt.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze moet een formulier invullen.",
+          "a": true,
+          "en": "She has to fill in a form.",
+          "why": {
+            "nl": "Ja, een verlofformulier.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Een week extra vakantie mag ook.",
+          "a": false,
+          "en": "An extra week of vacation is allowed too.",
+          "why": {
+            "nl": "Nee, dat mag niet.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "De leerplicht begint met 5 jaar.",
+          "a": true,
+          "en": "Compulsory education starts at 5.",
+          "why": {
+            "nl": "Ja (5 tot 16).",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De bso is voor baby's.",
+          "a": false,
+          "en": "Bso is for babies.",
+          "why": {
+            "nl": "Nee, voor kinderen van 4 tot 12.",
+            "en": "No, ages 4–12."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "Een baby van 10 maanden gaat naar …",
+          "options": [
+            "het kinderdagverblijf",
+            "de bso",
+            "groep 1"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "0–4: kinderdagverblijf.",
+            "en": "Daycare."
+          }
+        },
+        {
+          "q": "Een kind van 7 na schooltijd, ouders werken:",
+          "options": [
+            "de bso",
+            "het kinderdagverblijf",
+            "de brugklas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bso = after school.",
+            "en": "bso."
+          }
+        },
+        {
+          "q": "Tot welke leeftijd is een kind leerplichtig?",
+          "options": [
+            "16 (daarna kwalificatieplicht tot 18)",
+            "12",
+            "21"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "5–16.",
+            "en": "5–16."
+          }
+        },
+        {
+          "q": "Je wilt in oktober een week naar Spanje, buiten de herfstvakantie.",
+          "options": [
+            "Dat mag niet.",
+            "Dat mag altijd.",
+            "Alleen met een briefje van de huisarts."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vakantie alleen in de schoolvakanties.",
+            "en": "Not allowed."
+          }
+        },
+        {
+          "q": "Wie controleert of kinderen naar school gaan?",
+          "options": [
+            "de leerplichtambtenaar van de gemeente",
+            "de politie",
+            "de bso"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "leerplichtambtenaar.",
+            "en": "attendance officer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Mijn broer gaat ___ . (trouwen)",
+          "options": [
+            "trouwen",
+            "getrouwd",
+            "trouwt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaat + heel werkwoord.",
+            "en": "Infinitive."
+          }
+        },
+        {
+          "q": "Dat mag niet, ___ het geen schoolvakantie is. (13.8)",
+          "options": [
+            "omdat",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord aan het eind → omdat.",
+            "en": "omdat."
+          }
+        },
+        {
+          "q": "Welke toeslag helpt met de kosten van opvang? (15.6)",
+          "options": [
+            "kinderopvangtoeslag",
+            "huurtoeslag",
+            "zorgtoeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kinderopvangtoeslag.",
+            "en": "childcare allowance."
+          }
+        },
+        {
+          "q": "Ik vul een formulier in ___ verlof te vragen. (14.11)",
+          "options": [
+            "om",
+            "omdat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        },
+        {
+          "q": "Minstens acht weken ___ = at least eight weeks ahead. (14.8)",
+          "options": [
+            "van tevoren",
+            "geleden",
+            "later"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "van tevoren = in advance.",
+            "en": "in advance."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if your child may have a day off for a wedding.",
+          "nl": "Mag mijn kind een dag vrij voor een bruiloft?"
+        },
+        {
+          "prompt": "Say your child goes to after-school care.",
+          "nl": "Na school gaat mijn kind naar de bso."
+        },
+        {
+          "prompt": "Say until what age children must go to school.",
+          "nl": "Kinderen zijn leerplichtig tot hun zestiende."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "id": "t16-03",
+  "number": "16.3",
+  "nl": "Een brief van school",
+  "en": "A letter from school: trips, parents' evening and the parent contribution",
+  "goals": [
+    "Read a school newsletter or letter",
+    "Find dates, times and what to bring",
+    "Know that the ouderbijdrage is voluntary — every child may join"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de nieuwsbrief",
+          "en": "the newsletter",
+          "say": "duh NEEWS-breef"
+        },
+        {
+          "nl": "de ouderavond",
+          "en": "the parents' evening",
+          "say": "duh OW-dur-aah-vont"
+        },
+        {
+          "nl": "het schoolreisje",
+          "en": "the school trip",
+          "say": "ut SKHOHL-reis-yuh"
+        },
+        {
+          "nl": "de ouderbijdrage",
+          "en": "the parent contribution",
+          "say": "duh OW-dur-bei-draah-khuh"
+        },
+        {
+          "nl": "vrijwillig",
+          "en": "voluntary",
+          "say": "vrei-VIL-lukh"
+        },
+        {
+          "nl": "de studiedag",
+          "en": "the teacher in-service day (no school)",
+          "say": "duh STUU-dee-dahkh"
+        },
+        {
+          "nl": "de gymles",
+          "en": "the PE class",
+          "say": "duh KHIM-les"
+        },
+        {
+          "nl": "de luizencontrole",
+          "en": "the head-lice check",
+          "say": "duh LOW-zuh-kon-troh-luh"
+        },
+        {
+          "nl": "meenemen",
+          "en": "to bring",
+          "say": "MAY-nay-muh"
+        },
+        {
+          "nl": "de hulpouder",
+          "en": "the parent volunteer",
+          "say": "duh HUHLP-ow-dur"
+        },
+        {
+          "nl": "opgeven",
+          "en": "to sign up",
+          "say": "OP-khay-vuh"
+        },
+        {
+          "nl": "de schoolgids",
+          "en": "the school guide",
+          "say": "duh SKHOHL-khits"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Nieuwsbrief groep 5",
+      "en": "Newsletter groep 5",
+      "lines": [
+        {
+          "who": "nieuwsbrief",
+          "nl": "Beste ouders en verzorgers,",
+          "en": "Dear parents and caregivers,"
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "Vrijdag 12 juni gaan we op schoolreisje naar dierentuin De Wilde Tuin. We vertrekken om 8.30 uur met de bus en zijn om 16.00 uur terug.",
+          "en": "On Friday, June 12 we're going on a school trip to the zoo De Wilde Tuin. We leave at 8:30 by bus and are back at 4 p.m."
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "Neem mee: lunch, drinken en een regenjas. Geen snoep, graag!",
+          "en": "Bring: lunch, a drink and a raincoat. No candy, please!"
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "We zoeken nog drie hulpouders. Wilt u mee? Geef u op bij juf Annemiek.",
+          "en": "We're still looking for three parent volunteers. Would you like to come? Sign up with juf Annemiek."
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "De vrijwillige ouderbijdrage voor het schoolreisje is € 25. Alle kinderen gaan mee, ook als u niet betaalt.",
+          "en": "The voluntary parent contribution for the school trip is €25. All children come along, also if you don't pay."
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "Maandag 15 juni is er een studiedag: alle kinderen zijn vrij.",
+          "en": "Monday, June 15 is a teacher in-service day: all children are off."
+        },
+        {
+          "who": "nieuwsbrief",
+          "nl": "Met vriendelijke groet, juf Annemiek",
+          "en": "Kind regards, juf Annemiek"
+        }
+      ],
+      "instruction": "A made-up newsletter and a made-up zoo."
+    },
+    {
+      "type": "info",
+      "title": "Wat je moet weten",
+      "en": "What you need to know",
+      "paragraphs": [
+        "Primary schools are free: no tuition. Schools may ask a vrijwillige ouderbijdrage (voluntary contribution) for extras like a school trip or a sports day. It really is voluntary: you don't have to pay or explain why — and your child may ALWAYS join the activities, even if you don't pay.",
+        "The schoolgids (school guide) explains what the contribution is used for, the holidays, the rules and who to contact.",
+        "Typical school letters: schoolreisje, studiedag (no school!), ouderavond, luizencontrole after holidays, gym (bring sports clothes), and requests for hulpouders (volunteer parents) — very common, and a nice way to meet other parents.",
+        "Times in letters are 24-hour: 16.00 uur = 4 p.m."
+      ],
+      "examples": [
+        {
+          "nl": "Wat moet mijn kind meenemen?",
+          "en": "What does my child need to bring?"
+        },
+        {
+          "nl": "Ik geef me op als hulpouder.",
+          "en": "I'm signing up as a parent volunteer."
+        },
+        {
+          "nl": "Is de ouderbijdrage verplicht? — Nee, die is vrijwillig.",
+          "en": "Is the contribution required? — No, it's voluntary."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het schoolreisje is op vrijdag 12 juni.",
+          "a": true,
+          "en": "The trip is on Friday, June 12.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De kinderen gaan met de trein.",
+          "a": false,
+          "en": "The children go by train.",
+          "why": {
+            "nl": "Nee, met de bus.",
+            "en": "No, by bus."
+          }
+        },
+        {
+          "q": "De kinderen moeten lunch meenemen.",
+          "a": true,
+          "en": "The children must bring lunch.",
+          "why": {
+            "nl": "Ja, lunch, drinken en een regenjas.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Kinderen gaan alleen mee als hun ouders € 25 betalen.",
+          "a": false,
+          "en": "Children only come if parents pay €25.",
+          "why": {
+            "nl": "Nee, alle kinderen gaan mee.",
+            "en": "No, all children go."
+          }
+        },
+        {
+          "q": "Op maandag 15 juni is er geen school.",
+          "a": true,
+          "en": "There's no school on Monday, June 15.",
+          "why": {
+            "nl": "Ja, studiedag.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat betekent het?",
+      "en": "What does it mean?",
+      "items": [
+        {
+          "q": "studiedag",
+          "options": [
+            "no school for the children",
+            "test day",
+            "parents' evening"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kinderen zijn vrij.",
+            "en": "Kids are off."
+          }
+        },
+        {
+          "q": "hulpouder",
+          "options": [
+            "parent who helps the school",
+            "substitute teacher",
+            "school nurse"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hulp + ouder.",
+            "en": "parent volunteer."
+          }
+        },
+        {
+          "q": "vrijwillige ouderbijdrage",
+          "options": [
+            "voluntary contribution",
+            "school tuition",
+            "fine"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vrijwillig = voluntary.",
+            "en": "voluntary."
+          }
+        },
+        {
+          "q": "We vertrekken om 8.30 uur.",
+          "options": [
+            "We leave at 8:30 a.m.",
+            "We leave at 8:30 p.m.",
+            "We arrive at 8:30."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vertrekken = leave.",
+            "en": "leave."
+          }
+        },
+        {
+          "q": "Je betaalt de ouderbijdrage niet. Mag je kind mee op schoolreisje?",
+          "options": [
+            "Ja, altijd.",
+            "Nee.",
+            "Alleen met een briefje."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Elk kind mag mee.",
+            "en": "Always."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "16.00 uur = … (6.15)",
+          "options": [
+            "4 p.m.",
+            "6 p.m.",
+            "4 a.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "16 = 4 's middags.",
+            "en": "4 p.m."
+          }
+        },
+        {
+          "q": "Ik geef ___ op als hulpouder. (13.2)",
+          "options": [
+            "me",
+            "mij zelf",
+            "zich"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik → me.",
+            "en": "me."
+          }
+        },
+        {
+          "q": "We ___ om 8.30 uur. (vertrekken, wij)",
+          "options": [
+            "vertrekken",
+            "vertrekt",
+            "vertrek"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "wij vertrekken.",
+            "en": "vertrekken."
+          }
+        },
+        {
+          "q": "Een brief lezen: kijk eerst naar wie, wat, wanneer en … (15.3)",
+          "options": [
+            "hoeveel",
+            "hoe oud",
+            "welke kleur"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Wie, wat, hoeveel, wanneer.",
+            "en": "How much."
+          }
+        },
+        {
+          "q": "Geen snoep, ___! (2.11)",
+          "options": [
+            "graag",
+            "gefeliciteerd",
+            "sorry"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "graag = please (here).",
+            "en": "please."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask what your child needs to bring.",
+          "nl": "Wat moet mijn kind meenemen?"
+        },
+        {
+          "prompt": "Say you'd like to join the school trip as a volunteer.",
+          "nl": "Ik ga graag mee als hulpouder."
+        },
+        {
+          "prompt": "Say there's no school on Monday.",
+          "nl": "Maandag is er geen school."
+        }
+      ]
+    }
+  ]
+}

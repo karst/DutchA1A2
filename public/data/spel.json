@@ -2477,6 +2477,71 @@
       "en": "put",
       "lesson": "t15-11",
       "gloss": "laid (put flat)"
+    },
+    {
+      "nl": "groep",
+      "en": "year (group)",
+      "lesson": "t16-01",
+      "gloss": "group (school year)"
+    },
+    {
+      "nl": "juf",
+      "en": "teacher",
+      "lesson": "t16-01",
+      "gloss": "(female) teacher"
+    },
+    {
+      "nl": "meenemen",
+      "en": "bring",
+      "lesson": "t16-03"
+    },
+    {
+      "nl": "denk",
+      "en": "think",
+      "lesson": "t16-05"
+    },
+    {
+      "nl": "gelijk",
+      "en": "right",
+      "lesson": "t16-05",
+      "gloss": "(gelijk hebben) = be right"
+    },
+    {
+      "nl": "weet",
+      "en": "know",
+      "lesson": "t16-05"
+    },
+    {
+      "nl": "gym",
+      "en": "PE",
+      "lesson": "t16-05",
+      "gloss": "gym class"
+    },
+    {
+      "nl": "volg",
+      "en": "follow",
+      "lesson": "t16-06",
+      "gloss": "take (a course)"
+    },
+    {
+      "nl": "ze",
+      "en": "she",
+      "lesson": "t16-07"
+    },
+    {
+      "nl": "gefeliciteerd",
+      "en": "congratulations",
+      "lesson": "t16-09"
+    },
+    {
+      "nl": "verjaardag",
+      "en": "birthday",
+      "lesson": "t16-09"
+    },
+    {
+      "nl": "gestudeerd",
+      "en": "studied",
+      "lesson": "t16-10"
     }
   ],
   "templates": [
@@ -4259,6 +4324,87 @@
       "alt": [
         "I've put it on the table.",
         "I have put it on the table."
+      ]
+    },
+    {
+      "nl": "Mijn dochter zit in groep vijf.",
+      "en": "My daughter is in year five.",
+      "alt": [
+        "My daughter is in grade five.",
+        "My daughter is in group five."
+      ]
+    },
+    {
+      "nl": "Kinderen gaan met vier jaar naar school.",
+      "en": "Children go to school at four.",
+      "alt": [
+        "Children go to school at the age of four.",
+        "Kids go to school at four years old."
+      ]
+    },
+    {
+      "nl": "Wat moet mijn kind meenemen?",
+      "en": "What does my child have to bring?",
+      "alt": [
+        "What does my child need to bring?",
+        "What must my child bring?"
+      ]
+    },
+    {
+      "nl": "Wat kunnen wij thuis doen?",
+      "en": "What can we do at home?",
+      "alt": []
+    },
+    {
+      "nl": "Ik denk dat de juf gelijk heeft.",
+      "en": "I think that the teacher is right.",
+      "alt": [
+        "I think the teacher is right."
+      ],
+      "note": "gelijk hebben = to be right (literally: to have equal)."
+    },
+    {
+      "nl": "Weet u of er morgen gym is?",
+      "en": "Do you know if there is PE tomorrow?",
+      "alt": [
+        "Do you know whether there is PE tomorrow?",
+        "Do you know if there's gym tomorrow?"
+      ]
+    },
+    {
+      "nl": "Ik volg een cursus Nederlands.",
+      "en": "I am taking a Dutch course.",
+      "alt": [
+        "I'm taking a Dutch course.",
+        "I follow a Dutch course."
+      ]
+    },
+    {
+      "nl": "Ze moet om acht uur naar bed.",
+      "en": "She has to go to bed at eight.",
+      "alt": [
+        "She must go to bed at eight o'clock.",
+        "She has to go to bed at eight o'clock."
+      ]
+    },
+    {
+      "nl": "Mijn dochter heeft een nieuwe tas.",
+      "en": "My daughter has a new bag.",
+      "alt": []
+    },
+    {
+      "nl": "Gefeliciteerd met je verjaardag!",
+      "en": "Happy birthday!",
+      "alt": [
+        "Congratulations on your birthday!"
+      ],
+      "note": "Literally: congratulated with your birthday."
+    },
+    {
+      "nl": "Ik heb in Amerika gestudeerd.",
+      "en": "I studied in America.",
+      "alt": [
+        "I have studied in America."
       ]
     }
   ],

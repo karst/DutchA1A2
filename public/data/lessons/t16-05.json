@@ -1,0 +1,411 @@
+{
+  "id": "t16-05",
+  "number": "16.5",
+  "nl": "Ik denk dat …",
+  "en": "Clauses with dat, of and wanneer",
+  "goals": [
+    "Use dat (that) after verbs like denken, weten, zeggen, vinden",
+    "Use of (whether/if) and question words in indirect questions",
+    "Put the verb at the END of these clauses — like omdat and als"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Bijzinnen met dat, of en vraagwoorden",
+      "en": "Clauses with dat, of and question words",
+      "paragraphs": [
+        "dat = that: Ik denk dat … · Ik weet dat … · Ze zegt dat … · Ik vind dat … (giving an opinion — more in Thema 18). English can drop 'that' (I think she's right); Dutch always says dat.",
+        "of = whether/if, for a yes/no question inside a sentence: Weet jij of het morgen regent? (You saw this in 14.9.) Careful: 'if' as a condition is als (14.8).",
+        "Question words (wie, wat, waar, wanneer, hoe, waarom, hoeveel …) can also start a clause: Ik weet niet waar mijn sleutels zijn. Polite tip: Weet u waar … is? is softer than Waar is …?",
+        "In all of them the verb goes to the END (like omdat 13.8 and als 14.8). Two verbs? Both at the end: Ik denk dat ze morgen kan komen. Separable verbs join up: Ik weet niet hoe laat hij opstaat."
+      ],
+      "table": [
+        [
+          "hoofdzin",
+          "bijzin (werkwoord aan het eind)"
+        ],
+        [
+          "Ik denk",
+          "dat Lisa goed meedoet."
+        ],
+        [
+          "Weet jij",
+          "of de school morgen open is?"
+        ],
+        [
+          "Ik weet niet",
+          "wanneer het schoolreisje is."
+        ],
+        [
+          "Kunt u zeggen",
+          "waar de gymzaal is?"
+        ],
+        [
+          "De juf zegt",
+          "dat we moeten oefenen."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik denk dat de juf gelijk heeft.",
+          "en": "I think the teacher is right."
+        },
+        {
+          "nl": "Weet u of er morgen gym is?",
+          "en": "Do you know if there's PE tomorrow?"
+        },
+        {
+          "nl": "Ik weet niet hoe laat de school begint.",
+          "en": "I don't know what time school starts."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Appjes in de oudergroep",
+      "en": "Messages in the parents' group chat",
+      "lines": [
+        {
+          "who": "Nadia",
+          "nl": "Weet iemand of er morgen gym is? Lisa is haar gymschoenen kwijt.",
+          "en": "Does anyone know if there's PE tomorrow? Lisa has lost her gym shoes."
+        },
+        {
+          "who": "Erik (vader van Fenna)",
+          "nl": "Ik denk dat gym op donderdag is, niet op woensdag.",
+          "en": "I think PE is on Thursday, not Wednesday."
+        },
+        {
+          "who": "Joyce",
+          "nl": "Klopt. En weet je dat de schoolfoto's volgende week zijn?",
+          "en": "Right. And do you know the school photos are next week?"
+        },
+        {
+          "who": "Nadia",
+          "nl": "Nee! Weet je ook welke dag?",
+          "en": "No! Do you know which day too?"
+        },
+        {
+          "who": "Joyce",
+          "nl": "De juf schreef dat het dinsdag is. Ik weet niet hoe laat groep 5 aan de beurt is.",
+          "en": "The teacher wrote that it's Tuesday. I don't know what time groep 5's turn is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Lisa is haar gymschoenen kwijt.",
+          "a": true,
+          "en": "Lisa lost her gym shoes.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Erik denkt dat gym op woensdag is.",
+          "a": false,
+          "en": "Erik thinks PE is on Wednesday.",
+          "why": {
+            "nl": "Nee, op donderdag.",
+            "en": "No, Thursday."
+          }
+        },
+        {
+          "q": "De schoolfoto's zijn volgende week.",
+          "a": true,
+          "en": "The school photos are next week.",
+          "why": {
+            "nl": "Ja, dinsdag.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Joyce weet hoe laat groep 5 aan de beurt is.",
+          "a": false,
+          "en": "Joyce knows what time it's groep 5's turn.",
+          "why": {
+            "nl": "Nee, dat weet ze niet.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik denk dat ze ziek is.",
+            "Ik denk dat ze is ziek.",
+            "Ik denk ze is ziek."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat + werkwoord aan het eind.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Weet jij of de les morgen begint?",
+            "Weet jij of begint de les morgen?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "of + werkwoord aan het eind.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik weet niet waar de gymzaal is.",
+            "Ik weet niet waar is de gymzaal."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraagwoord-bijzin: werkwoord aan het eind.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Ze zegt dat ze morgen kan komen.",
+            "Ze zegt dat ze kan morgen komen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Twee werkwoorden aan het eind.",
+            "en": "Both verbs at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik weet niet hoe laat hij opstaat.",
+            "Ik weet niet hoe laat hij staat op."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Scheidbaar werkwoord samen aan het eind.",
+            "en": "Separable verb rejoins."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Dat, of of als?",
+      "en": "Dat, of or als?",
+      "items": [
+        {
+          "q": "Ik hoop ___ het morgen mooi weer is.",
+          "options": [
+            "dat",
+            "of",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hopen dat = hope that.",
+            "en": "that."
+          }
+        },
+        {
+          "q": "Vraag de juf ___ er morgen gym is.",
+          "options": [
+            "of",
+            "dat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja/nee-vraag → of.",
+            "en": "whether."
+          }
+        },
+        {
+          "q": "___ het regent, blijven we binnen.",
+          "options": [
+            "Als",
+            "Of",
+            "Dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Voorwaarde → als.",
+            "en": "Condition → als."
+          }
+        },
+        {
+          "q": "Ik weet ___ je gelijk hebt.",
+          "options": [
+            "dat",
+            "of",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "weten dat.",
+            "en": "that."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "denk",
+            "dat",
+            "de",
+            "juf",
+            "gelijk",
+            "heeft"
+          ],
+          "a": [
+            "Ik denk dat de juf gelijk heeft."
+          ],
+          "en": "I think the teacher is right."
+        },
+        {
+          "words": [
+            "weet",
+            "u",
+            "of",
+            "er",
+            "morgen",
+            "gym",
+            "is"
+          ],
+          "a": [
+            "Weet u of er morgen gym is?"
+          ],
+          "en": "Do you know if there's PE tomorrow?"
+        },
+        {
+          "words": [
+            "ik",
+            "weet",
+            "niet",
+            "waar",
+            "de",
+            "gymzaal",
+            "is"
+          ],
+          "a": [
+            "Ik weet niet waar de gymzaal is."
+          ],
+          "en": "I don't know where the gym is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik blijf thuis, omdat ik ziek ___. (13.8)",
+          "options": [
+            "ben",
+            "is"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ben aan het eind.",
+            "en": "ben."
+          }
+        },
+        {
+          "q": "Als ik tijd heb, ___ ik. (14.8)",
+          "options": [
+            "kom",
+            "ik kom"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Gisteren ___ Lisa een brief van school. (15.8: krijgen)",
+          "options": [
+            "kreeg",
+            "krijgde",
+            "gekregen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "krijgen → kreeg.",
+            "en": "kreeg."
+          }
+        },
+        {
+          "q": "Lisa is haar gymschoenen ___. (3.12)",
+          "options": [
+            "kwijt",
+            "weg gaan",
+            "vergeten thuis"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kwijt zijn.",
+            "en": "lost."
+          }
+        },
+        {
+          "q": "Weet ___ waar de gymzaal is? (polite, 5.8)",
+          "options": [
+            "u",
+            "jij",
+            "jullie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Beleefd: u.",
+            "en": "u."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you think the school is closed tomorrow.",
+          "nl": "Ik denk dat de school morgen dicht is."
+        },
+        {
+          "prompt": "Ask the teacher if there's PE tomorrow.",
+          "nl": "Weet u of er morgen gym is?"
+        },
+        {
+          "prompt": "Say you don't know where your keys are.",
+          "nl": "Ik weet niet waar mijn sleutels zijn."
+        }
+      ]
+    }
+  ]
+}
