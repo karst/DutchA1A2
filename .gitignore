@@ -13,3 +13,12 @@ docker-compose.yml
 docker-compose.override.yml
 .env
 __pycache__/
+
+# opnames-ingest (tools/opnames-drop): staging/logs and local build output
+.tmp/
+tools/opnames-drop/.venv/
+tools/opnames-drop/build/
+tools/opnames-drop/dist/
+tools/opnames-drop/vendor/
+tools/opnames-drop/opnames.config.json
+tools/opnames-drop/*.exe

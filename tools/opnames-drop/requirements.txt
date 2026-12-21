@@ -1,0 +1,6 @@
+# opnames-ingest (tools/opnames-drop) — build with build.bat
+numpy>=2.0
+scipy>=1.11
+customtkinter==5.2.2
+tkinterdnd2==0.7.0
+pyinstaller>=6.10
