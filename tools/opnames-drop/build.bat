@@ -39,6 +39,17 @@ goto :build
 echo NOTE: building without ffmpeg. Put ffmpeg.exe next to opnames-ingest.exe or set "ffmpeg" in opnames.config.json.
 
 :build
+rem The old .exe must be replaceable: Windows locks it while the app (or one of its workers) runs.
+if not exist "%~dp0dist\opnames-ingest.exe" goto :pyi
+del "%~dp0dist\opnames-ingest.exe" >nul 2>nul
+if not exist "%~dp0dist\opnames-ingest.exe" goto :pyi
+echo.
+echo dist\opnames-ingest.exe is in use, so it can't be replaced.
+echo Close opnames-ingest, end any "opnames-ingest.exe" in Task Manager (Ctrl+Shift+Esc),
+echo wait a few seconds (a virus scanner may be checking it) and run build.bat again.
+goto :fail
+
+:pyi
 "%VPY%" -m PyInstaller --noconfirm --clean --onefile --windowed --noupx --name opnames-ingest ^
   --collect-all customtkinter --collect-all tkinterdnd2 ^
   --hidden-import scipy.signal --hidden-import wave ^
