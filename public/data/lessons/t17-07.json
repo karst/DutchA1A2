@@ -1,0 +1,352 @@
+{
+  "id": "t17-07",
+  "number": "17.7",
+  "nl": "Ik ga reizen, ik zal bellen",
+  "en": "The future: gaan + infinitive and zullen",
+  "goals": [
+    "Talk about plans with gaan + infinitive",
+    "Use zullen for promises, suggestions (Zullen we …?) and formal future",
+    "Know that Dutch often just uses the present + a time word"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "De toekomst",
+      "en": "The future",
+      "paragraphs": [
+        "Most of the time Dutch talks about the future with the present tense plus a time word: Morgen ga ik naar Groningen. Ik bel je vanavond.",
+        "gaan + infinitive for plans and intentions: Ik ga een nieuwe fiets kopen. (Like 'I'm going to …'.)",
+        "zullen: ik zal, jij zult/zal, hij zal, wij/jullie/zij zullen. Use it for a promise (Ik zal het niet vergeten!), a suggestion (Zullen we gaan?) or an offer (Zal ik je helpen?). In the weather forecast and formal texts you also see it: Het zal regenen.",
+        "Word order (11.5): the infinitive goes to the end: Ik zal je morgen de foto's sturen."
+      ],
+      "table": [
+        [
+          "vorm",
+          "gebruik",
+          "voorbeeld"
+        ],
+        [
+          "presens + tijdwoord",
+          "heel normaal!",
+          "Morgen werk ik thuis."
+        ],
+        [
+          "gaan + infinitief",
+          "plannen",
+          "Volgende week gaan we naar Zeeland."
+        ],
+        [
+          "zullen + infinitief",
+          "belofte · voorstel · formeel",
+          "Ik zal je morgen bellen. · Zullen we koffie drinken?"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Volgende zomer gaan we naar Spanje.",
+          "en": "Next summer we're going to Spain."
+        },
+        {
+          "nl": "Zal ik de kaartjes kopen?",
+          "en": "Shall I buy the tickets?"
+        },
+        {
+          "nl": "Ik zal je een kaartje sturen.",
+          "en": "I'll send you a postcard."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Plannen",
+      "en": "Plans",
+      "lines": [
+        {
+          "who": "Sam",
+          "nl": "Wat gaan jullie doen in de laatste week?",
+          "en": "What are you going to do in the last week?"
+        },
+        {
+          "who": "Mike",
+          "nl": "We gaan een paar dagen naar Zeeland. Daar gaan we fietsen over de dijken.",
+          "en": "We're going to Zeeland for a few days. We're going to cycle over the dikes there."
+        },
+        {
+          "who": "Sam",
+          "nl": "Zal ik een hotel voor jullie zoeken?",
+          "en": "Shall I look for a hotel for you?"
+        },
+        {
+          "who": "Linda",
+          "nl": "Graag! En zullen we de laatste avond samen uit eten gaan?",
+          "en": "Yes please! And shall we go out for dinner together on the last evening?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Leuk! Ik zal een tafel reserveren.",
+          "en": "Nice! I'll book a table."
+        },
+        {
+          "who": "Linda",
+          "nl": "En als we weer thuis zijn, zullen we jullie elke week bellen. Beloofd!",
+          "en": "And when we're home again, we'll call you every week. Promise!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Mike en Linda gaan naar Zeeland.",
+          "a": true,
+          "en": "Mike and Linda are going to Zeeland.",
+          "why": {
+            "nl": "Ja, een paar dagen.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze gaan daar wandelen in het bos.",
+          "a": false,
+          "en": "They're going to hike in the forest there.",
+          "why": {
+            "nl": "Nee, fietsen over de dijken.",
+            "en": "No, cycle over dikes."
+          }
+        },
+        {
+          "q": "Sam zoekt een hotel.",
+          "a": true,
+          "en": "Sam looks for a hotel.",
+          "why": {
+            "nl": "Ja: Zal ik een hotel zoeken?",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Linda reserveert een tafel.",
+          "a": false,
+          "en": "Linda books a table.",
+          "why": {
+            "nl": "Nee, Sam.",
+            "en": "No, Sam."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vorm past?",
+      "en": "Which form fits?",
+      "items": [
+        {
+          "q": "Een voorstel: ___ we naar de film gaan?",
+          "options": [
+            "Zullen",
+            "Gaan",
+            "Zal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zullen we …? = Shall we …?",
+            "en": "Zullen we."
+          }
+        },
+        {
+          "q": "Een aanbod: ___ ik je helpen?",
+          "options": [
+            "Zal",
+            "Zullen",
+            "Ga"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zal ik …? = Shall I …?",
+            "en": "Zal ik."
+          }
+        },
+        {
+          "q": "Een plan: Volgend jaar ___ ik Nederlands studeren in Groningen.",
+          "options": [
+            "ga",
+            "zal",
+            "zullen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plan → gaan + infinitief.",
+            "en": "gaan."
+          }
+        },
+        {
+          "q": "Een belofte: Ik ___ het niet vergeten.",
+          "options": [
+            "zal",
+            "ga",
+            "zullen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Belofte → zullen.",
+            "en": "zal."
+          }
+        },
+        {
+          "q": "Hoe zeg je het meestal? 'I'll call you tonight.'",
+          "options": [
+            "Ik bel je vanavond.",
+            "Ik zal je vanavond gaan bellen.",
+            "Ik ga je vanavond zullen bellen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Presens + tijdwoord is heel normaal.",
+            "en": "Present + time word."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Wij ___ morgen naar Zeeland ___. (gaan + fietsen)",
+          "verb": "fietsen",
+          "a": [
+            "gaan fietsen"
+          ],
+          "en": "Tomorrow we're going to cycle to Zeeland.",
+          "why": {
+            "nl": "gaan … fietsen",
+            "en": "gaan … fietsen."
+          }
+        },
+        {
+          "q": "___ ik de deur dichtdoen? (zullen)",
+          "verb": "zullen",
+          "a": [
+            "Zal"
+          ],
+          "en": "Shall I close the door?",
+          "why": {
+            "nl": "ik → zal",
+            "en": "zal."
+          }
+        },
+        {
+          "q": "Jullie ___ het leuk vinden. (zullen)",
+          "verb": "zullen",
+          "a": [
+            "zullen"
+          ],
+          "en": "You'll like it.",
+          "why": {
+            "nl": "jullie → zullen",
+            "en": "zullen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ___ een nieuwe fiets kopen. (11.5: wil)",
+          "options": [
+            "wil",
+            "wilt",
+            "willen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik wil.",
+            "en": "wil."
+          }
+        },
+        {
+          "q": "Morgen ___ ik thuis. (11.2: werken)",
+          "options": [
+            "werk",
+            "werkt",
+            "ik werk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Inversie: werk ik.",
+            "en": "werk."
+          }
+        },
+        {
+          "q": "Als we thuis zijn, ___ we jullie. (14.8)",
+          "options": [
+            "bellen",
+            "we bellen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Wil je mee? — Ja, ___! (11.12)",
+          "options": [
+            "leuk",
+            "sorry",
+            "beterschap"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ja, leuk!",
+            "en": "Nice."
+          }
+        },
+        {
+          "q": "Ik denk ___ het morgen gaat regenen. (16.5)",
+          "options": [
+            "dat",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat.",
+            "en": "dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're going to do next weekend.",
+          "nl": "Volgend weekend ga ik …"
+        },
+        {
+          "prompt": "Suggest going for coffee.",
+          "nl": "Zullen we koffie drinken?"
+        },
+        {
+          "prompt": "Promise to call tomorrow.",
+          "nl": "Ik zal je morgen bellen."
+        }
+      ]
+    }
+  ]
+}

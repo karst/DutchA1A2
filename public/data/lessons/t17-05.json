@@ -1,0 +1,355 @@
+{
+  "id": "t17-05",
+  "number": "17.5",
+  "nl": "Wat voor weer wordt het?",
+  "en": "The weather: forecast, °C and the seasons",
+  "goals": [
+    "Understand a simple weather forecast",
+    "Convert °C to °F roughly",
+    "Know the KNMI weather warnings (code geel, oranje, rood)"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het weerbericht",
+          "en": "the weather forecast",
+          "say": "ut VAYR-buh-rikht"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "the temperature",
+          "say": "duh tem-pay-rah-TUUR"
+        },
+        {
+          "nl": "graden",
+          "en": "degrees",
+          "say": "KHRAAH-duh"
+        },
+        {
+          "nl": "de regen · regenen",
+          "en": "the rain · to rain",
+          "say": "duh RAY-khuh · RAY-khuh-nuh"
+        },
+        {
+          "nl": "de bui",
+          "en": "the shower (rain)",
+          "say": "duh BOW"
+        },
+        {
+          "nl": "de wind · waaien",
+          "en": "the wind · to blow",
+          "say": "duh VINT · VAAH-yuh"
+        },
+        {
+          "nl": "de zon · zonnig",
+          "en": "the sun · sunny",
+          "say": "duh ZON · ZON-nukh"
+        },
+        {
+          "nl": "bewolkt",
+          "en": "cloudy",
+          "say": "buh-VOLKT"
+        },
+        {
+          "nl": "vriezen · de vorst",
+          "en": "to freeze · frost",
+          "say": "VREE-zuh · duh VORST"
+        },
+        {
+          "nl": "glad",
+          "en": "slippery (icy)",
+          "say": "KHLAHT"
+        },
+        {
+          "nl": "de seizoenen",
+          "en": "the seasons",
+          "say": "duh sei-ZOO-nuh"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "the warning",
+          "say": "duh VAAHR-skhuu-ving"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het Nederlandse weer",
+      "en": "Dutch weather",
+      "paragraphs": [
+        "Temperature is in Celsius. Quick trick to °F: double it and add 30 (exact: × 1.8 + 32). 10 °C ≈ 50 °F, 20 °C ≈ 68 °F, 0 °C = 32 °F (freezing).",
+        "Seasons: lente (spring), zomer (summer), herfst (fall), winter. Dutch weather changes fast — a bui (shower) and sun on the same afternoon is normal. There's often wind, and that matters a lot on a bike!",
+        "Weather words as verbs: het regent, het waait, het vriest, het sneeuwt, het onweert. Adjectives: zonnig, bewolkt, nat, droog, koud, warm, mistig, glad.",
+        "The KNMI (the national weather service) gives warnings: code geel (be careful), code oranje (dangerous weather, be well prepared) and code rood (extremely dangerous, take action). With code oranje or rood, follow the news and travel advice."
+      ],
+      "examples": [
+        {
+          "nl": "Morgen wordt het 18 graden en zonnig.",
+          "en": "Tomorrow it'll be 18 degrees (64 °F) and sunny."
+        },
+        {
+          "nl": "Het regent en het waait hard.",
+          "en": "It's raining and very windy."
+        },
+        {
+          "nl": "Pas op, het is glad!",
+          "en": "Watch out, it's slippery!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het weerbericht",
+      "en": "The weather forecast",
+      "lines": [
+        {
+          "who": "weerman",
+          "nl": "Goedemorgen. Vandaag begint het bewolkt, met hier en daar een bui.",
+          "en": "Good morning. Today starts cloudy, with a shower here and there."
+        },
+        {
+          "who": "weerman",
+          "nl": "Vanmiddag breekt de zon door. De temperatuur loopt op tot 16 graden.",
+          "en": "This afternoon the sun breaks through. The temperature rises to 16 degrees."
+        },
+        {
+          "who": "weerman",
+          "nl": "Aan de kust waait het hard, windkracht 6.",
+          "en": "On the coast it's very windy, wind force 6."
+        },
+        {
+          "who": "weerman",
+          "nl": "Vannacht koelt het af tot 4 graden. Morgen wordt het droog en zonnig.",
+          "en": "Tonight it cools down to 4 degrees. Tomorrow will be dry and sunny."
+        },
+        {
+          "who": "weerman",
+          "nl": "Voor het weekend: wisselvallig, met kans op onweer op zondag.",
+          "en": "For the weekend: changeable, with a chance of thunderstorms on Sunday."
+        }
+      ],
+      "instruction": "A made-up forecast."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het begint vandaag zonnig.",
+          "a": false,
+          "en": "Today starts sunny.",
+          "why": {
+            "nl": "Nee, bewolkt met buien.",
+            "en": "No, cloudy."
+          }
+        },
+        {
+          "q": "Het wordt vanmiddag 16 graden.",
+          "a": true,
+          "en": "It'll be 16 degrees this afternoon.",
+          "why": {
+            "nl": "Ja (ongeveer 61 °F).",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Aan de kust waait het hard.",
+          "a": true,
+          "en": "It's very windy on the coast.",
+          "why": {
+            "nl": "Ja, windkracht 6.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Morgen regent het de hele dag.",
+          "a": false,
+          "en": "Tomorrow it rains all day.",
+          "why": {
+            "nl": "Nee, droog en zonnig.",
+            "en": "No, dry and sunny."
+          }
+        },
+        {
+          "q": "Er is kans op onweer op zaterdag.",
+          "a": false,
+          "en": "There's a chance of thunder on Saturday.",
+          "why": {
+            "nl": "Nee, op zondag.",
+            "en": "No, Sunday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat past?",
+      "en": "What fits?",
+      "items": [
+        {
+          "q": "20 °C is ongeveer …",
+          "options": [
+            "68 °F",
+            "20 °F",
+            "100 °F"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "20 × 2 + 30 = 70 (exact 68).",
+            "en": "About 68 °F."
+          }
+        },
+        {
+          "q": "Het is 0 °C en de weg is wit en glad. Het …",
+          "options": [
+            "vriest",
+            "regent warm",
+            "is zonnig en heet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "0 °C = vriezen.",
+            "en": "Freezing."
+          }
+        },
+        {
+          "q": "Er zijn veel wolken. Het is …",
+          "options": [
+            "bewolkt",
+            "zonnig",
+            "droog"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bewolkt = cloudy.",
+            "en": "cloudy."
+          }
+        },
+        {
+          "q": "Code oranje betekent:",
+          "options": [
+            "gevaarlijk weer, wees goed voorbereid",
+            "mooi weer",
+            "geen probleem"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Code oranje = gevaarlijk.",
+            "en": "Dangerous weather."
+          }
+        },
+        {
+          "q": "In welk seizoen vallen de bladeren?",
+          "options": [
+            "de herfst",
+            "de lente",
+            "de zomer"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "herfst = fall.",
+            "en": "fall."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Morgen ___ het 18 graden. (13.5: worden)",
+          "options": [
+            "wordt",
+            "is geworden",
+            "werd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Toekomst: morgen wordt het …",
+            "en": "wordt."
+          }
+        },
+        {
+          "q": "Gisteren ___ het de hele dag. (15.5: regenen)",
+          "options": [
+            "regende",
+            "regente",
+            "regenet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "n → -de.",
+            "en": "regende."
+          }
+        },
+        {
+          "q": "Vandaag is het ___ dan gisteren. (13.11: koud)",
+          "options": [
+            "kouder",
+            "koudst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er.",
+            "en": "kouder."
+          }
+        },
+        {
+          "q": "Als het regent, ___ ik de bus. (14.8)",
+          "options": [
+            "neem",
+            "ik neem"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Doe je licht aan, het is ___! (17.2)",
+          "options": [
+            "donker",
+            "zonnig"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "donker.",
+            "en": "dark."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Describe today's weather.",
+          "nl": "Vandaag is het … en het is … graden."
+        },
+        {
+          "prompt": "Say it's raining and windy.",
+          "nl": "Het regent en het waait hard."
+        },
+        {
+          "prompt": "Ask what the weather will be tomorrow.",
+          "nl": "Wat voor weer wordt het morgen?"
+        }
+      ]
+    }
+  ]
+}

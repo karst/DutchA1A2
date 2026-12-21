@@ -87,6 +87,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For A2 Thema 16: compulsory education (5–16, kwalificatieplicht to 18), the voluntary parent contribution, kinds of childcare, credential evaluation via IDW and professional recognition, the integration law since 2022 (B1 within 3 years), and the 2007 law against violence in raising children.</span>
           </li>
           <li class="card">
+            <b class="title-medium">OVpay, Rijksoverheid, CBS and KNMI — getting around</b>
+            <span class="body-medium"><a href="https://www.ovpay.nl/" rel="noopener">OVpay</a> · <a href="https://www.treinreiziger.nl/nieuwe-ov-pas-is-nu-beschikbaar-eind-2027-definitief-einde-van-ov-chipkaart/" rel="noopener">end of the OV-chipkaart</a> · <a href="https://www.rijksoverheid.nl/vraag-en-antwoord/fiets/wat-zijn-de-regels-voor-fietsverlichting-en-reflectie-op-een-fiets" rel="noopener">bike lights</a> · <a href="https://www.hartvannederland.nl/infrastructuur/verkeer/artikelen/fietsboetes-2027-appen-op-fiets-duurder" rel="noopener">cycling fines 2027</a> · <a href="https://www.cbs.nl/nl-nl/cijfers/detail/86097NED" rel="noopener">provinces (CBS)</a> · <a href="https://www.knmi.nl/kennis-en-datacentrum/uitleg/knmi-waarschuwingen" rel="noopener">KNMI warnings</a> · <a href="https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/nationale-herdenkingen" rel="noopener">4 May</a></span>
+            <span class="body-medium en">For A2 Thema 17: checking in and out with OVpay (the OV-chipkaart stops at the end of 2027), bike lights and the phone ban on a bike, the 12 provinces and their capitals, KNMI weather codes, and Remembrance Day / Liberation Day. Speed limits come from the RVV 1990 (see the theory exam sources).</span>
+          </li>
+          <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
             <span class="body-medium en">An in-person A1 course (2025). The review track "Herhaling" (H1–H5) goes over the same grammar topics as classes 1–5, with our own sentences and exercises.</span>
           </li>

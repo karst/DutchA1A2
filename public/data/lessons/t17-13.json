@@ -1,0 +1,319 @@
+{
+  "id": "t17-13",
+  "number": "17.13",
+  "nl": "Luisteren: omroepberichten en het weer",
+  "en": "Listening: announcements and the weather",
+  "goals": [
+    "Understand station and train announcements",
+    "Catch the key facts in a short weather forecast",
+    "Review all of Thema 17"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het omroepbericht",
+          "en": "the announcement",
+          "say": "ut OM-roop-buh-rikht"
+        },
+        {
+          "nl": "vertrekken",
+          "en": "to leave · depart",
+          "say": "vur-TREK-kuh"
+        },
+        {
+          "nl": "het perron",
+          "en": "the platform",
+          "say": "ut pur-RON"
+        },
+        {
+          "nl": "rijdt niet",
+          "en": "is not running",
+          "say": "REIT NEET"
+        },
+        {
+          "nl": "in plaats van",
+          "en": "instead of",
+          "say": "in PLAAHTS vahn"
+        },
+        {
+          "nl": "de eindbestemming",
+          "en": "the final destination",
+          "say": "duh EINT-buh-stem-ming"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op het station en in de trein",
+      "en": "At the station and on the train",
+      "lines": [
+        {
+          "who": "omroep",
+          "nl": "Dames en heren, de intercity naar Groningen van 14.18 uur vertrekt vandaag van spoor 7 in plaats van spoor 5.",
+          "en": "Ladies and gentlemen, the 14:18 intercity to Groningen leaves today from platform 7 instead of platform 5."
+        },
+        {
+          "who": "omroep",
+          "nl": "De sprinter naar Zwolle heeft ongeveer tien minuten vertraging door een defecte trein.",
+          "en": "The sprinter to Zwolle is about ten minutes late due to a broken-down train."
+        },
+        {
+          "who": "omroep",
+          "nl": "De trein naar Leeuwarden van 14.33 uur rijdt niet. Reizigers kunnen gebruikmaken van de trein van 15.03 uur.",
+          "en": "The 14:33 train to Leeuwarden is not running. Travelers can take the 15:03 train."
+        },
+        {
+          "who": "omroep",
+          "nl": "In de trein: Volgend station: Zwolle. Hier kunt u overstappen op de trein naar Leeuwarden.",
+          "en": "On the train: Next station: Zwolle. Here you can change to the train to Leeuwarden."
+        }
+      ],
+      "instruction": "Made-up announcements; times are examples."
+    },
+    {
+      "type": "text",
+      "title": "Het weer voor morgen",
+      "en": "The weather for tomorrow",
+      "lines": [
+        {
+          "who": "weerbericht",
+          "nl": "Morgen eerst zon, maar in de loop van de middag komen er buien met kans op onweer.",
+          "en": "Tomorrow sun first, but during the afternoon showers come with a chance of thunder."
+        },
+        {
+          "who": "weerbericht",
+          "nl": "Het wordt 22 graden in het zuiden en 18 graden aan de kust. Het KNMI geeft code geel voor onweer in het oosten.",
+          "en": "It'll be 22 degrees in the south and 18 on the coast. The KNMI issues code yellow for thunderstorms in the east."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De trein naar Groningen vertrekt van spoor 5.",
+          "a": false,
+          "en": "The Groningen train leaves from platform 5.",
+          "why": {
+            "nl": "Nee, van spoor 7.",
+            "en": "No, platform 7."
+          }
+        },
+        {
+          "q": "De sprinter naar Zwolle heeft tien minuten vertraging.",
+          "a": true,
+          "en": "The Zwolle sprinter is ten minutes late.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De trein naar Leeuwarden van 14.33 uur rijdt niet.",
+          "a": true,
+          "en": "The 14:33 Leeuwarden train isn't running.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "In Zwolle kun je overstappen naar Leeuwarden.",
+          "a": true,
+          "en": "In Zwolle you can change for Leeuwarden.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Aan de kust wordt het 22 graden.",
+          "a": false,
+          "en": "On the coast it'll be 22 degrees.",
+          "why": {
+            "nl": "Nee, 18; in het zuiden 22.",
+            "en": "No, 18."
+          }
+        },
+        {
+          "q": "Er is code oranje voor onweer.",
+          "a": false,
+          "en": "There's code orange for thunder.",
+          "why": {
+            "nl": "Nee, code geel.",
+            "en": "No, code yellow."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "van spoor 7 in plaats van spoor 5",
+          "options": [
+            "van spoor 7 in plaats van spoor 5",
+            "van spoor 5 in plaats van spoor 7",
+            "van spoor 17"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "ongeveer tien minuten vertraging",
+          "options": [
+            "ongeveer tien minuten vertraging",
+            "ongeveer twee minuten vertraging",
+            "geen vertraging"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Het KNMI geeft code geel voor onweer.",
+          "options": [
+            "Het KNMI geeft code geel voor onweer.",
+            "Het KNMI geeft code rood voor storm.",
+            "Er is geen waarschuwing."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 17",
+      "en": "Review of Theme 17",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Je checkt in en uit met … (17.1)",
+          "options": [
+            "dezelfde pas",
+            "twee passen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dezelfde.",
+            "en": "same."
+          }
+        },
+        {
+          "q": "Achterlicht op de fiets: … (17.2)",
+          "options": [
+            "rood",
+            "wit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rood.",
+            "en": "red."
+          }
+        },
+        {
+          "q": "De hoofdstad van Groningen is … (17.3)",
+          "options": [
+            "Groningen",
+            "Assen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Groningen.",
+            "en": "Groningen."
+          }
+        },
+        {
+          "q": "De trein is ___ dan de bus. (17.4)",
+          "options": [
+            "sneller",
+            "zo snel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "sneller."
+          }
+        },
+        {
+          "q": "20 °C ≈ … (17.5)",
+          "options": [
+            "68 °F",
+            "20 °F"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "68.",
+            "en": "68."
+          }
+        },
+        {
+          "q": "___ we morgen fietsen? (17.7)",
+          "options": [
+            "Zullen",
+            "Zal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zullen we.",
+            "en": "Zullen."
+          }
+        },
+        {
+          "q": "Op 4 mei om 20.00 uur … (17.8)",
+          "options": [
+            "twee minuten stilte",
+            "Bevrijdingsfestival"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stilte.",
+            "en": "silence."
+          }
+        },
+        {
+          "q": "Ik woon hier ___ 2025. (17.10)",
+          "options": [
+            "sinds",
+            "geleden",
+            "over"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sinds.",
+            "en": "since."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask which platform the train leaves from.",
+          "nl": "Van welk spoor vertrekt de trein?"
+        },
+        {
+          "prompt": "Say your train is delayed.",
+          "nl": "Mijn trein heeft vertraging."
+        },
+        {
+          "prompt": "Say what the weather will be like tomorrow.",
+          "nl": "Morgen wordt het …"
+        }
+      ]
+    }
+  ]
+}

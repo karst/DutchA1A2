@@ -1,0 +1,362 @@
+{
+  "id": "t17-10",
+  "number": "17.10",
+  "nl": "Om, op, in, sinds, over",
+  "en": "Prepositions of time",
+  "goals": [
+    "Use om (clock time), op (day/date), in (month, season, year)",
+    "Use voor, na, tot, vanaf, sinds, over, geleden",
+    "Talk about when things happen"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Voorzetsels van tijd",
+      "en": "Prepositions of time",
+      "paragraphs": [
+        "You've used many of these: om (6.12), op + day (7.10), sinds and al (11.1). Here they're all together.",
+        "Careful with English 'in': in July = in juli, BUT in two weeks (from now) = over twee weken. And ago = geleden, after the time: drie dagen geleden.",
+        "'s ochtends, 's middags, 's avonds, 's nachts need no preposition (4.3). Also: vandaag, morgen, gisteren, volgende week, vorige maand — no preposition.",
+        "Voor + time: voor tien uur = before ten. Kwart voor tien = 9:45 (6.12)."
+      ],
+      "table": [
+        [
+          "voorzetsel",
+          "wanneer?",
+          "voorbeeld"
+        ],
+        [
+          "om",
+          "klokuur",
+          "om acht uur"
+        ],
+        [
+          "op",
+          "dag, datum",
+          "op maandag · op 5 mei"
+        ],
+        [
+          "in",
+          "maand, seizoen, jaar",
+          "in juli · in de zomer · in 2027"
+        ],
+        [
+          "voor · na",
+          "before · after",
+          "voor het eten · na de vakantie"
+        ],
+        [
+          "van … tot",
+          "from … until",
+          "van negen tot vijf"
+        ],
+        [
+          "vanaf",
+          "from (start)",
+          "vanaf 1 januari"
+        ],
+        [
+          "sinds",
+          "since (until now)",
+          "sinds 2025"
+        ],
+        [
+          "over",
+          "in (future, after a period)",
+          "over twee weken"
+        ],
+        [
+          "… geleden",
+          "ago",
+          "twee jaar geleden"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "De winkel is open van negen tot zes.",
+          "en": "The shop is open from nine to six."
+        },
+        {
+          "nl": "Ik woon hier sinds 2025.",
+          "en": "I've lived here since 2025."
+        },
+        {
+          "nl": "Over een maand gaan we op vakantie.",
+          "en": "In a month we're going on vacation."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk voorzetsel?",
+      "en": "Which preposition?",
+      "items": [
+        {
+          "q": "De les begint ___ half tien.",
+          "options": [
+            "om",
+            "op",
+            "in"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Klokuur → om.",
+            "en": "Clock time → om."
+          }
+        },
+        {
+          "q": "Mijn verjaardag is ___ 12 april.",
+          "options": [
+            "op",
+            "om",
+            "in"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Datum → op.",
+            "en": "Date → op."
+          }
+        },
+        {
+          "q": "We gaan ___ augustus naar Spanje.",
+          "options": [
+            "in",
+            "op",
+            "om"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Maand → in.",
+            "en": "Month → in."
+          }
+        },
+        {
+          "q": "Ik woon ___ drie jaar in Nederland. (since)",
+          "options": [
+            "sinds — of: al drie jaar",
+            "over",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sinds / al (11.1).",
+            "en": "since."
+          }
+        },
+        {
+          "q": "Ik ben twee weken ___ verhuisd.",
+          "options": [
+            "geleden",
+            "over",
+            "sinds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ago = … geleden.",
+            "en": "ago."
+          }
+        },
+        {
+          "q": "Het pakketje komt ___ drie dagen. (in three days)",
+          "options": [
+            "over",
+            "in",
+            "na"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "in (toekomst) = over.",
+            "en": "over."
+          }
+        },
+        {
+          "q": "Was je handen ___ het eten.",
+          "options": [
+            "voor",
+            "om",
+            "op"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "before = voor.",
+            "en": "voor."
+          }
+        },
+        {
+          "q": "Het nieuwe tarief geldt ___ 1 januari.",
+          "options": [
+            "vanaf",
+            "geleden",
+            "om"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vanaf = from (start).",
+            "en": "vanaf."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn jaar",
+      "en": "My year",
+      "lines": [
+        {
+          "nl": "Ik woon sinds 2025 in Nederland. Twee jaar geleden kwam ik hier aan met twee koffers.",
+          "en": "I've lived in the Netherlands since 2025. Two years ago I arrived here with two suitcases."
+        },
+        {
+          "nl": "In de winter volg ik een cursus, op dinsdag van zeven tot negen.",
+          "en": "In the winter I take a course, on Tuesday from seven to nine."
+        },
+        {
+          "nl": "Op 4 mei ben ik om acht uur twee minuten stil, en op 5 mei ga ik naar een festival.",
+          "en": "On May 4 I'm silent for two minutes at eight, and on May 5 I go to a festival."
+        },
+        {
+          "nl": "Over een paar maanden doe ik het A2-examen. Na het examen ga ik een week op vakantie!",
+          "en": "In a few months I'll take the A2 exam. After the exam I'm going on vacation for a week!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De schrijver woont sinds 2025 in Nederland.",
+          "a": true,
+          "en": "The writer has lived in NL since 2025.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De cursus is op donderdag.",
+          "a": false,
+          "en": "The course is on Thursday.",
+          "why": {
+            "nl": "Nee, op dinsdag.",
+            "en": "No, Tuesday."
+          }
+        },
+        {
+          "q": "Het examen is over een paar maanden.",
+          "a": true,
+          "en": "The exam is in a few months.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De vakantie is voor het examen.",
+          "a": false,
+          "en": "The vacation is before the exam.",
+          "why": {
+            "nl": "Nee, na het examen.",
+            "en": "No, after."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Kwart voor tien = … (6.12)",
+          "options": [
+            "9:45",
+            "10:15",
+            "10:45"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "9:45.",
+            "en": "9:45."
+          }
+        },
+        {
+          "q": "Ik ___ hier twee jaar geleden aan. (15.8: aankomen)",
+          "options": [
+            "kwam",
+            "kom",
+            "komde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "komen → kwam (aankomen → kwam … aan).",
+            "en": "kwam."
+          }
+        },
+        {
+          "q": "___ het examen ga ik op vakantie. (14.8: after)",
+          "options": [
+            "Na",
+            "Voor",
+            "Over"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "na = after.",
+            "en": "Na."
+          }
+        },
+        {
+          "q": "Over een maand ___ we op vakantie. (11.2)",
+          "options": [
+            "gaan",
+            "we gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        },
+        {
+          "q": "Op 4 mei om 20.00 uur … (17.8)",
+          "options": [
+            "twee minuten stilte",
+            "vuurwerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "stilte.",
+            "en": "silence."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say since when you've lived in the Netherlands.",
+          "nl": "Ik woon sinds … in Nederland."
+        },
+        {
+          "prompt": "Say what you did two weeks ago.",
+          "nl": "Twee weken geleden …"
+        },
+        {
+          "prompt": "Say what you'll do in a month.",
+          "nl": "Over een maand …"
+        }
+      ]
+    }
+  ]
+}

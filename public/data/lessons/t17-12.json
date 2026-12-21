@@ -1,0 +1,231 @@
+{
+  "id": "t17-12",
+  "number": "17.12",
+  "nl": "Een zachte g en een rollende r",
+  "en": "Sounds: g/ch and r across the country",
+  "uitspraak": "medeklinkers",
+  "goals": [
+    "Hear the difference between the 'hard' g of the north and west and the 'soft' g of the south",
+    "Know that the r sounds different in different regions",
+    "Not worry: all of them are correct Dutch"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Klanken door het land",
+      "en": "Sounds across the country",
+      "paragraphs": [
+        "The g and ch (4.6, 2.12): in the north and west (Groningen, Utrecht, Amsterdam) they're 'hard' — a raspy sound in the back of the throat. In the south (Limburg, Noord-Brabant) and in Flanders they're 'soft' — further forward, gentle. Both are normal Dutch. Learn one; understand both.",
+        "The r: some people roll it with the tip of the tongue, others use the back of the throat (like French). In parts of the west, an r at the end of a word sounds almost like an English r ('Gooise r'): maar, door, beter. All are fine.",
+        "In Groningen and Friesland you'll also hear regional languages: Gronings (a Low Saxon dialect) and Frisian (an official language in Fryslân). Moi! is a Groningen greeting (hello, at any time of day).",
+        "Your American r? People will understand you. Many learners use the throat r or a light tongue-tip r."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "goed",
+          "en": "good"
+        },
+        {
+          "nl": "gezellig",
+          "en": "cozy"
+        },
+        {
+          "nl": "Groningen",
+          "en": "Groningen"
+        },
+        {
+          "nl": "Scheveningen",
+          "en": "Scheveningen"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh"
+        },
+        {
+          "nl": "graag",
+          "en": "gladly"
+        },
+        {
+          "nl": "rood",
+          "en": "red"
+        },
+        {
+          "nl": "brood",
+          "en": "bread"
+        },
+        {
+          "nl": "maar",
+          "en": "but"
+        },
+        {
+          "nl": "beter",
+          "en": "better"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Waar hoor je vaak een zachte g?",
+          "options": [
+            "in Limburg en Brabant",
+            "in Groningen",
+            "in Amsterdam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zuiden = zachte g.",
+            "en": "South."
+          }
+        },
+        {
+          "q": "Is een zachte g fout?",
+          "options": [
+            "Nee, het is ook goed Nederlands",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Allebei goed.",
+            "en": "Both correct."
+          }
+        },
+        {
+          "q": "Moi! betekent in Groningen:",
+          "options": [
+            "hallo",
+            "dank je",
+            "tot ziens alleen 's avonds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Moi = hallo (de hele dag).",
+            "en": "Hello."
+          }
+        },
+        {
+          "q": "Welke taal is officieel in Fryslân, naast Nederlands?",
+          "options": [
+            "Fries",
+            "Duits",
+            "Gronings"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Fries.",
+            "en": "Frisian."
+          }
+        },
+        {
+          "q": "'gezellig' begint met …",
+          "options": [
+            "een g-klank",
+            "een k-klank",
+            "een j-klank"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "g, geen Engelse g.",
+            "en": "Dutch g."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "goed",
+          "options": [
+            "goed",
+            "hoed",
+            "koud"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "lachen",
+          "options": [
+            "lachen",
+            "laken",
+            "lakken"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "rood",
+          "options": [
+            "rood",
+            "brood",
+            "goed"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "graag",
+          "options": [
+            "graag",
+            "vraag",
+            "kraag"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Zet de letters goed",
+      "en": "Put the letters in order",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "gezellig",
+          "hint": "cozy"
+        },
+        {
+          "a": "Scheveningen",
+          "hint": "a seaside district of The Hague"
+        },
+        {
+          "a": "lachen",
+          "hint": "to laugh"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say: Good morning, how are you?",
+          "nl": "Goedemorgen, hoe gaat het?"
+        },
+        {
+          "prompt": "Say: I'd love some coffee.",
+          "nl": "Ik wil graag koffie."
+        },
+        {
+          "prompt": "Say: Groningen is cozy.",
+          "nl": "Groningen is gezellig."
+        }
+      ]
+    }
+  ]
+}

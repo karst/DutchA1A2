@@ -1,0 +1,340 @@
+{
+  "id": "t17-11",
+  "number": "17.11",
+  "nl": "Met de auto",
+  "en": "By car: speed, parking and traffic jams",
+  "goals": [
+    "Know the basic speed limits and the daytime 100 km/h on motorways",
+    "Talk about parking: parkeren, vergunning, parkeerautomaat",
+    "Understand traffic news: file, omleiding, wegwerkzaamheden"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de snelweg",
+          "en": "the motorway · highway",
+          "say": "duh SNEL-vekh"
+        },
+        {
+          "nl": "de maximumsnelheid",
+          "en": "the speed limit",
+          "say": "duh MAHK-see-muhm-snel-heit"
+        },
+        {
+          "nl": "de file",
+          "en": "the traffic jam",
+          "say": "duh FEE-luh"
+        },
+        {
+          "nl": "parkeren",
+          "en": "to park",
+          "say": "pahr-KAY-ruh"
+        },
+        {
+          "nl": "de parkeerautomaat",
+          "en": "the parking meter",
+          "say": "duh pahr-KAYR-oh-toh-maaht"
+        },
+        {
+          "nl": "de parkeervergunning",
+          "en": "the parking permit",
+          "say": "duh pahr-KAYR-vur-khuhn-ning"
+        },
+        {
+          "nl": "tanken",
+          "en": "to fill up (gas)",
+          "say": "TENG-kuh"
+        },
+        {
+          "nl": "het laadpunt",
+          "en": "the charging point",
+          "say": "ut LAAHT-puhnt"
+        },
+        {
+          "nl": "de flitspaal",
+          "en": "the speed camera",
+          "say": "duh FLITS-paahl"
+        },
+        {
+          "nl": "de gordel",
+          "en": "the seat belt",
+          "say": "duh KHOR-dul"
+        },
+        {
+          "nl": "de pech",
+          "en": "the breakdown",
+          "say": "duh PEKH"
+        },
+        {
+          "nl": "de wegenwacht",
+          "en": "the roadside assistance",
+          "say": "duh VAY-khun-vahkht"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Rijden in Nederland",
+      "en": "Driving in the Netherlands",
+      "paragraphs": [
+        "Speed limits without signs (car): 50 km/h in built-up areas, 80 outside, 100 on an autoweg, 130 on a motorway — but on many motorways signs say 100 km/h during the day (6:00–19:00). Often lower in residential areas (30). Speed cameras are common; fines come by mail from the CJIB (15.3).",
+        "Seat belts are compulsory for everyone, and holding your phone while driving is forbidden. Driving on a US license? Only for 185 days after you register here (15.1).",
+        "Parking in cities usually costs money: pay at a parkeerautomaat or with an app. Residents often need a parkeervergunning (permit) from the gemeente. Many people take the train or bike instead — or use a P+R (park and ride) at the edge of the city.",
+        "Traffic news words: file (jam), ongeluk (accident), omleiding (detour), wegwerkzaamheden (road works), afgesloten (closed). km/h is km per uur: 100 km/h ≈ 62 mph."
+      ],
+      "examples": [
+        {
+          "nl": "Op de snelweg mag je overdag 100.",
+          "en": "On the motorway you may drive 100 during the day."
+        },
+        {
+          "nl": "Waar kan ik hier parkeren?",
+          "en": "Where can I park here?"
+        },
+        {
+          "nl": "Er staat een file van tien kilometer.",
+          "en": "There's a ten-kilometer traffic jam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Verkeersinformatie",
+      "en": "Traffic information",
+      "lines": [
+        {
+          "who": "radio",
+          "nl": "Dit is het verkeersnieuws van vijf uur.",
+          "en": "This is the five o'clock traffic news."
+        },
+        {
+          "who": "radio",
+          "nl": "Op de A28 van Zwolle richting Groningen staat een file van zeven kilometer door een ongeluk.",
+          "en": "On the A28 from Zwolle toward Groningen there's a seven-kilometer jam due to an accident."
+        },
+        {
+          "who": "radio",
+          "nl": "Rond Utrecht is het druk, reken op een half uur extra reistijd.",
+          "en": "Around Utrecht it's busy; expect half an hour of extra travel time."
+        },
+        {
+          "who": "radio",
+          "nl": "De A7 bij Groningen is vannacht afgesloten door wegwerkzaamheden. Volg de omleiding.",
+          "en": "The A7 near Groningen is closed tonight due to road works. Follow the detour."
+        }
+      ],
+      "instruction": "A made-up traffic report."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Op de A28 staat een file van zeven kilometer.",
+          "a": true,
+          "en": "There's a 7 km jam on the A28.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De file komt door wegwerkzaamheden.",
+          "a": false,
+          "en": "The jam is due to road works.",
+          "why": {
+            "nl": "Nee, door een ongeluk.",
+            "en": "No, an accident."
+          }
+        },
+        {
+          "q": "Rond Utrecht kost het een half uur extra.",
+          "a": true,
+          "en": "Around Utrecht it costs half an hour extra.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De A7 is vandaag de hele dag dicht.",
+          "a": false,
+          "en": "The A7 is closed all day today.",
+          "why": {
+            "nl": "Nee, vannacht.",
+            "en": "No, tonight."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Maximumsnelheid binnen de bebouwde kom (zonder borden):",
+          "options": [
+            "50 km/u",
+            "80 km/u",
+            "30 mph"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "50.",
+            "en": "50."
+          }
+        },
+        {
+          "q": "Op veel snelwegen overdag (6–19 uur):",
+          "options": [
+            "100 km/u",
+            "130 km/u",
+            "60 km/u"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "100 overdag.",
+            "en": "100 by day."
+          }
+        },
+        {
+          "q": "Je woont in de stad en wilt je auto voor je huis parkeren. Je vraagt een …",
+          "options": [
+            "parkeervergunning",
+            "rijbewijs",
+            "laadpunt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vergunning.",
+            "en": "permit."
+          }
+        },
+        {
+          "q": "Je auto doet het niet meer op de weg. Je hebt …",
+          "options": [
+            "pech",
+            "een file",
+            "een flitspaal"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pech.",
+            "en": "breakdown."
+          }
+        },
+        {
+          "q": "100 km/u is ongeveer …",
+          "options": [
+            "62 mph",
+            "100 mph",
+            "40 mph"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "× 0,62.",
+            "en": "≈ 62 mph."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Je ___ je telefoon niet vasthouden. (17.2 / 11.5)",
+          "options": [
+            "mag",
+            "hoeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mag niet.",
+            "en": "mag."
+          }
+        },
+        {
+          "q": "Hoe lang mag je met een rijbewijs uit de VS rijden als je hier woont? (15.1)",
+          "options": [
+            "185 dagen",
+            "altijd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "185 dagen.",
+            "en": "185 days."
+          }
+        },
+        {
+          "q": "Een boete komt van het … (15.3)",
+          "options": [
+            "CJIB",
+            "UWV"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "CJIB.",
+            "en": "CJIB."
+          }
+        },
+        {
+          "q": "Er is een file, ___ ik kom later. (14.6)",
+          "options": [
+            "dus",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus.",
+            "en": "so."
+          }
+        },
+        {
+          "q": "De weg is ___ door werkzaamheden. (12.13)",
+          "options": [
+            "afgesloten",
+            "afgesluit",
+            "afsluiten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "afgesloten = closed.",
+            "en": "closed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask where you can park.",
+          "nl": "Waar kan ik hier parkeren?"
+        },
+        {
+          "prompt": "Say there's a traffic jam.",
+          "nl": "Er staat een file."
+        },
+        {
+          "prompt": "Say what the speed limit is on the motorway during the day.",
+          "nl": "Overdag mag je op de snelweg honderd."
+        }
+      ]
+    }
+  ]
+}

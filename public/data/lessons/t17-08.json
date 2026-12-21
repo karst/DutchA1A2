@@ -1,0 +1,338 @@
+{
+  "id": "t17-08",
+  "number": "17.8",
+  "nl": "Een stukje geschiedenis",
+  "en": "A bit of history: the Golden Age and 4 and 5 May",
+  "goals": [
+    "Know a few key moments of Dutch history",
+    "Know what happens on 4 May (Remembrance) and 5 May (Liberation Day)",
+    "Read a short history text in the simple past"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de geschiedenis",
+          "en": "the history",
+          "say": "duh khuh-SKHEE-duh-nis"
+        },
+        {
+          "nl": "de eeuw",
+          "en": "the century",
+          "say": "duh AYW"
+        },
+        {
+          "nl": "de Gouden Eeuw",
+          "en": "the Golden Age (17th century)",
+          "say": "duh KHOW-duh AYW"
+        },
+        {
+          "nl": "de handel",
+          "en": "the trade",
+          "say": "duh HAHN-dul"
+        },
+        {
+          "nl": "de oorlog",
+          "en": "the war",
+          "say": "duh OHR-lokh"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "the occupation",
+          "say": "duh buh-ZET-ting"
+        },
+        {
+          "nl": "de bevrijding",
+          "en": "the liberation",
+          "say": "duh buh-VREI-ding"
+        },
+        {
+          "nl": "herdenken",
+          "en": "to commemorate",
+          "say": "hur-DENG-kuh"
+        },
+        {
+          "nl": "de stilte",
+          "en": "the silence",
+          "say": "duh STIL-tuh"
+        },
+        {
+          "nl": "vieren",
+          "en": "to celebrate",
+          "say": "VEE-ruh"
+        },
+        {
+          "nl": "de vlag halfstok",
+          "en": "the flag at half-mast",
+          "say": "duh VLAHKH hahlf-STOK"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "the victim",
+          "say": "ut SLAHKHT-of-fur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Kort door de geschiedenis",
+      "en": "A short walk through history",
+      "lines": [
+        {
+          "nl": "In de zeventiende eeuw was Nederland een rijk land. Die tijd heet de Gouden Eeuw.",
+          "en": "In the seventeenth century the Netherlands was a rich country. That period is called the Golden Age."
+        },
+        {
+          "nl": "Schepen voeren over de hele wereld voor de handel. Schilders zoals Rembrandt maakten beroemde schilderijen.",
+          "en": "Ships sailed all over the world for trade. Painters like Rembrandt made famous paintings."
+        },
+        {
+          "nl": "Die tijd had ook een donkere kant: de handel ging samen met kolonialisme en slavernij.",
+          "en": "That time also had a dark side: the trade went together with colonialism and slavery."
+        },
+        {
+          "nl": "Van 1940 tot 1945 was Nederland bezet door Duitsland, in de Tweede Wereldoorlog.",
+          "en": "From 1940 to 1945 the Netherlands was occupied by Germany, in the Second World War."
+        },
+        {
+          "nl": "Op 5 mei 1945 kwam de bevrijding. Sindsdien vieren we op 5 mei de vrijheid.",
+          "en": "On May 5, 1945 liberation came. Since then we celebrate freedom on May 5."
+        }
+      ],
+      "instruction": "A very short overview in our own words."
+    },
+    {
+      "type": "info",
+      "title": "4 en 5 mei",
+      "en": "4 and 5 May",
+      "paragraphs": [
+        "4 mei — Nationale Dodenherdenking: the Netherlands remembers everyone who died in war and peace operations since the start of the Second World War. At 20:00 there are two minutes of silence (20:00–20:02): traffic stops, people stand still, many shops and restaurants pause. Flags hang at half-mast. The ceremony with the King is at the Dam in Amsterdam.",
+        "5 mei — Bevrijdingsdag: the celebration of the liberation in 1945 and of freedom, with festivals all over the country. It's a national holiday, but not everyone gets the day off — it depends on your employer or cao.",
+        "Tip: on 4 May around 20:00, stop and be quiet too, also on the street or in a store. Dutch people find that very important."
+      ],
+      "examples": [
+        {
+          "nl": "Om acht uur zijn we twee minuten stil.",
+          "en": "At eight o'clock we're silent for two minutes."
+        },
+        {
+          "nl": "Op 5 mei vieren we de bevrijding.",
+          "en": "On May 5 we celebrate the liberation."
+        },
+        {
+          "nl": "De vlag hangt halfstok.",
+          "en": "The flag is at half-mast."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De Gouden Eeuw was in de zeventiende eeuw.",
+          "a": true,
+          "en": "The Golden Age was in the 17th century.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Rembrandt was een schilder.",
+          "a": true,
+          "en": "Rembrandt was a painter.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Nederland was bezet van 1940 tot 1945.",
+          "a": true,
+          "en": "The Netherlands was occupied from 1940 to 1945.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De twee minuten stilte zijn op 5 mei.",
+          "a": false,
+          "en": "The two minutes of silence are on May 5.",
+          "why": {
+            "nl": "Nee, op 4 mei om 20.00 uur.",
+            "en": "No, May 4 at 8 p.m."
+          }
+        },
+        {
+          "q": "Op 5 mei is iedereen vrij van zijn werk.",
+          "a": false,
+          "en": "On May 5 everyone is off work.",
+          "why": {
+            "nl": "Nee, dat hangt af van je werkgever of cao.",
+            "en": "No, depends on your employer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Wat doe je op 4 mei om 20.00 uur?",
+          "options": [
+            "twee minuten stil zijn",
+            "vuurwerk afsteken",
+            "zingen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Twee minuten stilte.",
+            "en": "Two minutes' silence."
+          }
+        },
+        {
+          "q": "Wat vieren we op 5 mei?",
+          "options": [
+            "de bevrijding in 1945",
+            "de verjaardag van de koning",
+            "Sinterklaas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Bevrijdingsdag.",
+            "en": "Liberation Day."
+          }
+        },
+        {
+          "q": "Hoe hangt de vlag op 4 mei?",
+          "options": [
+            "halfstok",
+            "in top met oranje",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "halfstok.",
+            "en": "half-mast."
+          }
+        },
+        {
+          "q": "De eeuw van 1600 tot 1700 is de …",
+          "options": [
+            "zeventiende eeuw",
+            "zestiende eeuw",
+            "achttiende eeuw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "1600–1699 = 17e eeuw.",
+            "en": "17th century."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Schepen ___ over de hele wereld. (varen, verleden tijd)",
+          "options": [
+            "voeren",
+            "vaarden",
+            "varen gehad"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "varen → voer/voeren.",
+            "en": "voeren."
+          }
+        },
+        {
+          "q": "Rembrandt ___ beroemde schilderijen. (15.5: maken)",
+          "options": [
+            "maakte",
+            "maakde"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "k → -te.",
+            "en": "maakte."
+          }
+        },
+        {
+          "q": "20.00 uur = … (6.15)",
+          "options": [
+            "8 p.m.",
+            "10 p.m.",
+            "8 a.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "20 = 8 's avonds.",
+            "en": "8 p.m."
+          }
+        },
+        {
+          "q": "de eerste, de tweede, … de ___ (3.9: 17)",
+          "options": [
+            "zeventiende",
+            "zeventigste",
+            "zeventienste"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "17e = zeventiende.",
+            "en": "seventeenth."
+          }
+        },
+        {
+          "q": "Ik weet niet ___ de Gouden Eeuw begon. (16.5)",
+          "options": [
+            "wanneer",
+            "dat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vraagwoord-bijzin.",
+            "en": "when."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what happens on May 4 at eight o'clock.",
+          "nl": "Op 4 mei om acht uur zijn we twee minuten stil."
+        },
+        {
+          "prompt": "Say what we celebrate on May 5.",
+          "nl": "Op 5 mei vieren we de bevrijding."
+        },
+        {
+          "prompt": "Say which century the Golden Age was.",
+          "nl": "De Gouden Eeuw was in de zeventiende eeuw."
+        }
+      ]
+    }
+  ]
+}

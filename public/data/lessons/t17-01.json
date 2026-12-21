@@ -1,0 +1,361 @@
+{
+  "id": "t17-01",
+  "number": "17.1",
+  "nl": "Inchecken en uitchecken",
+  "en": "Public transport: checking in and out with OVpay",
+  "goals": [
+    "Check in and out on train, bus, tram and metro",
+    "Know that OVpay replaces the OV-chipkaart (which stops at the end of 2027)",
+    "Ask for help at the station"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het openbaar vervoer (ov)",
+          "en": "public transport",
+          "say": "ut OH-pun-baahr vur-VOHR (oh-VAY)"
+        },
+        {
+          "nl": "inchecken · uitchecken",
+          "en": "to check in · to check out",
+          "say": "IN-chek-kuh · OWT-chek-kuh"
+        },
+        {
+          "nl": "de paal",
+          "en": "the card reader (post)",
+          "say": "duh PAAHL"
+        },
+        {
+          "nl": "de poortjes",
+          "en": "the gates",
+          "say": "duh POHRT-yus"
+        },
+        {
+          "nl": "de bankpas",
+          "en": "the bank card",
+          "say": "duh BAHNK-pahs"
+        },
+        {
+          "nl": "de OV-pas",
+          "en": "the OVpay transit card",
+          "say": "duh oh-VAY-pahs"
+        },
+        {
+          "nl": "de reisplanner",
+          "en": "the journey planner",
+          "say": "duh REIS-plen-nur"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "the delay",
+          "say": "duh vur-TRAAH-khing"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "the conductor",
+          "say": "duh kon-duhk-TEUR"
+        },
+        {
+          "nl": "de eerste · tweede klas",
+          "en": "first · second class",
+          "say": "duh AYR-stuh · TVAY-duh KLAHS"
+        },
+        {
+          "nl": "het spoor",
+          "en": "the track · platform",
+          "say": "ut SPOHR"
+        },
+        {
+          "nl": "overstappen",
+          "en": "to change (trains)",
+          "say": "OH-vur-stahp-puh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Zo reis je met het ov",
+      "en": "How to travel by public transport",
+      "paragraphs": [
+        "In the Netherlands you check in when you get on (or enter the station) and check out when you get off — on the train, bus, tram and metro. Hold your card at the paal or the gates until you hear a beep and see a green light.",
+        "OVpay: you can check in and out with your contactless bank card, credit card or phone, or with the new OV-pas. Use the SAME card or phone for checking in and out. The old OV-chipkaart is being replaced: it stops at the end of 2027.",
+        "Forgot to check out? Then you may pay too much. You can often fix it afterwards in the app or online.",
+        "Plan with a reisplanner (like 9292 or the NS app). Prices change — check the app before you travel. Remember the Op tijd! game on this site to practice announcements."
+      ],
+      "examples": [
+        {
+          "nl": "Vergeet niet uit te checken!",
+          "en": "Don't forget to check out!"
+        },
+        {
+          "nl": "Ik check in met mijn bankpas.",
+          "en": "I check in with my bank card."
+        },
+        {
+          "nl": "Van welk spoor vertrekt de trein naar Zwolle?",
+          "en": "Which platform does the train to Zwolle leave from?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op het station",
+      "en": "At the station",
+      "lines": [
+        {
+          "who": "Linda (moeder van Taylor)",
+          "nl": "Pardon, ik heb geen OV-chipkaart. Kan ik toch met de trein?",
+          "en": "Excuse me, I don't have an OV-chipkaart. Can I still take the train?"
+        },
+        {
+          "who": "NS-medewerker",
+          "nl": "Ja hoor. Heeft u een bankpas of creditcard met het contactloze teken? Daarmee kunt u gewoon inchecken bij de poortjes.",
+          "en": "Sure. Do you have a bank card or credit card with the contactless symbol? You can just check in at the gates with it."
+        },
+        {
+          "who": "Linda (moeder van Taylor)",
+          "nl": "En mijn man? Kan hij met dezelfde pas?",
+          "en": "And my husband? Can he use the same card?"
+        },
+        {
+          "who": "NS-medewerker",
+          "nl": "Nee, iedereen heeft een eigen pas of telefoon nodig. En check uit met dezelfde pas als u instapt!",
+          "en": "No, everyone needs their own card or phone. And check out with the same card you checked in with!"
+        },
+        {
+          "who": "Linda (moeder van Taylor)",
+          "nl": "Dank u wel. Van welk spoor gaat de trein naar Groningen?",
+          "en": "Thank you. Which platform does the train to Groningen leave from?"
+        },
+        {
+          "who": "NS-medewerker",
+          "nl": "Spoor 5. U moet overstappen in Zwolle.",
+          "en": "Platform 5. You have to change in Zwolle."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Linda heeft een OV-chipkaart.",
+          "a": false,
+          "en": "Linda has an OV-chipkaart.",
+          "why": {
+            "nl": "Nee, ze heeft er geen.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Ze kan inchecken met haar creditcard.",
+          "a": true,
+          "en": "She can check in with her credit card.",
+          "why": {
+            "nl": "Ja, als die contactloos is.",
+            "en": "Yes, if contactless."
+          }
+        },
+        {
+          "q": "Twee mensen kunnen met één pas reizen.",
+          "a": false,
+          "en": "Two people can travel on one card.",
+          "why": {
+            "nl": "Nee, iedereen een eigen pas.",
+            "en": "No, one each."
+          }
+        },
+        {
+          "q": "Je checkt uit met een andere pas.",
+          "a": false,
+          "en": "You check out with a different card.",
+          "why": {
+            "nl": "Nee, met dezelfde pas.",
+            "en": "No, the same card."
+          }
+        },
+        {
+          "q": "Ze moet overstappen in Zwolle.",
+          "a": true,
+          "en": "She has to change in Zwolle.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat doe je?",
+      "en": "What do you do?",
+      "items": [
+        {
+          "q": "Je stapt in de tram.",
+          "options": [
+            "inchecken",
+            "uitchecken",
+            "overstappen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Instappen → inchecken.",
+            "en": "Check in."
+          }
+        },
+        {
+          "q": "Je stapt uit de bus.",
+          "options": [
+            "uitchecken",
+            "inchecken",
+            "niets"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Uitstappen → uitchecken.",
+            "en": "Check out."
+          }
+        },
+        {
+          "q": "Je hebt met je telefoon ingecheckt. Uitchecken doe je met …",
+          "options": [
+            "dezelfde telefoon",
+            "je bankpas",
+            "je OV-pas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Hetzelfde apparaat.",
+            "en": "Same device."
+          }
+        },
+        {
+          "q": "Wanneer stopt de OV-chipkaart?",
+          "options": [
+            "eind 2027",
+            "in 2040",
+            "volgende week"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Eind 2027.",
+            "en": "End of 2027."
+          }
+        },
+        {
+          "q": "De trein komt tien minuten later. Er is …",
+          "options": [
+            "vertraging",
+            "een spoor",
+            "een poortje"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vertraging = delay.",
+            "en": "delay."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik check ___ met mijn bankpas. (11.3: inchecken)",
+          "options": [
+            "in",
+            "op",
+            "uit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "check … in.",
+            "en": "in."
+          }
+        },
+        {
+          "q": "Vergeet niet uit ___ checken. (14.11: te)",
+          "options": [
+            "te",
+            "om",
+            "—"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vergeten + te.",
+            "en": "te."
+          }
+        },
+        {
+          "q": "Spoor 5 = …",
+          "options": [
+            "platform 5",
+            "train 5",
+            "car 5"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "spoor = platform.",
+            "en": "platform."
+          }
+        },
+        {
+          "q": "Ik ben vorige week naar Groningen ___. (13.5)",
+          "options": [
+            "gegaan",
+            "gegaand",
+            "gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaan → gegaan.",
+            "en": "gegaan."
+          }
+        },
+        {
+          "q": "Een bank vraagt nooit je … (15.7)",
+          "options": [
+            "pincode",
+            "naam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "pincode.",
+            "en": "PIN."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask which platform the train to Utrecht leaves from.",
+          "nl": "Van welk spoor vertrekt de trein naar Utrecht?"
+        },
+        {
+          "prompt": "Say you check in with your phone.",
+          "nl": "Ik check in met mijn telefoon."
+        },
+        {
+          "prompt": "Remind someone to check out.",
+          "nl": "Vergeet niet uit te checken!"
+        }
+      ]
+    }
+  ]
+}

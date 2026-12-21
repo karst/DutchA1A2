@@ -1716,6 +1716,118 @@
       ]
     },
     {
+      "id": 17,
+      "level": "A2",
+      "nl": "Op pad in Nederland",
+      "en": "Getting around the Netherlands — public transport, cycling, the map, comparing, weather, days out, the future, history, vacation, prepositions of time, driving",
+      "lessons": [
+        {
+          "id": "t17-01",
+          "number": "17.1",
+          "nl": "Inchecken en uitchecken",
+          "en": "Public transport: checking in and out with OVpay",
+          "ready": true
+        },
+        {
+          "id": "t17-02",
+          "number": "17.2",
+          "nl": "Veilig fietsen",
+          "en": "Cycling: lights, phone and the bike path",
+          "ready": true
+        },
+        {
+          "id": "t17-03",
+          "number": "17.3",
+          "nl": "De kaart van Nederland",
+          "en": "The map: provinces, cities and water",
+          "ready": true
+        },
+        {
+          "id": "t17-04",
+          "number": "17.4",
+          "nl": "Net zo groot als",
+          "en": "Comparing: zo … als, meer/minder … dan, -er/-st (review)",
+          "ready": true
+        },
+        {
+          "id": "t17-05",
+          "number": "17.5",
+          "nl": "Wat voor weer wordt het?",
+          "en": "The weather: forecast, °C and the seasons",
+          "ready": true
+        },
+        {
+          "id": "t17-06",
+          "number": "17.6",
+          "nl": "Een dagje uit",
+          "en": "A day out: museums, beaches and tickets",
+          "ready": true
+        },
+        {
+          "id": "t17-07",
+          "number": "17.7",
+          "nl": "Ik ga reizen, ik zal bellen",
+          "en": "The future: gaan + infinitive and zullen",
+          "ready": true
+        },
+        {
+          "id": "t17-08",
+          "number": "17.8",
+          "nl": "Een stukje geschiedenis",
+          "en": "A bit of history: the Golden Age and 4 and 5 May",
+          "ready": true
+        },
+        {
+          "id": "t17-09",
+          "number": "17.9",
+          "nl": "Op vakantie",
+          "en": "Going on vacation: booking, packing and travel in Europe",
+          "ready": true
+        },
+        {
+          "id": "t17-10",
+          "number": "17.10",
+          "nl": "Om, op, in, sinds, over",
+          "en": "Prepositions of time",
+          "ready": true
+        },
+        {
+          "id": "t17-11",
+          "number": "17.11",
+          "nl": "Met de auto",
+          "en": "By car: speed, parking and traffic jams",
+          "ready": true
+        },
+        {
+          "id": "t17-12",
+          "number": "17.12",
+          "nl": "Een zachte g en een rollende r",
+          "en": "Sounds: g/ch and r across the country",
+          "ready": true
+        },
+        {
+          "id": "t17-13",
+          "number": "17.13",
+          "nl": "Luisteren: omroepberichten en het weer",
+          "en": "Listening: announcements and the weather",
+          "ready": true
+        },
+        {
+          "id": "so-17",
+          "number": "SO",
+          "nl": "SO Thema 17",
+          "en": "Quiz — everything from A2 Thema 17 (Getting around the Netherlands)",
+          "ready": true,
+          "kind": "so",
+          "covers": [
+            17
+          ],
+          "questions": 15,
+          "pass": 0.5
+        }
+      ]
+    },
+    {
       "id": "h",
       "kind": "review",
       "level": "A1",

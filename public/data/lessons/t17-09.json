@@ -1,0 +1,349 @@
+{
+  "id": "t17-09",
+  "number": "17.9",
+  "nl": "Op vakantie",
+  "en": "Going on vacation: booking, packing and travel in Europe",
+  "goals": [
+    "Talk about booking and packing",
+    "Ask questions at a hotel or campsite",
+    "Know that you need a valid passport or ID when you travel"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "boeken",
+          "en": "to book",
+          "say": "BOO-kuh"
+        },
+        {
+          "nl": "de reservering",
+          "en": "the reservation",
+          "say": "duh ray-zer-VAY-ring"
+        },
+        {
+          "nl": "inpakken",
+          "en": "to pack",
+          "say": "IN-pahk-kuh"
+        },
+        {
+          "nl": "de koffer",
+          "en": "the suitcase",
+          "say": "duh KOF-fur"
+        },
+        {
+          "nl": "de camping",
+          "en": "the campsite",
+          "say": "duh KEM-ping"
+        },
+        {
+          "nl": "de tent",
+          "en": "the tent",
+          "say": "duh TENT"
+        },
+        {
+          "nl": "het hotel",
+          "en": "the hotel",
+          "say": "ut hoh-TEL"
+        },
+        {
+          "nl": "het ontbijt inbegrepen",
+          "en": "breakfast included",
+          "say": "ut ont-BEIT IN-buh-khray-puh"
+        },
+        {
+          "nl": "annuleren",
+          "en": "to cancel",
+          "say": "ah-nuu-LAY-ruh"
+        },
+        {
+          "nl": "de reisverzekering",
+          "en": "the travel insurance",
+          "say": "duh REIS-vur-zay-kuh-ring"
+        },
+        {
+          "nl": "het buitenland",
+          "en": "abroad · foreign countries",
+          "say": "ut BOW-tun-lahnt"
+        },
+        {
+          "nl": "de zonnebrand",
+          "en": "the sunscreen",
+          "say": "duh ZON-nuh-brahnt"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Op reis",
+      "en": "Traveling",
+      "paragraphs": [
+        "Many Dutch families go on vacation in the summer school holidays (different weeks per region: noord, midden, zuid) — often by car or train to France, Germany or Spain, and many go camping.",
+        "Take a valid passport or ID card (15.1). Check if your card is still geldig! Non-EU nationals: check the rules for your residence permit before you travel.",
+        "Travel insurance (15.9) isn't required, but many people have one. Your health insurance covers some costs abroad — check what yours pays.",
+        "Useful hotel phrases: Ik heb een kamer gereserveerd op naam van … · Is het ontbijt inbegrepen? · Hoe laat moet ik uitchecken?"
+      ],
+      "examples": [
+        {
+          "nl": "We hebben een huisje geboekt in Frankrijk.",
+          "en": "We've booked a cottage in France."
+        },
+        {
+          "nl": "Heb je je paspoort ingepakt?",
+          "en": "Did you pack your passport?"
+        },
+        {
+          "nl": "Ik heb een kamer gereserveerd op naam van Brooks.",
+          "en": "I've reserved a room under the name Brooks."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Inpakken",
+      "en": "Packing",
+      "lines": [
+        {
+          "who": "Sam",
+          "nl": "Heb je alles ingepakt? Paspoort, telefoon, oplader?",
+          "en": "Have you packed everything? Passport, phone, charger?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Paspoort … ja. O nee, mijn oplader ligt nog naast het bed!",
+          "en": "Passport … yes. Oh no, my charger is still next to the bed!"
+        },
+        {
+          "who": "Sam",
+          "nl": "En de zonnebrand? In Spanje wordt het dertig graden.",
+          "en": "And the sunscreen? In Spain it'll be thirty degrees."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dertig graden! Dat is zesentachtig in Fahrenheit. Heerlijk.",
+          "en": "Thirty degrees! That's eighty-six Fahrenheit. Lovely."
+        },
+        {
+          "who": "Sam",
+          "nl": "De trein naar Parijs gaat om 8.04 uur. Daar stappen we over naar Barcelona.",
+          "en": "The train to Paris leaves at 8:04. There we change to Barcelona."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Zal ik de kaartjes op mijn telefoon zetten?",
+          "en": "Shall I put the tickets on my phone?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft het paspoort ingepakt.",
+          "a": true,
+          "en": "Taylor packed the passport.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De oplader zit al in de koffer.",
+          "a": false,
+          "en": "The charger is already in the suitcase.",
+          "why": {
+            "nl": "Nee, die ligt naast het bed.",
+            "en": "No, next to the bed."
+          }
+        },
+        {
+          "q": "In Spanje wordt het dertig graden.",
+          "a": true,
+          "en": "In Spain it'll be thirty degrees.",
+          "why": {
+            "nl": "Ja (86 °F).",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze vliegen naar Barcelona.",
+          "a": false,
+          "en": "They fly to Barcelona.",
+          "why": {
+            "nl": "Nee, ze gaan met de trein via Parijs.",
+            "en": "No, by train."
+          }
+        },
+        {
+          "q": "De trein vertrekt om 8:04.",
+          "a": true,
+          "en": "The train leaves at 8:04.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "In het hotel: je hebt gereserveerd.",
+          "options": [
+            "Ik heb een kamer gereserveerd op naam van …",
+            "Ik wil een kamer kopen.",
+            "Waar is de camping?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "reserveren.",
+            "en": "reserved."
+          }
+        },
+        {
+          "q": "Je wilt weten of je ontbijt krijgt.",
+          "options": [
+            "Is het ontbijt inbegrepen?",
+            "Is het ontbijt geannuleerd?",
+            "Waar is mijn koffer?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "inbegrepen = included.",
+            "en": "included."
+          }
+        },
+        {
+          "q": "Je kunt niet gaan en wilt je reservering stoppen.",
+          "options": [
+            "Ik wil mijn reservering annuleren.",
+            "Ik wil inpakken.",
+            "Ik wil boeken."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "annuleren = cancel.",
+            "en": "cancel."
+          }
+        },
+        {
+          "q": "Wat neem je zeker mee naar het buitenland?",
+          "options": [
+            "een geldig paspoort of ID-kaart",
+            "je loonstrook",
+            "je huurcontract"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geldig identiteitsbewijs.",
+            "en": "Valid ID."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Heb je alles ___? (14.4: inpakken)",
+          "options": [
+            "ingepakt",
+            "geinpakt",
+            "inpakte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "in + ge + pakt.",
+            "en": "ingepakt."
+          }
+        },
+        {
+          "q": "Mijn oplader ___ naast het bed. (12.4)",
+          "options": [
+            "ligt",
+            "staat",
+            "hangt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plat → ligt.",
+            "en": "ligt."
+          }
+        },
+        {
+          "q": "30 °C ≈ … (17.5)",
+          "options": [
+            "86 °F",
+            "30 °F",
+            "60 °F"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "30 × 1,8 + 32 = 86.",
+            "en": "86 °F."
+          }
+        },
+        {
+          "q": "___ ik de kaartjes kopen? (17.7: offer)",
+          "options": [
+            "Zal",
+            "Zullen",
+            "Ga"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zal ik …?",
+            "en": "Zal."
+          }
+        },
+        {
+          "q": "8.04 uur = … (6.15)",
+          "options": [
+            "8:04 a.m.",
+            "8:40 a.m.",
+            "4:08 a.m."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "8.04.",
+            "en": "8:04."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say where you're going on vacation.",
+          "nl": "Deze zomer gaan we naar …"
+        },
+        {
+          "prompt": "Ask if breakfast is included.",
+          "nl": "Is het ontbijt inbegrepen?"
+        },
+        {
+          "prompt": "Ask someone if they've packed their passport.",
+          "nl": "Heb je je paspoort ingepakt?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "t17-02",
+  "number": "17.2",
+  "nl": "Veilig fietsen",
+  "en": "Cycling: lights, phone and the bike path",
+  "goals": [
+    "Know the main rules: lights in the dark, no phone in your hand, use the bike path",
+    "Use hand signals and talk about your bike",
+    "Park your bike in the right place"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het fietspad",
+          "en": "the bike path",
+          "say": "ut FEETS-paht"
+        },
+        {
+          "nl": "de fietsstrook",
+          "en": "the bike lane (on the road)",
+          "say": "duh FEETS-strohk"
+        },
+        {
+          "nl": "het voorlicht · het achterlicht",
+          "en": "the front light · rear light",
+          "say": "ut VOHR-likht · ut AHKH-tur-likht"
+        },
+        {
+          "nl": "de reflector",
+          "en": "the reflector",
+          "say": "duh ray-FLEK-tor"
+        },
+        {
+          "nl": "de bel",
+          "en": "the bell",
+          "say": "duh BEL"
+        },
+        {
+          "nl": "de rem",
+          "en": "the brake",
+          "say": "duh REM"
+        },
+        {
+          "nl": "je hand uitsteken",
+          "en": "to signal (put your hand out)",
+          "say": "yuh HAHNT OWT-stay-kuh"
+        },
+        {
+          "nl": "afslaan",
+          "en": "to turn (off)",
+          "say": "AHF-slaahn"
+        },
+        {
+          "nl": "voorrang geven",
+          "en": "to give way · yield",
+          "say": "VOHR-rahng KHAY-vuh"
+        },
+        {
+          "nl": "de fietsenstalling",
+          "en": "the bike parking",
+          "say": "duh FEET-suh-stahl-ling"
+        },
+        {
+          "nl": "weggesleept",
+          "en": "towed away · removed",
+          "say": "VEKH-khuh-slaypt"
+        },
+        {
+          "nl": "het slot",
+          "en": "the lock",
+          "say": "ut SLOT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De belangrijkste regels",
+      "en": "The main rules",
+      "paragraphs": [
+        "Lights: in the dark, at dusk and in bad visibility you must have a white or yellow light in front and a red light at the back (fixed or loose lamps; no blinking). Your bike also needs reflectors at the back, on the pedals and on the wheels or tires.",
+        "Phone: you may not hold a phone (or other mobile device) while cycling — calling with it in your hand or texting is not allowed and gives a high fine (well over € 100). Hands-free is allowed.",
+        "Where there's a bike path with a round blue bike sign, you must use it. Put your hand out before you turn. The car-theory rules about priority (right goes first, unless signs say otherwise) apply to cyclists too — practice them on the theory page of this site.",
+        "Park in a fietsenstalling or rack. Bikes parked in the wrong place near stations are often removed (weggesleept) — getting it back costs money.",
+        "Tennessee comparison: in many US places you cycle on the road with cars; here you have your own paths almost everywhere."
+      ],
+      "examples": [
+        {
+          "nl": "Doe je licht aan, het is donker!",
+          "en": "Turn your light on, it's dark!"
+        },
+        {
+          "nl": "Ik steek mijn hand uit en sla linksaf.",
+          "en": "I put out my hand and turn left."
+        },
+        {
+          "nl": "Mijn fiets is weggesleept.",
+          "en": "My bike has been towed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een rondje door Groningen",
+      "en": "A ride around Groningen",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Mam, hier is je huurfiets. De rem zit aan het stuur, niet in de trappers zoals bij jou thuis.",
+          "en": "Mom, here's your rental bike. The brake is on the handlebar, not in the pedals like at home."
+        },
+        {
+          "who": "Linda",
+          "nl": "O, goed dat je het zegt! En waar moet ik fietsen?",
+          "en": "Oh, good thing you're telling me! And where do I ride?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Op het rode fietspad. Steek je hand uit als je afslaat.",
+          "en": "On the red bike path. Put your hand out when you turn."
+        },
+        {
+          "who": "Linda",
+          "nl": "Mag ik even een foto maken tijdens het fietsen?",
+          "en": "Can I take a photo while cycling?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee! Je mag je telefoon niet vasthouden op de fiets. Stop eerst even aan de kant.",
+          "en": "No! You're not allowed to hold your phone on a bike. Stop at the side first."
+        },
+        {
+          "who": "Linda",
+          "nl": "En vanavond in het donker?",
+          "en": "And tonight in the dark?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dan doen we de lampjes aan. Wit voor, rood achter.",
+          "en": "Then we turn on the lights. White in front, red at the back."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De huurfiets heeft een rem aan het stuur.",
+          "a": true,
+          "en": "The rental bike has a handbrake.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Linda mag op de fiets een foto maken.",
+          "a": false,
+          "en": "Linda may take a photo while cycling.",
+          "why": {
+            "nl": "Nee, telefoon vasthouden mag niet.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Je steekt je hand uit als je afslaat.",
+          "a": true,
+          "en": "You put out your hand when turning.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het achterlicht is wit.",
+          "a": false,
+          "en": "The rear light is white.",
+          "why": {
+            "nl": "Nee, rood.",
+            "en": "No, red."
+          }
+        },
+        {
+          "q": "Een knipperend achterlicht mag.",
+          "a": false,
+          "en": "A blinking rear light is allowed.",
+          "why": {
+            "nl": "Nee, fietslampen mogen niet knipperen.",
+            "en": "No."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Mag het?",
+      "en": "Is it allowed?",
+      "items": [
+        {
+          "q": "Fietsen in het donker zonder licht.",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Licht is verplicht in het donker.",
+            "en": "Lights required."
+          }
+        },
+        {
+          "q": "Bellen met een oortje (handsfree).",
+          "options": [
+            "Ja",
+            "Nee"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Handsfree mag.",
+            "en": "Hands-free is allowed."
+          }
+        },
+        {
+          "q": "Appen op de fiets met je telefoon in je hand.",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vasthouden mag niet.",
+            "en": "Not allowed."
+          }
+        },
+        {
+          "q": "Op de weg fietsen als er een verplicht fietspad is.",
+          "options": [
+            "Nee",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Verplicht fietspad gebruiken.",
+            "en": "Use the path."
+          }
+        },
+        {
+          "q": "Je fiets bij het station op de stoep zetten, niet in het rek.",
+          "options": [
+            "Nee — hij kan worden weggesleept",
+            "Ja, altijd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gebruik de stalling.",
+            "en": "Use the parking."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Je ___ je telefoon niet vasthouden. (11.5)",
+          "options": [
+            "mag",
+            "hoeft",
+            "moet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mag niet = not allowed.",
+            "en": "mag."
+          }
+        },
+        {
+          "q": "Als het donker is, ___ je je licht aan. (14.8)",
+          "options": [
+            "doe",
+            "je doet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord eerst.",
+            "en": "Verb first."
+          }
+        },
+        {
+          "q": "Mijn fiets is ___. (14.4: stelen)",
+          "options": [
+            "gestolen",
+            "gesteeld"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gestolen.",
+            "en": "stolen."
+          }
+        },
+        {
+          "q": "Fiets gestolen? Je doet aangifte … (15.10)",
+          "options": [
+            "online op politie.nl",
+            "bij 112"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "online.",
+            "en": "online."
+          }
+        },
+        {
+          "q": "een ___ lampje (rood) (16.8)",
+          "options": [
+            "rood",
+            "rode"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een + het-woord → geen -e.",
+            "en": "no -e."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Tell someone to turn on their light.",
+          "nl": "Doe je licht aan!"
+        },
+        {
+          "prompt": "Say you're turning left.",
+          "nl": "Ik sla linksaf."
+        },
+        {
+          "prompt": "Say you can't hold your phone on a bike.",
+          "nl": "Je mag je telefoon niet vasthouden op de fiets."
+        }
+      ]
+    }
+  ]
+}

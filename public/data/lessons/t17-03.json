@@ -1,0 +1,394 @@
+{
+  "id": "t17-03",
+  "number": "17.3",
+  "nl": "De kaart van Nederland",
+  "en": "The map: provinces, cities and water",
+  "goals": [
+    "Name the 12 provinces and some capitals",
+    "Use noord, oost, zuid, west and boven/onder on a map",
+    "Talk about where a city is"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de provincie",
+          "en": "the province",
+          "say": "duh proh-VIN-see"
+        },
+        {
+          "nl": "de hoofdstad",
+          "en": "the capital",
+          "say": "duh HOHFT-staht"
+        },
+        {
+          "nl": "het noorden · oosten · zuiden · westen",
+          "en": "the north · east · south · west",
+          "say": "ut NOHR-duh · OHS-tuh · ZOW-duh · VES-tuh"
+        },
+        {
+          "nl": "de kust",
+          "en": "the coast",
+          "say": "duh KUHST"
+        },
+        {
+          "nl": "de Noordzee",
+          "en": "the North Sea",
+          "say": "duh nohrt-ZAY"
+        },
+        {
+          "nl": "de rivier",
+          "en": "the river",
+          "say": "duh ree-VEER"
+        },
+        {
+          "nl": "het meer",
+          "en": "the lake",
+          "say": "ut MAYR"
+        },
+        {
+          "nl": "het eiland",
+          "en": "the island",
+          "say": "ut EI-lahnt"
+        },
+        {
+          "nl": "de grens",
+          "en": "the border",
+          "say": "duh KHRENS"
+        },
+        {
+          "nl": "de dijk",
+          "en": "the dike",
+          "say": "duh DEIK"
+        },
+        {
+          "nl": "liggen",
+          "en": "to be located",
+          "say": "LIKH-khuh"
+        },
+        {
+          "nl": "de regering",
+          "en": "the government",
+          "say": "duh ruh-KHAY-ring"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Twaalf provincies",
+      "en": "Twelve provinces",
+      "paragraphs": [
+        "The Netherlands has 12 provinces; between brackets is the capital of each province. Friesland is officially called Fryslân (Frisian is a second official language there).",
+        "Amsterdam is the capital of the country, but the government and parliament are in Den Haag (The Hague). Den Haag is also the capital of Zuid-Holland.",
+        "Water everywhere: the North Sea on the west and north coast, the Wadden Islands in the north, big rivers like the Rijn and Maas, and lakes like the IJsselmeer. Large parts of the country lie below sea level, protected by dikes and dunes.",
+        "Liggen for places (12.4): Groningen ligt in het noorden. Maastricht ligt in het zuiden, vlak bij de grens met België."
+      ],
+      "table": [
+        [
+          "noorden",
+          "oosten",
+          "westen",
+          "zuiden"
+        ],
+        [
+          "Groningen (Groningen)",
+          "Overijssel (Zwolle)",
+          "Noord-Holland (Haarlem)",
+          "Zeeland (Middelburg)"
+        ],
+        [
+          "Friesland (Leeuwarden)",
+          "Gelderland (Arnhem)",
+          "Zuid-Holland (Den Haag)",
+          "Noord-Brabant ('s-Hertogenbosch)"
+        ],
+        [
+          "Drenthe (Assen)",
+          "Flevoland (Lelystad)",
+          "Utrecht (Utrecht)",
+          "Limburg (Maastricht)"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Groningen ligt in het noorden.",
+          "en": "Groningen is in the north."
+        },
+        {
+          "nl": "Utrecht ligt in het midden van het land.",
+          "en": "Utrecht is in the middle of the country."
+        },
+        {
+          "nl": "De regering zit in Den Haag.",
+          "en": "The government is in The Hague."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Waar woon jij?",
+      "en": "Where do you live?",
+      "lines": [
+        {
+          "who": "Romy",
+          "nl": "Waar komen jullie vandaan in Amerika?",
+          "en": "Where are you from in America?"
+        },
+        {
+          "who": "Mike (vader van Taylor)",
+          "nl": "Uit Ohio, in het midden-westen. Het is bijna drie keer zo groot als Nederland!",
+          "en": "From Ohio, in the Midwest. It's almost three times the size of the Netherlands!"
+        },
+        {
+          "who": "Romy",
+          "nl": "En Taylor woont nu in Utrecht, in het midden. Morgen gaan jullie naar Groningen, toch?",
+          "en": "And Taylor now lives in Utrecht, in the middle. Tomorrow you're going to Groningen, right?"
+        },
+        {
+          "who": "Mike (vader van Taylor)",
+          "nl": "Ja, helemaal naar het noorden. En daarna naar Zeeland, aan de kust.",
+          "en": "Yes, all the way north. And after that to Zeeland, on the coast."
+        },
+        {
+          "who": "Romy",
+          "nl": "Dan zien jullie veel water. Zeeland heeft eilanden en grote dijken.",
+          "en": "Then you'll see a lot of water. Zeeland has islands and big dikes."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Groningen ligt in het zuiden.",
+          "a": false,
+          "en": "Groningen is in the south.",
+          "why": {
+            "nl": "Nee, in het noorden.",
+            "en": "No, north."
+          }
+        },
+        {
+          "q": "De hoofdstad van Limburg is Maastricht.",
+          "a": true,
+          "en": "Limburg's capital is Maastricht.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De regering zit in Amsterdam.",
+          "a": false,
+          "en": "The government is in Amsterdam.",
+          "why": {
+            "nl": "Nee, in Den Haag.",
+            "en": "No, The Hague."
+          }
+        },
+        {
+          "q": "Zeeland ligt aan de kust.",
+          "a": true,
+          "en": "Zeeland is on the coast.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Nederland heeft tien provincies.",
+          "a": false,
+          "en": "The Netherlands has ten provinces.",
+          "why": {
+            "nl": "Nee, twaalf.",
+            "en": "No, twelve."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke provincie of stad?",
+      "en": "Which province or city?",
+      "items": [
+        {
+          "q": "De hoofdstad van Friesland:",
+          "options": [
+            "Leeuwarden",
+            "Assen",
+            "Zwolle"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Leeuwarden.",
+            "en": "Leeuwarden."
+          }
+        },
+        {
+          "q": "Assen is de hoofdstad van …",
+          "options": [
+            "Drenthe",
+            "Groningen",
+            "Overijssel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Drenthe.",
+            "en": "Drenthe."
+          }
+        },
+        {
+          "q": "Arnhem ligt in …",
+          "options": [
+            "Gelderland",
+            "Utrecht",
+            "Limburg"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gelderland.",
+            "en": "Gelderland."
+          }
+        },
+        {
+          "q": "De hoofdstad van Nederland:",
+          "options": [
+            "Amsterdam",
+            "Den Haag",
+            "Rotterdam"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Amsterdam (regering in Den Haag).",
+            "en": "Amsterdam."
+          }
+        },
+        {
+          "q": "Een groot meer in Nederland:",
+          "options": [
+            "het IJsselmeer",
+            "de Noordzee",
+            "de Maas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "IJsselmeer.",
+            "en": "IJsselmeer."
+          }
+        },
+        {
+          "q": "De provincie met de hoofdstad Middelburg:",
+          "options": [
+            "Zeeland",
+            "Zuid-Holland",
+            "Noord-Brabant"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zeeland.",
+            "en": "Zeeland."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Groningen ___ in het noorden. (12.4)",
+          "options": [
+            "ligt",
+            "staat",
+            "zit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Plaatsen liggen.",
+            "en": "ligt."
+          }
+        },
+        {
+          "q": "Maastricht ligt ___ de grens. (12.8: near)",
+          "options": [
+            "bij",
+            "op",
+            "onder"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bij = near.",
+            "en": "bij."
+          }
+        },
+        {
+          "q": "Ohio is ___ dan Nederland. (13.11: groot)",
+          "options": [
+            "groter",
+            "grootst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "groter dan.",
+            "en": "groter."
+          }
+        },
+        {
+          "q": "Ik denk ___ Utrecht in het midden ligt. (16.5)",
+          "options": [
+            "dat",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat.",
+            "en": "dat."
+          }
+        },
+        {
+          "q": "Morgen ___ we naar Groningen. (11.2)",
+          "options": [
+            "gaan",
+            "we gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Werkwoord op plaats 2.",
+            "en": "Verb second."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say in which province you live.",
+          "nl": "Ik woon in de provincie …"
+        },
+        {
+          "prompt": "Say where Groningen is.",
+          "nl": "Groningen ligt in het noorden."
+        },
+        {
+          "prompt": "Name the capital of Utrecht province.",
+          "nl": "De hoofdstad van Utrecht is Utrecht."
+        }
+      ]
+    }
+  ]
+}

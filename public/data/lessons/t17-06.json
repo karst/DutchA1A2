@@ -1,0 +1,337 @@
+{
+  "id": "t17-06",
+  "number": "17.6",
+  "nl": "Een dagje uit",
+  "en": "A day out: museums, beaches and tickets",
+  "goals": [
+    "Buy tickets and ask about opening hours and discounts",
+    "Talk about what you did on a day out (perfect and past)",
+    "Make plans with friends"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het dagje uit",
+          "en": "the day out",
+          "say": "ut DAHKH-yuh OWT"
+        },
+        {
+          "nl": "het museum",
+          "en": "the museum",
+          "say": "ut muu-ZAY-uhm"
+        },
+        {
+          "nl": "het kaartje",
+          "en": "the ticket",
+          "say": "ut KAAHRT-yuh"
+        },
+        {
+          "nl": "online reserveren",
+          "en": "to book online",
+          "say": "ON-lain ray-zer-VAY-ruh"
+        },
+        {
+          "nl": "het tijdslot",
+          "en": "the time slot",
+          "say": "ut TEITS-lot"
+        },
+        {
+          "nl": "de korting",
+          "en": "the discount",
+          "say": "duh KOR-ting"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "the guided tour",
+          "say": "duh RONT-ley-ding"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "the exhibition",
+          "say": "duh ten-TOHN-stel-ling"
+        },
+        {
+          "nl": "het strand",
+          "en": "the beach",
+          "say": "ut STRAHNT"
+        },
+        {
+          "nl": "de duinen",
+          "en": "the dunes",
+          "say": "duh DOW-nuh"
+        },
+        {
+          "nl": "het bos",
+          "en": "the forest",
+          "say": "ut BOS"
+        },
+        {
+          "nl": "de openingstijden",
+          "en": "the opening hours",
+          "say": "duh OH-puh-nings-tei-duh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Uitstapjes",
+      "en": "Outings",
+      "paragraphs": [
+        "Popular days out: a museum, the beach and dunes, a forest walk, a city with old canals, a zoo or theme park. Many big museums want you to book a ticket with a tijdslot (time slot) online in advance.",
+        "Discounts: many museums are free with a museum card, and children often pay less. Prices and cards change — check the website.",
+        "Opening hours: many museums are closed on Monday. Check before you go!",
+        "Telling about it afterwards (13.5, 15.8): Zaterdag zijn we naar het strand gegaan. We hebben gewandeld in de duinen. Het was heerlijk!"
+      ],
+      "examples": [
+        {
+          "nl": "Twee kaartjes voor twee uur, alstublieft.",
+          "en": "Two tickets for two o'clock, please."
+        },
+        {
+          "nl": "Is er korting voor kinderen?",
+          "en": "Is there a discount for children?"
+        },
+        {
+          "nl": "Is het museum op maandag open?",
+          "en": "Is the museum open on Monday?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een appje na het weekend",
+      "en": "A message after the weekend",
+      "lines": [
+        {
+          "nl": "Hoi Priya! We hebben zaterdag een heerlijk dagje uit gehad.",
+          "en": "Hi Priya! We had a lovely day out on Saturday."
+        },
+        {
+          "nl": "'s Ochtends zijn we naar het Rijksmuseum gegaan. We hadden online kaartjes gekocht met een tijdslot van tien uur.",
+          "en": "In the morning we went to the Rijksmuseum. We'd bought tickets online with a ten o'clock time slot."
+        },
+        {
+          "nl": "Mijn vader wilde alleen de Nachtwacht zien, haha. Mijn moeder deed een rondleiding.",
+          "en": "My dad only wanted to see the Night Watch, haha. My mom took a guided tour."
+        },
+        {
+          "nl": "'s Middags namen we de trein naar Zandvoort. We wandelden over het strand en aten patat.",
+          "en": "In the afternoon we took the train to Zandvoort. We walked on the beach and ate fries."
+        },
+        {
+          "nl": "Het was koud en het waaide, maar mijn ouders vonden het geweldig!",
+          "en": "It was cold and windy, but my parents loved it!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Ze gingen zondag naar het museum.",
+          "a": false,
+          "en": "They went to the museum on Sunday.",
+          "why": {
+            "nl": "Nee, zaterdag.",
+            "en": "No, Saturday."
+          }
+        },
+        {
+          "q": "Ze hadden de kaartjes online gekocht.",
+          "a": true,
+          "en": "They'd bought the tickets online.",
+          "why": {
+            "nl": "Ja, met een tijdslot.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De moeder deed een rondleiding.",
+          "a": true,
+          "en": "The mother took a guided tour.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "'s Middags gingen ze naar het bos.",
+          "a": false,
+          "en": "In the afternoon they went to the forest.",
+          "why": {
+            "nl": "Nee, naar het strand in Zandvoort.",
+            "en": "No, the beach."
+          }
+        },
+        {
+          "q": "Het was warm.",
+          "a": false,
+          "en": "It was warm.",
+          "why": {
+            "nl": "Nee, koud en het waaide.",
+            "en": "No, cold and windy."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je wilt weten of kinderen minder betalen.",
+          "options": [
+            "Is er korting voor kinderen?",
+            "Waar is het strand?",
+            "Hoe laat is het?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "korting.",
+            "en": "discount."
+          }
+        },
+        {
+          "q": "Je wilt weten of het museum maandag open is.",
+          "options": [
+            "Is het museum op maandag open?",
+            "Is het museum groot?",
+            "Wat kost een kaartje?"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "openingstijden.",
+            "en": "opening hours."
+          }
+        },
+        {
+          "q": "Een tocht met een gids:",
+          "options": [
+            "een rondleiding",
+            "een tentoonstelling",
+            "een tijdslot"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "rondleiding.",
+            "en": "guided tour."
+          }
+        },
+        {
+          "q": "Je vertelt over zaterdag:",
+          "options": [
+            "We zijn naar het strand gegaan.",
+            "We gaan naar het strand.",
+            "We gaan morgen."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Verleden: zijn … gegaan.",
+            "en": "Past."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "We ___ over het strand. (15.5: wandelen)",
+          "options": [
+            "wandelden",
+            "wandelten",
+            "gewandeld"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "l → -den.",
+            "en": "wandelden."
+          }
+        },
+        {
+          "q": "We ___ patat. (15.8: eten)",
+          "options": [
+            "aten",
+            "eten gehad",
+            "eetten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eten → aten.",
+            "en": "aten."
+          }
+        },
+        {
+          "q": "'s Ochtends = … (4.3)",
+          "options": [
+            "in the morning",
+            "in the evening",
+            "at night"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'s ochtends.",
+            "en": "morning."
+          }
+        },
+        {
+          "q": "We ___ online kaartjes gekocht. (14.4)",
+          "options": [
+            "hadden",
+            "waren"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kopen → hebben (hier: hadden).",
+            "en": "hadden."
+          }
+        },
+        {
+          "q": "Ik vind het strand ___ dan het museum. (13.11: leuk)",
+          "options": [
+            "leuker",
+            "leukst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er.",
+            "en": "leuker."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask for two tickets for two o'clock.",
+          "nl": "Twee kaartjes voor twee uur, alstublieft."
+        },
+        {
+          "prompt": "Say what you did last weekend.",
+          "nl": "Vorig weekend zijn we naar … gegaan."
+        },
+        {
+          "prompt": "Suggest a day out to a friend.",
+          "nl": "Zullen we zaterdag naar het strand gaan?"
+        }
+      ]
+    }
+  ]
+}

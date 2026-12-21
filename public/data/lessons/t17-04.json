@@ -1,0 +1,368 @@
+{
+  "id": "t17-04",
+  "number": "17.4",
+  "nl": "Net zo groot als",
+  "en": "Comparing: zo … als, meer/minder … dan, -er/-st (review)",
+  "goals": [
+    "Say two things are equal: (net) zo … als",
+    "Use meer/minder + noun + dan",
+    "Review -er/het -st (13.11) with places and travel"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Vergelijken",
+      "en": "Comparing",
+      "paragraphs": [
+        "Equal: (net) zo + adjective + als. Not equal: niet zo … als. Careful: English 'than' = dan, but 'as' = als. Many Dutch people mix these up too!",
+        "With nouns: meer (more) / minder (less, fewer) + noun + dan: Groningen heeft minder inwoners dan Rotterdam.",
+        "Review 13.11: -er (sneller), het -st (het snelst), goed–beter–best, veel–meer–meest. Before a noun the superlative gets -e: de mooiste stad, het grootste eiland.",
+        "Also handy: twee keer zo groot als = twice as big as."
+      ],
+      "table": [
+        [
+          "",
+          "Nederlands",
+          "Engels"
+        ],
+        [
+          "gelijk",
+          "Utrecht is (net) zo mooi als Groningen.",
+          "as beautiful as"
+        ],
+        [
+          "niet gelijk",
+          "De bus is niet zo snel als de trein.",
+          "not as fast as"
+        ],
+        [
+          "meer / minder",
+          "Amsterdam heeft meer toeristen dan Assen.",
+          "more … than"
+        ],
+        [
+          "-er … dan",
+          "De trein is sneller dan de bus.",
+          "faster than"
+        ],
+        [
+          "het -st",
+          "Friesland is de grootste provincie.",
+          "the biggest"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Rotterdam is bijna net zo groot als Amsterdam.",
+          "en": "Rotterdam is almost as big as Amsterdam."
+        },
+        {
+          "nl": "Met de fiets ben je er sneller dan met de auto.",
+          "en": "By bike you get there faster than by car."
+        },
+        {
+          "nl": "Dit is de mooiste dag van de vakantie.",
+          "en": "This is the best day of the vacation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Vergelijken op vakantie",
+      "en": "Comparing on vacation",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Wat vind je mooier, Groningen of Utrecht?",
+          "en": "Which do you think is nicer, Groningen or Utrecht?"
+        },
+        {
+          "who": "Linda",
+          "nl": "Moeilijk! Groningen is net zo gezellig als Utrecht, maar het is minder druk.",
+          "en": "Hard to say! Groningen is just as cozy as Utrecht, but it's less busy."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En Zeeland?",
+          "en": "And Zeeland?"
+        },
+        {
+          "who": "Linda",
+          "nl": "Daar was het strand het mooist. Maar het waaide harder dan in Ohio!",
+          "en": "The beach was the nicest there. But it was windier than in Ohio!"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, Nederland is niet zo warm als Amerika in de zomer.",
+          "en": "Yes, the Netherlands isn't as warm as America in summer."
+        },
+        {
+          "who": "Mike",
+          "nl": "Maar de treinen zijn veel beter. En je hebt hier minder vaak een auto nodig.",
+          "en": "But the trains are much better. And here you need a car less often."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Linda vindt Groningen net zo gezellig als Utrecht.",
+          "a": true,
+          "en": "Linda finds Groningen as cozy as Utrecht.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Groningen is drukker dan Utrecht.",
+          "a": false,
+          "en": "Groningen is busier than Utrecht.",
+          "why": {
+            "nl": "Nee, minder druk.",
+            "en": "No, less busy."
+          }
+        },
+        {
+          "q": "In Zeeland was het strand het mooist.",
+          "a": true,
+          "en": "In Zeeland the beach was nicest.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Mike vindt de treinen slechter dan in Amerika.",
+          "a": false,
+          "en": "Mike finds the trains worse than in America.",
+          "why": {
+            "nl": "Nee, veel beter.",
+            "en": "No, much better."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "De trein is sneller ___ de bus.",
+          "options": [
+            "dan",
+            "als",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "than → dan."
+          }
+        },
+        {
+          "q": "Assen is niet zo groot ___ Groningen.",
+          "options": [
+            "als",
+            "dan",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zo … als.",
+            "en": "as → als."
+          }
+        },
+        {
+          "q": "Amsterdam heeft ___ toeristen dan Assen.",
+          "options": [
+            "meer",
+            "meest",
+            "veeler"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meer + zelfstandig naamwoord.",
+            "en": "meer."
+          }
+        },
+        {
+          "q": "Friesland is de ___ provincie. (groot)",
+          "options": [
+            "grootste",
+            "groter",
+            "grootst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de + -ste voor een zelfstandig naamwoord.",
+            "en": "grootste."
+          }
+        },
+        {
+          "q": "Ik fiets ___ dan vroeger. (veel)",
+          "options": [
+            "meer",
+            "meest",
+            "veel"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "veel → meer.",
+            "en": "meer."
+          }
+        },
+        {
+          "q": "Vandaag is het net zo koud ___ gisteren.",
+          "options": [
+            "als",
+            "dan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zo … als.",
+            "en": "als."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "Utrecht",
+            "is",
+            "net",
+            "zo",
+            "mooi",
+            "als",
+            "Groningen"
+          ],
+          "a": [
+            "Utrecht is net zo mooi als Groningen."
+          ],
+          "en": "Utrecht is just as beautiful as Groningen."
+        },
+        {
+          "words": [
+            "de",
+            "trein",
+            "is",
+            "sneller",
+            "dan",
+            "de",
+            "bus"
+          ],
+          "a": [
+            "De trein is sneller dan de bus."
+          ],
+          "en": "The train is faster than the bus."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "goed → beter → … (13.11)",
+          "options": [
+            "best",
+            "goedst",
+            "meest goed"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "best.",
+            "en": "best."
+          }
+        },
+        {
+          "q": "Het ___ harder dan in Ohio. (15.8: waaien)",
+          "options": [
+            "waaide",
+            "woei",
+            "beide goed"
+          ],
+          "a": 2,
+          "why": {
+            "nl": "Allebei goed: waaide en woei.",
+            "en": "Both are used."
+          }
+        },
+        {
+          "q": "het ___ eiland (groot, superlatief) (16.8)",
+          "options": [
+            "grootste",
+            "grootst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Voor een zelfstandig naamwoord: -e.",
+            "en": "-ste."
+          }
+        },
+        {
+          "q": "Wat vind je mooier, Groningen ___ Utrecht? (14.6: or)",
+          "options": [
+            "of",
+            "als",
+            "dan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "of = or.",
+            "en": "or."
+          }
+        },
+        {
+          "q": "Groningen ligt in het … (17.3)",
+          "options": [
+            "noorden",
+            "zuiden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "noorden.",
+            "en": "north."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Compare two cities with zo … als.",
+          "nl": "… is net zo mooi als …"
+        },
+        {
+          "prompt": "Say the train is faster than the bus.",
+          "nl": "De trein is sneller dan de bus."
+        },
+        {
+          "prompt": "Name the most beautiful place you've seen in the Netherlands.",
+          "nl": "De mooiste plek was …"
+        }
+      ]
+    }
+  ]
+}

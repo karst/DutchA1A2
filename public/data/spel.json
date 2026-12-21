@@ -2542,6 +2542,77 @@
       "nl": "gestudeerd",
       "en": "studied",
       "lesson": "t16-10"
+    },
+    {
+      "nl": "vergeet",
+      "en": "forget",
+      "lesson": "t17-01"
+    },
+    {
+      "nl": "checken",
+      "en": "check",
+      "lesson": "t17-01",
+      "gloss": "check (in/out)"
+    },
+    {
+      "nl": "licht",
+      "en": "light",
+      "lesson": "t17-02"
+    },
+    {
+      "nl": "Groningen",
+      "en": "Groningen",
+      "lesson": "t17-03",
+      "cats": [
+        "place"
+      ]
+    },
+    {
+      "nl": "noorden",
+      "en": "north",
+      "lesson": "t17-03"
+    },
+    {
+      "nl": "sneller",
+      "en": "faster",
+      "lesson": "t17-04"
+    },
+    {
+      "nl": "waait",
+      "en": "is windy",
+      "lesson": "t17-05",
+      "gloss": "blows (wind)"
+    },
+    {
+      "nl": "we",
+      "en": "we",
+      "lesson": "t17-07"
+    },
+    {
+      "nl": "zullen",
+      "en": "shall",
+      "lesson": "t17-07"
+    },
+    {
+      "nl": "zal",
+      "en": "will",
+      "lesson": "t17-07",
+      "gloss": "shall / will"
+    },
+    {
+      "nl": "bellen",
+      "en": "call",
+      "lesson": "t17-07"
+    },
+    {
+      "nl": "ontbijt",
+      "en": "breakfast",
+      "lesson": "t17-09"
+    },
+    {
+      "nl": "inbegrepen",
+      "en": "included",
+      "lesson": "t17-09"
     }
   ],
   "templates": [
@@ -4405,6 +4476,79 @@
       "en": "I studied in America.",
       "alt": [
         "I have studied in America."
+      ]
+    },
+    {
+      "nl": "Vergeet niet uit te checken.",
+      "en": "Don't forget to check out.",
+      "alt": [
+        "Do not forget to check out."
+      ]
+    },
+    {
+      "nl": "Doe je licht aan.",
+      "en": "Turn your light on.",
+      "alt": [
+        "Turn on your light.",
+        "Put your light on."
+      ]
+    },
+    {
+      "nl": "Groningen ligt in het noorden.",
+      "en": "Groningen is in the north.",
+      "alt": [
+        "Groningen lies in the north."
+      ]
+    },
+    {
+      "nl": "De trein is sneller dan de bus.",
+      "en": "The train is faster than the bus.",
+      "alt": []
+    },
+    {
+      "nl": "Het regent en het waait.",
+      "en": "It is raining and it is windy.",
+      "alt": [
+        "It's raining and windy.",
+        "It rains and it is windy."
+      ]
+    },
+    {
+      "nl": "Zullen we naar het strand gaan?",
+      "en": "Shall we go to the beach?",
+      "alt": [
+        "Should we go to the beach?"
+      ]
+    },
+    {
+      "nl": "Ik zal je morgen bellen.",
+      "en": "I will call you tomorrow.",
+      "alt": [
+        "I'll call you tomorrow."
+      ]
+    },
+    {
+      "nl": "Ik woon hier al twee jaar.",
+      "en": "I have lived here for two years.",
+      "alt": [
+        "I've lived here for two years.",
+        "I have been living here for two years."
+      ],
+      "note": "Dutch uses the present tense + al: ik woon hier al … = I have lived here for …"
+    },
+    {
+      "nl": "Er staat een file.",
+      "en": "There is a traffic jam.",
+      "alt": [
+        "There's a traffic jam."
+      ],
+      "note": "Literally: there stands a traffic jam."
+    },
+    {
+      "nl": "Is het ontbijt inbegrepen?",
+      "en": "Is breakfast included?",
+      "alt": [
+        "Is the breakfast included?"
       ]
     }
   ],
