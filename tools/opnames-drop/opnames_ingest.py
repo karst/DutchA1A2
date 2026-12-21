@@ -16,6 +16,9 @@ def cli(argv):
     ap = argparse.ArgumentParser(prog="opnames_ingest.py --cli")
     ap.add_argument("zip"); ap.add_argument("--repo"); ap.add_argument("--config")
     a = ap.parse_args(argv)
+    for stream in (sys.stdout, sys.stderr):    # a Windows console/pipe may be cp1252: never crash on "→" or "—"
+        if stream is not None and hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     cfg = config.load(a.config)
     if a.repo:
         cfg["repo"] = a.repo

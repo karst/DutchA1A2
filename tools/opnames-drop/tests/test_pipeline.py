@@ -80,6 +80,9 @@ def run(c, z):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):    # Windows console may be cp1252: print "→" without crashing
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     ff = runtime.find_ffmpeg(config.load().get("ffmpeg", "") if os.path.exists(config.config_path()) else "") \
         or runtime.find_ffmpeg(os.path.join(APP, "vendor", "ffmpeg.exe"))
     if not ff:
@@ -92,8 +95,9 @@ def main():
 
         # 1 — identical to import_studio.py (it measures the site median; give the app exactly those numbers)
         ref_out = os.path.join(tmp, "ref")
+        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")    # Windows pipes default to cp1252 (no "→")
         r = subprocess.run([sys.executable, os.path.join(REPO, "tools", "audio", "import_studio.py"), z, "--out", ref_out],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
         assert r.returncode == 0, r.stderr
         targets = {v: I.site_reference(v)["loud"] for v in ("native", "accent")}
         for workers in (1, 2):
