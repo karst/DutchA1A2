@@ -1893,6 +1893,16 @@
    "by": "measure",
    "date": "2026-12-15"
   },
+  "station/0.nl.mp3": {
+   "hash": "f6217588f7de",
+   "dur": 0.64,
+   "loud": -20.82,
+   "floor": -57.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-15"
+  },
   "station/a.nl.mp3": {
    "hash": "ddba02a02b43",
    "dur": 0.44,
@@ -2768,16 +2778,6 @@
    "loud": -20.67,
    "floor": -55.4,
    "dloud": -0.2,
-   "status": "ok-auto",
-   "by": "measure",
-   "date": "2026-12-15"
-  },
-  "station/0.nl.mp3": {
-   "hash": "f6217588f7de",
-   "dur": 0.64,
-   "loud": -20.82,
-   "floor": -57.7,
-   "dloud": -0.4,
    "status": "ok-auto",
    "by": "measure",
    "date": "2026-12-15"
@@ -8864,6 +8864,26 @@
    "by": "measure",
    "date": "2026-12-16"
   },
+  "t2-02/0.mp3": {
+   "hash": "a1cf504a3c33",
+   "dur": 0.62,
+   "loud": -21.0,
+   "floor": -56.8,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-17"
+  },
+  "t2-02/0.nl.mp3": {
+   "hash": "6b294cfa7eb0",
+   "dur": 0.56,
+   "loud": -20.8,
+   "floor": -54.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-17"
+  },
   "t2-02/acht.mp3": {
    "hash": "6e996922eb00",
    "dur": 0.67,
@@ -9180,26 +9200,6 @@
    "loud": -20.86,
    "floor": -57.3,
    "dloud": -0.4,
-   "status": "ok-auto",
-   "by": "measure",
-   "date": "2026-12-17"
-  },
-  "t2-02/0.mp3": {
-   "hash": "a1cf504a3c33",
-   "dur": 0.62,
-   "loud": -21.0,
-   "floor": -56.8,
-   "dloud": -0.0,
-   "status": "ok-auto",
-   "by": "measure",
-   "date": "2026-12-17"
-  },
-  "t2-02/0.nl.mp3": {
-   "hash": "6b294cfa7eb0",
-   "dur": 0.56,
-   "loud": -20.8,
-   "floor": -54.7,
-   "dloud": -0.3,
    "status": "ok-auto",
    "by": "measure",
    "date": "2026-12-17"
@@ -17519,6 +17519,4338 @@
    "by": "measure",
    "date": "2026-12-17"
   },
+  "t4-01/boodschappen-doen.nl.mp3": {
+   "hash": "37f24b0f6283",
+   "dur": 1.34,
+   "loud": -20.78,
+   "floor": -52.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/daar-koopt-ze-groenten-en-appels.nl.mp3": {
+   "hash": "b2993293f05a",
+   "dur": 2.32,
+   "loud": -20.55,
+   "floor": -57.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/dan-gaat-ze-naar-de-bakker-ze-koopt-een-bruin-brood.nl.mp3": {
+   "hash": "9012b7c6a691",
+   "dur": 3.78,
+   "loud": -20.46,
+   "floor": -58.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-appel-de-appels.nl.mp3": {
+   "hash": "4156dc2f18a6",
+   "dur": 1.67,
+   "loud": -20.55,
+   "floor": -57.9,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-bakker.nl.mp3": {
+   "hash": "70e02e20e6ad",
+   "dur": 0.77,
+   "loud": -20.66,
+   "floor": -59.5,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-boodschappen.nl.mp3": {
+   "hash": "16c5b78b22c0",
+   "dur": 1.27,
+   "loud": -20.87,
+   "floor": -58.5,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-boter.nl.mp3": {
+   "hash": "6627b99dcdf5",
+   "dur": 0.86,
+   "loud": -20.78,
+   "floor": -63.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-groente-de-groenten.nl.mp3": {
+   "hash": "86b2d5af353c",
+   "dur": 1.83,
+   "loud": -20.31,
+   "floor": -53.8,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-markt.nl.mp3": {
+   "hash": "3f1202f778db",
+   "dur": 0.9,
+   "loud": -21.21,
+   "floor": -56.2,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-slager.nl.mp3": {
+   "hash": "7850f8989b40",
+   "dur": 1.0,
+   "loud": -21.07,
+   "floor": -49.3,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-suiker.nl.mp3": {
+   "hash": "9cb2bf46f336",
+   "dur": 0.97,
+   "loud": -20.38,
+   "floor": -56.2,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-supermarkt.nl.mp3": {
+   "hash": "cb95f7bebe31",
+   "dur": 1.28,
+   "loud": -20.69,
+   "floor": -49.8,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/de-winkel.nl.mp3": {
+   "hash": "cbf788fdd394",
+   "dur": 0.83,
+   "loud": -20.63,
+   "floor": -53.4,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/eerst-gaat-ze-naar-de-markt.nl.mp3": {
+   "hash": "5663857c248c",
+   "dur": 1.54,
+   "loud": -20.62,
+   "floor": -54.4,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/eerst.nl.mp3": {
+   "hash": "390f22233750",
+   "dur": 0.58,
+   "loud": -20.92,
+   "floor": -56.4,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/esra-koopt-appels-op-de-markt.nl.mp3": {
+   "hash": "b5955d79a41a",
+   "dur": 2.11,
+   "loud": -20.1,
+   "floor": -54.1,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/haar-tas-is-nu-heel-zwaar.nl.mp3": {
+   "hash": "80b5354098d4",
+   "dur": 2.19,
+   "loud": -20.77,
+   "floor": -58.4,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/het-brood.nl.mp3": {
+   "hash": "01e0faf0044f",
+   "dur": 0.81,
+   "loud": -20.84,
+   "floor": -56.1,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/het-is-zaterdag-esra-doet-boodschappen.nl.mp3": {
+   "hash": "453a36ca4fe1",
+   "dur": 3.15,
+   "loud": -19.87,
+   "floor": -58.1,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/het-vlees.nl.mp3": {
+   "hash": "13368647b6cf",
+   "dur": 0.87,
+   "loud": -20.77,
+   "floor": -58.0,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/hij-doet-boodschappen-in-de-supermarkt.nl.mp3": {
+   "hash": "c627243b8f48",
+   "dur": 2.07,
+   "loud": -20.57,
+   "floor": -51.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/hij-doet-boodschappen-op-zaterdag.nl.mp3": {
+   "hash": "f6d0b21f9fcb",
+   "dur": 2.28,
+   "loud": -21.07,
+   "floor": -52.9,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/ik-koop-brood-bij-de-bakker.nl.mp3": {
+   "hash": "a56126ef55d2",
+   "dur": 1.86,
+   "loud": -20.82,
+   "floor": -56.5,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/ik-koop-een-brood.nl.mp3": {
+   "hash": "25c0c9490c0d",
+   "dur": 1.38,
+   "loud": -20.98,
+   "floor": -57.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/in-de-supermarkt-koopt-ze-boter-suiker-en-koffie.nl.mp3": {
+   "hash": "3af953677f62",
+   "dur": 3.55,
+   "loud": -20.34,
+   "floor": -55.5,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/koop-jij-vlees-bij-de-slager.nl.mp3": {
+   "hash": "a50cc7c75722",
+   "dur": 1.75,
+   "loud": -20.94,
+   "floor": -57.0,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/kopen-ik-koop.nl.mp3": {
+   "hash": "2b72107ae39e",
+   "dur": 1.81,
+   "loud": -20.33,
+   "floor": -57.7,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/mijn-ouders-kopen-alles-in-de-supermarkt.nl.mp3": {
+   "hash": "4e15a922f820",
+   "dur": 2.59,
+   "loud": -20.59,
+   "floor": -55.9,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/naar-de-slager-gaat-ze-niet-esra-eet-geen-vlees.nl.mp3": {
+   "hash": "4a6c91c22be5",
+   "dur": 3.53,
+   "loud": -19.97,
+   "floor": -58.7,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/waar-koop-jij-vlees.nl.mp3": {
+   "hash": "540c0f9451f0",
+   "dur": 1.39,
+   "loud": -20.87,
+   "floor": -60.0,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/wij-doen-boodschappen-op-zaterdag.nl.mp3": {
+   "hash": "8ed131ed22fa",
+   "dur": 2.11,
+   "loud": -20.22,
+   "floor": -55.6,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/wij-doen-boodschappen.nl.mp3": {
+   "hash": "c324565cc354",
+   "dur": 1.81,
+   "loud": -20.88,
+   "floor": -59.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-01/wij-kopen-groenten-op-de-markt.nl.mp3": {
+   "hash": "8a6e56f738cf",
+   "dur": 2.14,
+   "loud": -20.84,
+   "floor": -55.3,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/de-fiets-staat-in-de-schuur.nl.mp3": {
+   "hash": "1b971de17ac7",
+   "dur": 1.53,
+   "loud": -20.85,
+   "floor": -53.9,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/de-stad.nl.mp3": {
+   "hash": "d1155bf398f1",
+   "dur": 0.95,
+   "loud": -20.04,
+   "floor": -58.3,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/en-bas-en-floor.nl.mp3": {
+   "hash": "bae68201efba",
+   "dur": 1.08,
+   "loud": -20.41,
+   "floor": -58.9,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ga-jij-ook-naar-huis.nl.mp3": {
+   "hash": "e7af16c969e7",
+   "dur": 1.65,
+   "loud": -20.62,
+   "floor": -58.0,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/gaan-ik-ga.nl.mp3": {
+   "hash": "e1504626e2ec",
+   "dur": 1.6,
+   "loud": -20.43,
+   "floor": -60.4,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/hij-komt-uit-ierland.nl.mp3": {
+   "hash": "ca23a3dd5d11",
+   "dur": 1.36,
+   "loud": -20.42,
+   "floor": -59.1,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/hoi-teun-ik-ga-zaterdag-naar-de-markt-in-de-stad-kom-je-ook.nl.mp3": {
+   "hash": "ff7c9076add8",
+   "dur": 3.81,
+   "loud": -21.06,
+   "floor": -59.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ik-ga-naar-de-slager.nl.mp3": {
+   "hash": "7352735f2df1",
+   "dur": 1.29,
+   "loud": -21.18,
+   "floor": -60.4,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ik-ga-naar-huis.nl.mp3": {
+   "hash": "7d24bcccf8de",
+   "dur": 1.25,
+   "loud": -20.56,
+   "floor": -59.4,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ik-kom-uit-amerika.nl.mp3": {
+   "hash": "d2cbd1c50a7e",
+   "dur": 1.72,
+   "loud": -20.53,
+   "floor": -51.9,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ik-kom-uit-de-verenigde-staten.nl.mp3": {
+   "hash": "f1aac113f027",
+   "dur": 2.14,
+   "loud": -20.27,
+   "floor": -51.7,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/ja-leuk-gaat-isa-ook-mee.nl.mp3": {
+   "hash": "9a3bb11389ee",
+   "dur": 2.41,
+   "loud": -20.44,
+   "floor": -60.0,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/jullie-gaan-naar-de-stad.nl.mp3": {
+   "hash": "90683e0106b5",
+   "dur": 1.42,
+   "loud": -20.83,
+   "floor": -56.4,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/kom-je-ook.nl.mp3": {
+   "hash": "7e18f519c31b",
+   "dur": 0.87,
+   "loud": -20.95,
+   "floor": -56.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/kom-jij-ook.nl.mp3": {
+   "hash": "98c8ea32499b",
+   "dur": 0.91,
+   "loud": -21.23,
+   "floor": -60.1,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/komen-ik-kom.nl.mp3": {
+   "hash": "1330a2d58a18",
+   "dur": 1.42,
+   "loud": -20.37,
+   "floor": -59.0,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/mijn-buren-komen-zaterdag-eten.nl.mp3": {
+   "hash": "de2e350ae566",
+   "dur": 2.33,
+   "loud": -20.74,
+   "floor": -50.3,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/naar-huis.nl.mp3": {
+   "hash": "0a24d1895386",
+   "dur": 1.1,
+   "loud": -20.75,
+   "floor": -62.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/naar.nl.mp3": {
+   "hash": "656e9d740555",
+   "dur": 0.68,
+   "loud": -20.85,
+   "floor": -59.5,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/nee-isa-gaat-naar-haar-oma-haar-ouders-komen-ook.nl.mp3": {
+   "hash": "1c3040b5788d",
+   "dur": 3.59,
+   "loud": -20.84,
+   "floor": -60.9,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/oke-ik-kom-om-tien-uur-naar-jouw-huis.nl.mp3": {
+   "hash": "e6cf72d984ad",
+   "dur": 2.62,
+   "loud": -21.02,
+   "floor": -63.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/staan-ik-sta.nl.mp3": {
+   "hash": "500e96b157d2",
+   "dur": 1.55,
+   "loud": -20.93,
+   "floor": -61.3,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/super-tot-zaterdag.nl.mp3": {
+   "hash": "9391451ab239",
+   "dur": 1.79,
+   "loud": -21.07,
+   "floor": -64.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/tot-zaterdag.nl.mp3": {
+   "hash": "e87b3873d9d1",
+   "dur": 1.14,
+   "loud": -20.51,
+   "floor": -61.4,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/wij-gaan-naar-de-markt.nl.mp3": {
+   "hash": "0ee2fe4186ef",
+   "dur": 1.61,
+   "loud": -20.96,
+   "floor": -57.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/wij-gaan-zaterdag-naar-de-markt.nl.mp3": {
+   "hash": "686b0a202377",
+   "dur": 2.13,
+   "loud": -20.84,
+   "floor": -57.7,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/wij-komen-morgen-niet.nl.mp3": {
+   "hash": "7e3a41511548",
+   "dur": 1.29,
+   "loud": -19.78,
+   "floor": -59.8,
+   "dloud": 1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-02/zij-komen-niet-ze-gaan-zwemmen.nl.mp3": {
+   "hash": "01464d7921d5",
+   "dur": 2.01,
+   "loud": -21.15,
+   "floor": -59.2,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/dan.nl.mp3": {
+   "hash": "c806385ab9c2",
+   "dur": 0.7,
+   "loud": -21.23,
+   "floor": -66.4,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/de-aardappel-de-aardappels.nl.mp3": {
+   "hash": "a62c6432518e",
+   "dur": 2.98,
+   "loud": -19.46,
+   "floor": -61.2,
+   "dloud": 1.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/de-hagelslag.nl.mp3": {
+   "hash": "76b63a2df1c4",
+   "dur": 1.27,
+   "loud": -20.63,
+   "floor": -52.2,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/de-lunch.nl.mp3": {
+   "hash": "b2a0ef582818",
+   "dur": 0.95,
+   "loud": -20.79,
+   "floor": -56.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/de-wijn.nl.mp3": {
+   "hash": "e84630d15601",
+   "dur": 0.95,
+   "loud": -21.01,
+   "floor": -59.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/drinken-ik-drink.nl.mp3": {
+   "hash": "9da12cec79dd",
+   "dur": 1.72,
+   "loud": -20.05,
+   "floor": -59.4,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/eten-ik-eet.nl.mp3": {
+   "hash": "8d0a8a627073",
+   "dur": 1.65,
+   "loud": -20.5,
+   "floor": -58.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/eten-jullie-samen.nl.mp3": {
+   "hash": "8495dc3b603f",
+   "dur": 1.31,
+   "loud": -21.13,
+   "floor": -53.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/het-avondeten.nl.mp3": {
+   "hash": "7023ed404a20",
+   "dur": 1.53,
+   "loud": -21.11,
+   "floor": -58.8,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/het-ontbijt.nl.mp3": {
+   "hash": "fd5f03be05c8",
+   "dur": 1.04,
+   "loud": -20.06,
+   "floor": -57.9,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/hij-drinkt-dan-een-kopje-thee.nl.mp3": {
+   "hash": "0f38f38e7900",
+   "dur": 1.62,
+   "loud": -20.37,
+   "floor": -48.9,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/hij-drinkt-water-of-een-glas-wijn.nl.mp3": {
+   "hash": "027e29240571",
+   "dur": 3.14,
+   "loud": -19.88,
+   "floor": -60.6,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/hij-eet-aardappels-groente-en-vis.nl.mp3": {
+   "hash": "4326ef6ae6b3",
+   "dur": 2.4,
+   "loud": -20.47,
+   "floor": -49.2,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/hij-eet-brood-met-kaas-van-huis.nl.mp3": {
+   "hash": "59c9f324eaff",
+   "dur": 2.25,
+   "loud": -20.15,
+   "floor": -56.9,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/hij-eet-s-middags-op-zijn-werk.nl.mp3": {
+   "hash": "323c15719c51",
+   "dur": 1.95,
+   "loud": -20.67,
+   "floor": -48.8,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/ik-drink-koffie-of-thee.nl.mp3": {
+   "hash": "452a3dc32c58",
+   "dur": 1.55,
+   "loud": -20.7,
+   "floor": -50.7,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/ik-drink-thee-of-koffie.nl.mp3": {
+   "hash": "b0c159c9ec7c",
+   "dur": 1.72,
+   "loud": -20.58,
+   "floor": -53.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/ik-eet-s-ochtends-brood.nl.mp3": {
+   "hash": "513b8f55e9fe",
+   "dur": 1.67,
+   "loud": -20.86,
+   "floor": -52.4,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/luuk-eet-s-ochtends-twee-boterhammen-met-hagelslag.nl.mp3": {
+   "hash": "f379e1c5d33a",
+   "dur": 3.2,
+   "loud": -20.36,
+   "floor": -49.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/mijn-moeder-drinkt-geen-wijn.nl.mp3": {
+   "hash": "a2b71703baa1",
+   "dur": 1.6,
+   "loud": -21.15,
+   "floor": -53.1,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/of.nl.mp3": {
+   "hash": "70b89f355feb",
+   "dur": 0.51,
+   "loud": -19.99,
+   "floor": -62.4,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/om-zes-uur-eet-luuk-warm.nl.mp3": {
+   "hash": "44ffd58321be",
+   "dur": 1.82,
+   "loud": -20.59,
+   "floor": -53.4,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/s-avonds.nl.mp3": {
+   "hash": "a2e883545c17",
+   "dur": 1.19,
+   "loud": -20.12,
+   "floor": -59.9,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/s-middags-eet-hij-op-zijn-werk.nl.mp3": {
+   "hash": "fb21342c93bf",
+   "dur": 1.82,
+   "loud": -20.5,
+   "floor": -54.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/s-middags.nl.mp3": {
+   "hash": "6956cf35e3d2",
+   "dur": 0.98,
+   "loud": -20.62,
+   "floor": -54.6,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/s-ochtends-eet-ik-brood.nl.mp3": {
+   "hash": "f2c621841cdc",
+   "dur": 1.6,
+   "loud": -20.31,
+   "floor": -55.8,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/s-ochtends.nl.mp3": {
+   "hash": "fa8966e805f3",
+   "dur": 1.02,
+   "loud": -19.21,
+   "floor": -50.4,
+   "dloud": 1.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/warm.nl.mp3": {
+   "hash": "baff81eb3a9e",
+   "dur": 0.69,
+   "loud": -20.81,
+   "floor": -66.0,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/wat-drink-jij-bij-het-ontbijt.nl.mp3": {
+   "hash": "91a1433abf57",
+   "dur": 1.71,
+   "loud": -20.75,
+   "floor": -53.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/wat-eet-jij-s-avonds.nl.mp3": {
+   "hash": "3774ec7bdccf",
+   "dur": 1.78,
+   "loud": -21.03,
+   "floor": -54.2,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/wij-eten-om-zes-uur.nl.mp3": {
+   "hash": "3494230f329c",
+   "dur": 1.52,
+   "loud": -19.67,
+   "floor": -52.8,
+   "dloud": 0.9,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-03/wil-je-thee-of-koffie.nl.mp3": {
+   "hash": "6d9be7436213",
+   "dur": 1.76,
+   "loud": -20.86,
+   "floor": -56.8,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/dan-doe-je-de-kip-de-uien-en-de-wortels-in-de-pan.nl.mp3": {
+   "hash": "0809a6b76ea3",
+   "dur": 3.73,
+   "loud": -19.97,
+   "floor": -59.2,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-kip.nl.mp3": {
+   "hash": "1a82c4bdf5e7",
+   "dur": 0.75,
+   "loud": -20.92,
+   "floor": -56.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-liter.nl.mp3": {
+   "hash": "1ea5384f963d",
+   "dur": 1.04,
+   "loud": -20.68,
+   "floor": -57.3,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-minuut-de-minuten.nl.mp3": {
+   "hash": "def7c493eb8d",
+   "dur": 2.2,
+   "loud": -20.79,
+   "floor": -57.2,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-pan.nl.mp3": {
+   "hash": "328695b5a8dc",
+   "dur": 0.77,
+   "loud": -20.84,
+   "floor": -62.8,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-peper.nl.mp3": {
+   "hash": "811a8a383bf0",
+   "dur": 1.03,
+   "loud": -20.08,
+   "floor": -59.0,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-soep-is-klaar.nl.mp3": {
+   "hash": "a6ab094e912c",
+   "dur": 1.16,
+   "loud": -21.03,
+   "floor": -51.1,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-soep.nl.mp3": {
+   "hash": "2832fcb78b3e",
+   "dur": 0.69,
+   "loud": -21.13,
+   "floor": -57.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-ui-de-uien.nl.mp3": {
+   "hash": "f587a6f61699",
+   "dur": 2.14,
+   "loud": -20.5,
+   "floor": -61.8,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/de-wortel-de-wortels.nl.mp3": {
+   "hash": "0fb708db21ed",
+   "dur": 2.04,
+   "loud": -19.4,
+   "floor": -59.7,
+   "dloud": 1.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/doen-ik-doe.nl.mp3": {
+   "hash": "a512b2244e7b",
+   "dur": 1.53,
+   "loud": -20.62,
+   "floor": -58.8,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/het-recept.nl.mp3": {
+   "hash": "533173f26457",
+   "dur": 0.89,
+   "loud": -20.77,
+   "floor": -55.9,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/het-zout.nl.mp3": {
+   "hash": "79d210419a80",
+   "dur": 0.82,
+   "loud": -20.73,
+   "floor": -56.9,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/hij-snijdt-de-uien.nl.mp3": {
+   "hash": "fb88c0ff7b63",
+   "dur": 1.39,
+   "loud": -20.42,
+   "floor": -51.3,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/ik-doe-het-zout-in-de-pan.nl.mp3": {
+   "hash": "813f5b353f5d",
+   "dur": 1.65,
+   "loud": -21.1,
+   "floor": -58.5,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/ik-heb-drie-wortels-nodig.nl.mp3": {
+   "hash": "829c40ce9356",
+   "dur": 1.54,
+   "loud": -20.61,
+   "floor": -52.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/ik-heb-een-pan-nodig.nl.mp3": {
+   "hash": "ce71ce0363fc",
+   "dur": 1.47,
+   "loud": -20.29,
+   "floor": -57.9,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/ik-snijd-de-uien.nl.mp3": {
+   "hash": "c02a14cf3848",
+   "dur": 1.2,
+   "loud": -20.5,
+   "floor": -54.9,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/je-doet-het-water-in-een-grote-pan.nl.mp3": {
+   "hash": "54dec2b85c73",
+   "dur": 2.23,
+   "loud": -19.83,
+   "floor": -53.2,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/je-doet-ook-een-beetje-zout-en-peper-in-de-pan.nl.mp3": {
+   "hash": "2dc24228c8a5",
+   "dur": 2.67,
+   "loud": -20.58,
+   "floor": -56.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/je-kookt-de-soep-veertig-minuten.nl.mp3": {
+   "hash": "92f76c409176",
+   "dur": 2.68,
+   "loud": -19.21,
+   "floor": -50.8,
+   "dloud": 1.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/je-snijdt-de-uien-en-de-wortels.nl.mp3": {
+   "hash": "d87f4c810b22",
+   "dur": 2.26,
+   "loud": -20.58,
+   "floor": -50.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/je-snijdt-de-uien.nl.mp3": {
+   "hash": "e4a21ef9856b",
+   "dur": 1.31,
+   "loud": -20.7,
+   "floor": -55.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/klaar.nl.mp3": {
+   "hash": "6d007515db79",
+   "dur": 0.62,
+   "loud": -21.68,
+   "floor": -66.2,
+   "dloud": -1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/koken-ik-kook.nl.mp3": {
+   "hash": "81abd3bf39a6",
+   "dur": 1.64,
+   "loud": -20.81,
+   "floor": -58.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/merel-snijdt-de-wortels.nl.mp3": {
+   "hash": "640df5aa52d8",
+   "dur": 1.9,
+   "loud": -21.1,
+   "floor": -56.9,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/mijn-vader-kookt-elke-dag.nl.mp3": {
+   "hash": "843c8f603c93",
+   "dur": 1.88,
+   "loud": -20.8,
+   "floor": -56.0,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/nodig-hebben.nl.mp3": {
+   "hash": "715804126429",
+   "dur": 1.17,
+   "loud": -20.99,
+   "floor": -58.0,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/proef-de-soep-lekker-dan-is-hij-klaar.nl.mp3": {
+   "hash": "6e2fb5b4616e",
+   "dur": 2.62,
+   "loud": -19.84,
+   "floor": -61.9,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/snijden-ik-snijd.nl.mp3": {
+   "hash": "14a8f2355eba",
+   "dur": 1.67,
+   "loud": -20.91,
+   "floor": -58.8,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/twee-liter-water-een-stuk-kip-drie-wortels-twee-uien-zout-en-peper.nl.mp3": {
+   "hash": "a3953cb1d1ad",
+   "dur": 5.96,
+   "loud": -20.27,
+   "floor": -57.2,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/wat-heb-je-nodig-voor-4-personen.nl.mp3": {
+   "hash": "0c75b4e84d70",
+   "dur": 2.55,
+   "loud": -20.6,
+   "floor": -59.8,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/wat-heb-jij-nodig.nl.mp3": {
+   "hash": "d43991700a47",
+   "dur": 1.14,
+   "loud": -20.89,
+   "floor": -57.7,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-04/wij-koken-vanavond-soep.nl.mp3": {
+   "hash": "a3cca7e376d2",
+   "dur": 1.93,
+   "loud": -20.56,
+   "floor": -54.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/aan-tafel.nl.mp3": {
+   "hash": "a2508d461b74",
+   "dur": 1.84,
+   "loud": -21.02,
+   "floor": -63.2,
+   "dloud": -0.3,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "long"
+   ]
+  },
+  "t4-05/allemaal.nl.mp3": {
+   "hash": "657164340b82",
+   "dur": 0.63,
+   "loud": -20.32,
+   "floor": -59.4,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/de-lepel.nl.mp3": {
+   "hash": "51023a604a4b",
+   "dur": 0.95,
+   "loud": -20.74,
+   "floor": -59.3,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/de-soep-is-op.nl.mp3": {
+   "hash": "2b442fe8dd0f",
+   "dur": 1.14,
+   "loud": -21.42,
+   "floor": -52.9,
+   "dloud": -0.7,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "end"
+   ]
+  },
+  "t4-05/de-vork.nl.mp3": {
+   "hash": "29b6fa06a4d7",
+   "dur": 0.79,
+   "loud": -20.78,
+   "floor": -60.4,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/eet-smakelijk.nl.mp3": {
+   "hash": "61f1e343582d",
+   "dur": 1.03,
+   "loud": -21.23,
+   "floor": -67.3,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-bord-de-borden.nl.mp3": {
+   "hash": "ef00e5359bf4",
+   "dur": 1.96,
+   "loud": -20.72,
+   "floor": -66.7,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-eten-is-klaar.nl.mp3": {
+   "hash": "18cf63dbfd9a",
+   "dur": 1.24,
+   "loud": -20.72,
+   "floor": -54.0,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-eten-is-lekker-na-tien-minuten-is-alles-op.nl.mp3": {
+   "hash": "be60c11ab3f0",
+   "dur": 2.76,
+   "loud": -20.7,
+   "floor": -57.8,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-eten.nl.mp3": {
+   "hash": "88224156bfbf",
+   "dur": 1.14,
+   "loud": -20.02,
+   "floor": -59.0,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-glas.nl.mp3": {
+   "hash": "14b829ac002c",
+   "dur": 0.94,
+   "loud": -20.41,
+   "floor": -59.4,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-ijs-het-ijsje.nl.mp3": {
+   "hash": "d06472f1f8df",
+   "dur": 2.04,
+   "loud": -20.18,
+   "floor": -61.2,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/het-mes.nl.mp3": {
+   "hash": "8710de8e88b2",
+   "dur": 0.88,
+   "loud": -20.88,
+   "floor": -60.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/hij-krijgt-een-groot-bord.nl.mp3": {
+   "hash": "c83cf85a74c0",
+   "dur": 1.61,
+   "loud": -20.15,
+   "floor": -55.6,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ik-roep-de-kinderen.nl.mp3": {
+   "hash": "9e8020ab1937",
+   "dur": 1.17,
+   "loud": -20.2,
+   "floor": -53.5,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ik-zet-de-borden-op-tafel.nl.mp3": {
+   "hash": "47a8bc9c02d4",
+   "dur": 1.71,
+   "loud": -20.66,
+   "floor": -54.0,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ik-zet-de-glazen-op-tafel.nl.mp3": {
+   "hash": "24ac50aadba1",
+   "dur": 1.67,
+   "loud": -21.17,
+   "floor": -56.1,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/jij-zet-de-glazen-op-tafel.nl.mp3": {
+   "hash": "aae5b0111cd5",
+   "dur": 1.97,
+   "loud": -21.01,
+   "floor": -57.3,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/jop-en-ruby-krijgen-een-ijsje-dat-eten-ze-met-een-lepel.nl.mp3": {
+   "hash": "8093f8334b13",
+   "dur": 3.67,
+   "loud": -20.52,
+   "floor": -55.2,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/jop-zet-de-borden-op-tafel.nl.mp3": {
+   "hash": "04112344ec37",
+   "dur": 1.71,
+   "loud": -20.39,
+   "floor": -52.1,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/krijgen-ik-krijg.nl.mp3": {
+   "hash": "16a9f74effb1",
+   "dur": 1.56,
+   "loud": -20.39,
+   "floor": -64.2,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/mama-zet-de-pan-op-tafel.nl.mp3": {
+   "hash": "c7f6a4a380fe",
+   "dur": 1.93,
+   "loud": -20.86,
+   "floor": -56.5,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/op.nl.mp3": {
+   "hash": "5147b1e8e6cc",
+   "dur": 0.4,
+   "loud": -21.01,
+   "floor": -64.2,
+   "dloud": -0.3,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-05/roepen-ik-roep.nl.mp3": {
+   "hash": "267f910c34be",
+   "dur": 1.45,
+   "loud": -20.94,
+   "floor": -58.3,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/vera-roept-de-kinderen-aan-tafel-het-eten-is-klaar.nl.mp3": {
+   "hash": "74e6c79d581e",
+   "dur": 3.96,
+   "loud": -20.88,
+   "floor": -65.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/vera-zet-de-pannen-op-tafel.nl.mp3": {
+   "hash": "8db8aa03d538",
+   "dur": 2.21,
+   "loud": -20.19,
+   "floor": -54.7,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/wij-krijgen-een-ijsje.nl.mp3": {
+   "hash": "34558be7c0fc",
+   "dur": 1.75,
+   "loud": -20.48,
+   "floor": -56.3,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ze-eten-rijst-kip-en-groente.nl.mp3": {
+   "hash": "af716c5c7ea3",
+   "dur": 2.37,
+   "loud": -19.93,
+   "floor": -55.5,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ze-eten-soep-met-een-lepel.nl.mp3": {
+   "hash": "2794e4b7d930",
+   "dur": 1.79,
+   "loud": -20.03,
+   "floor": -50.7,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/ze-hebben-allemaal-een-glas-water.nl.mp3": {
+   "hash": "31baa79013e9",
+   "dur": 1.78,
+   "loud": -21.19,
+   "floor": -52.9,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/zetten-ik-zet.nl.mp3": {
+   "hash": "1565735203ef",
+   "dur": 1.56,
+   "loud": -19.88,
+   "floor": -59.3,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-05/zijn-zus-ruby-legt-de-messen-en-de-vorken-op-tafel.nl.mp3": {
+   "hash": "cbedadb90f99",
+   "dur": 3.26,
+   "loud": -20.61,
+   "floor": -52.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/aardig.nl.mp3": {
+   "hash": "967624835abf",
+   "dur": 0.62,
+   "loud": -21.39,
+   "floor": -63.9,
+   "dloud": -0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/dertien.nl.mp3": {
+   "hash": "01432e1d601f",
+   "dur": 0.82,
+   "loud": -20.61,
+   "floor": -60.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/dertig.nl.mp3": {
+   "hash": "89815addc3ff",
+   "dur": 0.82,
+   "loud": -21.19,
+   "floor": -62.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/gelukkig.nl.mp3": {
+   "hash": "68bd30c107b6",
+   "dur": 0.61,
+   "loud": -20.25,
+   "floor": -62.1,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/gezellig.nl.mp3": {
+   "hash": "7e0bbac39136",
+   "dur": 0.68,
+   "loud": -20.93,
+   "floor": -60.8,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/gijs-is-moe-maar-heel-gelukkig.nl.mp3": {
+   "hash": "3fabd2ee57a7",
+   "dur": 2.15,
+   "loud": -20.95,
+   "floor": -53.8,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/grappig.nl.mp3": {
+   "hash": "b965793d8997",
+   "dur": 0.56,
+   "loud": -19.39,
+   "floor": -64.3,
+   "dloud": 1.3,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/handig.nl.mp3": {
+   "hash": "5f0db7c91ee4",
+   "dur": 0.47,
+   "loud": -21.38,
+   "floor": -55.6,
+   "dloud": -0.6,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/jarig.nl.mp3": {
+   "hash": "561cb49cabf2",
+   "dur": 0.68,
+   "loud": -20.94,
+   "floor": -59.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/lastig.nl.mp3": {
+   "hash": "0b3904820efc",
+   "dur": 0.52,
+   "loud": -19.59,
+   "floor": -60.0,
+   "dloud": 1.1,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/negentien.nl.mp3": {
+   "hash": "b755c5ba1fb4",
+   "dur": 0.97,
+   "loud": -20.46,
+   "floor": -60.2,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/negentig.nl.mp3": {
+   "hash": "2c92139e8373",
+   "dur": 0.73,
+   "loud": -21.25,
+   "floor": -52.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/nodig.nl.mp3": {
+   "hash": "55530298da38",
+   "dur": 0.64,
+   "loud": -21.37,
+   "floor": -58.6,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/om-tien-uur-is-het-weer-rustig-in-huis.nl.mp3": {
+   "hash": "d701b67fbf43",
+   "dur": 2.35,
+   "loud": -20.81,
+   "floor": -53.5,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/rustig.nl.mp3": {
+   "hash": "d3948fb9ec05",
+   "dur": 0.66,
+   "loud": -21.12,
+   "floor": -61.8,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/tachtig.nl.mp3": {
+   "hash": "54d4b2616416",
+   "dur": 0.59,
+   "loud": -20.44,
+   "floor": -61.9,
+   "dloud": 0.3,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/twintig.nl.mp3": {
+   "hash": "2eac05b4ee21",
+   "dur": 0.68,
+   "loud": -20.07,
+   "floor": -61.8,
+   "dloud": 0.7,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/vandaag-is-gijs-jarig-hij-wordt-dertig.nl.mp3": {
+   "hash": "4fd378c40cc1",
+   "dur": 2.83,
+   "loud": -20.86,
+   "floor": -62.1,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/veertig.nl.mp3": {
+   "hash": "e32ff04995d6",
+   "dur": 0.81,
+   "loud": -20.58,
+   "floor": -55.3,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/vijftig.nl.mp3": {
+   "hash": "5f35803107c0",
+   "dur": 0.68,
+   "loud": -20.77,
+   "floor": -63.8,
+   "dloud": -0.0,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/vorig-vorige.nl.mp3": {
+   "hash": "cacf932f5ad4",
+   "dur": 1.67,
+   "loud": -20.94,
+   "floor": -59.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/zestig.nl.mp3": {
+   "hash": "60ffd2590407",
+   "dur": 0.57,
+   "loud": -20.6,
+   "floor": -60.9,
+   "dloud": 0.1,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-06/zeventig.nl.mp3": {
+   "hash": "f113a607d07b",
+   "dur": 0.69,
+   "loud": -20.61,
+   "floor": -62.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/zijn-broer-vertelt-een-grappig-verhaal.nl.mp3": {
+   "hash": "3bd0facc3653",
+   "dur": 2.05,
+   "loud": -20.69,
+   "floor": -53.1,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/zijn-buurvrouw-is-ook-aardig-ze-geeft-hem-een-handig-boek-over-koken.nl.mp3": {
+   "hash": "b864c2253832",
+   "dur": 4.26,
+   "loud": -19.77,
+   "floor": -58.4,
+   "dloud": 1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-06/zijn-vrienden-komen-allemaal-het-is-heel-gezellig.nl.mp3": {
+   "hash": "50a65a4d0f1f",
+   "dur": 3.28,
+   "loud": -19.37,
+   "floor": -49.8,
+   "dloud": 1.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/altijd.nl.mp3": {
+   "hash": "5cdcfb98d28b",
+   "dur": 0.76,
+   "loud": -20.88,
+   "floor": -59.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ayla-eet-meestal-warm.nl.mp3": {
+   "hash": "9178609a6db8",
+   "dur": 1.82,
+   "loud": -21.09,
+   "floor": -62.4,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-bloemkool.nl.mp3": {
+   "hash": "2f30339a8f26",
+   "dur": 1.0,
+   "loud": -19.84,
+   "floor": -57.5,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-boterham-de-boterhammen.nl.mp3": {
+   "hash": "01bf79447f07",
+   "dur": 2.44,
+   "loud": -19.74,
+   "floor": -60.6,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-kaas.nl.mp3": {
+   "hash": "8a01d6f4389e",
+   "dur": 0.84,
+   "loud": -20.47,
+   "floor": -53.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-rijst.nl.mp3": {
+   "hash": "d21a88c56712",
+   "dur": 0.74,
+   "loud": -21.29,
+   "floor": -56.9,
+   "dloud": -0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-vis.nl.mp3": {
+   "hash": "bb844a77034a",
+   "dur": 0.82,
+   "loud": -20.29,
+   "floor": -57.5,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/de-worst.nl.mp3": {
+   "hash": "a5397f0dbc69",
+   "dur": 0.86,
+   "loud": -20.71,
+   "floor": -55.5,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/elif-maakt-een-filmpje-voor-school-ze-stelt-een-vraag-op-straat.nl.mp3": {
+   "hash": "58f558fb5be2",
+   "dur": 3.94,
+   "loud": -20.39,
+   "floor": -46.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/en-jij-ayla.nl.mp3": {
+   "hash": "a27000bac7f7",
+   "dur": 1.1,
+   "loud": -21.22,
+   "floor": -58.4,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/en-vis.nl.mp3": {
+   "hash": "456c322fd66d",
+   "dur": 0.76,
+   "loud": -21.08,
+   "floor": -60.3,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/hij-drinkt-meestal-thee.nl.mp3": {
+   "hash": "90216f1cbaba",
+   "dur": 1.71,
+   "loud": -20.83,
+   "floor": -58.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-eet-geen-vlees-ik-vind-rijst-met-bloemkool-lekker.nl.mp3": {
+   "hash": "9b058e2d727a",
+   "dur": 3.47,
+   "loud": -20.47,
+   "floor": -51.3,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-eet-meestal-warm-bij-de-lunch-met-een-kopje-thee.nl.mp3": {
+   "hash": "9d1250946002",
+   "dur": 3.01,
+   "loud": -20.65,
+   "floor": -57.1,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-eet-nooit-vis.nl.mp3": {
+   "hash": "11585993d6bf",
+   "dur": 1.58,
+   "loud": -21.06,
+   "floor": -53.1,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-eet-nooit-vlees.nl.mp3": {
+   "hash": "d3aabd3e2c79",
+   "dur": 1.41,
+   "loud": -20.31,
+   "floor": -55.4,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-vind-kaas-heel-lekker-ik-eet-altijd-boterhammen-met-kaas-bij-de-lunch.nl.mp3": {
+   "hash": "acb67e13426d",
+   "dur": 4.15,
+   "loud": -20.08,
+   "floor": -59.0,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-vind-kaas-lekker.nl.mp3": {
+   "hash": "80ef4c27e7ff",
+   "dur": 1.46,
+   "loud": -20.58,
+   "floor": -57.2,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/ik-vind-kip-lekker.nl.mp3": {
+   "hash": "b2b992131f1d",
+   "dur": 1.37,
+   "loud": -19.63,
+   "floor": -56.6,
+   "dloud": 0.9,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/jullie-vinden-de-soep-lekker.nl.mp3": {
+   "hash": "5a97cee1cdf5",
+   "dur": 2.21,
+   "loud": -20.85,
+   "floor": -54.6,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/lekker.nl.mp3": {
+   "hash": "87c7bfdc8b50",
+   "dur": 0.57,
+   "loud": -20.26,
+   "floor": -66.7,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/meestal.nl.mp3": {
+   "hash": "f3aaf35d6ed2",
+   "dur": 0.77,
+   "loud": -20.91,
+   "floor": -55.8,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/nee-vis-vind-ik-vies-ik-eet-nooit-vis.nl.mp3": {
+   "hash": "2574bf11e0dd",
+   "dur": 2.61,
+   "loud": -20.11,
+   "floor": -54.6,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/nooit.nl.mp3": {
+   "hash": "1e12f84ddb24",
+   "dur": 0.74,
+   "loud": -21.39,
+   "floor": -61.4,
+   "dloud": -0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/stijn-vindt-vis-vies.nl.mp3": {
+   "hash": "3d7ddae4362f",
+   "dur": 1.69,
+   "loud": -20.76,
+   "floor": -56.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/stijn-wat-vind-jij-lekker.nl.mp3": {
+   "hash": "1ee50726ca19",
+   "dur": 1.91,
+   "loud": -19.78,
+   "floor": -60.6,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/vies.nl.mp3": {
+   "hash": "99bdad09cc11",
+   "dur": 0.73,
+   "loud": -21.03,
+   "floor": -59.4,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/vinden-ik-vind.nl.mp3": {
+   "hash": "e04d8fd75ff5",
+   "dur": 1.77,
+   "loud": -18.18,
+   "floor": -60.3,
+   "dloud": 2.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/wat-vind-je-lekker.nl.mp3": {
+   "hash": "794b588070f9",
+   "dur": 1.16,
+   "loud": -20.73,
+   "floor": -61.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/wat-vind-jij-lekker.nl.mp3": {
+   "hash": "11b7657114eb",
+   "dur": 1.12,
+   "loud": -20.47,
+   "floor": -58.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-07/wij-vinden-rijst-lekker.nl.mp3": {
+   "hash": "15e9004738ba",
+   "dur": 1.75,
+   "loud": -20.38,
+   "floor": -54.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/de-afwas.nl.mp3": {
+   "hash": "39f3f43f67c9",
+   "dur": 1.06,
+   "loud": -19.12,
+   "floor": -53.3,
+   "dloud": 1.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/de-vraag-de-vragen.nl.mp3": {
+   "hash": "6f42885e52ac",
+   "dur": 1.9,
+   "loud": -20.69,
+   "floor": -57.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/het-vraagwoord.nl.mp3": {
+   "hash": "f1384d8cad12",
+   "dur": 1.13,
+   "loud": -20.81,
+   "floor": -60.8,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/hoe.nl.mp3": {
+   "hash": "e4dc03107bf3",
+   "dur": 0.38,
+   "loud": -20.88,
+   "floor": -62.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/hoeveel-boterhammen-eten-jullie.nl.mp3": {
+   "hash": "d035225c31fb",
+   "dur": 1.68,
+   "loud": -20.14,
+   "floor": -52.6,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/hoeveel-koffie-drink-je-per-dag.nl.mp3": {
+   "hash": "f4a305f2d6d6",
+   "dur": 1.67,
+   "loud": -20.77,
+   "floor": -48.4,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/hoeveel.nl.mp3": {
+   "hash": "3b353e49a6f0",
+   "dur": 0.66,
+   "loud": -21.28,
+   "floor": -52.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/natuurlijk.nl.mp3": {
+   "hash": "f3ed3ade6406",
+   "dur": 0.83,
+   "loud": -20.98,
+   "floor": -57.8,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/op-de-markt-en-in-de-supermarkt.nl.mp3": {
+   "hash": "4db8252c6a6c",
+   "dur": 2.03,
+   "loud": -20.87,
+   "floor": -54.2,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/op-maandag-en-donderdag.nl.mp3": {
+   "hash": "e1efaf8f8567",
+   "dur": 1.6,
+   "loud": -21.33,
+   "floor": -54.6,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/per-dag.nl.mp3": {
+   "hash": "777dae521092",
+   "dur": 0.89,
+   "loud": -21.04,
+   "floor": -61.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/vier-kopjes.nl.mp3": {
+   "hash": "5ef6e0a869ea",
+   "dur": 1.23,
+   "loud": -19.46,
+   "floor": -46.5,
+   "dloud": 1.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/waar-doe-je-boodschappen.nl.mp3": {
+   "hash": "b8cf62a56918",
+   "dur": 1.34,
+   "loud": -20.73,
+   "floor": -59.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/waar-koop-je-vlees.nl.mp3": {
+   "hash": "9b0eed93f0d9",
+   "dur": 1.29,
+   "loud": -20.49,
+   "floor": -52.8,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/waar-koopt-lars-zijn-vlees.nl.mp3": {
+   "hash": "a8da657d195b",
+   "dur": 1.72,
+   "loud": -20.12,
+   "floor": -54.5,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/waar.nl.mp3": {
+   "hash": "e178a0948179",
+   "dur": 0.77,
+   "loud": -20.73,
+   "floor": -57.2,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wanneer-komen-jullie.nl.mp3": {
+   "hash": "18735e0bd49e",
+   "dur": 1.33,
+   "loud": -20.2,
+   "floor": -58.9,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wanneer-kook-je.nl.mp3": {
+   "hash": "e24e95bc932d",
+   "dur": 1.09,
+   "loud": -21.06,
+   "floor": -58.8,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wanneer.nl.mp3": {
+   "hash": "d9a4e29d1b89",
+   "dur": 0.76,
+   "loud": -20.99,
+   "floor": -55.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wat-drink-jij-bij-de-lunch.nl.mp3": {
+   "hash": "d4f8612c0f8e",
+   "dur": 1.42,
+   "loud": -21.03,
+   "floor": -59.8,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wat-drink-jij-s-ochtends.nl.mp3": {
+   "hash": "12f1c182b250",
+   "dur": 1.61,
+   "loud": -19.8,
+   "floor": -52.5,
+   "dloud": 1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wat-eet-jij-s-ochtends.nl.mp3": {
+   "hash": "82f4507220a4",
+   "dur": 1.18,
+   "loud": -19.85,
+   "floor": -57.6,
+   "dloud": 0.9,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wat.nl.mp3": {
+   "hash": "6e65aef54c77",
+   "dur": 0.55,
+   "loud": -21.05,
+   "floor": -55.8,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/welk-welke.nl.mp3": {
+   "hash": "8927199358f7",
+   "dur": 1.69,
+   "loud": -20.82,
+   "floor": -54.7,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/welkom-koen-mag-ik-je-wat-vragen.nl.mp3": {
+   "hash": "78c6ce3f1237",
+   "dur": 2.62,
+   "loud": -19.82,
+   "floor": -59.2,
+   "dloud": 1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wie-doet-de-afwas.nl.mp3": {
+   "hash": "32ff477691ba",
+   "dur": 1.4,
+   "loud": -20.52,
+   "floor": -55.6,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wie-kookt-er-vanavond.nl.mp3": {
+   "hash": "cb4dc977bbb1",
+   "dur": 1.56,
+   "loud": -21.06,
+   "floor": -51.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wie.nl.mp3": {
+   "hash": "a1cb0fc90dae",
+   "dur": 0.53,
+   "loud": -21.02,
+   "floor": -51.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/wij-allemaal.nl.mp3": {
+   "hash": "3c28d9c776c0",
+   "dur": 1.25,
+   "loud": -21.17,
+   "floor": -60.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-08/yoghurt-met-fruit.nl.mp3": {
+   "hash": "383370eab590",
+   "dur": 1.36,
+   "loud": -20.24,
+   "floor": -60.7,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/aan.nl.mp3": {
+   "hash": "1d39b30fc817",
+   "dur": 0.49,
+   "loud": -21.09,
+   "floor": -56.9,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-appeltaart.nl.mp3": {
+   "hash": "f7e1fa390512",
+   "dur": 1.04,
+   "loud": -18.87,
+   "floor": -52.6,
+   "dloud": 1.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-graad-de-graden.nl.mp3": {
+   "hash": "3eef526e531e",
+   "dur": 2.11,
+   "loud": -20.21,
+   "floor": -56.8,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-gram.nl.mp3": {
+   "hash": "09eeaec9811d",
+   "dur": 0.85,
+   "loud": -20.37,
+   "floor": -54.3,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-oven-is-aan.nl.mp3": {
+   "hash": "3c845c4f01fc",
+   "dur": 1.28,
+   "loud": -20.6,
+   "floor": -53.2,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-oven.nl.mp3": {
+   "hash": "1118f60b4a38",
+   "dur": 0.79,
+   "loud": -20.83,
+   "floor": -57.4,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/de-taart.nl.mp3": {
+   "hash": "11021e81cd26",
+   "dur": 0.73,
+   "loud": -19.61,
+   "floor": -56.7,
+   "dloud": 1.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/dom.nl.mp3": {
+   "hash": "5f74593fdddb",
+   "dur": 0.66,
+   "loud": -20.69,
+   "floor": -59.4,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/en-boter-we-hebben-tweehonderd-gram-nodig.nl.mp3": {
+   "hash": "c1415f0e8364",
+   "dur": 2.84,
+   "loud": -20.67,
+   "floor": -59.8,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/en-een-ei-oke.nl.mp3": {
+   "hash": "0059798860da",
+   "dur": 2.6,
+   "loud": -20.85,
+   "floor": -66.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/er-is-maar-honderd-gram-ik-koop-meer-boter.nl.mp3": {
+   "hash": "e7682bbb1955",
+   "dur": 2.84,
+   "loud": -20.76,
+   "floor": -62.2,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/genoeg.nl.mp3": {
+   "hash": "30a5b89b4cc5",
+   "dur": 0.79,
+   "loud": -20.93,
+   "floor": -55.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/het-ei-de-eieren.nl.mp3": {
+   "hash": "a320c1362223",
+   "dur": 1.76,
+   "loud": -20.04,
+   "floor": -54.2,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/ik-wil-minder-suiker.nl.mp3": {
+   "hash": "48cffda6b305",
+   "dur": 1.42,
+   "loud": -21.11,
+   "floor": -53.5,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/is-de-oven-aan.nl.mp3": {
+   "hash": "ff4f305b10f9",
+   "dur": 1.01,
+   "loud": -21.01,
+   "floor": -58.7,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/koud.nl.mp3": {
+   "hash": "6f085d2d98c3",
+   "dur": 0.66,
+   "loud": -19.95,
+   "floor": -58.0,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/leuk-hebben-we-genoeg-appels.nl.mp3": {
+   "hash": "a3cb5fe22860",
+   "dur": 2.22,
+   "loud": -20.62,
+   "floor": -62.2,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/mama-is-morgen-jarig-zullen-we-een-appeltaart-maken.nl.mp3": {
+   "hash": "07a8c4a17db3",
+   "dur": 3.56,
+   "loud": -20.27,
+   "floor": -59.2,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/meer.nl.mp3": {
+   "hash": "070ca4da046c",
+   "dur": 0.64,
+   "loud": -20.87,
+   "floor": -55.3,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/minder.nl.mp3": {
+   "hash": "8f47f7e581a1",
+   "dur": 0.71,
+   "loud": -21.03,
+   "floor": -51.0,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/nee-hij-is-uit-en-koud-dom.nl.mp3": {
+   "hash": "0f4c8c0ddcfd",
+   "dur": 2.87,
+   "loud": -20.44,
+   "floor": -62.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/oke.nl.mp3": {
+   "hash": "f111c15421a6",
+   "dur": 0.62,
+   "loud": -20.89,
+   "floor": -63.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/suiker-hebben-we-wel-driehonderd-gram-dat-is-te-veel-we-nemen-minder.nl.mp3": {
+   "hash": "4ae0ebf5067d",
+   "dur": 4.09,
+   "loud": -20.55,
+   "floor": -55.4,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/uit.nl.mp3": {
+   "hash": "a42cd73c24a4",
+   "dur": 0.56,
+   "loud": -21.4,
+   "floor": -57.8,
+   "dloud": -0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/we-hebben-genoeg-appels.nl.mp3": {
+   "hash": "99855b9c110e",
+   "dur": 1.58,
+   "loud": -20.97,
+   "floor": -57.6,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/we-hebben-zes-appels-dat-is-genoeg.nl.mp3": {
+   "hash": "737068e3ca48",
+   "dur": 2.37,
+   "loud": -19.92,
+   "floor": -61.0,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-09/zet-hem-maar-aan-honderdvijfenzeventig-graden.nl.mp3": {
+   "hash": "b7801ccc6195",
+   "dur": 3.03,
+   "loud": -21.0,
+   "floor": -60.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/alstublieft-een-briefje-van-tien.nl.mp3": {
+   "hash": "fec8a1cc88eb",
+   "dur": 2.09,
+   "loud": -20.17,
+   "floor": -56.1,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/betalen-ik-betaal.nl.mp3": {
+   "hash": "3b883f9f2187",
+   "dur": 1.62,
+   "loud": -20.76,
+   "floor": -57.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/bijna.nl.mp3": {
+   "hash": "a7bd2631dbc6",
+   "dur": 0.73,
+   "loud": -20.44,
+   "floor": -70.3,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/dank-u-u-krijgt-vier-euro-tien-terug.nl.mp3": {
+   "hash": "9c63d1e2e1b9",
+   "dur": 2.49,
+   "loud": -20.59,
+   "floor": -50.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/dat-is-samen-bijna-tien-euro.nl.mp3": {
+   "hash": "a18657c2c51b",
+   "dur": 2.28,
+   "loud": -21.11,
+   "floor": -52.4,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/dat-is-samen-vijf-euro-negentig-bijna-zes-euro.nl.mp3": {
+   "hash": "d2d65e4dfbdb",
+   "dur": 3.47,
+   "loud": -20.6,
+   "floor": -55.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/de-cent.nl.mp3": {
+   "hash": "d0e140a7e942",
+   "dur": 0.79,
+   "loud": -21.2,
+   "floor": -53.9,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/de-euro.nl.mp3": {
+   "hash": "5e1ea9483d98",
+   "dur": 1.01,
+   "loud": -21.13,
+   "floor": -58.4,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/de-munt-de-munten.nl.mp3": {
+   "hash": "6577f4bbf1a1",
+   "dur": 1.56,
+   "loud": -20.45,
+   "floor": -47.9,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/de-tomaten-kosten-2.nl.mp3": {
+   "hash": "b99cc00edaa6",
+   "dur": 2.16,
+   "loud": -20.87,
+   "floor": -55.2,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/doe-maar-vier-koekjes.nl.mp3": {
+   "hash": "7fae4b5f05a4",
+   "dur": 1.53,
+   "loud": -20.65,
+   "floor": -54.6,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/drie-euro-dertig.nl.mp3": {
+   "hash": "51abc3bb951d",
+   "dur": 1.74,
+   "loud": -20.9,
+   "floor": -50.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/een-bruin-brood-alstublieft-hoeveel-kost-het.nl.mp3": {
+   "hash": "e9098f371d5e",
+   "dur": 2.92,
+   "loud": -19.9,
+   "floor": -60.5,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/en-hoeveel-kosten-de-koekjes.nl.mp3": {
+   "hash": "2d10400eb999",
+   "dur": 1.71,
+   "loud": -20.98,
+   "floor": -52.1,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/gebruiken-ik-gebruik.nl.mp3": {
+   "hash": "2201b9ed6286",
+   "dur": 1.75,
+   "loud": -19.78,
+   "floor": -58.7,
+   "dloud": 0.9,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/goedemorgen-wat-mag-het-zijn.nl.mp3": {
+   "hash": "dca783f60fda",
+   "dur": 1.99,
+   "loud": -20.86,
+   "floor": -55.4,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/het-bedrag.nl.mp3": {
+   "hash": "c28d8173164c",
+   "dur": 0.94,
+   "loud": -20.19,
+   "floor": -60.8,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/het-briefje-de-briefjes.nl.mp3": {
+   "hash": "af0f8b80dbad",
+   "dur": 2.06,
+   "loud": -18.57,
+   "floor": -50.4,
+   "dloud": 2.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/het-brood-kost-twee-euro-vijftig.nl.mp3": {
+   "hash": "fb9fd0cfe41d",
+   "dur": 1.96,
+   "loud": -20.73,
+   "floor": -51.0,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/hoeveel-kost-de-kaas.nl.mp3": {
+   "hash": "7ba13d70c5fa",
+   "dur": 1.32,
+   "loud": -21.11,
+   "floor": -52.4,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/hoeveel-kost-het.nl.mp3": {
+   "hash": "78c83880bdb7",
+   "dur": 0.93,
+   "loud": -21.06,
+   "floor": -57.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/ik-betaal-met-munten.nl.mp3": {
+   "hash": "0dabf4d8c586",
+   "dur": 1.58,
+   "loud": -20.73,
+   "floor": -54.1,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/kosten-het-kost.nl.mp3": {
+   "hash": "35cd59bccc5e",
+   "dur": 1.51,
+   "loud": -19.73,
+   "floor": -54.8,
+   "dloud": 0.9,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/lars-betaalt-met-een-briefje.nl.mp3": {
+   "hash": "db6c067f4291",
+   "dur": 2.18,
+   "loud": -20.79,
+   "floor": -54.1,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/negentien-vijfennegentig.nl.mp3": {
+   "hash": "3abbd85e3700",
+   "dur": 1.73,
+   "loud": -20.95,
+   "floor": -49.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/samen.nl.mp3": {
+   "hash": "f6f11da16b57",
+   "dur": 0.76,
+   "loud": -20.67,
+   "floor": -59.8,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/tachtig-cent.nl.mp3": {
+   "hash": "405bb6a6f613",
+   "dur": 0.95,
+   "loud": -19.32,
+   "floor": -53.1,
+   "dloud": 1.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/twee-euro-negentig.nl.mp3": {
+   "hash": "100a61e6e988",
+   "dur": 1.6,
+   "loud": -20.84,
+   "floor": -58.7,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/twee-euro-vijftig.nl.mp3": {
+   "hash": "3014996ba8ea",
+   "dur": 1.22,
+   "loud": -20.89,
+   "floor": -59.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/verschillend-verschillende.nl.mp3": {
+   "hash": "411156808b64",
+   "dur": 1.69,
+   "loud": -20.68,
+   "floor": -51.0,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/vier-koekjes-kosten-drie-euro.nl.mp3": {
+   "hash": "00c54fd9ecc3",
+   "dur": 2.51,
+   "loud": -19.62,
+   "floor": -57.2,
+   "dloud": 1.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/vijftien-euro.nl.mp3": {
+   "hash": "f4250eea2b7c",
+   "dur": 1.31,
+   "loud": -20.52,
+   "floor": -51.7,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/wat-kost-het-brood.nl.mp3": {
+   "hash": "e4b137fd6204",
+   "dur": 1.16,
+   "loud": -20.57,
+   "floor": -51.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/wij-gebruiken-geen-munten-van-een-cent.nl.mp3": {
+   "hash": "db54a3536f1b",
+   "dur": 2.12,
+   "loud": -19.92,
+   "floor": -52.5,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-10/zes-vierentwintig.nl.mp3": {
+   "hash": "556573d6cbef",
+   "dur": 1.58,
+   "loud": -20.35,
+   "floor": -50.4,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/de-dorst.nl.mp3": {
+   "hash": "a391f0d244b5",
+   "dur": 0.85,
+   "loud": -20.61,
+   "floor": -61.7,
+   "dloud": 0.1,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-11/de-honger.nl.mp3": {
+   "hash": "e56226b65253",
+   "dur": 0.82,
+   "loud": -20.93,
+   "floor": -55.7,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/eet-je-vis.nl.mp3": {
+   "hash": "c42d156f7280",
+   "dur": 0.98,
+   "loud": -20.98,
+   "floor": -57.7,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/gaat-teun-naar-de-markt.nl.mp3": {
+   "hash": "ed1899184ad4",
+   "dur": 1.35,
+   "loud": -20.88,
+   "floor": -60.4,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/heb-jij-honger.nl.mp3": {
+   "hash": "a783e421f455",
+   "dur": 0.87,
+   "loud": -21.29,
+   "floor": -59.3,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/heel.nl.mp3": {
+   "hash": "b0ac89c03605",
+   "dur": 0.86,
+   "loud": -20.8,
+   "floor": -58.0,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/het-antwoord.nl.mp3": {
+   "hash": "ab59084768e6",
+   "dur": 0.93,
+   "loud": -20.62,
+   "floor": -55.9,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/ja-heel-erg-koken-we-vanavond.nl.mp3": {
+   "hash": "f636dca044f9",
+   "dur": 2.31,
+   "loud": -20.99,
+   "floor": -63.5,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/ja-ik-heb-honger.nl.mp3": {
+   "hash": "33aa90876cd5",
+   "dur": 1.39,
+   "loud": -19.66,
+   "floor": -62.5,
+   "dloud": 1.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/ja-ik-snijd-de-bloemkool.nl.mp3": {
+   "hash": "10f010aa26c0",
+   "dur": 1.61,
+   "loud": -20.53,
+   "floor": -67.0,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/ja-kip-vind-ik-heel-lekker.nl.mp3": {
+   "hash": "53bba8a4cf3a",
+   "dur": 1.7,
+   "loud": -20.71,
+   "floor": -61.2,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/ja.nl.mp3": {
+   "hash": "248b8dae98f5",
+   "dur": 0.57,
+   "loud": -21.06,
+   "floor": -61.6,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/natuurlijk-heb-jij-rijst.nl.mp3": {
+   "hash": "bb004061d4f5",
+   "dur": 2.37,
+   "loud": -20.27,
+   "floor": -65.8,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/natuurlijk.nl.mp3": {
+   "hash": "65f15591f786",
+   "dur": 0.77,
+   "loud": -20.4,
+   "floor": -60.7,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/nee-ik-eet-geen-vis.nl.mp3": {
+   "hash": "89935df11fa2",
+   "dur": 1.75,
+   "loud": -18.98,
+   "floor": -61.4,
+   "dloud": 1.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/nee-ik-eet-geen-vlees.nl.mp3": {
+   "hash": "9dd559b7a7df",
+   "dur": 1.89,
+   "loud": -19.33,
+   "floor": -60.6,
+   "dloud": 1.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/nee-ik-heb-geen-rijst-wel-aardappels.nl.mp3": {
+   "hash": "d5bc065c6c63",
+   "dur": 2.72,
+   "loud": -20.79,
+   "floor": -60.9,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/nee.nl.mp3": {
+   "hash": "f6a0b893b866",
+   "dur": 0.55,
+   "loud": -21.37,
+   "floor": -56.3,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/oke-aardappels-met-kip-en-bloemkool-help-je-mij.nl.mp3": {
+   "hash": "cb9b4f29863a",
+   "dur": 3.02,
+   "loud": -21.06,
+   "floor": -61.9,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-11/vind-je-kip-lekker.nl.mp3": {
+   "hash": "be3f9f3ceb07",
+   "dur": 1.92,
+   "loud": -20.02,
+   "floor": -61.0,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/alstublieft-dat-is-samen-zes-euro-vijftig.nl.mp3": {
+   "hash": "55b1f88df991",
+   "dur": 3.11,
+   "loud": -20.6,
+   "floor": -59.4,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/anders-nog-iets.nl.mp3": {
+   "hash": "485756bca85d",
+   "dur": 0.95,
+   "loud": -20.55,
+   "floor": -62.1,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/dank-u-u-krijgt-drie-euro-vijftig-terug-fijne-dag.nl.mp3": {
+   "hash": "a8f76d743a06",
+   "dur": 3.57,
+   "loud": -20.19,
+   "floor": -63.4,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/dank-u-wel-u-ook.nl.mp3": {
+   "hash": "ede777942347",
+   "dur": 1.54,
+   "loud": -20.88,
+   "floor": -66.2,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/dat-is-duur-mag-ik-een-pond-alstublieft.nl.mp3": {
+   "hash": "2e3e3e02f8b5",
+   "dur": 2.89,
+   "loud": -20.08,
+   "floor": -56.6,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-aardbei-de-aardbeien.nl.mp3": {
+   "hash": "bbeaa5166cda",
+   "dur": 1.89,
+   "loud": -19.87,
+   "floor": -63.2,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-aardbeien-kosten-vier-euro-per-kilo.nl.mp3": {
+   "hash": "e83fe5d71496",
+   "dur": 2.46,
+   "loud": -20.69,
+   "floor": -54.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-helft.nl.mp3": {
+   "hash": "6163275b54d5",
+   "dur": 0.84,
+   "loud": -21.27,
+   "floor": -61.4,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-kaas-is-duur.nl.mp3": {
+   "hash": "90d1268cbd83",
+   "dur": 1.39,
+   "loud": -20.75,
+   "floor": -56.7,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-kilo.nl.mp3": {
+   "hash": "d9a7bb420100",
+   "dur": 0.74,
+   "loud": -20.49,
+   "floor": -53.2,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/de-verkoper.nl.mp3": {
+   "hash": "997620317520",
+   "dur": 0.83,
+   "loud": -20.72,
+   "floor": -53.7,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/duur.nl.mp3": {
+   "hash": "7008e09449f0",
+   "dur": 0.52,
+   "loud": -20.64,
+   "floor": -59.7,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/een-pond-aardbeien-twee-euro-anders-nog-iets.nl.mp3": {
+   "hash": "2841d36793fc",
+   "dur": 3.32,
+   "loud": -20.92,
+   "floor": -60.9,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/een-pond.nl.mp3": {
+   "hash": "5b0452937ccf",
+   "dur": 0.8,
+   "loud": -21.13,
+   "floor": -59.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/fijne-dag.nl.mp3": {
+   "hash": "78e7f493bf3a",
+   "dur": 0.85,
+   "loud": -21.28,
+   "floor": -65.7,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/goedemorgen-kan-ik-u-helpen.nl.mp3": {
+   "hash": "627e7a708646",
+   "dur": 1.85,
+   "loud": -21.24,
+   "floor": -59.5,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/het-ons.nl.mp3": {
+   "hash": "c14b158688fa",
+   "dur": 0.84,
+   "loud": -21.29,
+   "floor": -51.8,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/het-pond.nl.mp3": {
+   "hash": "783fc8f2cb12",
+   "dur": 0.65,
+   "loud": -20.4,
+   "floor": -58.2,
+   "dloud": 0.3,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-12/ik-heb-een-briefje-van-tien.nl.mp3": {
+   "hash": "2d0bad23d0b7",
+   "dur": 1.42,
+   "loud": -20.66,
+   "floor": -54.2,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/ja-drie-ons-jonge-kaas.nl.mp3": {
+   "hash": "7c2586aecfe3",
+   "dur": 1.79,
+   "loud": -20.45,
+   "floor": -57.4,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/ja-graag-hoeveel-kosten-de-aardbeien.nl.mp3": {
+   "hash": "bc233569a46c",
+   "dur": 2.31,
+   "loud": -20.94,
+   "floor": -57.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/jong-oud.nl.mp3": {
+   "hash": "8adc30df3034",
+   "dur": 1.64,
+   "loud": -20.58,
+   "floor": -61.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/kan-ik-u-helpen.nl.mp3": {
+   "hash": "be3e343eb4d8",
+   "dur": 0.99,
+   "loud": -20.79,
+   "floor": -59.0,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/mag-ik-een-pond-aardbeien-alstublieft.nl.mp3": {
+   "hash": "aeb977c4b03f",
+   "dur": 2.14,
+   "loud": -21.25,
+   "floor": -53.1,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/mag-ik-een-pond-aardbeien.nl.mp3": {
+   "hash": "eac9457a9351",
+   "dur": 1.59,
+   "loud": -21.11,
+   "floor": -57.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/per.nl.mp3": {
+   "hash": "375b874a20b1",
+   "dur": 0.44,
+   "loud": -21.14,
+   "floor": -66.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/terug.nl.mp3": {
+   "hash": "8232d26cd9e4",
+   "dur": 0.65,
+   "loud": -20.84,
+   "floor": -55.7,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/twee-ons-jonge-kaas-graag.nl.mp3": {
+   "hash": "5882406983ab",
+   "dur": 1.62,
+   "loud": -20.1,
+   "floor": -55.6,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/twee-ons-kaas.nl.mp3": {
+   "hash": "39859410e244",
+   "dur": 1.26,
+   "loud": -20.02,
+   "floor": -56.8,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/u-krijgt-terug.nl.mp3": {
+   "hash": "74184bcadca8",
+   "dur": 2.24,
+   "loud": -20.2,
+   "floor": -54.8,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/u-krijgt-twee-euro-terug.nl.mp3": {
+   "hash": "174ac9ff4dd4",
+   "dur": 1.62,
+   "loud": -20.68,
+   "floor": -55.5,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/u-ook.nl.mp3": {
+   "hash": "68cd50a63a7c",
+   "dur": 1.28,
+   "loud": -21.13,
+   "floor": -66.0,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/vier-euro-per-kilo.nl.mp3": {
+   "hash": "eb92f6b43418",
+   "dur": 1.67,
+   "loud": -20.53,
+   "floor": -57.8,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-12/vijf-euro-per-kilo.nl.mp3": {
+   "hash": "8924666adb40",
+   "dur": 1.52,
+   "loud": -21.11,
+   "floor": -48.7,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/alle.nl.mp3": {
+   "hash": "8678bc59dded",
+   "dur": 0.46,
+   "loud": -21.16,
+   "floor": -63.9,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/dan-nemen-we-twee-komkommers-en-betalen-we-er-een.nl.mp3": {
+   "hash": "ad48a37aea0f",
+   "dur": 3.02,
+   "loud": -21.06,
+   "floor": -50.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-banaan-de-bananen.nl.mp3": {
+   "hash": "a9dae567ef2d",
+   "dur": 1.94,
+   "loud": -21.0,
+   "floor": -60.1,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-boon-de-bonen.nl.mp3": {
+   "hash": "4354d4063031",
+   "dur": 1.68,
+   "loud": -20.99,
+   "floor": -62.8,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-citroen-de-citroenen.nl.mp3": {
+   "hash": "aadc3160f3d1",
+   "dur": 2.05,
+   "loud": -20.74,
+   "floor": -54.5,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-druif-de-druiven.nl.mp3": {
+   "hash": "573ddfa3231b",
+   "dur": 2.09,
+   "loud": -20.81,
+   "floor": -64.1,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-komkommer.nl.mp3": {
+   "hash": "79934b242b38",
+   "dur": 1.0,
+   "loud": -21.23,
+   "floor": -53.6,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-peer-de-peren.nl.mp3": {
+   "hash": "ee8f09c90845",
+   "dur": 1.93,
+   "loud": -20.38,
+   "floor": -52.4,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-sinaasappel-de-sinaasappels.nl.mp3": {
+   "hash": "8704eefceeaf",
+   "dur": 2.12,
+   "loud": -20.69,
+   "floor": -44.5,
+   "dloud": 0.1,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "noise"
+   ]
+  },
+  "t4-13/de-sla.nl.mp3": {
+   "hash": "f14ac8304db0",
+   "dur": 0.75,
+   "loud": -20.78,
+   "floor": -55.4,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-soort-de-soorten.nl.mp3": {
+   "hash": "707ed4d3b53c",
+   "dur": 1.58,
+   "loud": -20.64,
+   "floor": -56.3,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/de-zak.nl.mp3": {
+   "hash": "0ddc8bb45336",
+   "dur": 0.85,
+   "loud": -20.58,
+   "floor": -62.1,
+   "dloud": 0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/druiven-vind-ik-lekker-die-zijn-ook-goedkoper.nl.mp3": {
+   "hash": "70e82d5fe16b",
+   "dur": 2.78,
+   "loud": -19.85,
+   "floor": -60.5,
+   "dloud": 1.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/goedkoop-en-de-komkommers-een-plus-een-gratis.nl.mp3": {
+   "hash": "40cbd78fcbb4",
+   "dur": 3.47,
+   "loud": -20.27,
+   "floor": -61.0,
+   "dloud": 0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/goedkoop.nl.mp3": {
+   "hash": "b495df2c4d96",
+   "dur": 0.67,
+   "loud": -21.38,
+   "floor": -62.7,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/gratis.nl.mp3": {
+   "hash": "6e3e6280c0bd",
+   "dur": 1.12,
+   "loud": -21.28,
+   "floor": -56.5,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/het-fruit.nl.mp3": {
+   "hash": "07794c467483",
+   "dur": 0.88,
+   "loud": -20.48,
+   "floor": -60.7,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/hoeveel-kosten-ze.nl.mp3": {
+   "hash": "205ecbc1598d",
+   "dur": 1.01,
+   "loud": -20.87,
+   "floor": -55.3,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/in-de-aanbieding.nl.mp3": {
+   "hash": "b118233cf70c",
+   "dur": 1.19,
+   "loud": -20.93,
+   "floor": -60.8,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/kijk-de-folder-bananen-zijn-in-de-aanbieding.nl.mp3": {
+   "hash": "ca798f5dc553",
+   "dur": 3.19,
+   "loud": -20.97,
+   "floor": -61.6,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/nee-we-hebben-nog-genoeg.nl.mp3": {
+   "hash": "ba6a2527046c",
+   "dur": 1.32,
+   "loud": -21.34,
+   "floor": -51.8,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/oke-een-pond-druiven-en-sinaasappels.nl.mp3": {
+   "hash": "8ae6d39b3483",
+   "dur": 2.86,
+   "loud": -21.03,
+   "floor": -63.5,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/van-1-89-voor-1-29.nl.mp3": {
+   "hash": "88a342834ba9",
+   "dur": 3.67,
+   "loud": -20.81,
+   "floor": -52.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-13/van-voor.nl.mp3": {
+   "hash": "5f9554d72ba7",
+   "dur": 3.64,
+   "loud": -19.66,
+   "floor": -57.7,
+   "dloud": 1.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/bloem-kool.nl.mp3": {
+   "hash": "45b7931958bc",
+   "dur": 1.22,
+   "loud": -20.21,
+   "floor": -65.7,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/bloemkool.nl.mp3": {
+   "hash": "85b4c02a0d90",
+   "dur": 0.88,
+   "loud": -21.05,
+   "floor": -55.6,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/bo-ter-ham.nl.mp3": {
+   "hash": "2442186e7676",
+   "dur": 2.83,
+   "loud": -20.19,
+   "floor": -64.8,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/boodschappen.nl.mp3": {
+   "hash": "ec7f8cd66d85",
+   "dur": 1.04,
+   "loud": -20.58,
+   "floor": -61.1,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/de-klinker.nl.mp3": {
+   "hash": "fad99d7f15a1",
+   "dur": 0.94,
+   "loud": -20.58,
+   "floor": -56.3,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/de-lettergreep-de-lettergrepen.nl.mp3": {
+   "hash": "3cfa8e3b6a6e",
+   "dur": 3.19,
+   "loud": -19.76,
+   "floor": -61.6,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/de-medeklinker.nl.mp3": {
+   "hash": "bfa1dcdd51b6",
+   "dur": 1.2,
+   "loud": -20.87,
+   "floor": -54.9,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/het-stukje.nl.mp3": {
+   "hash": "32347581f131",
+   "dur": 0.93,
+   "loud": -20.62,
+   "floor": -59.2,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/su-per-markt.nl.mp3": {
+   "hash": "8982ab1af232",
+   "dur": 2.05,
+   "loud": -20.36,
+   "floor": -69.7,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/supermarkt.nl.mp3": {
+   "hash": "b2776aeca7c4",
+   "dur": 0.98,
+   "loud": -20.46,
+   "floor": -55.3,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/verdelen.nl.mp3": {
+   "hash": "5dc4865142d7",
+   "dur": 0.86,
+   "loud": -21.29,
+   "floor": -62.3,
+   "dloud": -0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/verkoper.nl.mp3": {
+   "hash": "8e1f8e5ce687",
+   "dur": 0.94,
+   "loud": -21.04,
+   "floor": -57.9,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/vlees.nl.mp3": {
+   "hash": "5b77dcb7b40a",
+   "dur": 0.79,
+   "loud": -21.38,
+   "floor": -67.1,
+   "dloud": -0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-14/wortel.nl.mp3": {
+   "hash": "12ed1bebd723",
+   "dur": 0.65,
+   "loud": -21.38,
+   "floor": -62.7,
+   "dloud": -0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/contant.nl.mp3": {
+   "hash": "3d35410bd469",
+   "dur": 0.8,
+   "loud": -20.75,
+   "floor": -65.9,
+   "dloud": 0.0,
+   "status": "check",
+   "by": "measure",
+   "date": "2026-12-22",
+   "reasons": [
+    "short"
+   ]
+  },
+  "t4-15/daarna-gaan-we-naar-huis.nl.mp3": {
+   "hash": "dfc3cec2d440",
+   "dur": 2.09,
+   "loud": -20.55,
+   "floor": -60.7,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/daarna-gaat-ze-naar-de-kassa.nl.mp3": {
+   "hash": "a275e4a6577b",
+   "dur": 1.65,
+   "loud": -21.04,
+   "floor": -59.1,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/daarna.nl.mp3": {
+   "hash": "8476aef2c572",
+   "dur": 0.74,
+   "loud": -21.04,
+   "floor": -67.9,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/dank-u-tot-ziens.nl.mp3": {
+   "hash": "28ec3107d33b",
+   "dur": 1.36,
+   "loud": -20.61,
+   "floor": -60.5,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/de-bon.nl.mp3": {
+   "hash": "56ed1b6213cb",
+   "dur": 0.75,
+   "loud": -21.07,
+   "floor": -60.3,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/de-kassa.nl.mp3": {
+   "hash": "a9c66095293e",
+   "dur": 0.8,
+   "loud": -20.8,
+   "floor": -58.7,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/de-zegel-de-zegels.nl.mp3": {
+   "hash": "d866bc0f7a38",
+   "dur": 2.1,
+   "loud": -21.04,
+   "floor": -63.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/fijne-dag.nl.mp3": {
+   "hash": "8cec1c662e17",
+   "dur": 0.89,
+   "loud": -21.29,
+   "floor": -64.1,
+   "dloud": -0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/floor-heeft-een-boodschappenlijstje-melk-kaas-brood-en-koffie.nl.mp3": {
+   "hash": "b366f98f2b18",
+   "dur": 4.55,
+   "loud": -19.94,
+   "floor": -60.2,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/goedkoop.nl.mp3": {
+   "hash": "458e4f436acb",
+   "dur": 0.77,
+   "loud": -20.27,
+   "floor": -60.9,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/hallo-spaart-u-zegels.nl.mp3": {
+   "hash": "c0e58483f111",
+   "dur": 1.91,
+   "loud": -21.01,
+   "floor": -63.6,
+   "dloud": -0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/het-boodschappenlijstje.nl.mp3": {
+   "hash": "6cb4446bb47e",
+   "dur": 1.48,
+   "loud": -19.47,
+   "floor": -57.8,
+   "dloud": 1.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/het-geld.nl.mp3": {
+   "hash": "973161346bfc",
+   "dur": 0.79,
+   "loud": -20.68,
+   "floor": -62.1,
+   "dloud": 0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/het-pak-de-pakken.nl.mp3": {
+   "hash": "5fb52a772bf8",
+   "dur": 1.66,
+   "loud": -20.1,
+   "floor": -58.7,
+   "dloud": 0.7,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/iets.nl.mp3": {
+   "hash": "06ba1db46bca",
+   "dur": 0.66,
+   "loud": -21.15,
+   "floor": -56.2,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/ik-pin-want-ik-heb-geen-geld-mee.nl.mp3": {
+   "hash": "5de3af703ee6",
+   "dur": 1.96,
+   "loud": -20.02,
+   "floor": -58.8,
+   "dloud": 0.8,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/in-de-aanbieding.nl.mp3": {
+   "hash": "0dc7abcf6932",
+   "dur": 1.21,
+   "loud": -20.85,
+   "floor": -57.9,
+   "dloud": -0.1,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/ja-hoor-dat-is-dan-vijftien-euro-tachtig.nl.mp3": {
+   "hash": "da6ee29da190",
+   "dur": 2.58,
+   "loud": -20.78,
+   "floor": -65.7,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/koffie-is-in-de-aanbieding-twee-pakken-voor-vijf-euro-dat-is-goedkoop.nl.mp3": {
+   "hash": "fc066de55806",
+   "dur": 4.37,
+   "loud": -20.35,
+   "floor": -61.1,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/mag-ik-pinnen.nl.mp3": {
+   "hash": "ad9af5945c46",
+   "dur": 0.85,
+   "loud": -21.14,
+   "floor": -57.1,
+   "dloud": -0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/mee.nl.mp3": {
+   "hash": "b5171968306e",
+   "dur": 0.54,
+   "loud": -21.05,
+   "floor": -66.5,
+   "dloud": -0.3,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/nee-dank-u-ik-heb-een-tas-mee.nl.mp3": {
+   "hash": "521d967da0b9",
+   "dur": 1.81,
+   "loud": -20.83,
+   "floor": -64.6,
+   "dloud": -0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/nee-dank-u-mag-ik-pinnen-ik-heb-geen-contant-geld-mee.nl.mp3": {
+   "hash": "b09f748cd386",
+   "dur": 3.16,
+   "loud": -20.78,
+   "floor": -60.0,
+   "dloud": 0.0,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/pinnen-ik-pin.nl.mp3": {
+   "hash": "00e3f65d2c4f",
+   "dur": 1.19,
+   "loud": -19.55,
+   "floor": -58.5,
+   "dloud": 1.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/want.nl.mp3": {
+   "hash": "a971b05a2d98",
+   "dur": 0.63,
+   "loud": -21.38,
+   "floor": -66.9,
+   "dloud": -0.6,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/wilt-u-de-bon.nl.mp3": {
+   "hash": "9deb6f9970e9",
+   "dur": 0.84,
+   "loud": -20.6,
+   "floor": -61.0,
+   "dloud": 0.2,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/ze-pakt-ook-iets-lekkers-een-zak-drop.nl.mp3": {
+   "hash": "ace9866be948",
+   "dur": 2.1,
+   "loud": -20.42,
+   "floor": -57.4,
+   "dloud": 0.4,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
+  "t4-15/ze-pakt-twee-pakken-melk.nl.mp3": {
+   "hash": "d69dcae4dec2",
+   "dur": 1.44,
+   "loud": -20.33,
+   "floor": -58.3,
+   "dloud": 0.5,
+   "status": "ok-auto",
+   "by": "measure",
+   "date": "2026-12-22"
+  },
   "tram/24-oktoberplein-zuid.nl.mp3": {
    "hash": "0409b1a8ccdf",
    "dur": 2.55,
@@ -19205,7 +23537,22 @@
   "t3-10|native": "t3-10/de-straat-is-rustig-maar-het-station-is-ver-weg.nl.mp3",
   "t3-11|native": "t3-11/ik-kies-de-grijze-lamp.nl.mp3",
   "t3-12|native": "t3-12/bram-is-verbaasd-in-de-koelkast-ik-vergeet-ook-alles.nl.mp3",
-  "t3-13|native": "t3-13/mijn-huis-heeft-een-mooie-tuin.nl.mp3"
+  "t3-13|native": "t3-13/mijn-huis-heeft-een-mooie-tuin.nl.mp3",
+  "t4-01|native": "t4-01/de-supermarkt.nl.mp3",
+  "t4-02|native": "t4-02/jullie-gaan-naar-de-stad.nl.mp3",
+  "t4-03|native": "t4-03/om-zes-uur-eet-luuk-warm.nl.mp3",
+  "t4-04|native": "t4-04/doen-ik-doe.nl.mp3",
+  "t4-05|native": "t4-05/het-eten-is-lekker-na-tien-minuten-is-alles-op.nl.mp3",
+  "t4-06|native": "t4-06/zijn-broer-vertelt-een-grappig-verhaal.nl.mp3",
+  "t4-07|native": "t4-07/ik-vind-kaas-lekker.nl.mp3",
+  "t4-08|native": "t4-08/het-vraagwoord.nl.mp3",
+  "t4-09|native": "t4-09/dom.nl.mp3",
+  "t4-10|native": "t4-10/samen.nl.mp3",
+  "t4-11|native": "t4-11/ja-kip-vind-ik-heel-lekker.nl.mp3",
+  "t4-12|native": "t4-12/de-aardbeien-kosten-vier-euro-per-kilo.nl.mp3",
+  "t4-13|native": "t4-13/de-druif-de-druiven.nl.mp3",
+  "t4-14|native": "t4-14/het-stukje.nl.mp3",
+  "t4-15|native": "t4-15/ja-hoor-dat-is-dan-vijftien-euro-tachtig.nl.mp3"
  },
  "reasons": {
   "start": {
@@ -19241,5 +23588,5 @@
    "en": "Clipping"
   }
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-22"
 }
