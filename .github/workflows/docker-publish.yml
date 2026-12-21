@@ -40,6 +40,9 @@ jobs:
       - name: Test Zinnenmixer sentences
         run: node tools/test/zinnen.mjs
 
+      - name: Test Windows-safe file names (no nul.nl.mp3 etc.)
+        run: node tools/test/audio-names.mjs
+
       - name: Image name (ghcr requires lowercase)
         id: img
         run: echo "name=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"

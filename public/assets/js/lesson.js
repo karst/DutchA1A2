@@ -18,10 +18,13 @@
   // Keep in sync with audio_slug() in includes/layout.php
   const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  // File name for a slug: Windows can't check out nul.nl.mp3 etc. Keep in sync with audio_name() in layout.php.
+  const AUDIO_RESERVED = { nul: "0" };
+  const fileName = (s) => (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/.test(s) ? AUDIO_RESERVED[s] || s + "_" : s);
   // Two recordings per text: <slug>.nl.mp3 = Dutch speaker (no accent, for LISTENING)
   // and <slug>.mp3 = English-accent version (for REPEATING). Keep in sync with layout.php.
   const audioSrc = (text, mode = "listen") => {
-    const base = `/audio/${LESSON_ID}/${slug(text)}`;
+    const base = `/audio/${LESSON_ID}/${fileName(slug(text))}`;
     if (mode === "native") return `${base}.nl.mp3`;
     if (mode === "accent") return `${base}.mp3`;
     return `${base}.nl.mp3|${base}.mp3`; // listen: Dutch, fall back to accent while not recorded

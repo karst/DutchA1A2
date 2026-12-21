@@ -15,6 +15,9 @@
   const LETTERS = JSON.parse(root.dataset.letters);    // { a: "aa", b: "bee", … }
   const NS = "http://www.w3.org/2000/svg";
 
+  // File name for a slug: Windows can't check out nul.nl.mp3 etc. Keep in sync with audio_name() in layout.php.
+  const AUDIO_RESERVED = { nul: "0" };
+  const fileName = (s) => (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/.test(s) ? AUDIO_RESERVED[s] || s + "_" : s);
   const U = {
     slug: (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""),
     pick: (a) => a[Math.floor(Math.random() * a.length)],
@@ -120,7 +123,7 @@
     if (!s || !has(folder, s)) return Promise.resolve(null);
     const key = folder + "/" + s;
     if (clips.has(key)) return clips.get(key);
-    const pr = fetch(`/audio/${folder}/${s}.nl.mp3`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject()))
+    const pr = fetch(`/audio/${folder}/${fileName(s)}.nl.mp3`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject()))
       .then(decode).then((b) => resample(b.getChannelData(0), b.sampleRate, SR)).catch(() => null);
     clips.set(key, pr);
     return pr;

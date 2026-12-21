@@ -33,6 +33,12 @@ def slug(s):
     s = "".join(c for c in s if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
+# Windows can't check out a file named nul.nl.mp3 (CON, PRN, AUX, NUL, COM1–9, LPT1–9 before the first dot), so such
+# slugs get another file name. Keep in sync with audio_name() in public/includes/layout.php.
+AUDIO_RESERVED = {"nul": "0"}
+def audio_name(slug):
+    return (AUDIO_RESERVED.get(slug) or slug + "_") if re.fullmatch(r"con|prn|aux|nul|com[1-9]|lpt[1-9]", slug) else slug
+
 def run(cmd, inp=None):
     return subprocess.run(cmd, input=inp, capture_output=True, check=True).stdout
 
@@ -124,7 +130,7 @@ def main():
     clips, report = [], []
     for (a, b, _), t in zip(groups, texts):
         clips.append(fade(x[max(0, int((a - 0.1) * SR)): int((b + 0.12) * SR)]))
-        report.append((t, round(b - a, 2), f"{slug(t)}{'.nl' if variant == 'native' else ''}.mp3"))
+        report.append((t, round(b - a, 2), f"{audio_name(slug(t))}{'.nl' if variant == 'native' else ''}.mp3"))
     # ONE gain for the whole recording session: the speech of all lines together goes to TARGET.
     # Every word gets the same boost, so soft words (and the room noise) aren't pushed up on their own.
     # The gain is chosen so the room noise lands on NOISE_TARGET (same hiss level in every session),

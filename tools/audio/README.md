@@ -27,3 +27,10 @@ found in its session by cross-correlation (all 670 matched, median score 0.999),
 de-hum + noise reduction (profile = room tone in the session's pauses), and the clip's own gain, fades and limiter
 are redone with one MP3 encode. Without noise reduction this reproduces the old files (correlation median 0.9995),
 so cuts and loudness are unchanged. Result: room noise −62.4 dBFS, high frequencies exactly as before.
+
+## Windows-safe file names
+Windows can't check out a file whose name before the first dot is CON, PRN, AUX, NUL, COM1–9 or LPT1–9, so the
+recording of "nul" is stored as `0.nl.mp3` / `0.mp3` (others would get a `_` suffix). The rule is `audio_name()` in
+`public/includes/layout.php`, copied in lesson.js, uitspraak.js, station-core.js, import_studio.py and process.py;
+only file names change, word and lesson ids stay. CI runs `node tools/test/audio-names.mjs`, which fails on any such
+name in the repo or among the expected recordings, and when the copies of the rule differ.

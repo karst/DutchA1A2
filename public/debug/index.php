@@ -53,7 +53,7 @@ foreach ($groups as &$g) {
         $rows = [];
         foreach ($items as $slug => $text) {
             $exists = is_file(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant));
-            $rows[] = ['text' => $text, 'slug' => (string)$slug, 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
+            $rows[] = ['text' => $text, 'slug' => audio_name((string)$slug), 'file' => basename(audio_file($g['id'], $slug, $variant)), 'exists' => $exists,
                        'mtime' => $exists ? filemtime(AUDIO_DIR . '/' . audio_file($g['id'], $slug, $variant)) : 0,
                        'url' => '/audio/' . audio_file($g['id'], $slug, $variant)];
             $total++;

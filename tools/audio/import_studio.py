@@ -26,6 +26,12 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 AUDIO = os.path.join(ROOT, "public", "audio")
 SR_OUT = 44100
 
+# Windows can't check out a file named nul.nl.mp3 (CON, PRN, AUX, NUL, COM1–9, LPT1–9 before the first dot), so such
+# slugs get another file name. Keep in sync with audio_name() in public/includes/layout.php.
+AUDIO_RESERVED = {"nul": "0"}
+def audio_name(slug):
+    return (AUDIO_RESERVED.get(slug) or slug + "_") if re.fullmatch(r"con|prn|aux|nul|com[1-9]|lpt[1-9]", slug) else slug
+
 # ---------------------------------------------------------------- io
 def read_wav(data: bytes):
     w = wave.open(io.BytesIO(data))
@@ -191,7 +197,7 @@ def main():
         s = stats(y); g = 10 ** ((ref["loud"] - s["loud"]) / 20)
         y, lim = limit(y * g)                                                    # never above −1 dBFS
         after = stats(y)
-        dest = os.path.join(a.out, t["group"], t["slug"] + (".nl.mp3" if t["variant"] == "native" else ".mp3"))
+        dest = os.path.join(a.out, t["group"], audio_name(t["slug"]) + (".nl.mp3" if t["variant"] == "native" else ".mp3"))
         note = "; ".join(t.get("warnings") or []) + (f" (limiter {lim:.1f} dB)" if lim < -0.05 else "")
         key = f"{t['group']}/{os.path.basename(dest)}"
         if os.path.exists(dest) and not a.force and key not in redo: note = ("exists, skipped (--force) " + note).strip(); skipped += 1

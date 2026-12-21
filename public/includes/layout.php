@@ -211,7 +211,21 @@ const STATION_LETTERS = ['a' => 'aa', 'b' => 'bee', 'c' => 'cee', 'd' => 'dee', 
 
 function audio_file(string $folder, string $slug, string $variant): string
 {
-    return $folder . '/' . $slug . ($variant === 'native' ? '.nl.mp3' : '.mp3');
+    return $folder . '/' . audio_name($slug) . ($variant === 'native' ? '.nl.mp3' : '.mp3');
+}
+
+/**
+ * File name (without .nl.mp3/.mp3) for a slug. Windows can't create a file whose name before the first dot is
+ * CON, PRN, AUX, NUL, COM1–9 or LPT1–9, so "nul.nl.mp3" would break Git checkout on Windows: such slugs get
+ * another file name — "nul" → "0", others get a "_" suffix. Only the FILE name changes; word and lesson ids
+ * (audio_slug) stay as they are. Keep in sync with AUDIO_RESERVED in lesson.js, uitspraak.js, station-core.js,
+ * tools/audio/import_studio.py + process.py (tools/test/audio-names.mjs checks this).
+ */
+const AUDIO_RESERVED = ['nul' => '0'];
+function audio_name(string $slug): string
+{
+    if (!preg_match('/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/', $slug)) { return $slug; }
+    return AUDIO_RESERVED[$slug] ?? $slug . '_';
 }
 
 /** Two buttons: Dutch speaker (listen) + English accent (repeat). */
@@ -683,7 +697,7 @@ function own_dictionary(array $themes): array
                     if (!empty($it['note'])) { $e['note'] = $it['note']; }
                     if (is_file($audioRoot . audio_file($meta['id'], $slug, 'native'))
                         || is_file($audioRoot . audio_file($meta['id'], $slug, 'accent'))) {
-                        $e['audio'] = $meta['id'] . '/' . $slug;
+                        $e['audio'] = $meta['id'] . '/' . audio_name($slug);
                     }
                     $out[] = $e;
                 }

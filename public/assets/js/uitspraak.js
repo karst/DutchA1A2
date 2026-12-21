@@ -7,6 +7,9 @@
   const api = window.LeerNL || { rate: () => 1, toast: () => {}, stop: () => {} };
   const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  // File name for a slug: Windows can't check out nul.nl.mp3 etc. Keep in sync with audio_name() in layout.php.
+  const AUDIO_RESERVED = { nul: "0" };
+  const fileName = (s) => (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/.test(s) ? AUDIO_RESERVED[s] || s + "_" : s);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
   // One player for this page's tools; follows the slow-mode setting.
@@ -134,7 +137,7 @@
         if (tokens[i] === " ") { await sleep(500); continue; }
         items[i].classList.add("is-current");
         try {
-          await playUrl(`/audio/letters/${slug(letters[tokens[i]])}.nl.mp3`);
+          await playUrl(`/audio/letters/${fileName(slug(letters[tokens[i]]))}.nl.mp3`);
         } catch {
           api.toast("De letters zijn nog niet opgenomen · Letter recordings not recorded yet.");
           run++;
@@ -162,7 +165,7 @@
     const nextBtn = drill.querySelector(".drill__next");
     let right = 0, total = 0, current = null, last = -1;
 
-    const play = () => playUrl(`/audio/klanken/${slug(current.word)}.nl.mp3`)
+    const play = () => playUrl(`/audio/klanken/${fileName(slug(current.word))}.nl.mp3`)
       .catch(() => api.toast("Deze woorden zijn nog niet opgenomen · These words are not recorded yet."));
 
     function next() {
