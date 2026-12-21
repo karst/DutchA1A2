@@ -89,14 +89,14 @@ def reasons_for(L, m, set_median):
 
 def load():
     if os.path.exists(OUT):
-        return json.load(open(OUT))
+        return json.load(open(OUT, encoding="utf-8"))
     return {"version": 1, "files": {}, "controls": {}}
 
 
 def save(db):
     db["updated"] = datetime.date.today().isoformat()
     db["files"] = dict(sorted(db["files"].items()))
-    with open(OUT, "w") as fh:
+    with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(db, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
 

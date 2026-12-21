@@ -36,6 +36,9 @@ def cli(argv):
 
 def main():
     multiprocessing.freeze_support()          # required for worker processes in the frozen .exe
+    for name in ("stdout", "stderr"):          # windowed .exe has no console; tools/audio/*.py still print
+        if getattr(sys, name) is None:
+            setattr(sys, name, open(os.devnull, "w", encoding="utf-8"))
     if "--cli" in sys.argv:
         args = [x for x in sys.argv[1:] if x != "--cli"]
         sys.exit(cli(args))

@@ -9,7 +9,7 @@ import datetime, json, os, re, shutil, time, traceback, wave
 from concurrent.futures import ProcessPoolExecutor, as_completed
 import multiprocessing as mp
 
-from . import names, runtime, worker, zipcheck
+from . import names, review_step, runtime, worker, zipcheck
 
 
 def stage_root(repo):
@@ -77,8 +77,7 @@ def _redo_set(repo, cfg, plan, log):
         txt = open(plan.beoordeling, encoding="utf-8").read()
         marks = re.findall(r"^(OK|OPNIEUW)\t(\S+\.mp3)", txt, re.M)
         redo |= {p for k, p in marks if k == "OPNIEUW"}
-        log(f"beoordeling.txt: {sum(k == 'OPNIEUW' for k, _ in marks)} line(s) marked OPNIEUW may be replaced "
-            "(marks are not written to audio-review.json — run review.py apply for that)")
+        log(f"beoordeling.txt: {sum(k == 'OK' for k, _ in marks)} × OK, {sum(k == 'OPNIEUW' for k, _ in marks)} × OPNIEUW")
     rev = os.path.join(repo, "public", "data", "audio-review.json")
     if cfg["respect_review_redo"] and os.path.exists(rev):
         with open(rev, encoding="utf-8") as fh:
@@ -168,7 +167,18 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
     session_file = {s["id"]: s["file"] for s in manifest.get("sessions", [])}
     take_session = {t["file"]: t["session"] for t in manifest.get("takes", [])}
     profile = _profiles(I, plan, cfg, log)
+    R, rpath = None, os.path.join(repo, "tools", "audio", "review.py")
+    if cfg.get("review_rate", True) or (cfg["use_beoordeling"] and plan.beoordeling):
+        if os.path.isfile(rpath):
+            R = runtime.load_review(rpath)
+        else:
+            log("tools/audio/review.py not found — no review list update", "warn")
     redo = _redo_set(repo, cfg, plan, log)
+    if R is not None and cfg["use_beoordeling"] and plan.beoordeling:
+        review_step.apply_marks(R, plan.beoordeling)          # marks are about the current files: before writing
+        log("beoordeling.txt marks applied to public/data/audio-review.json")
+    rate = R is not None and cfg.get("review_rate", True)
+    rated = []
     audio = os.path.join(repo, "public", "audio")
 
     jobs, used = [], {}
@@ -199,8 +209,8 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
                 summary["failed"] += 1; continue
         else:
             src = plan.silences[-1][1]
-        jobs.append(dict(take=t, key=key, dest=dest, renamed=slug != t.slug, replace=key in redo and os.path.exists(dest),
-                         job=dict(wav=t.path, profile=profile(src, sr), profile_sr=sr, nr=nr,
+        jobs.append(dict(take=t, key=key, line=dict(path=key, group=t.group, variant=t.variant, text=t.slug.replace("-", " ")), dest=dest, renamed=slug != t.slug, replace=key in redo and os.path.exists(dest),
+                         job=dict(key=key, wav=t.path, profile=profile(src, sr), profile_sr=sr, nr=nr,
                                   target=float(cfg["target_loudness"][t.variant]), ceiling=float(cfg["limiter_ceiling_db"]),
                                   tmp=os.path.join(plan.stage, "_encoded", t.group, fname))))
     done = summary["skipped"] + summary["failed"]
@@ -225,6 +235,8 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
             summary["processed"] += 1
             summary["renamed"] += item["renamed"]
             summary["written"].append(item["key"])
+            if res.get("rated"):
+                rated.append((item["line"], res["rated"]))
             note = " (redo, replaced)" if item["replace"] else ""
             if res["limiter"] < -0.05: note += f" (limiter {res['limiter']:.1f} dB)"
             log(f"{item['key']:44} floor {res['floor_raw']:6.1f}→{res['floor']:6.1f}  loud {res['loud']:6.1f}  "
@@ -233,7 +245,7 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
         emit("progress", done=done, total=summary["total"], name=t.label)
 
     if n == 1:
-        worker.init(spath, os.environ["PATH"])
+        worker.init(spath, os.environ["PATH"], rpath if rate else "")
         for item in jobs:
             if cancel and cancel.is_set():
                 summary["cancelled"] = True; break
@@ -244,7 +256,7 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
     else:
         ctx = mp.get_context("spawn")
         with ProcessPoolExecutor(max_workers=n, mp_context=ctx, initializer=worker.init,
-                                 initargs=(spath, os.environ["PATH"])) as pool:
+                                 initargs=(spath, os.environ["PATH"], rpath if rate else "")) as pool:
             futs = {pool.submit(worker.process, item["job"]): item for item in jobs}
             for f in as_completed(futs):
                 item = futs[f]
@@ -259,5 +271,13 @@ def _run(cfg, repo, zip_path, emit, cancel, log, summary):
                     finish(item, f.result())
                 except Exception as e:
                     finish(item, err=f"{type(e).__name__}: {e}")
-    if summary["processed"]:
-        log("Next (not in this app yet): tools/audio/loudness_check.py, then tools/audio/review.py rate")
+    if rate and rated:
+        counts, flagged = review_step.update(R, rated)
+        summary["review"] = counts
+        summary["flagged"] = len(flagged)
+        log(f"Review list: {len(rated)} file(s) rated — {counts.get('ok-auto', 0)} fine, {len(flagged)} to check on "
+            "/debug › Controleren" + (f", {sum(v for k, v in counts.items() if k not in ('ok-auto', 'check'))} kept your earlier mark" if any(k not in ('ok-auto', 'check') for k in counts) else ""))
+        for path, reasons, d in flagged:
+            log(f"  check  {path}: {', '.join(R.REASONS[r][1] for r in reasons)} ({d:+.1f} dB vs set)", "warn")
+    elif summary["processed"] and not rate:
+        log("Review list not updated (review_rate is off) — run tools/audio/review.py rate later")

@@ -61,8 +61,14 @@ def make_zip(path, extra=None, silences=True):
 
 def fake_repo(root):
     os.makedirs(os.path.join(root, "tools", "audio"))
-    shutil.copy(os.path.join(REPO, "tools", "audio", "import_studio.py"), os.path.join(root, "tools", "audio"))
+    for f in ("import_studio.py", "review.py"):
+        shutil.copy(os.path.join(REPO, "tools", "audio", f), os.path.join(root, "tools", "audio"))
     os.makedirs(os.path.join(root, "public", "audio", "station"))
+    os.makedirs(os.path.join(root, "public", "data"))
+    with open(os.path.join(root, "public", "data", "audio-review.json"), "w", encoding="utf-8") as fh:
+        json.dump({"version": 1, "controls": {}, "files": {
+            "station/bestaat-al.nl.mp3": {"hash": "aaaaaaaaaaaa", "dur": 1.0, "loud": -20.5, "floor": -60, "dloud": 0, "status": "ok-user", "by": "user", "date": "2026-12-20"},
+            "station/ouder.nl.mp3": {"hash": "bbbbbbbbbbbb", "dur": 1.0, "loud": -20.0, "floor": -60, "dloud": 0, "status": "ok-auto", "by": "measure", "date": "2026-12-20"}}}, fh)
     open(os.path.join(root, "public", "audio", "station", "bestaat-al.nl.mp3"), "wb").write(b"old")
     return root
 
@@ -126,8 +132,27 @@ def main():
         assert os.path.isdir(os.path.join(stage, "audio")) and not os.path.exists(os.path.join(stage, "manifest.json"))
         assert not os.path.exists(os.path.join(stage, "beoordeling.txt"))
         print("ok  default mode: newest silent take, existing kept, nul → 0, manifest/beoordeling not unpacked, log written")
+        # review list: same measurements and flags as review.py, marks on unchanged files kept, old entries kept
+        import hashlib
+        sys.path.insert(0, os.path.join(repo, "tools", "audio"))
+        from ingest import runtime as RT
+        R = RT.load_review(os.path.join(repo, "tools", "audio", "review.py"))
+        db = json.load(open(os.path.join(repo, "public", "data", "audio-review.json"), encoding="utf-8"))
+        for key, text in (("station/spoor.nl.mp3", "spoor"), ("t1-01/hallo.mp3", "hallo"), ("station/0.nl.mp3", "nul")):
+            e = db["files"][key]
+            p = os.path.join(audio, key)
+            assert e["hash"] == hashlib.md5(open(p, "rb").read()).hexdigest()[:12], key
+            m = R.measure({"path": p})
+            assert (e["dur"], e["loud"], e["floor"]) == (m["dur"], m["loud"], m["floor"]), key
+            assert e["status"] in ("ok-auto", "check") and e["by"] == "measure"
+        assert db["files"]["station/bestaat-al.nl.mp3"]["status"] == "ok-user"      # not rewritten: untouched
+        assert "station/ouder.nl.mp3" in db["files"] and db["controls"].get("station|native")
+        assert s["review"] and "flagged" in s
+        print(f"ok  review list: 3 files rated like review.py ({s['review']}), earlier marks and entries kept")
         s2, _ = run(cfg_for(repo, use_beoordeling=True), z)                   # OPNIEUW line may be replaced
         assert open(os.path.join(audio, "station", "bestaat-al.nl.mp3"), "rb").read() != b"old"
+        e = json.load(open(os.path.join(repo, "public", "data", "audio-review.json"), encoding="utf-8"))["files"]["station/bestaat-al.nl.mp3"]
+        assert e["by"] == "measure" and e["hash"] != "aaaaaaaaaaaa", e      # marked OPNIEUW → replaced → rated again
         assert pipeline.clean_stage(repo) == 1 and os.path.exists(os.path.join(repo, ".tmp", "opnames", "last-run.log"))
         print("ok  beoordeling.txt OPNIEUW replaces when enabled; clean_stage keeps the log")
 

@@ -22,8 +22,11 @@ DEFAULTS = {
     "include_accent": True,          # also process audio/<group>/<slug>.wav (ACCENT voice), not only *.nl.wav
     "use_manifest": False,           # True: read manifest.json and give every take its own session's silent take
                                      #       and noise settings (exactly like import_studio.py). False: newest stilte/*.wav
-    "use_beoordeling": False,        # True: lines marked OPNIEUW in the zip's beoordeling.txt may be overwritten
-    "respect_review_redo": True,     # lines with status "redo" in public/data/audio-review.json may be overwritten
+    "use_beoordeling": False,        # True: apply the zip's beoordeling.txt marks to audio-review.json first (like
+                                     #       import_studio.py) and let lines marked OPNIEUW be overwritten
+    "respect_review_redo": True,
+    "review_rate": True,             # rate the new files for /debug › Controleren (public/data/audio-review.json),
+                                     # with tools/audio/review.py's measurements — like `review.py rate` after a batch     # lines with status "redo" in public/data/audio-review.json may be overwritten
 
     # Output
     "overwrite_existing": False,     # False = an existing public/audio file is left alone (like import_studio.py without --force)

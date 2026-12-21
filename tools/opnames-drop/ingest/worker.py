@@ -12,18 +12,24 @@ arguments; the MP3 is written to the staging folder and moved into public/audio 
 import os, sys
 
 _I = None
+_R = None
 
 
-def init(studio_file, path_env):
+def init(studio_file, path_env, review_file=""):
     """Worker-process start: same PATH (ffmpeg) and the same import_studio.py as the main process."""
     global _I
     os.environ["PATH"] = path_env
+    for name in ("stdout", "stderr"):                 # windowed .exe: no console, and review.py prints
+        if getattr(sys, name) is None:
+            setattr(sys, name, open(os.devnull, "w"))
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     if here not in sys.path:
         sys.path.insert(0, here)
     from ingest import runtime
     runtime.hide_consoles()
     _I = runtime.load_studio(studio_file)
+    global _R
+    _R = runtime.load_review(review_file) if review_file else None
 
 
 def process(job):
@@ -44,5 +50,10 @@ def process(job):
     after = I.stats(y)
     os.makedirs(os.path.dirname(job["tmp"]), exist_ok=True)
     I.write_mp3(y, job["tmp"])
-    return {"floor_raw": before["floor"] if before else None, "floor": after["floor"], "loud": after["loud"],
+    # review.py's own measurement of the finished MP3 (its hash/loudness/edges/noise/voiced time), for the review list
+    rated = None
+    if _R is not None:
+        rated = _R.measure({"path": job["tmp"]})            # an absolute path: os.path.join keeps it as it is
+        rated["path"] = job["key"]
+    return {"rated": rated, "floor_raw": before["floor"] if before else None, "floor": after["floor"], "loud": after["loud"],
             "hf8k": after["hf8k"], "lead": after["lead"], "trail": after["trail"], "limiter": lim}

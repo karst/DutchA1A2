@@ -253,6 +253,8 @@ class OpnamesTab:
                 self.now.configure(text="Failed", text_color=ERR)
                 return
             text = f"Processed {s['processed']} · skipped {s['skipped']} · failed {s['failed']} · renamed {s['renamed']}"
+            if "flagged" in s:
+                text += f" · {s['flagged']} to check" if s["flagged"] else " · review: all fine"
             if s["cancelled"]:
                 text += " · stopped early"
             self.result.configure(text=text, text_color=ERR if s["failed"] else (WARN if s["cancelled"] else OK))

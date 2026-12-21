@@ -16,7 +16,9 @@ Drag a `leernl-opnames-*.zip` from `/debug` › Opnamestudio onto the window and
    there applies without rebuilding. The noise profile is the newest `stilte/*.wav`.
 4. **Write** each MP3 to the staging folder first, then move it into `public/audio/` in one step, so a crash never
    leaves a half-written file behind.
-5. **Log**: a short line per file in the window; the full log (noise floor before/after, loudness, high frequencies,
+5. **Review list**: every new file is rated for `/debug` › Controleren (`public/data/audio-review.json`), the
+   way `tools/audio/review.py rate` does it — see below.
+6. **Log**: a short line per file in the window; the full log (noise floor before/after, loudness, high frequencies,
    silence before/after, limiter) goes to `<repo>/.tmp/opnames/last-run.log`.
 
 Guardrails:
@@ -29,11 +31,20 @@ Guardrails:
 - **Existing files** are left alone unless you turn on *Overwrite existing files*. Lines with status `redo` in
   `public/data/audio-review.json` may always be replaced (as `import_studio.py` does).
 - The app never lists or reads `public/audio/` or `public/assets/og/`; it only checks whether the one file it is about
-  to write already exists.
+  to write already exists (the review measurement is done on its own copy in the staging folder).
 - One run per repo at a time (a lock file in `.tmp/opnames/`).
 
-Not in this app (yet): `loudness_check.py` and `review.py rate`, which the standing rules ask for after every batch,
-and the marks in `beoordeling.txt` going into `audio-review.json` (`review.py apply`). The window is built from tabs
+### Review list
+`review.py rate` asks PHP for every line the site expects and measures the files that are new or changed. The app
+already knows which files are new (it just wrote them), so it needs no PHP: each worker measures its MP3 with
+`review.py`'s own `measure()` right after encoding, and at the end the same `reasons_for()` flags (start/end cut off,
+noise, ±5 dB from the set, shorter/longer than the text, clipping) and the same marks rule (your OK/redo on an
+unchanged file is kept) are applied. On the 429 Thema 2/4 files of 21 Dec 2026 this gave exactly the same statuses,
+reasons and loudness as `review.py rate`. Flagged files are listed in the log and appear on `/debug` › Controleren
+after you push. Only `review.py rate` removes entries of files that no longer exist. With `use_beoordeling` on, the
+zip's marks are applied first (`review.py apply`), as `import_studio.py` does.
+
+Not in this app (yet): `loudness_check.py`. The window is built from tabs
 (`TABS` in `gui/app.py`), so tabs for `tools/audio/loudness_check.py`, `tools/build_dictionary.py`,
 `tools/og/make_og.py` or `tools/test/*.mjs` can be added later.
 
@@ -50,7 +61,8 @@ or rebuild after editing it. The repo folder and the *Overwrite* switch are save
 | `limiter_ceiling_db` | −1.0 | peak limiter ceiling |
 | `include_accent` | true | also process `<slug>.wav` (ACCENT voice), not only `*.nl.wav` |
 | `use_manifest` | false | true = each take gets its own session's silent take and settings from `manifest.json`, exactly like `import_studio.py` |
-| `use_beoordeling` | false | true = lines marked OPNIEUW in the zip's `beoordeling.txt` may be replaced |
+| `use_beoordeling` | false | true = apply the zip's `beoordeling.txt` marks to `audio-review.json` first, and let lines marked OPNIEUW be replaced |
+| `review_rate` | true | rate the new files in `audio-review.json` (review list) |
 | `respect_review_redo` | true | lines with status `redo` in `audio-review.json` may be replaced |
 | `overwrite_existing` | false | replace files that already exist |
 | `reserved_name_action` / `reserved_renames` | `"rename"` / `{"nul": "0"}` | see Guardrails |
@@ -87,7 +99,8 @@ ingest/zipcheck.py    zip checks + unpacking
 ingest/names.py       Windows reserved-name guard
 ingest/runtime.py     loads the repo's import_studio.py, finds ffmpeg, hides console windows
 ingest/worker.py      one take → one MP3 (import_studio.py's steps, in its order)
-ingest/pipeline.py    the run: staging, parallel workers, moving files, log, summary
+ingest/review_step.py review list update with review.py's functions
+ingest/pipeline.py    the run: staging, parallel workers, moving files, review list, log, summary
 gui/app.py            the window (tabs)
 tests/test_pipeline.py  checks: output byte-identical to import_studio.py, guards, refusals
 build.bat, requirements.txt

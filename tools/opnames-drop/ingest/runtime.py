@@ -68,6 +68,17 @@ def load_studio(path):
     return mod
 
 
+def load_review(path):
+    """tools/audio/review.py from the repo (it imports import_studio, which is already loaded under that name)."""
+    if "review" in sys.modules and getattr(sys.modules["review"], "__file__", "") == path:
+        return sys.modules["review"]
+    spec = importlib.util.spec_from_file_location("review", path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["review"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def sha(path):
     return hashlib.sha256(open(path, "rb").read()).hexdigest()[:12]
 
