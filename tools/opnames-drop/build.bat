@@ -5,8 +5,12 @@ rem ffmpeg: put ffmpeg.exe in tools\opnames-drop\vendor\ (preferred), or have it
 setlocal EnableExtensions EnableDelayedExpansion
 cd /d "%~dp0"
 
-set "PY=python"
-where py >nul 2>nul && set "PY=py -3"
+rem Find a real Python: the py launcher, or python on PATH. The Microsoft Store shortcut "python" doesn't count.
+set "PY="
+py -3 -c "import sys" >nul 2>nul && set "PY=py -3"
+if not defined PY python -c "import sys" >nul 2>nul && set "PY=python"
+if not defined PY goto :nopython
+%PY% -c "import tkinter" >nul 2>nul || goto :notk
 if not exist ".venv\Scripts\python.exe" (
   echo Creating .venv ...
   %PY% -m venv .venv || goto :fail
@@ -46,9 +50,22 @@ echo NOTE: building without ffmpeg. Put ffmpeg.exe next to opnames-ingest.exe or
 echo.
 echo Done: %~dp0dist\opnames-ingest.exe
 echo The first start writes opnames.config.json next to it.
+pause
 exit /b 0
+
+:nopython
+echo Python is not installed (the "python" command only opens the Microsoft Store).
+echo Install Python 3.12 or newer from https://www.python.org/downloads/windows/
+echo with the default options, then run build.bat again.
+goto :fail
+
+:notk
+echo This Python has no Tk (needed for the window). Reinstall Python from python.org
+echo and keep "tcl/tk and IDLE" ticked, then run build.bat again.
+goto :fail
 
 :fail
 echo.
 echo Build failed.
+pause
 exit /b 1
