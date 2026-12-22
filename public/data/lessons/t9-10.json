@@ -1,0 +1,354 @@
+{
+  "id": "t9-10",
+  "number": "9.10",
+  "nl": "Ik, mij, mijn",
+  "en": "Pronouns: subject, object and possessive",
+  "goals": [
+    "Use the right form: ik / mij / mijn, hij / hem / zijn …",
+    "Choose the stressed or short form: jij or je, mij or me",
+    "Use ons or onze"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Alle vormen",
+      "en": "All the forms",
+      "paragraphs": [
+        "Who does it (subject): Ik bel. Who it happens to (object): Hij belt mij. Whose it is (possessive): Dat is mijn telefoon.",
+        "Many forms have a stressed and a short one, just like in speech: jij/je, wij/we, zij/ze, mij/me. Use the short one normally and the long one for stress or contrast: Waar woon je? — In Utrecht. En jij? (stress on jij).",
+        "ons or onze: ons with a het-word (ons huis), onze with a de-word or a plural (onze tuin, onze kinderen). Trick: de-word and onze both end in e.",
+        "Non-binary people often use die/hen/hun (more in A2, lesson 18.3). If you're not sure, just ask."
+      ],
+      "table": [
+        [
+          "wie doet het?",
+          "aan wie? (object)",
+          "van wie? (bezit)"
+        ],
+        [
+          "ik",
+          "mij / me",
+          "mijn"
+        ],
+        [
+          "jij / je",
+          "jou / je",
+          "jouw / je"
+        ],
+        [
+          "u",
+          "u",
+          "uw"
+        ],
+        [
+          "hij",
+          "hem",
+          "zijn"
+        ],
+        [
+          "zij / ze",
+          "haar",
+          "haar"
+        ],
+        [
+          "het",
+          "het",
+          "—"
+        ],
+        [
+          "die / hen (non-binair)",
+          "hen / die",
+          "hun / diens"
+        ],
+        [
+          "wij / we",
+          "ons",
+          "ons / onze"
+        ],
+        [
+          "jullie",
+          "jullie",
+          "jullie"
+        ],
+        [
+          "zij / ze",
+          "hen / hun / ze",
+          "hun"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Hij geeft haar zijn fiets.",
+          "en": "He gives her his bike."
+        },
+        {
+          "nl": "Kun je me helpen? — Ik help jou altijd!",
+          "en": "Can you help me? — I always help you!"
+        },
+        {
+          "nl": "Dit is ons huis en dat is onze tuin.",
+          "en": "This is our house and that's our yard."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies de goede vorm",
+      "en": "Choose the right form",
+      "items": [
+        {
+          "q": "Ik zie ___ morgen. (hij)",
+          "options": [
+            "hem",
+            "hij",
+            "zijn"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "object: hem.",
+            "en": "Object: hem."
+          }
+        },
+        {
+          "q": "Is dit ___ jas? (jij)",
+          "options": [
+            "jouw",
+            "jou",
+            "jij"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bezit: jouw.",
+            "en": "Possessive: jouw."
+          }
+        },
+        {
+          "q": "Zij belt ___ elke dag. (ik)",
+          "options": [
+            "me",
+            "mijn",
+            "ik"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "object: me / mij.",
+            "en": "Object: me."
+          }
+        },
+        {
+          "q": "Dat is ___ auto. (wij, de auto)",
+          "options": [
+            "onze",
+            "ons"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de-woord → onze.",
+            "en": "de-word → onze."
+          }
+        },
+        {
+          "q": "Dat is ___ huis. (wij, het huis)",
+          "options": [
+            "ons",
+            "onze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het-woord → ons.",
+            "en": "het-word → ons."
+          }
+        },
+        {
+          "q": "Waar is Fatma? Ik heb ___ niet gezien.",
+          "options": [
+            "haar",
+            "zij",
+            "hun"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "object van zij: haar.",
+            "en": "Object of zij: haar."
+          }
+        },
+        {
+          "q": "Mijn buren zijn op vakantie. Ik geef ___ planten water.",
+          "options": [
+            "hun",
+            "hen",
+            "ze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bezit: hun.",
+            "en": "Possessive: hun."
+          }
+        },
+        {
+          "q": "Ik woon in Utrecht. En ___? (stress)",
+          "options": [
+            "jij",
+            "je"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Met nadruk: jij.",
+            "en": "Stressed: jij."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "De verhuizing",
+      "en": "The move",
+      "lines": [
+        {
+          "who": "Lisanne",
+          "nl": "Is dit jouw doos of mijn doos?",
+          "en": "Is this your box or my box?"
+        },
+        {
+          "who": "Ties",
+          "nl": "Dat is mijn doos. Jouw dozen staan in de gang.",
+          "en": "That's my box. Your boxes are in the hallway."
+        },
+        {
+          "who": "Lisanne",
+          "nl": "En de lamp? Is die van ons?",
+          "en": "And the lamp? Is it ours?"
+        },
+        {
+          "who": "Ties",
+          "nl": "Nee, die is van mijn broer. Ik geef hem de lamp morgen terug.",
+          "en": "No, it's my brother's. I'll give him the lamp back tomorrow."
+        },
+        {
+          "who": "Lisanne",
+          "nl": "Oké. Help je me even met onze bank?",
+          "en": "Okay. Will you help me with our couch for a second?"
+        },
+        {
+          "who": "Ties",
+          "nl": "Natuurlijk help ik je!",
+          "en": "Of course I'll help you!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De dozen van Lisanne staan in de gang.",
+          "a": true,
+          "en": "Lisanne's boxes are in the hallway.",
+          "why": {
+            "nl": "Ja: Jouw dozen staan in de gang.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De lamp is van Lisanne.",
+          "a": false,
+          "en": "The lamp is Lisanne's.",
+          "why": {
+            "nl": "Nee, van de broer van Ties.",
+            "en": "No, Ties's brother's."
+          }
+        },
+        {
+          "q": "Ties helpt Lisanne met de bank.",
+          "a": true,
+          "en": "Ties helps Lisanne with the couch.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ken jij Mo? Ja, ik ken ___ goed. (hij)",
+          "verb": "hij",
+          "a": [
+            "hem"
+          ],
+          "en": "Do you know Mo? Yes, I know him well.",
+          "why": {
+            "nl": "object: hem.",
+            "en": "Object: hem."
+          }
+        },
+        {
+          "q": "Dit is ___ kat. (zij, enkelvoud)",
+          "verb": "zij",
+          "a": [
+            "haar"
+          ],
+          "en": "This is her cat.",
+          "why": {
+            "nl": "bezit: haar.",
+            "en": "Possessive: haar."
+          }
+        },
+        {
+          "q": "Kom je bij ___ eten? (wij)",
+          "verb": "wij",
+          "a": [
+            "ons"
+          ],
+          "en": "Are you coming to eat at our place?",
+          "why": {
+            "nl": "object: ons.",
+            "en": "Object: ons."
+          }
+        },
+        {
+          "q": "Jullie hebben ___ fietsen buiten gezet. (jullie)",
+          "verb": "jullie",
+          "a": [
+            "jullie"
+          ],
+          "en": "You put your bikes outside.",
+          "why": {
+            "nl": "jullie = jullie.",
+            "en": "Same form."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say whose phone this is.",
+          "nl": "Dit is mijn telefoon."
+        },
+        {
+          "prompt": "Ask a friend to help you.",
+          "nl": "Kun je me helpen?"
+        },
+        {
+          "prompt": "Describe your home with ons/onze.",
+          "nl": "Ons huis is … en onze tuin is …"
+        }
+      ]
+    }
+  ]
+}

@@ -293,6 +293,105 @@
   if (document.fonts) document.fonts.ready.then(fitAll);
 
   /* ---------------- section renderers ---------------- */
+  /* ---------------- live public numbers (Thema 10): poll graph of the Tweede Kamer, minimum wage table ---------------- */
+  const LIVE = (() => { try { return JSON.parse(root.dataset.live || "{}"); } catch { return {}; } })();
+  const svgEl = (tag, attrs = {}) => svg(tag, attrs);
+  const PARTY_COLOR = { PRO: "#d7263d", PVV: "#5b6b7a", JA21: "#1b2a5c", D66: "#3bb273", VVD: "#f28c28", CDA: "#0e6b3c", FvD: "#8c1c3a",
+    "50Plus": "#7e4bb3", PvdD: "#9acd32", SP: "#ff6f61", ChristenUnie: "#2a9df4", SGP: "#b8860b", Volt: "#502379", DENK: "#17b3c4", BBB: "#6b8e23" };
+  const OTHER_COLORS = ["#8d99ae", "#a26769", "#6d597a", "#b56576", "#355070", "#e56b6f"];
+  const nlNum = (x, d = 1) => Number(x).toLocaleString("nl-NL", { minimumFractionDigits: 0, maximumFractionDigits: d });
+  const euro = (x) => "€ " + Number(x).toLocaleString("nl-NL", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  // whole seats that add up to `total` (largest remainder)
+  function toSeats(values, total) {
+    const sum = values.reduce((a, b) => a + b, 0) || 1;
+    const raw = values.map((v) => (v * total) / sum), out = raw.map(Math.floor);
+    let left = total - out.reduce((a, b) => a + b, 0);
+    raw.map((r, i) => [r - Math.floor(r), i]).sort((a, b) => b[0] - a[0]).forEach(([, i]) => { if (left > 0) { out[i]++; left--; } });
+    return out;
+  }
+  // 150 dots in half rings, filled left to right
+  function hemicycle(groups) {
+    const total = groups.reduce((a, g) => a + g.seats, 0), rows = 8, r0 = 40, r1 = 96;
+    const radii = Array.from({ length: rows }, (_, i) => r0 + ((r1 - r0) * i) / (rows - 1));
+    const sumR = radii.reduce((a, b) => a + b, 0);
+    let per = radii.map((r) => Math.round((total * r) / sumR));
+    per[rows - 1] += total - per.reduce((a, b) => a + b, 0);
+    const pts = [];
+    radii.forEach((r, i) => { for (let k = 0; k < per[i]; k++) { const a = Math.PI - (Math.PI * k) / Math.max(1, per[i] - 1); pts.push({ a, x: 100 + r * Math.cos(a), y: 104 - r * Math.sin(a) }); } });
+    pts.sort((p, q) => q.a - p.a);
+    const svg = svgEl("svg", { viewBox: "0 0 200 110", class: "hemi", role: "img" });
+    let i = 0;
+    groups.forEach((g) => { for (let k = 0; k < g.seats; k++, i++) { const p = pts[i]; const c = svgEl("circle", { cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: "3.6", fill: g.color }); c.append(svgEl("title")); c.firstChild.textContent = `${g.name}: ${g.seats}`; svg.append(c); } });
+    const t = svgEl("text", { x: "100", y: "100", "text-anchor": "middle", class: "hemi__total" }); t.textContent = String(total); svg.append(t);
+    return svg;
+  }
+  function livePeilingen(d) {
+    const parties = (d.parties || []).map((p, i) => ({ ...p, color: PARTY_COLOR[p.name] || OTHER_COLORS[i % OTHER_COLORS.length] }));
+    const pollSeats = toSeats(parties.map((p) => p.poll), 150);
+    const views = {
+      peiling: parties.map((p, i) => ({ name: p.name, seats: pollSeats[i], color: p.color })).sort((a, b) => b.seats - a.seats),
+      uitslag: parties.map((p) => ({ name: p.name, seats: p.result, color: p.color })).filter((g) => g.seats > 0).sort((a, b) => b.seats - a.seats),
+    };
+    const graph = el("div", { class: "hemi-wrap" });
+    const legend = el("ol", { class: "hemi-legend body-medium" });
+    const note = el("p", { class: "body-small en hemi-note" });
+    const pollSum = parties.reduce((a, p) => a + p.poll, 0);
+    function show(view) {
+      const g = views[view];
+      graph.replaceChildren(hemicycle(g));
+      graph.firstChild.setAttribute("aria-label", g.map((x) => `${x.name} ${x.seats}`).join(", "));
+      legend.replaceChildren(...g.map((x) => {
+        const p = parties.find((q) => q.name === x.name);
+        const sw = el("span", { class: "hemi-legend__dot", "aria-hidden": "true" }); sw.style.setProperty("--c", x.color);
+        return el("li", {}, sw, el("b", { text: x.name }), " ", el("span", { text: String(x.seats) }),
+          view === "peiling" ? el("span", { class: "en", text: ` (${nlNum(p.poll)} · nu ${p.result})` }) : null);
+      }));
+      note.textContent = view === "peiling"
+        ? `Peiling = gemiddelde van de laatste peilingen${d.newest ? ` (nieuwste: ${d.newest})` : ""}. Polls: the averages (in brackets) add up to ${nlNum(pollSum)} seats, so for the graph they're shared out over 150; "nu" = seats now. A poll is not an election.`
+        : "Verkiezing: the seats of the Tweede Kamer now, from the last election.";
+    }
+    const seg = el("div", { class: "hemi-seg", role: "radiogroup", "aria-label": "Toon · Show" });
+    [["peiling", "Peiling"], ["uitslag", "Verkiezing"]].forEach(([k, label], i) => {
+      const b = el("button", { type: "button", class: "hemi-seg__btn state-layer", role: "radio", "aria-checked": String(i === 0), text: label });
+      b.addEventListener("click", () => { seg.querySelectorAll("button").forEach((x) => x.setAttribute("aria-checked", String(x === b))); show(k); });
+      seg.append(b);
+    });
+    show("peiling");
+    // two quick questions made from today's numbers (not scored)
+    const top = views.peiling[0], topRes = views.uitslag[0];
+    const quiz = el("div", { class: "hemi-quiz" });
+    [[`Welke partij is nu het grootst in de peilingen?`, top.name], [`Welke partij kreeg de meeste zetels bij de laatste verkiezing?`, topRes.name]].forEach(([q, a]) => {
+      const opts = shuffle([a, ...shuffle(parties.map((p) => p.name).filter((n) => n !== a)).slice(0, 2)]);
+      const out = el("p", { class: "body-medium" });
+      quiz.append(el("p", { class: "body-large", lang: "nl", text: q }), el("div", { class: "options", role: "group" }, opts.map((o) => {
+        const b = el("button", { type: "button", class: "option state-layer", text: o });
+        b.addEventListener("click", () => { out.textContent = o === a ? `Goed! ${a}.` : `Nee — kijk nog eens naar de grafiek. Het is ${a}.`; });
+        return b;
+      })), out);
+    });
+    const src = el("p", { class: "body-small en hemi-source" }, "Bron · Source: ",
+      el("a", { href: d.source || "https://www.allepeilingen.com/", rel: "noopener", text: "AllePeilingen.com" }), " (data: Wikipedia, CC BY-SA) · ",
+      d.via === "snapshot" ? `saved copy of ${d.read}` : `read ${d.read}`);
+    return [seg, graph, legend, note, quiz, src];
+  }
+  function liveMinimumloon(d) {
+    const rows = d.rows || [];
+    const top = (rows.find((r) => r.min >= 21) || rows[0] || { hour: 1 }).hour;
+    const table = el("div", { class: "table-wrap" }, el("table", { class: "info-table body-medium" },
+      el("thead", {}, el("tr", {}, ["Leeftijd", "Procent", "Per uur"].map((c) => el("th", { text: c })))),
+      el("tbody", {}, rows.map((r) => el("tr", {}, el("td", { lang: "nl", text: r.age }), el("td", { text: `${nlNum((r.hour / top) * 100)}%` }), el("td", { text: euro(r.hour) }))))));
+    // a small calculator: age + hours → gross pay
+    const age = el("select", { class: "text-field", "aria-label": "Leeftijd · Age" }, rows.map((r, i) => el("option", { value: String(i), text: r.age })));
+    const hours = el("input", { class: "text-field", type: "number", min: "1", max: "60", value: "20", inputmode: "numeric", "aria-label": "Uren per week · Hours a week" });
+    const out = el("p", { class: "body-large", lang: "nl" });
+    const calc = () => { const r = rows[Number(age.value)] || rows[0]; const h = Math.max(0, Math.min(60, Number(hours.value) || 0)); if (r) out.textContent = `${h} uur × ${euro(r.hour)} = ${euro(h * r.hour)} per week (bruto).`; };
+    age.addEventListener("change", calc); hours.addEventListener("input", calc); calc();
+    const src = el("p", { class: "body-small en hemi-source" }, "Bron · Source: ",
+      el("a", { href: d.source || "https://www.rijksoverheid.nl/onderwerpen/minimumloon", rel: "noopener", text: "Rijksoverheid" }),
+      d.from ? ` · vanaf ${d.from}` : "", " · bruto (gross) · ", d.via === "snapshot" ? `saved copy of ${d.read}` : `read ${d.read}`);
+    return [table, el("div", { class: "wage-calc" }, el("label", { class: "label-large" }, "Leeftijd · Age ", age), el("label", { class: "label-large" }, "Uren per week · Hours a week ", hours)), out, src];
+  }
+
   const render = {
     vocab(s) {
       return el("section", { class: "lesson-section" }, sectionHead(s),
@@ -331,6 +430,17 @@
       }
       return el("section", { class: "lesson-section" }, sectionHead(s),
         el("div", { class: "text-tools" }, toggle), box);
+    },
+
+    live(s) {
+      const d = LIVE[s.source];
+      const body = !d ? [el("p", { class: "body-large", text: "De cijfers zijn nu niet te laden · The numbers can't be loaded right now." })]
+        : s.source === "peilingen" ? livePeilingen(d) : liveMinimumloon(d);
+      return el("section", { class: "lesson-section" }, el("aside", { class: "card info-card live-card" },
+        el("div", { class: "info-card__icon", "aria-hidden": "true" }, icon(s.source === "peilingen" ? "how_to_vote" : "euro")),
+        el("div", { class: "info-card__body" },
+          el("h2", { class: "title-large" }, el("span", { lang: "nl", text: s.title }), s.en ? en(` · ${s.en}`, "title-medium") : null),
+          (s.paragraphs || []).map((p) => el("p", { class: "body-large", text: p })), body)));
     },
 
     info(s) {

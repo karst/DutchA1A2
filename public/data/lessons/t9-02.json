@@ -1,6 +1,6 @@
 {
-  "id": "h1-02",
-  "number": "H2",
+  "id": "t9-02",
+  "number": "9.2",
   "nl": "Tellen, tijd en de tegenwoordige tijd",
   "en": "Numbers, the clock and the present tense",
   "goals": [
@@ -238,7 +238,7 @@
         "Find the stem: the infinitive minus -en. werken → werk.",
         "ik = stem · jij, u, hij, zij, het = stem + t · wij, jullie, zij (they) = the infinitive.",
         "Keep the sound the same: studeren → ik studeer (long ee, so two e's). hebben → ik heb (no double letter at the end).",
-        "A stem never ends in z or v: reizen → ik reis, blijven → ik blijf.",
+        "The stem can't end in z or v — they turn into s and f: reizen → ik reis, blijven → ik blijf.",
         "Questions start with the verb. With jij/je the t falls off: jij werkt → werk jij? The same when the sentence starts with something else: Vandaag werk jij."
       ],
       "tableNl": true,
@@ -571,7 +571,7 @@
             "nu"
           ],
           "a": [
-            "Waar woon je nu?"
+            "Waar woon jij?"
           ],
           "en": "Where do you live now?"
         },

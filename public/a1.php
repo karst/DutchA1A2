@@ -16,13 +16,13 @@ $shapes = ['cookie9', 'sunny', 'clover4', 'flower', 'cookie9', 'sunny'];
 $short  = fn(string $en) => trim(explode(' — ', $en)[0]);
 $totalReady = 0;
 foreach ($themes['themes'] as $t) {
-    if (($t['level'] ?? '') === 'A1' && ($t['kind'] ?? '') !== 'review') {
+    if (($t['level'] ?? '') === 'A1' && ($t['kind'] ?? '') !== 'extra') {
         $totalReady += count(array_filter($t['lessons'], fn($l) => !empty($l['ready']) && !is_test($l)));
     }
 }
 
 /** One lesson row inside a drawer (same data attributes as the theme page, so app.js paints it). */
-function a1_row(array $themes, array $lesson, int $i, bool $review): string
+function a1_row(array $themes, array $lesson, int $i, bool $extra): string
 {
     if (empty($lesson['ready'])) {
         return '          <li><div class="lesson-row lesson-row--sm card is-locked" aria-disabled="true">'
@@ -30,7 +30,7 @@ function a1_row(array $themes, array $lesson, int $i, bool $review): string
             . '<span class="lesson-row__text"><span class="title-medium nl" lang="nl">' . h($lesson['nl']) . '</span>'
             . '<span class="body-small en">' . h($lesson['en']) . ' · binnenkort · coming soon</span></span>' . icon('lock') . '</div></li>' . "\n";
     }
-    $req = $review ? null : lesson_requires($themes, $lesson['id']);
+    $req = $extra ? null : lesson_requires($themes, $lesson['id']);
     return '          <li><a class="lesson-row lesson-row--sm card card--interactive state-layer" href="' . h(lesson_url($lesson['id'])) . '"'
         . ' data-lesson-row="' . h($lesson['id']) . '" data-requires="' . h($req['id'] ?? '') . '"' . (is_test($lesson) ? ' data-test data-n="' . (int) $lesson['questions'] . '" data-pass="' . h((string) $lesson['pass']) . '"' : '') . '>'
         . '<span class="lesson-row__num" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="' . ['cookie9', 'sunny', 'clover4', 'flower'][$i % 4] . '"/></svg><span>' . h($lesson['number']) . '</span></span>'
@@ -91,12 +91,12 @@ page_start('A1 · Beginner', [
           </details>
 <?php endforeach;
 foreach ($themes['themes'] as $t):
-    if (($t['kind'] ?? '') !== 'review') { continue; }
+    if (($t['kind'] ?? '') !== 'extra') { continue; }
     $ready = count(array_filter($t['lessons'], fn($l) => !empty($l['ready']))); ?>
-          <details class="a1-theme a1-theme--review card" data-a1-theme="<?= h((string) $t['id']) ?>" data-review>
-            <summary class="a1-theme__head state-layer" data-unlock="herhaling">
-              <span class="a1-theme__num" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg><span>H</span></span>
-              <span class="a1-theme__text"><span class="label-medium">Herhaling · Review</span>
+          <details class="a1-theme a1-theme--review card" data-a1-theme="<?= h((string) $t['id']) ?>" data-extra>
+            <summary class="a1-theme__head state-layer" data-unlock="<?= h(class_unlock($t) ?? '') ?>">
+              <span class="a1-theme__num" aria-hidden="true"><svg viewBox="0 0 100 100"><path data-shape="clover4"/></svg><span><?= h((string) $t['id']) ?></span></span>
+              <span class="a1-theme__text"><span class="label-medium"><?= h(theme_label($t)) ?> · Extra</span>
                 <span class="title-large" lang="nl"><?= h($t['nl']) ?></span>
                 <span class="body-small en"><?= h($short($t['en'])) ?> · <span data-theme-count>0</span> / <?= $ready ?></span></span>
               <?= icon('expand_more', 'icon a1-theme__chev') ?>
@@ -105,7 +105,7 @@ foreach ($themes['themes'] as $t):
             <ol class="lesson-list" role="list">
 <?php foreach ($t['lessons'] as $i => $l) { echo a1_row($themes, $l, $i, true); } ?>
             </ol>
-            <a class="btn btn--text btn--sm state-layer a1-theme__page" href="<?= h(theme_url($t['id'])) ?>">Herhaling-pagina · Review page <?= icon('arrow_forward') ?></a>
+            <a class="btn btn--text btn--sm state-layer a1-theme__page" href="<?= h(theme_url($t['id'])) ?>">Thema-pagina · Theme page <?= icon('arrow_forward') ?></a>
           </details>
 <?php endforeach; ?>
         </div>

@@ -1,0 +1,237 @@
+{
+  "id": "t10-04",
+  "number": "10.4",
+  "nl": "Wat verdien je?",
+  "en": "The minimum wage: amounts and percentages — always up to date",
+  "goals": [
+    "Read a table with ages, percentages and amounts",
+    "Say amounts and percentages in Dutch",
+    "Know the words bruto, netto, per uur"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het minimumloon",
+          "en": "the minimum wage",
+          "say": "ut MEE-nee-mum-lohn"
+        },
+        {
+          "nl": "verdienen",
+          "en": "to earn",
+          "say": "vur-DEE-nuh"
+        },
+        {
+          "nl": "per uur",
+          "en": "per hour",
+          "say": "pur UUR"
+        },
+        {
+          "nl": "bruto",
+          "en": "gross (before tax)",
+          "say": "BRUU-toh"
+        },
+        {
+          "nl": "netto",
+          "en": "net (what you get)",
+          "say": "NET-toh"
+        },
+        {
+          "nl": "het procent",
+          "en": "the percent",
+          "say": "ut proh-SENT"
+        },
+        {
+          "nl": "de leeftijd",
+          "en": "the age",
+          "say": "duh LAYF-teit"
+        },
+        {
+          "nl": "het salaris",
+          "en": "the salary · pay",
+          "say": "ut sah-LAH-ris"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Het minimumloon",
+      "en": "The minimum wage",
+      "paragraphs": [
+        "Every employer must pay at least the minimum wage. It's set per hour — there's no fixed monthly minimum anymore. The government raises it twice a year (1 January and 1 July).",
+        "From 21 you get the full amount (100%). Younger workers get a percentage of it: the younger, the lower.",
+        "bruto = before tax (the number in the table); netto = what lands in your bank account.",
+        "Saying money: € 15,29 = vijftien euro negenentwintig. Saying percentages: 87,5% = zevenentachtig komma vijf procent."
+      ]
+    },
+    {
+      "type": "live",
+      "source": "minimumloon",
+      "title": "Het minimumloon nu",
+      "en": "The minimum wage right now",
+      "paragraphs": [
+        "This table comes straight from the government's website and updates itself. The percentage is worked out from the 21+ amount. Try the calculator below."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het minimumloon is een bedrag per uur.",
+          "a": true,
+          "en": "The minimum wage is an amount per hour.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Een werknemer van 18 krijgt het hele bedrag.",
+          "a": false,
+          "en": "An 18-year-old gets the full amount.",
+          "why": {
+            "nl": "Nee, pas vanaf 21 jaar.",
+            "en": "No, only from 21."
+          }
+        },
+        {
+          "q": "Bruto is wat je echt op je rekening krijgt.",
+          "a": false,
+          "en": "Gross is what you actually get in your account.",
+          "why": {
+            "nl": "Nee, dat is netto.",
+            "en": "No, that's net."
+          }
+        },
+        {
+          "q": "Het minimumloon gaat twee keer per jaar omhoog.",
+          "a": true,
+          "en": "The minimum wage goes up twice a year.",
+          "why": {
+            "nl": "Ja, op 1 januari en 1 juli.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Hoe zeg je het?",
+      "en": "How do you say it?",
+      "items": [
+        {
+          "q": "€ 12,50",
+          "options": [
+            "twaalf euro vijftig",
+            "twaalf komma vijftig procent",
+            "honderdvijfentwintig euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "euro + centen.",
+            "en": "euros + cents."
+          }
+        },
+        {
+          "q": "50%",
+          "options": [
+            "vijftig procent",
+            "vijf procent",
+            "vijftig euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vijftig procent.",
+            "en": "fifty percent."
+          }
+        },
+        {
+          "q": "€ 9,75",
+          "options": [
+            "negen euro vijfenzeventig",
+            "negen euro zevenenvijftig",
+            "negentig euro vijf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "75 = vijfenzeventig.",
+            "en": "75 = five-and-seventy."
+          }
+        },
+        {
+          "q": "Je werkt 10 uur voor € 12 per uur. Hoeveel verdien je?",
+          "options": [
+            "honderdtwintig euro",
+            "tweeëntwintig euro",
+            "twaalfhonderd euro"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "10 × 12 = 120.",
+            "en": "10 × 12 = 120."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "bruto",
+          "before tax"
+        ],
+        [
+          "netto",
+          "after tax"
+        ],
+        [
+          "per uur",
+          "per hour"
+        ],
+        [
+          "verdienen",
+          "to earn"
+        ],
+        [
+          "het salaris",
+          "the pay"
+        ],
+        [
+          "de leeftijd",
+          "the age"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how old you are and what the table says for your age.",
+          "nl": "Ik ben … jaar. Het minimumloon is … per uur."
+        },
+        {
+          "prompt": "Say the amount € 15,50.",
+          "nl": "vijftien euro vijftig"
+        },
+        {
+          "prompt": "Ask a colleague what they earn — politely.",
+          "nl": "Mag ik vragen wat je verdient?"
+        }
+      ]
+    }
+  ]
+}

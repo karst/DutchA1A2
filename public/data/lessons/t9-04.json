@@ -1,6 +1,6 @@
 {
-  "id": "h1-04",
-  "number": "H4",
+  "id": "t9-04",
+  "number": "9.4",
   "nl": "Gisteren werkte ik",
   "en": "The past simple and prepositions",
   "goals": [
@@ -371,7 +371,7 @@
           }
         },
         {
-          "q": "Ravi wachtte op de bus.",
+          "q": "Ravi wachtte op de tram.",
           "a": false,
           "en": "Ravi waited for the bus.",
           "why": {
@@ -764,13 +764,13 @@
             "hij",
             "wachtte",
             "op",
-            "de",
-            "trein"
+            "zijn",
+            "zus"
           ],
           "a": [
-            "Hij wachtte op de trein."
+            "Hij wachtte op zijn zus."
           ],
-          "en": "He waited for the train."
+          "en": "He waited for his sister."
         }
       ]
     },

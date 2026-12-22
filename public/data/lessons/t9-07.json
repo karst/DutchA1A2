@@ -1,0 +1,351 @@
+{
+  "id": "t9-07",
+  "number": "9.7",
+  "nl": "Mag ik een koffie?",
+  "en": "At a café: ordering in Dutch",
+  "goals": [
+    "Tell the waiter you're learning Dutch and ask to keep speaking Dutch",
+    "Order a drink and something to eat, with oat milk or without sugar",
+    "Ask for the restroom and the check, and pay by card"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de ober",
+          "en": "the waiter",
+          "say": "duh OH-bur"
+        },
+        {
+          "nl": "bestellen",
+          "en": "to order",
+          "say": "buh-STEL-luh"
+        },
+        {
+          "nl": "de havermelk",
+          "en": "oat milk",
+          "say": "duh HAH-vur-melk"
+        },
+        {
+          "nl": "zonder suiker",
+          "en": "without sugar",
+          "say": "ZON-dur SŒY-kur"
+        },
+        {
+          "nl": "de wc",
+          "en": "the restroom",
+          "say": "duh way-SAY"
+        },
+        {
+          "nl": "de rekening",
+          "en": "the check · bill",
+          "say": "duh RAY-kuh-ning"
+        },
+        {
+          "nl": "pinnen",
+          "en": "to pay by card",
+          "say": "PIN-nuh"
+        },
+        {
+          "nl": "het glas",
+          "en": "the glass",
+          "say": "ut KHLAHS"
+        },
+        {
+          "nl": "de bitterbal",
+          "en": "the crispy meat snack ball",
+          "say": "duh BIT-tur-bahl"
+        },
+        {
+          "nl": "komt eraan",
+          "en": "coming right up",
+          "say": "komt ur-AAN"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Ik leer Nederlands!",
+      "en": "I'm learning Dutch!",
+      "paragraphs": [
+        "Many Dutch people switch to English as soon as they hear an accent — to be friendly. If you want to practice, say it first: Ik leer Nederlands. Kunnen we Nederlands spreken? (I'm learning Dutch. Can we speak Dutch?) Most people will happily slow down.",
+        "Ordering: Mag ik een koffie? / Ik wil graag een thee. / Voor mij een biertje, alstublieft. Asking: Heeft u ook havermelk? Is er iets zonder vlees?",
+        "Paying: Mag ik de rekening? (May I have the check?) Kan ik pinnen? (Can I pay by card?) Many places only take cards. A tip isn't required; rounding up or a few euros for good service is common, not the 15–20% of the US.",
+        "Useful: Waar is de wc? Nog een, graag! (Another one, please!) Proost! (Cheers!)"
+      ],
+      "examples": [
+        {
+          "nl": "Ik leer Nederlands. Kunnen we Nederlands spreken?",
+          "en": "I'm learning Dutch. Can we speak Dutch?"
+        },
+        {
+          "nl": "Mag ik een koffie met havermelk?",
+          "en": "May I have a coffee with oat milk?"
+        },
+        {
+          "nl": "Mag ik de rekening?",
+          "en": "May I have the check?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "In het café",
+      "en": "At the café",
+      "lines": [
+        {
+          "who": "ober",
+          "nl": "Goedemiddag! Wat mag het zijn?",
+          "en": "Good afternoon! What can I get you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Goedemiddag. Ik leer Nederlands. Kunnen we Nederlands spreken?",
+          "en": "Good afternoon. I'm learning Dutch. Can we speak Dutch?"
+        },
+        {
+          "who": "ober",
+          "nl": "Prima! Wat neem je?",
+          "en": "Great! What will you have?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Mag ik een cappuccino met havermelk, zonder suiker?",
+          "en": "May I have a cappuccino with oat milk, without sugar?"
+        },
+        {
+          "who": "ober",
+          "nl": "Komt eraan. Wil je er iets bij? We hebben appeltaart.",
+          "en": "Coming right up. Would you like something with it? We have apple pie."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Lekker, graag. En waar is de wc?",
+          "en": "Nice, yes please. And where's the restroom?"
+        },
+        {
+          "who": "ober",
+          "nl": "Achterin, links.",
+          "en": "At the back, on the left."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Mag ik de rekening? Kan ik pinnen?",
+          "en": "May I have the check? Can I pay by card?"
+        },
+        {
+          "who": "ober",
+          "nl": "Ja hoor. Dat is dan zeven euro vijftig.",
+          "en": "Sure. That'll be seven fifty."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor wil Nederlands spreken.",
+          "a": true,
+          "en": "Taylor wants to speak Dutch.",
+          "why": {
+            "nl": "Ja: Kunnen we Nederlands spreken?",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor wil suiker in de koffie.",
+          "a": false,
+          "en": "Taylor wants sugar.",
+          "why": {
+            "nl": "Nee, zonder suiker.",
+            "en": "No, without sugar."
+          }
+        },
+        {
+          "q": "De wc is achterin, rechts.",
+          "a": false,
+          "en": "The restroom is at the back, on the right.",
+          "why": {
+            "nl": "Nee, links.",
+            "en": "No, on the left."
+          }
+        },
+        {
+          "q": "Taylor betaalt met de pinpas.",
+          "a": true,
+          "en": "Taylor pays by card.",
+          "why": {
+            "nl": "Ja: Kan ik pinnen? — Ja hoor.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je wilt Nederlands oefenen met de ober.",
+          "options": [
+            "Ik leer Nederlands. Kunnen we Nederlands spreken?",
+            "Spreekt u Engels?",
+            "Ik begrijp het niet."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Zeg het eerst!",
+            "en": "Say it first!"
+          }
+        },
+        {
+          "q": "Je wilt betalen.",
+          "options": [
+            "Mag ik de rekening?",
+            "Mag ik de wc?",
+            "Proost!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de rekening = the check.",
+            "en": "the check."
+          }
+        },
+        {
+          "q": "Je drinkt geen koemelk.",
+          "options": [
+            "Heeft u ook havermelk?",
+            "Nog een, graag!",
+            "Komt eraan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "havermelk = oat milk.",
+            "en": "oat milk."
+          }
+        },
+        {
+          "q": "De ober zegt: 'Komt eraan.' Dat betekent:",
+          "options": [
+            "It's coming right up.",
+            "It's sold out.",
+            "Come here."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "komt eraan.",
+            "en": "coming right up."
+          }
+        },
+        {
+          "q": "Je wilt nog een drankje.",
+          "options": [
+            "Nog een, graag!",
+            "De rekening, graag!",
+            "Tot ziens!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nog een = another one.",
+            "en": "another one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de rekening",
+          "the check"
+        ],
+        [
+          "pinnen",
+          "to pay by card"
+        ],
+        [
+          "zonder suiker",
+          "without sugar"
+        ],
+        [
+          "de wc",
+          "the restroom"
+        ],
+        [
+          "Proost!",
+          "Cheers!"
+        ],
+        [
+          "de ober",
+          "the waiter"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "mag",
+            "ik",
+            "een",
+            "glas",
+            "water"
+          ],
+          "a": [
+            "Mag ik een glas water?"
+          ],
+          "en": "May I have a glass of water?"
+        },
+        {
+          "words": [
+            "kunnen",
+            "we",
+            "Nederlands",
+            "spreken"
+          ],
+          "a": [
+            "Kunnen we Nederlands spreken?"
+          ],
+          "en": "Can we speak Dutch?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Tell the waiter you're learning Dutch.",
+          "nl": "Ik leer Nederlands. Kunnen we Nederlands spreken?"
+        },
+        {
+          "prompt": "Order your favorite drink.",
+          "nl": "Mag ik een …?"
+        },
+        {
+          "prompt": "Ask for the check.",
+          "nl": "Mag ik de rekening?"
+        }
+      ]
+    }
+  ]
+}

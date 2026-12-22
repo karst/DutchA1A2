@@ -350,7 +350,7 @@ function alias_meta(): string
  *  - `points`: fixed;
  *  - `theme` + `share`: all earlier themes of the A1 path + that share of this theme. Built lessons count exactly;
  *    lessons in data/boek.json that aren't built yet are estimated with the average of the built ones (`estimated`);
- *  - `track` + `share`: a share of a side track's own maximum (e.g. the review track "h"), measured on that track only.
+ *  - `track` + `share`: a share of one theme's own maximum (the extra themes 9 and 10), measured on that theme only.
  */
 function points_meta(): string
 {
@@ -387,7 +387,9 @@ function points_meta(): string
     }
     // average points per lesson on the main path (numbered themes), for themes that aren't built yet
     $mainMax = 0; $mainCount = 0;
-    foreach ($built as $tid => $b) { if (ctype_digit($tid)) { $mainMax += $b['max']; $mainCount += $b['count']; } }
+    $extra = [];
+    foreach ($themes['themes'] as $t) { if (($t['kind'] ?? '') === 'extra') $extra[(string) $t['id']] = true; }
+    foreach ($built as $tid => $b) { if (ctype_digit((string) $tid) && !isset($extra[(string) $tid])) { $mainMax += $b['max']; $mainCount += $b['count']; } }
     $avg = $mainCount ? $mainMax / $mainCount : 300;
     $start = []; $size = []; $estimated = []; $run = 0;
     foreach ($book['themes'] as $bt) {
@@ -401,7 +403,8 @@ function points_meta(): string
     }
     $ms = [];
     foreach ($m['milestones'] as $x) {
-        $o = array_intersect_key($x, array_flip(['id', 'kind', 'nl', 'en', 'desc', 'href']));
+        if (!empty($x['retired'])) continue;   // kept in milestones.json (ids are never removed) but no longer shown or used
+        $o = array_intersect_key($x, array_flip(['id', 'kind', 'nl', 'en', 'desc', 'href', 'gate']));
         if (isset($x['class'])) {       // a class (A2) that opens when the previous class is passed (app.js: grades.classPassed)
             $o['class'] = (string) $x['class'];
             $o['points'] = (int) (round($run) / 50) * 50;   // sorted after the whole A1 path
@@ -611,8 +614,8 @@ function lesson_order(array $themes): array
 {
     $out = [];
     foreach ($themes['themes'] as $theme) {
-        if (($theme['kind'] ?? '') === 'review') {
-            continue; // review lessons are always open and not part of the chain
+        if (($theme['kind'] ?? '') === 'extra') {
+            continue; // extra themes (9, 10) open as a whole with their milestone; their lessons aren't part of the chain
         }
         foreach ($theme['lessons'] as $l) {
             if (!empty($l['ready'])) {
@@ -633,16 +636,17 @@ function theme_url(int|string $id): string
     return '/thema/' . rawurlencode((string) $id);
 }
 
-/** The milestone that unlocks a class (null for A1). */
+/** The milestone that unlocks a theme: its own "unlock" (extra themes 9–10: a1-extra), else the class (A2: a2; A1: none). */
 function class_unlock(array $theme): ?string
 {
-    return ($theme['level'] ?? 'A1') === 'A2' && ($theme['kind'] ?? '') !== 'review' ? 'a2' : null;
+    if (!empty($theme['unlock'])) return (string) $theme['unlock'];
+    return ($theme['level'] ?? 'A1') === 'A2' ? 'a2' : null;
 }
 
-/** "Thema 1" for a normal theme, "Herhaling" for the review track. */
+/** "Thema 1". */
 function theme_label(array $theme): string
 {
-    return ($theme['kind'] ?? '') === 'review' ? 'Herhaling' : 'Thema ' . $theme['id'];
+    return 'Thema ' . $theme['id'];
 }
 
 /**

@@ -1,0 +1,363 @@
+{
+  "id": "t9-14",
+  "number": "9.14",
+  "nl": "Schrijven, schreef, geschreven",
+  "en": "Irregular verbs in groups",
+  "goals": [
+    "See the patterns in irregular verbs",
+    "Remember the past and the participle of the most common ones",
+    "Use them in sentences"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Groepjes",
+      "en": "Groups",
+      "paragraphs": [
+        "Irregular verbs aren't random: many follow a sound pattern. If you know schrijven → schreef → geschreven, you can guess kijken → keek → gekeken and blijven → bleef → gebleven.",
+        "Plural in the past: add -en and keep the sound: ik schreef → wij schreven, ik nam → wij namen (one a: open syllable), ik dronk → wij dronken.",
+        "Hebben or zijn in the perfect: the same rules as 9.5 — blijven, vallen, gaan, komen take zijn; most others hebben.",
+        "Tip: say the three forms out loud as a little rhyme: kijken, keek, gekeken."
+      ],
+      "table": [
+        [
+          "klank",
+          "nu",
+          "vroeger",
+          "voltooid"
+        ],
+        [
+          "ij → ee → ee",
+          "schrijven · kijken · blijven",
+          "schreef · keek · bleef",
+          "geschreven · gekeken · gebleven"
+        ],
+        [
+          "ie / ui → oo → o",
+          "kiezen · vliegen · sluiten",
+          "koos · vloog · sloot",
+          "gekozen · gevlogen · gesloten"
+        ],
+        [
+          "i → o → o",
+          "drinken · vinden · zingen",
+          "dronk · vond · zong",
+          "gedronken · gevonden · gezongen"
+        ],
+        [
+          "ee → a → oo",
+          "nemen · breken · spreken",
+          "nam · brak · sprak",
+          "genomen · gebroken · gesproken"
+        ],
+        [
+          "ee / i → a → ee",
+          "lezen · geven · eten · liggen",
+          "las · gaf · at · lag",
+          "gelezen · gegeven · gegeten · gelegen"
+        ],
+        [
+          "a / oo → ie → a / oo",
+          "slapen · lopen · vallen",
+          "sliep · liep · viel",
+          "geslapen · gelopen · gevallen"
+        ],
+        [
+          "los · on their own",
+          "doen · kopen · denken · weten · zijn · hebben",
+          "deed · kocht · dacht · wist · was · had",
+          "gedaan · gekocht · gedacht · geweten · geweest · gehad"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Gisteren ___ ik een lange brief. (schrijven)",
+          "verb": "schrijven",
+          "a": [
+            "schreef"
+          ],
+          "en": "Yesterday I wrote a long letter.",
+          "why": {
+            "nl": "ij → ee: schreef.",
+            "en": "ij → ee."
+          }
+        },
+        {
+          "q": "We hebben een film ___. (kijken)",
+          "verb": "kijken",
+          "a": [
+            "gekeken"
+          ],
+          "en": "We watched a movie.",
+          "why": {
+            "nl": "kijken → gekeken.",
+            "en": "ij → ee in the participle too."
+          }
+        },
+        {
+          "q": "Hij ___ een glas water. (drinken, vroeger)",
+          "verb": "drinken",
+          "a": [
+            "dronk"
+          ],
+          "en": "He drank a glass of water.",
+          "why": {
+            "nl": "i → o: dronk.",
+            "en": "i → o."
+          }
+        },
+        {
+          "q": "Ik heb mijn sleutels ___. (vinden)",
+          "verb": "vinden",
+          "a": [
+            "gevonden"
+          ],
+          "en": "I found my keys.",
+          "why": {
+            "nl": "vinden → gevonden.",
+            "en": "i → o."
+          }
+        },
+        {
+          "q": "Zij ___ de bus naar huis. (nemen, vroeger)",
+          "verb": "nemen",
+          "a": [
+            "nam"
+          ],
+          "en": "She took the bus home.",
+          "why": {
+            "nl": "ee → a: nam.",
+            "en": "ee → a."
+          }
+        },
+        {
+          "q": "Wij ___ gisteren een boek. (lezen, vroeger)",
+          "verb": "lezen",
+          "a": [
+            "lazen"
+          ],
+          "en": "We read a book yesterday.",
+          "why": {
+            "nl": "lezen → las → lazen (meervoud).",
+            "en": "Plural: lazen."
+          }
+        },
+        {
+          "q": "Ik heb slecht ___. (slapen)",
+          "verb": "slapen",
+          "a": [
+            "geslapen"
+          ],
+          "en": "I slept badly.",
+          "why": {
+            "nl": "slapen → geslapen.",
+            "en": "Participle keeps aa sound."
+          }
+        },
+        {
+          "q": "Wat heb je ___? (kopen)",
+          "verb": "kopen",
+          "a": [
+            "gekocht"
+          ],
+          "en": "What did you buy?",
+          "why": {
+            "nl": "kopen → kocht → gekocht.",
+            "en": "On its own."
+          }
+        },
+        {
+          "q": "Ik ___ het antwoord niet. (weten, vroeger)",
+          "verb": "weten",
+          "a": [
+            "wist"
+          ],
+          "en": "I didn't know the answer.",
+          "why": {
+            "nl": "weten → wist.",
+            "en": "On its own."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke vorm hoort erbij?",
+      "en": "Which form belongs?",
+      "items": [
+        {
+          "q": "blijven — bleef — ?",
+          "options": [
+            "gebleven",
+            "geblijfd",
+            "geblaven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ij → ee → ee.",
+            "en": "ij → ee → ee."
+          }
+        },
+        {
+          "q": "vliegen — ? — gevlogen",
+          "options": [
+            "vloog",
+            "vliegde",
+            "vlag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ie → oo.",
+            "en": "ie → oo."
+          }
+        },
+        {
+          "q": "zingen — zong — ?",
+          "options": [
+            "gezongen",
+            "gezingd",
+            "gezangen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "i → o → o.",
+            "en": "i → o → o."
+          }
+        },
+        {
+          "q": "spreken — ? — gesproken",
+          "options": [
+            "sprak",
+            "spreekte",
+            "sprok"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ee → a.",
+            "en": "ee → a."
+          }
+        },
+        {
+          "q": "lopen — liep — ?",
+          "options": [
+            "gelopen",
+            "geliepen",
+            "geloopt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "oo → ie → oo.",
+            "en": "oo → ie → oo."
+          }
+        },
+        {
+          "q": "doen — ? — gedaan",
+          "options": [
+            "deed",
+            "doede",
+            "dood"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "los: deed.",
+            "en": "On its own: deed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Nu en vroeger",
+      "en": "Now and in the past",
+      "instruction": "Tap a verb, then its past form.",
+      "pairs": [
+        [
+          "kijken",
+          "keek"
+        ],
+        [
+          "kiezen",
+          "koos"
+        ],
+        [
+          "vinden",
+          "vond"
+        ],
+        [
+          "geven",
+          "gaf"
+        ],
+        [
+          "vallen",
+          "viel"
+        ],
+        [
+          "denken",
+          "dacht"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn vakantie",
+      "en": "My vacation",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Vorig jaar vloog ik naar Spanje.",
+          "en": "Last year I flew to Spain."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik bleef twee weken in Valencia.",
+          "en": "I stayed in Valencia for two weeks."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Elke dag at ik paella en las ik een boek op het strand.",
+          "en": "Every day I ate paella and read a book on the beach."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik sprak een beetje Spaans en schreef veel kaartjes.",
+          "en": "I spoke a little Spanish and wrote lots of postcards."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik heb heerlijk geslapen!",
+          "en": "I slept wonderfully!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you ate yesterday.",
+          "nl": "Gisteren at ik …"
+        },
+        {
+          "prompt": "Say what you read or watched last week.",
+          "nl": "Vorige week heb ik … gelezen / gekeken."
+        },
+        {
+          "prompt": "Say the three forms of schrijven.",
+          "nl": "schrijven, schreef, geschreven"
+        }
+      ]
+    }
+  ]
+}

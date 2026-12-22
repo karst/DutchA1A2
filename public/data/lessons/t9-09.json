@@ -1,0 +1,352 @@
+{
+  "id": "t9-09",
+  "number": "9.9",
+  "nl": "Eén fiets, twee fietsen",
+  "en": "Plurals: -en, -s or -'s",
+  "goals": [
+    "Make most plurals with -en",
+    "Know when it's -s or -'s",
+    "Keep the vowel sound right in the plural"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Meer dan één",
+      "en": "More than one",
+      "paragraphs": [
+        "Most nouns get -en. Plural words are always de: het boek → de boeken.",
+        "Keep the sound the same (5.4, 5.6): a short vowel needs a double consonant (de bus → bussen); a long vowel in an open syllable needs only one letter (de boom → bomen).",
+        "-s after endings that would sound odd with -en: -el, -em, -en, -er, -je (tafels, bezems, keukens, kamers, meisjes) and many words from English or French (cafés, trams).",
+        "-'s (with an apostrophe) after a single a, i, o, u or y at the end, so the vowel stays long: oma's, taxi's, foto's, menu's, baby's.",
+        "A few are irregular — just learn them: het kind → de kinderen, het ei → de eieren, de stad → de steden."
+      ],
+      "table": [
+        [
+          "regel",
+          "één",
+          "meer"
+        ],
+        [
+          "meestal -en",
+          "de fiets",
+          "de fietsen"
+        ],
+        [
+          "kort klinkergeluid: dubbele medeklinker",
+          "de bus",
+          "de bussen"
+        ],
+        [
+          "lang klinkergeluid: één klinker",
+          "het boek · de boom",
+          "de boeken · de bomen"
+        ],
+        [
+          "f → v, s → z",
+          "de brief · het huis",
+          "de brieven · de huizen"
+        ],
+        [
+          "-el, -em, -en, -er, -je → -s",
+          "de tafel · het meisje",
+          "de tafels · de meisjes"
+        ],
+        [
+          "eindigt op a, i, o, u, y → -'s",
+          "de oma · de baby",
+          "de oma's · de baby's"
+        ],
+        [
+          "veel woorden op -ie → -s",
+          "de vakantie",
+          "de vakanties"
+        ],
+        [
+          "woorden uit een andere taal",
+          "het café · de tram",
+          "de cafés · de trams"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat is het meervoud?",
+      "en": "What's the plural?",
+      "items": [
+        {
+          "q": "de tafel",
+          "options": [
+            "de tafels",
+            "de tafelen",
+            "de tafel's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-el → -s.",
+            "en": "-el → -s."
+          }
+        },
+        {
+          "q": "de foto",
+          "options": [
+            "de foto's",
+            "de fotos",
+            "de fotoen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eindigt op o → -'s.",
+            "en": "Ends in o → -'s."
+          }
+        },
+        {
+          "q": "de kat",
+          "options": [
+            "de katten",
+            "de katen",
+            "de kats"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "kort: dubbele t.",
+            "en": "Short vowel: double t."
+          }
+        },
+        {
+          "q": "de maan",
+          "options": [
+            "de manen",
+            "de maanen",
+            "de maans"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "lang, open lettergreep: één a.",
+            "en": "Long vowel: one a."
+          }
+        },
+        {
+          "q": "het huis",
+          "options": [
+            "de huizen",
+            "de huisen",
+            "het huizen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "s → z, en meervoud = de.",
+            "en": "s → z; plural is de."
+          }
+        },
+        {
+          "q": "de brief",
+          "options": [
+            "de brieven",
+            "de briefen",
+            "de briefs"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "f → v.",
+            "en": "f → v."
+          }
+        },
+        {
+          "q": "het meisje",
+          "options": [
+            "de meisjes",
+            "de meisjen",
+            "de meisje's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-je → -s.",
+            "en": "-je → -s."
+          }
+        },
+        {
+          "q": "het kind",
+          "options": [
+            "de kinderen",
+            "de kinden",
+            "de kinds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "onregelmatig.",
+            "en": "Irregular."
+          }
+        },
+        {
+          "q": "de vakantie",
+          "options": [
+            "de vakanties",
+            "de vakantiën",
+            "de vakantie's"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-ie → -s.",
+            "en": "-ie → -s."
+          }
+        },
+        {
+          "q": "de baby",
+          "options": [
+            "de baby's",
+            "de babys",
+            "de babyen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eindigt op y → -'s.",
+            "en": "Ends in y → -'s."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op de markt",
+      "en": "At the market",
+      "lines": [
+        {
+          "who": "Kiki",
+          "nl": "Twee kilo appels, alstublieft. En vier citroenen.",
+          "en": "Two kilos of apples, please. And four lemons."
+        },
+        {
+          "who": "verkoper",
+          "nl": "Verder nog iets?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Kiki",
+          "nl": "Ja, een bos bloemen voor mijn oma's. Ik heb er twee!",
+          "en": "Yes, a bunch of flowers for my grandmas. I have two!"
+        },
+        {
+          "who": "verkoper",
+          "nl": "Leuk! Wilt u ook twee tassen?",
+          "en": "Nice! Would you like two bags too?"
+        },
+        {
+          "who": "Kiki",
+          "nl": "Nee, dank u. Ik heb mijn eigen tassen bij me.",
+          "en": "No, thanks. I have my own bags with me."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Kiki koopt vier citroenen.",
+          "a": true,
+          "en": "Kiki buys four lemons.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Kiki heeft één oma.",
+          "a": false,
+          "en": "Kiki has one grandma.",
+          "why": {
+            "nl": "Nee, ze heeft er twee.",
+            "en": "No, two."
+          }
+        },
+        {
+          "q": "Kiki neemt twee tassen van de verkoper.",
+          "a": false,
+          "en": "Kiki takes two bags from the seller.",
+          "why": {
+            "nl": "Nee, ze heeft eigen tassen.",
+            "en": "No, her own bags."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "spell",
+      "title": "Zet de letters goed",
+      "en": "Put the letters in order",
+      "instruction": "Tap the letters in the right order.",
+      "items": [
+        {
+          "a": "bussen",
+          "hint": "the buses"
+        },
+        {
+          "a": "bomen",
+          "hint": "the trees"
+        },
+        {
+          "a": "lessen",
+          "hint": "the lessons"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Eén en meer",
+      "en": "One and more",
+      "instruction": "Tap a singular, then its plural.",
+      "pairs": [
+        [
+          "het ei",
+          "de eieren"
+        ],
+        [
+          "de stad",
+          "de steden"
+        ],
+        [
+          "de kamer",
+          "de kamers"
+        ],
+        [
+          "de pen",
+          "de pennen"
+        ],
+        [
+          "het menu",
+          "de menu's"
+        ],
+        [
+          "de les",
+          "de lessen"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how many brothers or sisters you have.",
+          "nl": "Ik heb twee broers."
+        },
+        {
+          "prompt": "Name three things in plural in your room.",
+          "nl": "Ik heb … , … en …"
+        },
+        {
+          "prompt": "Order four apples at the market.",
+          "nl": "Vier appels, alstublieft."
+        }
+      ]
+    }
+  ]
+}

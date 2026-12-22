@@ -379,3 +379,19 @@
   background: var(--md-sys-color-surface-container-lowest); color: var(--md-sys-color-secondary);
   box-shadow: inset 0 0 0 1px var(--md-sys-color-outline-variant);
 }
+
+/* live numbers (Thema 10): poll graph of the Tweede Kamer and the minimum wage table */
+.hemi-seg { display: inline-flex; flex-wrap: wrap; padding: 4px; gap: 4px; margin: 8px 0 4px; border-radius: var(--md-sys-shape-corner-full); background: var(--md-sys-color-surface-container-highest); }
+.hemi-seg__btn { padding: 8px 14px; border: 0; cursor: pointer; font: inherit; font-weight: 700; border-radius: var(--md-sys-shape-corner-full); background: none; color: var(--md-sys-color-on-surface-variant); }
+.hemi-seg__btn[aria-checked="true"] { background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
+.hemi-wrap { max-width: 520px; margin: 8px auto 0; }
+.hemi { width: 100%; height: auto; display: block; }
+.hemi__total { font: 600 14px var(--md-ref-typeface-brand, sans-serif); fill: var(--md-sys-color-on-surface); }
+.hemi-legend { list-style: none; margin: 8px 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 12px; }
+.hemi-legend li { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.hemi-legend__dot { width: 12px; height: 12px; border-radius: 50%; background: var(--c); flex: none; }
+.hemi-note, .hemi-source { color: var(--md-sys-color-on-surface-variant); }
+.hemi-quiz { margin-top: 12px; display: grid; gap: 6px; }
+.wage-calc { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 4px; }
+.wage-calc label { display: grid; gap: 4px; }
+.wage-calc .text-field { min-width: 9rem; }

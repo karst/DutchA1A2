@@ -1,0 +1,23 @@
+{
+  "_readme": "Snapshot of the poll average on allepeilingen.com (data: Wikipedia, CC BY-SA). Used when the live page can't be read. Updated by hand 2026-12-22; the server refreshes its own cached copy every few hours (includes/live.php).",
+  "source": "https://www.allepeilingen.com/",
+  "fetched": "2026-12-22",
+  "newest": "18 december 2026",
+  "parties": [
+    {"name": "PRO", "poll": 29.3, "result": 20},
+    {"name": "PVV", "poll": 20.3, "result": 26},
+    {"name": "JA21", "poll": 15.7, "result": 9},
+    {"name": "D66", "poll": 14, "result": 26},
+    {"name": "VVD", "poll": 13.7, "result": 22},
+    {"name": "CDA", "poll": 13.3, "result": 18},
+    {"name": "FvD", "poll": 9.7, "result": 7},
+    {"name": "50Plus", "poll": 5.3, "result": 2},
+    {"name": "PvdD", "poll": 4.7, "result": 3},
+    {"name": "SP", "poll": 4.3, "result": 3},
+    {"name": "ChristenUnie", "poll": 4, "result": 3},
+    {"name": "SGP", "poll": 3.7, "result": 3},
+    {"name": "Volt", "poll": 3.3, "result": 1},
+    {"name": "DENK", "poll": 2.3, "result": 3},
+    {"name": "BBB", "poll": 1.7, "result": 4}
+  ]
+}

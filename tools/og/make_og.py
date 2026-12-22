@@ -121,21 +121,18 @@ def main():
     card("a1", "A1 · Beginner · Starter", "Alle thema's",
          "Every A1 theme in one place — open a theme and pick up where you left off.", "A1", "cookie9")
     for theme in themes["themes"]:
-        review = theme.get("kind") == "review"
-        label = "Herhaling" if review else f"Thema {theme['id']}"
-        colors = ("tc", "ontc") if review else ("pc", "onpc")
-        if review:
-            card(f"thema-{theme['id']}", f"{theme['level']} · Herhaling · Review", "Herhaling",
-                 "Go over what you learned in class: verbs, de or het, word order — with lots of practice.", "H", "sunny", colors)
-        else:
-            card(f"thema-{theme['id']}", f"{theme['level']} · {label}", theme["nl"], theme["en"], str(theme["id"]), "cookie9")
+        extra = theme.get("kind") == "extra"     # Thema 9–10: extra practice after the A1 exam, tertiary colours
+        label = f"Thema {theme['id']}"
+        colors = ("tc", "ontc") if extra else ("pc", "onpc")
+        card(f"thema-{theme['id']}", f"{theme['level']} · {label}" + (" · Extra" if extra else ""), theme["nl"], theme["en"], str(theme["id"]),
+             "sunny" if extra else "cookie9", colors if extra else ("pc", "onpc"))
         for i, l in enumerate(theme["lessons"]):
             if not l.get("ready"): continue
             if l.get("kind") in ("so", "toets"):   # SO / toets: no lesson number; tertiary colours
                 kindLabel = "SO · Quiz" if l["kind"] == "so" else "Toets · Test"
                 card(l["id"], f"{label} · {theme['nl']} · {kindLabel}", l["nl"], l["en"], l["number"], "clover4", ("tc", "ontc"))
                 continue
-            eyebrow = f"{label} · Les {l['number']}" if review else f"{label} · {theme['nl']} · Les {l['number']}"
+            eyebrow = f"{label} · {theme['nl']} · Les {l['number']}"
             card(l["id"], eyebrow, l["nl"], l["en"], l["number"], ["cookie9", "sunny", "clover4", "flower"][i % 4], colors)
 
 if __name__ == "__main__":

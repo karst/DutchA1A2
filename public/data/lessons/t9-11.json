@@ -1,0 +1,345 @@
+{
+  "id": "t9-11",
+  "number": "9.11",
+  "nl": "Nooit, niemand, nergens",
+  "en": "Saying no: niet, geen, nooit, niemand, nergens, niets",
+  "goals": [
+    "Use niet and geen",
+    "Use nooit, niemand, nergens, niets and niet meer",
+    "Put niet in the right place"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "niet",
+          "en": "not",
+          "say": "NEET"
+        },
+        {
+          "nl": "geen",
+          "en": "no · not a · not any",
+          "say": "KHAYN"
+        },
+        {
+          "nl": "nooit",
+          "en": "never",
+          "say": "NOYT"
+        },
+        {
+          "nl": "niemand",
+          "en": "nobody",
+          "say": "NEE-mahnt"
+        },
+        {
+          "nl": "nergens",
+          "en": "nowhere",
+          "say": "NER-khuns"
+        },
+        {
+          "nl": "niets",
+          "en": "nothing",
+          "say": "NEETS"
+        },
+        {
+          "nl": "niet meer",
+          "en": "not anymore",
+          "say": "neet MAYR"
+        },
+        {
+          "nl": "nog niet",
+          "en": "not yet",
+          "say": "nokh NEET"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Nee zeggen",
+      "en": "Saying no",
+      "paragraphs": [
+        "geen = not + een, or no + a noun without de/het: Ik heb geen auto. Ik drink geen koffie.",
+        "niet = everything else: Ik kom niet. Het is niet koud. Ik heb de auto niet.",
+        "Where does niet go? Usually between the middle and the end: Ik heb de brief niet gelezen. But niet comes BEFORE a direction or place with a preposition: Ik ga vandaag niet naar school.",
+        "The other no-words go where you'd put niet: Ik heb hem nooit gezien. Ik heb niemand gebeld. Ik kan mijn sleutels nergens vinden. Er is niets in de koelkast.",
+        "Only one no-word per sentence! Not 'ik zie niet niemand' but Ik zie niemand. (English: I don't see anybody / I see nobody.)"
+      ],
+      "examples": [
+        {
+          "nl": "Ik heb vandaag niemand gesproken.",
+          "en": "I haven't spoken to anyone today."
+        },
+        {
+          "nl": "Ik rook niet meer.",
+          "en": "I don't smoke anymore."
+        },
+        {
+          "nl": "Ik ben nog nooit in Amsterdam geweest.",
+          "en": "I've never been to Amsterdam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een slechte dag",
+      "en": "A bad day",
+      "lines": [
+        {
+          "who": "Marloes",
+          "nl": "Wat is er? Je kijkt niet blij.",
+          "en": "What's wrong? You don't look happy."
+        },
+        {
+          "who": "Jasper",
+          "nl": "Ik kan mijn telefoon nergens vinden.",
+          "en": "I can't find my phone anywhere."
+        },
+        {
+          "who": "Marloes",
+          "nl": "Heb je hem niet in je tas gestopt?",
+          "en": "Didn't you put it in your bag?"
+        },
+        {
+          "who": "Jasper",
+          "nl": "Nee, daar zit niets in. En niemand heeft hem gezien.",
+          "en": "No, there's nothing in there. And nobody has seen it."
+        },
+        {
+          "who": "Marloes",
+          "nl": "Ik bel je even … Hoor je dat? Hij ligt onder de bank!",
+          "en": "I'll call you … Do you hear that? It's under the couch!"
+        },
+        {
+          "who": "Jasper",
+          "nl": "O nee! Daar kijk ik nooit.",
+          "en": "Oh no! I never look there."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Jasper kan zijn telefoon niet vinden.",
+          "a": true,
+          "en": "Jasper can't find his phone.",
+          "why": {
+            "nl": "Ja, nergens.",
+            "en": "Yes, nowhere."
+          }
+        },
+        {
+          "q": "De telefoon zit in zijn tas.",
+          "a": false,
+          "en": "The phone is in his bag.",
+          "why": {
+            "nl": "Nee, er zit niets in de tas.",
+            "en": "No, nothing in the bag."
+          }
+        },
+        {
+          "q": "De telefoon ligt onder de bank.",
+          "a": true,
+          "en": "The phone is under the couch.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Ik heb ___ tijd.",
+          "options": [
+            "geen",
+            "niet",
+            "nooit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen + zelfstandig naamwoord.",
+            "en": "geen + noun."
+          }
+        },
+        {
+          "q": "Er is ___ thuis. (nobody)",
+          "options": [
+            "niemand",
+            "niets",
+            "nergens"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niemand = nobody.",
+            "en": "nobody."
+          }
+        },
+        {
+          "q": "Ik heb ___ gegeten. (nothing)",
+          "options": [
+            "niets",
+            "niemand",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niets = nothing.",
+            "en": "nothing."
+          }
+        },
+        {
+          "q": "Ik woon ___ in Amsterdam. (not anymore)",
+          "options": [
+            "niet meer",
+            "nog niet",
+            "nooit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet meer = not anymore.",
+            "en": "not anymore."
+          }
+        },
+        {
+          "q": "Ik heb mijn huiswerk ___ gemaakt. (not yet)",
+          "options": [
+            "nog niet",
+            "niet meer",
+            "niets"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nog niet = not yet.",
+            "en": "not yet."
+          }
+        },
+        {
+          "q": "Ik vind mijn sleutels ___. (nowhere)",
+          "options": [
+            "nergens",
+            "niemand",
+            "nooit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nergens = nowhere.",
+            "en": "nowhere."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat niet?",
+      "en": "Where does niet go?",
+      "items": [
+        {
+          "options": [
+            "Ik ga morgen niet naar school.",
+            "Ik ga morgen naar school niet."
+          ],
+          "a": 0,
+          "en": "I'm not going to school tomorrow.",
+          "why": {
+            "nl": "niet voor naar + plaats.",
+            "en": "niet before a direction."
+          }
+        },
+        {
+          "options": [
+            "Ik heb de film niet gezien.",
+            "Ik heb niet de film gezien."
+          ],
+          "a": 0,
+          "en": "I haven't seen the movie.",
+          "why": {
+            "nl": "niet voor het deelwoord.",
+            "en": "niet before the participle."
+          }
+        },
+        {
+          "options": [
+            "Ik zie niemand.",
+            "Ik zie niet niemand."
+          ],
+          "a": 0,
+          "en": "I don't see anybody.",
+          "why": {
+            "nl": "Eén nee-woord!",
+            "en": "Only one no-word!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ben",
+            "nog",
+            "nooit",
+            "in",
+            "Parijs",
+            "geweest"
+          ],
+          "a": [
+            "Ik ben nog nooit in Parijs geweest."
+          ],
+          "en": "I've never been to Paris."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "vandaag",
+            "niemand",
+            "gebeld"
+          ],
+          "a": [
+            "Ik heb vandaag niemand gebeld."
+          ],
+          "en": "I haven't called anyone today."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say something you never eat.",
+          "nl": "Ik eet nooit …"
+        },
+        {
+          "prompt": "Say you don't have a car.",
+          "nl": "Ik heb geen auto."
+        },
+        {
+          "prompt": "Say you haven't done something yet.",
+          "nl": "Ik heb … nog niet …"
+        }
+      ]
+    }
+  ]
+}

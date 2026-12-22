@@ -243,7 +243,26 @@
   "t18-12",
   "t18-13",
   "so-18",
-  "examen-a2"
+  "examen-a2",
+  "t9-01",
+  "t9-02",
+  "t9-03",
+  "t9-04",
+  "t9-05",
+  "t9-06",
+  "t9-07",
+  "t9-08",
+  "t9-09",
+  "t9-10",
+  "t9-11",
+  "t9-12",
+  "t9-13",
+  "t9-14",
+  "t10-01",
+  "t10-02",
+  "t10-03",
+  "t10-04",
+  "t10-05"
  ],
  "words": [
   "ik",
@@ -703,7 +722,13 @@
   "komen",
   "terug",
   "stemmen",
-  "contributie"
+  "contributie",
+  "ruim",
+  "taart",
+  "rekening",
+  "ons",
+  "niemand",
+  "blut"
  ],
  "milestones": [
   "badge-start",
@@ -733,6 +758,8 @@
   "badge-examen-a1",
   "badge-toets-a2-1",
   "badge-toets-a2-2",
-  "badge-examen-a2"
+  "badge-examen-a2",
+  "badge-extra",
+  "a1-extra"
  ]
 }

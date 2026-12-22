@@ -1,0 +1,250 @@
+{
+  "id": "t10-03",
+  "number": "10.3",
+  "nl": "150 zetels",
+  "en": "How the Tweede Kamer works — with today's polls",
+  "goals": [
+    "Know what the Tweede Kamer is: 150 seats, chosen by voters",
+    "Understand majority (76), coalition and poll",
+    "Read the seat graph with today's numbers"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de Tweede Kamer",
+          "en": "the House of Representatives",
+          "say": "duh TVAY-duh KAH-mur"
+        },
+        {
+          "nl": "de zetel",
+          "en": "the seat",
+          "say": "duh ZAY-tul"
+        },
+        {
+          "nl": "de partij",
+          "en": "the (political) party",
+          "say": "duh pahr-TEI"
+        },
+        {
+          "nl": "de verkiezing",
+          "en": "the election",
+          "say": "duh vur-KEE-zing"
+        },
+        {
+          "nl": "stemmen",
+          "en": "to vote",
+          "say": "STEM-muh"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "the majority",
+          "say": "duh MAYR-dur-heit"
+        },
+        {
+          "nl": "de coalitie",
+          "en": "the coalition (parties that govern together)",
+          "say": "duh koh-ah-LEE-tsee"
+        },
+        {
+          "nl": "de peiling",
+          "en": "the (opinion) poll",
+          "say": "duh PEI-ling"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe werkt het?",
+      "en": "How does it work?",
+      "paragraphs": [
+        "De Tweede Kamer heeft 150 zetels (seats). Every few years — in principle every four years — Dutch citizens vote. A party gets seats for its share of the votes.",
+        "Meer dan de helft = 76 zetels: a majority. No party ever gets that alone, so several parties work together: a coalitie. Together they form the government with ministers.",
+        "Between elections, polling companies ask people: 'What would you vote today?' That's a peiling. A poll is not an election — just a picture of today.",
+        "Who may vote for the Tweede Kamer: Dutch citizens of 18 and older. More about who may vote where in A2 (lesson 18.6)."
+      ],
+      "examples": [
+        {
+          "nl": "De Tweede Kamer heeft honderdvijftig zetels.",
+          "en": "The House has 150 seats."
+        },
+        {
+          "nl": "Voor een meerderheid heb je zesenzeventig zetels nodig.",
+          "en": "For a majority you need 76 seats."
+        },
+        {
+          "nl": "Deze partij staat hoog in de peilingen.",
+          "en": "This party is high in the polls."
+        }
+      ]
+    },
+    {
+      "type": "live",
+      "source": "peilingen",
+      "title": "De zetels in een halve cirkel",
+      "en": "The seats in a half circle",
+      "paragraphs": [
+        "Every dot is one seat. Switch between today's poll average and the seats from the last election. The numbers come in automatically and change when new polls come out."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De Tweede Kamer heeft 150 zetels.",
+          "a": true,
+          "en": "The Tweede Kamer has 150 seats.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Voor een meerderheid heb je 50 zetels nodig.",
+          "a": false,
+          "en": "For a majority you need 50 seats.",
+          "why": {
+            "nl": "Nee, 76: meer dan de helft van 150.",
+            "en": "No, 76."
+          }
+        },
+        {
+          "q": "Een peiling is een verkiezing.",
+          "a": false,
+          "en": "A poll is an election.",
+          "why": {
+            "nl": "Nee, een peiling is alleen een vraag aan een groep mensen.",
+            "en": "No, just a survey."
+          }
+        },
+        {
+          "q": "Partijen die samen regeren, heten een coalitie.",
+          "a": true,
+          "en": "Parties that govern together are called a coalition.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Rekenen met zetels",
+      "en": "Counting seats",
+      "items": [
+        {
+          "q": "Partij A heeft 40 zetels, partij B 30. Hebben ze samen een meerderheid?",
+          "options": [
+            "Nee, 70 is minder dan 76.",
+            "Ja, 70 is genoeg."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "40 + 30 = 70 < 76.",
+            "en": "70 < 76."
+          }
+        },
+        {
+          "q": "Drie partijen hebben 35, 25 en 20 zetels. Samen?",
+          "options": [
+            "80 — een meerderheid",
+            "70 — geen meerderheid",
+            "60 — geen meerderheid"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "35 + 25 + 20 = 80 ≥ 76.",
+            "en": "80 ≥ 76."
+          }
+        },
+        {
+          "q": "Hoe zeg je 76?",
+          "options": [
+            "zesenzeventig",
+            "zevenenzestig",
+            "zestig zeven"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "6 + 70: zes-en-zeventig.",
+            "en": "six-and-seventy."
+          }
+        },
+        {
+          "q": "Hoe zeg je 150?",
+          "options": [
+            "honderdvijftig",
+            "vijftighonderd",
+            "honderdvijf"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "honderd + vijftig.",
+            "en": "hundred + fifty."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de zetel",
+          "the seat"
+        ],
+        [
+          "de peiling",
+          "the poll"
+        ],
+        [
+          "stemmen",
+          "to vote"
+        ],
+        [
+          "de meerderheid",
+          "the majority"
+        ],
+        [
+          "de partij",
+          "the party"
+        ],
+        [
+          "de verkiezing",
+          "the election"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say how many seats the Tweede Kamer has.",
+          "nl": "De Tweede Kamer heeft honderdvijftig zetels."
+        },
+        {
+          "prompt": "Say how many seats you need for a majority.",
+          "nl": "Je hebt zesenzeventig zetels nodig."
+        },
+        {
+          "prompt": "Say which party is biggest in today's polls, using the graph.",
+          "nl": "In de peilingen is … het grootst."
+        }
+      ]
+    }
+  ]
+}

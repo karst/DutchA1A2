@@ -1,0 +1,436 @@
+{
+  "id": "t9-06",
+  "number": "9.6",
+  "nl": "Ik ruim de keuken op",
+  "en": "Separable verbs in every tense",
+  "goals": [
+    "Split a separable verb: ik ruim … op",
+    "Use it in the past: ik ruimde … op",
+    "Make the participle: opgeruimd, meegenomen, uitgegaan"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "opruimen",
+          "en": "to tidy up",
+          "say": "OP-rœy-muh"
+        },
+        {
+          "nl": "meenemen",
+          "en": "to take along",
+          "say": "MAY-nay-muh"
+        },
+        {
+          "nl": "afwassen",
+          "en": "to do the dishes",
+          "say": "AF-wah-suh"
+        },
+        {
+          "nl": "uitgaan",
+          "en": "to go out",
+          "say": "ŒYT-khaan"
+        },
+        {
+          "nl": "opstaan",
+          "en": "to get up",
+          "say": "OP-staan"
+        },
+        {
+          "nl": "aankomen",
+          "en": "to arrive",
+          "say": "AAN-koh-muh"
+        },
+        {
+          "nl": "opeten",
+          "en": "to eat up",
+          "say": "OP-ay-tuh"
+        },
+        {
+          "nl": "terugkomen",
+          "en": "to come back",
+          "say": "tuh-RUKH-koh-muh"
+        },
+        {
+          "nl": "uitstappen",
+          "en": "to get off (a bus, train)",
+          "say": "ŒYT-stah-puh"
+        },
+        {
+          "nl": "afmaken",
+          "en": "to finish",
+          "say": "AF-mah-kuh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een werkwoord in twee stukken",
+      "en": "A verb in two pieces",
+      "paragraphs": [
+        "Some verbs have a small front part: op, mee, af, uit, aan, terug … In the dictionary they're one word: opruimen. In a normal sentence they split: the verb goes to place 2, the small part goes to the very end: Ik ruim mijn kamer op.",
+        "Past tense: the same split. Ik ruimde gisteren mijn kamer op. Ik nam een tas mee.",
+        "Perfect tense: the pieces come back together, with ge- in the middle: op + ge + ruimd = opgeruimd. Hebben or zijn? The same as the plain verb: gaan → ik ben gegaan, so uitgaan → ik ben uitgegaan.",
+        "With a second verb (willen, moeten, gaan …) the whole verb stays together at the end: Ik moet mijn kamer opruimen.",
+        "Stress: the front part gets the stress: OPruimen, MEEnemen, UITgaan."
+      ],
+      "table": [
+        [
+          "",
+          "nu",
+          "vroeger",
+          "voltooid"
+        ],
+        [
+          "opruimen",
+          "ik ruim … op",
+          "ik ruimde … op",
+          "ik heb … opgeruimd"
+        ],
+        [
+          "meenemen",
+          "ik neem … mee",
+          "ik nam … mee",
+          "ik heb … meegenomen"
+        ],
+        [
+          "uitgaan",
+          "ik ga … uit",
+          "ik ging … uit",
+          "ik ben … uitgegaan"
+        ],
+        [
+          "opstaan",
+          "ik sta … op",
+          "ik stond … op",
+          "ik ben … opgestaan"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik sta om zeven uur op.",
+          "en": "I get up at seven."
+        },
+        {
+          "nl": "Gisteren ruimde ik de keuken op.",
+          "en": "Yesterday I tidied the kitchen."
+        },
+        {
+          "nl": "We zijn zaterdag uitgegaan.",
+          "en": "We went out on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Zondag",
+      "en": "Sunday",
+      "lines": [
+        {
+          "who": "Rik",
+          "nl": "Wat heb je gisteren gedaan?",
+          "en": "What did you do yesterday?"
+        },
+        {
+          "who": "Jolien",
+          "nl": "Ik ben met vrienden uitgegaan. We kwamen pas om twee uur thuis.",
+          "en": "I went out with friends. We didn't get home until two."
+        },
+        {
+          "who": "Rik",
+          "nl": "En vandaag?",
+          "en": "And today?"
+        },
+        {
+          "who": "Jolien",
+          "nl": "Vandaag sta ik laat op. Daarna ruim ik de woonkamer op en was ik af.",
+          "en": "Today I'm getting up late. Then I'll tidy the living room and do the dishes."
+        },
+        {
+          "who": "Rik",
+          "nl": "Neem je vanavond je gitaar mee? We spelen om acht uur.",
+          "en": "Will you bring your guitar tonight? We're playing at eight."
+        },
+        {
+          "who": "Jolien",
+          "nl": "Ja, ik neem hem mee. Tot vanavond!",
+          "en": "Yes, I'll bring it. See you tonight!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Jolien is gisteren uitgegaan.",
+          "a": true,
+          "en": "Jolien went out yesterday.",
+          "why": {
+            "nl": "Ja, met vrienden.",
+            "en": "Yes, with friends."
+          }
+        },
+        {
+          "q": "Jolien staat vandaag vroeg op.",
+          "a": false,
+          "en": "Jolien gets up early today.",
+          "why": {
+            "nl": "Nee, ze staat laat op.",
+            "en": "No, late."
+          }
+        },
+        {
+          "q": "Jolien neemt haar gitaar mee.",
+          "a": true,
+          "en": "Jolien brings her guitar.",
+          "why": {
+            "nl": "Ja: Ik neem hem mee.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Ze spelen om zes uur.",
+          "a": false,
+          "en": "They play at six.",
+          "why": {
+            "nl": "Nee, om acht uur.",
+            "en": "No, at eight."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik ___ de keuken ___.",
+          "verb": "opruimen",
+          "a": [
+            "ruim",
+            "op"
+          ],
+          "en": "I tidy the kitchen.",
+          "why": {
+            "nl": "ik ruim … op",
+            "en": "Verb in place 2, op at the end."
+          }
+        },
+        {
+          "q": "Hoe laat ___ jij ___?",
+          "verb": "opstaan",
+          "a": [
+            "sta",
+            "op"
+          ],
+          "en": "What time do you get up?",
+          "why": {
+            "nl": "Vraag: sta jij … op.",
+            "en": "Question: no -t after jij."
+          }
+        },
+        {
+          "q": "Wij ___ de trein in Utrecht ___.",
+          "verb": "uitstappen",
+          "a": [
+            "stappen",
+            "uit"
+          ],
+          "en": "We get off the train in Utrecht.",
+          "why": {
+            "nl": "wij stappen … uit",
+            "en": "wij stappen … uit"
+          }
+        },
+        {
+          "q": "Gisteren ___ ik een taart ___. (meenemen, vroeger)",
+          "verb": "meenemen",
+          "a": [
+            "nam",
+            "mee"
+          ],
+          "en": "Yesterday I brought a cake.",
+          "why": {
+            "nl": "nemen → nam (vroeger).",
+            "en": "Past of nemen: nam."
+          }
+        },
+        {
+          "q": "Ik heb de keuken ___.",
+          "verb": "opruimen",
+          "a": [
+            "opgeruimd"
+          ],
+          "en": "I have tidied the kitchen.",
+          "why": {
+            "nl": "op + ge + ruimd.",
+            "en": "ge- in the middle."
+          }
+        },
+        {
+          "q": "Zij is gisteren ___.",
+          "verb": "uitgaan",
+          "a": [
+            "uitgegaan"
+          ],
+          "en": "She went out yesterday.",
+          "why": {
+            "nl": "uit + ge + gaan; met zijn.",
+            "en": "With zijn, like gaan."
+          }
+        },
+        {
+          "q": "Wanneer ___ de trein ___?",
+          "verb": "aankomen",
+          "a": [
+            "komt",
+            "aan"
+          ],
+          "en": "When does the train arrive?",
+          "why": {
+            "nl": "de trein komt … aan",
+            "en": "komt … aan"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik ruim morgen de zolder op.",
+            "Ik opruim morgen de zolder.",
+            "Ik ruim op morgen de zolder."
+          ],
+          "a": 0,
+          "en": "I'll tidy the attic tomorrow.",
+          "why": {
+            "nl": "Het kleine stuk gaat naar het eind.",
+            "en": "The small part goes to the end."
+          }
+        },
+        {
+          "options": [
+            "Ik moet de garage opruimen.",
+            "Ik moet de garage ruimen op.",
+            "Ik moet op de garage ruimen."
+          ],
+          "a": 0,
+          "en": "I have to tidy the garage.",
+          "why": {
+            "nl": "Met moeten blijft het werkwoord heel, aan het eind.",
+            "en": "With moeten it stays whole, at the end."
+          }
+        },
+        {
+          "options": [
+            "Ik heb alles meegenomen.",
+            "Ik heb alles gemeenomen.",
+            "Ik heb alles meegenemen."
+          ],
+          "a": 0,
+          "en": "I took everything along.",
+          "why": {
+            "nl": "mee + ge + nomen.",
+            "en": "mee + ge + nomen."
+          }
+        },
+        {
+          "options": [
+            "We zijn laat thuisgekomen.",
+            "We hebben laat thuisgekomen."
+          ],
+          "a": 0,
+          "en": "We came home late.",
+          "why": {
+            "nl": "komen → zijn.",
+            "en": "komen takes zijn."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "was",
+            "na",
+            "het",
+            "eten",
+            "af"
+          ],
+          "a": [
+            "Ik was na het eten af."
+          ],
+          "en": "I do the dishes after dinner."
+        },
+        {
+          "words": [
+            "wanneer",
+            "kom",
+            "je",
+            "terug"
+          ],
+          "a": [
+            "Wanneer kom je terug?"
+          ],
+          "en": "When are you coming back?"
+        },
+        {
+          "words": [
+            "ik",
+            "ben",
+            "om",
+            "zes",
+            "uur",
+            "opgestaan"
+          ],
+          "a": [
+            "Ik ben om zes uur opgestaan."
+          ],
+          "en": "I got up at six."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what time you get up.",
+          "nl": "Ik sta om … uur op."
+        },
+        {
+          "prompt": "Say what you'll bring to a party.",
+          "nl": "Ik neem … mee."
+        },
+        {
+          "prompt": "Say when you last went out.",
+          "nl": "Ik ben … uitgegaan."
+        }
+      ]
+    }
+  ]
+}

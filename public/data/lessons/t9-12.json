@@ -1,0 +1,324 @@
+{
+  "id": "t9-12",
+  "number": "9.12",
+  "nl": "Een mooi huis, de mooie tuin",
+  "en": "Adjectives: with or without -e",
+  "goals": [
+    "Add -e to an adjective before a noun",
+    "Know the one exception: een + het-word",
+    "Leave the -e off after the verb"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Wanneer een -e?",
+      "en": "When an -e?",
+      "paragraphs": [
+        "Before a noun, an adjective almost always gets -e: de grote stad, een rode fiets, mijn nieuwe telefoon.",
+        "The one exception: a het-word with een, geen, elk, welk, zo'n or veel — or with no article at all: een groot huis, geen warm water, lekker brood.",
+        "After a verb (zijn, worden, vinden …) there's never an -e: Het huis is groot.",
+        "Spelling: keep the sound (9.9): groot → grote, dik → dikke, lief → lieve, grijs → grijze."
+      ],
+      "table": [
+        [
+          "",
+          "de-woord",
+          "het-woord"
+        ],
+        [
+          "de / het",
+          "de mooie tuin",
+          "het mooie huis"
+        ],
+        [
+          "een",
+          "een mooie tuin",
+          "een mooi huis  ← geen -e!"
+        ],
+        [
+          "mijn, jouw, ons …",
+          "mijn mooie tuin",
+          "mijn mooie huis"
+        ],
+        [
+          "geen",
+          "geen mooie tuin",
+          "geen mooi huis"
+        ],
+        [
+          "meervoud",
+          "mooie tuinen",
+          "mooie huizen"
+        ],
+        [
+          "na het werkwoord",
+          "De tuin is mooi.",
+          "Het huis is mooi."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "We hebben een klein huis met een grote tuin.",
+          "en": "We have a small house with a big yard."
+        },
+        {
+          "nl": "Het oude station is mooi.",
+          "en": "The old station is beautiful."
+        },
+        {
+          "nl": "Ik drink graag warme melk.",
+          "en": "I like drinking warm milk."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Met of zonder -e?",
+      "en": "With or without -e?",
+      "items": [
+        {
+          "q": "een ___ huis (groot)",
+          "options": [
+            "groot",
+            "grote"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een + het-woord: geen -e.",
+            "en": "een + het-word: no -e."
+          }
+        },
+        {
+          "q": "de ___ fiets (nieuw)",
+          "options": [
+            "nieuwe",
+            "nieuw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de-woord: -e.",
+            "en": "de-word: -e."
+          }
+        },
+        {
+          "q": "het ___ boek (dik)",
+          "options": [
+            "dikke",
+            "dik"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het + woord: -e (en dubbele k).",
+            "en": "het: -e (double k)."
+          }
+        },
+        {
+          "q": "De koffie is ___. (warm)",
+          "options": [
+            "warm",
+            "warme"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "na het werkwoord: geen -e.",
+            "en": "After the verb: no -e."
+          }
+        },
+        {
+          "q": "mijn ___ jas (blauw)",
+          "options": [
+            "blauwe",
+            "blauw"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mijn: altijd -e.",
+            "en": "After mijn: -e."
+          }
+        },
+        {
+          "q": "geen ___ weer (mooi)",
+          "options": [
+            "mooi",
+            "mooie"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen + het-woord: geen -e.",
+            "en": "geen + het-word: no -e."
+          }
+        },
+        {
+          "q": "___ appels (rood, meervoud)",
+          "options": [
+            "rode",
+            "rood"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud: -e.",
+            "en": "Plural: -e."
+          }
+        },
+        {
+          "q": "een ___ man (lief)",
+          "options": [
+            "lieve",
+            "lief"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de man → -e; f → v.",
+            "en": "de-word → -e; f → v."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Mijn nieuwe huis",
+      "en": "My new home",
+      "lines": [
+        {
+          "who": "Hanneke",
+          "nl": "Ik woon sinds kort in een oud huis in het centrum.",
+          "en": "I recently moved into an old house in the center."
+        },
+        {
+          "who": "Hanneke",
+          "nl": "Het heeft een kleine keuken, maar een grote woonkamer.",
+          "en": "It has a small kitchen but a big living room."
+        },
+        {
+          "who": "Hanneke",
+          "nl": "Achter het huis is een mooie tuin met een hoge boom.",
+          "en": "Behind the house is a beautiful yard with a tall tree."
+        },
+        {
+          "who": "Hanneke",
+          "nl": "Mijn oude bank past niet, dus ik zoek een nieuwe bank.",
+          "en": "My old couch doesn't fit, so I'm looking for a new couch."
+        },
+        {
+          "who": "Hanneke",
+          "nl": "De buren zijn heel aardig!",
+          "en": "The neighbors are very nice!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Hanneke woont in een nieuw huis.",
+          "a": false,
+          "en": "Hanneke lives in a new house.",
+          "why": {
+            "nl": "Nee, in een oud huis.",
+            "en": "No, an old house."
+          }
+        },
+        {
+          "q": "De keuken is klein.",
+          "a": true,
+          "en": "The kitchen is small.",
+          "why": {
+            "nl": "Ja, een kleine keuken.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Hanneke zoekt een nieuwe bank.",
+          "a": true,
+          "en": "Hanneke is looking for a new couch.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Ik heb een ___ fiets gekocht. (rood)",
+          "verb": "rood",
+          "a": [
+            "rode"
+          ],
+          "en": "I bought a red bike.",
+          "why": {
+            "nl": "de fiets → rode.",
+            "en": "de-word → -e."
+          }
+        },
+        {
+          "q": "Dat is een ___ idee! (goed)",
+          "verb": "goed",
+          "a": [
+            "goed"
+          ],
+          "en": "That's a good idea!",
+          "why": {
+            "nl": "een + het idee: geen -e.",
+            "en": "een + het-word: no -e."
+          }
+        },
+        {
+          "q": "Het ___ meisje heet Liv. (klein)",
+          "verb": "klein",
+          "a": [
+            "kleine"
+          ],
+          "en": "The little girl is called Liv.",
+          "why": {
+            "nl": "het + woord: -e.",
+            "en": "het + noun: -e."
+          }
+        },
+        {
+          "q": "Mijn kamer is ___. (groot)",
+          "verb": "groot",
+          "a": [
+            "groot"
+          ],
+          "en": "My room is big.",
+          "why": {
+            "nl": "na zijn: geen -e.",
+            "en": "After zijn: no -e."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Describe your home with two adjectives.",
+          "nl": "Ik woon in een … huis met een … keuken."
+        },
+        {
+          "prompt": "Describe your favorite piece of clothing.",
+          "nl": "Ik draag graag mijn … jas."
+        },
+        {
+          "prompt": "Say what the weather is like.",
+          "nl": "Het weer is …"
+        }
+      ]
+    }
+  ]
+}

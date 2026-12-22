@@ -371,7 +371,7 @@
   const KIND_ICON = { game: "casino", mode: "lock_open", review: "replay", palette: "palette", badge: "emoji_events" };
   const PALETTES = { "palet-delft": "delft", "palet-tulp": "tulp", "palet-polder": "polder", "palet-heide": "heide", "palet-zee": "zee" };
   // "Thema 2 · halverwege" style label for where in the book a milestone opens
-  const whereNl = (m) => m.track === "h" ? "in de herhaling" : m.theme ? `Thema ${m.theme}` : "";
+  const whereNl = (m) => m.track ? `Thema ${m.track}` : m.theme ? `Thema ${m.theme}` : "";
   const iconSvg = (n, cls = "icon") => `<svg class="${cls}" aria-hidden="true"><use href="${window.LEERNL_ICONS || "/assets/icons/icons.svg"}#${n}"/></svg>`;
   let lastTotal = null;
   const paintBars = (root) => root.querySelectorAll(".ms-bar > span[data-p]").forEach((b) => b.style.setProperty("--p", `${b.dataset.p}%`));
@@ -409,19 +409,20 @@
       let badge = el.querySelector(":scope > .lock-badge");
       if (!open) {
         const n = points.need(id, t);
-        const isClass = !!(m && m.class);
+        const isClass = !!(m && m.class), gate = m && m.gate;   // gate: a milestone opened by a test grade (e.g. "Examen A1 ≥ 5,5")
         if (el.tagName === "A" && el.hasAttribute("href")) { el.dataset.href = el.getAttribute("href"); el.removeAttribute("href"); }
         if (el.tagName === "BUTTON") el.disabled = true;
         el.setAttribute("aria-disabled", "true");
-        el.title = isClass ? `Op slot — rond ${m.class} af met gemiddeld 5,5 · Locked — finish ${m.class} with an average of 5.5` : `Op slot — nog ${n} punten · Locked — ${n} more points`;
+        el.title = gate ? `Op slot — ${gate} · Locked — ${gate}` : isClass ? `Op slot — rond ${m.class} af met gemiddeld 5,5 · Locked — finish ${m.class} with an average of 5.5` : `Op slot — nog ${n} punten · Locked — ${n} more points`;
         if (!badge) { badge = document.createElement("span"); badge.className = "lock-badge label-medium"; el.append(badge); }
-        badge.innerHTML = isClass ? `${iconSvg("lock")}<span>${m.class} ≥ 5,5</span>` : `${iconSvg("lock")}<span>${n.toLocaleString("nl-NL")}</span>`;
+        badge.innerHTML = gate ? `${iconSvg("lock")}<span>${gate}</span>` : isClass ? `${iconSvg("lock")}<span>${m.class} ≥ 5,5</span>` : `${iconSvg("lock")}<span>${n.toLocaleString("nl-NL")}</span>`;
         if (!el.dataset.lockBound) {
           el.dataset.lockBound = "1";
           el.addEventListener("click", (e) => {
             if (!el.classList.contains("is-locked")) return;
             e.preventDefault(); e.stopImmediatePropagation();
-            if (m && m.class) toast(`${m.nl} opent als je ${m.class} afrondt met gemiddeld 5,5 of hoger · Opens when you finish ${m.class} with an average of 5.5+.`);
+            if (gate) toast(`${m.nl} opent als je ${gate} haalt · Opens when you get ${gate.replace(",", ".")}.`);
+            else if (m && m.class) toast(`${m.nl} opent als je ${m.class} afrondt met gemiddeld 5,5 of hoger · Opens when you finish ${m.class} with an average of 5.5+.`);
             else toast(`${m ? m.nl : "Dit"} opent bij ${m ? m.points : "?"} punten — nog ${points.need(id)} te gaan · Opens at ${m ? m.points : "?"} points.`);
           }, true);
         }
@@ -440,6 +441,21 @@
     const id = document.body.dataset.unlockPage;
     if (!id || !PDATA || points.unlocked(id)) return;
     const m = points.byId(id), t = points.total(), n = points.need(id, t);
+    if (m && m.gate) {    // opened by a test grade: the extra themes 9–10 open with a 5,5 for the Examen A1
+      const main = document.createElement("main");
+      main.id = "main"; main.className = "locked-page";
+      main.innerHTML = `<div class="container"><div class="card lock-card locked-page__card">
+        <div class="lock-card__icon" aria-hidden="true">${iconSvg("lock")}</div>
+        <h1 class="headline-small"><span lang="nl">${m.nl} is nog op slot</span> <span class="en title-medium">· ${m.en} is still locked</span></h1>
+        <p class="body-large" lang="nl">Haal eerst een 5,5 of hoger voor het Examen A1.</p>
+        <p class="body-medium en">Get a 5.5 or higher on the A1 final exam first. You can redo the exam as often as you like.</p>
+        <div class="lock-card__actions">
+          <a class="btn btn--filled state-layer" href="/les/examen-a1">${iconSvg("school")} Naar het Examen A1 · To the exam</a>
+          <a class="btn btn--text state-layer" href="/cijfers">${iconSvg("grading")} Cijferlijst · Grades</a>
+        </div></div></div>`;
+      document.getElementById("main").replaceWith(main);
+      return;
+    }
     if (m && m.class) {   // a class (A2) opens when the previous class is passed: examen taken + average ≥ 5,5
       const a = grades.average(m.class);
       const main = document.createElement("main");
@@ -462,7 +478,7 @@
     main.innerHTML = `<div class="container"><div class="card lock-card locked-page__card">
       <div class="lock-card__icon" aria-hidden="true">${iconSvg("lock")}</div>
       <h1 class="headline-small"><span lang="nl">${m.nl} is nog op slot</span> <span class="en title-medium">· ${m.en} is still locked</span></h1>
-      <p class="body-large" lang="nl">Nog <b>${n.toLocaleString("nl-NL")}</b> punten${m.track ? " in de herhaling" : ""}. Je hebt er nu ${(m.track ? points.sum(points.state(), m.track) : t).toLocaleString("nl-NL")} van de ${m.points.toLocaleString("nl-NL")}.</p>
+      <p class="body-large" lang="nl">Nog <b>${n.toLocaleString("nl-NL")}</b> punten${m.track ? ` in Thema ${m.track}` : ""}. Je hebt er nu ${(m.track ? points.sum(points.state(), m.track) : t).toLocaleString("nl-NL")} van de ${m.points.toLocaleString("nl-NL")}.</p>
       <p class="body-medium en">${n} more points to go. Earn 10 points for every correct answer in the lessons and a bonus for every lesson you finish.</p>
       <div class="ms-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${m.points}" aria-valuenow="${t}"><span data-p="${pct}"></span></div>
       <div class="lock-card__actions">
@@ -544,7 +560,7 @@
     lessonRows.forEach((row) => {
       const done = progress.done(row.dataset.lessonRow);
       const open = progress.open(row.dataset.requires);
-      if (done && !row.closest("[data-review]") && !row.hasAttribute("data-test")) n++;   // A1 page: the review track isn't part of the A1 count; SO/toets aren't lessons
+      if (done && !row.closest("[data-extra]") && !row.hasAttribute("data-test")) n++;   // A1 page: the extra themes aren't part of the A1 count; SO/toets aren't lessons
       row.classList.toggle("is-done", done);
       row.classList.toggle("is-closed", !done && !open);
       const use = row.querySelector(".lesson-row__status use");
@@ -578,7 +594,7 @@
       if (c) c.textContent = n;
       const bar = d.querySelector(".a1-theme__bar > span");
       if (bar) bar.style.setProperty("--p", `${rows.length ? Math.round((n / rows.length) * 100) : 0}%`);
-      const locked = d.hasAttribute("data-review") ? !!d.querySelector("summary.is-locked") : !progress.open(d.dataset.requires);
+      const locked = d.hasAttribute("data-extra") ? !!d.querySelector("summary.is-locked") : !progress.open(d.dataset.requires);
       d.classList.toggle("is-closed", locked);
       d.classList.toggle("is-complete", rows.length > 0 && n === rows.length);
       if (initial) d.open = !locked;

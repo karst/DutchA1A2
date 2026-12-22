@@ -1,0 +1,275 @@
+{
+  "id": "t10-05",
+  "number": "10.5",
+  "nl": "Vet, chill, gezellig!",
+  "en": "Informal words you hear every day",
+  "goals": [
+    "Understand common informal words: vet, chill, balen, blut …",
+    "Know when they fit (friends) and when not (work, officials)",
+    "React like a local: Lekker bezig! Helaas pindakaas!"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "vet / gaaf",
+          "en": "cool · awesome",
+          "say": "VET / KHAAF"
+        },
+        {
+          "nl": "chill",
+          "en": "relaxed · nice",
+          "say": "TSJIL"
+        },
+        {
+          "nl": "chillen",
+          "en": "to hang out",
+          "say": "TSJIL-luh"
+        },
+        {
+          "nl": "balen",
+          "en": "to be bummed",
+          "say": "BAH-luh"
+        },
+        {
+          "nl": "blut",
+          "en": "broke (no money)",
+          "say": "BLUT"
+        },
+        {
+          "nl": "brak",
+          "en": "hungover · wrecked",
+          "say": "BRAHK"
+        },
+        {
+          "nl": "de vrijmibo",
+          "en": "Friday afternoon drinks with colleagues",
+          "say": "duh VREI-mee-boh"
+        },
+        {
+          "nl": "gezellig",
+          "en": "cozy · fun · nice to be with",
+          "say": "khuh-ZEL-lukh"
+        },
+        {
+          "nl": "Lekker bezig!",
+          "en": "Well done! · Keep it up!",
+          "say": "LEK-kur BAY-zukh"
+        },
+        {
+          "nl": "Helaas pindakaas!",
+          "en": "Too bad! (playful)",
+          "say": "hay-LAAHS PIN-dah-kaahs"
+        },
+        {
+          "nl": "Sowieso!",
+          "en": "Definitely! · For sure!",
+          "say": "soh-wee-ZOH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wanneer zeg je het?",
+      "en": "When do you say it?",
+      "paragraphs": [
+        "These words are informal. Use them with friends, classmates and close colleagues — not in a job interview, at the gemeente or in a letter.",
+        "Gezellig is the most Dutch word of all: a nice evening, a cozy café, a fun person — all gezellig. Het was gezellig! is the standard thing to say after a visit.",
+        "Vrijmibo = vrijdagmiddagborrel: drinks with colleagues on Friday afternoon.",
+        "Some street words can sound rude to older people or in serious situations. If you're not sure, use the normal word: leuk instead of vet, jammer instead of balen."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een appje van Mo",
+      "en": "A text from Mo",
+      "lines": [
+        {
+          "who": "Mo",
+          "nl": "Hé! Vet dat je zaterdag komt!",
+          "en": "Hey! Awesome that you're coming on Saturday!"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Sowieso! Maar ik ben een beetje blut, dus geen dure dingen.",
+          "en": "For sure! But I'm a bit broke, so nothing expensive."
+        },
+        {
+          "who": "Mo",
+          "nl": "Geen probleem. We gaan gewoon chillen in het park.",
+          "en": "No problem. We're just going to hang out in the park."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Chill! En vrijdag heb ik vrijmibo, dus misschien ben ik een beetje brak.",
+          "en": "Nice! And on Friday I have drinks with work, so I might be a bit wrecked."
+        },
+        {
+          "who": "Mo",
+          "nl": "Haha, helaas pindakaas! Het wordt toch gezellig.",
+          "en": "Haha, too bad! It'll be fun anyway."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft veel geld.",
+          "a": false,
+          "en": "Taylor has a lot of money.",
+          "why": {
+            "nl": "Nee, Taylor is blut.",
+            "en": "No, broke."
+          }
+        },
+        {
+          "q": "Ze gaan zaterdag naar het park.",
+          "a": true,
+          "en": "They're going to the park on Saturday.",
+          "why": {
+            "nl": "Ja, chillen in het park.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Vrijdag heeft Taylor een borrel met collega's.",
+          "a": true,
+          "en": "On Friday Taylor has drinks with colleagues.",
+          "why": {
+            "nl": "Ja, vrijmibo.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Formeel of informeel?",
+      "en": "Formal or informal?",
+      "items": [
+        {
+          "q": "Bij een sollicitatiegesprek zeg je over je vorige baan:",
+          "options": [
+            "Het was een leuke baan.",
+            "Het was een vette baan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Formeel: leuk.",
+            "en": "Formal: leuk."
+          }
+        },
+        {
+          "q": "Je vriend heeft een nieuwe fiets. Je zegt:",
+          "options": [
+            "Vet!",
+            "Geachte heer, gefeliciteerd."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Informeel is goed bij vrienden.",
+            "en": "Informal is fine with friends."
+          }
+        },
+        {
+          "q": "Na een avond bij vrienden zeg je:",
+          "options": [
+            "Het was gezellig!",
+            "Ik was blut!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Het was gezellig!",
+            "en": "Standard thank-you."
+          }
+        },
+        {
+          "q": "Je collega heeft hard gewerkt. Je zegt:",
+          "options": [
+            "Lekker bezig!",
+            "Helaas pindakaas!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Lekker bezig = well done.",
+            "en": "Well done."
+          }
+        },
+        {
+          "q": "De trein is weg. Je vriend zegt: 'Balen!' Dat betekent:",
+          "options": [
+            "What a bummer!",
+            "Great!",
+            "Hurry up!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "balen = bummed.",
+            "en": "bummed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "blut",
+          "broke"
+        ],
+        [
+          "chillen",
+          "to hang out"
+        ],
+        [
+          "balen",
+          "to be bummed"
+        ],
+        [
+          "Sowieso!",
+          "For sure!"
+        ],
+        [
+          "gezellig",
+          "cozy, fun"
+        ],
+        [
+          "vet",
+          "awesome"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say a visit was fun.",
+          "nl": "Het was gezellig!"
+        },
+        {
+          "prompt": "Tell a friend their new shoes are cool.",
+          "nl": "Vet, je nieuwe schoenen!"
+        },
+        {
+          "prompt": "Say you're broke this week.",
+          "nl": "Ik ben deze week blut."
+        }
+      ]
+    }
+  ]
+}

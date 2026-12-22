@@ -10,24 +10,28 @@ foreach ($themes['themes'] as $candidate) {
         $theme = $candidate;
     }
 }
+if (!$theme && $t === 'h') {      // the old review track is Thema 9 now
+    header('Location: ' . theme_url(9), true, 301);
+    exit;
+}
 if (!$theme) {
     not_found();
 }
 
 $ready = count(array_filter($theme['lessons'], fn($l) => !empty($l['ready']) && !is_test($l)));
 
-$review = ($theme['kind'] ?? '') === 'review';
+$extra = ($theme['kind'] ?? '') === 'extra';
 page_start(theme_label($theme) . ': ' . $theme['nl'], [
-    'og_title'    => $review ? 'Herhaling · Review' : theme_label($theme) . ' · ' . $theme['nl'],
+    'og_title'    => theme_label($theme) . ' · ' . $theme['nl'],
     'description' => $theme['en'] . ' — ' . $ready . ' Dutch ' . $theme['level'] . ' lessons with audio, for English speakers.',
     'og_image'    => 'thema-' . $theme['id'],
     'back' => ($theme['level'] ?? 'A1') === 'A2' ? '/a2' : '/a1', 'styles' => ['/assets/css/lesson.css'],
-    'unlock' => $review ? 'herhaling' : class_unlock($theme)]);
+    'unlock' => class_unlock($theme)]);
 ?>
   <main id="main">
     <section class="lesson-hero">
       <div class="container">
-        <p class="label-large eyebrow"><?= h($theme['level']) ?> · <?= h($review ? 'Herhaling · Review' : theme_label($theme)) ?></p>
+        <p class="label-large eyebrow"><?= h($theme['level']) ?> · <?= h(theme_label($theme)) ?><?= $extra ? ' · Extra' : '' ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($theme['nl']) ?></span></h1>
         <p class="body-large en"><?= h($theme['en']) ?> — <span class="progress-count">0</span> / <?= $ready ?> lessen gedaan · lessons done</p>
       </div>
@@ -69,12 +73,12 @@ page_start(theme_label($theme) . ': ' . $theme['nl'], [
 <?php endif; ?>
 <?php endforeach; ?>
         </ol>
-        <p class="lesson-list__foot body-medium"><?= $review
-            ? 'Review lessons are always open — do them in any order, as often as you like. Your progress stays only in this browser.'
+        <p class="lesson-list__foot body-medium"><?= $extra
+            ? 'An extra theme with practice for everything you know from A1: all its lessons are open — do them in any order, as often as you like. You don\'t need it to start A2. Your progress stays only in this browser.'
             : 'Lessons open one by one: finish the exercises of a lesson to open the next one. After each theme comes a SO (a short quiz, a 5.5 = half right); after Thema 3 and 5 a toets (a 5.5 = 72% right). They do not lock anything: your grades go into your cijferlijst, and you can redo them any time. Your progress stays only in this browser.' ?>
           <button type="button" class="btn btn--text btn--sm state-layer progress-reset"><?= icon('replay') ?> Voortgang wissen · Reset progress</button>
           <a class="btn btn--text btn--sm state-layer" href="/voortgang"><?= icon('devices') ?> Naar een ander apparaat · To another device</a>
-<?php if (!$review): ?>          <a class="btn btn--text btn--sm state-layer" href="/cijfers"><?= icon('grading') ?> Cijferlijst · Grades</a>
+<?php if (!$extra): ?>          <a class="btn btn--text btn--sm state-layer" href="/cijfers"><?= icon('grading') ?> Cijferlijst · Grades</a>
 <?php endif; ?></p>
       </div>
     </section>

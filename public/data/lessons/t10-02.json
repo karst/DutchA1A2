@@ -1,0 +1,359 @@
+{
+  "id": "t10-02",
+  "number": "10.2",
+  "nl": "Dit of dat? Nog meer oefenen",
+  "en": "Extra training: deze, die, dit, dat, welk(e), ons/onze",
+  "goals": [
+    "Choose deze/die/dit/dat fast, without thinking",
+    "Use welk/welke and ons/onze with the same trick",
+    "Hear and use them in short dialogues"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Snel kiezen",
+      "en": "Choosing fast",
+      "paragraphs": [
+        "Step 1: de or het? Plural = always de. Step 2: close (here) or further (there)?",
+        "de + close = deze · de + far = die · het + close = dit · het + far = dat. Same family: welke / welk, onze / ons, elke / elk.",
+        "Not sure if it's de or het? Check the dictionary page (Woordenboek): every noun shows its article."
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Ronde 1",
+      "en": "Round 1",
+      "items": [
+        {
+          "q": "___ koffie hier is koud. (de koffie)",
+          "options": [
+            "Deze",
+            "Dit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de → deze.",
+            "en": "de → deze."
+          }
+        },
+        {
+          "q": "___ water daar is schoon. (het water)",
+          "options": [
+            "Dat",
+            "Die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het, ver → dat.",
+            "en": "het, far → dat."
+          }
+        },
+        {
+          "q": "Ik woon in ___ straat. (de straat, hier)",
+          "options": [
+            "deze",
+            "dit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de → deze.",
+            "en": "de → deze."
+          }
+        },
+        {
+          "q": "___ appartement daar is groot. (het appartement)",
+          "options": [
+            "Dat",
+            "Die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het, ver → dat.",
+            "en": "het, far → dat."
+          }
+        },
+        {
+          "q": "Ken je ___ mensen daar? (meervoud)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud, ver → die.",
+            "en": "Plural, far → die."
+          }
+        },
+        {
+          "q": "___ bier is lekker! (het bier, hier)",
+          "options": [
+            "Dit",
+            "Deze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het, dichtbij → dit.",
+            "en": "het, close → dit."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Ronde 2: welk(e) en ons/onze",
+      "en": "Round 2: which, our",
+      "items": [
+        {
+          "q": "___ trein neem je? (de trein)",
+          "options": [
+            "Welke",
+            "Welk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de → welke.",
+            "en": "de → welke."
+          }
+        },
+        {
+          "q": "___ nummer heb je? (het nummer)",
+          "options": [
+            "Welk",
+            "Welke"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het → welk.",
+            "en": "het → welk."
+          }
+        },
+        {
+          "q": "Dit is ___ huis. (wij, het huis)",
+          "options": [
+            "ons",
+            "onze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het → ons.",
+            "en": "het → ons."
+          }
+        },
+        {
+          "q": "Dat is ___ kat. (wij, de kat)",
+          "options": [
+            "onze",
+            "ons"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de → onze.",
+            "en": "de → onze."
+          }
+        },
+        {
+          "q": "___ kinderen zijn op school. (wij, meervoud)",
+          "options": [
+            "Onze",
+            "Ons"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud → onze.",
+            "en": "Plural → onze."
+          }
+        },
+        {
+          "q": "___ dag fiets ik naar mijn werk. (elke/elk, de dag)",
+          "options": [
+            "Elke",
+            "Elk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de dag → elke.",
+            "en": "de → elke."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op de rommelmarkt",
+      "en": "At the flea market",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Hoeveel kost deze lamp?",
+          "en": "How much is this lamp?"
+        },
+        {
+          "who": "verkoopster",
+          "nl": "Die is vijf euro. En dat kastje daar is tien.",
+          "en": "That one's five euros. And that little cabinet over there is ten."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Welk kastje? Dat witte?",
+          "en": "Which cabinet? That white one?"
+        },
+        {
+          "who": "verkoopster",
+          "nl": "Ja. Dit is ons laatste kastje, de rest is al weg.",
+          "en": "Yes. This is our last cabinet, the rest is gone already."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik neem de lamp en het kastje. Mag het samen voor twaalf euro?",
+          "en": "I'll take the lamp and the cabinet. Can I have both for twelve euros?"
+        },
+        {
+          "who": "verkoopster",
+          "nl": "Vooruit, voor twaalf euro!",
+          "en": "Oh, go on then, twelve euros!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De lamp kost vijf euro.",
+          "a": true,
+          "en": "The lamp costs five euros.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het kastje is zwart.",
+          "a": false,
+          "en": "The cabinet is black.",
+          "why": {
+            "nl": "Nee, wit.",
+            "en": "No, white."
+          }
+        },
+        {
+          "q": "Taylor betaalt twaalf euro voor alles.",
+          "a": true,
+          "en": "Taylor pays twelve euros for everything.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "deze",
+            "schoenen",
+            "zijn",
+            "te",
+            "klein"
+          ],
+          "a": [
+            "Deze schoenen zijn te klein."
+          ],
+          "en": "These shoes are too small."
+        },
+        {
+          "words": [
+            "welk",
+            "boek",
+            "lees",
+            "je",
+            "nu"
+          ],
+          "a": [
+            "Welk boek lees je nu?"
+          ],
+          "en": "Which book are you reading now?"
+        },
+        {
+          "words": [
+            "dat",
+            "is",
+            "onze",
+            "nieuwe",
+            "buurvrouw"
+          ],
+          "a": [
+            "Dat is onze nieuwe buurvrouw."
+          ],
+          "en": "That's our new neighbor."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Deze is te duur.",
+          "options": [
+            "Deze is te duur.",
+            "Dit is te duur.",
+            "Die is te duur."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Dat boek is van mij.",
+          "options": [
+            "Dat boek is van mij.",
+            "Dit boek is van mij.",
+            "Die boek is van mij."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Welke wil je?",
+          "options": [
+            "Welke wil je?",
+            "Welk wil je?",
+            "Wie wil je?"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask how much this jacket costs.",
+          "nl": "Hoeveel kost deze jas?"
+        },
+        {
+          "prompt": "Ask which train you need.",
+          "nl": "Welke trein moet ik nemen?"
+        },
+        {
+          "prompt": "Show someone your home.",
+          "nl": "Dit is ons huis."
+        }
+      ]
+    }
+  ]
+}

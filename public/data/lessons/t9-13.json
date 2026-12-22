@@ -1,0 +1,240 @@
+{
+  "id": "t9-13",
+  "number": "9.13",
+  "nl": "Er is, er staat, ervan",
+  "en": "The little word er",
+  "goals": [
+    "Use er + verb to say that something is somewhere: Er staat een fiets voor de deur",
+    "Use er for 'there' instead of naming the place",
+    "Use er + preposition for 'it': ervan, erin, ermee"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Drie keer er",
+      "en": "Three ways to use er",
+      "paragraphs": [
+        "1. Er + verb + something new (een, iemand, two, many …): Er staat een fiets voor de deur. (There's a bike in front of the door.) Er zijn veel toeristen in de stad. Er belt iemand.",
+        "2. er = there, when the place is already known: Ben je ooit in Rome geweest? — Ja, ik ben er vorig jaar geweest. (Er goes right after the verb.)",
+        "3. er + preposition = it/them with things: van het → ervan, in het → erin, met het → ermee, op het → erop. Hou je van pizza? — Ja, ik hou ervan! In a longer sentence the two parts split: Ik heb er niets van gehoord.",
+        "For people you don't use er: Ik denk aan mijn moeder → Ik denk aan haar. For things: Ik denk aan mijn huiswerk → Ik denk eraan."
+      ],
+      "examples": [
+        {
+          "nl": "Er ligt een brief op de tafel.",
+          "en": "There's a letter on the table."
+        },
+        {
+          "nl": "Woon je in Utrecht? Ja, ik woon er al twee jaar.",
+          "en": "Do you live in Utrecht? Yes, I've lived there for two years."
+        },
+        {
+          "nl": "Wat vind je ervan?",
+          "en": "What do you think of it?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wat staat er in de koelkast?",
+      "en": "What's in the fridge?",
+      "lines": [
+        {
+          "who": "Liv",
+          "nl": "Is er nog melk?",
+          "en": "Is there any milk left?"
+        },
+        {
+          "who": "Floris",
+          "nl": "Ja, er staat een pak in de deur.",
+          "en": "Yes, there's a carton in the door."
+        },
+        {
+          "who": "Liv",
+          "nl": "En eieren? Ik wil pannenkoeken bakken.",
+          "en": "And eggs? I want to make pancakes."
+        },
+        {
+          "who": "Floris",
+          "nl": "Er liggen er nog drie. Is dat genoeg?",
+          "en": "There are three left. Is that enough?"
+        },
+        {
+          "who": "Liv",
+          "nl": "Ja, daar kan ik er zes van maken. Hou je ervan?",
+          "en": "Yes, I can make six from those. Do you like them?"
+        },
+        {
+          "who": "Floris",
+          "nl": "Ik ben er gek op!",
+          "en": "I'm crazy about them!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Er is geen melk meer.",
+          "a": false,
+          "en": "There's no milk left.",
+          "why": {
+            "nl": "Nee, er staat een pak in de deur.",
+            "en": "No, there's a carton."
+          }
+        },
+        {
+          "q": "Er liggen nog drie eieren.",
+          "a": true,
+          "en": "There are three eggs left.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Floris houdt niet van pannenkoeken.",
+          "a": false,
+          "en": "Floris doesn't like pancakes.",
+          "why": {
+            "nl": "Nee, hij is er gek op.",
+            "en": "No, he's crazy about them."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Kies de goede zin",
+      "en": "Choose the right sentence",
+      "items": [
+        {
+          "q": "There's a cat in the yard.",
+          "options": [
+            "Er zit een kat in de tuin.",
+            "De kat zit er tuin.",
+            "Het is een kat in de tuin."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Er + werkwoord + iets nieuws.",
+            "en": "er + verb + something new."
+          }
+        },
+        {
+          "q": "Ben je in Gent geweest? — Yes, I was there last year.",
+          "options": [
+            "Ja, ik ben er vorig jaar geweest.",
+            "Ja, ik ben daar er geweest.",
+            "Ja, er ik ben geweest."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "er = there, na het werkwoord.",
+            "en": "er after the verb."
+          }
+        },
+        {
+          "q": "Hou je van koffie? — Yes, I love it.",
+          "options": [
+            "Ja, ik hou ervan.",
+            "Ja, ik hou van het.",
+            "Ja, ik hou het."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "van het → ervan.",
+            "en": "van het → ervan."
+          }
+        },
+        {
+          "q": "Denk je aan je oma? — Yes, I'm thinking of her.",
+          "options": [
+            "Ja, ik denk aan haar.",
+            "Ja, ik denk eraan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Persoon: geen er.",
+            "en": "A person: no er."
+          }
+        },
+        {
+          "q": "Wat doe je met die doos? — I'm putting books in it.",
+          "options": [
+            "Ik doe er boeken in.",
+            "Ik doe boeken in het.",
+            "Ik doe het boeken."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "in het → er … in.",
+            "en": "in it → er … in."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "er",
+            "staat",
+            "een",
+            "fiets",
+            "voor",
+            "de",
+            "deur"
+          ],
+          "a": [
+            "Er staat een fiets voor de deur."
+          ],
+          "en": "There's a bike in front of the door."
+        },
+        {
+          "words": [
+            "ik",
+            "woon",
+            "er",
+            "al",
+            "vijf",
+            "jaar"
+          ],
+          "a": [
+            "Ik woon er al vijf jaar."
+          ],
+          "en": "I've lived there for five years."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what's on your table right now.",
+          "nl": "Er ligt … op mijn tafel."
+        },
+        {
+          "prompt": "Say how long you've lived in your town, with er.",
+          "nl": "Ik woon er al …"
+        },
+        {
+          "prompt": "Say what you think of Dutch food.",
+          "nl": "Ik vind het … / Ik hou ervan."
+        }
+      ]
+    }
+  ]
+}

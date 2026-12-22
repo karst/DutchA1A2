@@ -6,6 +6,11 @@ $id = (string) ($_GET['id'] ?? '');
 if (!preg_match('/^((t\d{1,2}|h\d)-\d{2}|so-\d{1,2}|toets-[ab][12]-\d|examen-[ab][12])$/', $id)) {
     not_found();
 }
+$renamed = (load_json('aliases.json') ?? [])['lessons'][$id] ?? null;   // e.g. the old review track h1-01 → t9-01
+if ($renamed) {
+    header('Location: ' . lesson_url($renamed), true, 301);
+    exit;
+}
 $themes = load_json('themes.json') ?? not_found();
 $meta   = find_lesson_meta($themes, $id);
 if ($meta && is_test($meta['lesson'])) {
@@ -25,6 +30,13 @@ $next    = $lessons[$pos + 1] ?? null;
 $back    = theme_url($theme['id']);
 $requires = lesson_requires($themes, $id);
 $mixer    = lesson_mixer_words($lesson);   // words you can record here for the Zinnenmixer
+$live     = [];                            // live public numbers for "live" sections (poll graph, minimum wage table)
+foreach ($lesson['sections'] as $sec) {
+    if (($sec['type'] ?? '') === 'live' && in_array($sec['source'] ?? '', ['peilingen', 'minimumloon'], true)) {
+        require_once __DIR__ . '/includes/live.php';
+        $live[$sec['source']] = live_data($sec['source']);
+    }
+}
 
 page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'og_title'    => 'Les ' . $lesson['number'] . ' · ' . $lesson['nl'],
@@ -34,13 +46,13 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
     'back'    => $back,
     'styles'  => ['/assets/css/lesson.css', '/assets/css/uitspraak.css'],
     'scripts' => ['/assets/js/stem.js', '/assets/js/lesson.js'],
-    'unlock'  => ($theme['kind'] ?? '') === 'review' ? 'herhaling' : class_unlock($theme),
+    'unlock'  => class_unlock($theme),
 ]);
 ?>
   <main id="main">
     <section class="lesson-hero">
       <div class="container">
-        <p class="label-large eyebrow"><?= h(theme_label($theme)) ?><?= ($theme['kind'] ?? '') === 'review' ? '' : ' · ' . h($theme['nl']) ?> · Les <?= h($lesson['number']) ?></p>
+        <p class="label-large eyebrow"><?= h(theme_label($theme)) ?> · <?= h($theme['nl']) ?> · Les <?= h($lesson['number']) ?></p>
         <h1 class="display-small"><span lang="nl"><?= h($lesson['nl']) ?></span></h1>
         <p class="body-large en"><?= h($lesson['en']) ?></p>
 <?php if (!empty($lesson['uitspraak'])): ?>
@@ -59,7 +71,7 @@ page_start($lesson['number'] . ' ' . $lesson['nl'], [
 
     <div class="container lesson-body" id="lesson"
          data-src="/data/lessons/<?= h($id) ?>.json" data-id="<?= h($id) ?>" data-number="<?= h($lesson['number']) ?>"
-         data-mixer="<?= h(json_encode((object) $mixer, JSON_UNESCAPED_UNICODE)) ?>"
+         data-mixer="<?= h(json_encode((object) $mixer, JSON_UNESCAPED_UNICODE)) ?>"<?= $live ? "\n         data-live=\"" . h(json_encode($live, JSON_UNESCAPED_UNICODE)) . '"' : '' ?>
          data-requires="<?= h(json_encode($requires, JSON_UNESCAPED_UNICODE)) ?>"
          data-next="<?= h($next ? json_encode(['id' => $next['id'], 'number' => $next['number'], 'nl' => $next['nl']] + (is_test($next) ? ['kind' => $next['kind']] : [])) : 'null') ?>">
       <noscript><p class="body-large">Turn on JavaScript to use the lessons.</p></noscript>

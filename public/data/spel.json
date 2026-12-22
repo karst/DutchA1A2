@@ -527,42 +527,42 @@
     {
       "nl": "werk",
       "en": "work",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "werkt",
       "en": "works",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "studeert",
       "en": "studies",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "vandaag",
       "en": "today",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "morgen",
       "en": "tomorrow",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "vanavond",
       "en": "tonight",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "samen",
       "en": "together",
-      "lesson": "h1-02"
+      "lesson": "t9-02"
     },
     {
       "nl": "eten",
       "en": "eat",
-      "lesson": "h1-02",
+      "lesson": "t9-02",
       "cats": [
         "act"
       ]
@@ -570,19 +570,19 @@
     {
       "nl": "ga",
       "en": "go",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "gloss": "go (am going)"
     },
     {
       "nl": "gaan",
       "en": "go",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "gloss": "go (are going)"
     },
     {
       "nl": "zwemmen",
       "en": "swim",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -590,7 +590,7 @@
     {
       "nl": "slapen",
       "en": "sleep",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -598,7 +598,7 @@
     {
       "nl": "lezen",
       "en": "read",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -606,7 +606,7 @@
     {
       "nl": "koken",
       "en": "cook",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -614,7 +614,7 @@
     {
       "nl": "werken",
       "en": "work",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -622,7 +622,7 @@
     {
       "nl": "rusten",
       "en": "rest",
-      "lesson": "h1-03",
+      "lesson": "t9-03",
       "cats": [
         "act"
       ]
@@ -630,72 +630,72 @@
     {
       "nl": "gisteren",
       "en": "yesterday",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "werkte",
       "en": "worked",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "was",
       "en": "was",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "had",
       "en": "had",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "ging",
       "en": "went",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "gingen",
       "en": "went",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "fietste",
       "en": "cycled",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "naar",
       "en": "to",
-      "lesson": "h1-04"
+      "lesson": "t9-04"
     },
     {
       "nl": "gewerkt",
       "en": "worked",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "gegeten",
       "en": "eaten",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "gezien",
       "en": "seen",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "gegaan",
       "en": "gone",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "gebleven",
       "en": "stayed",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "thuis",
       "en": "at home",
-      "lesson": "h1-05"
+      "lesson": "t9-05"
     },
     {
       "nl": "school",
@@ -2655,6 +2655,40 @@
       "nl": "contributie",
       "en": "membership fee",
       "lesson": "t18-08"
+    },
+    {
+      "nl": "ruim",
+      "en": "tidy",
+      "lesson": "t9-06",
+      "gloss": "tidy (up) — part of opruimen"
+    },
+    {
+      "nl": "taart",
+      "en": "cake",
+      "lesson": "t9-07"
+    },
+    {
+      "nl": "rekening",
+      "en": "check",
+      "lesson": "t9-07",
+      "gloss": "check · bill"
+    },
+    {
+      "nl": "ons",
+      "en": "our",
+      "lesson": "t9-10",
+      "gloss": "our · us"
+    },
+    {
+      "nl": "niemand",
+      "en": "nobody",
+      "lesson": "t9-11"
+    },
+    {
+      "nl": "blut",
+      "en": "broke",
+      "lesson": "t10-05",
+      "gloss": "broke (no money)"
     }
   ],
   "templates": [
@@ -4678,6 +4712,138 @@
       "en": "How much is the membership fee?",
       "alt": [
         "How much is the fee?"
+      ]
+    },
+    {
+      "nl": "Ik ruim de keuken op.",
+      "en": "I tidy the kitchen.",
+      "alt": [
+        "I tidy up the kitchen.",
+        "I am tidying the kitchen.",
+        "I clean up the kitchen."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "opruimen",
+          "to tidy up"
+        ]
+      ]
+    },
+    {
+      "nl": "Ik neem een taart mee.",
+      "en": "I bring a cake.",
+      "alt": [
+        "I'm bringing a cake.",
+        "I take a cake along.",
+        "I am bringing a cake."
+      ],
+      "sep": [
+        [
+          1,
+          4,
+          "meenemen",
+          "to take along"
+        ]
+      ]
+    },
+    {
+      "nl": "Mag ik de rekening?",
+      "en": "May I have the check?",
+      "alt": [
+        "Can I have the check?",
+        "May I have the bill?",
+        "Can I have the bill?"
+      ],
+      "note": "Literally: may I the check?"
+    },
+    {
+      "nl": "Kunnen we Nederlands spreken?",
+      "en": "Can we speak Dutch?",
+      "alt": [
+        "Could we speak Dutch?",
+        "Can we talk Dutch?"
+      ]
+    },
+    {
+      "nl": "Morgen ga ik met de trein naar school.",
+      "en": "Tomorrow I'm going to school by train.",
+      "alt": [
+        "Tomorrow I go to school by train.",
+        "Tomorrow I am going to school by train.",
+        "I'm going to school by train tomorrow."
+      ],
+      "note": "Dutch order: when – how – where."
+    },
+    {
+      "nl": "Dit is ons huis.",
+      "en": "This is our house.",
+      "alt": [
+        "This is our home."
+      ]
+    },
+    {
+      "nl": "Ik heb niemand gezien.",
+      "en": "I haven't seen anybody.",
+      "alt": [
+        "I have seen nobody.",
+        "I didn't see anyone.",
+        "I haven't seen anyone.",
+        "I saw nobody."
+      ]
+    },
+    {
+      "nl": "Ik woon in een oud huis.",
+      "en": "I live in an old house.",
+      "alt": [
+        "I live in an old home."
+      ]
+    },
+    {
+      "nl": "Er staat een fiets voor de deur.",
+      "en": "There's a bike in front of the door.",
+      "alt": [
+        "There is a bike in front of the door.",
+        "There's a bicycle in front of the door."
+      ],
+      "note": "Literally: there stands a bike before the door."
+    },
+    {
+      "nl": "Deze schoenen zijn te klein.",
+      "en": "These shoes are too small."
+    },
+    {
+      "nl": "Welke trein neem je?",
+      "en": "Which train are you taking?",
+      "alt": [
+        "Which train do you take?",
+        "What train are you taking?"
+      ]
+    },
+    {
+      "nl": "Het was gezellig!",
+      "en": "It was fun!",
+      "alt": [
+        "It was nice!",
+        "It was cozy!",
+        "That was fun!"
+      ],
+      "note": "gezellig: cozy, fun, nice to be together."
+    },
+    {
+      "nl": "Ik ben blut.",
+      "en": "I'm broke.",
+      "alt": [
+        "I am broke."
+      ]
+    },
+    {
+      "nl": "Ik ga stemmen.",
+      "en": "I'm going to vote.",
+      "alt": [
+        "I am going to vote.",
+        "I will vote."
       ]
     }
   ],

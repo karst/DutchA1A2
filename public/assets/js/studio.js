@@ -310,7 +310,7 @@
     if (!menu) return;
     menu.hidden = !on; pill.setAttribute("aria-expanded", String(on));
     if (!on) return;
-    const section = (id) => id === "redo" ? "Opnieuw · Redo" : /^t(\d+)-/.test(id) ? `Thema ${id.match(/^t(\d+)-/)[1]}` : /^h\d/.test(id) ? "Herhaling · Review"
+    const section = (id) => id === "redo" ? "Opnieuw · Redo" : /^t(\d+)-/.test(id) ? `Thema ${id.match(/^t(\d+)-/)[1]}`
       : ["station", "schiphol", "metro", "tram", "bus"].includes(id) ? "Op tijd!" : "Algemeen · General";
     let last = null;
     menu.replaceChildren(...GROUPS.flatMap((g) => {

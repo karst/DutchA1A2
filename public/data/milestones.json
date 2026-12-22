@@ -22,12 +22,13 @@
     },
     {
       "id": "herhaling",
+      "retired": true,
       "points": 700,
       "kind": "review",
       "nl": "Herhaling",
       "en": "Review track",
-      "desc": "Five review lessons: verbs, de/het, word order, past tenses.",
-      "href": "/thema/h"
+      "desc": "Retired 2026-12-22: the review track became Thema 9 (opened by a1-extra).",
+      "href": "/thema/9"
     },
     {
       "id": "palet-delft",
@@ -123,12 +124,21 @@
     },
     {
       "id": "badge-herhaling",
-      "track": "h",
+      "track": "9",
       "share": 0.9,
       "kind": "badge",
       "nl": "Herhaalkampioen",
       "en": "Review champion",
-      "desc": "The review track almost completely right."
+      "desc": "Thema 9 (the A1 review) almost completely right."
+    },
+    {
+      "id": "badge-extra",
+      "track": "10",
+      "share": 0.9,
+      "kind": "badge",
+      "nl": "Extra kampioen",
+      "en": "Extra champion",
+      "desc": "Thema 10 (extra practice) almost completely right."
     },
     {
       "id": "badge-thema2",
@@ -216,6 +226,16 @@
       "nl": "Examen A1 gehaald",
       "en": "A1 final exam passed",
       "desc": "A 5.5 or higher on the final exam about all eight A1 themes."
+    },
+    {
+      "id": "a1-extra",
+      "test": "examen-a1",
+      "gate": "Examen A1 ≥ 5,5",
+      "kind": "review",
+      "nl": "Thema 9 en 10",
+      "en": "Extra themes 9 and 10",
+      "desc": "Two extra A1 themes with practice for everything you know: a full review plus extra topics. Not needed for A2.",
+      "href": "/thema/9"
     },
     {
       "id": "badge-examen-a2",

@@ -1012,6 +1012,159 @@
       ]
     },
     {
+      "id": 9,
+      "level": "A1",
+      "kind": "extra",
+      "unlock": "a1-extra",
+      "nl": "Alles op een rij",
+      "en": "Review of all of A1 — every tense, word order, pronouns, plurals and more (inspired by the Can't Dutch This A1 course)",
+      "lessons": [
+        {
+          "id": "t9-01",
+          "number": "9.1",
+          "nl": "Klanken en kennismaken",
+          "en": "Sounds and introducing yourself",
+          "ready": true
+        },
+        {
+          "id": "t9-02",
+          "number": "9.2",
+          "nl": "Tellen, tijd en de tegenwoordige tijd",
+          "en": "Numbers, the clock and the present tense",
+          "ready": true
+        },
+        {
+          "id": "t9-03",
+          "number": "9.3",
+          "nl": "Ik ga … · de of het?",
+          "en": "The future with gaan, de/het and word order",
+          "ready": true
+        },
+        {
+          "id": "t9-04",
+          "number": "9.4",
+          "nl": "Gisteren werkte ik",
+          "en": "The past simple and prepositions",
+          "ready": true
+        },
+        {
+          "id": "t9-05",
+          "number": "9.5",
+          "nl": "Ik heb gewerkt",
+          "en": "The present perfect: hebben or zijn",
+          "ready": true
+        },
+        {
+          "id": "t9-06",
+          "number": "9.6",
+          "nl": "Ik ruim de keuken op",
+          "en": "Separable verbs in every tense",
+          "ready": true
+        },
+        {
+          "id": "t9-07",
+          "number": "9.7",
+          "nl": "Mag ik een koffie?",
+          "en": "At a café: ordering in Dutch",
+          "ready": true
+        },
+        {
+          "id": "t9-08",
+          "number": "9.8",
+          "nl": "Wanneer, hoe en waar?",
+          "en": "Word order: time – manner – place",
+          "ready": true
+        },
+        {
+          "id": "t9-09",
+          "number": "9.9",
+          "nl": "Eén fiets, twee fietsen",
+          "en": "Plurals: -en, -s or -'s",
+          "ready": true
+        },
+        {
+          "id": "t9-10",
+          "number": "9.10",
+          "nl": "Ik, mij, mijn",
+          "en": "Pronouns: subject, object and possessive",
+          "ready": true
+        },
+        {
+          "id": "t9-11",
+          "number": "9.11",
+          "nl": "Nooit, niemand, nergens",
+          "en": "Saying no: niet, geen, nooit, niemand, nergens, niets",
+          "ready": true
+        },
+        {
+          "id": "t9-12",
+          "number": "9.12",
+          "nl": "Een mooi huis, de mooie tuin",
+          "en": "Adjectives: with or without -e",
+          "ready": true
+        },
+        {
+          "id": "t9-13",
+          "number": "9.13",
+          "nl": "Er is, er staat, ervan",
+          "en": "The little word er",
+          "ready": true
+        },
+        {
+          "id": "t9-14",
+          "number": "9.14",
+          "nl": "Schrijven, schreef, geschreven",
+          "en": "Irregular verbs in groups",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "level": "A1",
+      "kind": "extra",
+      "unlock": "a1-extra",
+      "nl": "Extra oefenen",
+      "en": "Extra practice — deze/die/dit/dat, the Tweede Kamer with today's polls, the minimum wage, informal words",
+      "lessons": [
+        {
+          "id": "t10-01",
+          "number": "10.1",
+          "nl": "Deze of die?",
+          "en": "This and that: deze, die, dit, dat",
+          "ready": true
+        },
+        {
+          "id": "t10-02",
+          "number": "10.2",
+          "nl": "Dit of dat? Nog meer oefenen",
+          "en": "Extra training: deze, die, dit, dat, welk(e), ons/onze",
+          "ready": true
+        },
+        {
+          "id": "t10-03",
+          "number": "10.3",
+          "nl": "150 zetels",
+          "en": "How the Tweede Kamer works — with today's polls",
+          "ready": true
+        },
+        {
+          "id": "t10-04",
+          "number": "10.4",
+          "nl": "Wat verdien je?",
+          "en": "The minimum wage: amounts and percentages — always up to date",
+          "ready": true
+        },
+        {
+          "id": "t10-05",
+          "number": "10.5",
+          "nl": "Vet, chill, gezellig!",
+          "en": "Informal words you hear every day",
+          "ready": true
+        }
+      ]
+    },
+    {
       "id": 11,
       "level": "A2",
       "nl": "Mijn nieuwe leven",
@@ -1957,50 +2110,6 @@
           "questions": 65,
           "pass": 0.72,
           "parts": "examen-a2.json"
-        }
-      ]
-    },
-    {
-      "id": "h",
-      "kind": "review",
-      "level": "A1",
-      "nl": "Herhaling",
-      "en": "Review — what you learned in class (Can't Dutch This A1, classes 1–5)",
-      "lessons": [
-        {
-          "id": "h1-01",
-          "number": "H1",
-          "nl": "Klanken en kennismaken",
-          "en": "Sounds and introducing yourself",
-          "ready": true
-        },
-        {
-          "id": "h1-02",
-          "number": "H2",
-          "nl": "Tellen, tijd en de tegenwoordige tijd",
-          "en": "Numbers, the clock and the present tense",
-          "ready": true
-        },
-        {
-          "id": "h1-03",
-          "number": "H3",
-          "nl": "Ik ga … · de of het?",
-          "en": "The future with gaan, de/het and word order",
-          "ready": true
-        },
-        {
-          "id": "h1-04",
-          "number": "H4",
-          "nl": "Gisteren werkte ik",
-          "en": "The past simple and prepositions",
-          "ready": true
-        },
-        {
-          "id": "h1-05",
-          "number": "H5",
-          "nl": "Ik heb gewerkt",
-          "en": "The present perfect: hebben or zijn",
-          "ready": true
         }
       ]
     }

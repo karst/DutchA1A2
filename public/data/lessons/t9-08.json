@@ -1,0 +1,300 @@
+{
+  "id": "t9-08",
+  "number": "9.8",
+  "nl": "Wanneer, hoe en waar?",
+  "en": "Word order: time – manner – place",
+  "goals": [
+    "Put the middle part in order: time, manner, place",
+    "Put the other verbs at the very end",
+    "Place the person you give something to"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Links – midden – rechts",
+      "en": "Left – middle – right",
+      "paragraphs": [
+        "You know the three parts (9.3): left = subject + the verb that changes; right = the other verbs; middle = everything else.",
+        "In the middle, a good order is: WHEN (time) – HOW (manner, with whom) – WHERE (place). Ik ga morgen met de trein naar Gent. English often says it the other way around: I'm going to Ghent by train tomorrow.",
+        "Start with the time? Then the verb comes right after it, before the subject (inversion): Morgen ga ik met de trein naar Gent.",
+        "Giving something to someone: Ik geef mijn moeder een boek (person first, no aan) or Ik geef een boek aan mijn moeder (with aan, person after the thing). Both are fine.",
+        "A question with a question word: question word – verb – subject – rest: Waarom ga je morgen naar Gent?"
+      ],
+      "table": [
+        [
+          "links",
+          "midden: wanneer · hoe · waar",
+          "rechts"
+        ],
+        [
+          "Ik fiets",
+          "morgen · met Sanne · naar school.",
+          ""
+        ],
+        [
+          "Wij gaan",
+          "vanavond · samen · in de stad",
+          "eten."
+        ],
+        [
+          "Hij heeft",
+          "gisteren · hard · op kantoor",
+          "gewerkt."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "We eten vanavond samen thuis.",
+          "en": "We're eating at home together tonight."
+        },
+        {
+          "nl": "Vanavond eten we samen thuis.",
+          "en": "Tonight we're eating at home together."
+        },
+        {
+          "nl": "Ik heb Sanne een kaart gestuurd.",
+          "en": "I sent Sanne a card."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Plannen voor de week",
+      "en": "Plans for the week",
+      "lines": [
+        {
+          "who": "Stan",
+          "nl": "Maandag werk ik thuis.",
+          "en": "On Monday I work from home."
+        },
+        {
+          "who": "Stan",
+          "nl": "Dinsdag fiets ik met Fatma naar de markt.",
+          "en": "On Tuesday I bike to the market with Fatma."
+        },
+        {
+          "who": "Stan",
+          "nl": "Woensdag ga ik na het werk snel naar de sportschool.",
+          "en": "On Wednesday I quickly go to the gym after work."
+        },
+        {
+          "who": "Stan",
+          "nl": "Donderdag geef ik mijn zus haar cadeau.",
+          "en": "On Thursday I give my sister her present."
+        },
+        {
+          "who": "Stan",
+          "nl": "En vrijdag? Vrijdag doe ik helemaal niets!",
+          "en": "And Friday? On Friday I do absolutely nothing!"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Stan werkt maandag op kantoor.",
+          "a": false,
+          "en": "Stan works at the office on Monday.",
+          "why": {
+            "nl": "Nee, thuis.",
+            "en": "No, at home."
+          }
+        },
+        {
+          "q": "Dinsdag fietst Stan met Fatma.",
+          "a": true,
+          "en": "On Tuesday Stan bikes with Fatma.",
+          "why": {
+            "nl": "Ja, naar de markt.",
+            "en": "Yes, to the market."
+          }
+        },
+        {
+          "q": "Woensdag gaat Stan voor het werk naar de sportschool.",
+          "a": false,
+          "en": "On Wednesday Stan goes to the gym before work.",
+          "why": {
+            "nl": "Nee, na het werk.",
+            "en": "No, after work."
+          }
+        },
+        {
+          "q": "Vrijdag doet Stan niets.",
+          "a": true,
+          "en": "On Friday Stan does nothing.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "ga",
+            "morgen",
+            "met",
+            "de",
+            "bus",
+            "naar",
+            "Delft"
+          ],
+          "a": [
+            "Ik ga morgen met de bus naar Delft."
+          ],
+          "en": "I'm going to Delft by bus tomorrow."
+        },
+        {
+          "words": [
+            "morgen",
+            "ga",
+            "ik",
+            "met",
+            "de",
+            "bus",
+            "naar",
+            "Delft"
+          ],
+          "a": [
+            "Morgen ga ik met de bus naar Delft."
+          ],
+          "en": "Tomorrow I'm going to Delft by bus."
+        },
+        {
+          "words": [
+            "we",
+            "hebben",
+            "gisteren",
+            "samen",
+            "in",
+            "het",
+            "park",
+            "gegeten"
+          ],
+          "a": [
+            "We hebben gisteren samen in het park gegeten."
+          ],
+          "en": "We ate in the park together yesterday."
+        },
+        {
+          "words": [
+            "ik",
+            "geef",
+            "mijn",
+            "vader",
+            "een",
+            "boek"
+          ],
+          "a": [
+            "Ik geef mijn vader een boek."
+          ],
+          "en": "I'm giving my father a book."
+        },
+        {
+          "words": [
+            "waarom",
+            "moet",
+            "je",
+            "vandaag",
+            "zo",
+            "vroeg",
+            "weg"
+          ],
+          "a": [
+            "Waarom moet je vandaag zo vroeg weg?"
+          ],
+          "en": "Why do you have to leave so early today?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin klinkt het best?",
+      "en": "Which sentence sounds best?",
+      "items": [
+        {
+          "options": [
+            "Ik werk vandaag thuis.",
+            "Ik werk thuis vandaag."
+          ],
+          "a": 0,
+          "en": "I work at home today.",
+          "why": {
+            "nl": "Eerst wanneer, dan waar.",
+            "en": "Time before place."
+          }
+        },
+        {
+          "options": [
+            "Zij fietst elke dag met haar zoon naar school.",
+            "Zij fietst naar school met haar zoon elke dag."
+          ],
+          "a": 0,
+          "en": "She bikes her son to school every day.",
+          "why": {
+            "nl": "Wanneer – hoe – waar.",
+            "en": "Time – manner – place."
+          }
+        },
+        {
+          "options": [
+            "Vanavond kijken we een film.",
+            "Vanavond we kijken een film."
+          ],
+          "a": 0,
+          "en": "Tonight we're watching a movie.",
+          "why": {
+            "nl": "Tijd eerst → werkwoord, dan onderwerp.",
+            "en": "Time first → verb, then subject."
+          }
+        },
+        {
+          "options": [
+            "Ik heb de sleutel aan Mo gegeven.",
+            "Ik heb gegeven de sleutel aan Mo."
+          ],
+          "a": 0,
+          "en": "I gave the key to Mo.",
+          "why": {
+            "nl": "Het deelwoord staat aan het eind.",
+            "en": "The participle goes at the end."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you're doing tomorrow, with time – how – where.",
+          "nl": "Morgen ga ik met … naar …"
+        },
+        {
+          "prompt": "Say what you did yesterday.",
+          "nl": "Gisteren heb ik …"
+        },
+        {
+          "prompt": "Say what you give a friend for their birthday.",
+          "nl": "Ik geef mijn vriend …"
+        }
+      ]
+    }
+  ]
+}

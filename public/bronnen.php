@@ -103,7 +103,17 @@ page_start('Bronnen · Sources', [
           </li>
           <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
-            <span class="body-medium en">An in-person A1 course (2025). The review track "Herhaling" (H1–H5) goes over the same grammar topics as classes 1–5, with our own sentences and exercises.</span>
+            <span class="body-medium en">An in-person A1 course (2025). Thema 9 "Alles op een rij" (the A1 review after the exam) is inspired by the approach of the course's Moduleboek: it goes over the same topics in the same order — sounds, the present, past and perfect tense, separable verbs, word order, plurals, pronouns, negation, adjectives, "er" and irregular verbs in groups — with our own sentences and exercises. Not affiliated with or endorsed by Can't Dutch This.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">AllePeilingen.com and Wikipedia — polls</b>
+            <span class="body-medium"><a href="https://www.allepeilingen.com/" rel="noopener">AllePeilingen.com</a> · data from <a href="https://nl.wikipedia.org/wiki/Peilingen_voor_de_Tweede_Kamerverkiezingen" rel="noopener">Wikipedia</a> (CC BY-SA) · not affiliated with or endorsed by AllePeilingen.com</span>
+            <span class="body-medium en">Lesson 10.3 reads the poll average per party and the seats from the last election from AllePeilingen.com a few times a day, and draws them as a half circle of 150 seats. The site's numbers come from Wikipedia under CC BY-SA; we only show them, with a link back.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Rijksoverheid — minimum wage</b>
+            <span class="body-medium"><a href="https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon" rel="noopener">Bedragen minimumloon</a></span>
+            <span class="body-medium en">Lesson 10.4 reads the current gross minimum wage per hour by age from the government's page once a day; the percentages are worked out from the amount for 21 and older.</span>
           </li>
         </ul>
       </section>

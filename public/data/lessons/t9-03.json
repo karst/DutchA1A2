@@ -1,6 +1,6 @@
 {
-  "id": "h1-03",
-  "number": "H3",
+  "id": "t9-03",
+  "number": "9.3",
   "nl": "Ik ga … · de of het?",
   "en": "The future with gaan, de/het and word order",
   "goals": [
@@ -132,7 +132,7 @@
           "en": "On Saturday we're going to eat in a restaurant."
         },
         {
-          "nl": "Wat ga je morgen doen?",
+          "nl": "Wat ga je zaterdag doen?",
           "en": "What are you going to do tomorrow?"
         },
         {
@@ -195,9 +195,9 @@
           "say": "ut MEY-shuh"
         },
         {
-          "nl": "het bloempje",
-          "en": "the little flower",
-          "say": "ut BLOOM-pyuh"
+          "nl": "het lampje",
+          "en": "the little lamp",
+          "say": "ut LAHM-pyuh"
         },
         {
           "nl": "het Nederlands",
@@ -205,19 +205,19 @@
           "say": "ut NAY-dur-lahnts"
         },
         {
-          "nl": "de appel",
-          "en": "the apple",
-          "say": "duh AHP-pul"
+          "nl": "de peer",
+          "en": "the pear",
+          "say": "duh PAYR"
         },
         {
-          "nl": "de banaan",
-          "en": "the banana",
-          "say": "duh baah-NAAHN"
+          "nl": "de tomaat",
+          "en": "the tomato",
+          "say": "duh toh-MAAHT"
         },
         {
-          "nl": "de ober",
-          "en": "the waiter",
-          "say": "duh OH-bur"
+          "nl": "de bakker",
+          "en": "the baker",
+          "say": "duh BAHK-kur"
         },
         {
           "nl": "de brandweerman",
@@ -237,8 +237,8 @@
       "en": "De or het?",
       "paragraphs": [
         "There's no rule for every word, but these help:",
-        "Het: small words ending in -je, -tje or -pje (het meisje, het bloempje) and languages (het Nederlands, het Engels).",
-        "De: all plurals (de kinderen), fruit, vegetables and trees (de appel, de banaan), and most words for people (de ober, de vriend).",
+        "Het: small words ending in -je, -tje or -pje (het meisje, het lampje) and the names of languages (het Nederlands, het Spaans).",
+        "De: all plurals (de kinderen), fruit and vegetables (de peer, de tomaat), and most words for people (de bakker, de vriend).",
         "Een (a, an) is the same for de- and het-words.",
         "About two out of three words are de-words: if you have to guess, guess de."
       ],
@@ -369,7 +369,7 @@
           }
         },
         {
-          "q": "___ banaan",
+          "q": "___ tomaat",
           "options": [
             "de",
             "het"
@@ -377,7 +377,7 @@
           "a": 0,
           "en": "the banana",
           "why": {
-            "nl": "Fruit: de banaan.",
+            "nl": "Groente en fruit: de tomaat.",
             "en": "Fruit: de."
           }
         },
@@ -421,7 +421,7 @@
           }
         },
         {
-          "q": "___ bloempje",
+          "q": "___ lampje",
           "options": [
             "de",
             "het"
@@ -429,7 +429,7 @@
           "a": 1,
           "en": "the little flower",
           "why": {
-            "nl": "Het eindigt op -pje: het bloempje.",
+            "nl": "Het eindigt op -pje: het lampje.",
             "en": "It ends in -pje: het."
           }
         },
@@ -599,7 +599,7 @@
             "doen"
           ],
           "a": [
-            "Wat ga je morgen doen?"
+            "Wat ga je zaterdag doen?"
           ],
           "en": "What are you going to do tomorrow?"
         },
