@@ -2613,6 +2613,48 @@
       "nl": "inbegrepen",
       "en": "included",
       "lesson": "t17-09"
+    },
+    {
+      "nl": "kijk",
+      "en": "look",
+      "lesson": "t18-01"
+    },
+    {
+      "nl": "agenda",
+      "en": "calendar",
+      "lesson": "t18-01",
+      "gloss": "agenda (calendar)"
+    },
+    {
+      "nl": "die",
+      "en": "who",
+      "lesson": "t18-04",
+      "gloss": "who / that (de-word)"
+    },
+    {
+      "nl": "daar",
+      "en": "there",
+      "lesson": "t18-04"
+    },
+    {
+      "nl": "komen",
+      "en": "come",
+      "lesson": "t18-07"
+    },
+    {
+      "nl": "terug",
+      "en": "back",
+      "lesson": "t18-10"
+    },
+    {
+      "nl": "stemmen",
+      "en": "vote",
+      "lesson": "t18-06"
+    },
+    {
+      "nl": "contributie",
+      "en": "membership fee",
+      "lesson": "t18-08"
     }
   ],
   "templates": [
@@ -4549,6 +4591,93 @@
       "en": "Is breakfast included?",
       "alt": [
         "Is the breakfast included?"
+      ]
+    },
+    {
+      "nl": "Gefeliciteerd met je moeder!",
+      "en": "Happy birthday to your mother!",
+      "alt": [
+        "Congratulations on your mother's birthday!",
+        "Congratulations on your mother!"
+      ],
+      "note": "Dutch congratulates the family too: gefeliciteerd met je moeder = congrats on your mother's birthday."
+    },
+    {
+      "nl": "Ik kijk even in mijn agenda.",
+      "en": "I'll check my calendar.",
+      "alt": [
+        "Let me check my calendar.",
+        "I'll just look in my calendar.",
+        "I am looking in my calendar."
+      ]
+    },
+    {
+      "nl": "Iedereen is gelijk.",
+      "en": "Everyone is equal.",
+      "alt": [
+        "Everybody is equal."
+      ]
+    },
+    {
+      "nl": "De man die daar staat is mijn buurman.",
+      "en": "The man who is standing there is my neighbor.",
+      "alt": [
+        "The man standing there is my neighbor.",
+        "The man who stands there is my neighbor.",
+        "The man that is standing there is my neighbor."
+      ]
+    },
+    {
+      "nl": "Ik heb geen tijd.",
+      "en": "I don't have time.",
+      "alt": [
+        "I have no time.",
+        "I do not have time."
+      ]
+    },
+    {
+      "nl": "Ik kan morgen niet komen.",
+      "en": "I can't come tomorrow.",
+      "alt": [
+        "I cannot come tomorrow.",
+        "I can not come tomorrow."
+      ]
+    },
+    {
+      "nl": "Ik ben het met je eens.",
+      "en": "I agree with you.",
+      "note": "Literally: I am it with you agreed — don't forget het."
+    },
+    {
+      "nl": "Ik vind dat het te duur is.",
+      "en": "I think it's too expensive.",
+      "alt": [
+        "I think that it is too expensive.",
+        "I think it is too expensive.",
+        "I find that it's too expensive."
+      ]
+    },
+    {
+      "nl": "Ik wil graag mijn geld terug.",
+      "en": "I'd like my money back.",
+      "alt": [
+        "I would like my money back.",
+        "I want my money back."
+      ]
+    },
+    {
+      "nl": "Mag ik stemmen?",
+      "en": "May I vote?",
+      "alt": [
+        "Am I allowed to vote?",
+        "Can I vote?"
+      ]
+    },
+    {
+      "nl": "Hoeveel is de contributie?",
+      "en": "How much is the membership fee?",
+      "alt": [
+        "How much is the fee?"
       ]
     }
   ],

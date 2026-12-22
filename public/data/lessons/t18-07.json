@@ -1,0 +1,392 @@
+{
+  "id": "t18-07",
+  "number": "18.7",
+  "nl": "Niet of geen?",
+  "en": "Negation: niet or geen, and where niet goes",
+  "goals": [
+    "Choose geen (instead of een / no article) or niet",
+    "Put niet in the right place",
+    "Answer questions with nee + a full sentence"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Geen of niet?",
+      "en": "Geen or niet?",
+      "paragraphs": [
+        "geen: before a noun with een or with no article: een auto → geen auto; koffie → geen koffie; vrienden → geen vrienden. English: no / not a / not any.",
+        "niet: with verbs, adjectives, names and nouns with de/het/mijn/die: Ik ken Henk niet. Dat is niet mijn fiets. De trein rijdt niet.",
+        "Where does niet go? Rule of thumb: at the end of the sentence (Ik zie hem niet. Ik werk vandaag niet.), BUT before: an adjective (niet duur), a preposition phrase (niet naar huis, niet in Utrecht), the second verb at the end (Ik heb niet gewerkt. Ik kan niet komen.) and a separable prefix (Ik bel je niet op).",
+        "Don't use 'niet een' when you mean 'no': not 'Ik heb niet een auto' → Ik heb geen auto.",
+        "Extra: nooit (never), niemand (nobody), niets/niks (nothing), nergens (nowhere). Dutch never uses two negatives: Ik zie niemand. (not 'ik zie niet niemand')."
+      ],
+      "table": [
+        [
+          "",
+          "regel",
+          "voorbeeld"
+        ],
+        [
+          "geen",
+          "= niet + een, of een zelfstandig naamwoord zonder lidwoord",
+          "Ik heb geen auto. Ik drink geen koffie."
+        ],
+        [
+          "niet",
+          "alle andere gevallen",
+          "Ik kom niet. Het is niet koud. Ik heb de auto niet."
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik heb geen tijd.",
+          "en": "I don't have time."
+        },
+        {
+          "nl": "Ik heb vandaag niet gewerkt.",
+          "en": "I didn't work today."
+        },
+        {
+          "nl": "Dat is niet waar.",
+          "en": "That's not true."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Nee, nee, nee",
+      "en": "No, no, no",
+      "lines": [
+        {
+          "who": "Daan",
+          "nl": "Heb je een auto?",
+          "en": "Do you have a car?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee, ik heb geen auto. Ik fiets.",
+          "en": "No, I don't have a car. I bike."
+        },
+        {
+          "who": "Daan",
+          "nl": "Ga je morgen naar Amsterdam?",
+          "en": "Are you going to Amsterdam tomorrow?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee, ik ga niet naar Amsterdam. Ik moet werken.",
+          "en": "No, I'm not going to Amsterdam. I have to work."
+        },
+        {
+          "who": "Daan",
+          "nl": "Ken je mijn zus?",
+          "en": "Do you know my sister?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee, ik ken haar niet. Ik heb haar nog nooit gezien.",
+          "en": "No, I don't know her. I've never seen her."
+        },
+        {
+          "who": "Daan",
+          "nl": "Drink je koffie?",
+          "en": "Do you drink coffee?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Nee, geen koffie, ik drink thee. Koffie vind ik niet lekker.",
+          "en": "No, no coffee, I drink tea. I don't like coffee."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Geen of niet?",
+      "en": "Geen or niet?",
+      "items": [
+        {
+          "q": "Ik heb ___ fiets.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een fiets → geen fiets.",
+            "en": "een → geen."
+          }
+        },
+        {
+          "q": "Ik kom morgen ___.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "werkwoord → niet.",
+            "en": "verb → niet."
+          }
+        },
+        {
+          "q": "Het is ___ duur.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "bijvoeglijk naamwoord → niet.",
+            "en": "adjective → niet."
+          }
+        },
+        {
+          "q": "Ik drink ___ alcohol.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zonder lidwoord → geen.",
+            "en": "no article → geen."
+          }
+        },
+        {
+          "q": "Dat is ___ mijn tas.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mijn tas → niet.",
+            "en": "with mijn → niet."
+          }
+        },
+        {
+          "q": "Ik heb ___ kinderen.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud zonder lidwoord → geen.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "Ik ken Henk ___.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "naam → niet.",
+            "en": "name → niet."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat niet?",
+      "en": "Where does niet go?",
+      "items": [
+        {
+          "options": [
+            "Ik heb niet gewerkt.",
+            "Ik heb gewerkt niet."
+          ],
+          "a": 0,
+          "en": "I didn't work.",
+          "why": {
+            "nl": "niet voor het tweede werkwoord.",
+            "en": "Before the 2nd verb."
+          }
+        },
+        {
+          "options": [
+            "Ik ga niet naar huis.",
+            "Ik ga naar huis niet."
+          ],
+          "a": 0,
+          "en": "I'm not going home.",
+          "why": {
+            "nl": "niet voor een voorzetsel.",
+            "en": "Before a preposition."
+          }
+        },
+        {
+          "options": [
+            "Ik bel je niet op.",
+            "Ik bel niet je op."
+          ],
+          "a": 0,
+          "en": "I won't call you.",
+          "why": {
+            "nl": "niet voor het scheidbare deel.",
+            "en": "Before the prefix."
+          }
+        },
+        {
+          "options": [
+            "Ik zie hem niet.",
+            "Ik zie niet hem."
+          ],
+          "a": 0,
+          "en": "I don't see him.",
+          "why": {
+            "nl": "niet aan het eind.",
+            "en": "At the end."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "ik",
+            "heb",
+            "vandaag",
+            "geen",
+            "tijd"
+          ],
+          "a": [
+            "Ik heb vandaag geen tijd."
+          ],
+          "en": "I don't have time today."
+        },
+        {
+          "words": [
+            "ik",
+            "kan",
+            "morgen",
+            "niet",
+            "komen"
+          ],
+          "a": [
+            "Ik kan morgen niet komen."
+          ],
+          "en": "I can't come tomorrow."
+        },
+        {
+          "words": [
+            "ik",
+            "heb",
+            "haar",
+            "nog",
+            "nooit",
+            "gezien"
+          ],
+          "a": [
+            "Ik heb haar nog nooit gezien."
+          ],
+          "en": "I've never seen her."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "de vrouw ___ ik niet ken (18.4)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de vrouw → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "Ik ___ niet te werken. (11.5: not have to)",
+          "options": [
+            "hoef",
+            "moet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet hoeven … te.",
+            "en": "hoef."
+          }
+        },
+        {
+          "q": "Ik bel je morgen ___. (11.3)",
+          "options": [
+            "op",
+            "aan",
+            "uit"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "opbellen.",
+            "en": "op."
+          }
+        },
+        {
+          "q": "Ik heb haar ___. (zien, perfectum)",
+          "options": [
+            "gezien",
+            "gezag",
+            "gezeen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zien → gezien.",
+            "en": "gezien."
+          }
+        },
+        {
+          "q": "Mag Taylor stemmen voor de Tweede Kamer? (18.6)",
+          "options": [
+            "Nee, niet",
+            "Ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Alleen Nederlanders.",
+            "en": "Dutch only."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you don't have a car.",
+          "nl": "Ik heb geen auto."
+        },
+        {
+          "prompt": "Say you can't come tomorrow.",
+          "nl": "Ik kan morgen niet komen."
+        },
+        {
+          "prompt": "Say you don't like coffee.",
+          "nl": "Ik vind koffie niet lekker."
+        }
+      ]
+    }
+  ]
+}

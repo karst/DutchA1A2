@@ -1,0 +1,381 @@
+{
+  "id": "t18-06",
+  "number": "18.6",
+  "nl": "Mag ik stemmen?",
+  "en": "Elections: who may vote where",
+  "goals": [
+    "Know who may vote in which election",
+    "Know what you need: stempas and ID",
+    "Understand an invitation to vote"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de verkiezing",
+          "en": "the election",
+          "say": "duh vur-KEE-zing"
+        },
+        {
+          "nl": "stemmen",
+          "en": "to vote",
+          "say": "STEM-muh"
+        },
+        {
+          "nl": "het stembureau",
+          "en": "the polling station",
+          "say": "ut STEM-buu-roh"
+        },
+        {
+          "nl": "de stempas",
+          "en": "the voting pass (sent to your home)",
+          "say": "duh STEM-pahs"
+        },
+        {
+          "nl": "het stembiljet",
+          "en": "the ballot",
+          "say": "ut STEM-bil-yet"
+        },
+        {
+          "nl": "de kandidaat",
+          "en": "the candidate",
+          "say": "duh kahn-dee-DAAHT"
+        },
+        {
+          "nl": "de partij",
+          "en": "the (political) party",
+          "say": "duh pahr-TEI"
+        },
+        {
+          "nl": "de verblijfsvergunning",
+          "en": "the residence permit",
+          "say": "duh vur-BLEIFS-vur-khun-ning"
+        },
+        {
+          "nl": "kiezen",
+          "en": "to choose · elect",
+          "say": "KEE-zuh"
+        },
+        {
+          "nl": "geheim",
+          "en": "secret",
+          "say": "khuh-HEIM"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wie mag waar stemmen?",
+      "en": "Who may vote where?",
+      "paragraphs": [
+        "Dutch citizens may vote in all of these elections. 'VS e.a.' = the US and other countries outside the EU. * = with a valid residence permit (verblijfsvergunning). ** = after at least five years of uninterrupted legal residence in the Netherlands. EU citizens vote for the European Parliament in one country only.",
+        "You must be 18 or older on election day and registered at an address in the Netherlands. Sources: Rijksoverheid, 'Wie mag stemmen?' and the Kieswet (via parlement.com).",
+        "Next election: Wednesday, March 17, 2027 — Provinciale Staten and waterschap together. Most polling stations are open from 7:30 to 21:00 (7:30 a.m.–9 p.m.). Taylor, an American with a residence permit, may vote for the waterschap but not for the Provinciale Staten.",
+        "Before the election you get a stempas at home (for 2027: by March 3). Take your stempas AND a valid ID to the polling station. You can vote at any polling station in your own municipality.",
+        "In the booth you color the circle next to ONE candidate red. Your vote is secret: nobody may watch, and you don't have to tell anyone. Voting isn't compulsory.",
+        "Compare: in the US you often register to vote yourself; here registration at the gemeente (BRP) is enough — the stempas comes automatically."
+      ],
+      "table": [
+        [
+          "verkiezing",
+          "EU-burger",
+          "VS e.a."
+        ],
+        [
+          "Tweede Kamer",
+          "nee",
+          "nee"
+        ],
+        [
+          "Provinciale Staten",
+          "nee",
+          "nee"
+        ],
+        [
+          "waterschap",
+          "ja",
+          "ja *"
+        ],
+        [
+          "gemeenteraad",
+          "ja",
+          "ja **"
+        ],
+        [
+          "Europees Parlement",
+          "ja",
+          "nee"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Een gesprek over de verkiezingen",
+      "en": "A conversation about the elections",
+      "lines": [
+        {
+          "who": "Romy",
+          "nl": "Ga jij in maart stemmen?",
+          "en": "Are you going to vote in March?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Mag dat dan? Ik ben Amerikaan.",
+          "en": "Am I allowed? I'm American."
+        },
+        {
+          "who": "Romy",
+          "nl": "Voor het waterschap wel, met een verblijfsvergunning. Voor de provincie niet.",
+          "en": "For the water board yes, with a residence permit. Not for the province."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En voor de gemeenteraad?",
+          "en": "And for the municipal council?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Als je vijf jaar in Nederland woont. Jij woont hier pas twee jaar, dus de volgende keer misschien.",
+          "en": "Once you've lived in the Netherlands for five years. You've only lived here for two years, so maybe next time."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Wat moet ik meenemen?",
+          "en": "What do I have to bring?"
+        },
+        {
+          "who": "Romy",
+          "nl": "Je stempas en je paspoort of verblijfsdocument. En dan kleur je één rondje rood.",
+          "en": "Your voting pass and your passport or residence document. And then you color one circle red."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor mag in 2027 stemmen voor het waterschap.",
+          "a": true,
+          "en": "Taylor may vote for the water board in 2027.",
+          "why": {
+            "nl": "Ja, met een geldige verblijfsvergunning.",
+            "en": "Yes, with a valid residence permit."
+          }
+        },
+        {
+          "q": "Taylor mag stemmen voor de Provinciale Staten.",
+          "a": false,
+          "en": "Taylor may vote for the provincial council.",
+          "why": {
+            "nl": "Nee, alleen Nederlanders.",
+            "en": "No, only Dutch citizens."
+          }
+        },
+        {
+          "q": "Voor de gemeenteraad moet Taylor vijf jaar in Nederland wonen.",
+          "a": true,
+          "en": "For the municipal council Taylor must have lived in NL for five years.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je hebt alleen een stempas nodig.",
+          "a": false,
+          "en": "You only need a voting pass.",
+          "why": {
+            "nl": "Nee, ook een geldig identiteitsbewijs.",
+            "en": "No, also a valid ID."
+          }
+        },
+        {
+          "q": "Stemmen is verplicht.",
+          "a": false,
+          "en": "Voting is compulsory.",
+          "why": {
+            "nl": "Nee.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Je kleurt één rondje rood.",
+          "a": true,
+          "en": "You color one circle red.",
+          "why": {
+            "nl": "Ja, bij één kandidaat.",
+            "en": "Yes, next to one candidate."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Een Duitse vrouw woont een jaar in Utrecht. Mag ze voor de gemeenteraad stemmen?",
+          "options": [
+            "ja, ze is EU-burger",
+            "nee",
+            "pas na vijf jaar"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "EU-burgers mogen meteen.",
+            "en": "EU citizens may."
+          }
+        },
+        {
+          "q": "Een Amerikaan woont zes jaar legaal in Nederland. Gemeenteraad?",
+          "options": [
+            "ja",
+            "nee"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Na 5 jaar: ja.",
+            "en": "After 5 years: yes."
+          }
+        },
+        {
+          "q": "Een Amerikaan zonder Nederlands paspoort: Tweede Kamer?",
+          "options": [
+            "nee",
+            "ja"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Alleen Nederlanders.",
+            "en": "Dutch only."
+          }
+        },
+        {
+          "q": "De stembureaus zijn op 17 maart 2027 meestal open tot …",
+          "options": [
+            "21.00 uur",
+            "17.00 uur",
+            "12.00 uur"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "7.30–21.00 uur.",
+            "en": "Until 9 p.m."
+          }
+        },
+        {
+          "q": "Mag iemand meekijken in het stemhokje?",
+          "options": [
+            "nee, de stem is geheim",
+            "ja, je partner",
+            "ja, de burgemeester"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Geheim.",
+            "en": "Secret."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Wie kiest de Eerste Kamer? (18.5)",
+          "options": [
+            "de Provinciale Staten",
+            "alle inwoners"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Provinciale Staten.",
+            "en": "Provincial councils."
+          }
+        },
+        {
+          "q": "Ik woon hier ___ 2025. (17.10)",
+          "options": [
+            "sinds",
+            "al",
+            "over"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "sinds + jaartal.",
+            "en": "since → sinds."
+          }
+        },
+        {
+          "q": "de kandidaat ___ ik kies (18.4)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de kandidaat → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "het stembureau ___ bij school is (18.4)",
+          "options": [
+            "dat",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het stembureau → dat.",
+            "en": "dat."
+          }
+        },
+        {
+          "q": "Ik weet niet ___ ik mag stemmen. (16.5)",
+          "options": [
+            "of",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "of = whether.",
+            "en": "of."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask if you may vote.",
+          "nl": "Mag ik stemmen?"
+        },
+        {
+          "prompt": "Say what you need to bring.",
+          "nl": "Ik moet mijn stempas en mijn ID meenemen."
+        },
+        {
+          "prompt": "Say for which election you may vote.",
+          "nl": "Ik mag stemmen voor het waterschap."
+        }
+      ]
+    }
+  ]
+}

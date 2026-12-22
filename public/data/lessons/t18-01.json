@@ -1,0 +1,341 @@
+{
+  "id": "t18-01",
+  "number": "18.1",
+  "nl": "Nederlandse gewoontes",
+  "en": "Dutch habits: being direct, on time and planned",
+  "goals": [
+    "Know some everyday Dutch habits: directness, punctuality, planning ahead",
+    "Congratulate everyone at a birthday",
+    "React politely when someone is very direct"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de gewoonte",
+          "en": "the habit · custom",
+          "say": "duh khuh-WOHN-tuh"
+        },
+        {
+          "nl": "direct",
+          "en": "direct · blunt",
+          "say": "dee-REKT"
+        },
+        {
+          "nl": "op tijd",
+          "en": "on time",
+          "say": "op TEIT"
+        },
+        {
+          "nl": "de agenda",
+          "en": "the calendar · planner",
+          "say": "duh ah-KHEN-dah"
+        },
+        {
+          "nl": "de kring",
+          "en": "the circle (of chairs)",
+          "say": "duh KRING"
+        },
+        {
+          "nl": "feliciteren",
+          "en": "to congratulate",
+          "say": "fay-lee-see-TAY-ruh"
+        },
+        {
+          "nl": "gefeliciteerd met …",
+          "en": "congratulations on (someone's) birthday",
+          "say": "khuh-fay-lee-see-TAYRT met"
+        },
+        {
+          "nl": "eerlijk",
+          "en": "honest",
+          "say": "AYR-luhk"
+        },
+        {
+          "nl": "de mening",
+          "en": "the opinion",
+          "say": "duh MAY-ning"
+        },
+        {
+          "nl": "beleefd",
+          "en": "polite",
+          "say": "buh-LAYFT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Hoe doen Nederlanders het?",
+      "en": "How do the Dutch do it?",
+      "paragraphs": [
+        "Direct: many Dutch people say what they think, also to colleagues or a boss: 'Dat vind ik geen goed idee.' It usually isn't meant to be rude — they see it as honest. You may be direct back, as long as you stay friendly.",
+        "On time: 'op tijd' really means on time. Five minutes late? Send a short message: 'Sorry, ik ben vijf minuten later.' For a birthday at home, people arrive around the time on the invitation.",
+        "Planning: friends often plan weeks ahead and put it in their agenda. 'Even in mijn agenda kijken' (let me check my calendar) is normal, even for coffee. Just dropping by unannounced is less common than in Tennessee.",
+        "Birthdays: at a party at home, everyone often sits in a circle (de kring). You shake hands or nod and congratulate everyone — the birthday person ('Gefeliciteerd!') and the family: 'Gefeliciteerd met je moeder!' Then coffee and cake.",
+        "Compare: in the US, people often soften things ('Maybe we could …'). Dutch people more often say it straight. Both are polite in their own culture."
+      ],
+      "examples": [
+        {
+          "nl": "Gefeliciteerd met je zus!",
+          "en": "Congratulations on your sister's birthday!"
+        },
+        {
+          "nl": "Ik ben het niet met je eens.",
+          "en": "I don't agree with you."
+        },
+        {
+          "nl": "Zullen we een datum prikken?",
+          "en": "Shall we pick a date?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Op de verjaardag van Mirjam",
+      "en": "At Mirjam's birthday",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Hoi Mirjam, gefeliciteerd! Hier, een cadeautje.",
+          "en": "Hi Mirjam, happy birthday! Here, a little present."
+        },
+        {
+          "who": "Mirjam",
+          "nl": "Dank je wel! Kom binnen. Ga lekker zitten.",
+          "en": "Thank you! Come in. Have a seat."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Hallo, ik ben Taylor. Gefeliciteerd met je dochter!",
+          "en": "Hello, I'm Taylor. Congratulations on your daughter's birthday!"
+        },
+        {
+          "who": "moeder van Mirjam",
+          "nl": "Dank je. Zeg, jij komt uit Amerika, toch? Waarom woon je hier? Het weer is toch veel beter daar?",
+          "en": "Thanks. Say, you're from America, right? Why do you live here? The weather is much better there, isn't it?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Haha, dat klopt! Maar ik vind de fietsen en de mensen hier leuk. Ook als ze heel direct zijn.",
+          "en": "Haha, that's true! But I like the bikes and the people here. Even when they're very direct."
+        },
+        {
+          "who": "moeder van Mirjam",
+          "nl": "Ha, goed gezegd! Wil je koffie en een stukje taart?",
+          "en": "Ha, well said! Would you like coffee and a piece of cake?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Graag. Zeg Mirjam, zullen we binnenkort samen lunchen?",
+          "en": "Yes please. Hey Mirjam, shall we have lunch together soon?"
+        },
+        {
+          "who": "Mirjam",
+          "nl": "Leuk! Ik kijk even in mijn agenda … Over drie weken, op donderdag?",
+          "en": "Nice! Let me check my calendar … In three weeks, on Thursday?"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor feliciteert ook de moeder van Mirjam.",
+          "a": true,
+          "en": "Taylor also congratulates Mirjam's mother.",
+          "why": {
+            "nl": "Ja: 'Gefeliciteerd met je dochter!'",
+            "en": "Yes: congratulations on your daughter."
+          }
+        },
+        {
+          "q": "De moeder van Mirjam stelt een directe vraag.",
+          "a": true,
+          "en": "Mirjam's mother asks a direct question.",
+          "why": {
+            "nl": "Ja, waarom Taylor hier woont.",
+            "en": "Yes, why Taylor lives here."
+          }
+        },
+        {
+          "q": "Taylor is boos over de vraag.",
+          "a": false,
+          "en": "Taylor is angry about the question.",
+          "why": {
+            "nl": "Nee, Taylor lacht en geeft antwoord.",
+            "en": "No, Taylor laughs and answers."
+          }
+        },
+        {
+          "q": "Mirjam wil morgen al lunchen.",
+          "a": false,
+          "en": "Mirjam wants to have lunch tomorrow.",
+          "why": {
+            "nl": "Nee, over drie weken.",
+            "en": "No, in three weeks."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat zeg je?",
+      "en": "What do you say?",
+      "items": [
+        {
+          "q": "Je komt op een verjaardag. Je ziet de vader van de jarige.",
+          "options": [
+            "Gefeliciteerd met je zoon/dochter!",
+            "Fijne feestdagen!",
+            "Beterschap!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Je feliciteert ook de familie.",
+            "en": "You congratulate the family too."
+          }
+        },
+        {
+          "q": "Je bent tien minuten te laat voor een afspraak.",
+          "options": [
+            "Stuur een berichtje: 'Sorry, ik ben tien minuten later.'",
+            "Niets zeggen.",
+            "Niet meer gaan."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Even laten weten is beleefd.",
+            "en": "Letting them know is polite."
+          }
+        },
+        {
+          "q": "Een vriendin vraagt: 'Zullen we koffie drinken?'",
+          "options": [
+            "Leuk! Ik kijk even in mijn agenda.",
+            "Nee.",
+            "Gefeliciteerd!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Normaal: in je agenda kijken.",
+            "en": "Checking your calendar is normal."
+          }
+        },
+        {
+          "q": "Een collega zegt: 'Dat vind ik geen goed plan.' Dat is meestal …",
+          "options": [
+            "eerlijk bedoeld",
+            "heel boos bedoeld",
+            "een grap"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Direct = eerlijk, meestal niet onbeleefd.",
+            "en": "Usually meant as honest."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Zullen we morgen ___? (17.7)",
+          "options": [
+            "lunchen",
+            "lunchte",
+            "geluncht"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zullen + infinitief.",
+            "en": "infinitive."
+          }
+        },
+        {
+          "q": "Ik kijk even ___ mijn agenda. (preposition)",
+          "options": [
+            "in",
+            "op",
+            "aan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "in de agenda.",
+            "en": "in."
+          }
+        },
+        {
+          "q": "Ik ben vijf minuten ___. (17.4: comparative of laat)",
+          "options": [
+            "later",
+            "laatst",
+            "laat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "laat → later.",
+            "en": "later."
+          }
+        },
+        {
+          "q": "Ik woon hier ___ twee jaar. (17.10)",
+          "options": [
+            "al",
+            "sinds",
+            "geleden"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "al + periode, tegenwoordige tijd.",
+            "en": "al."
+          }
+        },
+        {
+          "q": "Ik denk ___ het weer in Tennessee beter is. (16.5)",
+          "options": [
+            "dat",
+            "of",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik denk dat … (bijzin).",
+            "en": "dat."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Congratulate a friend on their mother's birthday.",
+          "nl": "Gefeliciteerd met je moeder!"
+        },
+        {
+          "prompt": "Say you'll check your calendar.",
+          "nl": "Ik kijk even in mijn agenda."
+        },
+        {
+          "prompt": "Say politely that you don't agree.",
+          "nl": "Ik ben het niet met je eens."
+        }
+      ]
+    }
+  ]
+}

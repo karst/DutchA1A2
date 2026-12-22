@@ -1,0 +1,404 @@
+{
+  "id": "t18-04",
+  "number": "18.4",
+  "nl": "De man die …, het huis dat …",
+  "en": "Relative clauses with die and dat",
+  "goals": [
+    "Join two sentences with die (de-words, plural) and dat (het-words)",
+    "Put the verb at the end of the relative clause",
+    "Use waar + preposition in simple cases (waar ik woon)"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Die of dat?",
+      "en": "Die or dat?",
+      "paragraphs": [
+        "A relative clause tells you more about a noun: De vrouw die daar staat, is mijn buurvrouw. (The woman who is standing there is my neighbor.)",
+        "de-word → die. het-word → dat. Plural → always die (also for het-words: het kind → de kinderen die …). Same idea as deze/die/dit/dat (11.9).",
+        "Word order: the conjugated verb goes to the END of the relative clause, like after omdat or dat (16.5): de man die naast mij woont — not 'die woont naast mij'.",
+        "English often drops 'that': the book I read. Dutch never drops it: het boek dat ik lees.",
+        "For a place, use waar: het dorp waar ik ben geboren (the village where I was born)."
+      ],
+      "table": [
+        [
+          "woord",
+          "betrekkelijk voornaamwoord",
+          "voorbeeld"
+        ],
+        [
+          "de-woord",
+          "die",
+          "de man die naast mij woont"
+        ],
+        [
+          "het-woord",
+          "dat",
+          "het huis dat te koop staat"
+        ],
+        [
+          "meervoud (alle woorden)",
+          "die",
+          "de huizen die te koop staan"
+        ],
+        [
+          "plaats",
+          "waar",
+          "de stad waar ik woon"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Dat is de buurman die altijd helpt.",
+          "en": "That's the neighbor who always helps."
+        },
+        {
+          "nl": "Het fietspad dat naar school gaat, is nieuw.",
+          "en": "The bike path that goes to school is new."
+        },
+        {
+          "nl": "Utrecht is de stad waar ik woon.",
+          "en": "Utrecht is the city where I live."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Wie is wie op het feest?",
+      "en": "Who's who at the party?",
+      "lines": [
+        {
+          "who": "Taylor",
+          "nl": "Wie is de man die bij de deur staat?",
+          "en": "Who's the man who's standing by the door?"
+        },
+        {
+          "who": "Mirjam",
+          "nl": "Dat is Henk, de buurman die altijd met de hond loopt.",
+          "en": "That's Henk, the neighbor who always walks the dog."
+        },
+        {
+          "who": "Taylor",
+          "nl": "En het meisje dat met de kinderen speelt?",
+          "en": "And the girl who's playing with the kids?"
+        },
+        {
+          "who": "Mirjam",
+          "nl": "Dat is mijn nichtje. Ze woont in het dorp waar ik ben opgegroeid.",
+          "en": "That's my niece. She lives in the village where I grew up."
+        },
+        {
+          "who": "Taylor",
+          "nl": "De taart die je hebt gebakken, is heerlijk!",
+          "en": "The cake you baked is delicious!"
+        },
+        {
+          "who": "Mirjam",
+          "nl": "Dank je! Het recept dat ik gebruik, is van mijn oma.",
+          "en": "Thanks! The recipe I use is my grandma's."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Henk is de buurman die altijd met de hond loopt.",
+          "a": true,
+          "en": "Henk is the neighbor who always walks the dog.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Het meisje is de dochter van Mirjam.",
+          "a": false,
+          "en": "The girl is Mirjam's daughter.",
+          "why": {
+            "nl": "Nee, haar nichtje.",
+            "en": "No, her niece."
+          }
+        },
+        {
+          "q": "Het recept is van de oma van Mirjam.",
+          "a": true,
+          "en": "The recipe is Mirjam's grandma's.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor vindt de taart niet lekker.",
+          "a": false,
+          "en": "Taylor doesn't like the cake.",
+          "why": {
+            "nl": "Nee, heerlijk!",
+            "en": "No, delicious!"
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Die of dat?",
+      "en": "Die or dat?",
+      "items": [
+        {
+          "q": "de vrouw ___ naast mij woont",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de vrouw → die.",
+            "en": "de-word."
+          }
+        },
+        {
+          "q": "het boek ___ ik lees",
+          "options": [
+            "dat",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het boek → dat.",
+            "en": "het-word."
+          }
+        },
+        {
+          "q": "de kinderen ___ buiten spelen",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud → die.",
+            "en": "plural."
+          }
+        },
+        {
+          "q": "het huis ___ te koop staat",
+          "options": [
+            "dat",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het huis → dat.",
+            "en": "het-word."
+          }
+        },
+        {
+          "q": "de stad ___ ik woon",
+          "options": [
+            "waar",
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "plaats → waar.",
+            "en": "place → waar."
+          }
+        },
+        {
+          "q": "de huizen ___ te koop staan",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud → die, ook bij het-woorden.",
+            "en": "plural → die."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Waar staat het werkwoord?",
+      "en": "Where's the verb?",
+      "items": [
+        {
+          "options": [
+            "De man die naast mij woont, heet Henk.",
+            "De man die woont naast mij, heet Henk."
+          ],
+          "a": 0,
+          "en": "The man who lives next to me is called Henk.",
+          "why": {
+            "nl": "Werkwoord achteraan in de bijzin.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Het fietspad dat naar school gaat, is nieuw.",
+            "Het fietspad dat gaat naar school, is nieuw."
+          ],
+          "a": 0,
+          "en": "The bike path that goes to school is new.",
+          "why": {
+            "nl": "gaat achteraan.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "De taart die je hebt gebakken, is lekker.",
+            "De taart die je gebakken hebt, is lekker.",
+            "Allebei goed"
+          ],
+          "a": 2,
+          "en": "The cake you baked is tasty.",
+          "why": {
+            "nl": "Bij twee werkwoorden mag allebei (16.12).",
+            "en": "Both orders are fine."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "de",
+            "buurman",
+            "die",
+            "altijd",
+            "helpt",
+            "heet",
+            "Henk"
+          ],
+          "a": [
+            "De buurman die altijd helpt heet Henk."
+          ],
+          "en": "The neighbor who always helps is called Henk."
+        },
+        {
+          "words": [
+            "Utrecht",
+            "is",
+            "de",
+            "stad",
+            "waar",
+            "ik",
+            "woon"
+          ],
+          "a": [
+            "Utrecht is de stad waar ik woon."
+          ],
+          "en": "Utrecht is the city where I live."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "___ huis is mooi. (11.9: this, het-woord)",
+          "options": [
+            "Dit",
+            "Deze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het → dit.",
+            "en": "dit."
+          }
+        },
+        {
+          "q": "Ik weet niet ___ hij komt. (16.5: whether)",
+          "options": [
+            "of",
+            "dat",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "of = whether.",
+            "en": "of."
+          }
+        },
+        {
+          "q": "een ___ huis (16.8: groot)",
+          "options": [
+            "groot",
+            "grote"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "een + het-woord: geen -e.",
+            "en": "no -e."
+          }
+        },
+        {
+          "q": "De man ___ daar staat, ken ik niet.",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de man → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "Gefeliciteerd ___ je moeder! (18.1)",
+          "options": [
+            "met",
+            "voor",
+            "van"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "met.",
+            "en": "met."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Describe your neighbor with die.",
+          "nl": "Mijn buurman is een man die …"
+        },
+        {
+          "prompt": "Say: Utrecht is the city where I live.",
+          "nl": "Utrecht is de stad waar ik woon."
+        },
+        {
+          "prompt": "Describe a thing you like with dat.",
+          "nl": "Het … dat ik heb, is …"
+        }
+      ]
+    }
+  ]
+}

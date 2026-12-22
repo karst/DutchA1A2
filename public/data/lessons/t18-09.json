@@ -1,0 +1,361 @@
+{
+  "id": "t18-09",
+  "number": "18.9",
+  "nl": "Wat vind jij?",
+  "en": "Giving your opinion, agreeing and disagreeing",
+  "goals": [
+    "Give your opinion: Ik vind dat …, Volgens mij …",
+    "Agree and disagree politely",
+    "Give a reason with omdat/want"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "vinden",
+          "en": "to think · find (opinion)",
+          "say": "VIN-duh"
+        },
+        {
+          "nl": "volgens mij",
+          "en": "in my opinion",
+          "say": "VOL-khuns MEI"
+        },
+        {
+          "nl": "het eens zijn met",
+          "en": "to agree with",
+          "say": "ut AYNS zein met"
+        },
+        {
+          "nl": "het oneens zijn",
+          "en": "to disagree",
+          "say": "ut on-AYNS zein"
+        },
+        {
+          "nl": "gelijk hebben",
+          "en": "to be right",
+          "say": "khuh-LEIK heb-buh"
+        },
+        {
+          "nl": "het voordeel",
+          "en": "the advantage",
+          "say": "ut VOHR-dayl"
+        },
+        {
+          "nl": "het nadeel",
+          "en": "the disadvantage",
+          "say": "ut NAH-dayl"
+        },
+        {
+          "nl": "misschien",
+          "en": "maybe",
+          "say": "mis-SKHEEN"
+        },
+        {
+          "nl": "eigenlijk",
+          "en": "actually",
+          "say": "EI-khuh-luhk"
+        },
+        {
+          "nl": "daarom",
+          "en": "that's why",
+          "say": "DAAHR-om"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Je mening geven",
+      "en": "Giving your opinion",
+      "paragraphs": [
+        "vinden = to have an opinion: Ik vind de film leuk. Use denken for 'think = believe': Ik denk dat hij morgen komt.",
+        "Give a reason: Ik vind fietsen fijn, want het is gezond. / … omdat het gezond is. (14.6, 16.5).",
+        "Polite disagreement, Dutch style: say it clearly but friendly: 'Dat zie ik anders' or 'Ik ben het niet helemaal met je eens.' Everyone may have their own opinion — that's normal in a Dutch meeting or at a birthday."
+      ],
+      "table": [
+        [
+          "",
+          "zin",
+          "let op"
+        ],
+        [
+          "mening",
+          "Ik vind dat het te druk is.",
+          "dat → werkwoord achteraan (16.5)"
+        ],
+        [
+          "mening",
+          "Ik vind het te druk.",
+          "zonder dat: gewone volgorde"
+        ],
+        [
+          "mening",
+          "Volgens mij is dat niet waar.",
+          "inversie na volgens mij (11.2)"
+        ],
+        [
+          "eens",
+          "Ik ben het met je eens. / Dat vind ik ook.",
+          ""
+        ],
+        [
+          "oneens",
+          "Ik ben het niet met je eens. / Dat vind ik niet.",
+          "beleefd: Ik zie het anders."
+        ],
+        [
+          "half",
+          "Dat is waar, maar …",
+          ""
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Ik vind dat de stad meer fietspaden moet hebben.",
+          "en": "I think the city should have more bike paths."
+        },
+        {
+          "nl": "Volgens mij heb je gelijk.",
+          "en": "I think you're right."
+        },
+        {
+          "nl": "Dat zie ik anders.",
+          "en": "I see that differently."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een discussie in het buurthuis",
+      "en": "A discussion at the community center",
+      "lines": [
+        {
+          "who": "Ilse",
+          "nl": "De gemeente wil een parkeergarage bouwen bij het park. Wat vinden jullie?",
+          "en": "The municipality wants to build a parking garage by the park. What do you all think?"
+        },
+        {
+          "who": "buurman Henk",
+          "nl": "Ik vind het een goed idee. Er is nu te weinig parkeerplek.",
+          "en": "I think it's a good idea. There's too little parking now."
+        },
+        {
+          "who": "Romy",
+          "nl": "Ik ben het niet met je eens. Volgens mij moeten er juist minder auto's komen.",
+          "en": "I don't agree with you. I think there should actually be fewer cars."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Wat vind jij, Taylor?",
+          "en": "What do you think, Taylor?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dat is moeilijk. Een voordeel is dat de straten rustiger worden. Een nadeel is dat het park kleiner wordt. Daarom ben ik eigenlijk tegen.",
+          "en": "That's hard. An advantage is that the streets get quieter. A disadvantage is that the park gets smaller. That's why I'm actually against it."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Duidelijk. Dan schrijf ik dat op voor de gemeenteraad.",
+          "en": "Clear. Then I'll write that down for the municipal council."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Henk is voor de parkeergarage.",
+          "a": true,
+          "en": "Henk is in favor of the parking garage.",
+          "why": {
+            "nl": "Ja, hij vindt het een goed idee.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Romy is het eens met Henk.",
+          "a": false,
+          "en": "Romy agrees with Henk.",
+          "why": {
+            "nl": "Nee, ze wil minder auto's.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Taylor noemt een voordeel en een nadeel.",
+          "a": true,
+          "en": "Taylor names an advantage and a disadvantage.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor is voor de parkeergarage.",
+          "a": false,
+          "en": "Taylor is in favor of the garage.",
+          "why": {
+            "nl": "Nee, eigenlijk tegen.",
+            "en": "No, actually against."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Ik vind dat het park mooi is.",
+            "Ik vind dat het park is mooi."
+          ],
+          "a": 0,
+          "en": "I think the park is beautiful.",
+          "why": {
+            "nl": "dat → werkwoord achteraan.",
+            "en": "Verb at the end."
+          }
+        },
+        {
+          "options": [
+            "Volgens mij is het te duur.",
+            "Volgens mij het is te duur."
+          ],
+          "a": 0,
+          "en": "In my opinion it's too expensive.",
+          "why": {
+            "nl": "Inversie: is het.",
+            "en": "Inversion."
+          }
+        },
+        {
+          "options": [
+            "Ik ben het met je eens.",
+            "Ik ben met je eens."
+          ],
+          "a": 0,
+          "en": "I agree with you.",
+          "why": {
+            "nl": "het eens zijn met.",
+            "en": "Don't forget het."
+          }
+        },
+        {
+          "options": [
+            "Ik ben tegen, want het park wordt kleiner.",
+            "Ik ben tegen, want het park kleiner wordt."
+          ],
+          "a": 0,
+          "en": "I'm against it, because the park gets smaller.",
+          "why": {
+            "nl": "want: gewone volgorde (14.6).",
+            "en": "want: normal order."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Er moeten ___ auto's komen. (17.4: fewer)",
+          "options": [
+            "minder",
+            "meer",
+            "minst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "minder = fewer.",
+            "en": "minder."
+          }
+        },
+        {
+          "q": "Ik heb ___ mening. (18.7)",
+          "options": [
+            "een",
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Ik heb een mening.",
+            "en": "a."
+          }
+        },
+        {
+          "q": "De gemeenteraad wordt ___ door de inwoners. (18.5)",
+          "options": [
+            "gekozen",
+            "benoemd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gekozen.",
+            "en": "elected."
+          }
+        },
+        {
+          "q": "Ik ben het ___ met je eens. (18.7)",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "___ ben ik tegen. (that's why, inversie)",
+          "options": [
+            "Daarom",
+            "Omdat",
+            "Want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Daarom + werkwoord.",
+            "en": "Daarom."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Give your opinion about bikes in the city.",
+          "nl": "Ik vind dat …"
+        },
+        {
+          "prompt": "Say you agree.",
+          "nl": "Ik ben het met je eens."
+        },
+        {
+          "prompt": "Disagree politely.",
+          "nl": "Dat zie ik anders."
+        }
+      ]
+    }
+  ]
+}

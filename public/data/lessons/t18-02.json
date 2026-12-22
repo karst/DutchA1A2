@@ -1,0 +1,354 @@
+{
+  "id": "t18-02",
+  "number": "18.2",
+  "nl": "Feestdagen",
+  "en": "Holidays: Koningsdag, Christmas, New Year's Eve and more",
+  "goals": [
+    "Name the official Dutch holidays",
+    "Know that a holiday isn't automatically a day off",
+    "Know the new fireworks ban and compare with Thanksgiving and the Fourth of July"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de feestdag",
+          "en": "the (public) holiday",
+          "say": "duh FAYST-dahkh"
+        },
+        {
+          "nl": "Koningsdag",
+          "en": "King's Day (April 27)",
+          "say": "KOH-nings-dahkh"
+        },
+        {
+          "nl": "de vrijmarkt",
+          "en": "the free market (people sell their old stuff on King's Day)",
+          "say": "duh VREI-mahrkt"
+        },
+        {
+          "nl": "Eerste/Tweede Kerstdag",
+          "en": "Christmas Day / the day after (Dec 25/26)",
+          "say": "AYR-stuh / TVAY-duh KERST-dahkh"
+        },
+        {
+          "nl": "Oud en Nieuw",
+          "en": "New Year's Eve and New Year",
+          "say": "OWT en NEEW"
+        },
+        {
+          "nl": "de oliebol",
+          "en": "the Dutch doughnut ball (New Year's Eve)",
+          "say": "duh OH-lee-bol"
+        },
+        {
+          "nl": "het vuurwerk",
+          "en": "the fireworks",
+          "say": "ut VUUR-werk"
+        },
+        {
+          "nl": "het verbod",
+          "en": "the ban",
+          "say": "ut vur-BOT"
+        },
+        {
+          "nl": "vieren",
+          "en": "to celebrate",
+          "say": "VEE-ruh"
+        },
+        {
+          "nl": "de cao",
+          "en": "the collective labor agreement",
+          "say": "duh say-ah-OH"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "De officiële feestdagen",
+      "en": "The official holidays",
+      "paragraphs": [
+        "Source: Rijksoverheid, official holidays 2027. Important: there's no law that gives you a day off on a holiday. Your contract or cao says whether you're free (14.9). Most offices and schools close on Koningsdag and at Christmas.",
+        "Koningsdag (27 April; on Saturday the 26th if the 27th is a Sunday): everyone wears orange, there are vrijmarkten in the streets where children sell old toys, and parties everywhere.",
+        "Christmas: two days — Eerste Kerstdag often with family, Tweede Kerstdag with the other family, or a trip to a furniture store (yes, really). Sinterklaas (16.9) is on December 5, separate from Christmas.",
+        "Oud en Nieuw: oliebollen, a countdown at midnight, champagne, 'Gelukkig nieuwjaar!'. NEW: since August 1, 2026 there's a national ban on consumer fireworks. You may no longer buy, keep or set off regular fireworks; only small F1 fireworks like sparklers (sterretjes) are allowed. Shows by professionals are still possible.",
+        "Not official national holidays, but celebrated by many people: Suikerfeest (Eid al-Fitr), Keti Koti (July 1, the end of slavery in Suriname and the Caribbean), Chinese New Year, Diwali. Compare: no Thanksgiving or Fourth of July here — but nobody minds if you invite friends for a turkey dinner!"
+      ],
+      "table": [
+        [
+          "feestdag",
+          "in 2027",
+          "wat?"
+        ],
+        [
+          "Nieuwjaarsdag",
+          "vrijdag 1 januari",
+          "New Year's Day"
+        ],
+        [
+          "Goede Vrijdag",
+          "vrijdag 26 maart",
+          "Good Friday"
+        ],
+        [
+          "Pasen",
+          "28 en 29 maart",
+          "Easter (Sunday + Monday)"
+        ],
+        [
+          "Koningsdag",
+          "dinsdag 27 april",
+          "the king's birthday"
+        ],
+        [
+          "Bevrijdingsdag",
+          "woensdag 5 mei",
+          "Liberation Day (17.8)"
+        ],
+        [
+          "Hemelvaartsdag",
+          "donderdag 6 mei",
+          "Ascension Day"
+        ],
+        [
+          "Pinksteren",
+          "16 en 17 mei",
+          "Pentecost (Sunday + Monday)"
+        ],
+        [
+          "Kerstmis",
+          "25 en 26 december",
+          "Christmas (two days!)"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Wat doe je met Koningsdag?",
+      "en": "What are you doing on King's Day?",
+      "lines": [
+        {
+          "who": "Sam",
+          "nl": "Wat doe je met Koningsdag?",
+          "en": "What are you doing on King's Day?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ik weet het nog niet. Is het een vrije dag?",
+          "en": "I don't know yet. Is it a day off?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Voor de meeste mensen wel. Kijk even in je contract. Wij gaan naar de vrijmarkt. Ga je mee?",
+          "en": "For most people, yes. Check your contract. We're going to the free market. Want to come along?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Leuk! Moet ik iets oranjes dragen?",
+          "en": "Fun! Do I have to wear something orange?"
+        },
+        {
+          "who": "Sam",
+          "nl": "Het hoeft niet, maar bijna iedereen doet het. En in november? Vier je Thanksgiving?",
+          "en": "You don't have to, but almost everyone does. And in November? Do you celebrate Thanksgiving?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, met vrienden. Maar ik moet gewoon werken, want het is hier geen feestdag.",
+          "en": "Yes, with friends. But I just have to work, because it isn't a holiday here."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Op een officiële feestdag ben je altijd vrij van je werk.",
+          "a": false,
+          "en": "On an official holiday you always have the day off.",
+          "why": {
+            "nl": "Nee, dat staat in je contract of cao.",
+            "en": "No, your contract or cao decides."
+          }
+        },
+        {
+          "q": "Op Koningsdag dragen veel mensen oranje.",
+          "a": true,
+          "en": "Many people wear orange on King's Day.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Nederland heeft twee kerstdagen.",
+          "a": true,
+          "en": "The Netherlands has two Christmas days.",
+          "why": {
+            "nl": "Ja, 25 en 26 december.",
+            "en": "Yes, Dec 25 and 26."
+          }
+        },
+        {
+          "q": "Met Oud en Nieuw 2026 mag je gewoon vuurwerk afsteken.",
+          "a": false,
+          "en": "On New Year's Eve 2026 you may just set off fireworks.",
+          "why": {
+            "nl": "Nee, er is een vuurwerkverbod. Alleen sterretjes (F1) mogen.",
+            "en": "No, there's a ban. Only sparklers (F1)."
+          }
+        },
+        {
+          "q": "Thanksgiving is een feestdag in Nederland.",
+          "a": false,
+          "en": "Thanksgiving is a holiday in the Netherlands.",
+          "why": {
+            "nl": "Nee.",
+            "en": "No."
+          }
+        },
+        {
+          "q": "Sinterklaas en Kerst zijn op dezelfde dag.",
+          "a": false,
+          "en": "Sinterklaas and Christmas are on the same day.",
+          "why": {
+            "nl": "Nee: 5 en 25 december.",
+            "en": "No: Dec 5 and Dec 25."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wat hoort bij elkaar?",
+      "en": "What goes together?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "Koningsdag",
+          "orange and the free market"
+        ],
+        [
+          "Oud en Nieuw",
+          "oliebollen at midnight"
+        ],
+        [
+          "Bevrijdingsdag",
+          "May 5, 1945"
+        ],
+        [
+          "Tweede Kerstdag",
+          "December 26"
+        ],
+        [
+          "de cao",
+          "says if you're free on holidays"
+        ],
+        [
+          "sterretjes",
+          "sparklers (still allowed)"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Op 4 mei om 20.00 uur zijn we … (17.8)",
+          "options": [
+            "twee minuten stil",
+            "op de vrijmarkt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Dodenherdenking.",
+            "en": "Remembrance."
+          }
+        },
+        {
+          "q": "Wat zeg je op 1 januari?",
+          "options": [
+            "Gelukkig nieuwjaar!",
+            "Gefeliciteerd met je moeder!",
+            "Beterschap!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gelukkig nieuwjaar.",
+            "en": "Happy New Year."
+          }
+        },
+        {
+          "q": "Het ___ niet, maar bijna iedereen doet het. (11.5: not have to)",
+          "options": [
+            "hoeft",
+            "moet",
+            "mag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet hoeven = not have to.",
+            "en": "hoeft niet."
+          }
+        },
+        {
+          "q": "Ik moet werken, ___ het is geen feestdag. (14.6)",
+          "options": [
+            "want",
+            "omdat",
+            "dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone woordvolgorde.",
+            "en": "want."
+          }
+        },
+        {
+          "q": "Koningsdag 2027 is op een … (17.10 days)",
+          "options": [
+            "dinsdag",
+            "zaterdag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dinsdag 27 april.",
+            "en": "Tuesday."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask a friend what they're doing on King's Day.",
+          "nl": "Wat doe je met Koningsdag?"
+        },
+        {
+          "prompt": "Wish someone a happy New Year.",
+          "nl": "Gelukkig nieuwjaar!"
+        },
+        {
+          "prompt": "Say which American holiday you miss.",
+          "nl": "Ik mis Thanksgiving."
+        }
+      ]
+    }
+  ]
+}

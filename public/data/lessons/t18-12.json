@@ -1,0 +1,273 @@
+{
+  "id": "t18-12",
+  "number": "18.12",
+  "nl": "De melodie van het Nederlands",
+  "en": "Sounds: intonation in questions, statements and lists",
+  "goals": [
+    "Hear rising and falling intonation",
+    "Stress the important word in a sentence",
+    "Sound friendly when you're direct"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Omhoog of omlaag?",
+      "en": "Up or down?",
+      "paragraphs": [
+        "Statement: the melody goes down at the end: Ik woon in Utrecht. ↘",
+        "Yes/no question: the melody often goes up at the end: Woon je in Utrecht? ↗",
+        "Question with a question word (wie, wat, waar, wanneer, hoe …): it usually starts high and goes down: Waar woon je? ↘",
+        "Lists: up, up … down at the last one: Ik koop brood ↗, kaas ↗ en melk ↘.",
+        "Stress: the most important or new word gets the stress: Ik woon in UTRECHT (not in Amsterdam). IK woon in Utrecht (not my sister).",
+        "Friendly but direct: a short sentence with a friendly melody and words like even, toch, hoor and wel softens it: Kun je even helpen? · Dat is toch niet erg. · Nee hoor, geen probleem.",
+        "Compare: American English often ends statements with a rise ('uptalk'). In Dutch a rise can make a statement sound like a question — so let your statements go down."
+      ],
+      "examples": [
+        {
+          "nl": "Kom je ook? ↗",
+          "en": "Are you coming too?"
+        },
+        {
+          "nl": "Wanneer kom je? ↘",
+          "en": "When are you coming?"
+        },
+        {
+          "nl": "Nee hoor, dat is goed.",
+          "en": "No really, that's fine."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "repeat",
+      "title": "Zeg na",
+      "en": "Repeat — listen, then say it",
+      "items": [
+        {
+          "nl": "Ik woon in Utrecht.",
+          "en": "I live in Utrecht."
+        },
+        {
+          "nl": "Woon je in Utrecht?",
+          "en": "Do you live in Utrecht?"
+        },
+        {
+          "nl": "Waar woon je?",
+          "en": "Where do you live?"
+        },
+        {
+          "nl": "Ik koop brood, kaas en melk.",
+          "en": "I'm buying bread, cheese and milk."
+        },
+        {
+          "nl": "Kun je even helpen?",
+          "en": "Can you help for a moment?"
+        },
+        {
+          "nl": "Nee hoor, geen probleem.",
+          "en": "No really, no problem."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Omhoog of omlaag aan het eind?",
+      "en": "Up or down at the end?",
+      "items": [
+        {
+          "q": "Kom je morgen?",
+          "options": [
+            "omhoog ↗",
+            "omlaag ↘"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ja/nee-vraag → vaak omhoog.",
+            "en": "Yes/no question: up."
+          }
+        },
+        {
+          "q": "Ik kom morgen.",
+          "options": [
+            "omlaag ↘",
+            "omhoog ↗"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "mededeling → omlaag.",
+            "en": "Statement: down."
+          }
+        },
+        {
+          "q": "Hoe laat kom je?",
+          "options": [
+            "omlaag ↘",
+            "omhoog ↗"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "vraagwoord → meestal omlaag.",
+            "en": "Question word: down."
+          }
+        },
+        {
+          "q": "Ik heb appels, peren en … bananen.",
+          "options": [
+            "bananen ↘ (omlaag)",
+            "bananen ↗ (omhoog)"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "laatste van de lijst → omlaag.",
+            "en": "Last item: down."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord krijgt de klemtoon?",
+      "en": "Which word gets the stress?",
+      "items": [
+        {
+          "q": "Woon je in Amsterdam? — Nee, ik woon in …",
+          "options": [
+            "UTRECHT",
+            "IK",
+            "WOON"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "De nieuwe informatie: Utrecht.",
+            "en": "The new info."
+          }
+        },
+        {
+          "q": "Woont je zus in Utrecht? — Nee, … woon in Utrecht.",
+          "options": [
+            "IK",
+            "UTRECHT",
+            "IN"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Niet mijn zus, maar ik.",
+            "en": "Not her, me."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Vraag of mededeling?",
+      "en": "Question or statement?",
+      "instruction": "Tap the speaker. Is it a question or a statement?",
+      "items": [
+        {
+          "audio": "Kom je morgen?",
+          "options": [
+            "vraag",
+            "mededeling"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Je komt morgen.",
+          "options": [
+            "mededeling",
+            "vraag"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "Waar woon je?",
+          "options": [
+            "vraag",
+            "mededeling"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik ben het ___ met je eens. (18.9)",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "de man ___ daar staat (18.4)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "De g in het zuiden is vaak … (17.12)",
+          "options": [
+            "zacht",
+            "hard"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "zacht.",
+            "en": "soft."
+          }
+        },
+        {
+          "q": "Klemtoon: ge-FE-li-ci-teerd of ge-fe-li-ci-TEERD?",
+          "options": [
+            "ge-fe-li-ci-TEERD",
+            "ge-FE-li-ci-teerd"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-eerd krijgt de klemtoon.",
+            "en": "Stress on -teerd."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Ask (rising): Are you coming too?",
+          "nl": "Kom je ook?"
+        },
+        {
+          "prompt": "Say (falling): I live in the Netherlands.",
+          "nl": "Ik woon in Nederland."
+        },
+        {
+          "prompt": "Say a list of three things you'll buy.",
+          "nl": "Ik koop … , … en …"
+        }
+      ]
+    }
+  ]
+}

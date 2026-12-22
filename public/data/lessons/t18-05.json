@@ -1,0 +1,341 @@
+{
+  "id": "t18-05",
+  "number": "18.5",
+  "nl": "Hoe werkt Nederland?",
+  "en": "How the Netherlands is governed: king, government, parliament, municipality",
+  "goals": [
+    "Know the basics: king, cabinet, Tweede and Eerste Kamer",
+    "Know what the gemeente, provincie and waterschap do",
+    "Read a short factual text about politics"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de koning",
+          "en": "the king",
+          "say": "duh KOH-ning"
+        },
+        {
+          "nl": "de regering",
+          "en": "the government (king + ministers)",
+          "say": "duh ruh-KHAY-ring"
+        },
+        {
+          "nl": "de minister-president",
+          "en": "the prime minister",
+          "say": "duh mee-NIS-tur-pray-zee-DENT"
+        },
+        {
+          "nl": "de Tweede Kamer",
+          "en": "the House of Representatives (150 seats)",
+          "say": "duh TVAY-duh KAH-mur"
+        },
+        {
+          "nl": "de Eerste Kamer",
+          "en": "the Senate (75 seats)",
+          "say": "duh AYR-stuh KAH-mur"
+        },
+        {
+          "nl": "de wet",
+          "en": "the law",
+          "say": "duh WET"
+        },
+        {
+          "nl": "de gemeenteraad",
+          "en": "the municipal council",
+          "say": "duh khuh-MAYN-tuh-raaht"
+        },
+        {
+          "nl": "de burgemeester",
+          "en": "the mayor",
+          "say": "duh bur-khuh-MAY-stur"
+        },
+        {
+          "nl": "de provincie",
+          "en": "the province",
+          "say": "duh proh-VIN-see"
+        },
+        {
+          "nl": "het waterschap",
+          "en": "the water board",
+          "say": "ut WAH-tur-skhahp"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Wie doet wat?",
+      "en": "Who does what?",
+      "paragraphs": [
+        "The Netherlands is a parliamentary democracy with a king: a constitutional monarchy. The king signs laws, but the ministers are responsible. The Tweede Kamer and the Eerste Kamer together are called the Staten-Generaal (the parliament).",
+        "A law: a minister writes a proposal → the Tweede Kamer discusses and can change it → the Eerste Kamer says yes or no. Elections for the Tweede Kamer are in principle every four years.",
+        "The government sits in The Hague (Den Haag); the capital is Amsterdam. Compare: in the US the president is head of state and leads the government; here those are two different people. And the 12 provinces have far less power than US states.",
+        "The burgemeester (mayor) isn't elected by the people: they're appointed by the government (de Kroon). The gemeenteraad is elected."
+      ],
+      "table": [
+        [
+          "wie",
+          "wat",
+          "VS (ongeveer)"
+        ],
+        [
+          "de koning (Willem-Alexander, sinds 2013)",
+          "staatshoofd; heeft geen politieke macht",
+          "—"
+        ],
+        [
+          "de regering: koning + ministers",
+          "bestuurt het land; maakt wetsvoorstellen",
+          "the administration"
+        ],
+        [
+          "de minister-president",
+          "leidt de ministers",
+          "≈ president (but not head of state)"
+        ],
+        [
+          "Tweede Kamer, 150 leden",
+          "rechtstreeks gekozen; maakt en verandert wetten, controleert de regering",
+          "≈ House"
+        ],
+        [
+          "Eerste Kamer, 75 leden",
+          "gekozen door de Provinciale Staten; zegt ja of nee tegen wetten",
+          "≈ Senate"
+        ],
+        [
+          "gemeente: gemeenteraad + burgemeester + wethouders",
+          "jouw stad of dorp: afval, paspoort, parken, bijstand",
+          "city/county"
+        ],
+        [
+          "provincie: Provinciale Staten",
+          "wegen, natuur, openbaar vervoer in de regio",
+          "≈ state (but much less power)"
+        ],
+        [
+          "waterschap",
+          "dijken, waterpeil, schoon water",
+          "—"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "text",
+      "title": "Een tekst in makkelijke taal",
+      "en": "A text in easy language",
+      "lines": [
+        {
+          "who": "tekst",
+          "nl": "Nederland heeft een koning. De koning heet Willem-Alexander. Hij heeft geen politieke macht.",
+          "en": "The Netherlands has a king. The king is called Willem-Alexander. He has no political power."
+        },
+        {
+          "who": "tekst",
+          "nl": "De ministers besturen het land. Samen met de koning zijn zij de regering.",
+          "en": "The ministers run the country. Together with the king they are the government."
+        },
+        {
+          "who": "tekst",
+          "nl": "Het parlement heeft twee delen: de Tweede Kamer en de Eerste Kamer. De Tweede Kamer heeft 150 leden. De Eerste Kamer heeft 75 leden.",
+          "en": "The parliament has two parts: the Tweede Kamer and the Eerste Kamer. The Tweede Kamer has 150 members. The Eerste Kamer has 75 members."
+        },
+        {
+          "who": "tekst",
+          "nl": "In je eigen gemeente beslist de gemeenteraad over dingen dicht bij huis, zoals het afval en de parken.",
+          "en": "In your own municipality the council decides about things close to home, like trash and parks."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De koning maakt de politieke beslissingen.",
+          "a": false,
+          "en": "The king makes the political decisions.",
+          "why": {
+            "nl": "Nee, de ministers. De koning heeft geen politieke macht.",
+            "en": "No, the ministers."
+          }
+        },
+        {
+          "q": "De Tweede Kamer heeft 150 leden.",
+          "a": true,
+          "en": "The Tweede Kamer has 150 members.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Je kiest de Eerste Kamer rechtstreeks.",
+          "a": false,
+          "en": "You elect the Eerste Kamer directly.",
+          "why": {
+            "nl": "Nee, de Provinciale Staten kiezen de Eerste Kamer.",
+            "en": "No, the provincial councils do."
+          }
+        },
+        {
+          "q": "De regering zit in Den Haag.",
+          "a": true,
+          "en": "The government sits in The Hague.",
+          "why": {
+            "nl": "Ja. De hoofdstad is Amsterdam.",
+            "en": "Yes. The capital is Amsterdam."
+          }
+        },
+        {
+          "q": "Het waterschap zorgt voor de dijken.",
+          "a": true,
+          "en": "The water board takes care of the dikes.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "De burgemeester wordt gekozen door de inwoners.",
+          "a": false,
+          "en": "The mayor is elected by the residents.",
+          "why": {
+            "nl": "Nee, benoemd door de regering (de Kroon).",
+            "en": "No, appointed."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "match",
+      "title": "Wie doet wat?",
+      "en": "Who does what?",
+      "instruction": "Tap a Dutch word, then its English meaning.",
+      "pairs": [
+        [
+          "de gemeente",
+          "trash and passports"
+        ],
+        [
+          "het waterschap",
+          "dikes and water levels"
+        ],
+        [
+          "de Tweede Kamer",
+          "makes and changes laws"
+        ],
+        [
+          "de Eerste Kamer",
+          "says yes or no to laws"
+        ],
+        [
+          "de koning",
+          "head of state"
+        ],
+        [
+          "de minister-president",
+          "leads the ministers"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "De hoofdstad van Utrecht (provincie) is … (17.3)",
+          "options": [
+            "Utrecht",
+            "Amersfoort"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Utrecht.",
+            "en": "Utrecht."
+          }
+        },
+        {
+          "q": "De Tweede Kamer is ___ dan de Eerste Kamer. (17.4: groot)",
+          "options": [
+            "groter",
+            "grootst",
+            "zo groot"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "150 > 75.",
+            "en": "groter."
+          }
+        },
+        {
+          "q": "de koning ___ geen politieke macht heeft (18.4/16.5)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de koning → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "Wie haalt het afval op? (12.6)",
+          "options": [
+            "de gemeente",
+            "de Tweede Kamer"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de gemeente.",
+            "en": "municipality."
+          }
+        },
+        {
+          "q": "Waar meld je discriminatie? (18.3)",
+          "options": [
+            "politie of antidiscriminatievoorziening",
+            "de koning"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "melden.",
+            "en": "report."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say who the head of state is.",
+          "nl": "De koning is het staatshoofd."
+        },
+        {
+          "prompt": "Say how many members the Tweede Kamer has.",
+          "nl": "De Tweede Kamer heeft 150 leden."
+        },
+        {
+          "prompt": "Say one thing your gemeente does.",
+          "nl": "De gemeente haalt het afval op."
+        }
+      ]
+    }
+  ]
+}

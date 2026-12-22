@@ -1,0 +1,328 @@
+{
+  "id": "t18-08",
+  "number": "18.8",
+  "nl": "Meedoen in de buurt",
+  "en": "Volunteering and clubs",
+  "goals": [
+    "Talk about clubs (verenigingen) and volunteer work",
+    "Understand a short volunteer ad",
+    "Say what you would like to do and when you're available"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de vereniging",
+          "en": "the club · association",
+          "say": "duh vur-AY-nee-khing"
+        },
+        {
+          "nl": "het lid",
+          "en": "the member",
+          "say": "ut LIT"
+        },
+        {
+          "nl": "de contributie",
+          "en": "the membership fee",
+          "say": "duh kon-tree-BUU-tsee"
+        },
+        {
+          "nl": "het vrijwilligerswerk",
+          "en": "volunteer work",
+          "say": "ut vrei-WIL-luh-khurs-werk"
+        },
+        {
+          "nl": "de vrijwilliger",
+          "en": "the volunteer",
+          "say": "duh vrei-WIL-luh-khur"
+        },
+        {
+          "nl": "meedoen",
+          "en": "to take part",
+          "say": "MAY-doon"
+        },
+        {
+          "nl": "het buurthuis",
+          "en": "the community center",
+          "say": "ut BUURT-hœys"
+        },
+        {
+          "nl": "beschikbaar",
+          "en": "available",
+          "say": "buh-SKHIK-baar"
+        },
+        {
+          "nl": "de kantine",
+          "en": "the (sports club) canteen",
+          "say": "duh kahn-TEE-nuh"
+        },
+        {
+          "nl": "ervaring",
+          "en": "experience",
+          "say": "ur-VAH-ring"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Verenigingen en vrijwilligers",
+      "en": "Clubs and volunteers",
+      "paragraphs": [
+        "The Netherlands has a club for almost everything: football, korfbal, hockey, choirs, chess, garden plots (volkstuin). You become a member (lid) and pay a contributie (a membership fee per year or month).",
+        "Many clubs run on volunteers: parents drive kids to matches, members work a shift in the kantine or help with training. It's a great way to meet people and practice Dutch.",
+        "Volunteer work is also common outside clubs: at the food bank (voedselbank), the library's language café (16.6), the community center (het buurthuis), an animal shelter or a care home. Your gemeente or a local volunteer center (vrijwilligerscentrale) often has a vacancy site.",
+        "Some volunteer jobs with children or vulnerable people ask for a VOG (Verklaring Omtrent het Gedrag, a certificate of good conduct). The organization will tell you.",
+        "Compare: like volunteering through a church or school in Tennessee — here it's more often organized through clubs and the neighborhood."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Vrijwilliger gezocht!",
+      "en": "Volunteer wanted!",
+      "lines": [
+        {
+          "who": "advertentie",
+          "nl": "Buurthuis De Linde zoekt vrijwilligers voor het Taalcafé op dinsdagavond (19.00–21.00 uur).",
+          "en": "Community center De Linde is looking for volunteers for the Language Café on Tuesday evening (7–9 p.m.)."
+        },
+        {
+          "who": "advertentie",
+          "nl": "Wat doe je? Je praat met mensen die Nederlands leren. Ervaring is niet nodig.",
+          "en": "What do you do? You talk with people who are learning Dutch. Experience isn't necessary."
+        },
+        {
+          "who": "advertentie",
+          "nl": "Interesse? Mail naar Ilse: vrijwilligers@buurthuis-delinde.nl",
+          "en": "Interested? Email Ilse: vrijwilligers@buurthuis-delinde.nl"
+        }
+      ],
+      "instruction": "Made-up ad and address."
+    },
+    {
+      "type": "text",
+      "title": "Bij de hockeyclub",
+      "en": "At the hockey club",
+      "lines": [
+        {
+          "who": "Ilse",
+          "nl": "Welkom bij de club! Je dochter wil lid worden?",
+          "en": "Welcome to the club! Your daughter wants to become a member?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, en ik wil graag helpen. Wat kan ik doen?",
+          "en": "Yes, and I'd like to help. What can I do?"
+        },
+        {
+          "who": "Ilse",
+          "nl": "We zoeken altijd mensen voor de kantine. Eén keer per maand, op zaterdagochtend.",
+          "en": "We're always looking for people for the canteen. Once a month, on Saturday morning."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dat kan ik wel. Maar mijn Nederlands is nog niet perfect.",
+          "en": "I can do that. But my Dutch isn't perfect yet."
+        },
+        {
+          "who": "Ilse",
+          "nl": "Geen probleem! Zo leer je het juist.",
+          "en": "No problem! That's exactly how you learn it."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Het Taalcafé is op dinsdagavond.",
+          "a": true,
+          "en": "The Language Café is on Tuesday evening.",
+          "why": {
+            "nl": "Ja, van 19.00 tot 21.00 uur.",
+            "en": "Yes, 7–9 p.m."
+          }
+        },
+        {
+          "q": "Voor het Taalcafé heb je ervaring nodig.",
+          "a": false,
+          "en": "You need experience for the Language Café.",
+          "why": {
+            "nl": "Nee, ervaring is niet nodig.",
+            "en": "No, not necessary."
+          }
+        },
+        {
+          "q": "Taylor gaat elke zaterdag in de kantine werken.",
+          "a": false,
+          "en": "Taylor will work in the canteen every Saturday.",
+          "why": {
+            "nl": "Nee, één keer per maand.",
+            "en": "No, once a month."
+          }
+        },
+        {
+          "q": "Ilse vindt het niet erg dat Taylor nog Nederlands leert.",
+          "a": true,
+          "en": "Ilse doesn't mind that Taylor is still learning Dutch.",
+          "why": {
+            "nl": "Ja: 'Geen probleem!'",
+            "en": "Yes: no problem."
+          }
+        },
+        {
+          "q": "Als lid betaal je contributie.",
+          "a": true,
+          "en": "As a member you pay a fee.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Wat betaal je aan een vereniging?",
+          "options": [
+            "contributie",
+            "huur",
+            "eigen risico"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "contributie.",
+            "en": "membership fee."
+          }
+        },
+        {
+          "q": "Een VOG is …",
+          "options": [
+            "een verklaring dat je geen problemen met justitie hebt",
+            "een sportclub",
+            "een soort verzekering"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Verklaring Omtrent het Gedrag.",
+            "en": "certificate of good conduct."
+          }
+        },
+        {
+          "q": "Je wilt helpen maar hebt weinig tijd. Je zegt:",
+          "options": [
+            "Ik ben één keer per maand beschikbaar.",
+            "Ik ben nooit lid.",
+            "Ik heb geen vereniging."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "beschikbaar = available.",
+            "en": "available."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Ik heb ___ ervaring. (18.7)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen + zelfstandig naamwoord.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "mensen ___ Nederlands leren (18.4)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "meervoud → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "Ik wil helpen ___ mensen te ontmoeten. (14.11)",
+          "options": [
+            "om",
+            "voor",
+            "omdat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "om … te.",
+            "en": "om."
+          }
+        },
+        {
+          "q": "Mijn Nederlands is ___ niet perfect. (yet)",
+          "options": [
+            "nog",
+            "al",
+            "pas"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "nog niet = not yet.",
+            "en": "nog."
+          }
+        },
+        {
+          "q": "Gratis Nederlands oefenen kan in … (16.6)",
+          "options": [
+            "een taalcafé",
+            "de kantine van de bank"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "taalcafé.",
+            "en": "language café."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say you'd like to volunteer.",
+          "nl": "Ik wil graag vrijwilligerswerk doen."
+        },
+        {
+          "prompt": "Say when you're available.",
+          "nl": "Ik ben op zaterdag beschikbaar."
+        },
+        {
+          "prompt": "Ask how much the membership fee is.",
+          "nl": "Hoeveel is de contributie?"
+        }
+      ]
+    }
+  ]
+}

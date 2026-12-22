@@ -1,0 +1,416 @@
+{
+  "id": "t18-13",
+  "number": "18.13",
+  "nl": "Luisteren: het nieuws in makkelijke taal",
+  "en": "Listening: news in easy Dutch — and the big A2 review",
+  "goals": [
+    "Catch the main facts of short news items: who, what, where, when",
+    "Review Thema 18",
+    "Get ready for the A2 exam"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "het nieuws",
+          "en": "the news",
+          "say": "ut NEEWS"
+        },
+        {
+          "nl": "het bericht",
+          "en": "the news item · message",
+          "say": "ut buh-RIKHT"
+        },
+        {
+          "nl": "volgens",
+          "en": "according to",
+          "say": "VOL-khuns"
+        },
+        {
+          "nl": "de inwoner",
+          "en": "the resident",
+          "say": "duh IN-woh-nur"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "the study · investigation",
+          "say": "ut ON-dur-zook"
+        },
+        {
+          "nl": "stijgen",
+          "en": "to rise",
+          "say": "STEI-khuh"
+        },
+        {
+          "nl": "dalen",
+          "en": "to drop",
+          "say": "DAH-luh"
+        },
+        {
+          "nl": "het procent",
+          "en": "the percent",
+          "say": "ut proh-SENT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Nieuws in makkelijke taal",
+      "en": "News in easy language",
+      "paragraphs": [
+        "Practice tip: there's news in simple Dutch, for example the NOS Jeugdjournaal (for kids, but great for learners) and news sites in 'makkelijk Nederlands'. Listen for the 5 W's: wie, wat, waar, wanneer, waarom.",
+        "News uses the perfect tense for what happened (De gemeente heeft besloten …) and numbers with procent: 10 procent (10%). Words like volgens (according to) tell you who says it.",
+        "The news items below are made up for practice."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Het nieuws van vandaag",
+      "en": "Today's news",
+      "lines": [
+        {
+          "who": "nieuwslezer",
+          "nl": "In Utrecht is gisteren een nieuwe fietsenstalling geopend. Er is plek voor 3000 fietsen. Parkeren is de eerste 24 uur gratis.",
+          "en": "Yesterday a new bike parking garage opened in Utrecht. There's room for 3,000 bikes. Parking is free for the first 24 hours."
+        },
+        {
+          "who": "nieuwslezer",
+          "nl": "Steeds meer mensen doen vrijwilligerswerk. Volgens een onderzoek is het aantal vrijwilligers met 5 procent gestegen.",
+          "en": "More and more people are volunteering. According to a study, the number of volunteers rose by 5 percent."
+        },
+        {
+          "who": "nieuwslezer",
+          "nl": "Op 17 maart zijn er verkiezingen voor de provincie en het waterschap. De gemeente stuurt de stempassen voor 3 maart.",
+          "en": "On March 17 there are elections for the province and the water board. The municipality sends the voting passes before March 3."
+        },
+        {
+          "who": "nieuwslezer",
+          "nl": "En dan het weer: morgen is het droog met af en toe zon. Het wordt 6 graden. In het weekend gaat het regenen.",
+          "en": "And now the weather: tomorrow it'll be dry with some sun. It'll be 6 degrees. At the weekend it's going to rain."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "De nieuwe fietsenstalling is in Utrecht.",
+          "a": true,
+          "en": "The new bike parking is in Utrecht.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Parkeren in de stalling is altijd gratis.",
+          "a": false,
+          "en": "Parking there is always free.",
+          "why": {
+            "nl": "Nee, de eerste 24 uur.",
+            "en": "No, the first 24 hours."
+          }
+        },
+        {
+          "q": "Het aantal vrijwilligers is gedaald.",
+          "a": false,
+          "en": "The number of volunteers dropped.",
+          "why": {
+            "nl": "Nee, met 5 procent gestegen.",
+            "en": "No, rose by 5 percent."
+          }
+        },
+        {
+          "q": "De stempassen komen voor 3 maart.",
+          "a": true,
+          "en": "The voting passes arrive before March 3.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Morgen gaat het regenen.",
+          "a": false,
+          "en": "Tomorrow it's going to rain.",
+          "why": {
+            "nl": "Nee, morgen droog; in het weekend regen.",
+            "en": "No, dry tomorrow; rain at the weekend."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "listen",
+      "title": "Wat hoor je?",
+      "en": "What do you hear?",
+      "instruction": "Tap the speaker, then choose what you hear.",
+      "items": [
+        {
+          "audio": "Er is plek voor 3000 fietsen.",
+          "options": [
+            "Er is plek voor 3000 fietsen.",
+            "Er is plek voor 300 fietsen.",
+            "Er is geen plek voor fietsen."
+          ],
+          "a": 0
+        },
+        {
+          "audio": "met 5 procent gestegen",
+          "options": [
+            "met 5 procent gestegen",
+            "met 15 procent gedaald",
+            "met 5 procent gedaald"
+          ],
+          "a": 0
+        },
+        {
+          "audio": "In het weekend gaat het regenen.",
+          "options": [
+            "In het weekend gaat het regenen.",
+            "In het weekend wordt het warm.",
+            "Morgen gaat het regenen."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling Thema 18",
+      "en": "Review of Theme 18",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Je feliciteert op een verjaardag ook … (18.1)",
+          "options": [
+            "de familie",
+            "niemand"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Gefeliciteerd met je …!",
+            "en": "The family."
+          }
+        },
+        {
+          "q": "Met Oud en Nieuw 2026 mag je … (18.2)",
+          "options": [
+            "alleen F1-vuurwerk, zoals sterretjes",
+            "al het vuurwerk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Vuurwerkverbod sinds 1 augustus 2026.",
+            "en": "Fireworks ban."
+          }
+        },
+        {
+          "q": "Artikel 1: iedereen in Nederland is … (18.3)",
+          "options": [
+            "gelijk",
+            "vrij van belasting"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gelijk.",
+            "en": "equal."
+          }
+        },
+        {
+          "q": "het huis ___ ik woon (18.4)",
+          "options": [
+            "waar",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "plaats → waar.",
+            "en": "where."
+          }
+        },
+        {
+          "q": "De Eerste Kamer heeft … leden. (18.5)",
+          "options": [
+            "75",
+            "150"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "75.",
+            "en": "75."
+          }
+        },
+        {
+          "q": "Een Amerikaan met verblijfsvergunning mag stemmen voor … (18.6)",
+          "options": [
+            "het waterschap",
+            "de Tweede Kamer"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "waterschap.",
+            "en": "water board."
+          }
+        },
+        {
+          "q": "Ik heb ___ tijd. (18.7)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "Wat betaal je aan een vereniging? (18.8)",
+          "options": [
+            "contributie",
+            "toeslag"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "contributie.",
+            "en": "fee."
+          }
+        },
+        {
+          "q": "Ik ben het met je … (18.9)",
+          "options": [
+            "eens",
+            "eerlijk"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "eens.",
+            "en": "agree."
+          }
+        },
+        {
+          "q": "Een klacht eindig je met … (18.10)",
+          "options": [
+            "Met vriendelijke groet",
+            "Doei"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "formeel.",
+            "en": "formal."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Herhaling A2",
+      "en": "A2 review — get ready for the exam",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Morgen ___ ik naar Groningen. (11.2)",
+          "options": [
+            "ga",
+            "gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "ik ga.",
+            "en": "ga."
+          }
+        },
+        {
+          "q": "Ik ___ gisteren de dokter gebeld. (perfectum)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hebben.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "Ik ___ vroeger in Tennessee. (15.5)",
+          "options": [
+            "woonde",
+            "woonte"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "'t kofschip: n → -de.",
+            "en": "woonde."
+          }
+        },
+        {
+          "q": "Ik blijf thuis, ___ ik ziek ben. (16.5)",
+          "options": [
+            "omdat",
+            "want"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "omdat + werkwoord achteraan.",
+            "en": "omdat."
+          }
+        },
+        {
+          "q": "Ik fiets ___ dan mijn zus. (17.4)",
+          "options": [
+            "sneller",
+            "snelst"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "sneller."
+          }
+        },
+        {
+          "q": "Je checkt in en uit met … (17.1)",
+          "options": [
+            "dezelfde pas",
+            "een kaartje van papier"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dezelfde.",
+            "en": "same card."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Tell a short news item from your week.",
+          "nl": "Deze week heb ik …"
+        },
+        {
+          "prompt": "Say what you think of the news.",
+          "nl": "Ik vind dat …"
+        },
+        {
+          "prompt": "Say you're ready for the A2 exam.",
+          "nl": "Ik ben klaar voor het examen A2!"
+        }
+      ]
+    }
+  ]
+}

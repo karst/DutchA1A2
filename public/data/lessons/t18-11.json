@@ -1,0 +1,475 @@
+{
+  "id": "t18-11",
+  "number": "18.11",
+  "nl": "Alle zinnen op een rij",
+  "en": "A2 grammar review: word order in all kinds of sentences",
+  "goals": [
+    "Review the verb positions of A2: main clause, inversion, question, two verbs, clauses",
+    "Choose the right linking word",
+    "Build longer sentences yourself"
+  ],
+  "sections": [
+    {
+      "type": "info",
+      "title": "Waar staat het werkwoord? Het overzicht",
+      "en": "Where's the verb? The overview",
+      "paragraphs": [
+        "The big three: 1) main clause: the conjugated verb is in position 2. 2) A second verb (infinitive or participle) goes to the end. 3) In a subclause (dat, omdat, als, die …) ALL verbs go to the end.",
+        "When the subclause comes first, the main clause starts with the verb: Als ik tijd heb, kom ik. (verb – comma – verb).",
+        "Negation (18.7): niet usually at the end, but before the second verb, an adjective or a preposition."
+      ],
+      "table": [
+        [
+          "soort zin",
+          "voorbeeld",
+          "les"
+        ],
+        [
+          "gewone zin",
+          "Ik werk morgen in Utrecht.",
+          "11.2"
+        ],
+        [
+          "inversie (iets anders eerst)",
+          "Morgen werk ik in Utrecht.",
+          "11.2"
+        ],
+        [
+          "vraag",
+          "Werk jij morgen? / Waar werk jij morgen?",
+          ""
+        ],
+        [
+          "twee werkwoorden",
+          "Ik wil morgen werken. Ik heb gisteren gewerkt.",
+          "11.5, 16.12"
+        ],
+        [
+          "scheidbaar",
+          "Ik bel je morgen op. Ik wil je morgen opbellen.",
+          "11.3"
+        ],
+        [
+          "en, maar, want, of, dus",
+          "Ik werk, want ik heb geld nodig.",
+          "14.6"
+        ],
+        [
+          "dat, of, omdat, als, wanneer",
+          "… omdat ik geld nodig heb.",
+          "14.8, 16.5"
+        ],
+        [
+          "die/dat/waar (betrekkelijk)",
+          "de stad waar ik werk",
+          "18.4"
+        ],
+        [
+          "om … te",
+          "Ik werk om geld te verdienen.",
+          "14.11"
+        ],
+        [
+          "bijzin eerst",
+          "Als het regent, neem ik de bus.",
+          "14.8"
+        ]
+      ],
+      "tableNl": true
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welke zin is goed?",
+      "en": "Which sentence is right?",
+      "items": [
+        {
+          "options": [
+            "Morgen ga ik naar Groningen.",
+            "Morgen ik ga naar Groningen."
+          ],
+          "a": 0,
+          "en": "Tomorrow I'm going to Groningen.",
+          "why": {
+            "nl": "Inversie.",
+            "en": "Inversion."
+          }
+        },
+        {
+          "options": [
+            "Ik blijf thuis, omdat ik ziek ben.",
+            "Ik blijf thuis, omdat ik ben ziek."
+          ],
+          "a": 0,
+          "en": "I'm staying home because I'm sick.",
+          "why": {
+            "nl": "omdat → werkwoord achteraan.",
+            "en": "Verb at end."
+          }
+        },
+        {
+          "options": [
+            "Als het mooi weer is, gaan we naar het strand.",
+            "Als het mooi weer is, we gaan naar het strand."
+          ],
+          "a": 0,
+          "en": "If the weather's nice, we'll go to the beach.",
+          "why": {
+            "nl": "Bijzin eerst → werkwoord, werkwoord.",
+            "en": "Verb, comma, verb."
+          }
+        },
+        {
+          "options": [
+            "Ik heb gisteren mijn moeder opgebeld.",
+            "Ik heb gisteren opgebeld mijn moeder."
+          ],
+          "a": 0,
+          "en": "I called my mother yesterday.",
+          "why": {
+            "nl": "Voltooid deelwoord achteraan.",
+            "en": "Participle at end."
+          }
+        },
+        {
+          "options": [
+            "Dat is de collega die mij heeft geholpen.",
+            "Dat is de collega die heeft mij geholpen."
+          ],
+          "a": 0,
+          "en": "That's the colleague who helped me.",
+          "why": {
+            "nl": "Bijzin: werkwoorden achteraan.",
+            "en": "Verbs at end."
+          }
+        },
+        {
+          "options": [
+            "Ik spaar om een fiets te kopen.",
+            "Ik spaar om te kopen een fiets."
+          ],
+          "a": 0,
+          "en": "I'm saving to buy a bike.",
+          "why": {
+            "nl": "om … te + infinitief achteraan.",
+            "en": "om … te + verb at end."
+          }
+        },
+        {
+          "options": [
+            "Ik denk dat ik morgen niet kan komen.",
+            "Ik denk dat ik kan morgen niet komen."
+          ],
+          "a": 0,
+          "en": "I think I can't come tomorrow.",
+          "why": {
+            "nl": "dat → werkwoorden achteraan.",
+            "en": "Verbs at end."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Welk woord past?",
+      "en": "Which word fits?",
+      "items": [
+        {
+          "q": "Ik neem een paraplu mee, ___ het gaat regenen.",
+          "options": [
+            "want",
+            "omdat het",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "want + gewone volgorde.",
+            "en": "want."
+          }
+        },
+        {
+          "q": "Ik weet niet ___ de winkel open is.",
+          "options": [
+            "of",
+            "want",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "of = whether.",
+            "en": "of."
+          }
+        },
+        {
+          "q": "Het meisje ___ daar fietst, is mijn nichtje.",
+          "options": [
+            "dat",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "het meisje → dat.",
+            "en": "het-word."
+          }
+        },
+        {
+          "q": "___ ik klaar ben met werken, bel ik je.",
+          "options": [
+            "Als",
+            "Want",
+            "Dus"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Als + bijzin.",
+            "en": "als."
+          }
+        },
+        {
+          "q": "Het regent, ___ ik neem de bus.",
+          "options": [
+            "dus",
+            "omdat",
+            "als"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dus + gewone volgorde.",
+            "en": "dus."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "order",
+      "title": "Zinsbouw",
+      "en": "Word order",
+      "instruction": "Tap the words in the right order.",
+      "items": [
+        {
+          "words": [
+            "als",
+            "ik",
+            "tijd",
+            "heb",
+            "kom",
+            "ik",
+            "langs"
+          ],
+          "a": [
+            "Als ik tijd heb kom ik langs."
+          ],
+          "en": "If I have time, I'll drop by."
+        },
+        {
+          "words": [
+            "ik",
+            "denk",
+            "dat",
+            "het",
+            "morgen",
+            "gaat",
+            "regenen"
+          ],
+          "a": [
+            "Ik denk dat het morgen gaat regenen."
+          ],
+          "en": "I think it's going to rain tomorrow."
+        },
+        {
+          "words": [
+            "gisteren",
+            "heb",
+            "ik",
+            "de",
+            "hele",
+            "dag",
+            "gewerkt"
+          ],
+          "a": [
+            "Gisteren heb ik de hele dag gewerkt."
+          ],
+          "en": "Yesterday I worked all day."
+        },
+        {
+          "words": [
+            "de",
+            "fiets",
+            "die",
+            "ik",
+            "heb",
+            "gekocht",
+            "is",
+            "blauw"
+          ],
+          "a": [
+            "De fiets die ik heb gekocht is blauw.",
+            "De fiets die ik gekocht heb is blauw."
+          ],
+          "en": "The bike I bought is blue."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "conjugate",
+      "title": "Vervoegen",
+      "en": "Conjugate",
+      "instruction": "Type the right form of the verb.",
+      "items": [
+        {
+          "q": "Gisteren ___ ik naar de markt. (gaan, verleden tijd)",
+          "verb": "gaan",
+          "a": [
+            "ging"
+          ],
+          "en": "Yesterday I went to the market.",
+          "why": {
+            "nl": "gaan → ging (15.8).",
+            "en": "Irregular past."
+          }
+        },
+        {
+          "q": "Wij ___ vorig jaar in Utrecht. (wonen, verleden tijd)",
+          "verb": "wonen",
+          "a": [
+            "woonden"
+          ],
+          "en": "Last year we lived in Utrecht.",
+          "why": {
+            "nl": "wonen → woonden (15.5).",
+            "en": "Regular past, plural."
+          }
+        },
+        {
+          "q": "Ik heb de film al ___. (zien)",
+          "verb": "zien",
+          "a": [
+            "gezien"
+          ],
+          "en": "I've already seen the film.",
+          "why": {
+            "nl": "zien → gezien.",
+            "en": "Participle."
+          }
+        },
+        {
+          "q": "Ze is gisteren naar huis ___. (fietsen)",
+          "verb": "fietsen",
+          "a": [
+            "gefietst"
+          ],
+          "en": "She biked home yesterday.",
+          "why": {
+            "nl": "fietsen → gefietst ('t kofschip).",
+            "en": "Participle with -t."
+          }
+        },
+        {
+          "q": "___ je me morgen helpen? (kunnen, jij)",
+          "verb": "kunnen",
+          "a": [
+            "Kun"
+          ],
+          "en": "Can you help me tomorrow?",
+          "why": {
+            "nl": "Kun je …? (inversie: geen -t).",
+            "en": "No -t with je after the verb."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "geen of niet: Ik heb ___ zin. (18.7)",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "geen.",
+            "en": "geen."
+          }
+        },
+        {
+          "q": "Ik vind ___ het te duur is. (18.9)",
+          "options": [
+            "dat",
+            "of"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "dat.",
+            "en": "dat."
+          }
+        },
+        {
+          "q": "Amsterdam is ___ dan Assen. (17.4)",
+          "options": [
+            "groter",
+            "grootst",
+            "zo groot"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "-er + dan.",
+            "en": "groter."
+          }
+        },
+        {
+          "q": "Morgen ___ het regenen. (17.7)",
+          "options": [
+            "gaat",
+            "zal gaan"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "gaan + infinitief.",
+            "en": "gaat."
+          }
+        },
+        {
+          "q": "Een klacht begin je met … (18.10)",
+          "options": [
+            "Geachte heer, mevrouw,",
+            "Hoi"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "formeel.",
+            "en": "formal."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say what you'll do if the weather is nice.",
+          "nl": "Als het mooi weer is, …"
+        },
+        {
+          "prompt": "Say why you're learning Dutch with omdat.",
+          "nl": "Ik leer Nederlands omdat …"
+        },
+        {
+          "prompt": "Describe someone with die.",
+          "nl": "… is iemand die …"
+        }
+      ]
+    }
+  ]
+}

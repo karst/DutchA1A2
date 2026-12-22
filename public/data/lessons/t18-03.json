@@ -1,0 +1,338 @@
+{
+  "id": "t18-03",
+  "number": "18.3",
+  "nl": "Iedereen is gelijk",
+  "en": "Equality: Article 1 of the Constitution",
+  "goals": [
+    "Understand Article 1 of the Dutch Constitution in simple words",
+    "Know some basic rights: religion, opinion, love and marriage",
+    "Say where you can report discrimination"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "gelijk",
+          "en": "equal",
+          "say": "khuh-LEIK"
+        },
+        {
+          "nl": "de Grondwet",
+          "en": "the Constitution",
+          "say": "duh KHRONT-wet"
+        },
+        {
+          "nl": "het recht",
+          "en": "the right",
+          "say": "ut REKHT"
+        },
+        {
+          "nl": "discriminatie",
+          "en": "discrimination",
+          "say": "dis-kree-mee-NAH-tsee"
+        },
+        {
+          "nl": "het geloof",
+          "en": "the religion · faith",
+          "say": "ut khuh-LOHF"
+        },
+        {
+          "nl": "de man en de vrouw",
+          "en": "men and women",
+          "say": "duh MAHN en duh VROW"
+        },
+        {
+          "nl": "trouwen",
+          "en": "to get married",
+          "say": "TROW-uh"
+        },
+        {
+          "nl": "vrij",
+          "en": "free",
+          "say": "VREI"
+        },
+        {
+          "nl": "melden",
+          "en": "to report",
+          "say": "MEL-duh"
+        },
+        {
+          "nl": "respecteren",
+          "en": "to respect",
+          "say": "res-pek-TAY-ruh"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Artikel 1 van de Grondwet",
+      "en": "Article 1 of the Constitution",
+      "paragraphs": [
+        "The Grondwet is the most important law of the Netherlands. Article 1 (text since 2023): 'Allen die zich in Nederland bevinden, worden in gelijke gevallen gelijk behandeld. Discriminatie wegens godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, handicap, seksuele gerichtheid of op welke grond dan ook, is niet toegestaan.'",
+        "In simple Dutch: Iedereen in Nederland is gelijk. Je mag niemand slechter behandelen om zijn geloof, mening, huidskleur, man of vrouw zijn, handicap of wie je liefhebt. In English: everyone in the Netherlands is treated equally in equal cases; discrimination on any ground is not allowed. 'Allen die zich in Nederland bevinden' = everyone who is in the Netherlands — so you too, from day one.",
+        "Other basic rights in the Grondwet: freedom of religion (you may believe what you want, or nothing), freedom of expression (you may say your opinion — but not threaten or discriminate), and the right to privacy.",
+        "Men and women have the same rights: at work, at school, in marriage. Two men or two women can marry; the Netherlands was the first country in the world where that was possible (2001).",
+        "Discriminated against? You can report it at an anti-discrimination service (antidiscriminatievoorziening) in your region or at discriminatie.nl, or at the police if it's a crime. At work: see 14.10."
+      ],
+      "examples": [
+        {
+          "nl": "Iedereen is gelijk.",
+          "en": "Everyone is equal."
+        },
+        {
+          "nl": "Je mag zeggen wat je denkt.",
+          "en": "You may say what you think."
+        },
+        {
+          "nl": "Discriminatie is verboden.",
+          "en": "Discrimination is forbidden."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een gesprek bij de koffie",
+      "en": "A conversation over coffee",
+      "lines": [
+        {
+          "who": "Priya",
+          "nl": "In de Grondwet staat dat iedereen gelijk is, toch?",
+          "en": "The Constitution says that everyone is equal, right?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Ja, dat is artikel 1. In Amerika staat het in de Declaration of Independence: 'all men are created equal'.",
+          "en": "Yes, that's Article 1. In America it's in the Declaration of Independence: 'all men are created equal'."
+        },
+        {
+          "who": "Priya",
+          "nl": "En hier mag je trouwen met wie je wilt.",
+          "en": "And here you may marry whoever you want."
+        },
+        {
+          "who": "Taylor",
+          "nl": "Klopt. Mijn collega is getrouwd met een man. Niemand vindt dat raar.",
+          "en": "Right. My colleague is married to a man. Nobody thinks that's strange."
+        },
+        {
+          "who": "Priya",
+          "nl": "En als iemand je discrimineert?",
+          "en": "And if someone discriminates against you?"
+        },
+        {
+          "who": "Taylor",
+          "nl": "Dan kun je het melden. Bij de politie of bij discriminatie.nl.",
+          "en": "Then you can report it. To the police or at discriminatie.nl."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Artikel 1 geldt alleen voor Nederlanders.",
+          "a": false,
+          "en": "Article 1 only applies to Dutch citizens.",
+          "why": {
+            "nl": "Nee: voor iedereen die in Nederland is.",
+            "en": "No: for everyone who is in the Netherlands."
+          }
+        },
+        {
+          "q": "Je mag in Nederland geloven wat je wilt.",
+          "a": true,
+          "en": "In the Netherlands you may believe what you want.",
+          "why": {
+            "nl": "Ja, vrijheid van godsdienst.",
+            "en": "Yes, freedom of religion."
+          }
+        },
+        {
+          "q": "Twee vrouwen mogen in Nederland trouwen.",
+          "a": true,
+          "en": "Two women may marry in the Netherlands.",
+          "why": {
+            "nl": "Ja, sinds 2001.",
+            "en": "Yes, since 2001."
+          }
+        },
+        {
+          "q": "Met vrijheid van meningsuiting mag je iemand bedreigen.",
+          "a": false,
+          "en": "Freedom of expression lets you threaten someone.",
+          "why": {
+            "nl": "Nee, bedreigen en discrimineren mogen niet.",
+            "en": "No, threatening and discriminating aren't allowed."
+          }
+        },
+        {
+          "q": "Mannen en vrouwen hebben dezelfde rechten.",
+          "a": true,
+          "en": "Men and women have the same rights.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat klopt?",
+      "en": "What's right?",
+      "items": [
+        {
+          "q": "Een huisbaas wil geen huurder 'met een buitenlandse naam'. Dat is …",
+          "options": [
+            "discriminatie, en verboden",
+            "normaal",
+            "een vrije keuze"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Verboden: artikel 1.",
+            "en": "Forbidden."
+          }
+        },
+        {
+          "q": "Waar kun je discriminatie melden?",
+          "options": [
+            "bij een antidiscriminatievoorziening of de politie",
+            "bij de bakker",
+            "nergens"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Melden kan.",
+            "en": "You can report it."
+          }
+        },
+        {
+          "q": "'Allen die zich in Nederland bevinden' betekent:",
+          "options": [
+            "iedereen die in Nederland is",
+            "alleen Nederlanders",
+            "alleen mensen met een paspoort"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "iedereen.",
+            "en": "everyone."
+          }
+        },
+        {
+          "q": "Wat is het belangrijkste Nederlandse wetboek?",
+          "options": [
+            "de Grondwet",
+            "de cao",
+            "het huurcontract"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de Grondwet.",
+            "en": "the Constitution."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "In de Grondwet staat ___ iedereen gelijk is. (16.5)",
+          "options": [
+            "dat",
+            "of",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "staat dat + bijzin.",
+            "en": "dat."
+          }
+        },
+        {
+          "q": "Mijn collega ___ met een man getrouwd. (perfectum met zijn)",
+          "options": [
+            "is",
+            "heeft"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "trouwen → is getrouwd.",
+            "en": "is."
+          }
+        },
+        {
+          "q": "Als iemand je discrimineert, ___ je het melden. (14.8)",
+          "options": [
+            "kun",
+            "kunt je",
+            "je kunt"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Als …, kun je … (inversie).",
+            "en": "kun je."
+          }
+        },
+        {
+          "q": "Bij discriminatie op het werk: zie … (14.10)",
+          "options": [
+            "Discriminatie op het werk",
+            "Vacatures lezen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "14.10.",
+            "en": "14.10."
+          }
+        },
+        {
+          "q": "Wat is NIET waar over Koningsdag? (18.2)",
+          "options": [
+            "Het is altijd op 30 april",
+            "Mensen dragen oranje",
+            "Er zijn vrijmarkten"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "27 april (26 als 27 op zondag valt).",
+            "en": "April 27."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Say in simple Dutch what Article 1 means.",
+          "nl": "Iedereen in Nederland is gelijk."
+        },
+        {
+          "prompt": "Say discrimination is forbidden.",
+          "nl": "Discriminatie is verboden."
+        },
+        {
+          "prompt": "Say where you can report it.",
+          "nl": "Je kunt het melden bij de politie."
+        }
+      ]
+    }
+  ]
+}

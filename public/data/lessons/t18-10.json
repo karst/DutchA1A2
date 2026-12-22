@@ -1,0 +1,327 @@
+{
+  "id": "t18-10",
+  "number": "18.10",
+  "nl": "Ik wil een klacht indienen",
+  "en": "Making a polite complaint by email or phone",
+  "goals": [
+    "Write a short, polite complaint email",
+    "Say what's wrong, what you want and by when",
+    "Use formal language with u"
+  ],
+  "sections": [
+    {
+      "type": "vocab",
+      "title": "Woorden",
+      "en": "Words",
+      "items": [
+        {
+          "nl": "de klacht",
+          "en": "the complaint",
+          "say": "duh KLAHKHT"
+        },
+        {
+          "nl": "klagen",
+          "en": "to complain",
+          "say": "KLAH-khuh"
+        },
+        {
+          "nl": "kapot",
+          "en": "broken",
+          "say": "kah-POT"
+        },
+        {
+          "nl": "bestellen",
+          "en": "to order",
+          "say": "buh-STEL-luh"
+        },
+        {
+          "nl": "terugsturen",
+          "en": "to send back",
+          "say": "tuh-RUKH-stuu-ruh"
+        },
+        {
+          "nl": "het geld terug",
+          "en": "a refund",
+          "say": "ut KHELT tuh-RUKH"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "the solution",
+          "say": "duh OP-los-sing"
+        },
+        {
+          "nl": "het ordernummer",
+          "en": "the order number",
+          "say": "ut OR-dur-num-mur"
+        },
+        {
+          "nl": "zo snel mogelijk",
+          "en": "as soon as possible",
+          "say": "zoh SNEL MOH-khuh-luhk"
+        },
+        {
+          "nl": "met vriendelijke groet",
+          "en": "kind regards",
+          "say": "met VREEN-duh-luh-kuh KHROOT"
+        }
+      ]
+    },
+    {
+      "type": "info",
+      "title": "Een goede klacht",
+      "en": "A good complaint",
+      "paragraphs": [
+        "Stay polite and short. A complaint email has four parts: 1) what you bought or what happened (with date and order number), 2) what's wrong, 3) what you want (repair, a new one, your money back), 4) by when. Use u and end with 'Met vriendelijke groet'.",
+        "Useful phrases: Op 3 december heb ik … besteld. · Helaas is … kapot. · Ik wil graag mijn geld terug. · Kunt u dit binnen een week oplossen? · Ik hoor graag van u.",
+        "Buying online or by phone from a business: you usually have 14 days to change your mind (bedenktijd), and a product must work as promised. Keep your receipt or order email.",
+        "Not solved? Many shops and landlords have a complaints procedure. For problems with your rent or repairs, tenants can also go to the Huurcommissie.",
+        "On the phone: 'Goedemorgen, u spreekt met Taylor Brooks. Ik bel over een bestelling.' Write down the name of the person and the date."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Een klacht per e-mail",
+      "en": "A complaint by email",
+      "lines": [
+        {
+          "who": "e-mail",
+          "nl": "Onderwerp: Klacht over bestelling 48213",
+          "en": "Subject: Complaint about order 48213"
+        },
+        {
+          "who": "e-mail",
+          "nl": "Geachte heer, mevrouw,",
+          "en": "Dear Sir or Madam,"
+        },
+        {
+          "who": "e-mail",
+          "nl": "Op 3 december heb ik bij u een waterkoker besteld (ordernummer 48213). Ik heb hem op 6 december ontvangen.",
+          "en": "On December 3 I ordered a kettle from you (order number 48213). I received it on December 6."
+        },
+        {
+          "who": "e-mail",
+          "nl": "Helaas werkt de waterkoker niet. Het lampje gaat niet aan en het water wordt niet warm.",
+          "en": "Unfortunately the kettle doesn't work. The light doesn't come on and the water doesn't get hot."
+        },
+        {
+          "who": "e-mail",
+          "nl": "Ik wil graag een nieuwe waterkoker, of mijn geld terug. Kunt u mij binnen een week laten weten wat de oplossing is?",
+          "en": "I'd like a new kettle or my money back. Could you let me know the solution within a week?"
+        },
+        {
+          "who": "e-mail",
+          "nl": "Met vriendelijke groet, Taylor Brooks",
+          "en": "Kind regards, Taylor Brooks"
+        }
+      ],
+      "instruction": "Made-up shop and order number."
+    },
+    {
+      "type": "exercise",
+      "kind": "truefalse",
+      "title": "Waar of niet waar?",
+      "en": "True or not true?",
+      "items": [
+        {
+          "q": "Taylor heeft de waterkoker op 6 december besteld.",
+          "a": false,
+          "en": "Taylor ordered the kettle on December 6.",
+          "why": {
+            "nl": "Nee, op 3 december besteld, op 6 december ontvangen.",
+            "en": "No, ordered Dec 3, received Dec 6."
+          }
+        },
+        {
+          "q": "Het water wordt niet warm.",
+          "a": true,
+          "en": "The water doesn't get hot.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor wil een nieuwe waterkoker of het geld terug.",
+          "a": true,
+          "en": "Taylor wants a new kettle or a refund.",
+          "why": {
+            "nl": "Ja.",
+            "en": "Yes."
+          }
+        },
+        {
+          "q": "Taylor schrijft informeel, met 'je'.",
+          "a": false,
+          "en": "Taylor writes informally, with je.",
+          "why": {
+            "nl": "Nee, formeel: Geachte heer, mevrouw / u.",
+            "en": "No, formal."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Wat schrijf je?",
+      "en": "What do you write?",
+      "items": [
+        {
+          "q": "Begin van een formele klacht:",
+          "options": [
+            "Geachte heer, mevrouw,",
+            "Hoi!",
+            "Hé jongens,"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "formeel.",
+            "en": "formal."
+          }
+        },
+        {
+          "q": "Je wilt je geld terug:",
+          "options": [
+            "Ik wil graag mijn geld terug.",
+            "Geef geld!",
+            "Geld is kapot."
+          ],
+          "a": 0,
+          "why": {
+            "nl": "beleefd.",
+            "en": "polite."
+          }
+        },
+        {
+          "q": "Einde van de e-mail:",
+          "options": [
+            "Met vriendelijke groet,",
+            "Doei!",
+            "Tot zo!"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "formeel.",
+            "en": "formal."
+          }
+        },
+        {
+          "q": "Hoeveel dagen bedenktijd heb je meestal bij online kopen bij een bedrijf?",
+          "options": [
+            "14",
+            "3",
+            "60"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "14 dagen.",
+            "en": "14 days."
+          }
+        },
+        {
+          "q": "Wat zet je in de e-mail?",
+          "options": [
+            "datum en ordernummer",
+            "je pincode",
+            "je BSN"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Nooit je pincode! (15.7)",
+            "en": "Never your PIN."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "choice",
+      "title": "Weet je het nog?",
+      "en": "Do you remember? — review of earlier lessons",
+      "instruction": "These come from earlier lessons. Can you still do them?",
+      "items": [
+        {
+          "q": "Het lampje gaat ___ aan. (18.7)",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "niet + scheidbaar deel.",
+            "en": "niet."
+          }
+        },
+        {
+          "q": "Op 3 december ___ ik een waterkoker besteld. (perfectum)",
+          "options": [
+            "heb",
+            "ben"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "hebben + besteld.",
+            "en": "heb."
+          }
+        },
+        {
+          "q": "de waterkoker ___ ik heb besteld (18.4)",
+          "options": [
+            "die",
+            "dat"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "de waterkoker → die.",
+            "en": "die."
+          }
+        },
+        {
+          "q": "Kunt u ___ een week antwoorden? (17.10)",
+          "options": [
+            "binnen",
+            "geleden",
+            "sinds"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "binnen = within.",
+            "en": "binnen."
+          }
+        },
+        {
+          "q": "Formeel: ___ u mij helpen? (11.6)",
+          "options": [
+            "Kunt",
+            "Kan je"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Kunt u.",
+            "en": "Kunt u."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "kind": "say",
+      "title": "Praat zelf",
+      "en": "Your turn — say it out loud",
+      "items": [
+        {
+          "prompt": "Start a complaint on the phone.",
+          "nl": "Goedemorgen, ik bel over een bestelling."
+        },
+        {
+          "prompt": "Say what's wrong.",
+          "nl": "Helaas werkt de waterkoker niet."
+        },
+        {
+          "prompt": "Say what you want.",
+          "nl": "Ik wil graag mijn geld terug."
+        }
+      ]
+    }
+  ]
+}

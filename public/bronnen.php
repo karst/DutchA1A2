@@ -92,6 +92,11 @@ page_start('Bronnen · Sources', [
             <span class="body-medium en">For A2 Thema 17: checking in and out with OVpay (the OV-chipkaart stops at the end of 2027), bike lights and the phone ban on a bike, the 12 provinces and their capitals, KNMI weather codes, and Remembrance Day / Liberation Day. Speed limits come from the RVV 1990 (see the theory exam sources).</span>
           </li>
           <li class="card">
+            <b class="title-medium">Rijksoverheid and Parlement.com — living together</b>
+            <span class="body-medium"><a href="https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/officiele-feestdagen" rel="noopener">holidays</a> · <a href="https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk" rel="noopener">fireworks ban</a> · <a href="https://www.rijksoverheid.nl/actueel/nieuws/2023/01/17/non-discriminatiegronden-grondwet-uitgebreid-met-handicap-en-seksuele-gerichtheid" rel="noopener">Article 1</a> · <a href="https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/achttien-jaar-worden/vraag-en-antwoord/verkiezingen/wie-mag-stemmen" rel="noopener">who may vote</a> · <a href="https://www.parlement.com/kiesrecht" rel="noopener">voting rights (Parlement.com)</a> · <a href="https://www.rijksoverheid.nl/onderwerpen/parlement/zetelverdeling-parlement" rel="noopener">parliament</a> · <a href="https://www.rijksoverheid.nl/onderwerpen/bescherming-van-consumenten/vraag-en-antwoord/kopen-op-afstand-wat-is-belangrijk-om-te-weten" rel="noopener">buying online</a></span>
+            <span class="body-medium en">For A2 Thema 18: the official holidays of 2027, the consumer fireworks ban (since August 1, 2026), the text of Article 1 of the Constitution, who may vote in which election (March 17, 2027), the Tweede and Eerste Kamer, and the 14 days you have to change your mind when you buy online.</span>
+          </li>
+          <li class="card">
             <b class="title-medium">Can't Dutch This — A1 course</b>
             <span class="body-medium en">An in-person A1 course (2025). The review track "Herhaling" (H1–H5) goes over the same grammar topics as classes 1–5, with our own sentences and exercises.</span>
           </li>
