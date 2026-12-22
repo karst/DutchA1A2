@@ -104,11 +104,15 @@
     counter.replaceChildren(el("b", { text: `${done} / ${Q.length}` }), en(" beantwoord · answered", "body-medium"));
   };
 
+  // Show answer options in a random order (most lesson items list the right answer first), except fixed pairs
+  // like waar/niet waar and goed/fout. Only the order on screen changes: indexes and checking stay the same.
+  const FIXED_ORDER = ["goed|fout", "waar|niet waar", "ja|nee"];
+  const displayOrder = (options, btns) => FIXED_ORDER.includes(options.map((o) => String(o).toLowerCase()).join("|")) ? btns : shuffle(btns);
   // Option buttons you can change until handing in.
   function optionRow(i, options, cls = "") {
     const btns = options.map((o, j) => el("button", { type: "button", class: `option state-layer ${cls}`, lang: "nl", text: o,
       onclick: () => { if (handedIn) return; answers[i] = j; btns.forEach((b, k) => b.classList.toggle("is-selected", k === j)); paintCount(); } }));
-    return { row: el("div", { class: "options", role: "group" }, btns), btns };
+    return { row: el("div", { class: "options", role: "group" }, displayOrder(options, btns)), btns };
   }
   function markOptions(btns, picked, correct) {
     btns.forEach((b, k) => {

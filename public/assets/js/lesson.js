@@ -375,6 +375,10 @@
     sfx(ok);
   }
 
+  // Show answer options in a random order (most lesson items list the right answer first), except fixed pairs
+  // like waar/niet waar and goed/fout. Only the order on screen changes: indexes and checking stay the same.
+  const FIXED_ORDER = ["goed|fout", "waar|niet waar", "ja|nee"];
+  const displayOrder = (options, btns) => FIXED_ORDER.includes(options.map((o) => String(o).toLowerCase()).join("|")) ? btns : shuffle(btns);
   // Shared: render a list of option buttons for one item.
   function optionRow(options, correct, onPick, cls = "") {
     const btns = options.map((o, i) => el("button", {
@@ -391,7 +395,7 @@
         onPick(ok, i);
       },
     }));
-    return el("div", { class: "options", role: "group" }, btns);
+    return el("div", { class: "options", role: "group" }, displayOrder(options, btns));
   }
 
   // Conjugate: the whole sentence with the answers filled in (also the audio name — keep in sync with layout.php).
