@@ -85,7 +85,8 @@ lessons["t18-01"] = dict(number="18.1", nl="Nederlandse gewoontes", en="Dutch ha
     text("Op de verjaardag van Mirjam", "At Mirjam's birthday", [
       L("Hoi Mirjam, gefeliciteerd! Hier, een cadeautje.", "Hi Mirjam, happy birthday! Here, a little present.", "Taylor"),
       L("Dank je wel! Kom binnen. Ga lekker zitten.", "Thank you! Come in. Have a seat.", "Mirjam"),
-      L("Hallo, ik ben Taylor. Gefeliciteerd met je dochter!", "Hello, I'm Taylor. Congratulations on your daughter's birthday!", "Taylor"),
+      L("Mam, dit is Taylor. Die woont hier in de straat.", "Mom, this is Taylor. They live on this street.", "Mirjam"),
+      L("Hallo! Gefeliciteerd met je dochter!", "Hello! Congratulations on your daughter's birthday!", "Taylor"),
       L("Dank je. Zeg, jij komt uit Amerika, toch? Waarom woon je hier? Het weer is toch veel beter daar?", "Thanks. Say, you're from America, right? Why do you live here? The weather is much better there, isn't it?", "moeder van Mirjam"),
       L("Haha, dat klopt! Maar ik vind de fietsen en de mensen hier leuk. Ook als ze heel direct zijn.", "Haha, that's true! But I like the bikes and the people here. Even when they're very direct.", "Taylor"),
       L("Ha, goed gezegd! Wil je koffie en een stukje taart?", "Ha, well said! Would you like coffee and a piece of cake?", "moeder van Mirjam"),
@@ -165,6 +166,13 @@ lessons["t18-03"] = dict(number="18.3", nl="Iedereen is gelijk", en="Equality: A
       "Men and women have the same rights: at work, at school, in marriage. Two men or two women can marry; the Netherlands was the first country in the world where that was possible (2001).",
       "Discriminated against? You can report it at an anti-discrimination service (antidiscriminatievoorziening) in your region or at discriminatie.nl, or at the police if it's a crime. At work: see 14.10."],
       examples=[("Iedereen is gelijk.", "Everyone is equal."), ("Je mag zeggen wat je denkt.", "You may say what you think."), ("Discriminatie is verboden.", "Discrimination is forbidden.")]),
+    info("Hij, zij of die?", "He, she or die? Non-binary pronouns", tableNl=True, table=[
+      ["", "hij / zij", "non-binair"], ["onderwerp", "hij / zij", "die (of hen)"], ["voorwerp", "hem / haar", "hen"], ["bezit", "zijn / haar", "hun (of diens)"]], paragraphs=[
+      "Some people are neither a man nor a woman: they're non-binary (non-binair). In Dutch, many of them use die and hen instead of hij or zij. In 2022 the Taalunie, which sets language policy for the Netherlands, Flanders and Suriname, recognized die/hen/hun and hen/hen/hun for this. Think of English singular 'they'.",
+      "Taylor in our lessons uses die/hen: Dit is Taylor. Die komt uit de VS. Ik heb hen gisteren gezien. Dat is hun fiets.",
+      "Careful: die also means 'that/those' (11.9) and 'who' (18.4). The sentence tells you which one it is.",
+      "Not sure what someone uses? Just ask, politely: Welke voornaamwoorden gebruik je? (Which pronouns do you use?) And for yourself: Ik gebruik die/hen. Article 1 says everyone is treated equally, whoever they are."],
+      examples=[("Taylor gebruikt die en hen.", "Taylor uses die and hen."), ("Welke voornaamwoorden gebruik je?", "Which pronouns do you use?"), ("Dat is hun fiets.", "That's their bike.")]),
     text("Een gesprek bij de koffie", "A conversation over coffee", [
       L("In de Grondwet staat dat iedereen gelijk is, toch?", "The Constitution says that everyone is equal, right?", "Priya"),
       L("Ja, dat is artikel 1. In Amerika staat het in de Declaration of Independence: 'all men are created equal'.", "Yes, that's Article 1. In America it's in the Declaration of Independence: 'all men are created equal'.", "Taylor"),
@@ -177,12 +185,15 @@ lessons["t18-03"] = dict(number="18.3", nl="Iedereen is gelijk", en="Equality: A
       TF("Je mag in Nederland geloven wat je wilt.", True, "In the Netherlands you may believe what you want.", "Ja, vrijheid van godsdienst.", "Yes, freedom of religion."),
       TF("Twee vrouwen mogen in Nederland trouwen.", True, "Two women may marry in the Netherlands.", "Ja, sinds 2001.", "Yes, since 2001."),
       TF("Met vrijheid van meningsuiting mag je iemand bedreigen.", False, "Freedom of expression lets you threaten someone.", "Nee, bedreigen en discrimineren mogen niet.", "No, threatening and discriminating aren't allowed."),
-      TF("Mannen en vrouwen hebben dezelfde rechten.", True, "Men and women have the same rights.", "Ja.", "Yes.")]),
+      TF("Mannen en vrouwen hebben dezelfde rechten.", True, "Men and women have the same rights.", "Ja.", "Yes."),
+      TF("Je kunt iemand vragen welke voornaamwoorden die gebruikt.", True, "You can ask someone which pronouns they use.", "Ja, dat is beleefd: Welke voornaamwoorden gebruik je?", "Yes, that's polite.")]),
     choice("Wat klopt?", "What's right?", [
       CH("Een huisbaas wil geen huurder 'met een buitenlandse naam'. Dat is …", ["discriminatie, en verboden", "normaal", "een vrije keuze"], 0, None, ("Verboden: artikel 1.", "Forbidden.")),
       CH("Waar kun je discriminatie melden?", ["bij een antidiscriminatievoorziening of de politie", "bij de bakker", "nergens"], 0, None, ("Melden kan.", "You can report it.")),
       CH("'Allen die zich in Nederland bevinden' betekent:", ["iedereen die in Nederland is", "alleen Nederlanders", "alleen mensen met een paspoort"], 0, None, ("iedereen.", "everyone.")),
-      CH("Wat is het belangrijkste Nederlandse wetboek?", ["de Grondwet", "de cao", "het huurcontract"], 0, None, ("de Grondwet.", "the Constitution."))]),
+      CH("Wat is het belangrijkste Nederlandse wetboek?", ["de Grondwet", "de cao", "het huurcontract"], 0, None, ("de Grondwet.", "the Constitution.")),
+      CH("Taylor gebruikt die/hen. 'Ik heb ___ gisteren gezien.'", ["hen", "die", "hun"], 0, None, ("Voorwerp: hen.", "Object: hen.")),
+      CH("Taylor gebruikt die/hen. 'Dat is ___ fiets.'", ["hun", "hen", "die"], 0, None, ("Bezit: hun (of diens).", "Possessive: hun."))]),
     review([
       CH("In de Grondwet staat ___ iedereen gelijk is. (16.5)", ["dat", "of", "die"], 0, None, ("staat dat + bijzin.", "dat.")),
       CH("Mijn collega ___ met een man getrouwd. (perfectum met zijn)", ["is", "heeft"], 0, None, ("trouwen → is getrouwd.", "is.")),

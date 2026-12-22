@@ -93,6 +93,54 @@
       ]
     },
     {
+      "type": "info",
+      "title": "Hij, zij of die?",
+      "en": "He, she or die? Non-binary pronouns",
+      "paragraphs": [
+        "Some people are neither a man nor a woman: they're non-binary (non-binair). In Dutch, many of them use die and hen instead of hij or zij. In 2022 the Taalunie, which sets language policy for the Netherlands, Flanders and Suriname, recognized die/hen/hun and hen/hen/hun for this. Think of English singular 'they'.",
+        "Taylor in our lessons uses die/hen: Dit is Taylor. Die komt uit de VS. Ik heb hen gisteren gezien. Dat is hun fiets.",
+        "Careful: die also means 'that/those' (11.9) and 'who' (18.4). The sentence tells you which one it is.",
+        "Not sure what someone uses? Just ask, politely: Welke voornaamwoorden gebruik je? (Which pronouns do you use?) And for yourself: Ik gebruik die/hen. Article 1 says everyone is treated equally, whoever they are."
+      ],
+      "table": [
+        [
+          "",
+          "hij / zij",
+          "non-binair"
+        ],
+        [
+          "onderwerp",
+          "hij / zij",
+          "die (of hen)"
+        ],
+        [
+          "voorwerp",
+          "hem / haar",
+          "hen"
+        ],
+        [
+          "bezit",
+          "zijn / haar",
+          "hun (of diens)"
+        ]
+      ],
+      "tableNl": true,
+      "examples": [
+        {
+          "nl": "Taylor gebruikt die en hen.",
+          "en": "Taylor uses die and hen."
+        },
+        {
+          "nl": "Welke voornaamwoorden gebruik je?",
+          "en": "Which pronouns do you use?"
+        },
+        {
+          "nl": "Dat is hun fiets.",
+          "en": "That's their bike."
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "Een gesprek bij de koffie",
       "en": "A conversation over coffee",
@@ -179,6 +227,15 @@
             "nl": "Ja.",
             "en": "Yes."
           }
+        },
+        {
+          "q": "Je kunt iemand vragen welke voornaamwoorden die gebruikt.",
+          "a": true,
+          "en": "You can ask someone which pronouns they use.",
+          "why": {
+            "nl": "Ja, dat is beleefd: Welke voornaamwoorden gebruik je?",
+            "en": "Yes, that's polite."
+          }
         }
       ]
     },
@@ -238,6 +295,32 @@
           "why": {
             "nl": "de Grondwet.",
             "en": "the Constitution."
+          }
+        },
+        {
+          "q": "Taylor gebruikt die/hen. 'Ik heb ___ gisteren gezien.'",
+          "options": [
+            "hen",
+            "die",
+            "hun"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Voorwerp: hen.",
+            "en": "Object: hen."
+          }
+        },
+        {
+          "q": "Taylor gebruikt die/hen. 'Dat is ___ fiets.'",
+          "options": [
+            "hun",
+            "hen",
+            "die"
+          ],
+          "a": 0,
+          "why": {
+            "nl": "Bezit: hun (of diens).",
+            "en": "Possessive: hun."
           }
         }
       ]

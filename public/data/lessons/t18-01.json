@@ -108,9 +108,14 @@
           "en": "Thank you! Come in. Have a seat."
         },
         {
+          "who": "Mirjam",
+          "nl": "Mam, dit is Taylor. Die woont hier in de straat.",
+          "en": "Mom, this is Taylor. They live on this street."
+        },
+        {
           "who": "Taylor",
-          "nl": "Hallo, ik ben Taylor. Gefeliciteerd met je dochter!",
-          "en": "Hello, I'm Taylor. Congratulations on your daughter's birthday!"
+          "nl": "Hallo! Gefeliciteerd met je dochter!",
+          "en": "Hello! Congratulations on your daughter's birthday!"
         },
         {
           "who": "moeder van Mirjam",
