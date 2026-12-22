@@ -434,7 +434,9 @@ function points_meta(): string
     foreach ($themes['themes'] as $t) {
         foreach ($t['lessons'] as $l) {
             if (is_test($l) && !empty($l['ready'])) {
-                $tests[] = ['id' => $l['id'], 'kind' => $l['kind'], 'n' => (int) $l['questions'], 'pass' => (float) $l['pass'], 'w' => test_weight($l['kind']), 'level' => $t['level'] ?? 'A1'];
+                $row = ['id' => $l['id'], 'kind' => $l['kind'], 'n' => (int) $l['questions'], 'pass' => (float) $l['pass'], 'w' => test_weight($l['kind']), 'level' => $t['level'] ?? 'A1'];
+                if (!empty($l['parts'])) $row['parts'] = exam_graded_parts($themes, $l);   // Examen A2: grade = average of its parts
+                $tests[] = $row;
             }
         }
     }
@@ -841,5 +843,111 @@ function test_questions(array $themes, array $test): array
     $questions = [];
     foreach ($qs as $k => $list) { foreach ($list as $q) { $questions[] = $q + ['part' => $part[$k]]; } }
     return ['texts' => $texts, 'questions' => $questions];
+}
+
+/**
+ * Listening clips for an exam: every "listen" item in the covered lessons whose Dutch-voice recording exists.
+ * Cheap when nothing is recorded yet: lessons without an audio folder are skipped before any JSON is read.
+ * @return list<array>
+ */
+function exam_listen_pool(array $themes, array $covers): array
+{
+    static $memo = [];
+    $key = implode(',', $covers);
+    if (isset($memo[$key])) return $memo[$key];
+    $out = [];
+    foreach ($themes['themes'] as $t) {
+        if (!in_array((string) $t['id'], array_map('strval', $covers), true)) continue;
+        foreach ($t['lessons'] as $meta) {
+            if (empty($meta['ready']) || is_test($meta) || !is_dir(AUDIO_DIR . '/' . $meta['id'])) continue;
+            $lesson = load_json('lessons/' . $meta['id'] . '.json');
+            foreach ($lesson['sections'] ?? [] as $sec) {
+                if (($sec['type'] ?? '') !== 'exercise' || ($sec['kind'] ?? '') !== 'listen') continue;
+                foreach ($sec['items'] ?? [] as $it) {
+                    $slug = audio_slug((string) ($it['audio'] ?? ''));
+                    if ($slug === '' || !is_file(AUDIO_DIR . '/' . audio_file($meta['id'], $slug, 'native'))) continue;
+                    $out[] = ['type' => 'listen', 'audio' => '/audio/' . audio_file($meta['id'], $slug, 'native'), 'options' => $it['options'],
+                        'a' => $it['a'], 'heard' => $it['options'][$it['a']] ?? '', 'les' => $meta['number']];
+                }
+            }
+        }
+    }
+    return $memo[$key] = $out;
+}
+
+/** The graded parts of a test with parts (Examen A2) that can be taken right now: [{key, slot, n, pass}]. */
+function exam_graded_parts(array $themes, array $test): array
+{
+    $bank = load_json((string) $test['parts']) ?? ['parts' => []];
+    $out = [];
+    foreach ($bank['parts'] as $p) {
+        if (empty($p['graded'])) continue;
+        if ($p['key'] === 'luisteren' && count(exam_listen_pool($themes, $test['covers'] ?? [])) < (int) $p['n']) continue;
+        $out[] = ['key' => $p['key'], 'slot' => (int) $p['slot'], 'n' => (int) $p['n'], 'pass' => (float) $p['pass']];
+    }
+    return $out;
+}
+
+/** Shuffle the options of a multiple-choice item and move the answer index with them. */
+function shuffle_options(array $q): array
+{
+    $idx = array_keys($q['options']);
+    shuffle($idx);
+    $q['a'] = array_search($q['a'], $idx, true);
+    $q['options'] = array_map(fn($i) => $q['options'][$i], $idx);
+    return $q;
+}
+
+/**
+ * A fresh set for every part of an exam with parts (data file named in themes.json "parts", e.g. examen-a2.json):
+ * Lezen texts until n questions, KNM spread over the themes, Luisteren from recorded lesson clips (or unavailable),
+ * Schrijven the form + 3 tasks, Spreken 8 situations. Answer options are shuffled here.
+ * @return array{parts: list<array>}
+ */
+function exam_parts(array $themes, array $test): array
+{
+    $bank = load_json((string) $test['parts']) ?? ['parts' => []];
+    $parts = [];
+    foreach ($bank['parts'] as $p) {
+        $n = (int) ($p['n'] ?? 0);
+        $part = $p + ['available' => true, 'texts' => [], 'questions' => []];
+        if ($p['key'] === 'lezen') {
+            $texts = $bank['lezen'];
+            shuffle($texts);
+            foreach ($texts as $t) {
+                if (count($part['questions']) >= $n) break;
+                $g = count($part['texts']);
+                $part['texts'][] = ['title' => $t['title'], 'en' => $t['en'], 'kind' => $t['kind'], 'lines' => array_map(fn($l) => ['nl' => $l], $t['lines'])];
+                foreach ($t['questions'] as $q) {
+                    if (count($part['questions']) >= $n) break;
+                    $part['questions'][] = shuffle_options($q) + ['type' => 'mc', 'group' => $g, 'part' => 'lezen'];
+                }
+            }
+        } elseif ($p['key'] === 'knm') {
+            $byTheme = [];
+            foreach ($bank['knm'] as $q) $byTheme[$q['theme']][] = $q;
+            $per = (int) ceil($n / max(1, count($byTheme)));
+            $pick = [];
+            foreach ($byTheme as $qs) { shuffle($qs); $pick = array_merge($pick, array_slice($qs, 0, $per)); }
+            shuffle($pick);
+            foreach (array_slice($pick, 0, $n) as $q) $part['questions'][] = shuffle_options($q) + ['type' => 'mc', 'part' => 'knm'];
+        } elseif ($p['key'] === 'luisteren') {
+            $pool = exam_listen_pool($themes, $test['covers'] ?? []);
+            $part['have'] = count($pool);
+            if (count($pool) < $n) { $part['available'] = false; }
+            else { shuffle($pool); foreach (array_slice($pool, 0, $n) as $q) $part['questions'][] = shuffle_options($q) + ['part' => 'luisteren']; }
+        } elseif ($p['key'] === 'schrijven') {
+            $tasks = $bank['schrijven']['tasks'];
+            shuffle($tasks);
+            $part['form'] = $bank['schrijven']['form'];
+            $part['tasks'] = array_slice($tasks, 0, 3);
+        } elseif ($p['key'] === 'spreken') {
+            $s = $bank['spreken'];
+            shuffle($s);
+            $part['prompts'] = array_slice($s, 0, 8);
+        }
+        $parts[] = $part;
+    }
+    return ['parts' => $parts];
 }
 

@@ -1,0 +1,1837 @@
+{
+  "_readme": "Examen A2 banks, written by tools/build_examen_a2.py. Each visit picks a fresh set: Lezen texts until 25 questions, KNM 5 per theme, Luisteren 25 recorded listening clips from the A2 lessons (part hidden until there are enough), Schrijven the form + 3 tasks, Spreken 8 situations.",
+  "parts": [
+    {
+      "key": "lezen",
+      "slot": 1,
+      "nl": "Lezen",
+      "en": "Reading",
+      "minutes": 65,
+      "n": 25,
+      "pass": 0.72,
+      "graded": true,
+      "intro": "Lees de teksten en kies het goede antwoord. Op het echte examen mag je bij Lezen een papieren woordenboek (Van Dale NT2) gebruiken.",
+      "introEn": "Read the texts and choose the right answer. 25 questions in 65 minutes; a pass needs 18 right."
+    },
+    {
+      "key": "luisteren",
+      "slot": 2,
+      "nl": "Luisteren",
+      "en": "Listening",
+      "minutes": 45,
+      "n": 25,
+      "pass": 0.72,
+      "graded": true,
+      "intro": "Luister en kies wat je hoort. Je kunt elk fragment vaker beluisteren.",
+      "introEn": "Listen and choose what you hear. 25 questions in 45 minutes; a pass needs 18 right. The real exam uses short films."
+    },
+    {
+      "key": "knm",
+      "slot": 3,
+      "nl": "KNM",
+      "en": "Knowledge of Dutch society",
+      "minutes": 45,
+      "n": 40,
+      "pass": 0.7,
+      "graded": true,
+      "intro": "Kennis van de Nederlandse Maatschappij: 40 vragen over werk, wonen, zorg, geschiedenis, instanties, politiek, school en omgangsvormen.",
+      "introEn": "40 questions in 45 minutes; a pass needs 28 right. On the real exam each question comes with a short film; here you read the situation."
+    },
+    {
+      "key": "schrijven",
+      "nl": "Schrijven",
+      "en": "Writing",
+      "minutes": 40,
+      "graded": false,
+      "intro": "Vier opdrachten: een formulier en drie korte teksten. Daarna vergelijk je met een voorbeeld en kijk je jezelf na.",
+      "introEn": "Four tasks in 40 minutes, like the real exam (there it's on paper). Not graded here: compare with the model answer and check yourself."
+    },
+    {
+      "key": "spreken",
+      "nl": "Spreken",
+      "en": "Speaking",
+      "minutes": 35,
+      "graded": false,
+      "intro": "Acht situaties. Zeg je antwoord hardop — je kunt het opnemen en terugluisteren. Daarna zie je een voorbeeldantwoord.",
+      "introEn": "Eight situations in 35 minutes. Speak your answer out loud; you can record and play it back (the recording stays on this page only). Not graded here."
+    }
+  ],
+  "lezen": [
+    {
+      "title": "Een brief van de gemeente",
+      "en": "A letter from the municipality",
+      "kind": "brief",
+      "lines": [
+        "Gemeente Groningen · Afdeling Burgerzaken",
+        "Onderwerp: Uw paspoort is klaar",
+        "Beste mevrouw Brooks,",
+        "Uw nieuwe paspoort is klaar. U kunt het ophalen bij de balie in het Stadhuis. Dat kan alleen op afspraak. Maak een afspraak op onze website of bel 14 050.",
+        "Neem uw oude paspoort mee. Haalt u het paspoort niet binnen drie maanden op? Dan wordt het vernietigd en moet u een nieuw paspoort aanvragen en opnieuw betalen.",
+        "Met vriendelijke groet, Team Burgerzaken"
+      ],
+      "questions": [
+        {
+          "q": "Wat moet mevrouw Brooks doen?",
+          "options": [
+            "een afspraak maken en het paspoort ophalen",
+            "een nieuw paspoort aanvragen",
+            "een pasfoto opsturen"
+          ],
+          "a": 0,
+          "en": "What must Ms. Brooks do?",
+          "why": {
+            "nl": "Het paspoort is klaar; ophalen op afspraak.",
+            "en": "Make an appointment and pick it up."
+          }
+        },
+        {
+          "q": "Wat moet ze meenemen?",
+          "options": [
+            "haar oude paspoort",
+            "een pasfoto",
+            "haar huurcontract"
+          ],
+          "a": 0,
+          "en": "What must she bring?",
+          "why": {
+            "nl": "Neem uw oude paspoort mee.",
+            "en": "Her old passport."
+          }
+        },
+        {
+          "q": "Wat gebeurt er als ze het paspoort na vier maanden wil ophalen?",
+          "options": [
+            "Het paspoort is vernietigd.",
+            "Ze betaalt een boete van €10.",
+            "Ze krijgt het met de post."
+          ],
+          "a": 0,
+          "en": "What happens if she wants to pick it up after four months?",
+          "why": {
+            "nl": "Na drie maanden wordt het vernietigd.",
+            "en": "After three months it's destroyed."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vacature",
+      "en": "Job ad",
+      "kind": "advertentie",
+      "lines": [
+        "Bakkerij Van Dijk zoekt een verkoopmedewerker (m/v/x)",
+        "20–24 uur per week · werken op zaterdag is verplicht",
+        "Wat vragen wij? Je bent vriendelijk, je spreekt Nederlands (niveau A2 is genoeg) en je bent 's ochtends vanaf 6.30 uur beschikbaar.",
+        "Wat bieden wij? Een contract voor een jaar, korting op ons brood en een leuk team.",
+        "Solliciteren? Stuur een korte e-mail met je cv naar werken@bakkerijvandijk.example vóór 15 januari."
+      ],
+      "questions": [
+        {
+          "q": "Hoeveel uur per week is de baan?",
+          "options": [
+            "20 tot 24 uur",
+            "38 uur",
+            "6 tot 8 uur"
+          ],
+          "a": 0,
+          "en": "How many hours a week?",
+          "why": {
+            "nl": "20–24 uur per week.",
+            "en": "20 to 24 hours."
+          }
+        },
+        {
+          "q": "Welke dag moet je altijd werken?",
+          "options": [
+            "zaterdag",
+            "zondag",
+            "maandag"
+          ],
+          "a": 0,
+          "en": "Which day must you always work?",
+          "why": {
+            "nl": "Werken op zaterdag is verplicht.",
+            "en": "Saturday."
+          }
+        },
+        {
+          "q": "Wat is NIET nodig voor deze baan?",
+          "options": [
+            "een rijbewijs",
+            "Nederlands op niveau A2",
+            "vroeg beginnen"
+          ],
+          "a": 0,
+          "en": "What is NOT needed?",
+          "why": {
+            "nl": "Een rijbewijs staat er niet in.",
+            "en": "A driver's license isn't mentioned."
+          }
+        },
+        {
+          "q": "Hoe solliciteer je?",
+          "options": [
+            "met een e-mail en je cv",
+            "langskomen in de winkel",
+            "bellen met de baas"
+          ],
+          "a": 0,
+          "en": "How do you apply?",
+          "why": {
+            "nl": "Stuur een e-mail met je cv.",
+            "en": "Email with your CV."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bericht van school",
+      "en": "Message from school",
+      "kind": "e-mail",
+      "lines": [
+        "Beste ouders en verzorgers van groep 5,",
+        "Volgende week donderdag gaan we met de klas naar de kinderboerderij. We vertrekken om 9.00 uur met de fiets en zijn om 14.30 uur terug op school.",
+        "Wilt u uw kind een lunchpakket en een drinkfles meegeven? Een fietshelm is niet verplicht, maar wel fijn.",
+        "We zoeken nog twee ouders die mee willen fietsen. Kunt u helpen? Stuur dan een berichtje via de schoolapp.",
+        "Groetjes, juf Esther"
+      ],
+      "questions": [
+        {
+          "q": "Hoe gaat de klas naar de kinderboerderij?",
+          "options": [
+            "met de fiets",
+            "met de bus",
+            "lopend"
+          ],
+          "a": 0,
+          "en": "How does the class go?",
+          "why": {
+            "nl": "We vertrekken met de fiets.",
+            "en": "By bike."
+          }
+        },
+        {
+          "q": "Wat moeten de kinderen meenemen?",
+          "options": [
+            "eten en drinken",
+            "geld voor de lunch",
+            "een fietshelm (verplicht)"
+          ],
+          "a": 0,
+          "en": "What must the children bring?",
+          "why": {
+            "nl": "Een lunchpakket en een drinkfles.",
+            "en": "Food and drink."
+          }
+        },
+        {
+          "q": "Wat vraagt juf Esther aan de ouders?",
+          "options": [
+            "of twee ouders mee kunnen fietsen",
+            "of ze geld willen geven",
+            "of ze de kinderen om 9.00 uur ophalen"
+          ],
+          "a": 0,
+          "en": "What does she ask the parents?",
+          "why": {
+            "nl": "Ze zoekt twee ouders die mee willen fietsen.",
+            "en": "Two parents to bike along."
+          }
+        },
+        {
+          "q": "Hoe laat zijn de kinderen terug op school?",
+          "options": [
+            "om half drie",
+            "om twee uur",
+            "om negen uur"
+          ],
+          "a": 0,
+          "en": "What time are they back?",
+          "why": {
+            "nl": "14.30 uur = half drie.",
+            "en": "2:30 p.m."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Briefje in de lift",
+      "en": "Note in the elevator",
+      "kind": "mededeling",
+      "lines": [
+        "Beste bewoners,",
+        "Op dinsdag 12 maart werkt de lift niet van 8.00 tot 16.00 uur. Er komt een monteur voor groot onderhoud.",
+        "Woont u hoog en is traplopen moeilijk voor u? Bel dan de huismeester, Ahmed, op 06-12345678 (voorbeeldnummer). Hij helpt u graag met boodschappen.",
+        "Onze excuses voor het ongemak. — Woonstichting Het Dak"
+      ],
+      "questions": [
+        {
+          "q": "Waarom werkt de lift niet?",
+          "options": [
+            "Er is onderhoud.",
+            "De lift is kapot gemaakt.",
+            "Er is geen stroom."
+          ],
+          "a": 0,
+          "en": "Why doesn't the elevator work?",
+          "why": {
+            "nl": "Er komt een monteur voor onderhoud.",
+            "en": "Maintenance."
+          }
+        },
+        {
+          "q": "Wie kan de huismeester bellen?",
+          "options": [
+            "bewoners voor wie traplopen moeilijk is",
+            "alle bezoekers",
+            "de monteur"
+          ],
+          "a": 0,
+          "en": "Who can call the caretaker?",
+          "why": {
+            "nl": "Als traplopen moeilijk voor u is.",
+            "en": "Residents who can't easily take the stairs."
+          }
+        },
+        {
+          "q": "Hoe lang werkt de lift niet?",
+          "options": [
+            "acht uur",
+            "een hele week",
+            "twee uur"
+          ],
+          "a": 0,
+          "en": "How long is it out?",
+          "why": {
+            "nl": "Van 8.00 tot 16.00 uur = acht uur.",
+            "en": "Eight hours."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Folder van de huisartsenpraktijk",
+      "en": "Leaflet from the GP practice",
+      "kind": "folder",
+      "lines": [
+        "Huisartsenpraktijk De Linde — zo bereikt u ons",
+        "Afspraak maken: bel tussen 8.00 en 10.00 uur, of gebruik de app.",
+        "Herhaalrecept: bestel het via de app of de receptenlijn. Het ligt na twee werkdagen klaar bij uw apotheek.",
+        "'s Avonds, 's nachts en in het weekend: bel de huisartsenpost. Bij levensgevaar: bel 112."
+      ],
+      "questions": [
+        {
+          "q": "Wanneer kun je bellen voor een afspraak?",
+          "options": [
+            "'s ochtends van 8 tot 10 uur",
+            "de hele dag",
+            "alleen in het weekend"
+          ],
+          "a": 0,
+          "en": "When can you call for an appointment?",
+          "why": {
+            "nl": "Tussen 8.00 en 10.00 uur.",
+            "en": "8–10 a.m."
+          }
+        },
+        {
+          "q": "Waar haal je een herhaalrecept op?",
+          "options": [
+            "bij de apotheek",
+            "bij de huisarts",
+            "bij de huisartsenpost"
+          ],
+          "a": 0,
+          "en": "Where do you pick up a repeat prescription?",
+          "why": {
+            "nl": "Het ligt klaar bij uw apotheek.",
+            "en": "At the pharmacy."
+          }
+        },
+        {
+          "q": "Je hebt op zaterdagavond hoge koorts. Je belt …",
+          "options": [
+            "de huisartsenpost",
+            "112",
+            "de praktijk om 8.00 uur"
+          ],
+          "a": 0,
+          "en": "Saturday evening, high fever: you call …",
+          "why": {
+            "nl": "In het weekend: de huisartsenpost. 112 alleen bij levensgevaar.",
+            "en": "The out-of-hours GP service."
+          }
+        },
+        {
+          "q": "Na hoeveel tijd ligt een herhaalrecept klaar?",
+          "options": [
+            "na twee werkdagen",
+            "meteen",
+            "na een week"
+          ],
+          "a": 0,
+          "en": "When is it ready?",
+          "why": {
+            "nl": "Na twee werkdagen.",
+            "en": "After two working days."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Een appje van een collega",
+      "en": "A text from a colleague",
+      "kind": "bericht",
+      "lines": [
+        "Hoi! Ik ben ziek, ik heb griep 🤒. Kun jij morgen mijn dienst van 13.00 tot 17.00 uur overnemen? Dan werk ik volgende week zaterdag voor jou.",
+        "Laat je het vóór 20.00 uur weten? Dan kan ik de planning nog aanpassen. Bedankt!! Groetjes, Lotte"
+      ],
+      "questions": [
+        {
+          "q": "Wat vraagt Lotte?",
+          "options": [
+            "of de collega morgen voor haar werkt",
+            "of de collega haar naar de dokter brengt",
+            "of de collega zaterdag vrij is"
+          ],
+          "a": 0,
+          "en": "What does Lotte ask?",
+          "why": {
+            "nl": "Kun jij mijn dienst overnemen?",
+            "en": "To take over her shift."
+          }
+        },
+        {
+          "q": "Wat biedt Lotte aan?",
+          "options": [
+            "Ze werkt volgende week zaterdag voor de collega.",
+            "Ze betaalt de collega extra.",
+            "Ze neemt taart mee."
+          ],
+          "a": 0,
+          "en": "What does Lotte offer?",
+          "why": {
+            "nl": "Dan werk ik volgende week zaterdag voor jou.",
+            "en": "To work Saturday in return."
+          }
+        },
+        {
+          "q": "Wanneer wil Lotte een antwoord?",
+          "options": [
+            "vóór acht uur 's avonds",
+            "morgen om één uur",
+            "volgende week"
+          ],
+          "a": 0,
+          "en": "When does she want an answer?",
+          "why": {
+            "nl": "Vóór 20.00 uur.",
+            "en": "Before 8 p.m."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Regels van de bibliotheek",
+      "en": "Library rules",
+      "kind": "folder",
+      "lines": [
+        "Bibliotheek Stad · Lid worden",
+        "Kinderen tot 18 jaar zijn gratis lid. Volwassenen betalen een abonnement per jaar.",
+        "Je mag een boek drie weken lenen. Je kunt het twee keer verlengen via de website. Breng je een boek te laat terug? Dan betaal je een kleine boete per dag.",
+        "Elke dinsdagavond is er een Taalcafé: gratis Nederlands praten met vrijwilligers. Je hoeft geen lid te zijn."
+      ],
+      "questions": [
+        {
+          "q": "Wie betaalt niets voor een abonnement?",
+          "options": [
+            "kinderen tot 18 jaar",
+            "iedereen",
+            "mensen die Nederlands leren"
+          ],
+          "a": 0,
+          "en": "Who pays nothing?",
+          "why": {
+            "nl": "Kinderen tot 18 jaar zijn gratis lid.",
+            "en": "Children under 18."
+          }
+        },
+        {
+          "q": "Hoe lang mag je een boek lenen zonder verlengen?",
+          "options": [
+            "drie weken",
+            "twee weken",
+            "een maand"
+          ],
+          "a": 0,
+          "en": "How long without renewing?",
+          "why": {
+            "nl": "Drie weken.",
+            "en": "Three weeks."
+          }
+        },
+        {
+          "q": "Wat is waar over het Taalcafé?",
+          "options": [
+            "Je hoeft geen lid te zijn.",
+            "Je betaalt per keer.",
+            "Het is op zaterdag."
+          ],
+          "a": 0,
+          "en": "What's true about the Language Café?",
+          "why": {
+            "nl": "Je hoeft geen lid te zijn; het is gratis.",
+            "en": "No membership needed."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Een mail van de verhuurder",
+      "en": "An email from the landlord",
+      "kind": "e-mail",
+      "lines": [
+        "Onderwerp: Controle cv-ketel",
+        "Beste huurder,",
+        "Op maandag 3 februari tussen 8.00 en 12.00 uur komt een monteur de cv-ketel in uw woning controleren. Dit is verplicht en kost u niets.",
+        "Bent u niet thuis? Laat dan de sleutel achter bij een buur en zet de naam van de buur in een mail aan ons. Past de datum helemaal niet? Bel ons dan vóór 27 januari voor een nieuwe afspraak.",
+        "Met vriendelijke groet, Verhuurbedrijf Thuis aan de Gracht"
+      ],
+      "questions": [
+        {
+          "q": "Waarom komt de monteur?",
+          "options": [
+            "om de cv-ketel te controleren",
+            "om de keuken te repareren",
+            "om de meterstand op te nemen"
+          ],
+          "a": 0,
+          "en": "Why is the technician coming?",
+          "why": {
+            "nl": "Hij controleert de cv-ketel.",
+            "en": "To check the boiler."
+          }
+        },
+        {
+          "q": "Hoeveel kost de controle voor de huurder?",
+          "options": [
+            "niets",
+            "€ 50",
+            "dat staat er niet"
+          ],
+          "a": 0,
+          "en": "What does it cost the tenant?",
+          "why": {
+            "nl": "Het kost u niets.",
+            "en": "Nothing."
+          }
+        },
+        {
+          "q": "De huurder is niet thuis. Wat kan hij doen?",
+          "options": [
+            "de sleutel bij een buur laten en dat mailen",
+            "niets, de monteur komt later terug",
+            "de deur open laten"
+          ],
+          "a": 0,
+          "en": "Not home: what can the tenant do?",
+          "why": {
+            "nl": "Sleutel bij een buur + naam mailen.",
+            "en": "Leave the key with a neighbor and email."
+          }
+        },
+        {
+          "q": "Tot wanneer kun je een andere afspraak maken?",
+          "options": [
+            "tot 27 januari",
+            "tot 3 februari",
+            "tot 12.00 uur"
+          ],
+          "a": 0,
+          "en": "Until when can you reschedule?",
+          "why": {
+            "nl": "Bel vóór 27 januari.",
+            "en": "Before January 27."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bericht in de wijkkrant",
+      "en": "Item in the neighborhood paper",
+      "kind": "krant",
+      "lines": [
+        "Burendag in de Oosterparkwijk",
+        "Op zaterdag 27 september is het weer Burendag. Van 11.00 tot 16.00 uur is er van alles te doen op het grasveld bij het buurthuis: een rommelmarkt, spelletjes voor kinderen en soep voor iedereen.",
+        "Wil je iets verkopen op de rommelmarkt? Een plekje is gratis, maar je moet je wel van tevoren aanmelden bij het buurthuis.",
+        "Bij regen gaat alles door in het buurthuis zelf. Iedereen is welkom, ook als je net in de wijk woont!"
+      ],
+      "questions": [
+        {
+          "q": "Waar is de Burendag?",
+          "options": [
+            "op het grasveld bij het buurthuis",
+            "in het stadhuis",
+            "in de school"
+          ],
+          "a": 0,
+          "en": "Where is the event?",
+          "why": {
+            "nl": "Op het grasveld bij het buurthuis.",
+            "en": "On the field by the community center."
+          }
+        },
+        {
+          "q": "Wat moet je doen als je iets wilt verkopen?",
+          "options": [
+            "je van tevoren aanmelden",
+            "een plekje betalen",
+            "om 16.00 uur komen"
+          ],
+          "a": 0,
+          "en": "What if you want to sell something?",
+          "why": {
+            "nl": "Je moet je van tevoren aanmelden.",
+            "en": "Sign up in advance."
+          }
+        },
+        {
+          "q": "Wat gebeurt er als het regent?",
+          "options": [
+            "Het gaat door in het buurthuis.",
+            "Het gaat niet door.",
+            "Het is een week later."
+          ],
+          "a": 0,
+          "en": "What if it rains?",
+          "why": {
+            "nl": "Bij regen in het buurthuis zelf.",
+            "en": "It moves inside."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Een formulier van de sportclub",
+      "en": "A sports club form",
+      "kind": "formulier",
+      "lines": [
+        "Aanmelden bij Hockeyclub De Vliegers",
+        "Contributie: jeugd € 180 per jaar, volwassenen € 260 per jaar (voorbeeldbedragen). Je betaalt in twee delen: in september en in januari.",
+        "Elk lid helpt drie keer per seizoen in de kantine. Kun je dat niet? Dan betaal je € 30 extra.",
+        "Je mag eerst drie keer gratis meetrainen. Daarna beslis je of je lid wordt."
+      ],
+      "questions": [
+        {
+          "q": "Wanneer betaal je de contributie?",
+          "options": [
+            "in twee delen: september en januari",
+            "elke maand",
+            "één keer, in juni"
+          ],
+          "a": 0,
+          "en": "When do you pay the fee?",
+          "why": {
+            "nl": "In september en in januari.",
+            "en": "In two parts."
+          }
+        },
+        {
+          "q": "Wat moet elk lid doen?",
+          "options": [
+            "drie keer per seizoen in de kantine helpen",
+            "elke week trainen",
+            "een nieuw lid zoeken"
+          ],
+          "a": 0,
+          "en": "What must every member do?",
+          "why": {
+            "nl": "Drie keer per seizoen in de kantine.",
+            "en": "Help in the canteen three times."
+          }
+        },
+        {
+          "q": "Wat mag je eerst doen?",
+          "options": [
+            "drie keer gratis meetrainen",
+            "een maand gratis lid zijn",
+            "de kantine gratis gebruiken"
+          ],
+          "a": 0,
+          "en": "What may you do first?",
+          "why": {
+            "nl": "Drie keer gratis meetrainen.",
+            "en": "Train three times for free."
+          }
+        }
+      ]
+    }
+  ],
+  "knm": [
+    {
+      "q": "Je vakantiegeld is minstens … van je brutoloon.",
+      "options": [
+        "8%",
+        "2%",
+        "25%"
+      ],
+      "a": 0,
+      "en": "Your holiday allowance is at least … of your gross pay.",
+      "why": {
+        "nl": "Minstens 8%, meestal in mei of juni.",
+        "en": "At least 8%."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Je bent ziek. Wat mag je werkgever NIET vragen?",
+      "options": [
+        "welke ziekte je hebt",
+        "hoe lang je ongeveer ziek bent",
+        "welk werk een collega moet overnemen"
+      ],
+      "a": 0,
+      "en": "What may your employer NOT ask?",
+      "why": {
+        "nl": "De ziekte en de oorzaak zijn privé (13.9).",
+        "en": "The illness is private."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Hoeveel wettelijke vakantiedagen heb je minstens per jaar?",
+      "options": [
+        "4 keer het aantal uren dat je per week werkt",
+        "altijd 10 dagen",
+        "1 dag per maand"
+      ],
+      "a": 0,
+      "en": "Legal vacation days per year?",
+      "why": {
+        "nl": "4 × je uren per week (14.9).",
+        "en": "4 × weekly hours."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Wat is netto loon?",
+      "options": [
+        "het geld dat je echt op je rekening krijgt",
+        "je loon vóór belasting",
+        "je vakantiegeld"
+      ],
+      "a": 0,
+      "en": "What is net pay?",
+      "why": {
+        "nl": "Netto = na belasting en premies.",
+        "en": "What you actually get."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Hoe lang betaalt je werkgever maximaal (een deel van) je loon als je ziek bent?",
+      "options": [
+        "twee jaar",
+        "zes weken",
+        "tien jaar"
+      ],
+      "a": 0,
+      "en": "Max. sick pay period?",
+      "why": {
+        "nl": "Maximaal 2 jaar, minstens 70% (13.9).",
+        "en": "Up to two years."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Je wordt op je werk gediscrimineerd. Met wie kun je eerst praten?",
+      "options": [
+        "met een vertrouwenspersoon",
+        "met de koning",
+        "met de Belastingdienst"
+      ],
+      "a": 0,
+      "en": "Discriminated at work: who can you talk to first?",
+      "why": {
+        "nl": "Vertrouwenspersoon, je werkgever of Discriminatie.nl (14.10).",
+        "en": "A confidential adviser."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Je begint een eigen bedrijf. Waar schrijf je het in?",
+      "options": [
+        "bij de Kamer van Koophandel (KvK)",
+        "bij de huisarts",
+        "bij de bibliotheek"
+      ],
+      "a": 0,
+      "en": "You start a business. Where do you register?",
+      "why": {
+        "nl": "Inschrijven in het Handelsregister van de KvK (14.12).",
+        "en": "The Chamber of Commerce."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Mag je werkgever ouderschapsverlof weigeren?",
+      "options": [
+        "nee",
+        "ja, altijd",
+        "alleen in december"
+      ],
+      "a": 0,
+      "en": "May your employer refuse parental leave?",
+      "why": {
+        "nl": "Nee, je hebt er recht op (14.9).",
+        "en": "No."
+      },
+      "theme": "Werk en inkomen"
+    },
+    {
+      "q": "Je bent op een verjaardag. Wat zeg je tegen de moeder van de jarige?",
+      "options": [
+        "Gefeliciteerd met je zoon!",
+        "Beterschap!",
+        "Prettige feestdagen!"
+      ],
+      "a": 0,
+      "en": "At a birthday, to the mother of the birthday person:",
+      "why": {
+        "nl": "Je feliciteert ook de familie (18.1).",
+        "en": "Congratulate the family."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Je komt tien minuten te laat voor een afspraak. Wat is beleefd?",
+      "options": [
+        "even een berichtje sturen",
+        "niets zeggen",
+        "de afspraak niet meer doen"
+      ],
+      "a": 0,
+      "en": "You're ten minutes late. What's polite?",
+      "why": {
+        "nl": "Even laten weten (18.1).",
+        "en": "Let them know."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Wat staat er in artikel 1 van de Grondwet?",
+      "options": [
+        "Iedereen in Nederland wordt in gelijke gevallen gelijk behandeld.",
+        "Iedereen moet stemmen.",
+        "Iedereen moet Nederlands spreken."
+      ],
+      "a": 0,
+      "en": "What's in Article 1?",
+      "why": {
+        "nl": "Gelijke behandeling, discriminatie is verboden (18.3).",
+        "en": "Equal treatment."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Mogen twee mannen in Nederland met elkaar trouwen?",
+      "options": [
+        "ja",
+        "nee",
+        "alleen in Amsterdam"
+      ],
+      "a": 0,
+      "en": "May two men marry?",
+      "why": {
+        "nl": "Ja, sinds 2001 (18.3).",
+        "en": "Yes, since 2001."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Wat doen veel mensen op 4 mei om 20.00 uur?",
+      "options": [
+        "twee minuten stil zijn",
+        "vuurwerk afsteken",
+        "oranje kleren dragen"
+      ],
+      "a": 0,
+      "en": "What happens on May 4 at 8 p.m.?",
+      "why": {
+        "nl": "Dodenherdenking: twee minuten stilte (17.8).",
+        "en": "Two minutes of silence."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Een collega zegt: 'Dat vind ik geen goed plan.' Dat is meestal …",
+      "options": [
+        "eerlijk bedoeld",
+        "een belediging",
+        "een grap"
+      ],
+      "a": 0,
+      "en": "A colleague is blunt. That's usually …",
+      "why": {
+        "nl": "Nederlanders zijn vaak direct (18.1).",
+        "en": "Meant honestly."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Mag je in Nederland zeggen wat je denkt?",
+      "options": [
+        "ja, maar je mag niet bedreigen of discrimineren",
+        "nee",
+        "alleen thuis"
+      ],
+      "a": 0,
+      "en": "May you say what you think?",
+      "why": {
+        "nl": "Vrijheid van meningsuiting, met grenzen (18.3).",
+        "en": "Yes, within limits."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Je wilt met een vriendin koffie drinken. Wat is normaal?",
+      "options": [
+        "samen een datum prikken in de agenda",
+        "onaangekondigd langskomen om 23.00 uur",
+        "niet vragen"
+      ],
+      "a": 0,
+      "en": "Coffee with a friend: what's normal?",
+      "why": {
+        "nl": "Afspraken in de agenda (18.1).",
+        "en": "Plan a date."
+      },
+      "theme": "Omgangsvormen, waarden en normen"
+    },
+    {
+      "q": "Hoeveel borg mag een verhuurder maximaal vragen?",
+      "options": [
+        "twee keer de kale huur per maand",
+        "een jaar huur",
+        "zoveel als hij wil"
+      ],
+      "a": 0,
+      "en": "Max. deposit?",
+      "why": {
+        "nl": "Maximaal 2 maanden kale huur (12.2).",
+        "en": "Two months' basic rent."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Je gaat verhuizen. Wie moet je je nieuwe adres doorgeven?",
+      "options": [
+        "de gemeente",
+        "de koning",
+        "de huisarts alleen"
+      ],
+      "a": 0,
+      "en": "You move. Who must you tell?",
+      "why": {
+        "nl": "Doorgeven aan de gemeente (BRP), 4 weken voor tot 5 dagen na (12.11).",
+        "en": "The municipality."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Waarom zijn de afvalregels niet overal hetzelfde?",
+      "options": [
+        "Elke gemeente maakt eigen regels.",
+        "Het waterschap beslist per straat.",
+        "Er zijn geen regels."
+      ],
+      "a": 0,
+      "en": "Why do trash rules differ?",
+      "why": {
+        "nl": "Afval is een taak van de gemeente (12.6).",
+        "en": "Each municipality decides."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Waar gooi je glazen potten en flessen?",
+      "options": [
+        "in de glasbak",
+        "bij het restafval",
+        "in de papierbak"
+      ],
+      "a": 0,
+      "en": "Where do glass jars go?",
+      "why": {
+        "nl": "In de glasbak (12.6).",
+        "en": "Glass container."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "De verwarming in je huurhuis is kapot. Wie bel je?",
+      "options": [
+        "de verhuurder",
+        "de politie",
+        "de gemeente"
+      ],
+      "a": 0,
+      "en": "Heating broken in your rental: who do you call?",
+      "why": {
+        "nl": "Groot onderhoud is voor de verhuurder (12.7).",
+        "en": "The landlord."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Wat zijn servicekosten?",
+      "options": [
+        "kosten voor extra's, zoals de schoonmaak van de trap",
+        "de prijs van je huis",
+        "een boete"
+      ],
+      "a": 0,
+      "en": "What are service charges?",
+      "why": {
+        "nl": "Extra kosten naast de kale huur (12.2).",
+        "en": "Extra costs on top of rent."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Batterijen en verfresten zijn …",
+      "options": [
+        "klein chemisch afval (kca)",
+        "gft",
+        "papier"
+      ],
+      "a": 0,
+      "en": "Batteries and paint are …",
+      "why": {
+        "nl": "Kca apart inleveren (12.6).",
+        "en": "Small chemical waste."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Je buren maken elke nacht veel lawaai. Wat doe je eerst?",
+      "options": [
+        "vriendelijk met de buren praten",
+        "meteen 112 bellen",
+        "de muur verven"
+      ],
+      "a": 0,
+      "en": "Noisy neighbors: what first?",
+      "why": {
+        "nl": "Eerst zelf praten (12.9).",
+        "en": "Talk to them kindly."
+      },
+      "theme": "Wonen"
+    },
+    {
+      "q": "Je bent ziek, maar het is geen spoed. Wie bel je eerst?",
+      "options": [
+        "de huisarts",
+        "112",
+        "het ziekenhuis"
+      ],
+      "a": 0,
+      "en": "Sick, not urgent: who first?",
+      "why": {
+        "nl": "Eerst de huisarts (13.1).",
+        "en": "Your GP."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Wanneer bel je 112?",
+      "options": [
+        "bij levensgevaar",
+        "voor een herhaalrecept",
+        "voor een afspraak bij de tandarts"
+      ],
+      "a": 0,
+      "en": "When do you call 112?",
+      "why": {
+        "nl": "Alleen bij levensgevaar of spoed (13.3).",
+        "en": "Life-threatening emergencies."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Voor welke zorg betaal je GEEN eigen risico?",
+      "options": [
+        "de huisarts",
+        "een ziekenhuisopname",
+        "medicijnen van de apotheek"
+      ],
+      "a": 0,
+      "en": "No deductible for …",
+      "why": {
+        "nl": "Huisarts valt buiten het eigen risico (13.6).",
+        "en": "The GP."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Moet je een zorgverzekering hebben als je in Nederland woont en werkt?",
+      "options": [
+        "ja, een basisverzekering is verplicht",
+        "nee",
+        "alleen boven 65"
+      ],
+      "a": 0,
+      "en": "Is health insurance compulsory?",
+      "why": {
+        "nl": "Basisverzekering verplicht (13.6).",
+        "en": "Yes."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "De tandartscontrole voor volwassenen zit …",
+      "options": [
+        "niet in de basisverzekering",
+        "altijd in de basisverzekering",
+        "in de huur"
+      ],
+      "a": 0,
+      "en": "Adult dental checkup is …",
+      "why": {
+        "nl": "Niet in het basispakket; aanvullend verzekeren kan (13.7).",
+        "en": "Not in the basic package."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Het is zondag en je kind heeft hoge koorts. Je belt …",
+      "options": [
+        "de huisartsenpost",
+        "de school",
+        "de apotheek"
+      ],
+      "a": 0,
+      "en": "Sunday, child with high fever: you call …",
+      "why": {
+        "nl": "Buiten kantoortijd: huisartsenpost (13.3).",
+        "en": "Out-of-hours GP."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Waar lees je hoe je een medicijn moet gebruiken?",
+      "options": [
+        "in de bijsluiter",
+        "op de kassabon",
+        "in de huurovereenkomst"
+      ],
+      "a": 0,
+      "en": "Where do you read how to use a medicine?",
+      "why": {
+        "nl": "De bijsluiter (13.4).",
+        "en": "The leaflet."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Wat heb je meestal nodig voor medicijnen bij de apotheek?",
+      "options": [
+        "een recept van de dokter",
+        "een stempas",
+        "een DigiD-code"
+      ],
+      "a": 0,
+      "en": "What do you usually need?",
+      "why": {
+        "nl": "Een recept (13.4).",
+        "en": "A prescription."
+      },
+      "theme": "Gezondheid en gezondheidszorg"
+    },
+    {
+      "q": "Hoeveel provincies heeft Nederland?",
+      "options": [
+        "12",
+        "50",
+        "7"
+      ],
+      "a": 0,
+      "en": "How many provinces?",
+      "why": {
+        "nl": "12 provincies (17.3).",
+        "en": "12."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Wat is de hoofdstad van Nederland?",
+      "options": [
+        "Amsterdam",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "a": 0,
+      "en": "Capital of the Netherlands?",
+      "why": {
+        "nl": "Amsterdam; de regering zit in Den Haag (18.5).",
+        "en": "Amsterdam."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Wat vieren we op 5 mei?",
+      "options": [
+        "de bevrijding in 1945",
+        "de verjaardag van de koning",
+        "Sinterklaas"
+      ],
+      "a": 0,
+      "en": "May 5 celebrates …",
+      "why": {
+        "nl": "Bevrijdingsdag (17.8).",
+        "en": "Liberation."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Wanneer was Nederland bezet door Duitsland?",
+      "options": [
+        "1940–1945",
+        "1914–1918",
+        "1600–1700"
+      ],
+      "a": 0,
+      "en": "When was NL occupied?",
+      "why": {
+        "nl": "1940–1945 (17.8).",
+        "en": "1940–1945."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "De Gouden Eeuw was in de …",
+      "options": [
+        "17e eeuw",
+        "20e eeuw",
+        "12e eeuw"
+      ],
+      "a": 0,
+      "en": "The Golden Age was the …",
+      "why": {
+        "nl": "De 1600s (17.8).",
+        "en": "17th century."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Je reist met OVpay. Wat moet je doen?",
+      "options": [
+        "in- en uitchecken met dezelfde pas",
+        "alleen inchecken",
+        "een kaartje kopen bij de chauffeur"
+      ],
+      "a": 0,
+      "en": "Traveling with OVpay:",
+      "why": {
+        "nl": "In- en uitchecken met dezelfde pas (17.1).",
+        "en": "Check in and out with the same card."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Welke kleur moet het achterlicht van je fiets hebben?",
+      "options": [
+        "rood",
+        "wit",
+        "blauw"
+      ],
+      "a": 0,
+      "en": "Rear bike light color?",
+      "why": {
+        "nl": "Rood achter, wit of geel voor (17.2).",
+        "en": "Red."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Wie zorgt voor de dijken en het waterpeil?",
+      "options": [
+        "het waterschap",
+        "de school",
+        "de huisarts"
+      ],
+      "a": 0,
+      "en": "Who manages dikes and water levels?",
+      "why": {
+        "nl": "Het waterschap (18.5).",
+        "en": "The water board."
+      },
+      "theme": "Geschiedenis en geografie"
+    },
+    {
+      "q": "Waarmee log je in bij de overheid, bijvoorbeeld bij de Belastingdienst?",
+      "options": [
+        "DigiD",
+        "je pinpas",
+        "je stempas"
+      ],
+      "a": 0,
+      "en": "How do you log in to government sites?",
+      "why": {
+        "nl": "Met DigiD (15.2).",
+        "en": "DigiD."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Je bank belt en vraagt je pincode. Wat doe je?",
+      "options": [
+        "Niets geven en ophangen: een bank vraagt nooit je pincode.",
+        "De code geven.",
+        "De code mailen."
+      ],
+      "a": 0,
+      "en": "Your 'bank' asks for your PIN:",
+      "why": {
+        "nl": "Fraude! Een bank vraagt nooit codes (15.7).",
+        "en": "Hang up — it's fraud."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Je fiets is gestolen, maar er is geen spoed. Welk nummer bel je?",
+      "options": [
+        "0900-8844",
+        "112",
+        "14 050"
+      ],
+      "a": 0,
+      "en": "Bike stolen, no emergency:",
+      "why": {
+        "nl": "Politie geen spoed: 0900-8844, of online aangifte (15.10).",
+        "en": "0900-8844."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Je inkomen verandert en je krijgt toeslagen. Wat moet je doen?",
+      "options": [
+        "de verandering doorgeven",
+        "niets",
+        "pas na vijf jaar iets zeggen"
+      ],
+      "a": 0,
+      "en": "Your income changes and you get allowances:",
+      "why": {
+        "nl": "Wijzigingen doorgeven, anders moet je misschien terugbetalen (15.6).",
+        "en": "Report the change."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Waar vraag je een paspoort of ID-kaart aan?",
+      "options": [
+        "bij de gemeente",
+        "bij de politie",
+        "bij de bank"
+      ],
+      "a": 0,
+      "en": "Where do you apply for a passport?",
+      "why": {
+        "nl": "Bij de gemeente (15.1).",
+        "en": "The municipality."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Welke verzekering is verplicht als je een auto hebt?",
+      "options": [
+        "WA-verzekering",
+        "reisverzekering",
+        "inboedelverzekering"
+      ],
+      "a": 0,
+      "en": "Compulsory for car owners?",
+      "why": {
+        "nl": "WA is verplicht (15.9).",
+        "en": "Liability insurance."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Je krijgt een verkeersboete en vindt hem onterecht. Wat kun je doen?",
+      "options": [
+        "bezwaar maken (in beroep gaan) vóór de datum in de brief",
+        "de brief weggooien",
+        "dubbel betalen"
+      ],
+      "a": 0,
+      "en": "An unfair traffic fine:",
+      "why": {
+        "nl": "In beroep bij de officier van justitie, dan nog niet betalen (15.3).",
+        "en": "Appeal before the deadline."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Wat is je BSN?",
+      "options": [
+        "je persoonlijke nummer bij de overheid",
+        "je bankpas",
+        "je huisnummer"
+      ],
+      "a": 0,
+      "en": "What's a BSN?",
+      "why": {
+        "nl": "Burgerservicenummer (15.4).",
+        "en": "Your citizen service number."
+      },
+      "theme": "Instanties"
+    },
+    {
+      "q": "Heeft de koning politieke macht?",
+      "options": [
+        "nee, de ministers zijn verantwoordelijk",
+        "ja, hij maakt alle wetten",
+        "ja, hij kiest de burgemeesters zelf"
+      ],
+      "a": 0,
+      "en": "Does the king have political power?",
+      "why": {
+        "nl": "Nee (18.5).",
+        "en": "No."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Hoeveel leden heeft de Tweede Kamer?",
+      "options": [
+        "150",
+        "75",
+        "12"
+      ],
+      "a": 0,
+      "en": "Members of the Tweede Kamer?",
+      "why": {
+        "nl": "150 (18.5).",
+        "en": "150."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Wie kiest de leden van de Eerste Kamer?",
+      "options": [
+        "de leden van de Provinciale Staten",
+        "alle inwoners rechtstreeks",
+        "de koning"
+      ],
+      "a": 0,
+      "en": "Who elects the Eerste Kamer?",
+      "why": {
+        "nl": "De Provinciale Staten (18.5).",
+        "en": "The provincial councils."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Een Amerikaan woont twee jaar legaal in Nederland. Voor welke verkiezing mag hij stemmen?",
+      "options": [
+        "het waterschap",
+        "de Tweede Kamer",
+        "de gemeenteraad"
+      ],
+      "a": 0,
+      "en": "American, 2 years legal residence: may vote for …",
+      "why": {
+        "nl": "Waterschap met geldige verblijfsvergunning; gemeenteraad pas na 5 jaar (18.6).",
+        "en": "The water board."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Wat neem je mee naar het stembureau?",
+      "options": [
+        "je stempas en een geldig identiteitsbewijs",
+        "alleen je pinpas",
+        "niets"
+      ],
+      "a": 0,
+      "en": "What do you bring to vote?",
+      "why": {
+        "nl": "Stempas + ID (18.6).",
+        "en": "Voting pass + ID."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Wie beslist in jouw gemeente over afval en parken?",
+      "options": [
+        "de gemeenteraad (met burgemeester en wethouders)",
+        "de Eerste Kamer",
+        "de koning"
+      ],
+      "a": 0,
+      "en": "Who decides on trash and parks locally?",
+      "why": {
+        "nl": "De gemeente (18.5).",
+        "en": "The municipality."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Is stemmen verplicht in Nederland?",
+      "options": [
+        "nee",
+        "ja",
+        "alleen voor de Tweede Kamer"
+      ],
+      "a": 0,
+      "en": "Is voting compulsory?",
+      "why": {
+        "nl": "Nee (18.6).",
+        "en": "No."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Wat is de belangrijkste wet van Nederland?",
+      "options": [
+        "de Grondwet",
+        "de cao",
+        "het huurcontract"
+      ],
+      "a": 0,
+      "en": "The most important law?",
+      "why": {
+        "nl": "De Grondwet (18.3).",
+        "en": "The Constitution."
+      },
+      "theme": "Staatsinrichting en rechtsstaat"
+    },
+    {
+      "q": "Vanaf welke leeftijd moeten kinderen naar school (leerplicht)?",
+      "options": [
+        "5 jaar",
+        "7 jaar",
+        "3 jaar"
+      ],
+      "a": 0,
+      "en": "Compulsory school starts at …",
+      "why": {
+        "nl": "Leerplicht vanaf 5 jaar (16.2).",
+        "en": "Age 5."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Je wilt een week op vakantie buiten de schoolvakantie. Mag dat?",
+      "options": [
+        "nee, alleen in uitzonderingen met toestemming",
+        "ja, altijd",
+        "ja, als je het de juf vertelt"
+      ],
+      "a": 0,
+      "en": "Vacation outside school holidays?",
+      "why": {
+        "nl": "Niet toegestaan; verlof alleen bij uitzonderingen (16.2).",
+        "en": "Not allowed."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Moet je de ouderbijdrage betalen?",
+      "options": [
+        "nee, die is vrijwillig",
+        "ja, anders mag je kind niet naar school",
+        "ja, € 500 per jaar"
+      ],
+      "a": 0,
+      "en": "Must you pay the parental contribution?",
+      "why": {
+        "nl": "Vrijwillig; elk kind mag meedoen (16.3).",
+        "en": "No, it's voluntary."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Hoeveel groepen heeft de basisschool?",
+      "options": [
+        "8 (groep 1 tot en met 8)",
+        "12",
+        "4"
+      ],
+      "a": 0,
+      "en": "How many groups in primary school?",
+      "why": {
+        "nl": "Groep 1–8 (16.1).",
+        "en": "8."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Mogen ouders hun kind slaan als straf?",
+      "options": [
+        "nee, geweld in de opvoeding is verboden",
+        "ja",
+        "alleen thuis"
+      ],
+      "a": 0,
+      "en": "May parents hit their child as punishment?",
+      "why": {
+        "nl": "Verboden sinds 2007 (16.7).",
+        "en": "No."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Je hebt een diploma uit de VS. Waar kun je laten zien wat het waard is in Nederland?",
+      "options": [
+        "bij het IDW (Nuffic/SBB)",
+        "bij de huisarts",
+        "bij de KvK"
+      ],
+      "a": 0,
+      "en": "Foreign diploma evaluation:",
+      "why": {
+        "nl": "Internationale Diplomawaardering (16.10).",
+        "en": "IDW."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Wie krijgt in groep 8 een schooladvies?",
+      "options": [
+        "elk kind",
+        "alleen kinderen met hoge cijfers",
+        "niemand"
+      ],
+      "a": 0,
+      "en": "Who gets a school advice in group 8?",
+      "why": {
+        "nl": "Elk kind krijgt een schooladvies (16.1).",
+        "en": "Every child."
+      },
+      "theme": "Onderwijs en opvoeding"
+    },
+    {
+      "q": "Tot welke leeftijd moet je naar school als je nog geen startkwalificatie (havo, vwo of mbo-2) hebt?",
+      "options": [
+        "18 jaar",
+        "14 jaar",
+        "25 jaar"
+      ],
+      "a": 0,
+      "en": "Until what age without a basic qualification?",
+      "why": {
+        "nl": "Kwalificatieplicht tot 18 (16.2).",
+        "en": "18."
+      },
+      "theme": "Onderwijs en opvoeding"
+    }
+  ],
+  "schrijven": {
+    "form": {
+      "title": "Opdracht 1 · Formulier",
+      "en": "Task 1 · Fill in a form",
+      "intro": "Je wilt lid worden van de bibliotheek. Vul het formulier in. Je mag een verzonnen adres gebruiken.",
+      "fields": [
+        [
+          "Voornaam",
+          "first name"
+        ],
+        [
+          "Achternaam",
+          "last name"
+        ],
+        [
+          "Geboortedatum (dd-mm-jjjj)",
+          "date of birth, day first"
+        ],
+        [
+          "Straat en huisnummer",
+          "street and number"
+        ],
+        [
+          "Postcode en woonplaats",
+          "postcode and town"
+        ],
+        [
+          "E-mailadres",
+          "email"
+        ],
+        [
+          "Waarom wil je lid worden?",
+          "why you want to join — one sentence"
+        ]
+      ],
+      "model": [
+        "Taylor",
+        "Brooks",
+        "12-04-1997",
+        "Van Lieflandlaan 8",
+        "3571 AB Utrecht",
+        "taylor@voorbeeld.nl",
+        "Ik wil Nederlandse boeken lezen en naar het Taalcafé gaan."
+      ],
+      "check": [
+        "Datum: eerst de dag, dan de maand (12-04-1997).",
+        "Postcode: 4 cijfers + 2 letters.",
+        "De laatste vraag in een hele zin, met een hoofdletter en een punt."
+      ]
+    },
+    "tasks": [
+      {
+        "title": "Een e-mail aan je verhuurder",
+        "en": "An email to your landlord",
+        "intro": "De kraan in je keuken lekt al een week. Schrijf een e-mail aan je verhuurder (meneer De Boer). Schrijf: wat het probleem is, sinds wanneer, en wanneer je thuis bent voor een monteur. Gebruik u.",
+        "model": "Beste meneer De Boer,\n\nDe kraan in mijn keuken lekt al een week. Er staat elke ochtend water op de vloer. Kunt u een monteur sturen? Ik ben op maandag en woensdag de hele dag thuis.\n\nMet vriendelijke groet,\nTaylor Brooks",
+        "check": [
+          "Aanhef met de naam (Beste meneer De Boer,)",
+          "Het probleem + sinds wanneer",
+          "Wanneer je thuis bent",
+          "u, en een nette afsluiting (Met vriendelijke groet,)"
+        ]
+      },
+      {
+        "title": "Een berichtje aan een collega",
+        "en": "A message to a colleague",
+        "intro": "Je bent ziek en kunt morgen niet werken. Stuur een berichtje aan je collega Sem. Vraag of hij je dienst kan overnemen en zeg wat je terugdoet.",
+        "model": "Hoi Sem, ik ben ziek en kan morgen niet werken. Kun jij mijn dienst van 9.00 tot 13.00 uur overnemen? Dan werk ik volgende week een keer voor jou. Laat je het even weten? Groetjes, Taylor",
+        "check": [
+          "Wat er is (ziek, morgen niet werken)",
+          "Een duidelijke vraag",
+          "Wat je terugdoet",
+          "Informeel is goed: je/jij, Groetjes"
+        ]
+      },
+      {
+        "title": "Een briefje voor de buren",
+        "en": "A note for the neighbors",
+        "intro": "Je geeft zaterdagavond een feestje voor je verjaardag. Schrijf een briefje voor de buren. Schrijf wanneer het is, tot hoe laat, en nodig ze uit.",
+        "model": "Beste buren,\n\nZaterdag 14 juni vier ik mijn verjaardag. Vanaf 20.00 uur komen er vrienden en het kan wat drukker zijn. Om 0.00 uur zetten we de muziek zachter. Jullie zijn ook van harte welkom!\n\nGroeten, Taylor (nummer 8)",
+        "check": [
+          "De dag en de tijd",
+          "Tot hoe laat / rekening houden met de buren",
+          "Een uitnodiging",
+          "Je naam en huisnummer"
+        ]
+      },
+      {
+        "title": "Een klacht aan een webwinkel",
+        "en": "A complaint to a webshop",
+        "intro": "Je hebt online een jas besteld. Je hebt een verkeerde maat gekregen. Schrijf een e-mail: wat je hebt besteld, wat er mis is, en wat je wilt.",
+        "model": "Geachte heer, mevrouw,\n\nOp 2 november heb ik bij u een winterjas besteld in maat M (bestelnummer 55120). Ik heb maat XL gekregen. Ik wil de jas graag ruilen voor maat M. Kunt u mij laten weten hoe ik de jas kan terugsturen?\n\nMet vriendelijke groet,\nTaylor Brooks",
+        "check": [
+          "Formeel: Geachte heer, mevrouw / u",
+          "Wat en wanneer besteld (met nummer)",
+          "Wat er mis is",
+          "Wat je wilt (ruilen of geld terug)"
+        ]
+      },
+      {
+        "title": "Een e-mail aan de juf",
+        "en": "An email to the teacher",
+        "intro": "Je dochter Lisa moet donderdag naar de tandarts en komt om 10.30 uur op school. Schrijf een korte e-mail aan juf Esther.",
+        "model": "Beste juf Esther,\n\nLisa moet donderdag om 9.00 uur naar de tandarts. Ze komt daarna, om ongeveer 10.30 uur, op school. Ik breng haar zelf.\n\nMet vriendelijke groet,\nTaylor Brooks",
+        "check": [
+          "Wie, wanneer en waarom",
+          "Hoe laat Lisa komt",
+          "Aanhef en afsluiting"
+        ]
+      },
+      {
+        "title": "Een kaartje voor een vriendin",
+        "en": "A card for a friend",
+        "intro": "Je vriendin Mirjam is geslaagd voor haar examen. Schrijf een kaartje: feliciteer haar en stel voor om iets samen te doen.",
+        "model": "Lieve Mirjam,\n\nGefeliciteerd met je diploma! Wat knap van je. Zullen we volgende week samen uit eten gaan om het te vieren? Ik trakteer!\n\nLiefs, Taylor",
+        "check": [
+          "Een felicitatie",
+          "Een voorstel (Zullen we …?)",
+          "Informele aanhef en groet"
+        ]
+      }
+    ]
+  },
+  "spreken": [
+    {
+      "prompt": "Je collega vraagt: 'Wat heb je dit weekend gedaan?' Vertel twee dingen.",
+      "en": "Your colleague asks what you did this weekend. Tell two things.",
+      "model": "Zaterdag heb ik boodschappen gedaan en 's avonds heb ik met vrienden gegeten. Zondag ben ik gaan fietsen."
+    },
+    {
+      "prompt": "Je belt de huisarts. Je hebt al drie dagen koorts. Wat zeg je?",
+      "en": "You call the GP: three days of fever.",
+      "model": "Goedemorgen, u spreekt met Taylor Brooks. Ik heb al drie dagen koorts en ik hoest veel. Kan ik vandaag langskomen?"
+    },
+    {
+      "prompt": "Je staat op het station. Je wilt weten van welk spoor de trein naar Zwolle vertrekt. Wat vraag je?",
+      "en": "Ask which platform the train to Zwolle leaves from.",
+      "model": "Pardon, van welk spoor vertrekt de trein naar Zwolle?"
+    },
+    {
+      "prompt": "Een buurvrouw vraagt of je zaterdag haar planten water wilt geven. Je kunt niet. Wat zeg je?",
+      "en": "Your neighbor asks you to water her plants on Saturday. You can't.",
+      "model": "Wat jammer, zaterdag kan ik niet, want dan ben ik in Groningen. Misschien kan ik zondag wel?"
+    },
+    {
+      "prompt": "Vertel iets over je werk of je opleiding: wat doe je, en wat vind je ervan?",
+      "en": "Tell about your work or studies and what you think of it.",
+      "model": "Ik werk als ontwerper. Ik werk vier dagen per week, vaak thuis. Ik vind mijn werk leuk, omdat ik creatief kan zijn."
+    },
+    {
+      "prompt": "Je bent in een winkel. De broek is te klein. Vraag of je een grotere maat kunt krijgen.",
+      "en": "Ask for a bigger size.",
+      "model": "Deze broek is te klein. Heeft u hem ook in een grotere maat?"
+    },
+    {
+      "prompt": "Een vriend vraagt: 'Wat vind je van het weer in Nederland?' Geef je mening en een reden.",
+      "en": "Give your opinion about Dutch weather with a reason.",
+      "model": "Ik vind het weer niet zo goed, want het regent vaak en het waait hard. Maar de zomer is wel fijn, omdat het niet te warm is."
+    },
+    {
+      "prompt": "Je wilt een afspraak verzetten bij de kapper. Bel en zeg waarom.",
+      "en": "Call to move your hairdresser appointment and say why.",
+      "model": "Hallo, met Taylor. Ik heb morgen om 14.00 uur een afspraak, maar ik moet werken. Kan ik de afspraak verzetten naar vrijdag?"
+    },
+    {
+      "prompt": "Vertel over een feestdag in Amerika en vergelijk die met een Nederlandse feestdag.",
+      "en": "Compare an American and a Dutch holiday.",
+      "model": "In Amerika vieren we Thanksgiving in november. Dan eten we kalkoen met de familie. In Nederland is Koningsdag een groot feest: iedereen draagt oranje en er is een vrijmarkt."
+    },
+    {
+      "prompt": "Je nieuwe collega vraagt waar je woont. Beschrijf je huis en je buurt.",
+      "en": "Describe your home and neighborhood.",
+      "model": "Ik woon in een appartement in Utrecht, op de tweede verdieping. Het heeft twee kamers en een klein balkon. De buurt is rustig en er is een park dichtbij."
+    },
+    {
+      "prompt": "Je bent ziek en belt je werk. Wat zeg je? (Let op: je hoeft niet te zeggen wat je hebt.)",
+      "en": "Call in sick (you don't have to say what you have).",
+      "model": "Goedemorgen, met Taylor. Ik ben ziek en kan vandaag niet komen werken. Ik denk dat ik morgen weer beter ben."
+    },
+    {
+      "prompt": "Een vriendin wil naar het strand, maar het gaat regenen. Stel iets anders voor.",
+      "en": "Suggest something else because of rain.",
+      "model": "Het gaat morgen regenen. Zullen we naar een museum gaan? Daarna kunnen we koffie drinken in de stad."
+    },
+    {
+      "prompt": "Vertel wat je volgend jaar wilt doen of leren.",
+      "en": "Tell what you want to do or learn next year.",
+      "model": "Volgend jaar wil ik mijn Nederlands nog beter maken. Ik ga ook mijn rijbewijs halen, want dan kan ik makkelijker naar mijn werk."
+    },
+    {
+      "prompt": "Je ziet op straat dat iemand van de fiets is gevallen. Hij heeft pijn aan zijn been. Wat zeg je tegen hem?",
+      "en": "Someone fell off their bike. What do you say?",
+      "model": "Gaat het? Heeft u pijn? Blijf maar even zitten. Zal ik iemand bellen?"
+    },
+    {
+      "prompt": "Leg uit hoe je in Nederland met de trein reist.",
+      "en": "Explain how to travel by train in the Netherlands.",
+      "model": "Je checkt in op het station met je bankpas of OV-pas. Dan stap je in de trein. Op het station waar je uitstapt, check je uit met dezelfde pas."
+    },
+    {
+      "prompt": "Je bent op een verjaardag en je kent niemand. Stel jezelf voor en stel een vraag.",
+      "en": "Introduce yourself at a party and ask a question.",
+      "model": "Hoi, ik ben Taylor, een vriendin van Mirjam. Ik kom uit Amerika en ik woon nu in Utrecht. Hoe ken jij Mirjam?"
+    }
+  ]
+}

@@ -218,6 +218,14 @@
       "desc": "A 5.5 or higher on the final exam about all eight A1 themes."
     },
     {
+      "id": "badge-examen-a2",
+      "test": "examen-a2",
+      "kind": "badge",
+      "nl": "Examen A2 gehaald",
+      "en": "A2 final exam passed",
+      "desc": "Every graded part of the A2 exam passed: Lezen, KNM and (once recorded) Luisteren."
+    },
+    {
       "id": "badge-toets-a2-1",
       "test": "toets-a2-1",
       "kind": "badge",

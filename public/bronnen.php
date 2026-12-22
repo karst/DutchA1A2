@@ -49,7 +49,12 @@ page_start('Bronnen · Sources', [
           <li class="card">
             <b class="title-medium">inburgering.org</b>
             <span class="body-medium"><a href="https://inburgering.org/nl/inburgering-a2" rel="noopener">inburgering.org</a> · exam-practice site, not official</span>
-            <span class="body-medium en">The pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the pass mark of our toetsen at 72%. DUO sets the real cut-off for each exam version.</span>
+            <span class="body-medium en">The pass marks of the A2 inburgering exams (reading and listening 18 of 25, KNM 28 of 40), used to set the pass mark of our toetsen at 72%, and the number of questions in the parts of our Examen A2. DUO sets the real cut-off for each exam version.</span>
+          </li>
+          <li class="card">
+            <b class="title-medium">Inburgeren.nl (DUO)</b>
+            <span class="body-medium"><a href="https://www.inburgeren.nl/en/taking-the-integration-exam/content-exams-a2-b1-b2.jsp" rel="noopener">Language exams A2, B1 and B2</a> · not affiliated with or endorsed by DUO</span>
+            <span class="body-medium en">The five parts of the A2 inburgering exam and their times, which our Examen A2 follows: Lezen 65 minutes, Luisteren 45, KNM 45, Spreken 35 (on a computer) and Schrijven, 4 tasks in 40 minutes. All exam texts and questions on this site are our own.</span>
           </li>
           <li class="card">
             <b class="title-medium">Thuisarts.nl and Rijksoverheid — health care</b>

@@ -12,8 +12,7 @@
   function paintLevel(box) {
     let sum = 0, weights = 0, count = 0, low = 0;
     box.querySelectorAll("[data-test-id]").forEach((row) => {
-      const best = G.best(row.dataset.testId);
-      const g = best === null ? null : G.grade(best, Number(row.dataset.n), Number(row.dataset.pass));
+      const g = G.of(row.dataset.testId, Number(row.dataset.n), Number(row.dataset.pass));
       paintChip(row.querySelector(".cijfers-row__grade"), g);
       row.classList.toggle("is-taken", g !== null);
       const st = row.querySelector(".cijfers-row__state");

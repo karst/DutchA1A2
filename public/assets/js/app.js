@@ -277,13 +277,29 @@
       let st = {}; try { st = JSON.parse(localStorage.getItem(POINTS_KEY)) || {}; } catch {}
       const a = (st.awarded || {})[id]; return a && 0 in a ? Number(a[0]) || 0 : null;
     },
+    // best right answers per part of an exam with parts (Examen A2: slots 1, 2, 3 = Lezen, Luisteren, KNM)
+    partBest(id, slot) {
+      let st = {}; try { st = JSON.parse(localStorage.getItem(POINTS_KEY)) || {}; } catch {}
+      const a = (st.awarded || {})[id]; return a && slot in a ? Number(a[slot]) || 0 : null;
+    },
+    // The grade of a test, or null when not (fully) taken. An exam with parts: the average of its graded parts that can be
+    // taken now (PDATA.tests[].parts), only when every one of them has a result. Others: best right → grade(n, pass).
+    of(id, n, pass) {
+      const t = ((PDATA && PDATA.tests) || []).find((x) => x.id === id);
+      if (t && t.parts && t.parts.length) {
+        const gs = t.parts.map((p) => { const b = grades.partBest(id, p.slot); return b === null ? null : grades.grade(b, p.n, p.pass); });
+        return gs.includes(null) ? null : Math.round((gs.reduce((a, b) => a + b, 0) / gs.length) * 10) / 10;
+      }
+      const b = grades.best(id);
+      return b === null ? null : grades.grade(b, n ?? (t && t.n), pass ?? (t && t.pass));
+    },
     // weighted average of one level (SO 1×, toets 3×, examen 5×) → { avg, count } (avg null without grades)
     average(level) {
       let sum = 0, w = 0, count = 0;
       ((PDATA && PDATA.tests) || []).filter((t) => t.level === level).forEach((t) => {
-        const b = grades.best(t.id);
-        if (b === null) return;
-        sum += grades.grade(b, t.n, t.pass) * t.w; w += t.w; count++;
+        const g = grades.of(t.id, t.n, t.pass);
+        if (g === null) return;
+        sum += g * t.w; w += t.w; count++;
       });
       return { avg: w ? Math.round((sum / w) * 10) / 10 : null, count };
     },
@@ -291,7 +307,7 @@
     classPassed(level) {
       const exam = ((PDATA && PDATA.tests) || []).find((t) => t.level === level && t.kind === "examen");
       const a = grades.average(level);
-      return !!exam && grades.best(exam.id) !== null && a.avg !== null && a.avg >= 5.5;
+      return !!exam && grades.of(exam.id, exam.n, exam.pass) !== null && a.avg !== null && a.avg >= 5.5;
     },
   };
   const points = (() => {
@@ -537,10 +553,9 @@
       if (st) st.textContent = done ? "gedaan · done" : open ? "" : "op slot · locked";
       // SO / toets rows: the grade instead of done
       if (row.hasAttribute("data-test")) {
-        const b = grades.best(row.dataset.lessonRow);
+        const g = grades.of(row.dataset.lessonRow, Number(row.dataset.n), Number(row.dataset.pass));
         row.querySelector(".grade-chip")?.remove();
-        if (b !== null) {
-          const g = grades.grade(b, Number(row.dataset.n), Number(row.dataset.pass));
+        if (g !== null) {
           if (st) st.textContent = "";
           const chip = document.createElement("span");
           chip.className = `grade-chip label-large ${grades.cls(g)}`; chip.textContent = grades.fmt(g); chip.title = "Je beste cijfer · Your best grade";

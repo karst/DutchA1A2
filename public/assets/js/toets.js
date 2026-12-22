@@ -13,9 +13,11 @@
   if (!root) return;
   const ICONS = window.LEERNL_ICONS || "/assets/icons/icons.svg";
   const ID = root.dataset.id;
-  const N = Number(root.dataset.n);
-  const PASS = Number(root.dataset.pass);
-  const NEED = Number(root.dataset.need);
+  let N = Number(root.dataset.n);
+  let PASS = Number(root.dataset.pass);
+  let NEED = Number(root.dataset.need);
+  let SLOT = 0;          // points slot of the result: 0 for a SO/toets, the part's slot in an exam with parts
+  let PART = null;       // the exam part being taken (Examen A2)
   const NAME = root.dataset.name;
   const isSo = root.dataset.kind === "so";
   const requires = JSON.parse(root.dataset.requires || "null");
@@ -23,7 +25,8 @@
   const lessonUrl = (id) => `/les/${encodeURIComponent(id)}`;
   let data;
   try { data = JSON.parse(document.getElementById("toets-data").textContent); } catch { data = { texts: [], questions: [] }; }
-  const Q = data.questions;
+  let Q = data.questions || [];
+  let TEXTS = data.texts || [];
 
   /* ---------------- helpers (same look as lesson.js) ---------------- */
   function el(tag, attrs = {}, ...children) {
@@ -89,12 +92,13 @@
   }
 
   /* ---------------- the test ---------------- */
-  const answers = new Array(Q.length).fill(null);
+  let answers = new Array(Q.length).fill(null);
   const items = [];          // per question: { li, review(ok) }
   let handedIn = false;
   const counter = el("span", { class: "title-medium toets-bar__count" });
   const handIn = el("button", { type: "button", class: "btn btn--filled state-layer" }, icon("send"), "Inleveren · Hand in");
-  const bar = el("div", { class: "toets-bar card" }, counter, handIn);
+  const clock = el("span", { class: "title-medium toets-bar__clock", hidden: true, "aria-live": "off" });
+  const bar = el("div", { class: "toets-bar card" }, counter, clock, handIn);
   const paintCount = () => {
     const done = answers.filter((a) => a !== null && a !== "").length;
     counter.replaceChildren(el("b", { text: `${done} / ${Q.length}` }), en(" beantwoord · answered", "body-medium"));
@@ -152,6 +156,16 @@
         if (parts && parts.length > 1) { blank.textContent = q.options[q.a]; blank.classList.add(ok ? "is-correct" : "is-wrong"); }
         const nlText = q.why ? q.why.nl : (q.q && q.q.includes("___") ? `Goed is: ${filled(q, q.options[q.a])}` : `Goed is: ${q.options[q.a]}`);
         put(body, feedback(i, ok, nlText, q.why ? q.why.en : q.en), origin(q));
+        return ok;
+      };
+    } else if (q.type === "mc") {      // exam multiple choice (Lezen, KNM)
+      const { row, btns } = optionRow(i, q.options);
+      put(body, q.theme ? el("p", { class: "toets-q__task label-large", lang: "nl", text: q.theme }) : null,
+        el("p", { class: "ex-item__q body-large", lang: "nl", text: q.q }), row);
+      review = () => {
+        const ok = answers[i] === q.a;
+        markOptions(btns, answers[i], q.a);
+        put(body, feedback(i, ok, q.why ? q.why.nl : `Goed is: ${q.options[q.a]}`, q.why ? q.why.en : q.en));
         return ok;
       };
     } else if (q.type === "listen") {
@@ -228,7 +242,7 @@
     let i = 0;
     const read = Q.filter((q) => q.part === "lezen");
     if (read.length) {
-      const blocks = data.texts.map((t, g) => {
+      const blocks = TEXTS.map((t, g) => {
         const list = el("ol", { class: "ex-list" });
         Q.forEach((q, k) => { if (q.part === "lezen" && q.group === g) list.append(renderQuestion(q, k)); });
         return el("div", { class: "toets-read" },
@@ -239,9 +253,10 @@
               l.who ? el("b", { class: "toets-text__who", text: `${l.who}: ` }) : null, l.nl)))),
           list);
       });
-      sections.push(partSection("Lezen", "Reading", "Read the text. Is the sentence true (waar) or not true (niet waar)?", blocks));
+      sections.push(partSection("Lezen", "Reading", PART ? "Read the text and choose the right answer." : "Read the text. Is the sentence true (waar) or not true (niet waar)?", blocks));
     }
-    const groups = [["luisteren", "Luisteren", "Listening", "Tap the speaker — you can listen as often as you like."], ["woorden", "Woorden en zinnen", "Words and sentences", null]];
+    const groups = [["luisteren", "Luisteren", "Listening", "Tap the speaker — you can listen as often as you like."], ["woorden", "Woorden en zinnen", "Words and sentences", null],
+      ["knm", "Kennis van de Nederlandse Maatschappij", "Knowledge of Dutch society", "Choose the right answer."]];
     groups.forEach(([part, t, e, intro]) => {
       const list = el("ol", { class: "ex-list" });
       Q.forEach((q, k) => { if (q.part === part) list.append(renderQuestion(q, k)); });
@@ -273,18 +288,20 @@
   }
 
   let armed = 0;
-  handIn.addEventListener("click", () => {
+  handIn.addEventListener("click", (e) => {
     if (handedIn) return;
+    if (PART && !PART.graded) { finishSelfCheck(); return; }
     const open = answers.filter((a) => a === null || a === "").length;
-    if (open && Date.now() - armed > 4000) {
+    if (open && Date.now() - armed > 4000 && !(e && e.forced)) {
       armed = Date.now();
       window.LeerNL && window.LeerNL.toast(`Nog ${open} vragen open — tik nog een keer om toch in te leveren · ${open} unanswered — tap again to hand in anyway.`);
       return;
     }
     handedIn = true;
+    stopClock();
     let right = 0;
     items.forEach((it) => { const ok = it.review(); it.li.classList.add("is-answered", ok ? "is-right" : "is-wrong-answer"); if (ok) right++; });
-    result(right);
+    if (PART) partResult(right); else result(right);
   });
 
   function result(right) {
@@ -322,7 +339,166 @@
     if (passed && !before) window.LeerNL && window.LeerNL.toast(`${NAME} gehaald met een ${fmtGrade(g)}! · Passed!`);
   }
 
-  window.LeerNLToets = { grade, questions: Q };   // for tests
+  /* ---------------- Examen A2: five parts, each with its own timer ---------------- */
+  let timer = null, endsAt = 0;
+  const fmtClock = (ms) => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };
+  function startClock(minutes) {
+    endsAt = Date.now() + minutes * 60000;
+    clock.hidden = false;
+    const tick = () => {
+      const left = endsAt - Date.now();
+      clock.replaceChildren(icon("timer"), el("b", { text: ` ${fmtClock(left)}` }));
+      clock.classList.toggle("is-low", left < 5 * 60000);
+      if (left <= 0) {
+        stopClock();
+        window.LeerNL && window.LeerNL.toast("De tijd is om — je antwoorden worden ingeleverd · Time's up — handing in.");
+        const ev = new Event("click"); ev.forced = true; handIn.dispatchEvent(ev);
+      }
+    };
+    tick(); timer = setInterval(tick, 1000);
+  }
+  function stopClock() { if (timer) clearInterval(timer); timer = null; }
+  const partNeed = (p) => Math.ceil(p.pass * p.n - 1e-9);
+  const gradedParts = () => (data.parts || []).filter((p) => p.graded && p.available);
+
+  function examIntro() {
+    const examGrade = G.of(ID);
+    const rows = data.parts.map((p) => {
+      const b = p.graded ? G.partBest(ID, p.slot) : null;
+      const chip = b === null ? null : el("span", { class: `grade-chip label-large ${G.cls(grade(b, p.n, p.pass))}`, text: fmtGrade(grade(b, p.n, p.pass)) });
+      const start = el("button", { type: "button", class: `btn ${b === null && p.available ? "btn--filled" : "btn--tonal"} state-layer`, disabled: !p.available },
+        icon(p.available ? "play_arrow" : "lock"), b === null ? "Begin · Start" : "Opnieuw · Again");
+      start.addEventListener("click", () => startPart(p));
+      const facts = p.graded
+        ? `${p.n} vragen · ${p.minutes} min · voldoende vanaf ${partNeed(p)} goed`
+        : `${p.minutes} min · zelf nakijken · self-check`;
+      return el("li", { class: "card exam-part" },
+        el("div", { class: "exam-part__head" },
+          el("h3", { class: "title-large" }, el("span", { lang: "nl", text: p.nl }), en(` · ${p.en}`, "title-small")), chip),
+        el("p", { class: "body-medium", lang: "nl", text: facts }),
+        b !== null ? el("p", { class: "body-medium en", text: `Best: ${b} / ${p.n} right${b >= partNeed(p) ? " — passed" : " — not passed yet"}` }) : null,
+        el("p", { class: "body-medium", lang: "nl", text: p.intro }), el("p", { class: "body-medium en", text: p.introEn }),
+        p.available ? null : el("p", { class: "body-medium exam-part__soon" }, el("b", { lang: "nl", text: "Nog niet beschikbaar. " }),
+          en(`This part needs recordings of the A2 lessons in the Dutch voice: ${p.have || 0} listening clips recorded, ${p.n} needed. It opens by itself once they're there.`)),
+        el("div", { class: "toets-intro__actions" }, start));
+    });
+    const passedAll = gradedParts().every((p) => { const b = G.partBest(ID, p.slot); return b !== null && b >= partNeed(p); });
+    const head = el("div", { class: "card toets-intro" },
+      el("div", { class: "toets-intro__icon", "aria-hidden": "true" }, icon("school")),
+      el("div", { class: "toets-intro__body" },
+        el("p", { class: "body-large", lang: "nl" }, el("b", { text: "Examen A2" }), " · kies een onderdeel"),
+        el("p", { class: "body-medium en", text: "Take the parts in any order, on different days if you like. Each part has its own timer; when time's up your answers are handed in. Your exam grade is the average of the graded parts and appears once you've done all of them." }),
+        examGrade !== null ? el("p", { class: "body-medium toets-intro__best" }, el("span", { lang: "nl", text: "Je examencijfer · Your exam grade: " }),
+          el("span", { class: `grade-chip label-large ${G.cls(examGrade)}`, text: fmtGrade(examGrade) }),
+          passedAll ? en(" — every graded part passed!") : en(" — pass every graded part to pass the exam."), " · ",
+          el("a", { href: "/cijfers", class: "toets-intro__link" }, "Cijferlijst · Grades")) : null));
+    root.replaceChildren(el("section", { class: "lesson-section" }, head, el("ol", { class: "exam-parts" }, rows)));
+  }
+
+  function startPart(p) {
+    PART = p; handedIn = false; items.length = 0;
+    if (p.graded) {
+      Q = p.questions; TEXTS = p.texts || []; N = p.n; PASS = p.pass; NEED = partNeed(p); SLOT = p.slot;
+      answers = new Array(Q.length).fill(null);
+      build();
+      handIn.replaceChildren(icon("send"), "Inleveren", en(" · Hand in"));
+    } else {
+      buildSelfCheck(p);
+    }
+    startClock(p.minutes);
+    window.scrollTo({ top: root.offsetTop - 80, behavior: "smooth" });
+  }
+
+  // Schrijven and Spreken: write or speak, then compare with a model answer and tick the checklist (nothing is stored).
+  const reveals = [];
+  function checklist(lines) {
+    return el("ul", { class: "exam-check" }, lines.map((l) => el("li", {}, el("label", { class: "body-medium" }, el("input", { type: "checkbox" }), " ", el("span", { lang: "nl", text: l })))));
+  }
+  function modelBox(nodes, label = "Voorbeeld · Model answer") { const box = el("div", { class: "card exam-model", hidden: true }, el("p", { class: "label-large eyebrow", text: label }), nodes); reveals.push(box); return box; }
+  function recorder() {
+    const can = !!(window.isSecureContext && navigator.mediaDevices && window.MediaRecorder);
+    if (!can) return null;
+    let rec = null, url = null;
+    const audio = el("audio", { controls: true, hidden: true, class: "exam-rec__audio" });
+    const btn = el("button", { type: "button", class: "btn btn--tonal state-layer" }, icon("mic"), "Opnemen · Record");
+    btn.addEventListener("click", async () => {
+      if (rec && rec.state === "recording") { rec.stop(); return; }
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { window.LeerNL && window.LeerNL.toast("Geen microfoon · No microphone access."); return; }
+      const chunks = [];
+      rec = new MediaRecorder(stream);
+      rec.ondataavailable = (e) => chunks.push(e.data);
+      rec.onstop = () => { stream.getTracks().forEach((t) => t.stop()); if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType })); audio.src = url; audio.hidden = false; btn.replaceChildren(icon("mic"), "Opnieuw opnemen · Record again"); };
+      rec.start(); btn.replaceChildren(icon("stop"), "Stop");
+    });
+    return el("div", { class: "exam-rec" }, btn, audio);
+  }
+  function buildSelfCheck(p) {
+    reveals.length = 0;
+    const sections = [];
+    if (p.key === "schrijven") {
+      const f = p.form;
+      const fields = f.fields.map(([nl, enL], k) => el("label", { class: "exam-field" }, el("span", { class: "label-large", lang: "nl", text: nl }), en(enL, "body-small"),
+        el("input", { class: "text-field", type: "text", lang: "nl", autocomplete: "off" }),
+        modelBox([el("p", { class: "body-large", lang: "nl", text: f.model[k] })])));
+      sections.push(partSection(f.title, f.en, null, [el("p", { class: "body-large", lang: "nl", text: f.intro }), el("div", { class: "exam-form" }, fields), modelBox([checklist(f.check)], "Nakijken · Checklist")]));
+      p.tasks.forEach((t, k) => {
+        const area = el("textarea", { class: "text-field exam-text", rows: "7", lang: "nl", spellcheck: "false" });
+        const count = el("span", { class: "body-small en", text: "0 woorden · words" });
+        area.addEventListener("input", () => { const w = area.value.trim().split(/\s+/).filter(Boolean).length; count.textContent = `${w} woorden · words`; });
+        sections.push(partSection(`Opdracht ${k + 2} · ${t.title}`, `Task ${k + 2} · ${t.en}`, null,
+          [el("p", { class: "body-large", lang: "nl", text: t.intro }), area, count, modelBox([el("p", { class: "body-large exam-model__text", lang: "nl", text: t.model }), checklist(t.check)])]));
+      });
+    } else {
+      const list = el("ol", { class: "ex-list" }, p.prompts.map((s, k) => el("li", { class: "ex-item toets-q" }, el("span", { class: "toets-q__num label-large", text: String(k + 1) }),
+        el("div", { class: "ex-item__body" }, el("p", { class: "ex-item__q body-large", lang: "nl", text: s.prompt }), en(s.en, "body-medium"), recorder(),
+          modelBox([el("p", { class: "body-large", lang: "nl", text: s.model })])))));
+      sections.push(partSection("Spreken", "Speaking", "Say your answer out loud. Record it if you like — the recording stays on this page and is gone when you leave.", [list]));
+    }
+    counter.replaceChildren(el("span", { class: "body-medium", lang: "nl", text: p.key === "schrijven" ? "Klaar met schrijven?" : "Klaar met spreken?" }));
+    handIn.replaceChildren(icon("visibility"), "Klaar", en(" · Show model answers"));
+    root.replaceChildren(...sections, bar);
+  }
+  function finishSelfCheck() {
+    handedIn = true; stopClock();
+    reveals.forEach((b) => (b.hidden = false));
+    root.querySelectorAll("input[type=text], textarea").forEach((x) => (x.readOnly = true));
+    bar.remove();
+    const back = el("button", { type: "button", class: "btn btn--filled state-layer", onclick: () => location.reload() }, icon("arrow_back"), "Terug naar het examen · Back to the exam");
+    root.prepend(el("section", { class: "lesson-section" }, el("div", { class: "card toets-result is-pass" }, el("div", { class: "toets-result__body" },
+      el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: "Kijk jezelf na" }), en(" · Check yourself", "title-medium")),
+      el("p", { class: "body-medium en", text: "Compare each answer with the model and tick what you did. Your answer doesn't have to be the same — it has to do the job. On the real exam, trained examiners grade this part." }),
+      el("div", { class: "toets-result__actions" }, back)))));
+    window.scrollTo({ top: root.offsetTop - 80, behavior: "smooth" });
+  }
+
+  function partResult(right) {
+    const p = PART, g = grade(right), passed = right >= NEED;
+    const prev = G.partBest(ID, SLOT);
+    if (pts && !pts.award(ID, SLOT, right) && prev === null) { const s = pts.state(); (s.awarded[ID] = s.awarded[ID] || {})[SLOT] = 0; pts.write(s); }
+    const allPassed = gradedParts().every((q) => { const b = G.partBest(ID, q.slot); return b !== null && b >= partNeed(q); });
+    const before = progress ? progress.done(ID) : false;
+    if (allPassed && progress && !before) progress.set(ID);
+    window.LeerNL && window.LeerNL.sfx(passed ? "correct" : "wrong");
+    const examGrade = G.of(ID);
+    const card = el("section", { class: "lesson-section" }, el("div", { class: `card toets-result ${passed ? "is-pass" : "is-fail"}` },
+      el("div", { class: `toets-result__grade ${G.cls(g)}`, "aria-label": `Cijfer ${fmtGrade(g)}` }, el("span", { class: "display-medium", text: fmtGrade(g) })),
+      el("div", { class: "toets-result__body" },
+        el("h2", { class: "headline-small" }, el("span", { lang: "nl", text: `${p.nl}: ${passed ? "gehaald!" : "nog niet gehaald"}` }), en(passed ? " · Passed!" : " · Not passed yet", "title-medium")),
+        el("p", { class: "body-large", lang: "nl" }, `${right} van de ${N} goed. Voor een voldoende heb je ${NEED} goed nodig.`),
+        el("p", { class: "body-medium", lang: "nl", text: examGrade !== null ? `Je examencijfer is nu ${fmtGrade(examGrade)}.` : "Je examencijfer komt als je alle onderdelen met cijfer hebt gemaakt." }),
+        el("p", { class: "body-medium en", text: (allPassed ? "You've passed every graded part of the exam — gefeliciteerd! " : "") + "Scroll down to see the answers. Only your best result per part counts." }),
+        el("div", { class: "toets-result__actions" },
+          el("button", { type: "button", class: "btn btn--filled state-layer", onclick: () => location.reload() }, icon("arrow_back"), "Terug naar het examen · Back to the exam"),
+          el("a", { class: "btn btn--text state-layer", href: "/cijfers" }, icon("grading"), "Cijferlijst · Grades")))));
+    root.prepend(card);
+    bar.remove();
+    window.scrollTo({ top: root.offsetTop - 80, behavior: "smooth" });
+    if (allPassed && !before) window.LeerNL && window.LeerNL.toast(`${NAME} gehaald! · Exam passed!`);
+  }
+
+  window.LeerNLToets = { grade, questions: Q, parts: data.parts || null };   // for tests
+  if (data.parts) { examIntro(); return; }
   if (!Q.length) { root.replaceChildren(el("p", { class: "body-large", text: "Geen vragen gevonden · No questions found." })); return; }
   intro();
 })();

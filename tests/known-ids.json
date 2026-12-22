@@ -242,7 +242,8 @@
   "t18-11",
   "t18-12",
   "t18-13",
-  "so-18"
+  "so-18",
+  "examen-a2"
  ],
  "words": [
   "ik",
@@ -731,6 +732,7 @@
   "badge-toets-a1-2",
   "badge-examen-a1",
   "badge-toets-a2-1",
-  "badge-toets-a2-2"
+  "badge-toets-a2-2",
+  "badge-examen-a2"
  ]
 }

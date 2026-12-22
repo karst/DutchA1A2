@@ -1936,6 +1936,27 @@
           ],
           "questions": 15,
           "pass": 0.5
+        },
+        {
+          "id": "examen-a2",
+          "number": "EX",
+          "nl": "Examen A2",
+          "en": "Final exam of A2 — five parts, like the inburgeringsexamen",
+          "ready": true,
+          "kind": "examen",
+          "covers": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "questions": 65,
+          "pass": 0.72,
+          "parts": "examen-a2.json"
         }
       ]
     },
