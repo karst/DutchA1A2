@@ -64,7 +64,7 @@ page_start('Uitspraak · Pronunciation', [
         </div>
         <div class="legend__item">
           <span class="icon-btn icon-btn--sm legend__btn legend__btn--plain" aria-hidden="true"><?= icon('slow_motion_video') ?></span>
-          <p class="body-large"><b lang="nl">Langzaam</b> · Slow — the button in the top bar plays every recording at 75% speed.</p>
+          <p class="body-large"><b lang="nl">Langzaam</b> · Slow — switch it on in the menu (☰, under the list of pages) and every recording plays at 75% speed.</p>
         </div>
       </aside>
 

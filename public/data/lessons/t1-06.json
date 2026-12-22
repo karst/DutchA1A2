@@ -195,17 +195,17 @@
       "en": "Which word is missing?",
       "items": [
         {
-          "q": "Sam komt uit Ierland. ___ woont nu in Delft.",
+          "q": "Sam is een man uit Ierland. ___ woont nu in Delft.",
           "options": [
             "Hij",
             "Zij",
             "Wij"
           ],
           "a": 0,
-          "en": "Sam is from Ireland. He lives in Delft now.",
+          "en": "Sam is a man from Ireland. He lives in Delft now.",
           "why": {
-            "nl": "Sam is een man: hij.",
-            "en": "Sam is a man: hij."
+            "nl": "Sam is een man: hij. (Sam kan ook een vrouwennaam zijn!)",
+            "en": "Sam is a man: hij. (Sam can be a woman's name too!)"
           }
         },
         {
