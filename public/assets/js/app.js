@@ -537,7 +537,22 @@
     });
   }
 
+  // The Dutch "krul" (goedkeuringskrul, flourish of approval): what Dutch teachers draw instead of a check mark —
+  // up into a loop, down into a hook, then a long swoosh to the right (shape after Wikipedia's Krul.svg). It draws
+  // itself in red pen (CSS, pathLength 1), with a slightly different tilt each time so it looks hand-made. krulSvg() = markup for pages that build HTML strings.
+  const KRUL_PATH = "M168 408 C 200 378, 260 322, 288 284 C 302 265, 285 248, 262 256 C 232 268, 200 310, 214 332 C 226 352, 268 360, 268 380 C 268 400, 242 440, 233 458 C 225 476, 245 482, 262 470 C 320 432, 380 370, 415 336";
+  const krulSvg = () => `<svg class="krul" viewBox="160 245 265 240" aria-hidden="true" focusable="false"><path pathLength="1" d="${KRUL_PATH}"/></svg>`;
+  function krul() {
+    const t = document.createElement("template");
+    t.innerHTML = krulSvg();
+    const svg = t.content.firstElementChild;
+    svg.style.setProperty("--krul-tilt", `${(Math.random() * 12 - 7).toFixed(1)}deg`);
+    return svg;
+  }
+
   window.LeerNL = {
+    krul,
+    krulSvg,
     grades,
     migrated,
     rate,

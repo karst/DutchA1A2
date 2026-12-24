@@ -474,11 +474,12 @@
   // Verdict + optional explanation (Dutch, with English underneath).
   function feedback(ok, nlText, enText) {
     return el("div", { class: `feedback ${ok ? "feedback--right" : "feedback--wrong"}`, role: "status" },
-      icon(ok ? "check_circle" : "cancel", "icon feedback__icon"),
+      ok && window.LeerNL && window.LeerNL.krul ? null : icon(ok ? "check_circle" : "cancel", "icon feedback__icon"),
       el("div", { class: "feedback__body" },
         el("b", { class: "feedback__verdict", text: ok ? "Goed! · Right!" : "Helaas · Not quite" }),
         nlText ? el("span", { class: "feedback__nl body-large", lang: "nl", text: nlText }) : null,
-        enText ? el("span", { class: "feedback__en body-medium", text: enText }) : null));
+        enText ? el("span", { class: "feedback__en body-medium", text: enText }) : null),
+      ok && window.LeerNL && window.LeerNL.krul ? window.LeerNL.krul() : null);
   }
   function mark(li, ok) {
     li.classList.add("is-answered", ok ? "is-right" : "is-wrong-answer");

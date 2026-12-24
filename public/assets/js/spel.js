@@ -540,9 +540,9 @@
     game.classList.add(ok ? "is-right" : "is-wrong");
     api.sfx(ok ? "correct" : "wrong");
     els.feedback.innerHTML = `<div class="feedback ${ok ? "feedback--right" : "feedback--wrong"}" role="status">
-      ${ICON(ok ? "check_circle" : "cancel", "icon feedback__icon")}
+      ${ok && api.krulSvg ? "" : ICON(ok ? "check_circle" : "cancel", "icon feedback__icon")}
       <div class="feedback__body"><b class="feedback__verdict">${ok ? "Goed! · Right!" : "Helaas · Not quite"}</b>
-      <span class="feedback__nl body-large" lang="nl"></span><span class="feedback__en body-medium"></span></div></div>`;
+      <span class="feedback__nl body-large" lang="nl"></span><span class="feedback__en body-medium"></span></div>${ok && api.krulSvg ? api.krulSvg() : ""}</div>`;
     els.feedback.querySelector(".feedback__nl").textContent = round.nl;
     els.feedback.querySelector(".feedback__en").textContent = round.en;
     const body = els.feedback.querySelector(".feedback__body");

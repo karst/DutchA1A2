@@ -395,3 +395,12 @@
 .wage-calc { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 4px; }
 .wage-calc label { display: grid; gap: 4px; }
 .wage-calc .text-field { min-width: 9rem; }
+
+/* the krul: the Dutch flourish of approval, drawn in red pen for a right answer (LeerNL.krul in app.js) */
+.feedback:has(> .krul) { position: relative; padding-right: 84px; min-height: 64px; }
+.feedback > .krul { position: absolute; right: 10px; top: 50%; width: 70px; height: 64px; overflow: visible;
+  transform: translateY(-50%) rotate(var(--krul-tilt, -3deg)); pointer-events: none; }
+.krul path { fill: none; stroke: var(--md-sys-color-error); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1; animation: krul-draw .9s cubic-bezier(.45, .05, .35, 1) .1s forwards; }
+@keyframes krul-draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .krul path { animation: none; stroke-dashoffset: 0; } }
